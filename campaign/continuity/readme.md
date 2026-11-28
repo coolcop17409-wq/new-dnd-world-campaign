@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ESTATE-WT-WAGE-TAX-20261128-1644 | owner=Estate Ledger Updates | expires_UTC=2026-11-28 17:00:00 UTC | purpose=Record uniform progressive income tax for Tower officials and town workers; verify existing calculations remain unchanged. | base_head=d5389b5e5c81623f587b09e2cbe6e9d80b67a14e
+CAMPAIGN_WRITER | state=IDLE | previous_token=ESTATE-WT-WAGE-TAX-20261128-1644 | owner=Estate Ledger Updates | released_UTC=2026-11-28 16:46:00 UTC | result=VERIFIED | owner_commit=a69dc3e45bf475baecbdc8d7af6a99237155cfb5 | recovery=D356-WT-PUBLIC-PAYROLL-TAX-CLARIFICATION-001
