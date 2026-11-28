@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ESTATE-WT-PROFIT-MODEL-20261128-1610 | owner=Estate Ledger Updates | expires_UTC=2026-11-28 16:25:00 UTC | purpose=Correct Tower census and compare pre/post-policy viability using G2G-grounded assumptions. | base_head=19e5cd69128c153459ba74bfe6612af1d2c7b9cb
+CAMPAIGN_WRITER | state=IDLE | previous_token=ESTATE-WT-PROFIT-MODEL-20261128-1610 | owner=Estate Ledger Updates | released_UTC=2026-11-28 16:19:00 UTC | result=VERIFIED | owner_commit=5821fc53f937aca9e6d6f5297bd573e9fa41097a | recovery=D356-WT-PROFITABILITY-RETCON-002
