@@ -759,6 +759,18 @@ class SameDayPostingDependencies(unittest.TestCase):
                 ledger.order_ledger_events(rows)
 
 class NewEstateRegistrationTests(unittest.TestCase):
+    def test_post_snapshot_opening_cash_is_excluded_from_imported_snapshot(self):
+        records = [
+            {"estate": "Blackthorn", "opening_cash_gp": "572.11", "opening_day": "182"},
+            {"estate": "Western Customs Tower", "opening_cash_gp": "3323.20", "opening_day": "335"},
+        ]
+        all_cash, snapshot_cash = ledger.opening_cash_maps(
+            records, ["Blackthorn", "Western Customs Tower"], Decimal(231)
+        )
+        self.assertEqual(all_cash["Western Customs Tower"], Decimal("3323.20"))
+        self.assertEqual(snapshot_cash["Western Customs Tower"], Decimal("0"))
+        self.assertEqual(snapshot_cash["Blackthorn"], Decimal("572.11"))
+
     def test_confirmed_post_snapshot_account_only(self):
         record = dict(record_type="Estate registration", status="Registered", estate="New holding",
                       record_id="ADMIT-1", day="250", source_and_limits=json.dumps(

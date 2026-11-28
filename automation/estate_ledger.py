@@ -136,6 +136,22 @@ def registered_estates(records, snapshot_day):
   estates[name]={"registered_day":day}
  return estates
 
+def opening_cash_maps(opening_rows, estate_names, snapshot_day):
+ """Return latest opening cash and the portion present at the imported snapshot cutoff."""
+ opening_all={}
+ opening_at_snapshot={}
+ for row in opening_rows:
+  estate=(row.get("estate") or "").strip()
+  if not estate:continue
+  if estate in opening_all:raise ValueError(f"duplicate cash opening for {estate}")
+  amount=dec(row.get("opening_cash_gp","0"))
+  opening_day=dec(row.get("opening_day","0"))
+  opening_all[estate]=amount
+  if opening_day<=snapshot_day:
+   opening_at_snapshot[estate]=amount
+ return ({estate:opening_all.get(estate,Decimal(0)) for estate in estate_names},
+         {estate:opening_at_snapshot.get(estate,Decimal(0)) for estate in estate_names})
+
 def main():
  errors=[]
  retcon_rows=retcon_manifests()
@@ -143,13 +159,13 @@ def main():
  cutoff=Decimal(str(meta["snapshot_day"]))
  live_path=DATA/"operational-checkpoint.csv"
  estates=registered_estates(rows(live_path) if live_path.exists() else [],cutoff)
- opening_cash={}
- for row in rows(DATA/"opening-balances.csv"):
-  estate=row["estate"].strip()
-  if estate in opening_cash:errors.append(f"duplicate cash opening for {estate}")
-  opening_cash[estate]=dec(row["opening_cash_gp"])
+ opening_rows=rows(DATA/"opening-balances.csv")
+ try:
+  opening_cash,opening_cash_at_cut=opening_cash_maps(opening_rows,estates,cutoff)
+ except ValueError as exc:
+  errors.append(str(exc));opening_cash={};opening_cash_at_cut={}
  cash_all={estate:opening_cash.get(estate,Decimal(0)) for estate in estates}
- cash_cut=dict(cash_all)
+ cash_cut={estate:opening_cash_at_cut.get(estate,Decimal(0)) for estate in estates}
  liability_balance={}
  liability_cut={}
  for row in rows(DATA/"opening-liabilities.csv"):
