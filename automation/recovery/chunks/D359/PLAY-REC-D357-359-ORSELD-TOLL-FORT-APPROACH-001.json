@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+  "base_commit": "173b3cc02017166a52fb9bff609153ea58ccd895",
+  "source_checkpoint": "D357-2110-ORSELD-GUARD-POST-V-HEALED-FULL-001",
+  "destination_checkpoint": "D359-0930-ORSELD-TOLL-FORT-EXTERIOR-OBSERVED-001",
+  "source_evidence": "Exact player 'Let’s go find this quartermaster' directs continuation of established investigation to old Orseld toll-fort. Starting D357~21:10 at guard post, V full48 after corrected HD/Second Wind. To avoid unapproved forced march, party accepts duty watch's ordinary protected overnight shelter without charge; this small roadside post counts as wilderness overnight for recovery, not safe town (guarded for camping-encounter purposes). D357→358 qualifying overnight SR, V SW0→1/1, all other short-rest pools already full; LR1→2/6, no HD expenditure or new HP/spell recovery. D358 dawn standard Tamsin contact per standing instruction, no invented specific reply. V/C/F walk4 rough miles back to waystation (~2h40); rejoin Mara, agree she will keep coach/four healthy horses and all recovered gear safely at waystation; one willing freed porter guides V/C/F voluntarily to fort outskirts, no hired wage, coercion, new agreement, or additional V ration charge for guide (own food/water arranged at station). From waystation follow established6 rough trail miles to former camp, then4 road miles toward depot, total D358 eight hours actual travel, ordinary pauses; stop at secluded roadside camp for overnight rather than force march. Established two-day frontier ordinary travel leg D358–359 cap1 random encounter day, daytime30%, exposed night20%; genuine Python secrets receipt batch d1522db6564ce83c7efd6b5c77568137: D358 day52 quiet, night63 quiet, D359 day10 triggers, type71 material environmental hazard. D358→359 uneventful qualifying wilderness SR, LR2→3/6. D358 daily ordinary provisions3 ration-days+4 feed units charged once 15/20→12/16; D359 charges pending; dawn359 standard Tamsin accounted. D359 walk remaining8 road miles, actual environmental hazard type71 fixed mundane collapsed road bank/slumped section (new local terrain observation), guide leads safe longer bypass, ~50 minute delay rather than dangerous scramble; no uncertain crossing/check or injury because bypass avoids hazard, no second random event this leg. Arrival D359~09:30. No automatic enemy knowledge, reinforcements, camp resupply, final attack deployment or timetable; missing forward camp supplies remain missing, no evidence of actual courier arrival. Fixed source prep/dm-only/dm-hollow-pennant.md, depot140x100 west haul ramp rises10ft to gate(0,0), courtyard center(40,0), hall(95,0), office(95,40), storm-cut postern(110,-50), cistern stair(120,25), P9 Veteran/P13 Guard at gate, P11 Scout gate roofz15, P12 Scout rear roof, P14/P15 Guards courtyard, P10 Spy and Q Spy office, P16/P17 Guards stores; 4 civilian laborers hall. Fixed remaining total nine fighters+Q; command7+C remains 8trail miles beyond. V/C/F and guide stop under intervening tree/terrain cover approximately180ft west of gate, not crossing exposed ramp or claiming successful stealth. Observable two armed gate sentries, elevated lookout on gate roof, wagons/ramp and stone wall; no confirmed full count or enemy statblocks; guide firsthand points to fort and identifies quartermaster inspecting shipments and office, can describe rear service opening used by workers if asked, but has not reconnoitered current watch or guaranteed access. No magic, combat, new item, spend, arrest, payment, quest advancement beyond arrival. User chooses next actionable reconnaissance/approach; V48/C51/F59, full available short-rest pools, other state preserved.",
+  "pending_action": "D359~09:30 old Orseld toll-fort exterior, V/C/F and voluntary freed porter behind trees/terrain approx(-180,0) west of west gate(0,0), no new Stealth roll, no visible enemy reaction, no initiative. Visible gate sentries2, elevated rooftop lookout, wagon haul ramp10ft rise, stone fort. Guide firsthand knows quartermaster inspected supplies in fort, office inside, willing to guide but not fight. DM fixed depot140x100, courtyard(40,0), hall(95,0)40x40, office(95,40)20x20, postern(110,-50), cistern stair(120,25), all unrevealed except observable exterior; P9 Veteran58 AC17 and P13 Guard11 AC16 gate, P11 Scout16 AC13 gate roofz15, P12 Scout16 AC13 rear roof, P14/P15 Guards11 AC16 courtyard, P10 Spy27 AC12 and Q Spy27 AC12 office, P16/P17 Guards11 AC16 stores, four civilian laborers hall. No alarm/report, no reinforcement, no observed deployment; command7+C unchanged; prior forward camp7 captives handed to Ossent watch and one dead, no duplicates. V48/48 AC19 HD4/7(0d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned sword/Galepierce Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/1 CD2/2 no concentration. F59/59+8THP AC16 HD5/6 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR3/6 after D357→358 and D358→359 nights; purse976gp2sp6cp rations12 feed16 D359 daily charge pending Tamsin dawn359 accounted. Mara coach/four healthy horses at waystation with all captured equipment including V plate unequipped; V original paired uniforms, packing chit, statements, custody receipt retained. Crown300 claim awaiting verification,1300 sponsor conditional; Coris1100 conditional. All other estate, case, diplomatic custody facts unchanged. Next V choice recon/approach; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "d1522db6564ce83c7efd6b5c77568137",
+        "rolls": [
+          {
+            "id": "D358.day.frontier_occurrence",
+            "sides": 100,
+            "faces": [
+              52
+            ]
+          },
+          {
+            "id": "D358.night.frontier_occurrence",
+            "sides": 100,
+            "faces": [
+              63
+            ]
+          },
+          {
+            "id": "D359.day.frontier_occurrence",
+            "sides": 100,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D359.day.encounter_type",
+            "sides": 100,
+            "faces": [
+              71
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+      "accepted": true,
+      "evidence": "Exact player 'Let’s go find this quartermaster' directs continuation of established investigation to old Orseld toll-fort. Starting D357~21:10 at guard post, V full48 after corrected HD/Second Wind. To avoid unapproved forced march, party accepts duty watch's ordinary protected overnight shelter without charge; this small roadside post counts as wilderness overnight for recovery, not safe town (guarded for camping-encounter purposes). D357→358 qualifying overnight SR, V SW0→1/1, all other short-rest pools already full; LR1→2/6, no HD expenditure or new HP/spell recovery. D358 dawn standard Tamsin contact per standing instruction, no invented specific reply. V/C/F walk4 rough miles back to waystation (~2h40); rejoin Mara, agree she will keep coach/four healthy horses and all recovered gear safely at waystation; one willing freed porter guides V/C/F voluntarily to fort outskirts, no hired wage, coercion, new agreement, or additional V ration charge for guide (own food/water arranged at station). From waystation follow established6 rough trail miles to former camp, then4 road miles toward depot, total D358 eight hours actual travel, ordinary pauses; stop at secluded roadside camp for overnight rather than force march. Established two-day frontier ordinary travel leg D358–359 cap1 random encounter day, daytime30%, exposed night20%; genuine Python secrets receipt batch d1522db6564ce83c7efd6b5c77568137: D358 day52 quiet, night63 quiet, D359 day10 triggers, type71 material environmental hazard. D358→359 uneventful qualifying wilderness SR, LR2→3/6. D358 daily ordinary provisions3 ration-days+4 feed units charged once 15/20→12/16; D359 charges pending; dawn359 standard Tamsin accounted. D359 walk remaining8 road miles, actual environmental hazard type71 fixed mundane collapsed road bank/slumped section (new local terrain observation), guide leads safe longer bypass, ~50 minute delay rather than dangerous scramble; no uncertain crossing/check or injury because bypass avoids hazard, no second random event this leg. Arrival D359~09:30. No automatic enemy knowledge, reinforcements, camp resupply, final attack deployment or timetable; missing forward camp supplies remain missing, no evidence of actual courier arrival. Fixed source prep/dm-only/dm-hollow-pennant.md, depot140x100 west haul ramp rises10ft to gate(0,0), courtyard center(40,0), hall(95,0), office(95,40), storm-cut postern(110,-50), cistern stair(120,25), P9 Veteran/P13 Guard at gate, P11 Scout gate roofz15, P12 Scout rear roof, P14/P15 Guards courtyard, P10 Spy and Q Spy office, P16/P17 Guards stores; 4 civilian laborers hall. Fixed remaining total nine fighters+Q; command7+C remains 8trail miles beyond. V/C/F and guide stop under intervening tree/terrain cover approximately180ft west of gate, not crossing exposed ramp or claiming successful stealth. Observable two armed gate sentries, elevated lookout on gate roof, wagons/ramp and stone wall; no confirmed full count or enemy statblocks; guide firsthand points to fort and identifies quartermaster inspecting shipments and office, can describe rear service opening used by workers if asked, but has not reconnoitered current watch or guaranteed access. No magic, combat, new item, spend, arrest, payment, quest advancement beyond arrival. User chooses next actionable reconnaissance/approach; V48/C51/F59, full available short-rest pools, other state preserved.",
+      "before": "V healed at guard post D357 evening; Mara/coach at station.",
+      "after": "Two qualifying nights and route travel, supply charge, real environmental detour, arrival concealed outside fixed depot.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
