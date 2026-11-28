@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001",
+  "base_commit": "d8a877cda68c91d0bbcb2ec907072923f6e22a8f",
+  "source_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-SILENCE-PARTY-INSIDE-001",
+  "destination_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-TWO-MEN-COOPERATE-001",
+  "source_evidence": "Exact player 'Psychic whispers the two men and cirren. Tell them: Either cooperate or you’ll become unconscious.' authorizes Psychic Whispers with the two visible office occupants and Cirren, and exact telepathic threat; no attack, physical restraint, confiscation, interrogation beyond ultimatum, or other V limited feature expenditure. D359~10:24 V uses action Psychic Whispers, three targets within proficiency bonus3, visible, can understand language; first use since Long Rest free (freeWhispers1→0, Psi6/6 unchanged), genuine d6 duration1h from Python secrets batch70977ed0e1ee0a9a5625ff2a887cf122, expires ~11:24, 1-mile link V to each chosen creature, not group mind-reading or link between targets, each can end own link; Fenar not linked. Silence remains in office; psychic communication unaffected. V communicates exact ultimatum. Fenar independently reinforces by displaying claws and blocking easiest exit, meaningful intimidation Help without attack. Predeclared V Intimidation+7 (Luckstone included), advantage, DC16 associate stands down, DC20 quartermaster cooperates rather than fight; same genuine batch faces5,18 keep18+7=25 meets both. P10 removes hand from weapon and raises hands, Q telepathically identifies himself as quartermaster and asks what V wants. Both conscious and provisionally cooperative under immediate threat, not disarmed, restrained, searched, truthful under magic, or transferred custody; no names/sponsor or records examined. Q still at desk and P10 nearby, V/C/F maintain positions; no new combat/initiative/attack, external alarm, movement or resource use. Office Silence remains; previous roof Silence ended. Fenar Rage active until ~10:30. No automatic future obedience or permanent surrender, no external force changes. All prior evidence/custody/commission/estate facts unchanged.",
+  "pending_action": "D359~10:24 office, V(95,35),F(90,35),C(100,35) near southern doorway(95,30), P10 Spy27 AC12(100,40) raises hands, Q Spy27 AC12(95,45) self-identifies quartermaster, asks what V wants; both provisionally cooperate, neither disarmed/restrained or searched. Papers on desk unexamined. Psychic Whispers V↔P10,Q,C each until~11:24 duration1h, freeWhispers0/1 Psi6/6, no Fenar link. Intimidation25 vs16/20 success. Office Silence centered(95,40,0) radius20ft concentration started~10:24 up to10min, no verbal communication/spell components. No initiative or attacks, next V instruction. P16/P17 Guard11 AC16 each hall, four civilian laborers unharmed, P12 Scout0/16 stable restrained roof, P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 front roof, P14/P15 Guard11 AC16 courtyard. No alarm/signal/reinforcement, command7+C intact. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers0/1 active, cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/1/1 CD2/2 concentration Silence. F59/59+8THP AC16 HD5/6 Rage2/4 active claws until~10:30 Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp rations12 feed16 D359 charge pending Tamsin dawn accounted; guide concealed west, Mara/coach/horses at waystation, prior evidence/receipt retained, Crown300 pending verification1300 sponsor conditional Coris1100 conditional. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "70977ed0e1ee0a9a5625ff2a887cf122",
+        "rolls": [
+          {
+            "id": "D359.V.office.psychic_whispers.duration_hours",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.V.office.intimidation.advantage",
+            "sides": 20,
+            "faces": [
+              5,
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001",
+      "accepted": true,
+      "evidence": "Exact player 'Psychic whispers the two men and cirren. Tell them: Either cooperate or you’ll become unconscious.' authorizes Psychic Whispers with the two visible office occupants and Cirren, and exact telepathic threat; no attack, physical restraint, confiscation, interrogation beyond ultimatum, or other V limited feature expenditure. D359~10:24 V uses action Psychic Whispers, three targets within proficiency bonus3, visible, can understand language; first use since Long Rest free (freeWhispers1→0, Psi6/6 unchanged), genuine d6 duration1h from Python secrets batch70977ed0e1ee0a9a5625ff2a887cf122, expires ~11:24, 1-mile link V to each chosen creature, not group mind-reading or link between targets, each can end own link; Fenar not linked. Silence remains in office; psychic communication unaffected. V communicates exact ultimatum. Fenar independently reinforces by displaying claws and blocking easiest exit, meaningful intimidation Help without attack. Predeclared V Intimidation+7 (Luckstone included), advantage, DC16 associate stands down, DC20 quartermaster cooperates rather than fight; same genuine batch faces5,18 keep18+7=25 meets both. P10 removes hand from weapon and raises hands, Q telepathically identifies himself as quartermaster and asks what V wants. Both conscious and provisionally cooperative under immediate threat, not disarmed, restrained, searched, truthful under magic, or transferred custody; no names/sponsor or records examined. Q still at desk and P10 nearby, V/C/F maintain positions; no new combat/initiative/attack, external alarm, movement or resource use. Office Silence remains; previous roof Silence ended. Fenar Rage active until ~10:30. No automatic future obedience or permanent surrender, no external force changes. All prior evidence/custody/commission/estate facts unchanged.",
+      "before": "Silenced office, two suspicious occupants, no link.",
+      "after": "Free 1-hour Psychic Whispers link to both men and Cirren; Intimidation success, both provisionally cooperate; Q identifies role.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
