@@ -3,8 +3,8 @@
   "lane": "estates",
   "status": "partial",
   "source_commit": "8bd32d61304e18eb47dadc2dab9362a6d2416855",
-  "verified_commit": "07be7245ea21d6e9a1fc27916cb58970cb3a69a1",
-  "summary": "Coordinated mandate remains partially in progress. By Day356, Silverward's bounded deed was recorded Day355; the return copy is due no earlier than358, and four indoor places remain behind the funded sill work and Day359 retest. Tower's former household revenue included coercive coin/harvest, compulsory labor and blood tribute; its old net profitability is unaudited. The current lawful account has 0gp cash,82gp Voss wage liability and8gp earned from four 2gp voluntary matches, all applied to wages. The owner checkpoint now records a dated path: booked contacts Days357/361, registry check earliest358, costed service-capacity review Day359, weekly break-even and arrears targets, and a first sustained-profit test through Day390. No future job or result is booked.",
+  "verified_commit": "773fe2ba1d97dc851d8b2526bcc9b7a020ae1746",
+  "summary": "Coordination remains partial. By Day356, Silverward's bounded deed was recorded Day355; the return copy is due no earlier than358, and four indoor places remain behind the funded sill work and Day359 retest. Exterior tether services earned1.60gp gross, cost0.40gp feed, and contributed1.20gp; no indoor/mineral revenue is booked. Western Customs Tower's corrected Day336–355 account now retains all seven original personnel from Day336 at adopted campaign wage rates: team payroll172.80gp accrued, due in the three completed six-day cycles. Together with Voss's prior82.00gp unpaid wages, verified Tower cash is0.00gp, wage liabilities254.80gp and available cash -254.80gp; its8gp voluntary-match receipts were already credited to Voss wages. No customer forecast is revenue. Tower's local lawful waystation and voluntary resident compact now use the Grain Into Gold world-economy baseline, with no coerced levy, labor, residence, or road toll. A distinct Tower operating deficit remains; outreach and actual service throughput must produce receipts before profitability can be claimed.",
   "owner_refs": [
     "data/estate/operational-checkpoint.csv#D356-EST-REGIONAL",
     "data/estate/operational-checkpoint.csv#D356-EST-WT-FOLLOW",
@@ -12,8 +12,14 @@
     "campaign/continuity/npcs.md",
     "campaign/continuity/quests.md",
     "data/estate/operational-checkpoint.csv#D356-WT-PROFIT-PATH-001",
-    "data/estate/operational-checkpoint.csv#D356-SW-PROFIT-TIMELINE-001"
+    "data/estate/operational-checkpoint.csv#D356-SW-PROFIT-TIMELINE-001",
+    "campaign/continuity/rules-estate-economy.md#D356-GRAIN-INTO-GOLD-ECONOMY-001",
+    "data/estate/events.csv#D356-WT-STAFF-PAY-341",
+    "data/estate/events.csv#D356-WT-STAFF-PAY-348",
+    "data/estate/events.csv#D356-WT-STAFF-PAY-355",
+    "data/estate/operational-checkpoint.csv#D356-WT-RETENTION-GTG-001",
+    "data/estate/operational-checkpoint.csv#D356-WT-RETENTION-ADMIN-001"
   ],
-  "blocker": "Tower has no recurring lawful service volume yet, its local balance is0gp and82gp wages remain owed; property scope for any new facility fee awaits the registry response. Its two future2gp match orders are conditional until performed. The ancestral seat remains unfunded, and roof/archive/access-water conditions constrain any work.",
-  "next_trigger": "Resolve the already-booked Tower match on357; check the actual tower/crossing registry returns from358; complete the crossing sill job by359 and retest; the seat surveyor reaches the seat no earlier than359 if travel occurs. At the Day362 payday reconcile real wages and collected revenue; review Tower contribution on369,376,383,390 before calling a sustained positive trend."
+  "blocker": "Silverward: replacement sill work remains scheduled Days357–359 and the loaded test is due Day359; indoor service stays closed until a passing test, with prospect prices/terms conditional. Mineral work still requires separate written sample/entry authority. Tower: no recurring lawful service volume has been earned; cash0.00gp and wage liability254.80gp remain. Handoff keeps both open.",
+  "next_trigger": "Silverward: perform the quoted sill stage and pay6gp only on performance, retest Day359, then pursue actual customer terms from Day360 only if safe acceptance passes. Tower: resolve the booked Day357 match only if completed; verify registry return from Day358; continue distinct daily service outreach; settle next payday Day362 using actual revenue and payroll."
 }
