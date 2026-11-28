@@ -99,3 +99,14 @@ The player's Day244 standing direction that stewards actively seek customers for
 - Retrospective correction of Days244–326 must distinguish documented outreach and resolved outcomes from any missing attempt. Preserve every existing resolved draw and transaction. Do not claim full historical contact coverage from the presence of daily walk-in checks; repair any supported missed first-contact follow-up once, and leave exact remaining evidence gaps visible in the existing estate workflow.
 
 Clarification: A settled refusal has no general ten-day cooldown on business development. A Day+14 date is only a possible repeat date offered to that same customer under a specific earlier procedure; it never postpones Meret's next-day attempt with a different reachable prospect or a different feasible offering. Do not roll the same declined contact again unless the customer, terms, or circumstances materially change.
+
+## D356-GRAIN-INTO-GOLD-ECONOMY-001 — Standing world-economy basis
+
+The player directs that economic reality in the New Unnamed World use *Grain Into Gold: A Fantasy World Economy* (John G. Josten) as its default grounding, effective at the Day356 administrative checkpoint and carried into every later estate, market, payroll, household-tax, goods, services and trade adjudication.
+
+- Keep the campaign's established coin conversion (100cp = 10sp = 1gp), with silver and copper precision for ordinary household and market transactions and gp as the estate-ledger unit.
+- Price goods and work from actual materials, labor time at the adopted campaign wage scale, tool/facility use, spoilage, transport, season, risk, local supply, buyer demand and a stated margin. Vary prices with location and market conditions; use averages only where precision is immaterial. A generic D&D price list or one fixed price does not replace local economic reasoning.
+- The campaign's explicit adopted wages, taxes, tariffs, contracts and agreed historical prices control where more specific. Estimates, quotes, schedules and tax bands are not transactions; record actual work, assent, custody, assessment, invoice and payment separately.
+- Treat grain and ordinary commodities as a working measure of household production and purchasing capacity. Keep subsistence and necessary inputs separate from taxable surplus; preserve customer ownership of grain, freight and goods. Do not invent buyers, harvests, scarcity, wages paid or receipts from the framework itself.
+
+This is the default economic basis, not authority to overwrite the campaign's explicit 2014 rules or established estate books. Reassess material future prices against local evidence and actual cost structure.
