@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ESTATE-WT-GTG-D356-20261128-1506 | owner=Estate Ledger Updates | expires_UTC=2026-11-28 15:21:00 UTC | purpose=Adopt Grain Into Gold economic basis, correct Western Customs Tower workforce/tax compact and reconcile the actual payroll correction. | base_head=fdbeace97cbf6cd084a9ea957e32f8b9e32eb836
+CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-11-28 15:14:00 UTC | previous_token=ESTATE-WT-GTG-D356-20261128-1506 | owner=Estate Ledger Updates | result=VERIFIED (estate ledger replay) | owner_commit=773fe2ba1d97dc851d8b2526bcc9b7a020ae1746 | recovery=data/estate/operational-checkpoint.csv#D356-WT-RETENTION-ADMIN-001
