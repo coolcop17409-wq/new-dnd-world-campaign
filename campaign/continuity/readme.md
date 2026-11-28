@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MARKET-D356-20261128-140337 | worker=scheduled-markets | operations=ADMIN-MARKET-D356-20261128-01 | acquired_UTC=2026-11-28 14:03:37 UTC | heartbeat_UTC=2026-11-28 14:03:37 UTC | expires_UTC=2026-11-28T14:13:37.000Z | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D356-20261128-01
+CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-11-28 14:06:27 UTC | previous_token=MARKET-D356-20261128-140337 | result=VERIFIED | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D356-20261128-01 | owner_commit=0d4346f29ec8b1390b1d7bebab17b838b0f259cb
