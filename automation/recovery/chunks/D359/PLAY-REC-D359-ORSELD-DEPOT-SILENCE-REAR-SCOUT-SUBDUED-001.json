@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001",
+  "base_commit": "652908516396351c84b5807ec0f5943ed891a732",
+  "source_checkpoint": "D359-1000-ORSELD-TOLL-FORT-EXTERIOR-RECON-COMPLETE-001",
+  "destination_checkpoint": "D359-1020-ORSELD-DEPOT-REAR-SCOUT-SUBDUED-V-R1-ACTIVE-001",
+  "source_evidence": "Exact player 'We could potentially take out the cistern stairs guard quietly and get to the office before anyone notices. Lets try silence and attacking at the same time' authorizes coordinated quiet rear approach, Silence and attacks to neutralize observed sentry, then reach office by rear access if feasible; not new V resource expenditure, attack on civilians, or unconditional entry into unseen occupied rooms. Clarify existing rear rooftop P12 is the only previously observed defender overlooking cistern stair, no extra stair guard. Freed porter willingly remains concealed west with instructions to avoid fighting, no coercion. D359~10:00–10:20 V/C/F circle along previously surveyed covered terrain, reach screened eastern slope. For encounter geometry local rear roof scout P12 approx(130,25,z15), eastern wall x140, cistern external approach near(145,25), interior stair(120,25); V initially(165,25,0), C(170,35,0), F near(150,25,0). Roof access F can reach via Bestial Soul climb40 (10ft approach+15ft climb+10ft roof <=40). Group Stealth DC15 against active scout passive; V1+11=12 fail, C boots adv14,16 keep16+2=18 success, F15+5=20 success, 2/3 group success. Genuine batch e7c55c9515f81df272ec87e7bd0093c1 includes initiatives: P12 18+2=20, P13 15+1=16, P9 14+1=15, P15 14+1=15, P10 10+2=12, P16 11+1=12, C8+2=10,F8+2=10,P17 9+1=10,Q8+2=10,P14 8+1=9,V1+5=6,P11 2+2=4. DM ties P9 before P15, P10 before P16, coordinated C then F before unalerted P17/Q. Initiative prior to combat; P12 surprised on first turn, cannot act, surprise ends at end of that turn. Other occupants not aware of threat or in sight, continue normal duties; no free attack outside initiative, no guaranteed ongoing concealment. C initiative10 casts Silence at clear unobstructed point in air near rear roof(141,25,z15), 20ft radius, concentration up to10min, second-level slots3→2. C outside sphere; rear scout inside, cannot audibly shout; silence does not block sight or prevent running. Roof separated from front sentries by actual fort structures and oriented watch, no observed reaction by others. F initiative10 climbs from screened rear approach to adjacent scout, activates Rage claws BA3→2/4, active up to10min; chooses Reckless for melee, attacks with nonlethal intent consistent with quiet capture and prior prisoner rescue. Genuine batch7280408fc85bad3108af3e94b7800197: double-claw rend mechanically greataxe adv14,17 keep17+8=25 vsAC13, d12(1)+7=8 slashing P12 16→8; Beast Claw adv7,3 keep7+9=16 hit, d6(1)+8=9 slashing P12 8→0, melee knockout stable unconscious, no death saves, no extra attack rolled, V attack not needed/rolled. F stops further attacks. No audible alarm or observed other reaction; front and interior guards remain fixed, no signal/report, no automatic knowledge. V at initiative6, not yet attacked or moved on R1, C holding Silence, F adjacent to unconscious scout on roof; no unseen stairs/office breach, no tie/looting or confiscation yet, party can quietly secure scout/rejoin and enter stairs after assessing. One hostile neutralized, remaining nine (8 hired + Q) active unalerted so far; four civilians in hall not yet visible, P11 still on roof unalerted. Significant adventuring slot/Rage expenditure resets LR3→0/6. No HP/coin/provisions change or other resources spent, no departure or reinforcements.",
+  "pending_action": "D359~10:20 eastern toll-fort rear approach, R1 V initiative6 active with all turn actions and movement available, V(165,25,0) screened exterior, C(170,35,0) holding Silence centered(141,25,z15) radius20ft (R1 start, up to10min), F(135,25,z15) adjacent to P12 Scout0/16 stable unconscious due to melee nonlethal blow, unbound. C/F acted, P11 init4 unalerted; R2 order P12=20 skip stable,P13=16,P9=15,P15=15,P10=12,P16=12,C=10,F=10,P17=10,Q=10,P14=9,V=6,P11=4. Other defenders ordinary duties and no observed alarm; exact remaining positions as prepared P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 gate roofz15, P14/P15 Guards11 AC16 courtyard(40,0), P10/Q Spy27 AC12 office(95,40), P16/P17 Guards11 AC16 stores hall(95,0); four civilian laborers hall still unrevealed. Southern postern(110,-50), cistern stair interior(120,25) exterior approach near(145,25); neither entered. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/2/1 CD2/2 Silence concentration. F59/59+8THP AC16 HD5/6 Rage2/4 active claws R1 start, Reckless until next F turn, Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 after adventuring spell/Rage, purse976gp2sp6cp rations12 feed16 D359 charge pending Tamsin dawn accounted. Porter concealed west(-180,0), Mara coach/four horses at waystation with captured gear, V evidence originals and receipt retained. Prior forward camp seven prisoners lawful Ossent custody one dead, no duplicates; field command7+C intact. Crown300 claim pending verification,1300 sponsor conditional Coris1100 conditional. Next V choice quiet advance/cistern entry and secure scout; no alarm observed, no automatic surprise for later foes, owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-TOLL-FORT-SOLO-RECON-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "e7c55c9515f81df272ec87e7bd0093c1",
+        "rolls": [
+          {
+            "id": "D359.rear_approach.V.stealth",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.rear_approach.Cirren.stealth",
+            "sides": 20,
+            "faces": [
+              14,
+              16
+            ]
+          },
+          {
+            "id": "D359.rear_approach.Fenar.stealth",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.V",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P9",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P10",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P11",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P12",
+            "sides": 20,
+            "faces": [
+              18
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P13",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P14",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P15",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P16",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.P17",
+            "sides": 20,
+            "faces": [
+              9
+            ]
+          },
+          {
+            "id": "D359.depot.initiative.Q",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "7280408fc85bad3108af3e94b7800197",
+        "rolls": [
+          {
+            "id": "D359.R1.Fenar.P12.double_claw_rend.attack",
+            "sides": 20,
+            "faces": [
+              14,
+              17
+            ]
+          },
+          {
+            "id": "D359.R1.Fenar.P12.double_claw_rend.damage",
+            "sides": 12,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.R1.Fenar.P12.beast_claw.attack",
+            "sides": 20,
+            "faces": [
+              7,
+              3
+            ]
+          },
+          {
+            "id": "D359.R1.Fenar.P12.beast_claw.damage",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001",
+      "accepted": true,
+      "evidence": "Exact player 'We could potentially take out the cistern stairs guard quietly and get to the office before anyone notices. Lets try silence and attacking at the same time' authorizes coordinated quiet rear approach, Silence and attacks to neutralize observed sentry, then reach office by rear access if feasible; not new V resource expenditure, attack on civilians, or unconditional entry into unseen occupied rooms. Clarify existing rear rooftop P12 is the only previously observed defender overlooking cistern stair, no extra stair guard. Freed porter willingly remains concealed west with instructions to avoid fighting, no coercion. D359~10:00–10:20 V/C/F circle along previously surveyed covered terrain, reach screened eastern slope. For encounter geometry local rear roof scout P12 approx(130,25,z15), eastern wall x140, cistern external approach near(145,25), interior stair(120,25); V initially(165,25,0), C(170,35,0), F near(150,25,0). Roof access F can reach via Bestial Soul climb40 (10ft approach+15ft climb+10ft roof <=40). Group Stealth DC15 against active scout passive; V1+11=12 fail, C boots adv14,16 keep16+2=18 success, F15+5=20 success, 2/3 group success. Genuine batch e7c55c9515f81df272ec87e7bd0093c1 includes initiatives: P12 18+2=20, P13 15+1=16, P9 14+1=15, P15 14+1=15, P10 10+2=12, P16 11+1=12, C8+2=10,F8+2=10,P17 9+1=10,Q8+2=10,P14 8+1=9,V1+5=6,P11 2+2=4. DM ties P9 before P15, P10 before P16, coordinated C then F before unalerted P17/Q. Initiative prior to combat; P12 surprised on first turn, cannot act, surprise ends at end of that turn. Other occupants not aware of threat or in sight, continue normal duties; no free attack outside initiative, no guaranteed ongoing concealment. C initiative10 casts Silence at clear unobstructed point in air near rear roof(141,25,z15), 20ft radius, concentration up to10min, second-level slots3→2. C outside sphere; rear scout inside, cannot audibly shout; silence does not block sight or prevent running. Roof separated from front sentries by actual fort structures and oriented watch, no observed reaction by others. F initiative10 climbs from screened rear approach to adjacent scout, activates Rage claws BA3→2/4, active up to10min; chooses Reckless for melee, attacks with nonlethal intent consistent with quiet capture and prior prisoner rescue. Genuine batch7280408fc85bad3108af3e94b7800197: double-claw rend mechanically greataxe adv14,17 keep17+8=25 vsAC13, d12(1)+7=8 slashing P12 16→8; Beast Claw adv7,3 keep7+9=16 hit, d6(1)+8=9 slashing P12 8→0, melee knockout stable unconscious, no death saves, no extra attack rolled, V attack not needed/rolled. F stops further attacks. No audible alarm or observed other reaction; front and interior guards remain fixed, no signal/report, no automatic knowledge. V at initiative6, not yet attacked or moved on R1, C holding Silence, F adjacent to unconscious scout on roof; no unseen stairs/office breach, no tie/looting or confiscation yet, party can quietly secure scout/rejoin and enter stairs after assessing. One hostile neutralized, remaining nine (8 hired + Q) active unalerted so far; four civilians in hall not yet visible, P11 still on roof unalerted. Significant adventuring slot/Rage expenditure resets LR3→0/6. No HP/coin/provisions change or other resources spent, no departure or reinforcements.",
+      "before": "Party concealed west after solo recon, no spell or combat.",
+      "after": "Silence active, rear scout stable KO, V R1 active exterior, no alarm observed; entry pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
