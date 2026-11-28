@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-APPROACH-001",
+  "base_commit": "ebb97b1955c3cf351c9e4998ed81db3d89b508e2",
+  "source_checkpoint": "D359-1021-ORSELD-DEPOT-REAR-HALL-GUARD-CHALLENGE-V-R5-001",
+  "destination_checkpoint": "D359-1022-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-DOOR-001",
+  "source_evidence": "Exact player 'New recruits, need to report to the quartermaster' authorizes in-character deception to hall guards, not forging orders, identifying a real recruit or attacking office staff. V steps out of crate concealment sufficiently to address P16/P17, relinquishing hidden state against these guards. Cirren independently corroborates the stated destination and calmly presents himself as a recruit, meaningful Help; maintains Silence concentration, no Guidance (would break concentration). Predeclared Charisma(Deception)+10 incl Luckstone, advantage, DC17 acceptance with escort, DC22 unescorted permission, genuine Python secrets batch f7421670466ad43c17fc076c4d641e70 d20 faces19,16 keep19+10=29 meets both. P16 accepts the cover story, directs party to north passage/office and tells them not to touch supplies; P17 accepts colleague's response, no alert, escort or authentication. This is local social success only, not proof of actual recruitment or automatic belief by quartermaster. V/C/F are allowed to advance along the existing hall passage without renewed stealth checks against these persuaded guards; V moves approx20ft to office entrance near(95,30,0), C/F follow willingly on their available movement as hostile initiative is suspended because there is no active fighting or unresolved imminent attack; prior rounds and actual effects retained. Party halts outside office at ~10:22, no door breach, no attack, no new rolls or expenditures. Doorway provides audible conversation: two male voices discussing supply manifests, one complains 'The forward camp is overdue with its provisions.' This is newly established local NPC reaction to known failed supply delivery and missed routine return, not evidence of knowledge of the camp's defeat, an alarm, new deployment or an imposed attack deadline. No identity confirmed by voice alone. P10/Q remain office, no confirmed sight or awareness of V's party; no sponsor/evidence obtained. P16/P17 remain hall on ordinary duty, no magical lasting deception or surprise guarantee; four laborers still present unharmed. P12 remains unconscious stable restrained on roof. C Silence still fixed roof radius20 concentration, F Rage claws active, other counters unchanged. No clock reset by suspension of initiative; approximately one minute elapsed since casting, up to9 minutes remaining on Silence and Rage subject to actual elapsed time. V next choice enter as recruits, observe/listen further, or initiate another approach; no V choice of further speech, attack or limited resource assumed.",
+  "pending_action": "D359~10:22, old Orseld toll-fort office approach. V/C/F at north passage outside office doorway near(95,30,0), permitted through hall by P16/P17 after V Deception advantage19,16+10=29 vs DC17/22; no escort, no longer hidden from hall guards, initiative suspended with no active combat, no extra turns/refresh of limited features. Two audible voices inside discuss supplies and forward camp overdue, no confirmed identity or actual knowledge of defeated camp. P10/Q Spy27 AC12 each in office(95,40) out of sight. P16/P17 Guard11 AC16 each near(95,10)/(90,-5) ordinary hall duty, four civilian laborers unharmed. P12 Scout0/16 stable restrained roof, P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 front roof, P14/P15 Guard11 AC16 courtyard. No alarm, signal or deployment; field command7+C intact. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/2/1 CD2/2 Silence concentration centered(141,25,z15) radius20, outside office, ~1min elapsed of10. F59/59+8THP AC16 HD5/6 Rage2/4 active claws ~1min elapsed of10, Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp rations12 feed16 D359 daily pending Tamsin dawn accounted. Guide concealed west, Mara coach/four horses waystation with gear, evidence/receipt retained. Crown300 pending verification,1300 sponsor conditional Coris1100 conditional. Next V choice outside office, no automatic further success; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-DEPOT-SCOUT-CONCEALED-REAR-HALL-CHALLENGE-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f7421670466ad43c17fc076c4d641e70",
+        "rolls": [
+          {
+            "id": "D359.V.recruit_bluff.deception_advantage",
+            "sides": 20,
+            "faces": [
+              19,
+              16
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-APPROACH-001",
+      "accepted": true,
+      "evidence": "Exact player 'New recruits, need to report to the quartermaster' authorizes in-character deception to hall guards, not forging orders, identifying a real recruit or attacking office staff. V steps out of crate concealment sufficiently to address P16/P17, relinquishing hidden state against these guards. Cirren independently corroborates the stated destination and calmly presents himself as a recruit, meaningful Help; maintains Silence concentration, no Guidance (would break concentration). Predeclared Charisma(Deception)+10 incl Luckstone, advantage, DC17 acceptance with escort, DC22 unescorted permission, genuine Python secrets batch f7421670466ad43c17fc076c4d641e70 d20 faces19,16 keep19+10=29 meets both. P16 accepts the cover story, directs party to north passage/office and tells them not to touch supplies; P17 accepts colleague's response, no alert, escort or authentication. This is local social success only, not proof of actual recruitment or automatic belief by quartermaster. V/C/F are allowed to advance along the existing hall passage without renewed stealth checks against these persuaded guards; V moves approx20ft to office entrance near(95,30,0), C/F follow willingly on their available movement as hostile initiative is suspended because there is no active fighting or unresolved imminent attack; prior rounds and actual effects retained. Party halts outside office at ~10:22, no door breach, no attack, no new rolls or expenditures. Doorway provides audible conversation: two male voices discussing supply manifests, one complains 'The forward camp is overdue with its provisions.' This is newly established local NPC reaction to known failed supply delivery and missed routine return, not evidence of knowledge of the camp's defeat, an alarm, new deployment or an imposed attack deadline. No identity confirmed by voice alone. P10/Q remain office, no confirmed sight or awareness of V's party; no sponsor/evidence obtained. P16/P17 remain hall on ordinary duty, no magical lasting deception or surprise guarantee; four laborers still present unharmed. P12 remains unconscious stable restrained on roof. C Silence still fixed roof radius20 concentration, F Rage claws active, other counters unchanged. No clock reset by suspension of initiative; approximately one minute elapsed since casting, up to9 minutes remaining on Silence and Rage subject to actual elapsed time. V next choice enter as recruits, observe/listen further, or initiate another approach; no V choice of further speech, attack or limited resource assumed.",
+      "before": "Two suspicious hall guards challenge visible allies, V concealed.",
+      "after": "Successful bluff, guards permit unescorted approach; party outside office with audible supply conversation.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
