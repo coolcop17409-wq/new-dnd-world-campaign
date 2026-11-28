@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-DEPOT-SCOUT-CONCEALED-REAR-HALL-CHALLENGE-001",
+  "base_commit": "c3d6048759e15c9b7f3a954c30679d7912376028",
+  "source_checkpoint": "D359-1020-ORSELD-DEPOT-REAR-SCOUT-SUBDUED-V-R1-ACTIVE-001",
+  "destination_checkpoint": "D359-1021-ORSELD-DEPOT-REAR-HALL-GUARD-CHALLENGE-V-R5-001",
+  "source_evidence": "Exact player 'Move the body to a hidden spot and go to the office' authorizes concealment of stable unconscious P12 and quiet approach to office, not killing him, attacking other guards, seizing papers, changing Silence location or new V feature spend. D359~10:20–10:21, continue existing initiative, R1 V moves 20ft under cover toward east cistern exterior, P11 unaware. R2 Cirren keeps Silence concentration and moves to rear access under cover; Fenar drags P12 stable0HP about10ft behind rear parapet/low roof edge where not visible from ground/front watch, uses scout's own ordinary belt/straps to restrain wrists, leaves him alive and breathing, no loot or new V gear consumed. R3 Fenar descends using Bestial Soul climb, rejoins; three enter previously identified cistern staircase, which is firm and passable per fixed prep. R4–5 advance slowly through rear hall, using stacked existing supplies for cover toward north-side office. Predeclared new group Stealth DC12 vs hall watch, DC16 for unnoticed office approach; genuine batch f1236e1c388aee0655f466b3462f91f8 V7+11=18, Cirren boots adv8,9 keep9+2=11, Fenar3+5=8. Only V succeeds at either threshold; group fails at hall. This is new obstacle, not reroll of approach. V individually remains concealed behind crates; C/F spotted at east/northeast hall near exit from stairs. P16 store Guard at approx(95,10) challenges 'Who are you? You're not supposed to be in here.' P17 store Guard around(90,-5) notices colleague's challenge, remains near stores, neither has attacked or summoned remote help; P16 and P17 take Dodge on their R5 turns as suspicious guards watching unexpected intruders, no weapon attack, shout of alarm or signal. C/F halt rather than force office entry or initiate unrequested attack; C maintains original Silence centered(141,25,z15), radius20, concentration, ~24 seconds elapsed, fixed sphere does not extend to this part of hall. P10/Q in office remain out of sight, no confirmed knowledge of party. Four existing civilian laborers visible working among hall supplies, no proof of coercion yet or direct conversation. V concealed near(110,15,0); C(115,15,0), F(110,20,0) in view. P16 ~15ft from V, P17 ~20ft, office doorway near(95,30,0) approximately20–25ft from V via northern passage, not entered. At R5 V initiative6 active, action/BA/movement/reaction refreshed; P11 init4 remains on front roof. P12 stable tied hidden, earliest natural recovery >=1h; actual recovery hour roll deferred until relevant. No new resource spend, damage, attack, new alarm, reinforcements or remote knowledge. Existing prepared nine other fighters+Q adjusted actual surviving roster 8 hired conscious+Q, P12 subdued. No automatic surprise; localized challenge and choice whether bluff, subdue, advance, retreat. All counters and custody unchanged.",
+  "pending_action": "D359~10:21 rear supply hall toll-fort, R5 V6 active all actions BA movement reaction, upright concealed behind crates at(110,15,0). C(115,15,0), F(110,20,0) visible to P16 store Guard HP11 AC16 near(95,10) ~15ft from V; P17 Guard HP11 AC16 near(90,-5) ~20ft from V, both suspicious/Dodge until next turn, no attack or raised general alarm. Group Stealth V18,C11,F8 fails DC12/16, V still individually concealed. P12 scout0/16 stable unconscious restrained behind rear roof parapet out of ground/front sight, no death save, no recovery elapsed hour. C holding Silence fixed(141,25,z15) radius20ft, not covering current hall or office, up to10min from R1 (~24sec elapsed); C51/51 AC19 HD6/6 slots4/2/1 CD2/2. F59/59+8THP AC16 HD5/6 Rage2/4 active claws R1 start (max10min), no Reckless currently, Shift2/3 inactive MP6/6 CLIMB40 Athlete. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. Office doorway north ~20–25ft away near(95,30), P10/Q Spy27 AC12 in office(95,40), out of sight, no confirmed alarm; four civilian laborers seen hall uninjured. P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 front roofz15, P14/P15 Guards11 AC16 courtyard(40,0), no observed response. R5 V6 then P11=4; R6 P12 stable skip,P13=16,P9=15,P15=15,P10=12,P16=12,C=10,F=10,P17=10,Q=10,P14=9,V=6,P11=4. No distant signal, reinforcement or established attack clock. Freed guide concealed west, Mara coach/four horses at waystation with seized equipment, prior evidence and receipt retained. LR0/6 purse976gp2sp6cp rations12 feed16 D359 daily charge pending Tamsin dawn accounted. Crown300 claim pending,1300 sponsor conditional Coris1100 conditional. V immediate choice after local challenge; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f1236e1c388aee0655f466b3462f91f8",
+        "rolls": [
+          {
+            "id": "D359.depot.V.rear_hall_to_office.stealth",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D359.depot.Cirren.rear_hall_to_office.stealth",
+            "sides": 20,
+            "faces": [
+              8,
+              9
+            ]
+          },
+          {
+            "id": "D359.depot.Fenar.rear_hall_to_office.stealth",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-DEPOT-SCOUT-CONCEALED-REAR-HALL-CHALLENGE-001",
+      "accepted": true,
+      "evidence": "Exact player 'Move the body to a hidden spot and go to the office' authorizes concealment of stable unconscious P12 and quiet approach to office, not killing him, attacking other guards, seizing papers, changing Silence location or new V feature spend. D359~10:20–10:21, continue existing initiative, R1 V moves 20ft under cover toward east cistern exterior, P11 unaware. R2 Cirren keeps Silence concentration and moves to rear access under cover; Fenar drags P12 stable0HP about10ft behind rear parapet/low roof edge where not visible from ground/front watch, uses scout's own ordinary belt/straps to restrain wrists, leaves him alive and breathing, no loot or new V gear consumed. R3 Fenar descends using Bestial Soul climb, rejoins; three enter previously identified cistern staircase, which is firm and passable per fixed prep. R4–5 advance slowly through rear hall, using stacked existing supplies for cover toward north-side office. Predeclared new group Stealth DC12 vs hall watch, DC16 for unnoticed office approach; genuine batch f1236e1c388aee0655f466b3462f91f8 V7+11=18, Cirren boots adv8,9 keep9+2=11, Fenar3+5=8. Only V succeeds at either threshold; group fails at hall. This is new obstacle, not reroll of approach. V individually remains concealed behind crates; C/F spotted at east/northeast hall near exit from stairs. P16 store Guard at approx(95,10) challenges 'Who are you? You're not supposed to be in here.' P17 store Guard around(90,-5) notices colleague's challenge, remains near stores, neither has attacked or summoned remote help; P16 and P17 take Dodge on their R5 turns as suspicious guards watching unexpected intruders, no weapon attack, shout of alarm or signal. C/F halt rather than force office entry or initiate unrequested attack; C maintains original Silence centered(141,25,z15), radius20, concentration, ~24 seconds elapsed, fixed sphere does not extend to this part of hall. P10/Q in office remain out of sight, no confirmed knowledge of party. Four existing civilian laborers visible working among hall supplies, no proof of coercion yet or direct conversation. V concealed near(110,15,0); C(115,15,0), F(110,20,0) in view. P16 ~15ft from V, P17 ~20ft, office doorway near(95,30,0) approximately20–25ft from V via northern passage, not entered. At R5 V initiative6 active, action/BA/movement/reaction refreshed; P11 init4 remains on front roof. P12 stable tied hidden, earliest natural recovery >=1h; actual recovery hour roll deferred until relevant. No new resource spend, damage, attack, new alarm, reinforcements or remote knowledge. Existing prepared nine other fighters+Q adjusted actual surviving roster 8 hired conscious+Q, P12 subdued. No automatic surprise; localized challenge and choice whether bluff, subdue, advance, retreat. All counters and custody unchanged.",
+      "before": "Rear scout unconscious on roof; V R1 active outside cistern.",
+      "after": "Scout concealed alive and restrained, party inside supply hall; failed group Stealth, localized challenge, V R5 active in cover, office not entered.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
