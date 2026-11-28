@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-TOLL-FORT-SOLO-RECON-001",
+  "base_commit": "086fef59b04404f0001b890fd915a5beddcf2ca9",
+  "source_checkpoint": "D359-0930-ORSELD-TOLL-FORT-EXTERIOR-OBSERVED-001",
+  "destination_checkpoint": "D359-1000-ORSELD-TOLL-FORT-EXTERIOR-RECON-COMPLETE-001",
+  "source_evidence": "Player exact 'I should scout around for all the info i can get' authorizes solo exterior reconnaissance, no breach, attack, new feature spend, or scouting by allies. D359~09:30–10:00 V/C/F and freed porter initially screened at(-180,0) west of toll-fort; C/F and porter stay at screened position while V scouts the wooded perimeter using terrain and higher sightlines. Fixed site geometry from current prep/dm-only/dm-hollow-pennant.md lines86–102. Predeclared solo V Stealth+11 vs scout passive15; genuine Python secrets batch31002a5352df4b9935eda23854b22577 d20 17+11=28 succeeds. Conditional Perception+5, DC13 perimeter and approaches, DC16 count visible defenders, DC19 glimpse rear-hall workers/distinguish office activity; d20 11+5=16 succeeds first two, not DC19. V observes six distinct exposed armed defenders: veteran-type and ordinary guard at gate(P9/P13), scout on gate roof(P11), two guards in courtyard(P14/P15), scout on rear roof(P12). No exact HP/AC, complete count, unseen occupants or full enemy identities revealed. Observes 140x100ft approximate stone fort outline, west haul ramp rises10ft, carts provide partial cover, courtyard and large hall exterior, intact roof parapets, storm-cut southern/rear postern near(110,-50) and external approach to cistern stair near(120,25); both plausible alternate entrances, no traversal, locking state or safe passage confirmed. Guide's prior firsthand testimony places quartermaster's work in fort and describes office on northern side of hall, no verified current presence or interior guard/civilian count; no peek through opaque walls. Returns via covered exterior route to C/F and porter approx(-180,0) without new independent obstacle; shares observations. No alarm, signal, initiative, attack, spell/feature spend, detection, new evidence seizure or deployment. P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 gate roofz15, P12 Scout16 AC13 rear roof, P14/P15 Guards11 AC16 courtyard, P10 Spy27 AC12 and Q Spy27 AC12 office, P16/P17 Guards11 AC16 stores, four civilians hall remain fixed and unrevealed where not observed. No additional troops/remote knowledge. All resources, provisions, purse, custody and other facts unchanged.",
+  "pending_action": "D359~10:00 Orseld toll-fort, V/C/F and freed porter reunited behind trees/terrain approx(-180,0) west of gate(0,0). Solo recon Stealth28 vs15, Perception16 vs13/16/19, no alarm. V observed six exposed armed figures (veteran-type+guard gate, scout gate roof, two courtyard guards, scout rear roof); exact total/office occupants/civilians not confirmed. Fort140x100 approximate, west ramp10ft rise, carts half cover, parapets, southern storm-cut postern(110,-50), cistern stair approach(120,25) located from exterior; entry not tried, no confirmed unobstructed or unlocked route. Guide places office on north side of hall from prior firsthand visits. Fixed DM geometry courtyard(40,0), hall(95,0)40x40, office(95,40)20x20; P9 Veteran58 AC17/P13 Guard11 AC16 gate; P11 Scout16 AC13 gate roofz15; P12 Scout16 AC13 rear roof; P14/P15 Guards11 AC16 courtyard; P10 Spy27 AC12 and Q Spy27 AC12 office; P16/P17 Guards11 AC16 stores; four civilian laborers in hall. No attack clock, no signal, no reinforcements, command7+C unchanged. V48/48 AC19 HD4/7(0d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated; C51/51 AC19 HD6/6 slots4/3/1 CD2/2 no concentration; F59/59+8THP AC16 HD5/6 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR3/6, purse976gp2sp6cp rations12 feed16 D359 charge pending Tamsin dawn359 accounted. Mara coach/four horses at waystation with all seized gear including V plate unequipped. Original opposing uniforms, packing chit, statements and custody receipt retained. Crown300 claim pending verification,1300 sponsor conditional Coris1100 conditional. Next V choice; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "31002a5352df4b9935eda23854b22577",
+        "rolls": [
+          {
+            "id": "D359.V.toll_fort.perimeter_recon.stealth",
+            "sides": 20,
+            "faces": [
+              17
+            ]
+          },
+          {
+            "id": "D359.V.toll_fort.perimeter_recon.perception",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-TOLL-FORT-SOLO-RECON-001",
+      "accepted": true,
+      "evidence": "Player exact 'I should scout around for all the info i can get' authorizes solo exterior reconnaissance, no breach, attack, new feature spend, or scouting by allies. D359~09:30–10:00 V/C/F and freed porter initially screened at(-180,0) west of toll-fort; C/F and porter stay at screened position while V scouts the wooded perimeter using terrain and higher sightlines. Fixed site geometry from current prep/dm-only/dm-hollow-pennant.md lines86–102. Predeclared solo V Stealth+11 vs scout passive15; genuine Python secrets batch31002a5352df4b9935eda23854b22577 d20 17+11=28 succeeds. Conditional Perception+5, DC13 perimeter and approaches, DC16 count visible defenders, DC19 glimpse rear-hall workers/distinguish office activity; d20 11+5=16 succeeds first two, not DC19. V observes six distinct exposed armed defenders: veteran-type and ordinary guard at gate(P9/P13), scout on gate roof(P11), two guards in courtyard(P14/P15), scout on rear roof(P12). No exact HP/AC, complete count, unseen occupants or full enemy identities revealed. Observes 140x100ft approximate stone fort outline, west haul ramp rises10ft, carts provide partial cover, courtyard and large hall exterior, intact roof parapets, storm-cut southern/rear postern near(110,-50) and external approach to cistern stair near(120,25); both plausible alternate entrances, no traversal, locking state or safe passage confirmed. Guide's prior firsthand testimony places quartermaster's work in fort and describes office on northern side of hall, no verified current presence or interior guard/civilian count; no peek through opaque walls. Returns via covered exterior route to C/F and porter approx(-180,0) without new independent obstacle; shares observations. No alarm, signal, initiative, attack, spell/feature spend, detection, new evidence seizure or deployment. P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 gate roofz15, P12 Scout16 AC13 rear roof, P14/P15 Guards11 AC16 courtyard, P10 Spy27 AC12 and Q Spy27 AC12 office, P16/P17 Guards11 AC16 stores, four civilians hall remain fixed and unrevealed where not observed. No additional troops/remote knowledge. All resources, provisions, purse, custody and other facts unchanged.",
+      "before": "Exterior approach west of toll-fort; gate and one lookout visible.",
+      "after": "Successful solo reconnaissance; six exposed defenders and two alternate entrances located, party reunited, no alarm or resource expenditure.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
