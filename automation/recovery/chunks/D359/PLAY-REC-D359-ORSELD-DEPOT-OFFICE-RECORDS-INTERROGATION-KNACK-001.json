@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+  "base_commit": "9108352fe9c288c2f14fa9b119d1cec817b5a9bc",
+  "source_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-TWO-MEN-COOPERATE-001",
+  "destination_checkpoint": "D359-1027-ORSELD-DEPOT-OFFICE-RECORDS-AND-KNACK-OPERATIONS-REVEALED-001",
+  "source_evidence": "Exact player 'Secure their weapons. Get all the info and evidence on what’s going on and who’s giving orders' authorizes disarmament, ordinary safe restraint, questioning, and securing existing office papers. Subsequent exact correction 'I have knack for both' authorizes Psi-Bolstered Knack on both failed proficient checks. D359~10:24–10:27. Fenar disarms the two cooperative Spy-profile occupants (P10 and quartermaster Q), securing each existing shortsword and hand crossbow and ordinary bolts (quantity not counted), binds wrists using available office freight cord (new mundane scene determination, no personal rope or coin consumed); both remain conscious27/27 and under immediate supervision. Cirren gathers actual desk paperwork, maintains Silence and helps question/compare records without Guidance. Psychic Whispers remains V-to-each Q,P10,C; no intertarget telepathy or Fenar link. Original genuine batch0e2a83ba026c87b3d50cfd6bdbaff730: Persuasion adv8,2 keep8+7=15 vs DC16 operational details / DC20 sponsor testimony; Investigation adv9,8 keep9+4=13 vs DC15 locate/identify office rehearsal map and issue records / DC20 independent interpretation tying marks to known raid. Initial failed check narration and Cirren's independently chosen Channel Divinity Read Thoughts retained: Q WIS save natural1+1=2 vs DC16 fails, genuine batch604e6d39ba74c0facfde17e948d8ef92, CD2→1, reads current surface thoughts about Veyran Service Directorate liaison, not objective proof/memory or automatic confession. Player explicitly applies Knack to each original failed proficient check, genuine batch62978c8f34dc7783d6a6466775fe0576: Persuasion15+d6(4)=19 meets16 not20, spends1 Psi; Investigation13+d6(3)=16 meets15 not20, spends1 Psi; Psi6→4/6. No additional roll, no higher DC success, no Tactical Assessment or Commanding Presence spend. Q now supplies operational detail: supplies and paired uniforms are issued from this depot to raiding crews under field controller's instructions; headquarters/signal post eight trail miles onward, can indicate direction on existing rehearsal map; planned provocation at mixed-use frontier wayhouse requires supplies and organized deployment, neither actual departure nor target attack date established. Q does not yet give independently authenticated sponsor testimony or named liaison, thought evidence remains only indication. Existing office rehearsal map and paired issue tallies/office paperwork secured in V/C custody; identify corresponding shipment/route markings and two-color equipment allocations but no authenticated linkage of specific drovers' shelter raid at DC20 or signed higher authorization, no newly invented sponsor seal/command originals. Existing matching warehouse crate marks and laborer firsthand loading account remain to be acquired. P10 corroborates basic office function but no additional invented knowledge. No additional dice, combat, injury, external detection, removal of warehouse kit, or prisoner handoff. Q/P10 restrained and alive in office, Fenar guarding exit, office silence still active, no new actor added. Cirren's Read Thoughts up to1min, no Suggestion cast, expiration as time elapses. V chooses further corroboration, secure warehouse, or departure. Prepared field command remains intact; no countdown started. No reward paid.",
+  "pending_action": "D359~10:27 old Orseld toll-fort office. V/C/F inside, Q and P10 disarmed, wrists bound, conscious27/27 each AC12, guarded by F; their 2 shortswords and 2 hand crossbows plus uncounted ordinary bolts secured in room, not sold or added to purse. Original rehearsal map and paired issue tallies/office paperwork in V/C evidence custody; operational statements, field controller directs raids from post8 trail miles beyond depot, Q confirms paired kit and supplies, planned mixed-use frontier wayhouse provocation not deployed. Cirren surface thought indicates Veyran Service Directorate liaison, NOT independently authenticated sponsor proof or named authorization. Persuasion19 vs16/20 and Investigation16 vs15/20 after two Knacks, Psi4/6. Warehouse crate corroboration and laborer testimony not acquired, office records not fully interpreted, no sponsor seal. Psychic Whispers V↔Q,P10,C until~11:24; free0/1. Office Silence centered(95,40,0) radius20 until~10:34, C concentration, Read Thoughts on Q active up to1min from actual use near10:27, CD1/2; no Suggestion. F Rage claws until~10:30. P12 stable bound roof; P9 Veteran58 AC17/P13 Guard11 AC16 gate,P11 Scout16 AC13 roof,P14/P15 Guards11 AC16 courtyard,P16/P17 Guards11 AC16 hall; seven other active fighters, four civilian laborers hall unharmed. No alarm, signal or reinforcements, command7+controller unchanged. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 cloak+Luckstone attuned, sword/Galepierce quill unattuned Wasp Needles carried, dice delegated. C51/51 AC19 HD6/6 slots4/1/1 CD1/2 concentration Silence. F59/59+8THP AC16 HD5/6 Rage2/4 active Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp rations12 feed16 D359 charge pending dawn Tamsin accounted. Guide concealed west, Mara coach/four horses waystation loot; prior evidence/receipt retained. Crown300 pending assessment,1300 sponsor contingent, Coris1100 contingent. Next V decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "batch_id": "0e2a83ba026c87b3d50cfd6bdbaff730",
+        "generator": "python.secrets.randbelow",
+        "rolls": [
+          {
+            "id": "D359.V.quartermaster.persuasion_advantage",
+            "sides": 20,
+            "faces": [
+              8,
+              2
+            ]
+          },
+          {
+            "id": "D359.V.depot_office.records_investigation_advantage",
+            "sides": 20,
+            "faces": [
+              9,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "batch_id": "604e6d39ba74c0facfde17e948d8ef92",
+        "generator": "python.secrets.randbelow",
+        "rolls": [
+          {
+            "id": "D359.Q.read_thoughts.WIS_save",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "batch_id": "62978c8f34dc7783d6a6466775fe0576",
+        "generator": "python.secrets.randbelow",
+        "rolls": [
+          {
+            "id": "D359.V.office.persuasion.psi_bolstered_knack",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D359.V.office.investigation.psi_bolstered_knack",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+      "accepted": true,
+      "evidence": "Exact player 'Secure their weapons. Get all the info and evidence on what’s going on and who’s giving orders' authorizes disarmament, ordinary safe restraint, questioning, and securing existing office papers. Subsequent exact correction 'I have knack for both' authorizes Psi-Bolstered Knack on both failed proficient checks. D359~10:24–10:27. Fenar disarms the two cooperative Spy-profile occupants (P10 and quartermaster Q), securing each existing shortsword and hand crossbow and ordinary bolts (quantity not counted), binds wrists using available office freight cord (new mundane scene determination, no personal rope or coin consumed); both remain conscious27/27 and under immediate supervision. Cirren gathers actual desk paperwork, maintains Silence and helps question/compare records without Guidance. Psychic Whispers remains V-to-each Q,P10,C; no intertarget telepathy or Fenar link. Original genuine batch0e2a83ba026c87b3d50cfd6bdbaff730: Persuasion adv8,2 keep8+7=15 vs DC16 operational details / DC20 sponsor testimony; Investigation adv9,8 keep9+4=13 vs DC15 locate/identify office rehearsal map and issue records / DC20 independent interpretation tying marks to known raid. Initial failed check narration and Cirren's independently chosen Channel Divinity Read Thoughts retained: Q WIS save natural1+1=2 vs DC16 fails, genuine batch604e6d39ba74c0facfde17e948d8ef92, CD2→1, reads current surface thoughts about Veyran Service Directorate liaison, not objective proof/memory or automatic confession. Player explicitly applies Knack to each original failed proficient check, genuine batch62978c8f34dc7783d6a6466775fe0576: Persuasion15+d6(4)=19 meets16 not20, spends1 Psi; Investigation13+d6(3)=16 meets15 not20, spends1 Psi; Psi6→4/6. No additional roll, no higher DC success, no Tactical Assessment or Commanding Presence spend. Q now supplies operational detail: supplies and paired uniforms are issued from this depot to raiding crews under field controller's instructions; headquarters/signal post eight trail miles onward, can indicate direction on existing rehearsal map; planned provocation at mixed-use frontier wayhouse requires supplies and organized deployment, neither actual departure nor target attack date established. Q does not yet give independently authenticated sponsor testimony or named liaison, thought evidence remains only indication. Existing office rehearsal map and paired issue tallies/office paperwork secured in V/C custody; identify corresponding shipment/route markings and two-color equipment allocations but no authenticated linkage of specific drovers' shelter raid at DC20 or signed higher authorization, no newly invented sponsor seal/command originals. Existing matching warehouse crate marks and laborer firsthand loading account remain to be acquired. P10 corroborates basic office function but no additional invented knowledge. No additional dice, combat, injury, external detection, removal of warehouse kit, or prisoner handoff. Q/P10 restrained and alive in office, Fenar guarding exit, office silence still active, no new actor added. Cirren's Read Thoughts up to1min, no Suggestion cast, expiration as time elapses. V chooses further corroboration, secure warehouse, or departure. Prepared field command remains intact; no countdown started. No reward paid.",
+      "before": "Two men provisionally cooperating but armed, records unread.",
+      "after": "Disarmed restrained; operational details and existing office records acquired, Directorate surface thought; higher corroboration unresolved, Psi4/6 CD1/2.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
