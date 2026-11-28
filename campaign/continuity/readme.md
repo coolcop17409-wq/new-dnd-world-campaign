@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-WT-D356-WEST-OSSENT-20261128-1544-PREVIEW | owner=Maintain campaign atlas | expires_UTC=2026-11-28 16:05:00 UTC | purpose=Publish final reader-tested preview labels for the western Ossent hospice and Silverward pin locator. | base_head=a93b2223564bf91014505d4ed52e430b99353f97
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-WT-D356-WEST-OSSENT-20261128-1544-PREVIEW | owner=Maintain campaign atlas | released_UTC=2026-11-28 15:46:00 UTC | result=VERIFIED | owner_commit=f8fe2d8c0e8faa79500259c002c35f479756a9ab | recovery=assets/README.md#atlas-review
