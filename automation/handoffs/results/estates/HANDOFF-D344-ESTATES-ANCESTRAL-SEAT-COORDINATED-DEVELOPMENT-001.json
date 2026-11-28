@@ -3,8 +3,8 @@
   "lane": "estates",
   "status": "partial",
   "source_commit": "8bd32d61304e18eb47dadc2dab9362a6d2416855",
-  "verified_commit": "773fe2ba1d97dc851d8b2526bcc9b7a020ae1746",
-  "summary": "Coordination remains partial. By Day356, Silverward's bounded deed was recorded Day355; the return copy is due no earlier than358, and four indoor places remain behind the funded sill work and Day359 retest. Exterior tether services earned1.60gp gross, cost0.40gp feed, and contributed1.20gp; no indoor/mineral revenue is booked. Western Customs Tower's corrected Day336–355 account now retains all seven original personnel from Day336 at adopted campaign wage rates: team payroll172.80gp accrued, due in the three completed six-day cycles. Together with Voss's prior82.00gp unpaid wages, verified Tower cash is0.00gp, wage liabilities254.80gp and available cash -254.80gp; its8gp voluntary-match receipts were already credited to Voss wages. No customer forecast is revenue. Tower's local lawful waystation and free-residency compact with an applicable resident levy now use the Grain Into Gold world-economy baseline, with an applicable levy on actual resident accounts after exemption; residents may leave freely, public passage is untaxed, and labor is not coerced. Its three-person soldier team can patrol and escort scheduled collections while one soldier remains at the Tower, but cannot provide continuous 24-hour armed coverage and simultaneous patrol/collection. Two additional guards are the costed staffing requirement for that level of coverage (+12gp per six-workday cycle); they are not hired or owed while Tower cash is zero. A distinct Tower operating deficit remains; outreach and actual service throughput must produce receipts before profitability can be claimed.",
+  "verified_commit": "1b6297f538f3f1a14c114f1ea7eddf6cc376b0ef",
+  "summary": "Tower's omitted Day335 handover cash has been reconstructed as one completed former-regime net surplus of 3,323.20gp. The six overdue payroll liabilities (staff 172.80gp and Voss 82.00gp net of the earlier commission credits) were settled once at the Day356 ~19:35 correction cutoff. Independent replay now shows Tower cash/available 3,068.40gp, liabilities0, receivables0. This is inherited Tower cash, not V's contribution or new business income. Cash comfortably covers one full modeled six-day cost of119.60gp even with no new receipts; this is not booked as spending. The first partial-period actual tax filing remains Day360, and next payroll Day362. Tower still needs repeatable service volume for sustainable operating profit. Silverward remains partial with its own cash, obligations, safe-service and mineral-right dependencies.",
   "owner_refs": [
     "data/estate/operational-checkpoint.csv#D356-EST-REGIONAL",
     "data/estate/operational-checkpoint.csv#D356-EST-WT-FOLLOW",
@@ -19,8 +19,17 @@
     "data/estate/events.csv#D356-WT-STAFF-PAY-355",
     "data/estate/operational-checkpoint.csv#D356-WT-RETENTION-GTG-001",
     "data/estate/operational-checkpoint.csv#D356-WT-RETENTION-ADMIN-001",
-    "campaign/continuity/rules-estate-economy.md#D356-WT-RESIDENT-LEVY-CLARIFICATION-001"
+    "campaign/continuity/rules-estate-economy.md#D356-WT-RESIDENT-LEVY-CLARIFICATION-001",
+    "data/estate/opening-balances.csv#Western Customs Tower",
+    "data/estate/events.csv#D356-WT-PAY-STAFF-341",
+    "data/estate/events.csv#D356-WT-PAY-VOSS-341",
+    "data/estate/events.csv#D356-WT-PAY-STAFF-348",
+    "data/estate/events.csv#D356-WT-PAY-VOSS-348",
+    "data/estate/events.csv#D356-WT-PAY-STAFF-355",
+    "data/estate/events.csv#D356-WT-PAY-VOSS-355",
+    "data/estate/operational-checkpoint.csv#D356-WT-COFFER-RECON-001",
+    "data/estate/operational-checkpoint.csv#D356-WT-COVERAGE-CORR-001"
   ],
-  "blocker": "Silverward: replacement sill work remains scheduled Days357–359 and the loaded test is due Day359; indoor service stays closed until a passing test, with prospect prices/terms conditional. Mineral work still requires separate written sample/entry authority. Tower: no recurring lawful service volume has been earned; cash0.00gp and wage liability254.80gp remain. The current three soldiers provide limited coverage; the two-guard expansion is not hired or owed. Handoff keeps both open.",
-  "next_trigger": "Silverward: perform the quoted sill stage and pay6gp only on performance, retest Day359, then pursue actual customer terms from Day360 only if safe acceptance passes. Tower: resolve the booked Day357 match only if completed; verify registry return from Day358; continue distinct daily service outreach; settle next payday Day362 using actual revenue and payroll."
+  "blocker": "Silverward remains unresolved: quoted sill labor is scheduled Days357–359; do not pay before performance, retest Day359, and open indoor work only after a passing safety result. Its actual5gp Hessa wage liability is due Day362. Mine rights/access remain pending specific registry and holder consent. Tower cash is no longer the blocker, but sustainable Tower operating profitability is not established; actual booked work and six-day costs must be settled.",
+  "next_trigger": "At the next elapsed run, complete Silverward's scheduled sill stage if performed and pay its6gp only on completion; retest Day359 and pursue actual conditional indoor customer terms only if safe. Tower: resolve actual booked Day357 commissions/services and reconcile; file only actual partial-period tax on Day360; pay actual work on Day362."
 }
