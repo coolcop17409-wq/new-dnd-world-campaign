@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001",
+  "base_commit": "6a5fb31f9d1bde02357f901fc51322c1c31315ea",
+  "source_checkpoint": "D357-2110-ORSELD-GUARD-POST-SEVEN-PRISONERS-HANDED-OVER-001",
+  "destination_checkpoint": "D357-2110-ORSELD-GUARD-POST-V-HEALED-FULL-001",
+  "source_evidence": "Player exact 'use some hit dice and second wind' authorizes V healing expenditures. Apply explicit requested Hit Dice retroactively within already completed D356→357 qualifying overnight Short Rest, because previous response left V HD untouched; no second rest, night or reroll created. Actual V CON+1, Fighter3; HP25/48, HD3d10+4d8. Executed genuine Python secrets receipt bc96330fa17d803c2a12432b74dd3017: use three Fighter d10 dice in order (2+1=3,4+1=5,5+1=6), total14, HP25→28→33→39, HD7→4 remaining4d8. At current D357~21:10 guard post use refreshed Second Wind d10 face9+Fighter3=12 potential, actual9 capped HP39→48, SW1→0. No second recovery or new rest. DM scope ruling for this recovery: ordinary out-of-combat recuperation at guarded post is not significant adventuring resource expenditure for wilderness long-rest interruption; preserve existing LR1/6, not a blanket exemption for using Second Wind to overcome a threat. No other resource, time, location, custody, travel or NPC action changes.",
+  "pending_action": "D357~21:10 Ossent roadside guard post at main-road/upland-spur junction. V48/48 AC19 HD4/7 (0d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW0/1 freeWhispers1/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 breastplate+1 shield HD6/6 slots4/3/1 CD2/2 no concentration. F59/59+8THP AC16 HD5/6 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 Athlete. All seven living prisoners transferred with receipt, P4 dead at camp reported, stores food/cloth preserved separately; no automatic further dispatch. Freed porter voluntary account, other at waystation. Mara coach/four healthy horses at waystation four rough miles away, all recovered gear loaded: V plate1 unequipped, splint1, chain shirts3, leather3, greatsword1, longsword1, shortswords4, heavy crossbows2,longbows3,spears3,shields3. V holds original opposing uniforms, packing chit, accounts, receipt; copies permitted Ossent watch. Purse976gp2sp6cp rations15 feed20 D357 charges complete Tamsin dawn357 accounted. LR1/6 after qualifying overnight D356→357; no second rest. Quartermaster old Orseld toll-fort12 road miles beyond forward camp, camp6 trail miles from waystation, field command reported8 trail miles beyond depot; depot9+Q command7+C intact, no established report. Crown300 claim pending verification,1300 sponsor conditional Coris1100 conditional. Other estate/case/diplomatic/custody unchanged; V next choice at guard post, owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "bc96330fa17d803c2a12432b74dd3017",
+        "rolls": [
+          {
+            "id": "D357.V.overnight_HD.1",
+            "sides": 10,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D357.V.overnight_HD.2",
+            "sides": 10,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D357.V.overnight_HD.3",
+            "sides": 10,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D357.V.guard_post.second_wind",
+            "sides": 10,
+            "faces": [
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001",
+      "accepted": true,
+      "evidence": "Player exact 'use some hit dice and second wind' authorizes V healing expenditures. Apply explicit requested Hit Dice retroactively within already completed D356→357 qualifying overnight Short Rest, because previous response left V HD untouched; no second rest, night or reroll created. Actual V CON+1, Fighter3; HP25/48, HD3d10+4d8. Executed genuine Python secrets receipt bc96330fa17d803c2a12432b74dd3017: use three Fighter d10 dice in order (2+1=3,4+1=5,5+1=6), total14, HP25→28→33→39, HD7→4 remaining4d8. At current D357~21:10 guard post use refreshed Second Wind d10 face9+Fighter3=12 potential, actual9 capped HP39→48, SW1→0. No second recovery or new rest. DM scope ruling for this recovery: ordinary out-of-combat recuperation at guarded post is not significant adventuring resource expenditure for wilderness long-rest interruption; preserve existing LR1/6, not a blanket exemption for using Second Wind to overcome a threat. No other resource, time, location, custody, travel or NPC action changes.",
+      "before": "V25/48 HD7 SW1/1 LR1/6",
+      "after": "V48/48 HD4/7 (4d8), SW0/1, LR1/6; other state unchanged",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/v/v-character.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
