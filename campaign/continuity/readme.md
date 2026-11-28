@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-WT-D356-WEST-OSSENT-20261128-1519 | owner=Maintain campaign atlas | expires_UTC=2026-11-28 15:45:00 UTC | purpose=Reposition Orsaven–Morncombe hospice route anchors using verified Days 173–176 travel; distinguish them from the Silverward route and publish the scoped atlas edition. | base_head=773fe2ba1d97dc851d8b2526bcc9b7a020ae1746
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-WT-D356-WEST-OSSENT-20261128-1519 | owner=Maintain campaign atlas | released_UTC=2026-11-28 15:41:00 UTC | result=VERIFIED | owner_commit=3656f0ea25605c4b5418a0a4b30cd4c0419f813e | recovery=assets/README.md#atlas-review
