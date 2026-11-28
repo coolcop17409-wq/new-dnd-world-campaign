@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-11-28 15:44:00 UTC | previous_token=ESTATE-WT-RESIDENT-TAX-STAFF-20261128-1542 | owner=Estate Ledger Updates | result=VERIFIED | owner_commit=a93b2223564bf91014505d4ed52e430b99353f97 | recovery=data/estate/operational-checkpoint.csv#D356-WT-RETENTION-GTG-001
+CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-WT-D356-WEST-OSSENT-20261128-1544-PREVIEW | owner=Maintain campaign atlas | expires_UTC=2026-11-28 16:05:00 UTC | purpose=Publish final reader-tested preview labels for the western Ossent hospice and Silverward pin locator. | base_head=a93b2223564bf91014505d4ed52e430b99353f97
