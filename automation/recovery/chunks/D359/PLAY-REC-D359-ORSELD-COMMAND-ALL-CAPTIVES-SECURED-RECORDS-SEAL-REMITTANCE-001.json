@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-ALL-CAPTIVES-SECURED-RECORDS-SEAL-REMITTANCE-001",
+  "base_commit": "f5847904a4f9cba2a26f73bcc220041ba62ce803",
+  "source_checkpoint": "D359-1730-ORSELD-COMMAND-ALL-EIGHT-SUBDUED-AFTERMATH-PENDING-001",
+  "destination_checkpoint": "D359-1810-ORSELD-COMMAND-PRISONERS-SECURED-EVIDENCE-CROSSMATCHED-001",
+  "source_evidence": "Exact player 'Bring everyone to a secure location and tie and gag and watch over them. Cirren and V searches and investigates whole Fenar watches over.' authorizes securing all eight command-site prisoners and thorough search/investigation with Fenar on guard. D359~17:30–18:10. V/C/F first bind and disarm P18/P19/P22, consolidate them and already-bound controller with P20/P24/P23/P21 from screened western recess into cleared sleeping bay. All eight present alive, none escaped; conscious P20/P24 gagged, unconscious prisoners airway unobstructed. Ordinary existing cords/straps, no new gear or expenditure. All weapons separated out of reach; Fenar watches bay doorway while V and Cirren search site together. C releases Silence before Guidance; F Rage expires~17:39, neither spell nor feature expended anew. C leads systematic search with V meaningful Help and Guidance; V separately leads crosscomparison with Cirren Help and Guidance, using genuine Python secrets batch6530646881fe62efce5050c64e45dadf: C adv18,16 keep18+7+1=26; V adv16,20 keep20+4+1=25; both exceed DC15/20. Existing prepared originals recovered: Primordial sponsor instructions and Common operational briefing from command hut, stamped supply remittance from separate sleeping bay box, authentic dispatch seal from controller's person. V/C preserve originals and note precise discovery locations, matching stamp/impression and issue/dispatch references across recovered records and prior retained packing chit/route notes; physical corroboration independently supports the quartermaster's reported Directorate liaison connection and exposes actual operational chain through controller, not yet complete reading of Primordial, not automatically adjudicated higher sponsor responsibility or Vask/Rhelka personal signature. Current party ability to translate Primordial not verified from inspected sheets; retain original, don't invent language proficiency or claim translation. Common briefing identifies intended staffed frontier wayhouse two trail miles south of command, deliberate opposing-color provocation, planned assault on mixed civilian traffic, actual supplies needed before organized deployment. No fixed departure date or attack already launched, no new deadline; disabling all eight command occupants stops current coordinated sortie. Signal mast and halyard intact, unmanned; search confirms no other occupants or reinforcements observed, no new dungeon/hidden troops, no new damage. Recovered ordinary equipment from fixed profiles: Knight plate1,greatsword1,heavy crossbow1; Veterans splint2,longsword2,shortsword2,heavy crossbow2; Scouts leather2,longbow2,shortsword2; Guards chain shirt2,shield2,spear2; controller shortsword1,hand crossbow1. Total plate1,splint2,leather2,chain shirt2,greatsword1,longsword2,shortsword5,heavy crossbow3,longbow2,hand crossbow1,spear2,shield2, ammunition uncounted. New mundane pocket money by same prior camp scale genuine batch four officers d6gp4,6,5,1=16gp; four enlisted d6sp3,1,6,2=12sp; consolidated separately under party custody, no automatic V purse posting or sale, supplies/food/cloth ownership unresolved and no invented quantity/value. V retains evidence physically with C assisting; depot originals still in transit to Mara. At~18:10 all command prisoners alive and supervised, P18/controller expected wake18:29,P22 18:30,P21 19:16,P19 19:30,P23 21:02. No interrogation while unconscious, no advance past wake times. P11 offsite unguarded bound1HP last known after failed escape check, no new observed escape/report; depot raid not yet mobilized, porter estimated18:50 arrival, no receipt. Crown300 and1300 contingent on evidence assessment and authenticated chain; new physical evidence strengthens claim, no reward/payment yet. All other facts preserved.",
+  "pending_action": "D359~18:10 field command secured, all eight living command captives disarmed bound in sleeping bay(-30,40), Fenar supervising; P20 Veteran2/58 and P24 Guard5/11 conscious gagged; P18 Knight0/52 stable wake18:29, controller0/27 stable wake18:29, P22 Scout0/16 stable wake18:30,P21 Scout0/16 stable wake19:16,P19 Veteran0/58 stable wake19:30,P23 Guard0/11 stable wake21:02, unconscious airways clear. V/C completed thorough search, original Primordial sponsor instructions+Common operational brief from hut, stamped supply remittance from bay box, authentic dispatch seal from controller, crossmatched seals/marks and previous evidence, physical corroboration of Directorate-liaison involvement; Primordial not translated/ability unverified, personal sponsor signature and ultimate attribution not established. Common operational brief locates target staffed frontier wayhouse2 trail miles south, deliberate false-color attack, no actual deployment/deadline; command neutralized, mast intact unmanned. No active hostile initiative or other defenders observed. Recovered gear consolidated site: plate1,splint2,leather2,chain shirt2,greatsword1,longsword2,shortsword5,heavy crossbow3,longbow2,hand crossbow1,spear2,shield2, ammunition uncounted; 16gp12sp held separately; no sale or personal purse posting, food/supplies title unresolved. P11 scout gear and1sp separate from earlier. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C41/51 AC19 HD6/6 slots2/1/1 CD1/2 no concentration. F49/59 THP0 AC16 HD5/6 Rage0/4 inactive Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp, rations12 feed16 D359 daily pending dawn Tamsin accounted. P11 offsite bound unguarded1HP failed prior escape check no report confirmed. Depot Q/P10/P12 alive1HP six full HP fighters four workers, no new deployment. Porter en route depot originals/raid instructions to Mara expected18:50, no confirmed delivery/mobilization. Mara coach/four horses and prior loot waystation; V retains earlier evidence originals and receipt, route copy plus new command originals. Crown300 pending assessment,1300 sponsor contingent, Coris1100 contingent. Next V choice prisoner custody/translation/interrogation/target warning. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-HUT-R4-LAST-SCOUT-SUBDUED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "6530646881fe62efce5050c64e45dadf",
+        "rolls": [
+          {
+            "id": "D359.command.Cirren_site_search.investigation_advantage",
+            "sides": 20,
+            "faces": [
+              18,
+              16
+            ]
+          },
+          {
+            "id": "D359.command.Cirren_site_search.guidance",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.command.V_evidence_crossmatch.investigation_advantage",
+            "sides": 20,
+            "faces": [
+              16,
+              20
+            ]
+          },
+          {
+            "id": "D359.command.V_evidence_crossmatch.guidance",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.command.officers_personal_coin_gp",
+            "sides": 6,
+            "faces": [
+              4,
+              6,
+              5,
+              1
+            ]
+          },
+          {
+            "id": "D359.command.enlisted_personal_coin_sp",
+            "sides": 6,
+            "faces": [
+              3,
+              1,
+              6,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-ALL-CAPTIVES-SECURED-RECORDS-RECOVERED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Bring everyone to a secure location and tie and gag and watch over them. Cirren and V searches and investigates whole Fenar watches over.' authorizes securing all eight command-site prisoners and thorough search/investigation with Fenar on guard. D359~17:30–18:10. V/C/F first bind and disarm P18/P19/P22, consolidate them and already-bound controller with P20/P24/P23/P21 from screened western recess into cleared sleeping bay. All eight present alive, none escaped; conscious P20/P24 gagged, unconscious prisoners airway unobstructed. Ordinary existing cords/straps, no new gear or expenditure. All weapons separated out of reach; Fenar watches bay doorway while V and Cirren search site together. C releases Silence before Guidance; F Rage expires~17:39, neither spell nor feature expended anew. C leads systematic search with V meaningful Help and Guidance; V separately leads crosscomparison with Cirren Help and Guidance, using genuine Python secrets batch6530646881fe62efce5050c64e45dadf: C adv18,16 keep18+7+1=26; V adv16,20 keep20+4+1=25; both exceed DC15/20. Existing prepared originals recovered: Primordial sponsor instructions and Common operational briefing from command hut, stamped supply remittance from separate sleeping bay box, authentic dispatch seal from controller's person. V/C preserve originals and note precise discovery locations, matching stamp/impression and issue/dispatch references across recovered records and prior retained packing chit/route notes; physical corroboration independently supports the quartermaster's reported Directorate liaison connection and exposes actual operational chain through controller, not yet complete reading of Primordial, not automatically adjudicated higher sponsor responsibility or Vask/Rhelka personal signature. Current party ability to translate Primordial not verified from inspected sheets; retain original, don't invent language proficiency or claim translation. Common briefing identifies intended staffed frontier wayhouse two trail miles south of command, deliberate opposing-color provocation, planned assault on mixed civilian traffic, actual supplies needed before organized deployment. No fixed departure date or attack already launched, no new deadline; disabling all eight command occupants stops current coordinated sortie. Signal mast and halyard intact, unmanned; search confirms no other occupants or reinforcements observed, no new dungeon/hidden troops, no new damage. Recovered ordinary equipment from fixed profiles: Knight plate1,greatsword1,heavy crossbow1; Veterans splint2,longsword2,shortsword2,heavy crossbow2; Scouts leather2,longbow2,shortsword2; Guards chain shirt2,shield2,spear2; controller shortsword1,hand crossbow1. Total plate1,splint2,leather2,chain shirt2,greatsword1,longsword2,shortsword5,heavy crossbow3,longbow2,hand crossbow1,spear2,shield2, ammunition uncounted. New mundane pocket money by same prior camp scale genuine batch four officers d6gp4,6,5,1=16gp; four enlisted d6sp3,1,6,2=12sp; consolidated separately under party custody, no automatic V purse posting or sale, supplies/food/cloth ownership unresolved and no invented quantity/value. V retains evidence physically with C assisting; depot originals still in transit to Mara. At~18:10 all command prisoners alive and supervised, P18/controller expected wake18:29,P22 18:30,P21 19:16,P19 19:30,P23 21:02. No interrogation while unconscious, no advance past wake times. P11 offsite unguarded bound1HP last known after failed escape check, no new observed escape/report; depot raid not yet mobilized, porter estimated18:50 arrival, no receipt. Crown300 and1300 contingent on evidence assessment and authenticated chain; new physical evidence strengthens claim, no reward/payment yet. All other facts preserved.",
+      "before": "All eight subdued, three unbound, command records/seal/remittance unacquired.",
+      "after": "All eight under guard in bay, originals recovered and physical crossmatch, current sortie prevented, loot separate, translation and custody decisions pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
