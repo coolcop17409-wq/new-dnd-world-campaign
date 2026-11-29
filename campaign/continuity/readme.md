@@ -33,4 +33,4 @@ Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted O
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-11-29 19:20:00 UTC | previous_token=EST-D367-20261129-1916Z | result=VERIFIED_SCOPED_PARTIAL_BACKLOG | owner_commit=6901a5d045e440b570c96f6f7a4572590a4fed0e
+CAMPAIGN_WRITER | state=ACTIVE | token=EST-D357-367-20261129-1939Z | owner=Estate Ledger Updates | expires_UTC=2026-11-29 19:59:00 UTC | scope=Day357–367 Miregate/Reedbed outreach response and capacity pass | source_head=42a7d72d494c16e63720b52ddd34115e27ae36f6
