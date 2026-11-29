@@ -1,32 +1,36 @@
 # Region prep — DM ONLY / NONAUTHORITATIVE
-ADMIN-QUEST-D356-20261128-01; source main d101ebde15f50e8f5a6bdc91a5cc5d204b9ac7bc.
+ADMIN-QUEST-D367-20261129-01; source main714b1547d651e98b889735e28eb80b00df380ebf. Latest accepted owners/recovery win.
 owner_checkpoint_id: D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001; campaign/continuity/campaign-state.md @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged.
-recovery_cursor: automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001.json @54465de2ced5189d2ca5e90196966c88421a4ae3 → D356-1935-ORSELD-FORWARD-CAMP-EVIDENCE-SECURED-INTERROGATIONS-COMPLETE-001.
-latest_played_event_id: D356-ORSELD-CAMP-PRISONERS-QUESTIONED-001; same envelope includes D356-ORSELD-CAMP-CASUALTY-CARE-CORRECTION-AND-CUSTODY-001 / D356-ORSELD-CAMP-SEARCH-EVIDENCE-LOOT-PORTERS-001.
-51 linked new envelopes since verified33806:58; earlier suffix retained. Chunked mode @2a59932f62b2f38ae20c09a1116b83c692c8bcbe. Latest accepted play wins.
+recovery_cursor: automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001.json @63635d14369f98d342f3e978284d2b42c794450d → D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001.
+latest_played_event_id: D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001 / D367-ORSAVEN-RARE-ESTATE-ARMS-CONSIGNMENTS-001.
+35 linked accepted envelopes since verified35619:35; prior suffix retained. Chunked mode @2a59932f62b2f38ae20c09a1116b83c692c8bcbe. Full cursor/ACKs in prep/dm-only/dm-only-secret-quest-outlines.md §ADMIN-QUEST-D367-20261129-01.
 
-## Region / exact pending choice
-Day35619:35 Orseld forward camp, Ossent. V/Cirren/Fenar with seven living prisoners/two freed porters; P4 only dead. V chooses custody/rest/report versus further investigation; no action selected. Exact resources in SCENE_CACHE.md.
-Actual353–356 journey72road miles plus4rough-mile spur to waystation, then6trail miles to camp. Mara/coach/four horses remain at waystation, no news. Depot12road miles corroborated; command8trail miles farther is captain's report, bearing unverified. No invented map pin.
-Ossent's hereditary crown, noble/chartered rights and household obligations coexist. False Crownsunder/Ossent colors do not prove government orders. Royal credentials are not automatic local military command, treaty authority, prison capacity or title. Proprietor protects stores/people; porters seek freedom/safety; captives seek survival. A real shared meal/coach check can remain quiet interaction, without invented fee or assent.
-Canon: world/politics/human-states.md Ossent/Crownsunder; assets/README.md @10da7f579dcda661e2b9090f5f803b1111fc2228, ATLAS-D356-REGIONAL-PLACEMENT-001. Regional quest source: dm-orath-regional-arcs.md OR-OS-E, not automatic Orsaven framework.
+## Current region
+Day36718:00 Orsaven, Ossent; V/Mara/Cirren/Fenar together, coach/four horses Copper Hart. Pending rare-offer inspection/negotiation/purchase OR city evening; no choice made. Resources/equipment in SCENE_CACHE.md.
+Ossent hereditary crown, noble/chartered rights, household obligations and urban trades coexist. Distinct scholarly/workshop/inn/official contexts; credentials do not grant local military command, treaty authority or title. Meals, artisan talk and companionship can remain quiet.
+Canon: world/politics/human-states.md Ossent/Crownsunder; assets/README.md @fb65a8cca02199ce33652090f1376a0c5e709994, ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001. Current prep: dm-orsaven-framework.md; residual frontier matters: dm-hollow-pennant.md.
+Played routes:72road-mile junction+4rough-mile station spur,6trail camp,12road tollfort,8trail command; threatened wayhouse2trail miles south. Global fort/command bearings unpinned; no moved sites/automatic return crisis.
 
-## Played / known boundaries
-Waystation requisition stopped peacefully; camp secured; no escape/signal. Livery/chit/separate testimony establish Hollow Pennant, not ultimate sponsor. Captain's command directions remain testimony; failed Insight is not certainty.
-Accepted Crown commission1800 total:200 paid,300 requires report/assessment,1300 chain outstanding. Original recipient at Caereth; local custody and commission settlement differ. Prepared80 proprietor/360 guild pledges unoffered.
-Seat341–344 survey/return complete: peaceful gate passage, household records, safe floor route; both defenders intact, originals retained onsite, copies taken. Allocation records do not prove birth/occupancy/fate.347 conditional grants are not universal deeds. Coris forwarding departed345; no reply at checked348 addresses, not universal absence. Ossent counterproposal original remains at Orsaven office, uncollected/untransmitted. Paid353 quill/needles pickup complete, no repeat charge.
+## Accepted outcomes / unresolved boundaries
+Frontier command eight captured alive; camp seven handed watch357; messenger P11 handed watch361; escort took eight command captives362. Depot last observed362 contained by12 responders with9 armed occupants/four civilian workers. V explicitly left authorities to handle it; no later outcome known.
+367 translation/itemized handoff COMPLETE: originals Ossent frontier officials, party certified copies/transcript/receipts. Evidence supports Directorate liaison/controller chain, not senior officials' personal authorization. Do not replay questioning/combat/handoff.
+Crown1800gp commission:200 paid315;1600 claim accepted for forwarding to actual Caereth councillor, not yet dispatched/received/assessed/paid. No new high-official conviction requirement. Field report requested, not received.
+Coris367 check: no verified reply; Mara filed follow-up against325/344 packets.1100 pending,100 advance preserved; no duplicate fee/dispatch.347 diplomatic counterproposal uncollected/unforwarded/unratified. Desen347 statement/originals/referral complete; verdict/48gp restitution pending.
 
-## Eligible / conditional delivery slate
-| Lead/status | Informed opening | Boundary / trigger |
+## Eligible / conditional delivery
+| Candidate/status | Informed source / next opening | Boundary |
 |---|---|---|
-| Camp aftermath ACTIVE | Cirren care concern, Fenar watch concern, prisoners/evidence | Intentions only. V chooses supervision/rest/escort; no automatic prisoner acceptance. |
-| Depot/command ACTIVE alternatives | Porter's volunteered route; chit/reconnaissance | Actual approach/light/resources/route check. No forced three-base clearance. |
-| Restoration ACCEPTED delegation | Hessa/Voss/registry on actual contact | No report to camp; proposed spending is not commitment. |
-| Referral DEFERRED | Desen/recipient on actual contact |347 statement/originals/referral complete; verdict/restitution undecided. Current custody scene is concrete deferral reason. |
+| Frontier claim ACTIVE | Office accepted forwarding request; actual official progress/contact | No invented dispatch/payment or depot cleanup. |
+| Mara archival repair UNINTRODUCED next step | Own municipal archival interest; shared-goals question or scholarly contact | prep/dm-only/dm-covenant-aftercare.md; no invitation/assent played. |
+| Observatory OR-OS-OR-B UNINTRODUCED | Actual scholarly/caretaker contact; establish source and incident timing | No assumed assistant at367 maproom. Prioritize next compatible opening. |
+| Restoration ACCEPTED delegation | Actual Hessa/Voss/registry communication | No remote news, spending or donor consent inferred. |
 
 ## Private preparation / mechanics
-prep/dm-only/dm-hollow-pennant.md §ADMIN-QUEST-D356-20261128-01: humane custody, lawful evidence handoff, alternatives and independent local closure. Depot P9–P17+Q and command P18–P24+C retain finite profiles/geometry. No new assembly clock, reinforcement or remote awareness; Q/C action needs a real causal report/order and elapsed route/time.
-G1/G2 scoped aftermath PASS; existing remaining-site G3 mechanics retained, actual approach preflight pending. 2014 MM source c286d15651c5b79004496132c22164f59728480d; regional cache/profile in owner. V7/Cirren6/Fenar6 thresholds: depot Hard, command Deadly; no mandatory balanced combat. rules-dm-procedures.md, rules-combat-recovery.md, rules-travel-communication.md, rules-quest-design.md govern. Preserve random tables/quiet caps; no pre-rolls or authored filler.
+Observatory existing single Stone Defender/geometry retained. Bounded packet completes rescue, independent main/exterior access, shutdown controls, finite hazard, retreat and closure without required combat/sequel.120gp whole-party40+80 existing funding card; two original patrons' surplus assumptions private, not cash/accepted offer.
+G1/G2/G3 PASS only bounded packet; actual source/scene/visual/resource preflight remains. Stone Defender MTF pinned blob acfdc49a791dda52bbc4907e66aae370406f6f94; source commit/profile in owner. Intercept protects another creature, not self/object. Easy earned victory valid; no extra waves.
+Mara mundane archival recovery can close locally; separate physical-relay site G3 HOLD. No compulsory ancestry link. QDF-1 @811e84c0669334a66d8eabffdfbb08a0f92a60b4; rules-dm-procedures.md @6d9f223bc6e40d716ac16f5108166578f31a7c91; combat-recovery/travel-communication owners govern. Preserve random tables/quiet days/caps, no pre-rolls.
 
-Private estate D356-EST-DM @f010938394980f78ae0d635a03f40439afda9611: bounded Silverward deed filed355; copy departed356 earliest Hessa358, V uninformed. Tower/seat registry work pending; mineral rights/assay separate. Voss36+36gp proposals unfunded. Profitability plans not enacted. Market338 receipt superseded for actual353 pickup only; no quest stock simulation. Exact ACKs/cursor/remaining defects in private index.
-Previous exact editions archived under archive/continuity/*-before-ADMIN-QUEST-D356-20261128-01.md. No accepted event, random encounter, payment, introduction or reply enacted by this refresh.
+## Private reports / unknowns
+Estate partial owner a267975dfa365c41f49d9cda449a2a76f90fdf15: Silverward359 retest failed/hall closed/engineer inspection missing; Tower corrected356 coffer3068.40, historical wages settled, seven retained staff. Forecast surplus not cash; donor proposal not consent/implementation. Seat/registry/mineral permissions require exact owners; no automatic V knowledge.
+Late market owner0d4346f29ec8b1390b1d7bebab17b838b0f259cb predates accepted367 Serpent Dart150gp deposit/300 delivery balance target395; no completed item. Rare offers unbought/unheld, no stock simulation.
+Exact ACKs/estate CSV exceptions in index. Both prior exact brief editions archived once. No invitation, outcome or campaign event enacted.
