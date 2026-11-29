@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+  "base_commit": "0eb26f7310146d4893b3545cf96478387026506a",
+  "source_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
+  "destination_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
+  "source_evidence": "Exact player 'cirren silence ritual from afar, fenar and i will coordinate moving close to take him out together' authorizes ritual casting, coordinated covered approach and attacks on western sentry P20, no additional V limited-use expenditure or attack on surrendered target. D359~16:35–16:50 V/C/F move through screened western slopes using prior recon. Cirren independently chooses concealed sheltered casting point approximately(-150,5) within ~97ft of P20 at(-60,40), clear path to spell point, terrain/wind screens ordinary audible verbal components from local watch at this distance. Ritual Silence prepared (2014 10 additional minutes plus normal action, no slot), maintains concentration through casting, completes before attack near16:50, sphere20ft radius centered(-60,40,0), duration up to10min until~17:00. V/F close to separate screened positions~15ft from P20 as ritual completes. Local passive Perception12 (Veteran; distant scouts lack direct sightline on screened west slope). Genuine batch f4877617262ac9128ea5d42693f2cf27: V Stealth13+11=24, F20+5=25, both succeed. Initiative P20 19+1=20,F10+2=12,V5+5=10,C5+2=7. No automatic surprise: P20 notices abrupt silence, uses Search on first turn, genuine batch1eb6e4d13e01d0bf1712c1308737fc6e d20 2+2=4 vs24/25, neither detected before attacks, no move or alarm. F moves into melee, BA Rage claws2→1/4, Reckless Attack. Same batch vs P20 AC17 HP58: double-claw rend adv9,2 keep9+8=17 hit d12(10)+7=17, HP41; Beast Claw adv16,6 keep16+9=25 hit d6(2)+8=10 HP31; extra claw adv16,13 keep16+9=25 hit d6(1)+8=9 HP22. V advances from concealed position into melee, hidden first strike advantage; main psychic blade adv18,11 keep18+7=25 hit d6(6)+4 plus SA2d6(5,5)=20 psychic HP22→2, Fenar adjacent additionally enables SA. V BA melee psychic blade normal8+7=15 miss. Both intended nonlethal if target reduced to0; no V MP, Psi, superiority, Action Surge or Second Wind used; no extra attack. P20 cannot audibly shout within sphere. C uses movement and Dash to close via screened route to approximate(-95,25) outside Silence, maintaining concentration, no new spell slot. R2 P20 at2/58, two attackers adjacent; predeclared morale DC10 WIS+0, failure surrender, success disengage30ft toward bay and try warn beyond sphere; actual Python secrets batchb8b2f7555963196924e78260f2d64cf6 nat1+0=1 fails, P20 voluntarily drops weapons and raises hands, conscious wounded2/58, no attack/flight or audible alarm. V/F halt attacks on surrender; no binding or search yet, next player choice. Local skirmish over, no damage to party. Other seven command occupants P18/C hut,P19/P22 overlook,P21 mast,P23/P24 bay remain fixed and no observed response; no general alarm, no supply/attack deployment or reinforcement. F Rage active until~17:00, Reckless exposure until next own turn. P11 remains stable bound unguarded until expected17:06; courier not yet delivered, no Mara response. No loot/coin/food or other resource change. User may secure sentry and decide further infiltration; owner reconciliation pending.",
+  "pending_action": "D359~16:50 western footpath of field command, P20 Veteran2/58 AC17 conscious surrendered at(-60,40), weapon(s) dropped, unbound/unsearched; V upright(-65,35), F upright(-60,35) adjacent; C approx(-95,25) outside sphere. Ritual Silence centered(-60,40,0) radius20 up to10min until~17:00, C concentrating, no slot spent. Local initiative suspended after P20 voluntary surrender, no more attacks. Remaining command P18 Knight52 AC18/C Spy27 AC12 hut(20,30), P19 Veteran58 AC17/P22 Scout16 AC13 overlook(20,0,z10), P21 Scout16 AC13 mast(20,55), P23/P24 Guards11 AC16 bay(-30,40); no observed alarm/response, 7 active other defenders, no warning arrival/deployment. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots3/1/1 CD1/2 Silence concentration. F59/59+8THP AC16 HD5/6 Rage1/4 active claws until~17:00, Reckless until next F turn, Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp separate scout1sp, rations12 feed16 D359 charge pending dawn Tamsin accounted. P11 stable bound unguarded until expected~17:06, no escape established; recovered scout armor/bow/shortsword/quiver held separately. Depot Q/P10/P12 alive1HP, P9/P13/P14/P15/P16/P17 full, four civilian workers, no further messenger adjudicated. Voluntary porter en route original depot docs and raid instructions to Mara expected18:50; no delivery/raid response yet. Mara coach/four healthy horses/loot waystation; V retains route copy earlier original evidence/receipt. Crown300 pending verification,1300 conditional, Coris1100 conditional. V immediate choice how to secure surrendered sentry and exploit west approach; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-FIELD-COMMAND-SOLO-RECON-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "batch_id": "f4877617262ac9128ea5d42693f2cf27",
+        "generator": "python.secrets.randbelow",
+        "rolls": [
+          [
+            "V stealth",
+            13
+          ],
+          [
+            "F stealth",
+            20
+          ],
+          [
+            "V initiative",
+            5
+          ],
+          [
+            "F initiative",
+            10
+          ],
+          [
+            "C initiative",
+            5
+          ],
+          [
+            "P20 initiative",
+            19
+          ]
+        ]
+      },
+      {
+        "batch_id": "1eb6e4d13e01d0bf1712c1308737fc6e",
+        "generator": "python.secrets.randbelow",
+        "rolls": [
+          [
+            "P20 search",
+            2
+          ],
+          [
+            "F rend attack",
+            9,
+            2
+          ],
+          [
+            "rend damage",
+            10
+          ],
+          [
+            "F claw attack",
+            16,
+            6
+          ],
+          [
+            "claw damage",
+            2
+          ],
+          [
+            "F extra claw attack",
+            16,
+            13
+          ],
+          [
+            "extra claw damage",
+            1
+          ],
+          [
+            "V main attack",
+            18,
+            11
+          ],
+          [
+            "psychic damage",
+            6
+          ],
+          [
+            "SA damage",
+            5,
+            5
+          ],
+          [
+            "V bonus attack",
+            8
+          ]
+        ]
+      },
+      {
+        "batch_id": "b8b2f7555963196924e78260f2d64cf6",
+        "generator": "python.secrets.randbelow",
+        "rolls": [
+          [
+            "P20 morale WIS",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+      "accepted": true,
+      "evidence": "Exact player 'cirren silence ritual from afar, fenar and i will coordinate moving close to take him out together' authorizes ritual casting, coordinated covered approach and attacks on western sentry P20, no additional V limited-use expenditure or attack on surrendered target. D359~16:35–16:50 V/C/F move through screened western slopes using prior recon. Cirren independently chooses concealed sheltered casting point approximately(-150,5) within ~97ft of P20 at(-60,40), clear path to spell point, terrain/wind screens ordinary audible verbal components from local watch at this distance. Ritual Silence prepared (2014 10 additional minutes plus normal action, no slot), maintains concentration through casting, completes before attack near16:50, sphere20ft radius centered(-60,40,0), duration up to10min until~17:00. V/F close to separate screened positions~15ft from P20 as ritual completes. Local passive Perception12 (Veteran; distant scouts lack direct sightline on screened west slope). Genuine batch f4877617262ac9128ea5d42693f2cf27: V Stealth13+11=24, F20+5=25, both succeed. Initiative P20 19+1=20,F10+2=12,V5+5=10,C5+2=7. No automatic surprise: P20 notices abrupt silence, uses Search on first turn, genuine batch1eb6e4d13e01d0bf1712c1308737fc6e d20 2+2=4 vs24/25, neither detected before attacks, no move or alarm. F moves into melee, BA Rage claws2→1/4, Reckless Attack. Same batch vs P20 AC17 HP58: double-claw rend adv9,2 keep9+8=17 hit d12(10)+7=17, HP41; Beast Claw adv16,6 keep16+9=25 hit d6(2)+8=10 HP31; extra claw adv16,13 keep16+9=25 hit d6(1)+8=9 HP22. V advances from concealed position into melee, hidden first strike advantage; main psychic blade adv18,11 keep18+7=25 hit d6(6)+4 plus SA2d6(5,5)=20 psychic HP22→2, Fenar adjacent additionally enables SA. V BA melee psychic blade normal8+7=15 miss. Both intended nonlethal if target reduced to0; no V MP, Psi, superiority, Action Surge or Second Wind used; no extra attack. P20 cannot audibly shout within sphere. C uses movement and Dash to close via screened route to approximate(-95,25) outside Silence, maintaining concentration, no new spell slot. R2 P20 at2/58, two attackers adjacent; predeclared morale DC10 WIS+0, failure surrender, success disengage30ft toward bay and try warn beyond sphere; actual Python secrets batchb8b2f7555963196924e78260f2d64cf6 nat1+0=1 fails, P20 voluntarily drops weapons and raises hands, conscious wounded2/58, no attack/flight or audible alarm. V/F halt attacks on surrender; no binding or search yet, next player choice. Local skirmish over, no damage to party. Other seven command occupants P18/C hut,P19/P22 overlook,P21 mast,P23/P24 bay remain fixed and no observed response; no general alarm, no supply/attack deployment or reinforcement. F Rage active until~17:00, Reckless exposure until next own turn. P11 remains stable bound unguarded until expected17:06; courier not yet delivered, no Mara response. No loot/coin/food or other resource change. User may secure sentry and decide further infiltration; owner reconciliation pending.",
+      "before": "Party concealed south-west, western sentry full HP.",
+      "after": "Ritual Silence cast no slot; western veteran wounded2HP and surrendered, other command defenders unaware as observed; F Rage1/4.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv",
+        "trackers/csv/fenar/fenar-character.csv"
+      ]
+    }
+  ]
+}
