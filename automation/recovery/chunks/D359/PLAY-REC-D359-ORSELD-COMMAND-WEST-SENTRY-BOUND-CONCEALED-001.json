@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+  "base_commit": "337d47ab675b48d65d348ea89e238639f2ad4f80",
+  "source_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
+  "destination_checkpoint": "D359-1651-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+  "source_evidence": "Exact player 'Tie and gag him and move him to a hidden spot' authorizes binding and concealing the voluntarily surrendered western sentry alive. D359~16:50–16:51 Fenar secures P20's dropped weapons out of his reach, binds his wrists and ankles using ordinary straps/cord from his own kit, applies a cloth gag without obstructing breathing, and helps him walk the short distance to a screened recess behind existing western rocks near(-85,35), outside the direct sightline of the sleeping bay and path. P20 remains conscious2/58HP, complies following actual morale failure; no contested roll or attack, no healing, no new purchased gear or injury, no claim mechanically Restrained by ordinary bindings or guarantee against escape. His weapons are separated nearby under party control, no new loot taken or inventory posting, no search. V/C/F regroup concealed by the western recess, C maintains ritual Silence centered(-60,40), fixed radius20ft, expires~17:00; F remains raging until~17:00, no new resource spent. No visible reaction by remaining seven defenders, no signal, patrol movement, new warning or attack clock adjudicated. Prisoner not yet left unsupervised; await V's next action before leaving. Prior custody, evidence, resources and dispatches unchanged.",
+  "pending_action": "D359~16:51 western edge of field command, V/C/F regroup at screened rock recess approx(-85,35), P20 Veteran2/58 AC17 conscious surrendered, wrists/ankles bound, gagged, weapons removed from reach, concealed and presently supervised. No search or loot transfer. Western path(-60,40) clear of active sentry, sleeping bay(-30,40) ~55ft from recess, two guards there; ~30ft from path to bay. C ritual Silence center(-60,40,0) radius20ft until~17:00, concentration; recess outside sphere, gag not foolproof. F Rage1/4 active claws until~17:00; remaining P18 Knight52 AC18/C controller Spy27 AC12 hut(20,30), P19 Veteran58 AC17/P22 Scout16 AC13 overlook(20,0,z10), P21 Scout16 AC13 mast(20,55), P23/P24 Guards11 AC16 bay(-30,40); 7 active enemies, no alarm observed or active initiative. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots3/1/1 CD1/2 Silence concentration. F59/59+8THP AC16 HD5/6 Rage1/4 active Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp excluding scout1sp, rations12 feed16 D359 charge pending dawn Tamsin accounted. P11 scout stable bound unguarded on trail until expected17:06, no actual escape; seized gear separate. Depot Q/P10/P12 alive1HP, six full HP fighters, four workers. Porter en route depot originals and raid instructions to Mara expected18:50, no delivery/mobilization yet. Mara coach/four horses prior loot waystation. V retains route copy earlier evidence and receipt. Crown300 pending verification1300 contingent Coris1100 contingent; other records unchanged. Next V decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary surrendered captive complies with binding and short movement under supervision."
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Tie and gag him and move him to a hidden spot' authorizes binding and concealing the voluntarily surrendered western sentry alive. D359~16:50–16:51 Fenar secures P20's dropped weapons out of his reach, binds his wrists and ankles using ordinary straps/cord from his own kit, applies a cloth gag without obstructing breathing, and helps him walk the short distance to a screened recess behind existing western rocks near(-85,35), outside the direct sightline of the sleeping bay and path. P20 remains conscious2/58HP, complies following actual morale failure; no contested roll or attack, no healing, no new purchased gear or injury, no claim mechanically Restrained by ordinary bindings or guarantee against escape. His weapons are separated nearby under party control, no new loot taken or inventory posting, no search. V/C/F regroup concealed by the western recess, C maintains ritual Silence centered(-60,40), fixed radius20ft, expires~17:00; F remains raging until~17:00, no new resource spent. No visible reaction by remaining seven defenders, no signal, patrol movement, new warning or attack clock adjudicated. Prisoner not yet left unsupervised; await V's next action before leaving. Prior custody, evidence, resources and dispatches unchanged.",
+      "before": "P20 surrendered alive, unbound at western path.",
+      "after": "P20 bound, gagged, disarmed and concealed alive under supervision; no damage or alarm.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
