@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R4-LAST-SCOUT-SUBDUED-001",
+  "base_commit": "8e5d2fd34dac3231b2b4a7575a5c567ac56db24a",
+  "source_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R4-V-LONE-SCOUT-2HP-001",
+  "destination_checkpoint": "D359-1730-ORSELD-COMMAND-ALL-EIGHT-SUBDUED-AFTERMATH-PENDING-001",
+  "source_evidence": "Exact player 'Same routine' refers to immediately preceding attack and bonus attack against last remaining enemy, authorizes melee Psychic Blade attacks with available Sneak Attack and continuing established nonlethal intent. D359~17:30 R4 V at(-5,25) adjacent P22 scout2/16 AC13(-10,20); Fenar and Cirren adjacent. Genuine executed Python secrets receipt947cae1114e46292fd0d8bb3c71747a6: main d20=2+7=9 miss; BA blade d20=7+7=14 hit, d4(4)+4=8 psychic, SA2d6(4,4)=8, total16 P22 2→0; nonlethal melee stable unconscious, excess14<16, no massive damage. Actual recovery d4=1h, expected 18:30. V action and BA used, no other resource spent. Combat ended as last hostile subdued. All eight original command-post occupants alive at present, four previously consolidated in western recess, controller bound near doorway, commander/veteran/scout downed stable but not yet bound. Fenar lowers claws, no further V movement, search, binding, interrogation or expenditure authorized/assumed. Cirren retains Silence concentration for immediate aftermath, no new alert. No new harm, no distant report, no warning delivered by previously intercepted trail messenger. Local command neutralized, mast intact/unmanned; documents/dispatch seal/remittance not yet recovered. Separate depot remains active and Mara's courier still en route; no automatic sponsor verification, full regional suppression or payment. Party may now secure casualties, search actual command hut and barracks, disable mast, etc. Owner reconciliation pending.",
+  "pending_action": "D359~17:30 field command hut west approach, combat completed. V(-5,25) HP48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried, dice delegated. C(-15,20) HP41/51 AC19 HD6/6 slots2/1/1 CD1/2 maintains ritual Silence centered(15,35) radius20 until~17:39. F(-5,20) HP49/59 THP0 AC16 HD5/6 Rage0/4 active claws until~17:39 Shift2/3 inactive MP6/6 Athlete CLIMB40. P22 Scout0/16 stable unconscious unbound(-10,20) wake~18:30; P19 Veteran0/58 stable unbound(-10,30) wake19:30; P18 Knight0/52 stable unbound(25,25) wake18:29; controller0/27 stable bound(-5,40) wake18:29. P20 Veteran2/58 and P24 Guard5/11 bound gagged conscious, P23 Guard0/11 stable bound wake21:02, P21 Scout0/16 stable bound wake19:16 at western recess(-85,35), unguarded during combat; no escape established. All8 local opponents alive subdued, no active hostile initiative. P11 awake1HP bound unguarded trail first escape check9/DC15 failed, no warning delivered. Mast intact unmanned, no command papers/seal/bay remittance acquired. LR0/6 purse976gp2sp6cp separate scout1sp, rations12 feed16 D359 charge pending dawn Tamsin accounted. Depot Q/P10/P12 alive1HP and six full HP fighters, four workers, no new deployment. Porter en route depot originals/instructions for Mara expected18:50, not delivered, no mobilization yet; Mara coach/four horses prior loot at waystation. V retains route copy earlier evidence/receipt; Crown300 pending verification1300 sponsor conditional Coris1100 conditional. Next V decision secure unbound captives, search and evidence recovery, signal apparatus and other aftermath. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-COMPANION-TURNS-VETERAN-DOWN-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "947cae1114e46292fd0d8bb3c71747a6",
+        "rolls": [
+          {
+            "id": "D359.hut.R4.V.P22.main.melee_psychic_blade.attack",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D359.hut.R4.V.P22.bonus.melee_psychic_blade.attack",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D359.hut.R4.V.P22.bonus.damage",
+            "sides": 4,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D359.hut.R4.V.P22.bonus.sneak_attack",
+            "sides": 6,
+            "faces": [
+              4,
+              4
+            ]
+          },
+          {
+            "id": "D359.P22.stable_recovery_hours",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-HUT-R4-LAST-SCOUT-SUBDUED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Same routine' refers to immediately preceding attack and bonus attack against last remaining enemy, authorizes melee Psychic Blade attacks with available Sneak Attack and continuing established nonlethal intent. D359~17:30 R4 V at(-5,25) adjacent P22 scout2/16 AC13(-10,20); Fenar and Cirren adjacent. Genuine executed Python secrets receipt947cae1114e46292fd0d8bb3c71747a6: main d20=2+7=9 miss; BA blade d20=7+7=14 hit, d4(4)+4=8 psychic, SA2d6(4,4)=8, total16 P22 2→0; nonlethal melee stable unconscious, excess14<16, no massive damage. Actual recovery d4=1h, expected 18:30. V action and BA used, no other resource spent. Combat ended as last hostile subdued. All eight original command-post occupants alive at present, four previously consolidated in western recess, controller bound near doorway, commander/veteran/scout downed stable but not yet bound. Fenar lowers claws, no further V movement, search, binding, interrogation or expenditure authorized/assumed. Cirren retains Silence concentration for immediate aftermath, no new alert. No new harm, no distant report, no warning delivered by previously intercepted trail messenger. Local command neutralized, mast intact/unmanned; documents/dispatch seal/remittance not yet recovered. Separate depot remains active and Mara's courier still en route; no automatic sponsor verification, full regional suppression or payment. Party may now secure casualties, search actual command hut and barracks, disable mast, etc. Owner reconciliation pending.",
+      "before": "P22 active scout2/16HP, seven other field-command occupants subdued.",
+      "after": "All eight local command occupants alive subdued; combat ends, aftermath and evidence pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
