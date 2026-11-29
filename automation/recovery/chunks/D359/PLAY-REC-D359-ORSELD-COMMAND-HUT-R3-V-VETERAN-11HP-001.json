@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+  "base_commit": "d77923147bec97198a35719ce9f97cca5313c3d5",
+  "source_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-TWO-HOSTILES-V-ACTIVE-001",
+  "destination_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+  "source_evidence": "Exact player 'attack bonus attack' authorizes main and bonus Psychic Blade against previously offered veteran P19 with adjacent allies enabling Sneak Attack. R3 V moves from(20,25) inside hut to adjacent unoccupied exterior square approx(-5,25) via existing west doorway, <=30ft, no OA, no crossing hostile space; local tactical movement ruling allocates30ft including doorway turn. Main and bonus melee nonlethal consistent with existing capture tactics. Genuine batch3ddd568114e2372e2e4ba37f42f1f393: main d20 15+7=22 vs AC17 hit, d6(4)+4=8 psychic plus SA2d6(6,4)=10, total18 P19 HP37→19; bonus10+7=17 hits d4(4)+4=8, HP19→11. V action, BA and movement spent, reaction remains, no new limited feature spend, no Vex because Sneak Attack applied. Pause before scout turn; no companion or enemy turns yet. V AS remains0/1 from prior turn. All other facts unchanged.",
+  "pending_action": "D359~17:30 command hut COMBAT R3 V24 completed chosen attacks, V upright approx(-5,25) HP48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated; action BA movement used, reaction remains. P19 Veteran11/58 AC17(-10,30), adjacent V/F/C; P22 Scout16/16 AC13(-10,20) under Command Halt for next turn. Initiative next controller19 skip stable, P22=18 Halt, F16,C12,P19=6,P18=4 skip stable. F49/59 THP0 AC16 HD5/6 Rage0/4 active claws until~17:39 Reckless until next F turn Shift2/3 inactive MP6/6 CLIMB40 Athlete. C41/51 AC19 HD6/6 slots2/1/1 CD1/2 maintains ritual Silence center(15,35) radius20 until~17:39. P18 Knight0/52 stable unconscious unbound(25,25) wake~18:29; controller0/27 stable bound(-5,40) wake18:29. P20 Veteran2/58 and P24 Guard5/11 bound gagged conscious, P23 Guard0/11 stable wake21:02, P21 Scout0/16 stable wake19:16 all western recess(-85,35) unguarded, no escape established. P11 awake1HP bound trail first escape9/DC15 fail no report. Mast intact unmanned, command papers seal and remittance unacquired. LR0/6 purse976gp2sp6cp separate scout1sp, rations12 feed16 D359 daily pending dawn Tamsin accounted. Depot Q/P10/P12 alive1HP six full HP fighters four workers; porter en route original depot evidence/instructions to Mara expected18:50, no delivery/mobilization yet. Mara coach/four horses prior loot waystation; V retains route copy earlier evidence receipt. Crown300 pending verification1300 contingent Coris1100 contingent. Other facts unchanged. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "3ddd568114e2372e2e4ba37f42f1f393",
+        "rolls": [
+          {
+            "id": "D359.hut.R3.V.P19.main.melee_psychic_blade.attack",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D359.hut.R3.V.P19.main.damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D359.hut.R3.V.P19.main.sneak_attack",
+            "sides": 6,
+            "faces": [
+              6,
+              4
+            ]
+          },
+          {
+            "id": "D359.hut.R3.V.P19.bonus.melee_psychic_blade.attack",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D359.hut.R3.V.P19.bonus.damage",
+            "sides": 4,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+      "accepted": true,
+      "evidence": "Exact player 'attack bonus attack' authorizes main and bonus Psychic Blade against previously offered veteran P19 with adjacent allies enabling Sneak Attack. R3 V moves from(20,25) inside hut to adjacent unoccupied exterior square approx(-5,25) via existing west doorway, <=30ft, no OA, no crossing hostile space; local tactical movement ruling allocates30ft including doorway turn. Main and bonus melee nonlethal consistent with existing capture tactics. Genuine batch3ddd568114e2372e2e4ba37f42f1f393: main d20 15+7=22 vs AC17 hit, d6(4)+4=8 psychic plus SA2d6(6,4)=10, total18 P19 HP37→19; bonus10+7=17 hits d4(4)+4=8, HP19→11. V action, BA and movement spent, reaction remains, no new limited feature spend, no Vex because Sneak Attack applied. Pause before scout turn; no companion or enemy turns yet. V AS remains0/1 from prior turn. All other facts unchanged.",
+      "before": "Veteran37/58, V active R3",
+      "after": "Veteran11/58, V action BA movement spent, reaction remains; next scout turn",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md"
+      ]
+    }
+  ]
+}
