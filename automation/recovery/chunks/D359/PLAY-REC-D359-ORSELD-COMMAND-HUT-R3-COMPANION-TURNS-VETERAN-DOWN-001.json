@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-COMPANION-TURNS-VETERAN-DOWN-001",
+  "base_commit": "cf3723eeadb7a17b49d86dccd8824e258210f1d0",
+  "source_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+  "destination_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R4-V-LONE-SCOUT-2HP-001",
+  "source_evidence": "Exact player 'Continue' ends V's completed R3 turn and authorizes adjudication of remaining combat turns, not additional V choices/spending. R3 controller stable skips; P22 Scout obeys previously failed Command Halt and cannot move or act on this turn; effect then ends. F attacks adjacent P19 Veteran11/58 AC17, Rage active, Reckless Attack. Genuine Python secrets batch a0958dcd6b3941a88a3d13afd58a8f98: greataxe flavored double-claw adv4,5 keep5+8=13 miss; Beast Claw adv7,13 keep13+9=22 hit d6(4)+8=12 P19 11→0 stable unconscious by nonlethal melee (no instant death); F moves from(-5,30) to(-5,20) adjacent P22(-10,20), extra Beast Claw adv5,3 keep5+9=14 vs13, d6(6)+8=14 P22 16→2. P19 actual d4 recovery2h due~19:30. F no new Rage/Shift/MP, Reckless vulnerability refreshed through next F turn. C moves from(-10,35) around fallen veteran to(-15,20), adjacent scout and outside active Silence. Demands surrender after other 7 defenders subdued; genuine Python secrets batch6ecf2bd7b99ac2bcb2b9105b56a1ec6f morale WIS d20 13+1=14 vs12, scout refuses. C uses nonlethal melee dagger +5, d20 6+5=11 vs13 miss; no new resource expenditure. C maintains Silence. P19/P18 stable skip turns, R4 begins at V24 active. P22 2/16 AC13 still hostile, not commanded on upcoming turn, no attempt to escape or attack yet since Halt already consumed R3 turn; F and C adjacent. V at(-5,25), approx5ft from P22 under usual grid (can move 5ft if needed), all R4 turn actions refreshed. All seven other command foes alive but incapacitated/surrendered, no automatic disarm/bind of newly fallen P18/P19 or loot. No further alarm/signal, no new arrival or report, no reward. No HP changes or V resource expenditure. Other custody, resource, estate, evidence, transport and mission facts unchanged. Time~17:30.",
+  "pending_action": "D359~17:30 command hut western approach, R4 V24 active, V(-5,25) HP48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated; action BA movement reaction refreshed. P22 Scout2/16 AC13(-10,20), only active hostile, refused surrender morale14/DC12, Halt expired. F(-5,20) adjacent P22 HP49/59 THP0 AC16 HD5/6 Rage0/4 active Beast claws until~17:39 Reckless until next F turn Shift2/3 inactive MP6/6 CLIMB40 Athlete; C(-15,20) adjacent scout HP41/51 AC19 HD6/6 slots2/1/1 CD1/2 maintains ritual Silence center(15,35) radius20 until~17:39. Initiative V24, controller19 skip, P22=18, F16,C12,P19=6 skip,P18=4 skip. P19 Veteran0/58 stable unbound(-10,30) natural wake19:30; P18 Knight0/52 stable unbound(25,25) wake18:29, controller0/27 stable bound(-5,40) wake18:29. P20 Veteran2/58 and P24 Guard5/11 bound gagged conscious, P23 Guard0 stable wake21:02, P21 Scout0 stable wake19:16 all concealed bound western recess(-85,35) unguarded. No escape established. P11 awake1HP bound trail first escape check9/DC15 fail no report. Mast intact unmanned; command records, seal, sleeping bay remittance unacquired. LR0/6 purse976gp2sp6cp scout1sp separate rations12 feed16 D359 daily pending dawn Tamsin accounted. Depot Q/P10/P12 alive1HP six full HP fighters four workers; porter en route original depot evidence and raid instructions to Mara expected18:50 not delivered, Mara coach/four horses prior loot waystation; V retains route copy earlier evidence receipt. Crown300 pending verification1300 contingent Coris1100 conditional. V next action against lone scout. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a0958dcd6b3941a88a3d13afd58a8f98",
+        "rolls": [
+          {
+            "id": "D359.hut.R3.Fenar.P19.double_claw_rend.attack",
+            "sides": 20,
+            "faces": [
+              4,
+              5
+            ]
+          },
+          {
+            "id": "D359.hut.R3.Fenar.P19.beast_claw.attack",
+            "sides": 20,
+            "faces": [
+              7,
+              13
+            ]
+          },
+          {
+            "id": "D359.hut.R3.Fenar.P19.beast_claw.damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D359.hut.R3.Fenar.P22.extra_beast_claw.attack",
+            "sides": 20,
+            "faces": [
+              5,
+              3
+            ]
+          },
+          {
+            "id": "D359.hut.R3.Fenar.P22.extra_beast_claw.damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D359.P19.stable_recovery_hours",
+            "sides": 4,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "6ecf2bd7b99ac2bcb2b9105b56a1ec6f",
+        "rolls": [
+          {
+            "id": "D359.hut.R3.P22.surrender_morale",
+            "sides": 20,
+            "faces": [
+              13
+            ]
+          },
+          {
+            "id": "D359.hut.R3.Cirren.P22.dagger_attack",
+            "sides": 20,
+            "faces": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-HUT-R3-COMPANION-TURNS-VETERAN-DOWN-001",
+      "accepted": true,
+      "evidence": "Exact player 'Continue' ends V's completed R3 turn and authorizes adjudication of remaining combat turns, not additional V choices/spending. R3 controller stable skips; P22 Scout obeys previously failed Command Halt and cannot move or act on this turn; effect then ends. F attacks adjacent P19 Veteran11/58 AC17, Rage active, Reckless Attack. Genuine Python secrets batch a0958dcd6b3941a88a3d13afd58a8f98: greataxe flavored double-claw adv4,5 keep5+8=13 miss; Beast Claw adv7,13 keep13+9=22 hit d6(4)+8=12 P19 11→0 stable unconscious by nonlethal melee (no instant death); F moves from(-5,30) to(-5,20) adjacent P22(-10,20), extra Beast Claw adv5,3 keep5+9=14 vs13, d6(6)+8=14 P22 16→2. P19 actual d4 recovery2h due~19:30. F no new Rage/Shift/MP, Reckless vulnerability refreshed through next F turn. C moves from(-10,35) around fallen veteran to(-15,20), adjacent scout and outside active Silence. Demands surrender after other 7 defenders subdued; genuine Python secrets batch6ecf2bd7b99ac2bcb2b9105b56a1ec6f morale WIS d20 13+1=14 vs12, scout refuses. C uses nonlethal melee dagger +5, d20 6+5=11 vs13 miss; no new resource expenditure. C maintains Silence. P19/P18 stable skip turns, R4 begins at V24 active. P22 2/16 AC13 still hostile, not commanded on upcoming turn, no attempt to escape or attack yet since Halt already consumed R3 turn; F and C adjacent. V at(-5,25), approx5ft from P22 under usual grid (can move 5ft if needed), all R4 turn actions refreshed. All seven other command foes alive but incapacitated/surrendered, no automatic disarm/bind of newly fallen P18/P19 or loot. No further alarm/signal, no new arrival or report, no reward. No HP changes or V resource expenditure. Other custody, resource, estate, evidence, transport and mission facts unchanged. Time~17:30.",
+      "before": "R3 V completed, P19 11HP and P22 16HP hostile.",
+      "after": "P19 stable0, P22 2HP hostile, R4 V active; no party damage/spend.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
