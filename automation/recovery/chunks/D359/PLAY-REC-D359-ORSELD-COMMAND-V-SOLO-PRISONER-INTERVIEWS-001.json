@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-V-SOLO-PRISONER-INTERVIEWS-001",
+  "base_commit": "fa0685cb402f471583d38cbde22cf2bacf9964be",
+  "source_checkpoint": "D359-1815-ORSELD-COMMAND-V-ON-GUARD-COMPANIONS-DISPATCHED-001",
+  "destination_checkpoint": "D359-2115-ORSELD-COMMAND-V-SOLO-INTERVIEWS-ORIGINAL-CHECKS-001",
+  "source_evidence": "Exact player 'V interrogates the prisoners' authorizes individual questioning of all eight existing captives as they awaken; no torture, new promises, release, magic or limited V resource use. D359~18:15–21:15. V stays with captives in sleeping bay, ungags only current interviewee within supervision, restores gags when done, maintains all bindings and separated weapons. Interviews P20/P24 initially, controller/P18/P22 after their known18:29–18:30 natural recovery, P21 after19:16, P19 after19:30, P23 after21:02. Six previously unconscious stable regain1HP at existing times, no new healing/damage. Genuine executed Python secrets batch654c921cf6a1ca940ad063959d8fa318; V Persuasion+7 including Luckstone, no Help/Guidance because companions absent. P20 face13=20/DC16 cooperative, P24 face16=23/DC13 cooperative, controller face2=9/DC18 operational and DC20 sponsor fails, P18 face3=10/DC18 fails, P22 face2=9/DC13 fails, P21 natural20=27/DC13 cooperative, P19 face8=15/DC16 fails, P23 face16=23/DC13 cooperative. Natural20 check not automatic omniscience. P20 confirms deliberate dual-color impersonation and orders received via controller; P21 confirms planned wayhouse attack awaiting provisions, controller communicates with employer; P24/P23 corroborate operation and known command roles. These are additional separate captive accounts consistent with actual Common brief and physical records, not ultimate sponsor identity or independently authenticated approval. Controller refuses further disclosure, says 'You have our papers. What more do you expect me to tell you?' No actual name, new route, order, confession or personal sponsor proof from refused checks. Final proficient Insight d20=10+5=15/DC18 fails to establish concealed motives/omissions; apparent concern about betrayal is impression, not established knowledge. No new V limited feature use; retain original roll totals for immediate player-authorized augmentation (Knack/Commanding Presence/Tactical Assessment/Past Life) if chosen. All eight alive, awake, bound and gagged after questioning, weapons separated, V maintains active guard; no escape attempt or loss adjudicated while watched. No new combat, interrogation of offsite scout, qualifying rest, coin change or reward. V has not received evidence courier or companion/guard response, earlier ETA passed but offsite arrivals and mobilization not yet observed or adjudicated; resolve according to actual elapsed time and route, do not assert delayed delivery or freeze time. Current scene D359~21:15 before daily close, no new provisioning charge yet. Owner reconciliation pending.",
+  "pending_action": "D359~21:15 command post sleeping bay, V alone supervising all eight disarmed bound gagged conscious living captives: P20 Veteran2/58,P24 Guard5/11,P18 Knight1/52,controller1/27,P22 Scout1/16,P21 Scout1/16,P19 Veteran1/58,P23 Guard1/11. All natural recovery timers elapsed, no added healing, escape or injury. Interviews V Persuasion+7: P20 20/DC16, P24 23/DC13, P21 27/DC13, P23 23/DC13 cooperative corroboration of false colors, pending wayhouse operation, controller orders and communications; controller9/DC18/20, P18 10/DC18,P22 9/DC13,P19 15/DC16 fail, Insight15/DC18 fails. No Help/Guidance or limited features spent, immediate correction window for authorized augmentations, no sponsor identity newly verified. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. V retains secured command gear,16gp12sp separate plus scout gear/1sp, purse976gp2sp6cp; rations12 feed16 D359 charge pending LR0/6 dawn Tamsin accounted. C41/51 HD6/6 slots2/1/1 CD1/2 no concentration, F49/59 HD5/6 Rage0/4 Shift2/3 inactive MP6/6, departed18:15 carrying originals and seal plus previous evidence to Mara/authorities. V no receipt or confirmed arrival; earlier porter ETA18:50 not established by actual receipt; companion route 26mi before rest/detours. P11 awake1HP bound unguarded trail last confirmed failed escape; offsite developments not yet observed/adjudicated. Mara/coach/four horses and previous loot last confirmed waystation. Depot Q/P10/P12 alive1HP and six full HP fighters four workers last confirmed, raid not yet verified. Mast intact unmanned, command defeated, target wayhouse2mi south not separately warned; Primordial translation/authentication unresolved. Crown300+1300 and Coris1100 contingent. Next V choice limited-resource augmentation of original checks or other custody action. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-EVIDENCE-ESCORT-DISPATCH-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "654c921cf6a1ca940ad063959d8fa318",
+        "rolls": [
+          {
+            "id": "D359.V.command_interrogation.P20_west_veteran.persuasion",
+            "sides": 20,
+            "faces": [
+              13
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.P24_barracks_guard.persuasion",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.controller.persuasion",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.P18_commander.persuasion",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.P22_south_scout.persuasion",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.P21_mast_scout.persuasion",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.P19_south_veteran.persuasion",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.P23_barracks_guard.persuasion",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D359.V.command_interrogation.compare_accounts.insight",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-V-SOLO-PRISONER-INTERVIEWS-001",
+      "accepted": true,
+      "evidence": "Exact player 'V interrogates the prisoners' authorizes individual questioning of all eight existing captives as they awaken; no torture, new promises, release, magic or limited V resource use. D359~18:15–21:15. V stays with captives in sleeping bay, ungags only current interviewee within supervision, restores gags when done, maintains all bindings and separated weapons. Interviews P20/P24 initially, controller/P18/P22 after their known18:29–18:30 natural recovery, P21 after19:16, P19 after19:30, P23 after21:02. Six previously unconscious stable regain1HP at existing times, no new healing/damage. Genuine executed Python secrets batch654c921cf6a1ca940ad063959d8fa318; V Persuasion+7 including Luckstone, no Help/Guidance because companions absent. P20 face13=20/DC16 cooperative, P24 face16=23/DC13 cooperative, controller face2=9/DC18 operational and DC20 sponsor fails, P18 face3=10/DC18 fails, P22 face2=9/DC13 fails, P21 natural20=27/DC13 cooperative, P19 face8=15/DC16 fails, P23 face16=23/DC13 cooperative. Natural20 check not automatic omniscience. P20 confirms deliberate dual-color impersonation and orders received via controller; P21 confirms planned wayhouse attack awaiting provisions, controller communicates with employer; P24/P23 corroborate operation and known command roles. These are additional separate captive accounts consistent with actual Common brief and physical records, not ultimate sponsor identity or independently authenticated approval. Controller refuses further disclosure, says 'You have our papers. What more do you expect me to tell you?' No actual name, new route, order, confession or personal sponsor proof from refused checks. Final proficient Insight d20=10+5=15/DC18 fails to establish concealed motives/omissions; apparent concern about betrayal is impression, not established knowledge. No new V limited feature use; retain original roll totals for immediate player-authorized augmentation (Knack/Commanding Presence/Tactical Assessment/Past Life) if chosen. All eight alive, awake, bound and gagged after questioning, weapons separated, V maintains active guard; no escape attempt or loss adjudicated while watched. No new combat, interrogation of offsite scout, qualifying rest, coin change or reward. V has not received evidence courier or companion/guard response, earlier ETA passed but offsite arrivals and mobilization not yet observed or adjudicated; resolve according to actual elapsed time and route, do not assert delayed delivery or freeze time. Current scene D359~21:15 before daily close, no new provisioning charge yet. Owner reconciliation pending.",
+      "before": "V alone guarding eight prisoners, six stable unconscious and two conscious.",
+      "after": "All awake under guard; four cooperative, four refused; additional corroboration but no new authenticated sponsor; original failed checks available for explicit augmentation.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
