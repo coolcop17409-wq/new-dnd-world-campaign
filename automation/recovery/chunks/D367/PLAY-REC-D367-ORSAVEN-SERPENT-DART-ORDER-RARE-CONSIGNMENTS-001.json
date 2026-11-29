@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001",
+  "base_commit": "ab85ca1527ab26dcdd71d53defc8f0b8c46b0a20",
+  "source_checkpoint": "D367-1625-ORSAVEN-ALL-CAPTURED-EQUIPMENT-SOLD-001",
+  "destination_checkpoint": "D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001",
+  "source_evidence": "Exact player 'buy serpent dart approaching estate-sale brokers and specialized arms dealers for rare magical equipment' authorizes accepting prior Serpent Dart indicative450gp commission terms if reconfirmed and inquiries/inspection of rare gear, not purchase/hold or deposit on any other piece. D367 late afternoon/evening, after final plate sale at16:25. Breakwater Smithy established D348 qualified specialist quote450gp (150gp deposit/300gp delivery),28 campaign days, one bench slot, no previous reservation. Independent actual renewed availability check predeclared 35% occupied since348, real Python secrets receipt1107210c27796b52db7dd8c38cf756c3 d100=56 >35: slot still available. Maker reconfirms unchanged terms, V accepts binding unique commission for one Serpent Dart, pays150gp from personal purse3671gp5sp6cp→3521gp5sp6cp, outstanding300gp due on satisfactory actual completion/test/delivery, target395 (367+28), no item delivered, no stock duplication, no other purchase. Saddlebag Book One p111 verified prior D348 source mechanics: once/dawn action prime up to1min next hit DC13 CON extra2d8 poison and poisoned1min on failure per original entry; individual physical dart, no transfer of property to inherited sword or Psychic Blades, no unverified additional effects. Stable order ID D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001; one specialist bench reserved, stock owner to record maker commitment rather than ready sale. New rare supplier inquiries through existing Margin & Seal executor and established commercial district arms dealer, distinct actual independent pieces and willing owner authority determined by predeclared successful checks; no old lots revived, no inactive unassigned-city packages bound, no preexisting owner names invented. V Persuasion+7 advantage with Mara meaningful Help and Cirren Guidance, no limited resource use. Margin & Seal faces16,19 keep19+7+Guidance1=27 vsDC14 and22: confirms two actual independently owned pieces from separate estate settlement lots. (1) Cloak of Displacement rare attunement, former retired escort officer's household executor authorized sale to settle estate, physical inspected serviceable original local broker custody, asking3400gp, owner consents outright sale, no hold. 2014 DMG p158, existing source-matched design row in stock.csv (unused UC07 only as design reference, not that package's lot) verified items.json DMG blob6307a1f3a604c4ef3b2a368c3add099494627864. Attack rolls against wearer disadvantage until damage suppresses effect until start next turn; suppressed while incapacitated/restrained/unable to move. Must resolve practical cloak layering with V's existing Cloak of Protection, no assumed stacking. (2) Ring of Evasion rare attunement, separate retired courier estate's heir authorizes sale for funds, local broker custody, asking3000gp, no hold. 2014 DMG p191 verified design row from unused UC09 not physical lot; 3 charges, regain1d3 dawn, reaction when fail Dex save expend1 to succeed instead. (3) specialized arms inquiry advantage9,8 keep9+7+Guidance3=19 vsDC16; retiring military scout consigns one distinct Dagger of Venom rare nonattunement, local arms counter, asking2850gp, no hold, +1 attack/damage, action coat poison for up to1min or until hit, DC15 CON save on next hit or2d10 poison and poisoned1min; once/dawn, physical dagger only, no automatic transfer to V sword or native psychic manifestations. 2014 DMG p161 source-matched existing unused UC11 design not its stock. New stable lot identifiers ORS-D367-RARE-CLOAK-DISPLACEMENT-01 / ORS-D367-RARE-RING-EVASION-01 / ORS-D367-RARE-DAGGER-VENOM-01; all new actual offers as of D367 distinct source provenance; local broker ordinary owner-authorized consignments, no duplicate or prep package consumption, no unchosen rare item purchases or holds, ask amounts newly DM adjudicated within rare band not negotiated discount. Suggested review D388 (21d) for each open rare consignment, no scheduled market rollover claimed. Actual D367~18:00 after ordinary local contacts, no overnight yet, no new estate/quest/correspondence results. All resources unchanged. Full owner stock/dealer/event and financial reconciliation pending.",
+  "pending_action": "D367~18:00 Orsaven, V/C/F/Mara together, Copper Hart one night D367→368 prepaid, coach/four healthy horses stabled. Personal purse3521gp5sp6cp after150gp Serpent Dart deposit, order one original via Breakwater specialist target395,300gp balance due upon delivery, not yet owned. Rare offers: Margin & Seal two independent authorized estate consignments Cloak of Displacement3400gp and Ring of Evasion3000gp, specialized commercial arms dealer Dagger of Venom2850gp, all unpurchased/unheld. All captured mundane gear sold, own/equipped/magic gear intact. Rations6 feed8 D367 covered inn, dawn Tamsin accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3, sword/Galepierce, Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 Athlete THP0. LR2/6 no new night. Frontier original evidence in Ossent custody, certified copies/receipt retained, Crown300+1300 claim accepted for forwarding, actual dispatch/receipt/payment pending; Coris300+800 contingent no reply. D347 sealed counterproposal uncollected/unratified, toll-fort final status unconfirmed. Other estate/case/communications unchanged. V next choice rare item inspection/negotiation/purchase or city evening. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D367-ORSAVEN-RETAINED-PLATE-SOLD-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "1107210c27796b52db7dd8c38cf756c3",
+        "rolls": [
+          {
+            "id": "D367.Serpent_Dart.maker_slot_availability",
+            "sides": 100,
+            "faces": [
+              56
+            ]
+          },
+          {
+            "id": "D367.Margin_and_Seal.rare_supplier_inquiry.persuasion",
+            "sides": 20,
+            "faces": [
+              16,
+              19
+            ]
+          },
+          {
+            "id": "D367.Margin_and_Seal.guidance",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D367.specialized_arms_dealer.rare_supplier_inquiry.persuasion",
+            "sides": 20,
+            "faces": [
+              9,
+              8
+            ]
+          },
+          {
+            "id": "D367.specialized_arms_dealer.guidance",
+            "sides": 4,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001",
+      "accepted": true,
+      "evidence": "Confirmed specialist availability roll56, accepts same450gp commission terms,150gp paid once,300gp due delivery target395.",
+      "before": "Indicative prior quote, no order, purse3671gp5sp6cp.",
+      "after": "Unique accepted maker order, purse3521gp5sp6cp, no item delivery.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md",
+        "trackers/csv/v/v-inventory.csv",
+        "data/characters/events.csv",
+        "trackers/csv/magic-shops/dealers.csv",
+        "trackers/csv/magic-shops/events.csv",
+        "trackers/csv/magic-shops/stock.csv"
+      ]
+    },
+    {
+      "event_id": "D367-ORSAVEN-RARE-ESTATE-ARMS-CONSIGNMENTS-001",
+      "accepted": true,
+      "evidence": "Actual successful broker/arms inquiries totals27 and19 uncover three distinct owner-authorized local offers with stable lot IDs and terms in source_evidence; no purchase, no unassigned package activation.",
+      "before": "No live rare offers in inspected Orsaven stock.",
+      "after": "Cloak3400, Ring3000, Dagger2850 ready sale offers, review suggested388, no hold or spend.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/magic-shops/dealers.csv",
+        "trackers/csv/magic-shops/events.csv",
+        "trackers/csv/magic-shops/stock.csv"
+      ]
+    }
+  ]
+}
