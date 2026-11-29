@@ -3,8 +3,8 @@
   "lane": "estates",
   "status": "partial",
   "source_commit": "8bd32d61304e18eb47dadc2dab9362a6d2416855",
-  "verified_commit": "a267975dfa365c41f49d9cda449a2a76f90fdf15",
-  "summary": "At the verified Day367 ~16:25 cutoff, the sill/pad installation was completed on Days357–359 and the remaining6gp labor payment was posted Day359. The supervised Day359 loaded retest failed (d20 face6 +4 =10 vs DC12), so the four-place indoor hall remains closed. Hessa's actual 30gp payday was paid on Day362 for workdays356–360 and362; the five actual workdays363–367 accrued25gp due Day369. Estate audit output on this commit reports Silverward cash276.20gp, actual liabilities25.00gp, available251.20gp and receivables0.00gp from the journaled scope; source findings were empty.",
+  "verified_commit": "b9deab65f6f78e667ca59816e4b193e043794de7",
+  "summary": "Exact owner readback and the Day 367 estate replay confirm the Silverward sill/pad installation was completed Days 357–359 and the remaining 6 gp labor paid Day 359. The supervised loaded retest failed Day 359 (face 6 + 4 = 10 vs DC 12), so the indoor hall remains closed. Hessa's actual 30 gp payday was paid Day 362 for workdays 356–360 and 362; 25 gp accrued for actual workdays 363–367, due Day 369. Ledger replay reports Silverward cash 276.20 gp, liabilities 25.00 gp, available 251.20 gp, receivables 0.00 gp. No additional Silverward income is inferred.",
   "owner_refs": [
     "data/estate/events.csv",
     "data/characters/events.csv",
@@ -19,6 +19,6 @@
     "data/estate/events.csv#D367-SW-WAGE-367",
     "data/estate/fixed-assets.csv#D356-EST-SW-HALL"
   ],
-  "blocker": "The indoor hall remains unsafe/uncertified after the failed Day359 load test. No qualified structural engineer inspection or priced corrective scope is present. Daily post-Day356 commercial/service receipts and operating legs are not fully reconciled; the posting interval remains PARTIAL. Mineral rights/sample authority also remain separate and unresolved.",
-  "next_trigger": "On or after Day368, Hessa should secure the first feasible qualified structural engineer contact, inspection, specific corrective scope, cost and earliest slot. Keep the indoor hall closed until repair and a new passed acceptance. Reconcile actual daily receipts, costs and customer follow-through through the live cutoff; pay the25gp Day363–367 liability on the established Day369 payday."
+  "blocker": "The indoor hall remains unsafe/uncertified after the failed Day 359 load test. No qualified structural engineer inspection or priced corrective scope is present. Daily post-Day356 Silverward customer contacts/receipts and operating legs are not fully reconciled; the posting interval remains PARTIAL. Mineral rights/sample authority remain separately unresolved.",
+  "next_trigger": "On or after Day 368, Hessa should secure the first feasible qualified structural engineer contact, inspection, specific corrective scope, cost and earliest work slot. Keep the indoor hall closed pending repair and a new passed acceptance. Continue source-supported daily receipts/customer follow-through through the cutoff; pay the 25 gp Day363–367 liability on Day 369."
 }
