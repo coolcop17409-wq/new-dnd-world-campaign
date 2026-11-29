@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+  "base_commit": "6b6e8354a691ab170f18eb9f7fe9313ba9fcd8cd",
+  "source_checkpoint": "D359-2115-ORSELD-COMMAND-V-SOLO-INTERVIEWS-ORIGINAL-CHECKS-001",
+  "destination_checkpoint": "D359-2115-ORSELD-COMMAND-SOLO-INTERVIEWS-SPONSOR-TESTIMONY-AUGMENTED-001",
+  "source_evidence": "Exact player 'Use superiority dice, knack, and past if needed' authorizes immediate augmentation of the five unresolved original D359 solo prisoner interview checks, prioritizing controller sponsor threshold20, commander18, comparative Insight18, southern veteran16, southern scout13; no new d20 rerolls, coercive magic, torture, promises, release, or unrelated expenditure. Original base totals remain controller9, commander10, Insight15, P19 veteran15, P22 scout9. Genuine executed Python secrets receipt batch2a4e405f1eb565923a6a910e89f763d7: controller Commanding Presence d8=3, Knowledge from a Past Life d6=4, successful Psi-Bolstered Knack d6=5 yields9+3+4+5=21, meets DC18 operations and DC20 sponsor testimony. Commander CP d8=2, Knack d6=3 insufficient (not spent/applied), Past Life d6=1 gives10+2+1=13 vs18 fails. Comparative Insight Tactical Assessment d8=5 raises15→20 vs18 succeeds. Southern veteran CP d8=5 raises15→20 vs16 succeeds. Southern scout Knack d6=2 insufficient (not spent/applied), Past Life d6=3 raises9→12 vs13 fails. No second Knack attempt on same check, no reroll or use of failed bonus dice as damage/other bonus. Four superiority dice expended4→0, one successful Psi die4→3, three Past Life uses3→0. No other resource change. Controller's successful testimony explicitly identifies Veyran Service Directorate's western field-operation liaison as source of instructions and funding, with controller responsible for translating those instructions into Hollow Pennant operational orders and quartermaster handling provisions/payment. He acknowledges deliberate alternating Ossent/Crownsunder colors and intended civilian wayhouse attack to provoke mutual retaliation and divert both governments, confirms orders/remittance and actual dispatch seal seized are associated with that liaison's orders, not forged papers of actual Ossent/Crownsunder authorities. He does not establish a specific higher official's personal authorization or claim to have met First Marshal Vask. No invented named liaison or unseen document; evidence consistent with existing prepared command records and actual quartermaster surface-thought clue. P19 southern veteran corroborates field controller as operational authority and that the soldiers knew the wayhouse attack was deliberate false attribution; does not have independent sponsor-level knowledge. Commander and southern scout remain unwilling to disclose more, no force or new interrogation check. Successful comparative Insight20 identifies controller's tendency to minimize his personal culpability and the separation of his actual sponsor-level knowledge from other soldiers' limited knowledge; does not magically establish total truthfulness or secret names. Physical originals already entrusted to Cirren and being transported, testimony complements actual matched seal/remittance/brief and untranscribed Primordial instructions; exact high-level authorization and commission verification remain pending, no final payment or automatic proof of Rhelka/Vask personally ordering specific attacks. Immediate augmentation of already-played interviews at D359~21:15, no extra elapsed travel/wake/escape/custody change. All8 bound living conscious captives remain supervised by V. No offsite receipt, raid or arrival adjudicated. No new rest, injury, coin or other changes. V next decision.",
+  "pending_action": "D359~21:15 field command sleeping bay V alone supervising eight disarmed bound gagged conscious living prisoners P20 Veteran2/58,P24 Guard5/11,P18 Knight1/52,controller1/27,P22 Scout1/16,P21 Scout1/16,P19 Veteran1/58,P23 Guard1/11. Original solo interviews augmented at explicit player request: controller21/DC20 and P19 veteran20/DC16 now cooperate; commander13/DC18 and P22 scout12/DC13 remain refusals; comparative Insight20/DC18 succeeds. Controller confirms Directorate western field-operation liaison as sponsor/instruction/funding channel, own operational orders and quartermaster supply/payment role, deliberate false-color attacks and intended civilian wayhouse provocation, seized records and seal associated with actual liaison. P19 confirms deliberate operation/controller authority; Insight detects self-serving minimization, no automatic certainty or exact higher official responsibility. Original command documents/Primordial instructions, Common brief, seal/remittance, earlier evidence traveling with C/F; earlier depot originals with porter, no delivery verified. V48/48 AC19 HD4/7(4d8) MP7/7 Sup0/4 Psi3/6 PastLife0/3 PsiRecovery1/1 AS0/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. V retains secured command gear and separate16gp12sp, scout gear/1sp separate, purse976gp2sp6cp; party rations12 feed16 D359 charge pending LR0/6 dawn Tamsin accounted. C41/51 HD6/6 slots2/1/1 CD1/2 no concentration, F49/59 HD5/6 Rage0/4 Shift2/3 inactive MP6/6 departed18:15 with originals, route26mi, no confirmed arrival. Earlier porter expected waystation18:50, receipt not verified; Mara coach/four horses and previous loot last confirmed waystation. Depot Q/P10/P12 alive1HP and six full HP fighters four laborers last confirmed, P11 awake1HP bound trail last failed escape, no confirmed later report or raid. Mast intact unmanned, command defeated, target wayhouse2mi south not separately warned; Primordial translation and final authentication/official assessment unresolved. Crown300+1300 and Coris1100 contingent, no payment. Next V custody decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-V-SOLO-PRISONER-INTERVIEWS-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "2a4e405f1eb565923a6a910e89f763d7",
+        "rolls": [
+          {
+            "id": "D359.V.controller.presence",
+            "sides": 8,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D359.V.controller.past_life",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D359.V.controller.psi_knack",
+            "sides": 6,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D359.V.P18_commander.presence",
+            "sides": 8,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D359.V.P18_commander.psi_knack",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D359.V.P18_commander.past_life",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D359.V.compare_accounts.assessment",
+            "sides": 8,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D359.V.P19_south_veteran.presence",
+            "sides": 8,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D359.V.P22_south_scout.psi_knack",
+            "sides": 6,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D359.V.P22_south_scout.past_life",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+      "accepted": true,
+      "evidence": "Exact player 'Use superiority dice, knack, and past if needed' authorizes immediate augmentation of the five unresolved original D359 solo prisoner interview checks, prioritizing controller sponsor threshold20, commander18, comparative Insight18, southern veteran16, southern scout13; no new d20 rerolls, coercive magic, torture, promises, release, or unrelated expenditure. Original base totals remain controller9, commander10, Insight15, P19 veteran15, P22 scout9. Genuine executed Python secrets receipt batch2a4e405f1eb565923a6a910e89f763d7: controller Commanding Presence d8=3, Knowledge from a Past Life d6=4, successful Psi-Bolstered Knack d6=5 yields9+3+4+5=21, meets DC18 operations and DC20 sponsor testimony. Commander CP d8=2, Knack d6=3 insufficient (not spent/applied), Past Life d6=1 gives10+2+1=13 vs18 fails. Comparative Insight Tactical Assessment d8=5 raises15→20 vs18 succeeds. Southern veteran CP d8=5 raises15→20 vs16 succeeds. Southern scout Knack d6=2 insufficient (not spent/applied), Past Life d6=3 raises9→12 vs13 fails. No second Knack attempt on same check, no reroll or use of failed bonus dice as damage/other bonus. Four superiority dice expended4→0, one successful Psi die4→3, three Past Life uses3→0. No other resource change. Controller's successful testimony explicitly identifies Veyran Service Directorate's western field-operation liaison as source of instructions and funding, with controller responsible for translating those instructions into Hollow Pennant operational orders and quartermaster handling provisions/payment. He acknowledges deliberate alternating Ossent/Crownsunder colors and intended civilian wayhouse attack to provoke mutual retaliation and divert both governments, confirms orders/remittance and actual dispatch seal seized are associated with that liaison's orders, not forged papers of actual Ossent/Crownsunder authorities. He does not establish a specific higher official's personal authorization or claim to have met First Marshal Vask. No invented named liaison or unseen document; evidence consistent with existing prepared command records and actual quartermaster surface-thought clue. P19 southern veteran corroborates field controller as operational authority and that the soldiers knew the wayhouse attack was deliberate false attribution; does not have independent sponsor-level knowledge. Commander and southern scout remain unwilling to disclose more, no force or new interrogation check. Successful comparative Insight20 identifies controller's tendency to minimize his personal culpability and the separation of his actual sponsor-level knowledge from other soldiers' limited knowledge; does not magically establish total truthfulness or secret names. Physical originals already entrusted to Cirren and being transported, testimony complements actual matched seal/remittance/brief and untranscribed Primordial instructions; exact high-level authorization and commission verification remain pending, no final payment or automatic proof of Rhelka/Vask personally ordering specific attacks. Immediate augmentation of already-played interviews at D359~21:15, no extra elapsed travel/wake/escape/custody change. All8 bound living conscious captives remain supervised by V. No offsite receipt, raid or arrival adjudicated. No new rest, injury, coin or other changes. V next decision.",
+      "before": "Five original failed checks, V Sup4 Psi4 Past3, eight captives in custody.",
+      "after": "Controller and veteran cooperate, Insight succeeds; two refusals remain; Sup0 Psi3 Past0, no extra time or custody changes.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "trackers/csv/v/v-character.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
