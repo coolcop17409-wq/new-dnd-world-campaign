@@ -33,4 +33,4 @@ Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted O
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ESTATE-WT-D367-20261129-1047 | owner=Estate Ledger Updates | claimed_UTC=2026-11-29 10:47:49 UTC | base_commit=e58cdbad012353f34ba4b9f35b11facb4c218acd | scope=post verified Day359 failed safety gate, supported Silverward capital/payroll legs, partial D357–367 coverage, update D338/D344 receipts
+CAMPAIGN_WRITER | state=IDLE | token=ESTATE-WT-D367-20261129-1047 | owner=Estate Ledger Updates | released_UTC=2026-11-29 11:24:30 UTC | owner_commit=a267975dfa365c41f49d9cda449a2a76f49fdf15 | outcome=verified partial Silverward postings; estate Days357–367 and D338/D344 follow-through remain open

@@ -3,8 +3,8 @@
   "lane": "estates",
   "status": "partial",
   "source_commit": "8bd32d61304e18eb47dadc2dab9362a6d2416855",
-  "verified_commit": "1b6297f538f3f1a14c114f1ea7eddf6cc376b0ef",
-  "summary": "Tower's omitted Day335 handover cash has been reconstructed as one completed former-regime net surplus of 3,323.20gp. The six overdue payroll liabilities (staff 172.80gp and Voss 82.00gp net of the earlier commission credits) were settled once at the Day356 ~19:35 correction cutoff. Independent replay now shows Tower cash/available 3,068.40gp, liabilities0, receivables0. This is inherited Tower cash, not V's contribution or new business income. Cash comfortably covers one full modeled six-day cost of119.60gp even with no new receipts; this is not booked as spending. The first partial-period actual tax filing remains Day360, and next payroll Day362. Tower still needs repeatable service volume for sustainable operating profit. Silverward remains partial with its own cash, obligations, safe-service and mineral-right dependencies.",
+  "verified_commit": "a267975dfa365c41f49d9cda449a2a76f90fdf15",
+  "summary": "At Day367 ~16:25, the verified Silverward ledger shows cash276.20gp, liabilities25.00gp and available251.20gp after the supported Day359 labor payment and Day362 Hessa payday; the room remains closed after the failed load test. The Tower's corrected inherited coffer remains3068.40gp as last verified on Day356; no post-Day356 Tower operating/tax legs are in this update. The annual voluntary-residency model includes workforce wage-income tax in projected recurring revenue, but it is a forecast, not collected cash. The Day360 partial actual tax filing and subsequent Tower trading/payroll results are not reconciled here. Ancestral-seat site progress remains unverified past the Day356 report; no arrival or site access is assumed.",
   "owner_refs": [
     "data/estate/operational-checkpoint.csv#D356-EST-REGIONAL",
     "data/estate/operational-checkpoint.csv#D356-EST-WT-FOLLOW",
@@ -28,8 +28,12 @@
     "data/estate/events.csv#D356-WT-PAY-STAFF-355",
     "data/estate/events.csv#D356-WT-PAY-VOSS-355",
     "data/estate/operational-checkpoint.csv#D356-WT-COFFER-RECON-001",
-    "data/estate/operational-checkpoint.csv#D356-WT-COVERAGE-CORR-001"
+    "data/estate/operational-checkpoint.csv#D356-WT-COVERAGE-CORR-001",
+    "data/estate/operational-checkpoint.csv#D367-SW-OPERATIONS-PARTIAL-001",
+    "data/estate/operational-checkpoint.csv#D367-SW-ENGINEER-INSPECTION-001",
+    "data/estate/events.csv#D367-SW-PAY-362",
+    "data/estate/operational-checkpoint.csv#D356-WT-OPERATING-SCHEDULE-001"
   ],
-  "blocker": "Silverward remains unresolved: quoted sill labor is scheduled Days357–359; do not pay before performance, retest Day359, and open indoor work only after a passing safety result. Its actual5gp Hessa wage liability is due Day362. Mine rights/access remain pending specific registry and holder consent. Tower cash is no longer the blocker, but sustainable Tower operating profitability is not established; actual booked work and six-day costs must be settled.",
-  "next_trigger": "At the next elapsed run, complete Silverward's scheduled sill stage if performed and pay its6gp only on completion; retest Day359 and pursue actual conditional indoor customer terms only if safe. Tower: resolve actual booked Day357 commissions/services and reconcile; file only actual partial-period tax on Day360; pay actual work on Day362."
+  "blocker": "Tower's Day360 actual partial-period tax filing, receipts, payroll/upkeep and daily commercial outcomes remain unposted after the last verified Day356 coffer; the annual income-tax amounts are projections only. The Ancestral Seat still has no evidenced post-Day356 inspector arrival or site-access report; survey/arcane estimates are not authorization or expense. Full estate accounting through Day367 remains partial.",
+  "next_trigger": "First retrieve and process the actual Tower taxpayer/receipt record and day-by-day postings at the next eligible run; do not treat projected tax as cash. On/after Day368, obtain Hessa's actual status or receive the inspector's physical arrival/site report before scheduling seat work. No site spending or Silverward cash diversion without separate authority."
 }
