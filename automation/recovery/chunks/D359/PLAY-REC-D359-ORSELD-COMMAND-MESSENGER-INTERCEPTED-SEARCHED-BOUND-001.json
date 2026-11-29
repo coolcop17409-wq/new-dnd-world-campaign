@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+  "base_commit": "cd06c45d33c3cfb3ef2028829e2ca8ac3104df88",
+  "source_checkpoint": "D359-1405-ORSELD-COMMAND-TRAIL-APPROACHING-SCOUT-OBSERVED-001",
+  "destination_checkpoint": "D359-1410-ORSELD-COMMAND-MESSENGER-BOUND-SEARCHED-001",
+  "source_evidence": "Player exact 'We need to intercept and take him out' authorizes ambushing the actual approaching scout and incapacitating him, not a new remote attack or killing unconscious prisoners. Subsequent exact 'Search and tie em up' authorizes searching, disarming and binding him. D359~14:05–14:10 on wooded switchback about4.9 trail miles beyond depot,3.1 miles short of field command. V/C/F wait until P11 within15ft of V/F and20ft of C. Group Stealth DC15 genuine Python batch559ab05a47e77ad0e0b4cf6f27d20685 V3+11=14,C boots adv6,17 keep17+2=19,F1+5=6, failure; P11 notices approach before ambush, not surprised. Initiative same genuine batch C13+2=15,F12+2=14,P11 5+2=7,V1+5=6. C independently casts Command 'Halt' first-level slot, P11 Wisdom13+1=14 vsDC16 fails, C slots1st4→3. F moves into melee, two Reckless greataxe attacks narrated double-claw rend, no Rage or Shift, genuine batchff13162ab6fd7edf856727f62f14c255: adv4,9 keep9+8=17 hits AC13, d12(4)+5=9 P11 16→7; adv3,3 +8=11 miss. P11 obeys Halt on his turn, no movement/action. V moves into melee beside F, genuine batchd44d397135ead8971e627c73dd411d15 d20 9+7=16 hit; psychic d6(3)+4=7 plus Sneak Attack2d6(1,5)=6 total13 P11 7→0, nonlethal melee knockout stable; excess6<16, no death save. No bonus attack or additional damage rolled. Same genuine batch d4=3h natural recovery at approximately17:06; no actual awakening yet. No party injury or V/F limited feature spend. F moves scout into shaded undergrowth off trail; on player's subsequent instruction searches and uses ordinary scout belt/pack cord to bind wrists/ankles, no personal rope expenditure or contested check; stable unconscious alive, not abandoned or handed off yet. Recover standard Scout leather armor1, shortsword1, longbow1, quiver1 with uncounted ordinary arrows, 1sp personal coin from genuine minor coin roll batchda902f3beff1bbfd052fb25f79af2daa d6=1; held as seized property separate from V purse, no sale. No written dispatch or orders recovered; newly adjudicated messenger intended verbal warning, does not prove sponsor. No interrogation, forced awakening, automatic permanent incapacitation, new enemy or signal. All other custody and travel facts unchanged. P11 existing depot fighter detached, warning intercepted before reaching command; command still no report from him, no omniscient response. V next choice whether continue, arrange custody, or await recovery.",
+  "pending_action": "D359~14:10 wooded switchback on field-command trail approx4.9 miles beyond old Orseld toll-fort,3.1 miles short of command. P11 Scout0/16 stable unconscious, disarmed, wrists/ankles bound with own cord, shaded undergrowth under party supervision, expected natural 1HP recovery~17:06 (d4=3h), no written dispatch. Recovered leather armor1, shortsword1,longbow1,quiver/arrows uncounted,1sp seized separately, transport/disposition pending. V/C/F present, combat ended, no report delivered by scout, no new enemy observed. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots3/1/1 CD1/2 no concentration. F59/59+8THP AC16 HD5/6 Rage2/4 inactive Shift2/3 inactive MP6/6 CLIMB40 Athlete, Reckless exposure no further combat. LR0/6 purse976gp2sp6cp excluding scout1sp, rations12 feed16 D359 daily charge pending dawn Tamsin accounted. Voluntary porter departed10:50 with original depot documents and V instructions to Mara to seek lawful Ossent raid/rescue/seizure, expected waystation~18:50 not delivered; V retains route copy and previous evidence originals/receipt. Mara coach/four healthy horses and earlier loot at waystation, no mobilization yet. Depot P9/P13/P14/P15/P16/P17 full HP, P10/P12 awake1HP,Q stable0 until~14:27; four laborers intact. Command7+controller unchanged, no actual warning received or attack clock. Prior camp seven handed to Ossent authority one dead. Crown300 pending verification1300 sponsor conditional Coris1100 conditional; other records unchanged. Next V custody/travel decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-EVIDENCE-DISPATCH-COMMAND-TRAIL-MESSENGER-OBSERVED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "batch_id": "559ab05a47e77ad0e0b4cf6f27d20685",
+        "generator": "python.secrets.randbelow",
+        "rolls": "Stealth V3 C6,17 F1; initiative C13 F12 P11 5 V1"
+      },
+      {
+        "batch_id": "ff13162ab6fd7edf856727f62f14c255",
+        "generator": "python.secrets.randbelow",
+        "rolls": "Command WIS13; Fenar attacks advantage4,9 damage d12=4; advantage3,3 miss"
+      },
+      {
+        "batch_id": "d44d397135ead8971e627c73dd411d15",
+        "generator": "python.secrets.randbelow",
+        "rolls": "V melee d20=9, d6 damage3, SA1,5; recovery d4=3h"
+      },
+      {
+        "batch_id": "da902f3beff1bbfd052fb25f79af2daa",
+        "generator": "python.secrets.randbelow",
+        "rolls": "Scout coin d6=1sp"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+      "accepted": true,
+      "evidence": "Player exact 'We need to intercept and take him out' authorizes ambushing the actual approaching scout and incapacitating him, not a new remote attack or killing unconscious prisoners. Subsequent exact 'Search and tie em up' authorizes searching, disarming and binding him. D359~14:05–14:10 on wooded switchback about4.9 trail miles beyond depot,3.1 miles short of field command. V/C/F wait until P11 within15ft of V/F and20ft of C. Group Stealth DC15 genuine Python batch559ab05a47e77ad0e0b4cf6f27d20685 V3+11=14,C boots adv6,17 keep17+2=19,F1+5=6, failure; P11 notices approach before ambush, not surprised. Initiative same genuine batch C13+2=15,F12+2=14,P11 5+2=7,V1+5=6. C independently casts Command 'Halt' first-level slot, P11 Wisdom13+1=14 vsDC16 fails, C slots1st4→3. F moves into melee, two Reckless greataxe attacks narrated double-claw rend, no Rage or Shift, genuine batchff13162ab6fd7edf856727f62f14c255: adv4,9 keep9+8=17 hits AC13, d12(4)+5=9 P11 16→7; adv3,3 +8=11 miss. P11 obeys Halt on his turn, no movement/action. V moves into melee beside F, genuine batchd44d397135ead8971e627c73dd411d15 d20 9+7=16 hit; psychic d6(3)+4=7 plus Sneak Attack2d6(1,5)=6 total13 P11 7→0, nonlethal melee knockout stable; excess6<16, no death save. No bonus attack or additional damage rolled. Same genuine batch d4=3h natural recovery at approximately17:06; no actual awakening yet. No party injury or V/F limited feature spend. F moves scout into shaded undergrowth off trail; on player's subsequent instruction searches and uses ordinary scout belt/pack cord to bind wrists/ankles, no personal rope expenditure or contested check; stable unconscious alive, not abandoned or handed off yet. Recover standard Scout leather armor1, shortsword1, longbow1, quiver1 with uncounted ordinary arrows, 1sp personal coin from genuine minor coin roll batchda902f3beff1bbfd052fb25f79af2daa d6=1; held as seized property separate from V purse, no sale. No written dispatch or orders recovered; newly adjudicated messenger intended verbal warning, does not prove sponsor. No interrogation, forced awakening, automatic permanent incapacitation, new enemy or signal. All other custody and travel facts unchanged. P11 existing depot fighter detached, warning intercepted before reaching command; command still no report from him, no omniscient response. V next choice whether continue, arrange custody, or await recovery.",
+      "before": "Party observed approaching scout 120ft away.",
+      "after": "Scout stable bound and searched, warning intercepted, C spent one first-level slot, gear and 1sp held separately.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md",
+        "trackers/csv/cirren/cirren-character.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
