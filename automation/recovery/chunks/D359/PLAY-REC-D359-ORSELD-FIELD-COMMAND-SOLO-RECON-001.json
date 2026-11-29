@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-FIELD-COMMAND-SOLO-RECON-001",
+  "base_commit": "c4a1e698f755a9ee1abecd6d1ab928c53b01561d",
+  "source_checkpoint": "D359-1615-ORSELD-FIELD-COMMAND-EXTERIOR-OBSERVED-001",
+  "destination_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
+  "source_evidence": "Exact player 'Let’s get close but out of sight. I’ll get intel quietly' authorizes screened group approach and V solo quiet exterior reconnaissance, not breach, attack, spell, spending or surrender. D359~16:15–16:35 V/C/F use actual intervening rock/woodland terrain to approach concealed boulders approx(-45,-75) relative southern ramp(0,0), ~87ft from ramp; no exposed crossing or extra group Stealth assumed, C/F wait willingly while V scouts. Predeclared V Stealth+11 vs scout passive15, actual Python secrets batch f36f9c06fb20cd1e2e3908e804076391 d20 7+11=18 succeeds; conditional Perception+5 DC13 approaches/structures, DC16 count exposed defenders, DC19 identify occupants' activity via actual openings, d20 natural20+5=25 succeeds all. Natural20 ability check not automatic success beyond DC. V circles wooded slope and west perimeter, observes fixed western footpath20ft wide at(-60,40) with second veteran-type defender, southern ramp20ft wide(0,0) with P19 veteran-type at(20,0,z10) and P22 scout-type near overlook, P21 scout-type at mastbase(20,55), two guards at sleeping bay(-30,40), and two hut occupants visible through ordinary doorway over observation interval: heavily armored apparent commander P18 and less-armored man with papers consistent with controller C, specific identities unconfirmed. V obtains credible count8 armed/command figures, no exact statblock or magical knowledge. Existing terrace120x80, hut40x30 centered(20,30), sleeping bay and signal mast with raised signals/halyard, two approaches; no third secret entry or invented defenses. From exterior cover near ordinary command-hut opening hears fragment 'No provisions, no march. Keep the signal ready.' This is independent visible/audible local evidence of existing waiting for supply, not proof of awareness of actual camp/depot losses, guaranteed timetable, next target identity or new attack order. No actual deployment/attack clock, no delivered warning, no confirmation of sponsor or original orders; no record examined or seized. V returns to C/F at screened boulders by~16:35, reports observations. No new combat or initiative, no alarm noticed, no Guidance cast because audible spell and reconnaissance duration incompatible with meaningful safe timing, no limited feature use, no injury/time beyond stated. P11 remains bound unguarded stable0/16 until expected17:06, no escape/recovery yet; porter still en route original depot papers/instructions to Mara expected18:50, no receipt or raid mobilized. Fixed command roster P18 Knight52 AC18 and controller Spy27 AC12 hut, P19/P20 Veterans58 AC17 south overlook/west path, P21/P22 Scouts16 AC13 mast/overlook, P23/P24 Guards11 AC16 bay, all full health no reassignment. No new supplies or remote knowledge. All previous counters and custody unchanged. V next tactical choice at covered approach. Owner reconciliation pending.",
+  "pending_action": "D359~16:35 field command exterior, V/C/F reunited concealed behind boulders approx(-45,-75) ~85–90ft SW of southern ramp. V solo recon Stealth18 vs15 success, Perception25 vs13/16/19 succeeds, no alarm observed. Observed eight figures: southern overlook veteran+scout, western path veteran, mast scout, sleeping bay2 guards, hut2 occupants (heavily armored apparent commander and papers-associated likely controller, identities unconfirmed). Audible 'No provisions, no march. Keep the signal ready.' Supplies pending, no actual attack deployment/deadline or delivered warning. Known two approaches, terrace120x80, south ramp20ft(0,0), western footpath20ft(-60,40), mast(20,55,z20), hut40x30 centered(20,30), bay(-30,40); no entry yet. Fixed private P18 Knight52 AC18/C Spy27 AC12 hut, P19 Veteran58 AC17 south overlook(20,0,z10), P20 Veteran58 AC17 westpath, P21 Scout16 AC13 mastbase, P22 Scout16 AC13 overlook, P23/P24 Guards11 AC16 bay. V48/48 AC19 HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots3/1/1 CD1/2 no concentration; F59/59+8THP AC16 HD5/6 Rage2/4 inactive Shift2/3 inactive MP6/6 CLIMB40 Athlete. LR0/6 purse976gp2sp6cp excluding separate scout1sp, rations12 feed16 D359 charge pending dawn Tamsin accounted. Scout P11 stable bound left unguarded natural1HP recovery~17:06; seized armor1 bow1 shortsword1 quiver/arrows1sp separately carried. Depot Q,P10,P12 alive1HP and P9/P13/P14/P15/P16/P17 full, workers unharmed, no new deployment. Porter en route to Mara originals/instructions expected18:50 not received, Mara coach/four horses/prior loot waystation. V retained route copy earlier evidence/receipt; Crown300 pending verification1300 contingent Coris1100 contingent. No sponsor authentication or command papers acquired. Next V decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-FIELD-COMMAND-APPROACH-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f36f9c06fb20cd1e2e3908e804076391",
+        "rolls": [
+          {
+            "id": "D359.V.field_command.solo_recon.stealth",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D359.V.field_command.solo_recon.perception",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-FIELD-COMMAND-SOLO-RECON-001",
+      "accepted": true,
+      "evidence": "Exact player 'Let’s get close but out of sight. I’ll get intel quietly' authorizes screened group approach and V solo quiet exterior reconnaissance, not breach, attack, spell, spending or surrender. D359~16:15–16:35 V/C/F use actual intervening rock/woodland terrain to approach concealed boulders approx(-45,-75) relative southern ramp(0,0), ~87ft from ramp; no exposed crossing or extra group Stealth assumed, C/F wait willingly while V scouts. Predeclared V Stealth+11 vs scout passive15, actual Python secrets batch f36f9c06fb20cd1e2e3908e804076391 d20 7+11=18 succeeds; conditional Perception+5 DC13 approaches/structures, DC16 count exposed defenders, DC19 identify occupants' activity via actual openings, d20 natural20+5=25 succeeds all. Natural20 ability check not automatic success beyond DC. V circles wooded slope and west perimeter, observes fixed western footpath20ft wide at(-60,40) with second veteran-type defender, southern ramp20ft wide(0,0) with P19 veteran-type at(20,0,z10) and P22 scout-type near overlook, P21 scout-type at mastbase(20,55), two guards at sleeping bay(-30,40), and two hut occupants visible through ordinary doorway over observation interval: heavily armored apparent commander P18 and less-armored man with papers consistent with controller C, specific identities unconfirmed. V obtains credible count8 armed/command figures, no exact statblock or magical knowledge. Existing terrace120x80, hut40x30 centered(20,30), sleeping bay and signal mast with raised signals/halyard, two approaches; no third secret entry or invented defenses. From exterior cover near ordinary command-hut opening hears fragment 'No provisions, no march. Keep the signal ready.' This is independent visible/audible local evidence of existing waiting for supply, not proof of awareness of actual camp/depot losses, guaranteed timetable, next target identity or new attack order. No actual deployment/attack clock, no delivered warning, no confirmation of sponsor or original orders; no record examined or seized. V returns to C/F at screened boulders by~16:35, reports observations. No new combat or initiative, no alarm noticed, no Guidance cast because audible spell and reconnaissance duration incompatible with meaningful safe timing, no limited feature use, no injury/time beyond stated. P11 remains bound unguarded stable0/16 until expected17:06, no escape/recovery yet; porter still en route original depot papers/instructions to Mara expected18:50, no receipt or raid mobilized. Fixed command roster P18 Knight52 AC18 and controller Spy27 AC12 hut, P19/P20 Veterans58 AC17 south overlook/west path, P21/P22 Scouts16 AC13 mast/overlook, P23/P24 Guards11 AC16 bay, all full health no reassignment. No new supplies or remote knowledge. All previous counters and custody unchanged. V next tactical choice at covered approach. Owner reconciliation pending.",
+      "before": "Party at covered southern vantage, two visible defenders.",
+      "after": "Closer screened position and solo recon completed, eight occupants and two approaches observed, supplies still awaited.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
