@@ -33,4 +33,4 @@ Current edition `ATLAS-D356-REGIONAL-PLACEMENT-001` adds route-relative regional
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ESTATE-WT-COFFER-20261128-01 | owner=Estate Ledger Updates | released_UTC=2026-11-28 18:30:00 UTC | result=ESTATE-LEDGER-VERIFIED; CHECKPOINT-SYNC-OPEN | owner_commit=1b6297f538f3f1a14c114f1ea7eddf6cc376b0ef | recovery=D356-WT-COFFER-RECON-001
+CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-WT-D367-ORSELD-ROUTE-20261129-0809 | owner=Maintain campaign atlas | expires_UTC=2026-11-29 08:35:00 UTC | purpose=Apply accepted D357-D359 Orseld guard-post, toll-fort, command-trail, field-command and wayhouse geography without inventing regional bearings; publish verified scoped atlas edition. | base_head=97c6c47d0ad6e5523be54e2c01c94e878cd04c2f
