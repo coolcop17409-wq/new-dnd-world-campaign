@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-001",
+  "base_commit": "c3ec4533c86f39adc6907bb0687888d986fa28d3",
+  "source_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-ACTIVE-THREE-ENEMIES-001",
+  "destination_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-MOVEMENT-PENDING-001",
+  "source_evidence": "Exact player 'Attack and bonus attack' authorizes main and bonus Psychic Blade attacks against P18 commander, the prior offered eligible melee target. V moves 10ft from(15,30) to(20,25) adjacent to P18 at(25,25), Fenar adjacent at(20,30); no opportunity attack or crossing hostile space. Both declared nonlethal melee consistent with same capture strategy. Genuine Python secrets receipt223410c0b7e5d49db2b771847cb05f57: main d20 14+7=21 vs AC18 hit, d6(3)+4=7 psychic plus SA2d6(6,2)=8, total15 P18 HP27→12; bonus d20 19+7=26 hit d4(3)+4=7, HP12→5. Sneak Attack applied once on own turn, no Vex or other limited resource use. V action and BA spent,20ft movement and reaction remain; pause before enemy turns. All other positions, conditions, resources and prior evidence/custody unchanged.",
+  "pending_action": "D359~17:29 field command COMBAT R2 V24 active after Attack+BA, V upright(20,25) HP48/48 AC19, remaining20ft movement and reaction; P18 Knight5/52 AC18 at(25,25), adjacent Fenar(20,30) HP59/59 THP0 AC16 Rage0/4 active Beast claws until~17:39, Reckless until next F turn, Shift2/3 inactive MP6/6 HD5/6. Cirren(-5,35) HP51/51 AC19 slots3/1/1 CD1/2 HD6/6 concentration ritual Silence center(15,35) radius20 until~17:39; bound stable controller0/27 near(-5,40) recovery~18:29. P22 Scout16/16 AC13(-10,20), P19 Veteran58/58 AC17(-10,30), active. Initiative next controller19 skip stable, P22=18,F16,C12,P19=6,P18=4. V HD4/7(4d8) MP7/7 Sup4/4 Psi4/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers0/1 inactive cloak+Luckstone attuned sword/Galepierce, quill unattuned Wasp Needles carried dice delegated. P20 Veteran2/58 bound gagged, P24 Guard5/11 bound gagged, P23 Guard0 stable recovery21:02, P21 Scout0 stable recovery19:16 all concealed bound western recess(-85,35) unguarded during hut fight. P11 awake1HP bound on trail failed first escape check9/DC15; no report. Mast intact unmanned. No command records/dispatch seal/sleeping bay remittance acquired. LR0/6 purse976gp2sp6cp scout1sp separate, rations12 feed16 D359 daily pending Tamsin accounted. Depot Q/P10/P12 alive1HP six full HP fighters four workers, porter en route originals/instructions to Mara expected18:50 not delivered, Mara coach/four horses/prior loot waystation. Crown300 pending verification1300 sponsor conditional Coris1100 conditional. Other records unchanged. V movement/end-turn decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "223410c0b7e5d49db2b771847cb05f57",
+        "rolls": [
+          {
+            "id": "D359.hut.R2.V.P18.main.melee_psychic_blade.attack",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D359.hut.R2.V.P18.main.damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D359.hut.R2.V.P18.main.sneak_attack",
+            "sides": 6,
+            "faces": [
+              6,
+              2
+            ]
+          },
+          {
+            "id": "D359.hut.R2.V.P18.bonus.melee_psychic_blade.attack",
+            "sides": 20,
+            "faces": [
+              19
+            ]
+          },
+          {
+            "id": "D359.hut.R2.V.P18.bonus.damage",
+            "sides": 4,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D359-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-001",
+      "accepted": true,
+      "evidence": "Exact player 'Attack and bonus attack' authorizes main and bonus Psychic Blade attacks against P18 commander, the prior offered eligible melee target. V moves 10ft from(15,30) to(20,25) adjacent to P18 at(25,25), Fenar adjacent at(20,30); no opportunity attack or crossing hostile space. Both declared nonlethal melee consistent with same capture strategy. Genuine Python secrets receipt223410c0b7e5d49db2b771847cb05f57: main d20 14+7=21 vs AC18 hit, d6(3)+4=7 psychic plus SA2d6(6,2)=8, total15 P18 HP27→12; bonus d20 19+7=26 hit d4(3)+4=7, HP12→5. Sneak Attack applied once on own turn, no Vex or other limited resource use. V action and BA spent,20ft movement and reaction remain; pause before enemy turns. All other positions, conditions, resources and prior evidence/custody unchanged.",
+      "before": "V R2 full turn, P18 HP27.",
+      "after": "V moved10ft and used action/BA, P18 HP5, V remaining movement/reaction.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
