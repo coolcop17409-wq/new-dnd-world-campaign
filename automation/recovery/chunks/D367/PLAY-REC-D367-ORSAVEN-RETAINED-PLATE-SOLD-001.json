@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D367-ORSAVEN-RETAINED-PLATE-SOLD-001",
+  "base_commit": "79ed9f4ffb39be0f07c65591d27719e7b9926907",
+  "source_checkpoint": "D367-1600-ORSAVEN-LOOT-SOLD-INN-BOOKED-CASE-HANDED-OFF-001",
+  "destination_checkpoint": "D367-1625-ORSAVEN-ALL-CAPTURED-EQUIPMENT-SOLD-001",
+  "source_evidence": "Exact player 'sell the other plate too' authorizes selling the one previously expressly retained mundane captured plate suit, unequipped, from the earlier D356 forward-camp haul. D367~16:00–16:25 return to established Orsaven arms dealer. Previous D367 negotiated bulk sale 1850gp for3335gp replacement (55.47% of list) established same-day favorable used-gear rate; dealer inspects remaining serviceable suit (2014 PHB replacement1500gp, baseline750gp) and offers830gp, rounded slightly down from same negotiated proportion, accepted under explicit sell instruction. This is a new mundane price determination using prior successful negotiation, not a reroll or guaranteed universal tariff. One retained plate transferred and full830gp actually received once. V purse2841gp5sp6cp→3671gp5sp6cp (284156→367156cp). No remaining captured gear, no personal/magic/equipped item sold, no AC change. All other resources, lodging, evidence/custody, pending commissions and prior quest/estate facts unchanged. No new overnight, commission payment, or additional purchases.",
+  "pending_action": "D367~16:25 Orsaven arms market, party V/C/F/Mara together, Copper Hart one night D367→368 paid2gp, coach/four healthy horses stabled. Personal purse3671gp5sp6cp; all recovered ordinary arms/armor sold including final reserved plate, none remaining, personal/equipped/magic items intact. Rations6 feed8 D367 covered by inn, dawn Tamsin accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned, sword/Galepierce Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 Athlete THP0. LR2/6, no new night. Frontier originals lawfully handed over D367, certified copies/transcript and receipt retained; Crown300+1300 claim forwarding accepted, dispatch/receipt/approval/payment pending. Coris300+800 no verified response/payment. Separate D347 sealed diplomatic counterproposal uncollected/unforwarded/unratified, toll-fort last confirmed contained D362, field report requested, no final capture/civilian rescue confirmed. All other prior estate/case/communications unchanged. Next V choice; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Ordinary authorized resale at same-day negotiated used-gear rate; no new contested negotiation."
+  },
+  "events": [
+    {
+      "event_id": "D367-ORSAVEN-RETAINED-PLATE-SOLD-001",
+      "accepted": true,
+      "evidence": "Exact player 'sell the other plate too' authorizes selling the one previously expressly retained mundane captured plate suit, unequipped, from the earlier D356 forward-camp haul. D367~16:00–16:25 return to established Orsaven arms dealer. Previous D367 negotiated bulk sale 1850gp for3335gp replacement (55.47% of list) established same-day favorable used-gear rate; dealer inspects remaining serviceable suit (2014 PHB replacement1500gp, baseline750gp) and offers830gp, rounded slightly down from same negotiated proportion, accepted under explicit sell instruction. This is a new mundane price determination using prior successful negotiation, not a reroll or guaranteed universal tariff. One retained plate transferred and full830gp actually received once. V purse2841gp5sp6cp→3671gp5sp6cp (284156→367156cp). No remaining captured gear, no personal/magic/equipped item sold, no AC change. All other resources, lodging, evidence/custody, pending commissions and prior quest/estate facts unchanged. No new overnight, commission payment, or additional purchases.",
+      "before": "One retained captured plate, purse2841gp5sp6cp.",
+      "after": "Final plate sold830gp, purse3671gp5sp6cp, all captured gear sold.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md",
+        "trackers/csv/v/v-inventory.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
