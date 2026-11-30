@@ -33,4 +33,4 @@ Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted O
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-11-30 14:39:00 UTC | previous_token=WT-TAX-20261130-1436 | result=PARTIAL | recovery=data/estate/operational-checkpoint.csv#D360-WT-TAX-SETTLEMENT-001; estate_ledger.py blocked by missing predecessor C266-ARCH-RES-245 | owner_commit=ab4f1f3a6316620134a959189c150a72f3afcd7c
+CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-D368-20261130-STATUS | acquired_UTC=2026-11-30 15:15:00 UTC | expires_UTC=2026-11-30 15:25:00 UTC | operation=ADMIN-MAINT-D368-20261130-01 | scope=factual estate status pointers; verification report; existing maintenance receipt | source_commit=2a5a92efe1684b3dd005ca1748a821e1526b4a8c | checkpoint_unchanged=7fae4d119b354e2d665b00bf5cd014720303ab48
