@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001",
+  "base_commit": "85ee830af1b89fdfd5f92145a5752c8dd0354993",
+  "source_checkpoint": "D368-1100-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-PENDING-001",
+  "destination_checkpoint": "D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001",
+  "source_evidence": "Exact player 'Helm of Teleportation is likely what we need. Let’s try in another city when we go. In the meantime we pursue Tobin.' declines augmentation/further local teleportation inquiry for now and establishes targeted future city inquiry for an original available Helm of Teleportation, not an order, reserve, purchase, guaranteed stock or travel destination. D368~11:00–11:40 party returns to Sabine's established Concord office. Cirren independently writes a private sealed response to actual Tobin invitation, accepts willingness to meet and proposes Sabine's neutral office with an initial father-son conversation subject to Tobin's preferences; Sabine voluntarily accepts physical reply in forwarding custody through existing trusted confidential family channel and agrees to arrange, no address disclosed, no new fee, no claimed delivery, confirmed date, venue acceptance by Tobin or attendance yet. Cirren asks V whether V would accompany him to the eventual meeting and remain nearby while the first conversation stays private. Mara and Fenar respect the family boundary; V's reply not chosen. No social roll needed for willing ordinary response and Sabine's agreed relay, no pressure/guarantee of forgiveness or reconciliation. Current family outline prep/dm-only/dm-cirren-family-mentor.md read, no forced extra quest, private letter text not revealed. All prior resources, property, quests, offers, evidence/commission statuses preserved, no new purchase, travel or paid night.",
+  "pending_action": "D368~11:40 Orsaven Sabine's Concord office, V/C/F/Mara present. Cirren has accepted Tobin's invitation in a sealed private reply physically handed to Sabine for confidential forwarding; proposes neutral office meeting, privacy for father-son discussion, asks Tobin for preferences. Sabine agrees relay/arrangements; actual delivery/response/date/venue assent not confirmed. Cirren asks V to accompany him to eventual meeting and stay nearby, V next choice, no attendance decided. Tobin original third letter privately held by Cirren. Future city Helm of Teleportation targeted inquiry player intent only; no local retry or new stock/order/spend. Copper Hart D367→368 prepaid night completed, coach/four horses stabled, next night not paid. Purse3521gp5sp6cp, Serpent Dart balance300 target395, rare Cloak3400/Ring3000/Dagger2850 unheld/unpurchased. Rations6 feed8 D368 pending, dawn Tamsin accounted, LR4/6. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40 Athlete THP0. Frontier evidence submitted, Crown1600/Coris1100 pending, D347 sealed counterproposal uncollected, toll-fort outcome unconfirmed; estate/other communication unchanged. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Cirren independently accepts voluntary invitation; ordinary willing contact/relay, no uncertain contested check."
+  },
+  "events": [
+    {
+      "event_id": "D368-CIRREN-TOBIN-INVITATION-RESPONSE-RELAY-001",
+      "accepted": true,
+      "evidence": "Exact player 'Helm of Teleportation is likely what we need. Let’s try in another city when we go. In the meantime we pursue Tobin.' declines augmentation/further local teleportation inquiry for now and establishes targeted future city inquiry for an original available Helm of Teleportation, not an order, reserve, purchase, guaranteed stock or travel destination. D368~11:00–11:40 party returns to Sabine's established Concord office. Cirren independently writes a private sealed response to actual Tobin invitation, accepts willingness to meet and proposes Sabine's neutral office with an initial father-son conversation subject to Tobin's preferences; Sabine voluntarily accepts physical reply in forwarding custody through existing trusted confidential family channel and agrees to arrange, no address disclosed, no new fee, no claimed delivery, confirmed date, venue acceptance by Tobin or attendance yet. Cirren asks V whether V would accompany him to the eventual meeting and remain nearby while the first conversation stays private. Mara and Fenar respect the family boundary; V's reply not chosen. No social roll needed for willing ordinary response and Sabine's agreed relay, no pressure/guarantee of forgiveness or reconciliation. Current family outline prep/dm-only/dm-cirren-family-mentor.md read, no forced extra quest, private letter text not revealed. All prior resources, property, quests, offers, evidence/commission statuses preserved, no new purchase, travel or paid night.",
+      "before": "Tobin invitation received, Cirren intends reply.",
+      "after": "Cirren reply in Sabine custody for confidential forwarding, actual meeting pending. Future helm search intent recorded.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "trackers/csv/cirren/cirren-inventory.csv"
+      ]
+    }
+  ]
+}
