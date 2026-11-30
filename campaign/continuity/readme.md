@@ -33,4 +33,4 @@ Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted O
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=SEAT-D368-20261130-1907 | worker=Estate Ledger Updates | operations=D368-EST-SEAT-RESTORE-PLAN-001 | acquired_UTC=2026-11-30 19:07:00 UTC | heartbeat_UTC=2026-11-30 19:07:00 UTC | expires_UTC=2026-11-30T19:17:00.000Z | recovery=data/estate/operational-checkpoint.csv#D368-EST-SEAT-RESTORE-PLAN-001
+CAMPAIGN_WRITER | state=IDLE | token=SEAT-D368-20261130-1907 | worker=Estate Ledger Updates | result=PARTIAL_VERIFIED | owner_commit=325c95f77b3c9b21ba33dd2ca262e82277d630d1 | released_UTC=2026-11-30 19:12:00 UTC
