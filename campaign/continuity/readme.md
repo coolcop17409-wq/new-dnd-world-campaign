@@ -33,4 +33,4 @@ Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted O
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-11-30 14:09:49 UTC | previous_token=MARKET-D368-20261130-140848 | result=VERIFIED | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D368-20261130-01 | owner_commit=2e119d6a25a0b84e5f61ff2c41e87895beec2f7d
+CAMPAIGN_WRITER | state=ACTIVE | token=WT-TAX-20261130-1431 | worker=Estate Ledger Updates | operations=D360-WT-TAX-SETTLEMENT-001 | acquired_UTC=2026-11-30 14:31:00 UTC | heartbeat_UTC=2026-11-30 14:31:00 UTC | expires_UTC=2026-11-30T14:41:00.000Z | recovery=manual scoped accounting reconciliation
