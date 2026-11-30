@@ -33,4 +33,4 @@ Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted O
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | token=none | owner=none | expires_UTC=none | scope=none | source_head=9e5f3635aed39fdd9b14c365a14a388d0ae43c03
+CAMPAIGN_WRITER | state=ACTIVE | token=EST-D368-20261130-1014Z | owner=Estate Ledger Updates | expires_UTC=2026-11-30 10:44:00 UTC | scope=Day368 partial estate operations and two estate handoffs | source_head=d0ef376dc7350b2b40cf08c39041cf15b76bb8f4
