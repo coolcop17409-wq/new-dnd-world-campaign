@@ -1,36 +1,35 @@
 # Region prep — DM ONLY / NONAUTHORITATIVE
-ADMIN-QUEST-D367-20261129-01; source main714b1547d651e98b889735e28eb80b00df380ebf. Latest accepted owners/recovery win.
+ADMIN-QUEST-D368-20261130-01; source b2a9b1d72f121593f5808ad5f8687a63de43b528.
 owner_checkpoint_id: D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001; campaign/continuity/campaign-state.md @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged.
-recovery_cursor: automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001.json @63635d14369f98d342f3e978284d2b42c794450d → D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001.
-latest_played_event_id: D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001 / D367-ORSAVEN-RARE-ESTATE-ARMS-CONSIGNMENTS-001.
-35 linked accepted envelopes since verified35619:35; prior suffix retained. Chunked mode @2a59932f62b2f38ae20c09a1116b83c692c8bcbe. Full cursor/ACKs in prep/dm-only/dm-only-secret-quest-outlines.md §ADMIN-QUEST-D367-20261129-01.
+recovery_cursor: automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001.json @8d53e3c4f26d15ace3aa5c101d3bdab2ae4dd3df → D368-1100-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-PENDING-001.
+latest_played_event_id: D368-CIRREN-TOBIN-THIRD-LETTER-MEETING-INVITATION-001 / D368-ORSAVEN-TELEPORTATION-RESEARCH-INITIAL-INQUIRY-001.
+One new accepted envelope directly follows36718:00;17hours elapsed. Prior suffix retained; chunked mode @2a59932f62b2f38ae20c09a1116b83c692c8bcbe. Latest owners/recovery win; review/ACKs in private index §ADMIN-QUEST-D368-20261130-01.
 
-## Current region
-Day36718:00 Orsaven, Ossent; V/Mara/Cirren/Fenar together, coach/four horses Copper Hart. Pending rare-offer inspection/negotiation/purchase OR city evening; no choice made. Resources/equipment in SCENE_CACHE.md.
-Ossent hereditary crown, noble/chartered rights, household obligations and urban trades coexist. Distinct scholarly/workshop/inn/official contexts; credentials do not grant local military command, treaty authority or title. Meals, artisan talk and companionship can remain quiet.
-Canon: world/politics/human-states.md Ossent/Crownsunder; assets/README.md @fb65a8cca02199ce33652090f1376a0c5e709994, ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001. Current prep: dm-orsaven-framework.md; residual frontier matters: dm-hollow-pennant.md.
-Played routes:72road-mile junction+4rough-mile station spur,6trail camp,12road tollfort,8trail command; threatened wayhouse2trail miles south. Global fort/command bearings unpinned; no moved sites/automatic return crisis.
+## Region / current choice
+Day368~11:00 Orsaven, Ossent; V/Mara/Cirren/Fenar together after Sabine's Concord office and learned/commercial inquiries. Pending original failed-check augmentation and/or supporting family arrangements; no purchase/travel committed. Prepaid night completed, no new lodging; resources SCENE_CACHE.
+Crown, noble/chartered rights, households, trades and private relationships coexist. Correspondence links independent teachers/schools/libraries, not a central teleport authority. Family channels do not grant House V private addresses. Meals, craft and companionship can stay quiet.
+Canon: world/politics/human-states.md Ossent, institutions-wardens.md Correspondence, languages-magic-trade.md finite reserves/recharge/specialist access. Atlas assets/README.md @fb65a8cca02199ce33652090f1376a0c5e709994 unchanged; no new magical route/pin.
 
-## Accepted outcomes / unresolved boundaries
-Frontier command eight captured alive; camp seven handed watch357; messenger P11 handed watch361; escort took eight command captives362. Depot last observed362 contained by12 responders with9 armed occupants/four civilian workers. V explicitly left authorities to handle it; no later outcome known.
-367 translation/itemized handoff COMPLETE: originals Ossent frontier officials, party certified copies/transcript/receipts. Evidence supports Directorate liaison/controller chain, not senior officials' personal authorization. Do not replay questioning/combat/handoff.
-Crown1800gp commission:200 paid315;1600 claim accepted for forwarding to actual Caereth councillor, not yet dispatched/received/assessed/paid. No new high-official conviction requirement. Field report requested, not received.
-Coris367 check: no verified reply; Mara filed follow-up against325/344 packets.1100 pending,100 advance preserved; no duplicate fee/dispatch.347 diplomatic counterproposal uncollected/unforwarded/unratified. Desen347 statement/originals/referral complete; verdict/48gp restitution pending.
+## Played / known
+Tobin's third private letter received368 voluntarily invites Cirren to meet. Invitation shared, coordination intended; no arranged date/venue, sent response, reunion/forgiveness/Liora attendance. Original/private text Cirren's.
+Transport theory learned; local access11 failed12/17/22. Immediate eligible original augmentation pending, no reroll. No confirmed caster/circle/sigil/helm/fee/service. Seat has no confirmed circle; conditional authority/structural/guardian limits stand.
+367 original handoff/translation complete, Crown1600 claim accepted for forwarding not paid/dispatched/assessed. Coris1100 no verified reply; diplomatic counterproposal uncollected. Depot report unknown since362; victory intact. Desen referral done, verdict/48gp restitution unresolved.
+Serpent Dart150deposit paid/300delivery balance,target395, no completed item. Rare offers unheld/unpurchased; no later availability guaranteed.
 
-## Eligible / conditional delivery
-| Candidate/status | Informed source / next opening | Boundary |
+## Delivery slate
+| Status / owner | Informed opening / trigger | Boundary |
 |---|---|---|
-| Frontier claim ACTIVE | Office accepted forwarding request; actual official progress/contact | No invented dispatch/payment or depot cleanup. |
-| Mara archival repair UNINTRODUCED next step | Own municipal archival interest; shared-goals question or scholarly contact | prep/dm-only/dm-covenant-aftercare.md; no invitation/assent played. |
-| Observatory OR-OS-OR-B UNINTRODUCED | Actual scholarly/caretaker contact; establish source and incident timing | No assumed assistant at367 maproom. Prioritize next compatible opening. |
-| Restoration ACCEPTED delegation | Actual Hessa/Voss/registry communication | No remote news, spending or donor consent inferred. |
+| Family invitation OFFERED / dm-cirren-family-mentor.md | Cirren's own response/neutral venue after pending choice | Actual date/place/attendance consent; no V involvement required. |
+| Transport inquiry ACTIVE / dm-orsaven-framework.md | Original augmentation decision, then materially different research if chosen | No reroll/provider/circle/hidden installation/quote invented. |
+| Observatory OR-OS-OR-B UNINTRODUCED / same owner | Next actual informed scholarly contact;2citymi uphill,120gp40+80 | No presence/offer/incident assumed367/368; honor current inquiry first. |
+| Mara archive project UNINTRODUCED / dm-covenant-aftercare.md | Shared-goals conversation, municipal counterfoil/binder proposal | No trip/answer/assent enacted; separate physical relay HOLD. |
 
-## Private preparation / mechanics
-Observatory existing single Stone Defender/geometry retained. Bounded packet completes rescue, independent main/exterior access, shutdown controls, finite hazard, retreat and closure without required combat/sequel.120gp whole-party40+80 existing funding card; two original patrons' surplus assumptions private, not cash/accepted offer.
-G1/G2/G3 PASS only bounded packet; actual source/scene/visual/resource preflight remains. Stone Defender MTF pinned blob acfdc49a791dda52bbc4907e66aae370406f6f94; source commit/profile in owner. Intercept protects another creature, not self/object. Easy earned victory valid; no extra waves.
-Mara mundane archival recovery can close locally; separate physical-relay site G3 HOLD. No compulsory ancestry link. QDF-1 @811e84c0669334a66d8eabffdfbb08a0f92a60b4; rules-dm-procedures.md @6d9f223bc6e40d716ac16f5108166578f31a7c91; combat-recovery/travel-communication owners govern. Preserve random tables/quiet days/caps, no pre-rolls.
+## Private readiness
+Family G1/G2 PASS bounded invitation/response; G3 PASS ordinary conversation, meeting logistics CONDITIONAL until agreement. Alternatives letters, neutral meeting, privacy or respectful distance; no ambush, forgiveness meter or monetary reward. Solved mentor/court case not reopened or tied to divine conspiracy.
+Transport G1/G2 PASS research framing; specific trip G3 HOLD pending real provider, destination/authority, capacity, cargo/return plan, full costs and exact2014/campaign recharge validation. Known Circle consumables/year-of-casting theory not supplier quote/full budget or sustainable caster availability. Observatory work does not automatically unlock transport. No spell/item rule changed.
+Observatory previous bounded rescue/containment G1/G2/G3 retained, not re-audited. Stone DefenderMTF blob acfdc49a791dda52bbc4907e66aae370406f6f94/profile in owner; actual visual/party/positions preflight before approach. No new foes/retuning.
+Rules QDF-1 @811e84c0669334a66d8eabffdfbb08a0f92a60b4; dm-procedures.md @6d9f223bc6e40d716ac16f5108166578f31a7c91; combat-recovery/travel-communication owners govern. Preserve random tables/quiet days/caps; no pre-rolls.
 
-## Private reports / unknowns
-Estate partial owner a267975dfa365c41f49d9cda449a2a76f90fdf15: Silverward359 retest failed/hall closed/engineer inspection missing; Tower corrected356 coffer3068.40, historical wages settled, seven retained staff. Forecast surplus not cash; donor proposal not consent/implementation. Seat/registry/mineral permissions require exact owners; no automatic V knowledge.
-Late market owner0d4346f29ec8b1390b1d7bebab17b838b0f259cb predates accepted367 Serpent Dart150gp deposit/300 delivery balance target395; no completed item. Rare offers unbought/unheld, no stock simulation.
-Exact ACKs/estate CSV exceptions in index. Both prior exact brief editions archived once. No invitation, outcome or campaign event enacted.
+## Private late reports
+Estate owner73b9cd9f2572060213775b2ce911b09835d85211 closes367/partial368. Silverward failed359/hall closed; engineer booked369,12gp upon actual inspection/report, not paid/performed. Exterior tether bookings369/376 not income. Tower2982.80cash/87.60liability; forecasts not cash, missing360tax bases/49existing wrapper findings owner-scoped. No deed/inspection/news/donor consent/V transfer assumed.
+Market owner4e3e617dab0e52dd6591fa05a939a9926417dd04 records original367order/offers; no quest stock simulation. Exact ACKs and older-owner cursor in index. Both prior editions archived once; no gameplay from refresh.
