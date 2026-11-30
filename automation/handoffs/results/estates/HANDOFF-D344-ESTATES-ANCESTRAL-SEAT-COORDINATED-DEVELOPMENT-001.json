@@ -3,8 +3,8 @@
   "lane": "estates",
   "status": "partial",
   "source_commit": "8bd32d61304e18eb47dadc2dab9362a6d2416855",
-  "verified_commit": "95481ce1184c3172d0b59a347cf0bb7499257ad6",
-  "summary": "At the Day 367 ~16:25 cutoff, the Tower payroll correction is now posted through the five completed workdays 362–366: 48.00 gp staff plus 25.00 gp Voss, 73.00 gp accrued and due Day 369, with no early cash payment. Day 367 remains partial. Tower actual tax bases for the Day 360 partial filing remain missing; the annual Grains to Gold model is still forecast, not collected cash. Silverward remains at the Day 367 replay position: sill/pad completed Days357–359, failed loaded retest Day359, hall closed, and qualified structural inspection/corrective quote still pending. The estate ledger replay remains CHECK with 49 open findings; no unrelated prerequisite entries or revenue were fabricated.",
+  "verified_commit": "73b9cd9f2572060213775b2ce911b09835d85211",
+  "summary": "Full estate closes now run through Day 367, with Day 368 held partial at about 11:00. The Tower accrued Day 367 staff/Voss wages, bringing its Day 369 payroll liability to 87.60 gp. One overdue voluntary match closed unearned and the other completed for exactly 2 gp cash/income, leaving Tower cash 2,982.80 gp and available cash after actual liabilities 2,895.20 gp. Actual Day 360 taxpayer-level bases are still missing; annual Grains to Gold figures remain forecasts. Silverward has a qualified engineer booked for Day 369 but the hall remains closed. The stale claim that Miregate/Reedbed Days 244–356 were unreviewed is superseded: owner records disposition outreach through Day 367 and keep the recurring duty active.",
   "owner_refs": [
     "campaign/continuity/rules-estate-economy.md#D356-WT-G2G-TAX-LEDGER-003",
     "campaign/continuity/rules-estate-economy.md#D356-WT-OPERATING-SCHEDULE-001",
@@ -25,8 +25,16 @@
     "data/estate/events.csv#D367-WT-STAFF-WAGE-366",
     "data/estate/events.csv#D367-WT-VOSS-WAGE-366",
     "data/estate/operational-checkpoint.csv#D367-WT-COVERAGE-367",
-    "data/estate/operational-checkpoint.csv#D367-ESTATE-WRITER-LEASE-003"
+    "data/estate/operational-checkpoint.csv#D367-ESTATE-WRITER-LEASE-003",
+    "data/estate/events.csv#D368-WT-STAFF-WAGE-367",
+    "data/estate/events.csv#D368-WT-VOSS-WAGE-367",
+    "data/estate/events.csv#D368-WT-MATCH-352-CASH",
+    "data/estate/operational-checkpoint.csv#D368-WT-MATCH-355-CLOSED",
+    "data/estate/operational-checkpoint.csv#D368-WT-MATCH-352-GATE",
+    "data/estate/operational-checkpoint.csv#D368-DAY244-OUTREACH-COVERAGE-CORRECTION-001",
+    "data/estate/operational-checkpoint.csv#D368-SW-ENGINEER-BOOKED-001",
+    "data/estate/operational-checkpoint.csv#D368-ESTATE-VERIFY-001"
   ],
-  "blocker": "Tower Day 360 actual taxpayer-by-taxpayer income, land, business-profit and retail-sale bases remain unavailable, so no actual assessment is supported. The 73.00 gp Tower payroll liability is now accrued due Day 369. Tower actual service fees remain far below the forecast full-use target; the annual positive model is not demonstrated by receipts. Silverward's indoor hall remains closed after the failed Day359 retest pending qualified engineer inspection, priced corrective work and passed retest. The estate audit still reports 49 open findings, including prerequisite wrappers not recognized as matching schedule IDs.",
-  "next_trigger": "On Day 368, Hessa should pursue a qualified engineer and priced corrective scope for Silverward. At Day 369, settle the Tower's 73.00 gp payroll and Silverward's 25.00 gp payroll from their own cash, after exact balances are checked. Keep Tower's actual tax filing open until taxpayer-level source ledgers arrive. Continue actual source-backed customer outreach and response follow-through; Day357–367 Miregate/Reedbed new-prospect attempts remain PARTIAL because dated distinct contacts/replies are absent from owner records. Reconcile audit prerequisite IDs through the owning records before claiming a clean replay."
+  "blocker": "Tower Day 360 actual taxpayer-by-taxpayer income, land, business-profit and retail-sale bases remain unavailable, so no actual assessment is supported. The 87.60 gp Tower payroll liability is due Day 369. Actual Tower service receipts remain far below the forecast full-use target; the annual positive model is not yet demonstrated by receipts. Silverward's hall awaits the Day 369 engineer inspection, priced correction and passed retest. The estate replay still has 49 pre-existing D367 schedule-wrapper findings; this batch added none.",
+  "next_trigger": "Day 369: settle the Tower's 87.60 gp payroll and Silverward's 25.00 gp payroll from their separate cash after exact balance checks; perform the Silverward engineer inspection and record the actual corrective scope. Keep Tower tax filing open until taxpayer-level ledgers arrive. Continue actual daily outreach and follow every due service/reply without reopening settled Day 244–367 contacts."
 }

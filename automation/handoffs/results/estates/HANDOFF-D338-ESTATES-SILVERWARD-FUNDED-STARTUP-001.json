@@ -3,8 +3,8 @@
   "lane": "estates",
   "status": "partial",
   "source_commit": "8bd32d61304e18eb47dadc2dab9362a6d2416855",
-  "verified_commit": "b9deab65f6f78e667ca59816e4b193e043794de7",
-  "summary": "Exact owner readback and the Day 367 estate replay confirm the Silverward sill/pad installation was completed Days 357–359 and the remaining 6 gp labor paid Day 359. The supervised loaded retest failed Day 359 (face 6 + 4 = 10 vs DC 12), so the indoor hall remains closed. Hessa's actual 30 gp payday was paid Day 362 for workdays 356–360 and 362; 25 gp accrued for actual workdays 363–367, due Day 369. Ledger replay reports Silverward cash 276.20 gp, liabilities 25.00 gp, available 251.20 gp, receivables 0.00 gp. No additional Silverward income is inferred.",
+  "verified_commit": "73b9cd9f2572060213775b2ce911b09835d85211",
+  "summary": "Exact owner readback now closes Silverward through Day 367 and records elapsed Day 368 preparation. The indoor hall remains closed after the failed Day 359 load test. Hessa secured a qualified structural engineer for a Day 369 inspection and written corrective scope at a 12 gp quote, payable only after the inspection/report; no defect, repair cost or capacity has been invented. Exterior four-animal tether/feed services are booked for Days 369 and 376 at 0.80 gp gross and 0.20 gp feed each if actually performed. Replay remains cash 276.20 gp, liabilities 25.00 gp, available 251.20 gp, receivables 0.00 gp; no future booking is counted as income.",
   "owner_refs": [
     "data/estate/events.csv",
     "data/characters/events.csv",
@@ -17,8 +17,12 @@
     "data/estate/events.csv#D359-SW-FIT-LABOR-PAID",
     "data/estate/events.csv#D367-SW-PAY-362",
     "data/estate/events.csv#D367-SW-WAGE-367",
-    "data/estate/fixed-assets.csv#D356-EST-SW-HALL"
+    "data/estate/fixed-assets.csv#D356-EST-SW-HALL",
+    "data/estate/operational-checkpoint.csv#D368-SW-ENGINEER-BOOKED-001",
+    "data/estate/operational-checkpoint.csv#D368-SW-TETHER-369-001",
+    "data/estate/operational-checkpoint.csv#D368-SW-TETHER-376-001",
+    "data/estate/operational-checkpoint.csv#D368-ESTATE-VERIFY-001"
   ],
-  "blocker": "The indoor hall remains unsafe/uncertified after the failed Day 359 load test. No qualified structural engineer inspection or priced corrective scope is present. Daily post-Day356 Silverward customer contacts/receipts and operating legs are not fully reconciled; the posting interval remains PARTIAL. Mineral rights/sample authority remain separately unresolved.",
-  "next_trigger": "On or after Day 368, Hessa should secure the first feasible qualified structural engineer contact, inspection, specific corrective scope, cost and earliest work slot. Keep the indoor hall closed pending repair and a new passed acceptance. Continue source-supported daily receipts/customer follow-through through the cutoff; pay the 25 gp Day363–367 liability on Day 369."
+  "blocker": "The engineer is booked but has not yet inspected the hall. Present defect, corrective materials/labor, priced work slot and passed acceptance remain unresolved; indoor service stays closed. The Day 369 and 376 tether bookings remain future work. Mineral rights/sample authority remain separately unresolved.",
+  "next_trigger": "Day 369: perform the qualified structural inspection, record the actual present defect, complete priced corrective scope and earliest work slot, then repair and retest before opening the hall. Settle the existing 25 gp Hessa liability from Silverward cash after exact Day 369 balance verification, and perform/record the exterior tether service separately."
 }
