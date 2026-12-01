@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-ORSAVEN-FENAR-WEST-COMMON-HUNT-OPENING-001",
+  "base_commit": "b9ad3cb29de7d67021985a989e513846742f4984",
+  "source_checkpoint": "D370-1050-ORSAVEN-TOBIN-FAMILY-GIFT-ACCEPTED-001",
+  "destination_checkpoint": "D370-1115-ORSAVEN-FENAR-WEST-COMMON-HUNT-OFFERED-001",
+  "source_evidence": "Exact player 'Ok whats next?' asks for the next actionable scene after the concluded Tobin meeting and accepted gift. D370~10:50–11:15 Tobin voluntarily takes his leave, intends to keep writing (no new specific letter date); Cirren expresses relief and returns with V to the established Copper Hart. Ordinary return to party/inn is treated as routine continuation, no new V speech, spending, commitment or travel beyond the city. Cirren retrieves and reequips his breastplate and +1 shield from his secured inn room, AC12→19, unchanged item custody. Mara and Fenar already at inn; all party reunited, horses/coach stabled. Activate the local Fenar lead from private dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, OOC-COMPANION-EPICS-D369-001, with actual informed NPC presence newly played, not a retroactive encounter. Nell (original local drover) returned from the west common and speaks to stable hands at Copper Hart; Fenar independently listens, introduces V to her problem and offers to lead the hunt if V wants. Nell reports her own observed flock retreat and empty lookout stand answering the horn in a familiar voice/by name, missing breeding ewes vital to three cooperating households, common closed and her apprentice blames himself. She does not know predator identity or count, Fenar's past or hidden truths. She seeks safe recovery of strays and reopening the common, no promised bounty; offers route directions and use of her horn if undertaking the crossing, not yet transferred. Six road miles beyond west gate plus two miles grass drove, roughly three hours each way on foot (six hours total before actual hunt/rest/delays); give actual travel implications before choice, coach not committed or handler hired. Fenar independently wishes to lead this hunt; no chosen departure, accepted quest/fee, guarantee of recovery, combat, secret reveal, roll, new purchase, paid rest or new faction report. Other revised companion projects remain unintroduced. D370~11:15 inn stable yard, V decides whether to investigate Nell's problem.",
+  "pending_action": "D370~11:15 Copper Hart stable yard, Orsaven; V/Cirren/Fenar/Mara reunited, Nell present and has reported a dangerous hunt on western sheep common, missing breeding ewes and uncanny answer to her horn from empty lookout; Fenar wants to lead. OFFERED local Fenar adventure opening, V choice pending; no bounty/quest acceptance/travel or enemy identity known. Route 6 road miles+2 grass drove from west gate, ~3h each way on foot before hunt; ordinary handler arrangements need assent, no costs yet. Tobin took leave independently after gift500gp and first private meeting; correspondence/future visit possible, no forced forgiveness or onward transfer. Cirren reequipped breastplate/+1 Shield, AC19. V purse2258gp5sp6cp; LR2/6, last prepaid night370→371, rations6/feed8, Tamsin370 accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried, dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40. Coach/four horses healthy. Serpent Dart300 balance target395, rare offers unheld, Helm future inquiry. Confidential proposal outgoing custody, separate commission dossier dispatched368, Crown1600/Coris1100 unpaid. Hessa1000gp remittance pending, shared SW/seat funds, Crown priority survey target372–373 no report. Steward/Elara letters pending, D363 depot report latest. Cirren independent guild case and Mara scholarly epic UNINTRODUCED. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Ordinary post-meeting farewell/return and independent informed drover conversation from eligible prepared lead; no contested result or travel/hunt adjudicated."
+  },
+  "events": [
+    {
+      "event_id": "D370-CIRREN-RETURNS-REEQUIPS-001",
+      "accepted": true,
+      "evidence": "Tobin leaves voluntarily; V and Cirren return to Copper Hart, Cirren dons secured breastplate/+1 shield, party reunited.",
+      "before": "At Concord office with Tobin; Cirren unarmored AC12; Mara/Fenar at inn.",
+      "after": "All party at inn; Cirren AC19; family encounter concluded.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D370-FENAR-WEST-COMMON-NELL-INFORMED-OPENING-001",
+      "accepted": true,
+      "evidence": "Exact player 'Ok whats next?' asks for the next actionable scene after the concluded Tobin meeting and accepted gift. D370~10:50–11:15 Tobin voluntarily takes his leave, intends to keep writing (no new specific letter date); Cirren expresses relief and returns with V to the established Copper Hart. Ordinary return to party/inn is treated as routine continuation, no new V speech, spending, commitment or travel beyond the city. Cirren retrieves and reequips his breastplate and +1 shield from his secured inn room, AC12→19, unchanged item custody. Mara and Fenar already at inn; all party reunited, horses/coach stabled. Activate the local Fenar lead from private dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, OOC-COMPANION-EPICS-D369-001, with actual informed NPC presence newly played, not a retroactive encounter. Nell (original local drover) returned from the west common and speaks to stable hands at Copper Hart; Fenar independently listens, introduces V to her problem and offers to lead the hunt if V wants. Nell reports her own observed flock retreat and empty lookout stand answering the horn in a familiar voice/by name, missing breeding ewes vital to three cooperating households, common closed and her apprentice blames himself. She does not know predator identity or count, Fenar's past or hidden truths. She seeks safe recovery of strays and reopening the common, no promised bounty; offers route directions and use of her horn if undertaking the crossing, not yet transferred. Six road miles beyond west gate plus two miles grass drove, roughly three hours each way on foot (six hours total before actual hunt/rest/delays); give actual travel implications before choice, coach not committed or handler hired. Fenar independently wishes to lead this hunt; no chosen departure, accepted quest/fee, guarantee of recovery, combat, secret reveal, roll, new purchase, paid rest or new faction report. Other revised companion projects remain unintroduced. D370~11:15 inn stable yard, V decides whether to investigate Nell's problem.",
+      "before": "Fenar local adventure unintroduced.",
+      "after": "Actual Nell contact and Fenar-led hunt offered; V has not agreed or departed, no promised reward.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
