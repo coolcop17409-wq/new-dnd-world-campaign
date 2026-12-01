@@ -231,3 +231,19 @@ The player atlas identifies the first belt of rocky foothills northwest of Eastw
 **Political realities:** Veyr's regime is expansionist and hostile to neighboring governments, but civilian markets, border trade and supply carriage traffic exist under supervision. Border officials may process standard travel and freight papers, assess genuine ordinary tolls, inspect commercial cargo, or impose evidenced heightened scrutiny, according to actual local situation and Veyran authority; neither blanket closure, compulsory hostility, instant confiscation nor automatic arrest is established. Competent stewards/carriers know the route and routine requirements. V may travel with his four horses and enclosed coach without having to solve Hollowdeep's uncertain interior geometry. The Veyran western frontier is not the Dornal/Dunwall crossing, and the eastern trunk does not silently place Eastwatch inside any state when its sovereignty remains open. Preserve existing Caer Veylan–Eastwatch journey and road, Blackthorn–Tarnford trade access, and distinct original Day22–44 Hollowdeep foot expedition.
 
 **Distance/time:** Direct coach travel is provisionally on the scale of **three to four weeks total from Blackthorn to Nightglass in ordinary weather**, allowing routine travel/stabling and a border stop; this is a bounded DM planning estimate, not a measured mileage, safe-arrival guarantee or completed journey. The known Eastwatch–Nightglass half-day final leg stands. Precise segment durations, toll amount, camp sites, possible actual closures and individual road hazards are not fixed by this OOC correction; establish and adjudicate fairly at actual departure/travel. The original four-to-six-week Hollowdeep/uncertain-detour planning number is superseded for **this direct carriage choice only**, not prior played travel or other route estimates. Do not edit the read-only Official world map; atlas changes belong on a separate layer when appropriate.
+
+## Official Silverward atlas locations
+
+Player ruling `ATLAS-SILVERWARD-OFFICIAL-001` adopts these seven marker centers as fixed campaign geography on the atlas location layer. Coordinates use the atlas’s 1774 × 887 grid, measured right and down from the upper-left corner.
+
+| Place | X | Y |
+| --- | ---: | ---: |
+| Western road collection point | 1119 | 237 |
+| Western customs tower | 1117.8 | 235.8 |
+| Silverward cartway junction | 1115.5 | 235.5 |
+| Limestone refuge on the Silverward cartway | 1114 | 235 |
+| Stone cut on the Silverward cartway | 1113.8 | 234.6 |
+| Silverward Crossing | 1112 | 234 |
+| Ancestral seat above Silverward | 1106 | 231 |
+
+The customs branch leaves the coach road at mile 36 from Orsaven. The Silverward cartway begins at mile 48. Beyond the crossing, the foot route to the ancestral seat runs 24 terrain miles west-northwest.
