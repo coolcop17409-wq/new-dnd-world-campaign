@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001",
+  "base_commit": "c14a5c80bb2a707601119fe82745a3d5e349b824",
+  "source_checkpoint": "D374-1100-MIREGATE-OWN-BARGE-READY-FOR-LOADING-001",
+  "destination_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+  "source_evidence": "Exact player 'We should leave as soon as we can' authorizes immediate onward journey on own RB-BARGE-01 from Miregate toward established upper landing, not an extra night at Keep. D374~11:00–12:30 Meret's prearranged qualified master/two hands perform routine safe loading: four healthy horses, original coach and baggage, V/Mara/Cirren/Fenar; estimated payload under certified8t upper corridor, crew checks actual load/distribution and uses existing partitions, ramp, chocks and lashings. No roll required for routine professional loading, no new equipment bought. Meret remains at Miregate; no Orsaven link, charter, new fee, lodging or unsolicited estate decision. D374~12:30 cast off upriver. Prior actual D237–238 return and D235–236 downstream transit support approximate two-day upriver voyage, depending conditions; planned arrival D376, no exact surveyed mileage. D374 daytime check43 already resolved on carriage leg, do not duplicate; temporary water-travel adjudication by analogy to ordinary trade-road risk, d100 day1–15/exposed mooring night1–7, one encounter day max per calendar day. Existing maintained used corridor, not new standing house rule. D374 afternoon uneventful sailing, quiet sheltered but non-fortified bank mooring night. Actual visible receipt a8ae342850b08082fcb74dd0ced0f096 D374 night94 quiet, D375 day86 quiet, D375 night4 occurrence, type20 monster. D374→375 overnight qualifying wilderness rest1 unit, LR5→6/6 completed at dawn375, reset0/6. V full48HP HD7/7, all pools full incl freeWhispers1/1; C full51HP HD6/6 slots4/3/3 CD2/2; F59HP HD4→6/6, Rage3→4/4 Shift2→3/3, temporary HP6 expire at full LR, MP6/6. Both stones recharge dawn375, routine Tamsin375 contact accounted, no further Meret use. No double-counted D374 provision allocation; D375 three ration/four feed units deducted9/12→6/8; purse2250gp6cp unchanged. Established professional crew rate4gp/navigation day: actual D374 and D375 8gp incurred to Reedbed, unpaid/unposted, separate from D373 repositioning4gp; no invented separately hired tow/rigging/berth charge or income. D375 full ordinary sailing day, nearing established upper reach but NOT yet landed; early night ~20:30 barge made fast at sheltered rural bank, lanterns lit, party/crew awake preparing second night (no new rest earned yet). Before identity roll fix freshwater upper-Miregate table 01–18 Giant Constrictor Snake MM;19–34 Giant Snapping Turtle ToA;35–46 Water Weird MM;47–57 Giant Crocodile MM;58–67 Dimetrodon VGM;68–77 Giant Toad MM;78–85 Eblis ToA;86–92 Mud Hulk BGG;93–100 Catoblepas VGM, drawing on prep/dm-only/random-encounter-catalogue.md @cc07d27238d415112b8f8fa52dafc700d81438d6 and regional freshwater ecology. Actual visible receipt f74c06db703c45211aaac39cd10ba409 face82 = one Eblis (ToA p219 2014). Profile checked against ToA and reference https://onyx5e.com/en/bestiary/eblis/; AC13 HP26 CR1 Large monstrosity, speed30 fly40, perception+4 PP14, Auran/Common, beak+5 1d4+3 piercing twice, DC11 innate blur/hypnotic pattern/minor illusion each1/day, no darkvision listed. Creature independently seeking isolated prey, chooses deceptive invitation rather than suicidal direct attack against crowded boat; stands on exposed muddy bank among reeds about35ft from nearest deck edge, visible in lantern spill, calls in Common offering to show a silver casket caught in reeds if someone comes ashore. No magic cast, no attack, no initiative, no successful deception assumed, no actual casket established; crew warns against leaving boat, no mandated V decision or expenditure. Boat secured, horses calm, party awake. D375 night occurrence fills encounter day; do not roll additional check, no D376 dice pre-rolled. No other correspondence, award, rest, estate outcome or landing advanced. Existing older owner reconciliation backlog, no overlapping boundary.",
+  "pending_action": "D375~20:30 upper Miregate, own BARGE01 moored at sheltered rural bank during second evening of actual upriver journey. One large crane-like talking Eblis on muddy bank 35ft from deck edge, visible by lanterns, calls inviting someone ashore to find a silver casket, no actual casket confirmed. No attack/initiative/spell yet, all awake, crew master+two hands, V/Mara/C/F, four horses and coach safely aboard; Eblis HP26 AC13 CR1 2014 ToA p219, speed30 fly40, DC11 innate1/day each blur/hypnotic pattern/minor illusion unspent, beak+5 2x 1d4+3, private deceptive motive. No required disembarkation. V next choice respond/ignore/act. Arrival upper landing anticipated D376 subject conditions, no arrival yet. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried; dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration. F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40 THP0. Actual full LR dawn375, current progress0/6, second night not completed. Supplies6 rations/8 feed (2 travel days), purse2250gp6cp, both stones recharged dawn375, Tamsin375 accounted, Meret ready1/1. D373 positioning4gp plus D374/375 crew8gp =12gp accrued Reedbed, no personal fare or extra charge paid. Original corrected route canon NO Orsaven–Miregate river link. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending last known, SW/seat shared funds, priority survey target372–373 no report received, other obligations unchanged. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D374-MIREGATE-PLAYER-ROUTE-CORRECTION-OWN-BARGE-READY-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a8ae342850b08082fcb74dd0ced0f096",
+        "rolls": [
+          {
+            "id": "D374.Miregate_upper_river.night_encounter",
+            "sides": 100,
+            "faces": [
+              94
+            ]
+          },
+          {
+            "id": "D375.Miregate_upper_river.day_encounter",
+            "sides": 100,
+            "faces": [
+              86
+            ]
+          },
+          {
+            "id": "D375.Miregate_upper_river.night_encounter",
+            "sides": 100,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D375.Miregate_upper_river.night_encounter_type",
+            "sides": 100,
+            "faces": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f74c06db703c45211aaac39cd10ba409",
+        "rolls": [
+          {
+            "id": "D375.Miregate_upper_river.night_creature_identity",
+            "sides": 100,
+            "faces": [
+              82
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D374-MIREGATE-BARGE01-LOAD-AND-DEPART-001",
+      "accepted": true,
+      "evidence": "Player instructs earliest departure; prepared crew safely loads four horses/coach/four travelers, checks actual distribution under8t upper qualification; cast off12:30 D374 on established upper route, no charter or new expense apart from crew.",
+      "before": "Barge at Miregate ready to load.",
+      "after": "Barge underway with party and transport; Meret remains at keep.",
+      "owner_paths": [
+        "data/estate/operational-checkpoint.csv",
+        "data/estate/events.csv",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "accepted": true,
+      "evidence": "D374 night94 quiet; actual nonsecure sheltered mooring overnight gives final1 unit to6/6 full LR. Restore all LR pools, F HD4→6 and THP6→0; no double count.",
+      "before": "LR5/6, V Whispers0, C slots4/3/2, F Rage3 Shift2 HD4 THP6.",
+      "after": "LR0/6, all party full resources, F THP0; dawn375 stone recharge and routine Tamsin.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D375-UPPER-MIREGATE-EBLIS-NIGHT-CONTACT-001",
+      "accepted": true,
+      "evidence": "D375 day86 quiet, night4/type20/identity82 as raw receipts; one Eblis visible35ft from deck and offers misleading invitation; no hostile act yet. D375 ration3/feed4 used, D374/375 actual crew8gp accrued (prior D373 cost4 separate), no other payment or rest.",
+      "before": "D375 dawn boat underway, full LR completed, supplies9/12.",
+      "after": "D375~20:30 moored, supplies6/8, one Eblis encounter pending, no arrival or second rest.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "data/estate/events.csv",
+        "data/estate/operational-checkpoint.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
