@@ -33,4 +33,4 @@ Current edition `ATLAS-D368-ORSAVEN-CONCORD-OFFICE-001` adds Sabine Okoro's esta
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D368-20261201-REVIEW | released_UTC=2026-12-01 15:12:40 UTC | result=PARTIAL_VERIFIED_SCOPED_REVIEW | owner_commit=26fe1ced6623b94ed45cda852f24d5834867f4c5 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-SILVERWARD-FIXED-20261201155944 | owner=Maintain campaign atlas | expires_UTC=2026-12-01T16:24:44.784Z | scope=Adopt seven player-designated Silverward atlas positions | base_head=958e9e9ff7e3b0c8158dcf38f91c10d7ef7053d9
