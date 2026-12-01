@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D371-ORSAVEN-BOAT-TRAVEL-CORRECTION-MERET-CARRIER-OFFER-001",
+  "base_commit": "6558d364ca627c076dcdeeb31a41cbf5f861a528",
+  "source_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+  "destination_checkpoint": "D371-0800-ORSAVEN-MERET-BOAT-CARRIER-OFFER-V-DECISION-001",
+  "source_evidence": "Explicit player correction: 'Why would we do this? we never did this before' followed by assent 'Ok so redo that scene' to DM's proposed rollback to D371 morning Copper Hart, retaining the actual night/healing and voiding mistaken overland travel. Original 'Yes, and head out to Miregate in the morning' meant BOAT, consistent with D370 V/Meret coordination. Supersede BOTH original immutable road chunks, preserved audit-only: PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001 @8da894d485e34458ab94d1e50d56a273088a0e0f and PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001 @1b74cddc8c4b5b865c6748276fc0a1d9b74a66f3. DO NOT apply road departure, D371–374 travel, flooded causeway, bypass, road encounter rolls, roadside rests, D372–374 messages, arrival/Meret dialogue or later-world time from those chunks. Preserve the actual D370→371 paid peaceful overnight and Fenar's original healing ONLY, not rerolled: old1 receipt45757bc1cd37bf8591b142f418f8a318 d12 faces5,3 +2 each =12, HP47→59, HD6→4, THP6 retained. Same original receipt's day70 road roll and all other old-road receipts void for play. Superseded original rest event D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001 is replaced once by this correction's retained-rest event, no duplicate healing. D371 dawn LR2/6, V MP7/7 Sup4/4 AS1/1 SW1/1 PsiRecovery1/1; Psi6/6 PastLife3/3 Whispers0/1 unchanged; C slots4/3/2 and F Rage3/4 Shift2/3 unchanged. Last prepaid night consumed; breakfast and stable care included. Supplies restored to pre-departure21/28; purse2250gp6cp; Tamsin371 routine contact retained (not372–374). Meret independently follows actual D370 instruction overnight using established Reedbed freight and Orsaven carrier contacts; source geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 leaves exact junction open, now local informed carrier confirms a navigable practical connection between Orsaven principal network and Miregate's old branch through their lower junction; no exact surveyed miles, river name, universal route clearance or new on-estate asset. This is newly established in-play route information, not retroactively verified historical passage. House Barge I previously qualified 8t upper route, no evidence that it was already moored at Orsaven or could magically reposition overnight; Meret coordinates from Miregate. Actual user-visible new matching receipt173b8ffdc54ab3dc2781470ae7f66724 d20=15+3 professional estimate=18/DC12 success: local established commercial carrier has a suitable livestock/coach-capable barge in Orsaven this morning, can accommodate all four travelers/coach/four horses with normal loading check; newly offered all-in fare20gp to Miregate, approximate 2–3 days (planning estimate, no actual passage), consistent with prior charter rates and river freight. No fee accepted or deducted. House Barge I is preferred onward from Miregate, routine reservation/inspection coordination, no guaranteed berth time or asserted current physical availability; waiting for owned boat to reposition to Orsaven remains alternative, no charter or movement committed. Meret initiates her separate stone message after dawn371 (ready1→0/1, independent Tamsin pair unaffected), 24 words: 'Found a suitable barge leaving Orsaven this morning. Twenty gold, horses and coach included. Our own barge can meet you at Miregate.' V's immediate response not dictated; no booking or departure, no paid extra inn night or new rest. Current estate owner operational ledger only verified through older cutoff with open lines; no presumed displacement of customer orders, actual charter cost, crew payment or fleet dispatch. Existing D325 sync backlog remains blocked; do not create overlapping boundary. Recovery replacement must follow valid D370 Meret chunk directly; explicitly skip both superseded road chunks even though directory dates are later.",
+  "pending_action": "D371~08:00 Copper Hart Inn, Orsaven. Corrected timeline; no road trip ever occurred. V/C/F/Mara and four healthy horses/coach ready. Paid night370→371 consumed, breakfast/stable care included. Meret's dawn stone message offers a locally available suitable commercial barge from Orsaven to Miregate TODAY at20gp all-in for four persons, coach and four horses, estimated2–3 days; boatmaster confirms practical navigable connection via lower branch junction, actual loading/route conditions to verify. House Barge I intended onward at Miregate; its upper qualified freight capacity8t, livestock load/availability coordination not final; alternate wait for own vessel repositioning, no guaranteed ETA. V next choice accept20gp offer or wait for own vessel; no booking/payment/boarding yet. V/Meret stone0/1 from Meret's incoming Sending, V immediate reply available if desired, Tamsin371 accounted. V48/48 AC19 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried; dice delegated. C51/51 AC19 slots4/3/2 CD2/2 HD6/6 no concentration. F59/59+6THP AC16 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 HD4/6. Purse2250gp6cp, rations21/feed28, LR2/6. No D372–374 actual events, no new estate/quest reports. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending, SW/seat shared funds, priority survey target372–373 not yet occurred, other obligations unchanged. Owner reconciliation pending; corrected branch overrides superseded later day directories.",
+  "depends_on": [
+    "PLAY-REC-D370-ORSAVEN-MERET-RETHWYN-BOAT-PICKUP-INQUIRY-001"
+  ],
+  "supersedes": [
+    "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
+    "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001"
+  ],
+  "superseded_blobs": {
+    "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json": "8da894d485e34458ab94d1e50d56a273088a0e0f",
+    "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json": "1b74cddc8c4b5b865c6748276fc0a1d9b74a66f3"
+  },
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "173b8ffdc54ab3dc2781470ae7f66724",
+        "rolls": [
+          {
+            "id": "D370-371.Meret.Orsaven_same_day_livestock_carrier_match",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D371-PLAYER-BOAT-NOT-ROAD-TIMELINE-CORRECTION-001",
+      "accepted": true,
+      "evidence": "Player explicitly approves rollback and redo of mistaken overland route. Exact superseded original chunk IDs and blobs above; audit only. Retain D370→371 rest evidence; no road events, supplies, rests, messages, arrival or road dice carried forward.",
+      "before": "Erroneous D374 arrival and 5/6 LR, road trip from D371.",
+      "after": "Restore correct D371 morning Copper Hart, LR2/6, supplies21/28, no travel or later day progression.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/npcs.md"
+      ]
+    },
+    {
+      "event_id": "D371-COPPER-HART-RETAINED-OVERNIGHT-FENAR-HEAL-CORRECTED-001",
+      "accepted": true,
+      "evidence": "Preserve already executed original rest and actual healing faces5,3 (+2 each) from pinned old1 receipt45757bc1cd37bf8591b142f418f8a318; no new roll, no duplicate original rest posting. Prior day's paid booking exhausted; V rest resources refreshed.",
+      "before": "D370 LR0/6, F47/59+6THP HD6, V MP3 Sup3 AS0.",
+      "after": "D371 LR2/6, F59/59+6THP HD4, V MP7 Sup4 AS1; both stones recharge; supplies unchanged.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D371-MERET-ORSAVEN-CARRIER-MATCH-BOAT-OFFER-001",
+      "accepted": true,
+      "evidence": "Existing steward completes matching via actual roll15+3=18/DC12, local carrier suitable offer20gp incl coach/horses, intended 2–3 days, confirmed navigable connection via lower junction, Meret's actual incoming stone message; no booking, payment or departure. Own barge onward planned but loading/availability outstanding.",
+      "before": "D370 Meret tasked to coordinate suitable transport, no verified carrier/connection.",
+      "after": "D371 morning locally available boat offer and Meret report; V's choice pending, V/Meret stone0/1.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md",
+        "world/politics/geography-seats.md"
+      ]
+    }
+  ]
+}
