@@ -234,7 +234,7 @@ The player atlas identifies the first belt of rocky foothills northwest of Eastw
 
 ## Official Silverward atlas locations
 
-Player ruling `ATLAS-SILVERWARD-OFFICIAL-001` adopts these seven marker centers as fixed campaign geography on the atlas location layer. Coordinates use the atlas’s 1774 × 887 grid, measured right and down from the upper-left corner.
+Player ruling `ATLAS-SILVERWARD-OFFICIAL-001` adopts the original seven marker centers as fixed campaign geography on the atlas location layer. Coordinates use the atlas’s 1774 × 887 grid, measured right and down from the upper-left corner.
 
 | Place | X | Y |
 | --- | ---: | ---: |
@@ -244,6 +244,9 @@ Player ruling `ATLAS-SILVERWARD-OFFICIAL-001` adopts these seven marker centers 
 | Limestone refuge on the Silverward cartway | 1114 | 235 |
 | Stone cut on the Silverward cartway | 1113.8 | 234.6 |
 | Silverward Crossing | 1112 | 234 |
-| Ancestral seat above Silverward | 1106 | 231 |
+| Vaishnavi ancestral seat | 1106 | 231 |
+| Lady Ysendre Caul’s manor | 1117.8 | 232.6 |
 
 The customs branch leaves the coach road at mile 36 from Orsaven. The Silverward cartway begins at mile 48. Beyond the crossing, the foot route to the ancestral seat runs 24 terrain miles west-northwest.
+
+Player ruling `ATLAS-CAUL-VAISHNAVI-001` names the seat **Vaishnavi ancestral seat**, formerly indexed as “Ancestral seat above Silverward”. Its position and foot approach are unchanged. The same ruling authorizes an official pin for **Lady Ysendre Caul’s manor** (Caul’s Mansion). The adopted pin lies north of the Western customs tower, about 10.7 miles in a straight line at the regional scale. The Day 334 coach journey from the tower followed a rough 12-mile approach to the manor’s south gate and took eight hours. The compass placement is an atlas decision. [Played journey](../../automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json).
