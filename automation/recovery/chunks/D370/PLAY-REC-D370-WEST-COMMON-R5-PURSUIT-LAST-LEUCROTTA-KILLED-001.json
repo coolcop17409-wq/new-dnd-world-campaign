@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-R5-PURSUIT-LAST-LEUCROTTA-KILLED-001",
+  "base_commit": "49e9758f7cf953d2dd714c9c338ab6d0738a6ecb",
+  "source_checkpoint": "D370-WEST-COMMON-R5-V-DECISION-LEUCROTTA-4HP-146FT-001",
+  "destination_checkpoint": "D370-WEST-COMMON-R5-LAST-LEUCROTTA-SLAIN-COMBAT-COMPLETE-001",
+  "source_evidence": "Exact player 'Outrageous Athleticism, bonus dash, attack' authorizes V's second pursuit use of Outrageous Athleticism, Cunning Action Dash, and main thrown Psychic Blade against fleeing L1. R5 V17 starts at west fold (0,32), L1 at approximately(-100,-75) ~146ft away, HP4/67 AC14. V spends2MP (5→3/7), speed30→60ft this turn, BA Dash provides60 additional movement (120 total), runs along existing open southwestern escape terrain toward L1 to approx(-82,-56) with ~26ft remaining between them. No new obstacle invented; no hostile melee crossed, no opportunity attack. Main thrown Psychic Blade +9 within60ft, no hidden/advantage/ally adjacency, no SA. Genuine receipt dbd1e2e17d7bf80e7564ca69db6c82e9: d20(15)+9=24 hits AC14; d6(4)+Dex4=8 psychic, L1 4→0, slain. V action, BA and movement used; reaction unused. All three fixed leucrottas dead, combat ends without further enemy/NPC turns or replacements. Six ewes alive/uninjured; F and C have already escorted flock to(40,30), Nell ready at open gate; they can finish guiding sheep inside without further risk or rolls, not yet claimed returned or counted at this precise pause. Fenar acknowledges kill via active link and continues herding, no extra resource expenditure. L1 corpse approximately(-100,-75), V ~26ft away, L2 dead(80,30), L3 dead(65,40) with physical Galepierce still lodged, uncollected. Fenar47/59+6THP with rage/shift still active as only seconds elapsed; Cirren51/51 concentrating Spirit Guardians, no additional slot. No loot, harvest, bounty, recovery of dart, actual postcombat return, travel time, rest, healing, or future quest event assumed. Combat conclusion is a synchronization boundary, but older D325 owner chain remains blocked by already documented immutable-source validation issues and existing maintenance handoff/supplement; preserve exact new chunk without overlapping boundary or advancing owner checkpoint artificially.",
+  "pending_action": "D370~15:11, WEST-COMMON combat FINISHED, all three fixed leucrottas slain. V at approximately(-82,-56) southwest outside pasture, 26ft from last corpse L1(-100,-75). V48/48 AC19, MP3/7 Sup3/4 Psi6/6 AS0/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1, link V↔F/C until18:10. R5 action BA movement used, reaction unused; no further initiative needed. F(45,35) HP47/59+6THP AC16 Rage3/4 active claws, Shift2/3 active from R3, MP6/6, still guiding six living uninjured ewes at(40,30) to Nell at gate(0,30). C(45,30) HP51/51 AC19 slots4/3/2 CD2/2, Spirit Guardians concentration still active, protects escort. No final fold return/count yet. L2 corpse(80,30), L3 corpse(65,40) with Galepierce recoverable/uncollected, L1 corpse outside common. Mara with coach/four horses at Copper Hart. Purse2250gp6cp supplies21/28, LR0/6, last prepaid night370→371, Tamsin370 accounted. No reward promised or collected. V next choice return to sheepfold, recover dart, investigate/harvest or other action. All other obligations unchanged. Owner reconciliation pending; no overlapping boundary.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-R4-ATHLETICISM-HIDE-LEUCROTTA-4HP-CHASE-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "dbd1e2e17d7bf80e7564ca69db6c82e9",
+        "rolls": [
+          {
+            "id": "D370.west_common.R5.V.pursuit_psychic_blade.L1.attack",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D370.west_common.R5.V.pursuit_psychic_blade.damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-WEST-COMMON-R5-V-PURSUIT-FINAL-KILL-001",
+      "accepted": true,
+      "evidence": "Exact player 'Outrageous Athleticism, bonus dash, attack' authorizes V's second pursuit use of Outrageous Athleticism, Cunning Action Dash, and main thrown Psychic Blade against fleeing L1. R5 V17 starts at west fold (0,32), L1 at approximately(-100,-75) ~146ft away, HP4/67 AC14. V spends2MP (5→3/7), speed30→60ft this turn, BA Dash provides60 additional movement (120 total), runs along existing open southwestern escape terrain toward L1 to approx(-82,-56) with ~26ft remaining between them. No new obstacle invented; no hostile melee crossed, no opportunity attack. Main thrown Psychic Blade +9 within60ft, no hidden/advantage/ally adjacency, no SA. Genuine receipt dbd1e2e17d7bf80e7564ca69db6c82e9: d20(15)+9=24 hits AC14; d6(4)+Dex4=8 psychic, L1 4→0, slain. V action, BA and movement used; reaction unused. All three fixed leucrottas dead, combat ends without further enemy/NPC turns or replacements. Six ewes alive/uninjured; F and C have already escorted flock to(40,30), Nell ready at open gate; they can finish guiding sheep inside without further risk or rolls, not yet claimed returned or counted at this precise pause. Fenar acknowledges kill via active link and continues herding, no extra resource expenditure. L1 corpse approximately(-100,-75), V ~26ft away, L2 dead(80,30), L3 dead(65,40) with physical Galepierce still lodged, uncollected. Fenar47/59+6THP with rage/shift still active as only seconds elapsed; Cirren51/51 concentrating Spirit Guardians, no additional slot. No loot, harvest, bounty, recovery of dart, actual postcombat return, travel time, rest, healing, or future quest event assumed. Combat conclusion is a synchronization boundary, but older D325 owner chain remains blocked by already documented immutable-source validation issues and existing maintenance handoff/supplement; preserve exact new chunk without overlapping boundary or advancing owner checkpoint artificially.",
+      "before": "V west fold, MP5/7, L1 alive4HP fleeing146ft; L2/L3 dead.",
+      "after": "V spent2MP and BA Dash, closed120ft, actual Psychic Blade dealt8 psychic killing L1; MP3/7, all three predators dead, no party injury or new reward, combat finished.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
