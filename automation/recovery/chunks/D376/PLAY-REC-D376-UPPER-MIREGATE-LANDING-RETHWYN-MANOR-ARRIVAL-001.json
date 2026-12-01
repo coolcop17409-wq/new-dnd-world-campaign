@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001",
+  "base_commit": "b7392fcd40ed9a5e1c618398f456d31bd12f73d7",
+  "source_checkpoint": "D375-2031-UPPER-MIREGATE-EBLIS-SLAIN-COMBAT-COMPLETE-001",
+  "destination_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+  "source_evidence": "Exact player 'Continue' authorizes ordinary continuation of accepted upriver voyage and established final carriage leg to Rethwyn rural manor, not further purchases, rest at manor, V speech or other commitments. D375~20:31 onward after Eblis slain, no more random night check because encounter used. All aboard and secure, quiet remainder of sheltered rural mooring overnight; qualifying wilderness SR and one weighted LR unit dawn376 (0→1/6), all HP and short-rest pools already full, no HD/limited feature use. Fenar independently retains SWIM40 and underwater breathing after completed rest; no Rage/Shift/MP use. D376 routine Tamsin contact under standing order, no specific new news; both stones recharge dawn. D376 one daytime occurrence check by previously declared temporary ordinary trade-route analogy (1–15, same day's boat and road combined), actual visible receipt27c376dcc1c6751b746e0a943d0e1404 d10089 quiet; no extra occurrence or night rolled. Crew resumes familiar upper Miregate passage and reaches established upper commercial landing about12:00; geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 and played D237–238 route, no fictional Orsaven connection. Qualified crew handles ordinary river passage/access and ramp unloading, coach and four horses healthy and recovered from barge, no cargo loss, toll, unverified new fee or damage. D376 crew navigation day4gp accrued to Reedbed (D373 positioning4 + D374–376 passage12 =16gp total actual accrued unpaid/unposted), no personal fare. BARGE01 moored at upper landing under master's custody; may return under ordinary steward mandate but not yet departed, no future wages or outcome posted. D376 provision allocation three ration/four feed units, supplies6/8→3/4, no double charge on arrival. V/C/F/Mara complete familiar few-hour coach leg to Rethwyn rural manor about16:00 (including routine unloading and harnessing), no new event or fee. Sela Durn, familiar household keeper, comes out to greet party and says Elara is at manor today (new independent NPC presence adjudicated as ordinary household visit, not retroactive delivery of D368 letters, no guarantee of other political outcome). No V words, intimate act, hospitality/rest taken, meeting with Elara or new material obligation yet. V next choice greet/enter household. Existing owner reconciliation pending, no overlapping boundary.",
+  "pending_action": "D376~16:00 Rethwyn rural manor approach/courtyard, V/Mara/Cirren/Fenar and coach/four healthy horses arrived after actual boat passage and final carriage leg. Sela Durn receives party and says Elara at manor today; no personal reunion, letter receipt, alliance/political reply or rest yet. BARGE01 safely moored upper Miregate landing, master/two crew retain custody; return not yet undertaken; 16gp accrued D373–376 crew costs unpaid/unposted Reedbed, no personal fare or new fee. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried; dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration. F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0, no active effects. LR1/6 after quiet D375→376 wilderness rest, supplies3/4 one travel day, purse2250gp6cp, Tamsin376 accounted, Meret stone ready1/1. D376 day89 quiet, no overnight yet. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance last known pending, SW/seat shared funds, priority survey target372–373 actual report not received; other letters/obligations unchanged. NO Orsaven–Miregate river connection. Owner reconciliation pending. V next decision greeting/entry.",
+  "depends_on": [
+    "PLAY-REC-D375-UPPER-MIREGATE-EBLIS-SLAIN-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "27c376dcc1c6751b746e0a943d0e1404",
+        "rolls": [
+          {
+            "id": "D376.Miregate_Rethwyn.daytime_encounter",
+            "sides": 100,
+            "faces": [
+              89
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D376-UPPER-MIREGATE-QUIET-OVERNIGHT-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "After already resolved Eblis event, peaceful D375→376 overnight, LR0→1/6. Actual D376 d10089 quiet, upper landing ~12:00, safe unloading, BARGE01 under crew custody; fourth crew day4gp accrued; no personal cost.",
+      "before": "D375 moored postcombat, LR0/6, BARGE01 on river.",
+      "after": "D376 upper landing, LR1/6, party/coach/horses safely unloaded, BARGE01 moored; aggregate accrued16gp.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv",
+        "data/estate/events.csv",
+        "data/estate/operational-checkpoint.csv"
+      ]
+    },
+    {
+      "event_id": "D376-V-RETHWYN-RURAL-MANOR-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Established final few-hour carriage leg after landing; D376 provisions3/4 deducted once; Sela receives party ~16:00 and says Elara present at manor; no actual reunion/rest/letter report.",
+      "before": "Upper landing, supplies6/8, manor not reached.",
+      "after": "All party and transport at Rethwyn manor, supplies3/4, V choice pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
