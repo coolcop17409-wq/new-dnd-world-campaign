@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
+  "base_commit": "cb60f7593ec282b719d8f936ffb0759191b4f809",
+  "source_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+  "destination_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+  "source_evidence": "Exact player 'Spend a week with Elara (quality time, catching up, making love with everyone)' authorizes seven days of peaceful hosted companionship at Rethwyn rural manor, D376~16:00→D383~16:00, not new marriage, legal agreement, estate spending, political disclosure or onward departure. D376 Sela welcomes party inside; Elara independently warmly receives V, her spouse under actual D314 marriage, Mara, Fenar and Cirren, offers established household rooms/meals and care of coach/four horses. Prior D310–313 and D238–241 secure staffed manor hospitality precedent retained; houses/assets remain separate. During week Elara chooses to make time for shared walks, fencing practice, meals, quiet personal conversation and reciprocal consensual private affection/intimacy with V, Mara and Fenar; all three adult women independently choose willing participation, no blanket consent, specific sexual acts, exact V speech, new exclusivity, formal relationship status, pregnancy or descendants assumed. Cirren joins meals, walks and friendly conversation as platonic companion; not intimate participant per NPCS @5e3f2898e31ca2b3e3f3c5af4b23c42aeebd9ab0 lines444–484. Fenar maintains third-person voice and Master address, shares completed sheep rescue and comical Eblis incident; Mara shares ordinary travel and her hope for eventual library; Cirren voluntarily shares that Tobin agreed to continue correspondence after first meeting, no private discussion details or new reconciliation. Elara attends her own normal household duties and enjoys reunion, no new diplomatic result/Severin assent, letter receipt, commission payment or substantive estate report asserted. No new adventure imposed. Seven completed secure nights D376→377,377→378,378→379,379→380,380→381,381→382,382→383, each2 weighted units under D238–241 secure manor ruling; starting LR1/6, dawn377 3/6,378 5/6,379 full LR reset0 (no excess unit carry),380 2/6,381 4/6,382 full LR reset0,383 2/6. All HP/HD/resources already full and remain so, no actual limited feature use, no automatic pregnancy/offspring. Fenar independently retains SWIM40 and underwater breathing; no adaptation change without a new choice. No personal cost, household supplies all meals/feed while hosted, carried rations3/feed4 unchanged, purse2250gp6cp. Routine daily Tamsin stone contacts D377–383 under standing mandate, no invented specific reports/extra approvals; both independent pairs recharge at each dawn, Meret stone unused and ready383. D376 BARGE01 unloaded and moored at upper landing; under existing authorized routine fleet operations, master/two hands depart D377 on established downstream corridor back to Miregate, reach its berth D378 evening; genuine visible receipt8571f52d9640ecc36fa12707b6f2dd86 D377 day33, night88, D378 day87 all quiet against provisional ordinary-river day1–15/night1–7, no incident, cargo or income. Two navigation days at established4gp/day crew accrue8gp to Reedbed, total24gp D373–378 including prior16, unpaid/unposted; no personal debit, no invented towing or additional berth charge. Vessel returned under Meret's ordinary operational custody at Miregate, no further specific commercial booking or onward movement inferred; no actual remote report to V presumed. D383~16:00 party at Rethwyn manor after chosen complete seven-day stay; Elara remains independently head of House Rethwyn, V next choice stay/depart, no new commitment. Existing owner backlog prevents nonoverlapping sync boundary; exact recovery preserved, owner application pending.",
+  "pending_action": "D383~16:00 Rethwyn rural manor, V/Mara/Cirren/Fenar/Elara together, coach and four healthy horses stabled. Seven-day peaceful hosted stay completed; spouse and companions freely enjoyed reciprocal time and consensual private intimacy (Cirren platonic), no new legal status or compulsory relationship. Full LRs dawn379 and382, current LR2/6. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive, cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried, dice delegated. C51/51 AC19 slots4/3/3 CD2/2 HD6/6 no concentration; F59/59 AC16 Rage4/4 Shift3/3 inactive MP6/6 HD6/6 SWIM40 underwater breathing THP0. Purse2250gp6cp, supplies3/4 one travel day, no hosting cost, Tamsin383 accounted, Meret stone ready1/1. BARGE01 returned by crew D378 evening to Miregate, 24gp total navigation crew expense accrued D373–378 to Reedbed, unpaid/unposted, no additional personal cost; no new report to V presumed. Crown1600/Coris1100 unpaid last known, Serpent Dart300 balance target395, Hessa1000gp remittance last known pending, SW/seat shared funds, priority survey target372–373 no actual report received, other obligations/letters/politics unchanged absent evidence. No Orsaven–Miregate water connection. Next V choice after week's stay, no departure chosen. Owner reconciliation backlog pending.",
+  "depends_on": [
+    "PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8571f52d9640ecc36fa12707b6f2dd86",
+        "rolls": [
+          {
+            "id": "D377.BARGE01.downstream_return.day_encounter",
+            "sides": 100,
+            "faces": [
+              33
+            ]
+          },
+          {
+            "id": "D377.BARGE01.downstream_return.night_encounter",
+            "sides": 100,
+            "faces": [
+              88
+            ]
+          },
+          {
+            "id": "D378.BARGE01.downstream_return.day_encounter",
+            "sides": 100,
+            "faces": [
+              87
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D376-383-RETHWYN-HOSTED-REUNION-WEEK-001",
+      "accepted": true,
+      "evidence": "Exact player 'Spend a week with Elara (quality time, catching up, making love with everyone)' authorizes seven days of peaceful hosted companionship at Rethwyn rural manor, D376~16:00→D383~16:00, not new marriage, legal agreement, estate spending, political disclosure or onward departure. D376 Sela welcomes party inside; Elara independently warmly receives V, her spouse under actual D314 marriage, Mara, Fenar and Cirren, offers established household rooms/meals and care of coach/four horses. Prior D310–313 and D238–241 secure staffed manor hospitality precedent retained; houses/assets remain separate. During week Elara chooses to make time for shared walks, fencing practice, meals, quiet personal conversation and reciprocal consensual private affection/intimacy with V, Mara and Fenar; all three adult women independently choose willing participation, no blanket consent, specific sexual acts, exact V speech, new exclusivity, formal relationship status, pregnancy or descendants assumed. Cirren joins meals, walks and friendly conversation as platonic companion; not intimate participant per NPCS @5e3f2898e31ca2b3e3f3c5af4b23c42aeebd9ab0 lines444–484. Fenar maintains third-person voice and Master address, shares completed sheep rescue and comical Eblis incident; Mara shares ordinary travel and her hope for eventual library; Cirren voluntarily shares that Tobin agreed to continue correspondence after first meeting, no private discussion details or new reconciliation. Elara attends her own normal household duties and enjoys reunion, no new diplomatic result/Severin assent, letter receipt, commission payment or substantive estate report asserted. No new adventure imposed. ",
+      "before": "D376 arrival, personal reunion and hospitality pending.",
+      "after": "D383 seven-day stay complete, Elara and companions voluntary quality time, private affection, platonic Cirren, no change of legal status or commitments.",
+      "owner_paths": [
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D376-383-RETHWYN-SEVEN-SECURE-NIGHTS-001",
+      "accepted": true,
+      "evidence": "Seven hosted nights, starting LR1/6; dawn377 3,378 5,379 full reset0,380 2,381 4,382 full reset0,383 2. Full HP/HD/resources throughout; no expenditures; supplies3/4 and purse2250gp6cp unchanged; standing daily Tamsin377–383 contacts, no specific reports.",
+      "before": "LR1/6 at arrival, no stay yet.",
+      "after": "D383 LR2/6, all resources full, two qualifying Long Rests completed.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "accepted": true,
+      "evidence": "Qualified crew routine return from upper landing D377–378, d10033/88/87 all quiet actual receipt8571f52d9640ecc36fa12707b6f2dd86. Barge moored Miregate evening378, crew8gp accrual plus prior16=24gp total; no revenue or personal cost, no other movement or report inferred.",
+      "before": "BARGE01 moored upper landing after unloading, crew accrual16gp.",
+      "after": "BARGE01 at Miregate under Meret, crew accrual24gp unpaid/unposted.",
+      "owner_paths": [
+        "data/estate/operational-checkpoint.csv",
+        "data/estate/events.csv",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
