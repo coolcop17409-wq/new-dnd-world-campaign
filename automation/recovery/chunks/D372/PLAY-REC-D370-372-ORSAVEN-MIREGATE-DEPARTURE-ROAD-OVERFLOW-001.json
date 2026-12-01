@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
+  "base_commit": "3a6f61402116ba47a3593f194dfbf1aa21db0fd4",
+  "source_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+  "destination_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+  "source_evidence": "Exact player 'Yes, and head out to Miregate in the morning' accepts dinner and prepaid overnight and chooses overland departure toward Miregate Keep on D371, rather than waiting in Orsaven for unconfirmed boat pickup. D370 evening dinner and secure Copper Hart overnight included in existing booking, no new purchase; all party rested, dawn371 LR0→2/6, qualifying SR under rules-combat-recovery.md @1ccb273840bd08f2eb399b192ff5a90d3428f7f1. V full HP and Psi so standing pre-rest Second Wind/Psi Recovery not spent; MP3→7/7, Sup3→4/4, AS0→1/1, other pools unchanged including free Whispers0/1. Fenar independently chooses up to two d12 HD stopping at full: actual receipt 45757bc1cd37bf8591b142f418f8a318 faces5,3 +2 CON each=7+5 heals12 HP47→59, HD6→4/6, 6THP retained, Rage3/4 Shift2/3 no refresh. Cirren51/51 slots4/3/2 unchanged. Both stones recharge dawn371; routine Tamsin contact D371 and D372 per standing order, no new specific news or authorizations. No second Meret stone message or result inferred. D371~08:00 whole party and sound coach/two draft/two riding horses depart south on existing route archive/history-days-180-184.md @d76e1dbfdce0d81cfb1bcec1ef766da21d757fb5; ~72 road miles, historical last6 rough, 3–4 normal days, plan4 days cap2 random encounter days. Ordinary trade road daytime1–15 exposed night1–7; actual D371 d10070 quiet, travel24mi normal over8h, camp safely on higher dry ground about16:00, no new fee or claimed inn. D371 exposed night occurrence77 quiet per receipt4602c51d37959e5776c909e841413bbf; completed ordinary wilderness overnight SR and LR2→3/6 dawn372, no additional resource use or HD. D372 morning continue road, at about12:00/36mi cumulative an environmental encounter triggers: occurrence7/15, type69 in61–76 environmental/aftermath. Source marshy drainage/causeway route and random-encounter-catalogue.md @cc07d27238d415112b8f8fa52dafc700d81438d6; before identity roll fix d100 table01–25 eroded culvert,26–45 overflow across road,46–60 sunken verge,61–75 fallen tree,76–90 damaged timber crossing,91–100 mired freight cart; actual receipt155910747e28a31850fd4dbebc7c9755 d10033 overflow across road. DM fixes newly encountered geometry: low causeway crossing ~40ft submerged across whole road, water visibly shin-deep at nearest edge, flowing sideways into lower ditch, center depth/foundation unknown, far road visibly rises; higher grassy bank to east provides possible reconnaissance/detour but no guaranteed coach route. Fenar stops coach on dry road before water, all four horses and party safe, no check, entry, damage, delay beyond noon or resolution assumed. V decision assess crossing, seek bypass or other action. D371 and D372 travel day standard provision allocations3 rations and4 feed each (breakfast included in prepaid stay, no separate cost or duplicate D370 allocation), rations21→15/feed28→20, purse2250gp6cp unchanged. No river departure or confirmed Meret dispatch/status, no new correspondence, political outcome, estate report, encounter on other day or future rest inferred. One triggered D372 encounter day (cap2), no D372 night random encounter roll. Existing owner reconciliation blocker; no overlapping boundary.",
+  "pending_action": "D372~12:00 southern road toward Miregate Keep, approx36 of72 road miles from Orsaven, all V/C/F/Mara with sound coach/four horses halted on dry approach to ~40ft flooded causeway. Water flowing sideways across road into lower ditch, shin-deep at near edge; center depth/road integrity unknown; far side rises, east higher grassy bank possible bypass reconnaissance, no proven coach passage. No entry, rolls to cross, damage or delay beyond noon; V decision. D371 day70 and night77 quiet; D372 day7 triggers type69 environmental, identity33 overflow. Day372 encounter cap filled (one random day of planned4 max2), no night check; no further future rolls. V48/48 AC19 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1 inactive, cloak+Luckstone attuned2/3, sword/Galepierce Hadiya quill unattuned Wasp Needles carried; dice delegated. C51/51 AC19 slots4/3/2 CD2/2 HD6/6, no concentration. F59/59+6THP AC16 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 HD4/6. LR3/6 after secure inn and quiet camp, prepaid inn nights exhausted. Purse2250gp6cp supplies15/20 (D371–372 allocations accounted), Tamsin daily contacts371/372 accounted, separate Meret stone ready1/1 no use after370 reply. Meret aware of intended boat journey/coach+4 horses, checking House Barge I and through service, no confirmed dispatch, pickup or cost; new overland itinerary not yet communicated to her. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending, SW/seat shared funds, priority survey target372–373 no report; remaining obligations and custody unchanged. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-ORSAVEN-MERET-RETHWYN-BOAT-PICKUP-INQUIRY-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "45757bc1cd37bf8591b142f418f8a318",
+        "rolls": [
+          {
+            "id": "D370-371.Fenar.short_rest.hit_die_1",
+            "sides": 12,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D370-371.Fenar.short_rest.hit_die_2",
+            "sides": 12,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D371.Orsaven_Miregate.daytime_encounter",
+            "sides": 100,
+            "faces": [
+              70
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "4602c51d37959e5776c909e841413bbf",
+        "rolls": [
+          {
+            "id": "D371.Orsaven_Miregate.night_encounter",
+            "sides": 100,
+            "faces": [
+              77
+            ]
+          },
+          {
+            "id": "D372.Orsaven_Miregate.day_encounter",
+            "sides": 100,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D372.Orsaven_Miregate.day_encounter_type",
+            "sides": 100,
+            "faces": [
+              69
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "155910747e28a31850fd4dbebc7c9755",
+        "rolls": [
+          {
+            "id": "D372.Orsaven_Miregate.environment_identity",
+            "sides": 100,
+            "faces": [
+              33
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "accepted": true,
+      "evidence": "Final paid night completed D370→371. LR0→2/6, V MP3→7 Sup3→4 AS0→1; Fenar spends two HD with actual d12 faces5,3 +2 each heals12; HP47→59 HD6→4, THP6 persists. Other long-rest-only resources unchanged. No extra payment.",
+      "before": "D370 evening LR0/6, V MP3 Sup3 AS0; F47HP+6THP HD6.",
+      "after": "D371 dawn LR2/6, V short-rest resources full, F59HP+6THP HD4, inn prepaid consumed.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D371-372-ORSAVEN-MIREGATE-QUIET-TRAVEL-CAMP-001",
+      "accepted": true,
+      "evidence": "Ordinary south road 24mi first day, d10070 daytime and77 night quiet, actual wilderness night LR2→3/6. Tamsin routine daily exchange D371/D372; no specific news, Meret stone recharges. Two travel day provision allocations3/4 each, purse unchanged.",
+      "before": "D371 dawn at Copper Hart; supplies21/28 LR2/6.",
+      "after": "D372 midday ~36mi south, supplies15/20 LR3/6, no new damage or fees.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv",
+        "campaign/continuity/inventory.md"
+      ]
+    },
+    {
+      "event_id": "D372-MIREGATE-ROAD-OVERFLOW-ENCOUNTER-001",
+      "accepted": true,
+      "evidence": "Occurrence7 ordinary day trigger, type69 environmental, predeclared identity table actual33 overflow. 40ft section submerged, near shin-deep; coach halted on dry side; no attempt or damage. User next decision.",
+      "before": "D372 traveling on ordinary south road.",
+      "after": "D372~12:00 party halted before overflow, next action pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
