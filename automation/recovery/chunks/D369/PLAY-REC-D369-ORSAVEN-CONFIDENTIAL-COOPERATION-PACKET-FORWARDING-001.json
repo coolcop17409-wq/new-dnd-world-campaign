@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D369-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-001",
+  "base_commit": "3acdca6242393c0a9b81bb1733e193de9af50d11",
+  "source_checkpoint": "D369-1255-ORSAVEN-COVERT-COMMISSION-TERMS-PACKET-READY-001",
+  "destination_checkpoint": "D369-1305-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-ACCEPTED-001",
+  "source_evidence": "Player's exact 'Good.' following final proposed commission funding terms and statement that packet is ready for dispatch is treated as assent to forwarding the existing nonbinding proposal, not acceptance of any future mission, appointment or treaty. D369~12:55–13:05 secretary, acting within previously established official authority, accepts consolidated sealed confidential D347 counterproposal, D369 liaison annex/invitation, proposed joint covert group, V's conditional field leadership willingness and commission-based funding preference into Crown's own outgoing diplomatic courier custody for no-fee forwarding to competent Crownsunder counterpart in Caereth. Secretary says he will send through confidential diplomatic channel; no claim actual courier departed, arrived, counterpart assented, Elara received it, or any new funds/authority. Existing terms remain proposed, not an enacted bilateral agreement; V independent and free to negotiate or decline individual commissioned assignments. Separate D368 commission dossier already dispatched, no payment. All other state unchanged.",
+  "pending_action": "D369~13:05 Orsaven royal correspondence office, V/C/F/Mara with existing secretary and frontier-security official. V conditionally willing to lead joint group if both Crowns assent; explicitly prefers bounty/commission funding, proposed operation-specific negotiated rewards and milestones, agreed advances/expense terms, joint Crown funding for mutually authorized work and freedom to decline. No appointment, agreed actual money/authority, accepted new mission or binding bilateral agreement. Consolidated confidential packet incl D347 counterproposal, D369 liaison annex/invitation, covert group concept, V conditional leadership and funding preference accepted into Crown outgoing confidential forwarding custody with player's assent; actual courier departure/delivery and bilateral response not confirmed. V next choice afternoon. Elara may represent V's interests only, no sovereign signatory power. Veyr knowledge uncertain, D363 report last:12 watch contain9 depot occupants,4 civilians, failed surrender. D368 separate commission dossier dispatched, Crown1600 and Coris1100 unpaid. V purse2758gp5sp6cp, Hessa1000gp remittance pending, shared SW/seat mandate and Crown priority survey ordered target372–373, no actual report. Copper Hart prepaid through371, rations6/feed8, LR0/6, Tamsin369 accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3; C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40; all gear coach/four horses intact, dice delegated. Serpent Dart300 balance target395, rare offers unheld, Helm future inquiry. Sabine holds Cirren response, Tobin meeting pending, V agrees accompany. Steward/Elara letters pending. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D369-ORSAVEN-COVERT-COMMISSION-FUNDING-PROPOSAL-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Ordinary accepted official correspondence, no contested result."
+  },
+  "events": [
+    {
+      "event_id": "D369-ORSAVEN-COVERT-PROPOSAL-FORWARDING-ACCEPTED-001",
+      "accepted": true,
+      "evidence": "Player's exact 'Good.' following final proposed commission funding terms and statement that packet is ready for dispatch is treated as assent to forwarding the existing nonbinding proposal, not acceptance of any future mission, appointment or treaty. D369~12:55–13:05 secretary, acting within previously established official authority, accepts consolidated sealed confidential D347 counterproposal, D369 liaison annex/invitation, proposed joint covert group, V's conditional field leadership willingness and commission-based funding preference into Crown's own outgoing diplomatic courier custody for no-fee forwarding to competent Crownsunder counterpart in Caereth. Secretary says he will send through confidential diplomatic channel; no claim actual courier departed, arrived, counterpart assented, Elara received it, or any new funds/authority. Existing terms remain proposed, not an enacted bilateral agreement; V independent and free to negotiate or decline individual commissioned assignments. Separate D368 commission dossier already dispatched, no payment. All other state unchanged.",
+      "before": "Confidential nonbinding proposal ready for dispatch.",
+      "after": "Crown outgoing custody accepts packet for no-fee forwarding; actual dispatch/receipt and bilateral agreement pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
