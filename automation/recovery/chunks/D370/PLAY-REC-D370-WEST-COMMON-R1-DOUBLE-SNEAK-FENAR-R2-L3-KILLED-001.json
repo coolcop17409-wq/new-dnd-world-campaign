@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001",
+  "base_commit": "75ae782892e16aac15ea6f7d50e5ce3d64c87285",
+  "source_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+  "destination_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+  "source_evidence": "Exact player 'Quick Toss Galepierce, Move closer (not within melee), Hold action to attack when an ally gets within melee' directs opening shot nearest L3, nonmelee approach, Ready main thrown Psychic Blade (latest explicit D308 exception supersedes older prohibition) at ally's arrival within5ft of wounded target. Start D370~15:10 high stand(0,60,z15). Genuine stealth and initiative receipt f9c58a2ae904def99d0fbd52c786ee95: V3+11=14 vsPP13 hidden; Fenar10+2=12 and Cirren boots advantage3,4 keep4+2=6 fail quiet approach; predators hear companions, no surprise, no actual detected V until attack. Wind from field toward stand prevents applicable smell check at opening. Initiative F20+2=22, V12+4Dex+1Luckstone=17, L1 11+2=13, L3 10+2=12, C3+2=5, L2 1+2=3. R1 F first, activates Rage claws4→3/4 (duration10min), Ready movement when pack begins response after V opening shot so flank L3 without changing initiative or free attack. V R1 BA Quick Toss single physical Galepierce within40ft normal range at~38ft, Sup4→3/4; genuine receipt e33ddf6430fbc5fc3537f305c4fa8788 adv19,1 keep19+9=28 hit AC14; d4(1)+DEX4+d8(5)+SA2d6(5,2)=17 magical piercing, L3 67→50. Galepierce no longer carried/readied, lodged at L3, actual recovery needed; ordinary darts still unlimited. V revealed on throw. V descends northern ramp within30ft movement to ground(20,60), 15ft from L3, no threat within5 when V moves, no OA. Action Ready one thrown main Psychic Blade for Fenar/ally reaching melee of wounded L3, reaction available. L1 begins Dash from south cut via sloped exit toward V, Fenar triggers own readied movement down ramp to (30,60) within5ft L3 (path <=40), F reaction expended. At start of L1 Dash, before L1 within5ft of V, V trigger valid on L1 distinct turn, no ranged disadvantage, ally adjacency SA. Receipt 8f2ca7413898351352f182fe795fe9c1 readied attack10+9=19 hits, d6(2)+4+SA2d6(1,1)=8 psychic, L3 50→42; V reaction spent, no extra action/BA. L1 completes Dash at(20,55) adjacent V, no attack action remains. L3 turn attacks Fenar AC16 (not yet Reckless); bite16+6=22 rawd8(2)+4=6→3 resisted, hooves16+6=22 raw2d6(3,3)+4=10→5 resisted, F59→51HP. BA Disengage after hooves, moves to(65,40) near flock/east companion, no F reaction available. C R1 casts Spirit Guardians at 3rd level (slots4/3/3→4/3/2, concentration 10min, DC16, 3d8 radiant, chosen visible V/F/Nell/six ewes excluded, plus C unaffected), descends to ground(15,60), 15ft-radius aura includes V and adjacent L1; L1 has not started turn inside or entered by its own movement yet, no immediate damage/save from moving aura. L2 moves to(75,35) guards trapped flock, readies hooves on humanoid entering5ft, no immediate attack, all six ewes alive and unmoved. R2 F refreshes reaction, advances to(60,40) 36ft from prior(30,60), within5ft wounded L3, not within reach L2; L1 not within5 of her prior start and C aura protects retreat, no OA. F chooses Reckless, uses highest-impact legal attack sequence. Receipt a6d2a89104909823b7a727fcc181bb3a axe flavored double-claw rend adv19,1→27 vs14, d12(12)+7=19, L3 42→23; beast claw adv10,6→19, d6(6)+8=14 23→9; extra claw adv2,11→20, d6(4)+8=12 9→0 DEAD. F preserves Shift3/3, no BA fang rolled because enemy dead, no MP or extra attack. F Reckless exposure until next turn; R2 movement4ft approximate remaining, action spent, BA unused; she has finished her turn. L3 carcass and Galepierce at(65,40), uncollected. Stop V R2 initiative17, action/BA/movement30/reaction refreshed. Current L1(20,55)67HP within5 V, within~7 of C; L2(75,35)67HP approx60.4ft from V, distance from F15.8ft, readied hooves on approach. No automatic recovery, flee or reinforcements. Six living sheep center(60,30), Nell safely at west gate(0,30), Mara at inn. No new rolls or damage outside executed receipts. Wilderness combat/significant resource expenditure interrupts continuous LR progress2→0/6 under rules-combat-recovery, since fight outside town, no rest. This is adjudication of current day trip, not retroactive rest changes.",
+  "pending_action": "D370~15:10+, WEST-COMMON combat R2 V turn init17. Initiative F22 (R2 completed), V17 CURRENT, L1 south13, L3 north12 DEAD, C5, L2 east3. Ground coordinates ft xE,yN, pasture100x60: V(20,60) AC19 HP48/48, action BA movement30 reaction available; L1(20,55) AC14 HP67/67 adjacent V, normal attacks, reaction available, in C SG aura, save at start of its own turn pending. C(15,60) HP51/51 AC19 slots4/3/2 CD2/2, SG concentration active radius15, DC16 3d8 radiant save half, chosen V/F/Nell/six ewes excluded; speed of affected creatures halved in aura, start/enter on turn, no save yet for L1. F(60,40) HP51/59 AC16, Rage3/4 active claws, Reckless attacks against her adv until R3, Shift3/3 inactive MP6/6 THP0, R2 action spent and reaction refreshed, no remaining extra attack. L2(75,35) AC14 HP67/67, ~60.4ft V/15.8ft F, Ready hooves if humanoid moves within5ft before its next turn, reaction ready. L3 dead(65,40) Galepierce lodged in corpse uncollected. Two live leucrottas VGM p169 AC14 HP67 speed50 bite+6 d8+4 crit3dice, hooves+6 2d6+4, BA disengage after hooves or rampage upon melee kill, one BA. All six ewes alive center(60,30), Nell at sheltered west gate(0,30) with horn, Mara Copper Hart. V Sup3/4 MP7/7 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 HD7/7 freeWhispers0/1; Whispers to C/F until18:10, cloak+Luckstone attuned2/3. V has no hidden status; adjacent enemy imposes ranged disadvantage unless removed/condition changes. Physical Galepierce not in hand; ordinary darts unlimited, Psychic Blade ready main allowed per D308. Other gear intact. LR2→0/6 due wilderness combat; rations21/feed28, purse2250gp6cp, prepaid night370→371; dawn Tamsin370 accounted. All remaining quest/commissions/diplomacy/estate/family status unchanged. Owner reconciliation pending; no combat-end sync yet.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-PSYCHIC-WHISPERS-ACTIVATED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f9c58a2ae904def99d0fbd52c786ee95",
+        "rolls": [
+          {
+            "id": "D370.west_common.V.stealth_before_opening",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D370.west_common.Fenar.stealth_before_opening",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D370.west_common.Cirren.stealth_before_opening",
+            "sides": 20,
+            "faces": [
+              3,
+              4
+            ]
+          },
+          {
+            "id": "D370.west_common.initiative.V",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D370.west_common.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D370.west_common.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D370.west_common.initiative.L1",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D370.west_common.initiative.L2",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.initiative.L3",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "e33ddf6430fbc5fc3537f305c4fa8788",
+        "rolls": [
+          {
+            "id": "D370.west_common.R1.V.Quick_Toss_Galepierce.L3.adv",
+            "sides": 20,
+            "faces": [
+              19,
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.V.Galepierce.damage",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.V.Quick_Toss.superiority",
+            "sides": 8,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.V.Sneak_Attack",
+            "sides": 6,
+            "faces": [
+              5,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8f2ca7413898351352f182fe795fe9c1",
+        "rolls": [
+          {
+            "id": "D370.west_common.R1.V.readied_psychic_blade.L3.on_L1_turn",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.V.readied_blade.damage",
+            "sides": 6,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.V.readied_blade.Sneak_Attack",
+            "sides": 6,
+            "faces": [
+              1,
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.L3.bite.Fenar",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.L3.bite.damage",
+            "sides": 8,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.L3.hooves.Fenar",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D370.west_common.R1.L3.hooves.damage",
+            "sides": 6,
+            "faces": [
+              3,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a6d2a89104909823b7a727fcc181bb3a",
+        "rolls": [
+          {
+            "id": "D370.west_common.R2.Fenar.double_claw_rend_greataxe.L3.adv",
+            "sides": 20,
+            "faces": [
+              19,
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.Fenar.double_claw_rend_greataxe.damage",
+            "sides": 12,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.Fenar.beast_claw.L3.adv",
+            "sides": 20,
+            "faces": [
+              10,
+              6
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.Fenar.beast_claw.damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.Fenar.extra_beast_claw.L3.adv",
+            "sides": 20,
+            "faces": [
+              2,
+              11
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.Fenar.extra_beast_claw.damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-WEST-COMMON-INITIATIVE-OPENING-001",
+      "accepted": true,
+      "evidence": "Verified stealth, no surprise, initiative F22,V17,L1 13,L3 12,C5,L2 3.",
+      "before": "Three leucrottas observed, no initiative, V/C/F at lookout.",
+      "after": "R1 F22, V hidden with14 vs13, enemies aware of companions.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001",
+      "accepted": true,
+      "evidence": "V Quick Toss Galepierce17 and readied Psychic Blade8 on L1 turn, L3 67→42. Sup4→3, reaction spent, V ground(20,60), physical dart lodged in L3. F R1 Rage4→3 and Ready move to engage.",
+      "before": "V Sup4, Galepierce carried; L3 HP67; F Rage4.",
+      "after": "V Sup3, Galepierce in L3, R1 V action/BA/reaction spent, F raging; L3 HP42.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md"
+      ]
+    },
+    {
+      "event_id": "D370-WEST-COMMON-R1-ENEMIES-CIRREN-GUARDIANS-001",
+      "accepted": true,
+      "evidence": "L1 Dash adjacent V; L3 bites/hooves Fenar, 8 resisted damage, disengages; Cirren casts SG 3rd slot, L2 readies hooves guarding flock.",
+      "before": "F59/59, C slots4/3/3, L1 south cut,L3 ramp,L2 east apron.",
+      "after": "F51/59, C4/3/2 SG active, L1 adjacent V,L3(65,40),L2(75,35); all ewes alive. LR interrupted 2→0.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D370-WEST-COMMON-R2-FENAR-KILLS-NORTHERN-LEUCROTTA-001",
+      "accepted": true,
+      "evidence": "Fenar reaches L3 and Reckless three hits19+14+12=45, kills42HP L3; Shift preserved, no unused attacks rolled.",
+      "before": "R2 F turn, L3 HP42, F(30,60).",
+      "after": "R2 V turn, F(60,40), L3 dead, Galepierce uncollected, L1/L2 alive, six ewes alive.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
