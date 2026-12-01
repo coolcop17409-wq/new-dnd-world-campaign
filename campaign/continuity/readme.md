@@ -33,4 +33,4 @@ Current edition `ATLAS-SILVERWARD-MINE-001` groups the cartway refuge and stone 
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=OOC-COMPANION-EPICS-D369-001 | owner=Campaign Quest Development | claimed_UTC=2026-12-01T19:02:11.184Z | expires_UTC=2026-12-01T19:12:11.184Z | scope=companion epic owners and routing | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=OOC-COMPANION-EPICS-D369-001 | released_UTC=2026-12-01T19:02:32.437Z | result=VERIFIED | owner_commit=7d0c2666b456b1e42d15c298396c73921e56b1c5 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
