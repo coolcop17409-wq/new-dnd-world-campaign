@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-R3-HIDE-SNEAK-LAST-LEUCROTTA-FLEES-001",
+  "base_commit": "d335031872eb1f47861276f316d29724a620ea8b",
+  "source_checkpoint": "D370-WEST-COMMON-R3-V-TURN-TWO-LEUCROTTAS-DEAD-001",
+  "destination_checkpoint": "D370-WEST-COMMON-R4-V-DECISION-LAST-LEUCROTTA-FLED-001",
+  "source_evidence": "Exact player 'HIde, attack' authorizes V using ordinary movement to reach available concealment, Cunning Action Hide and one thrown Psychic Blade against last live L1, not further V resource use or pursuit. R3 V17 begins(47.3,47.6), L1(40,50)44HP, no melee adjacency. Open pasture cannot support hiding. Use previously established northern bank/crest as concealment: move ~20ft north/up bank to(47.3,65), crouch beyond crest, break sightline, never within5ft L1. Wind from pasture toward lookout as previously established, no scent advantage here. Cunning Action Hide bonus action d20(5)+Stealth11=16 vs passive13 success. Brief peek from crest and throw Psychic Blade at L1 ~17ft, advantage(2,19) keep19+9=28 hit AC14; damage d6(5)+4+SA2d6(4,1)=14 psychic, L1 44→30HP. Attack reveals V's position, no automatic re-hide. V action/BA spent, ~10ft movement remaining unused, reaction available, no MP/Psi/Sup expenditure. L1 R3 init13 starts within Spirit Guardians of C(35,55): Wis4+1=5 vsDC16 fail, 3d8(6,4,2)=12 radiant, L1 30→18HP. As prepared last surviving predator flees seeing both packmates killed. It takes Dash, moves away from flock via southwestern sloped exit, approx route (40,50)→(20,30)→(0,0)→(-20,-15) about89ft plus slope, clears C's aura after ~10ft; dynamic speed25 within aura,50 outside, available Dash movement up to100ft once out. No ally within5ft at departure or along route, no opportunity attacks; no attack on civilians or animals. L1 remains alive18HP, outside common, ~105ft from V at bank, no guaranteed death/permanent deterrence. C R3 init5 independently moves ~27ft from(35,55) to(45,30) to shield flock/gateward approach, maintains SG concentration, no attack out of range (L1 ~79ft), does not expend additional slot. F R4 init22 independently stays with flock at(60,35), uses Ready to intercept any renewed hostile approach to ewes, no additional attack/feature spend; reaction refreshed. All six ewes alive, not yet recovered inside fold, Nell at sheltered west gate with horn. Fenar calls via Whispers asking V whether to pursue or bring sheep home, no unilateral V decision. R4 V17 pending possible pursuit vs securing flock, no combat declared fully closed until this choice/actual disengagement. Actual single executed receipt d1158a7c3dc1bfbaff80f9da3883a555; no new rolls. Two dead leucrottas remain L2(80,30), L3(65,40), Galepierce lodged L3 recoverable but uncollected. No loot, bounty, hide harvesting, quest reward, spending, rest, travel or wider quest result inferred.",
+  "pending_action": "D370~15:10+, R4 V17 choice, last L1 fled southwest out of common alive18/67 AC14 at approx(-20,-15), ~105ft from V(47.3,65) north bank, speed50, no renewed contact yet. F22 R4 stays at(60,35) protecting six living ewes at(60,30), readied intercept if hostile returns, reaction available, Rage3/4 active, Shift2/3 active R3 start, HP47/59+6THP AC16 MP6/6, previous Reckless exposure ended start R4. C(45,30)51/51 AC19, slots4/3/2 CD2/2, Spirit Guardians concentration DC16 3d8 radiant radius15, excludes V/F/Nell/ewes. V48/48 AC19, refreshed R4 action/BA/reaction/30ft move, not hidden after attack, Sup3/4 MP7/7 Psi6/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 HD7/7 freeWhispers0/1; Whispers V↔F/C until18:10. L3 dead(65,40) with Galepierce still lodged; L2 dead(80,30). All ewes safe so far, not returned to fold; Nell sheltered west gate(0,30), Mara Copper Hart. V can choose pursue L1 or secure flock/recover dart; F suggests prioritizing sheep, actual choice pending. No new V limited features. Purse2250gp6cp, supplies21/28, LR0/6, prepaid night370→371, Tamsin370 accounted. All other campaign obligations unchanged; owner reconciliation pending, no combat-end sync yet.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "d1158a7c3dc1bfbaff80f9da3883a555",
+        "rolls": [
+          {
+            "id": "D370.west_common.R3.V.hide",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.V.thrown_psychic_blade.L1.attack",
+            "sides": 20,
+            "faces": [
+              2,
+              19
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.V.thrown_psychic_blade.damage",
+            "sides": 6,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              4,
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.L1.spirit_guardians.Wis",
+            "sides": 20,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.L1.spirit_guardians.damage",
+            "sides": 8,
+            "faces": [
+              6,
+              4,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-WEST-COMMON-R3-V-HIDE-SNEAK-L1-FLIGHT-001",
+      "accepted": true,
+      "evidence": "Exact player 'HIde, attack' authorizes V using ordinary movement to reach available concealment, Cunning Action Hide and one thrown Psychic Blade against last live L1, not further V resource use or pursuit. R3 V17 begins(47.3,47.6), L1(40,50)44HP, no melee adjacency. Open pasture cannot support hiding. Use previously established northern bank/crest as concealment: move ~20ft north/up bank to(47.3,65), crouch beyond crest, break sightline, never within5ft L1. Wind from pasture toward lookout as previously established, no scent advantage here. Cunning Action Hide bonus action d20(5)+Stealth11=16 vs passive13 success. Brief peek from crest and throw Psychic Blade at L1 ~17ft, advantage(2,19) keep19+9=28 hit AC14; damage d6(5)+4+SA2d6(4,1)=14 psychic, L1 44→30HP. Attack reveals V's position, no automatic re-hide. V action/BA spent, ~10ft movement remaining unused, reaction available, no MP/Psi/Sup expenditure. L1 R3 init13 starts within Spirit Guardians of C(35,55): Wis4+1=5 vsDC16 fail, 3d8(6,4,2)=12 radiant, L1 30→18HP. As prepared last surviving predator flees seeing both packmates killed. It takes Dash, moves away from flock via southwestern sloped exit, approx route (40,50)→(20,30)→(0,0)→(-20,-15) about89ft plus slope, clears C's aura after ~10ft; dynamic speed25 within aura,50 outside, available Dash movement up to100ft once out. No ally within5ft at departure or along route, no opportunity attacks; no attack on civilians or animals. L1 remains alive18HP, outside common, ~105ft from V at bank, no guaranteed death/permanent deterrence. C R3 init5 independently moves ~27ft from(35,55) to(45,30) to shield flock/gateward approach, maintains SG concentration, no attack out of range (L1 ~79ft), does not expend additional slot. F R4 init22 independently stays with flock at(60,35), uses Ready to intercept any renewed hostile approach to ewes, no additional attack/feature spend; reaction refreshed. All six ewes alive, not yet recovered inside fold, Nell at sheltered west gate with horn. Fenar calls via Whispers asking V whether to pursue or bring sheep home, no unilateral V decision. R4 V17 pending possible pursuit vs securing flock, no combat declared fully closed until this choice/actual disengagement. Actual single executed receipt d1158a7c3dc1bfbaff80f9da3883a555; no new rolls. Two dead leucrottas remain L2(80,30), L3(65,40), Galepierce lodged L3 recoverable but uncollected. No loot, bounty, hide harvesting, quest reward, spending, rest, travel or wider quest result inferred.",
+      "before": "R3 V turn, L1 44HP within ~8ft, two dead packmates, six living ewes.",
+      "after": "V hits14 psychic from successful Hide, SG12 radiant, L1 flees alive18HP ~105ft away; R4 V choice pursuit or secure sheep. All six alive, no extra expenditures.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
