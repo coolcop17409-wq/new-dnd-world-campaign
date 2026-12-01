@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-R4-ATHLETICISM-HIDE-LEUCROTTA-4HP-CHASE-001",
+  "base_commit": "d7cd53cfe4342ad04acb424a3db65259961d5b6d",
+  "source_checkpoint": "D370-WEST-COMMON-R4-V-DECISION-LAST-LEUCROTTA-FLED-001",
+  "destination_checkpoint": "D370-WEST-COMMON-R5-V-DECISION-LEUCROTTA-4HP-146FT-001",
+  "source_evidence": "Exact player 'move using outragous athletisism, hide, attack. Fenar can do the same' authorizes V spending2MP on Outrageous Athleticism and movement to legal hiding cover then attack last living L1; suggests Fenar also use her own ability if feasible, not permission for an extra turn or retroactive replacement of her earlier R4 Ready. D370~15:10+, R4 V17 at(47.3,65), L1(−20,−15)18HP. V uses Outrageous Athleticism2MP (7→5/7), speed30→60 for this turn. Moves approx58–60ft from bank crest to existing west sheepfold stone wall at(0,32), within legal60 movement including slope; no hostile melee crossed. This provides actual concealment with line of attack by peeking from corner. Cunning Action Hide d20(12)+Stealth11=23 vsPP13, success; no windborne scent disadvantage. Thrown main Psychic Blade at~51ft normal60 range, advantage(12,15) keep15+9=24 hits AC14; d6(4)+DEX4+SA2d6(2,4)=14 psychic; L1 18→4HP, not dead. Actual receipt b527e7d65eb57be3d59346366a36d89c. Attack reveals V's location; action, BA and movement spent, reaction unused. L1 R4 initi13 outside SG, no new save; takes Dash, runs100ft farther southwest via open escape terrain to approx(−100,−75), ~146ft from V at fold. No OA or other attack, no automatic escape death. C R4 init5 remains near flock/gate route with active SG, no attack possible against distant L1. F R4 turn already occurred and action Ready used, cannot repeat turn or trigger it for pursuit. R5 F22 refreshes, sees L1 far beyond her effective70ft OA move-and-attack range (roughly194ft from her original flock position), no useful hide-and-attack with melee kit or meaningful immediate attack after closing. Independently decides not to spend2MP just to chase a predator far beyond reach, tells V via Whispers. She and Cirren prioritize flock; F spends action guiding six ewes20ft west from(60,30) to(40,30) toward Nell's open fold gate, follows to approx(45,35), C screen near(45,30), Nell ready to receive; no injury, no final return inside yet. No forced pursuit, no other V resource expenditure. R5 V17 next, L1 alive4HP ~146ft away and running; V can elect pursuit or let flock recovery finish. Psychic Whispers active. Prior L3 corpse/Galepierce recoverable still not collected; L2 dead. No new bounty or travel/rest/payment.",
+  "pending_action": "D370~15:10+, R5 V17 choice. Initiative F22 R5 completed, V17 CURRENT, L1 south13, C5; L2/L3 dead. V at(0,32) western sheepfold stone wall, HP48/48 AC19, action/BA/move30/reaction refreshed, no hidden status after previous shot. L1 alive4/67 AC14 speed50 at approx(−100,−75) fleeing southwest after Dash, ~146ft from V; no SG at its location, no renewed contact. F(45,35) HP47/59+6THP AC16 Rage3/4 active claws, Shift2/3 active R3 start, MP6/6, R5 action used guiding ewes toward gate, no extra reckless activation this turn, reaction available. Earlier R4 Ready not retroactively re-executed; F could not reach L1 for an effective attack even with OA, preserved MP. C(45,30)51/51 AC19 slots4/3/2 CD2/2 SG concentration DC16 radius15,3d8 radiant, exclusions unchanged, escorting flock. Six living ewes moved to(40,30), unharmed, not yet inside fold. Nell west gate(0,30), Mara Copper Hart. L3 dead(65,40) Galepierce lodged recoverable, L2 corpse(80,30). V MP5/7 (OA2 used), Sup3/4 Psi6/6 AS0/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1; Whispers V↔F/C until18:10. Purse2250gp6cp, supplies21/28, LR0/6, prepaid night370→371, Tamsin370 accounted. V next decision continue pursuit (too far for a single 60ft OA move+60ft Psychic Blade this turn), or return to flock. No claim L1 killed, no combat end or quest reward. All other campaign facts unchanged; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-R3-HIDE-SNEAK-LAST-LEUCROTTA-FLEES-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "b527e7d65eb57be3d59346366a36d89c",
+        "rolls": [
+          {
+            "id": "D370.west_common.R4.V.hide_behind_west_fold",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D370.west_common.R4.V.psychic_blade.L1.attack",
+            "sides": 20,
+            "faces": [
+              12,
+              15
+            ]
+          },
+          {
+            "id": "D370.west_common.R4.V.psychic_blade.damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D370.west_common.R4.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-WEST-COMMON-R4-V-OA-HIDE-SNEAK-001",
+      "accepted": true,
+      "evidence": "Exact player 'move using outragous athletisism, hide, attack. Fenar can do the same' authorizes V spending2MP on Outrageous Athleticism and movement to legal hiding cover then attack last living L1; suggests Fenar also use her own ability if feasible, not permission for an extra turn or retroactive replacement of her earlier R4 Ready. D370~15:10+, R4 V17 at(47.3,65), L1(−20,−15)18HP. V uses Outrageous Athleticism2MP (7→5/7), speed30→60 for this turn. Moves approx58–60ft from bank crest to existing west sheepfold stone wall at(0,32), within legal60 movement including slope; no hostile melee crossed. This provides actual concealment with line of attack by peeking from corner. Cunning Action Hide d20(12)+Stealth11=23 vsPP13, success; no windborne scent disadvantage. Thrown main Psychic Blade at~51ft normal60 range, advantage(12,15) keep15+9=24 hits AC14; d6(4)+DEX4+SA2d6(2,4)=14 psychic; L1 18→4HP, not dead. Actual receipt b527e7d65eb57be3d59346366a36d89c. Attack reveals V's location; action, BA and movement spent, reaction unused. L1 R4 initi13 outside SG, no new save; takes Dash, runs100ft farther southwest via open escape terrain to approx(−100,−75), ~146ft from V at fold. No OA or other attack, no automatic escape death. C R4 init5 remains near flock/gate route with active SG, no attack possible against distant L1. F R4 turn already occurred and action Ready used, cannot repeat turn or trigger it for pursuit. R5 F22 refreshes, sees L1 far beyond her effective70ft OA move-and-attack range (roughly194ft from her original flock position), no useful hide-and-attack with melee kit or meaningful immediate attack after closing. Independently decides not to spend2MP just to chase a predator far beyond reach, tells V via Whispers. She and Cirren prioritize flock; F spends action guiding six ewes20ft west from(60,30) to(40,30) toward Nell's open fold gate, follows to approx(45,35), C screen near(45,30), Nell ready to receive; no injury, no final return inside yet. No forced pursuit, no other V resource expenditure. R5 V17 next, L1 alive4HP ~146ft away and running; V can elect pursuit or let flock recovery finish. Psychic Whispers active. Prior L3 corpse/Galepierce recoverable still not collected; L2 dead. No new bounty or travel/rest/payment.",
+      "before": "R4 V17 MP7/7, L1 18HP ~105ft fleeing; flock alive; F R4 action spent.",
+      "after": "V MP5/7, Hide23 succeeds, SA attack24 deals14 psychic; L1 4HP then Dashes to~146ft; no death, F preserves MP and guides ewes with C on R5.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
