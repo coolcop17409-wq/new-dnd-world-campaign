@@ -33,4 +33,4 @@ Current edition `ATLAS-D368-ORSAVEN-CONCORD-OFFICE-001` adds Sabine Okoro's esta
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ADMIN-QUEST-D368-20261201-01 | owner=Campaign Quest Development | released_UTC=2026-12-01 12:13:17 UTC | result=VERIFIED | owner_commit=9056592cf18cfc7f19789bc5f20dad5a82cce225 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md#current-scoped-review
+CAMPAIGN_WRITER | state=ACTIVE | token=MARKET-D368-20261201-140146 | worker=scheduled-markets | operations=ADMIN-MARKET-D368-20261201-01 | acquired_UTC=2026-12-01 14:01:46 UTC | heartbeat_UTC=2026-12-01 14:01:46 UTC | expires_UTC=2026-12-01T14:11:46.000Z | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D368-20261201-01
