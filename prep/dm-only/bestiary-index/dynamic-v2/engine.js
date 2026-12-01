@@ -288,7 +288,7 @@ function enrichEcology(profiles,signals,p){
    if(!r.climates.length){let h=r.habitats,cl=[];if(h.some(x=>["forest","grassland","hill","mountain","swamp","urban","coastal","underdark","underwater"].includes(x)))cl.push("temperate","warm");if(h.includes("arctic"))cl.push("cold");if(h.includes("desert"))cl.push("arid");if(h.some(x=>["forest","swamp","coastal","underwater"].includes(x)))cl.push("tropical");r.climates=uniq(cl);}
    if(r.light==="night"||/\b(bat|owl|nocturnal)\b/.test(n))r.light="night_or_twilight";
    // Explicit animal anatomy/name overrides weaker linguistic and source clues for salinity.
-   if(marine.test(n))r.water="saltwater";
+   if(marine.test(n)||arr(r.copyChain).some(x=>marine.test(lower(x[0]))))r.water="saltwater";
    else if(fresh.test(n))r.water=/dragonfly/.test(n)?"freshwater_nearby":"freshwater";
    else if(!r.water&&(/\baquan\b/.test(lang)||moves.includes("swim")&&!moves.includes("walk")&&!moves.includes("fly")))r.water="aquatic_unknown";
    if(r.water==="aquatic_unknown"&&r.source==="GoS"&&r.habitats.includes("coastal")&&!r.habitats.includes("swamp"))r.water="saltwater";
@@ -314,6 +314,7 @@ function enrichEcology(profiles,signals,p){
      r.hold=r.hold.filter(x=>!["habitat_review","causal_or_special_ecology_gate","setting_or_origin_review","verify_variant_habitat","specific_context_gate"].includes(x));
    }else{r.kind="conditional";r.origin={undead:"local death/curse/undead ecology",construct:"creator/maintenance/site",fiend:"actual locally grounded fiend presence",celestial:"divine canon and local cause",dragon:"canon-rare draconic territory and origin"}[r.type]??"specific independent origin required";}
    if(r.type==="dragon"&&!hard){r.kind="conditional";r.origin="canon-rare draconic territory and origin";}
+   if(!hard&&r.kind==="natural_candidate"&&r.copyChain.length&&lower(r.copyChain[0][0])!==n){const base=byName.get(lower(r.copyChain[0][0]));if(base){r.family=base.family;r.origin="copied profile variant; inherited ecology is a clue, not a distinct world population";}r.kind="conditional";r.hold.push("distinct_copy_identity_requires_context");}
    if(r.domesticated)r.req.push("actual_domestic_animal_context");if(r.ordinaryWildlife)r.req.push("material_wildlife_encounter");
    if(r.habitatConfidence==="low_inference"||r.habitatConfidence==="unresolved"||r.habitatBasis==="inferred_type_language_senses_source"&&r.type!=="beast")r.weight=hard?0:1;
    let swarm=n.match(/^swarm of (.+)$/);if(swarm){let base=swarm[1].replace(/bats$/,"bat").replace(/rats$/,"rat").replace(/ravens$/,"raven").replace(/spiders$/,"spider").replace(/wasps$/,"wasp").replace(/quippers$/,"quipper");let mate=byName.get(base);if(mate?.type===r.type)r.family=mate.family;}
