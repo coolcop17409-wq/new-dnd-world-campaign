@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001",
+  "base_commit": "941bc3c587d7ffff531ab51079ed15577ba7ea3b",
+  "source_checkpoint": "D370-WEST-COMMON-R5-LAST-LEUCROTTA-SLAIN-COMBAT-COMPLETE-001",
+  "destination_checkpoint": "D370-1515-WEST-COMMON-FLOCK-SECURED-GALEPIERCE-RECOVERED-001",
+  "source_evidence": "Exact player 'grab it and regroup' authorizes retrieving the previously thrown Galepierce and returning to the group at the wool-gate after the actual R5 kill. D370~15:11–15:15 V walks back via safe common approaches to northern L3 carcass at(65,40), retrieves single original Galepierce physical magic dart intact (no repair/replacement or duplicated item), rejoins C/F/Nell at west sheepfold. No new expenditure, roll, harvesting, recovery of other loot, rest or out-of-region travel. Independently F/C complete the authorized safe escort of all six living ewes from(40,30) through open western gate; Nell counts six returned, all uninjured, then closes gate. Three fixed leucrottas confirmed slain, local immediate threat removed, no new pack/den or required further objective. Nell gratefully acknowledges result. Fenar enjoys earned success and asks Nell to keep the visible stop/move signals for future flock drives; Nell agrees and can teach others, no forced labor or new funding. All party at fold except Mara with coach/four horses in Orsaven. Cirren ends Spirit Guardians concentration voluntarily when escort finished; 3rd-level slot remains expended. Fenar ends Rage voluntarily once safe; claws cease, Shift transformation expires after actual more than one minute elapsed, remaining6THP retained under 2014 general THP rule as the adopted feature does not specify a separate THP expiration (no healing, fresh THP or rest). No further hostile turn, no animal damage, bounty or reward promised/received. Nell has her horn, no loan charged. Local hunt objective completed, wider Fenar arc independent, no new invitation or travel assumed. Player next choice after regroup; older owner reconciliation blocked; preserve immutable chunk and existing maintenance work without overlapping boundary.",
+  "pending_action": "D370~15:15 western sheepfold, V/C/F/Nell together at gate(0,30), Mara at Copper Hart with coach/four horses. Three leucrottas dead; all six ewes returned inside fold and counted unharmed, gate closed, Nell grateful. Galepierce retrieved intact and carried by V; L1 corpse(-100,-75), L2(80,30), L3(65,40) unharvested, no loot/reward claimed. Fenar's local hunt completed; future independent story not advanced. V48/48 AC19 MP3/7 Sup3/4 Psi6/6 AS0/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1; Whispers V↔F/C until18:10, cloak+Luckstone attuned2/3, sword/Galepierce carried; dice delegated. C51/51 AC19 slots4/3/2 CD2/2 HD6/6, no concentration. F47/59+6THP AC16 Rage3/4 inactive, Shift2/3 inactive, MP6/6 CLIMB40 HD6/6, no Beast form or Reckless exposure. No combat initiative, no qualifying rest yet. V purse2250gp6cp, supplies21/28, LR0/6, last prepaid Copper Hart night370→371, Tamsin370 accounted. Ordinary return to Orsaven roughly3h not yet undertaken. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending, SW/seat shared funds, priority survey target372–373, correspondence/depot/diplomatic and companion status unchanged. Next V choice after regroup; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-R5-PURSUIT-LAST-LEUCROTTA-KILLED-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Retrieval of visible dart from defeated creature and safe return of flock after all fixed predators slain; no uncertain action remains."
+  },
+  "events": [
+    {
+      "event_id": "D370-V-GALEPIERCE-RECOVERED-001",
+      "accepted": true,
+      "evidence": "V retrieves single original Galepierce intact from L3 corpse; no new ammunition purchase or duplicate.",
+      "before": "Single Galepierce lodged in L3 carcass, not carried.",
+      "after": "Single Galepierce in V custody, available again.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "trackers/csv/v/v-inventory.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md"
+      ]
+    },
+    {
+      "event_id": "D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001",
+      "accepted": true,
+      "evidence": "Exact player 'grab it and regroup' authorizes retrieving the previously thrown Galepierce and returning to the group at the wool-gate after the actual R5 kill. D370~15:11–15:15 V walks back via safe common approaches to northern L3 carcass at(65,40), retrieves single original Galepierce physical magic dart intact (no repair/replacement or duplicated item), rejoins C/F/Nell at west sheepfold. No new expenditure, roll, harvesting, recovery of other loot, rest or out-of-region travel. Independently F/C complete the authorized safe escort of all six living ewes from(40,30) through open western gate; Nell counts six returned, all uninjured, then closes gate. Three fixed leucrottas confirmed slain, local immediate threat removed, no new pack/den or required further objective. Nell gratefully acknowledges result. Fenar enjoys earned success and asks Nell to keep the visible stop/move signals for future flock drives; Nell agrees and can teach others, no forced labor or new funding. All party at fold except Mara with coach/four horses in Orsaven. Cirren ends Spirit Guardians concentration voluntarily when escort finished; 3rd-level slot remains expended. Fenar ends Rage voluntarily once safe; claws cease, Shift transformation expires after actual more than one minute elapsed, remaining6THP retained under 2014 general THP rule as the adopted feature does not specify a separate THP expiration (no healing, fresh THP or rest). No further hostile turn, no animal damage, bounty or reward promised/received. Nell has her horn, no loan charged. Local hunt objective completed, wider Fenar arc independent, no new invitation or travel assumed. Player next choice after regroup; older owner reconciliation blocked; preserve immutable chunk and existing maintenance work without overlapping boundary.",
+      "before": "All predators slain; six living ewes still being escorted; V separated; rage/shift and SG active.",
+      "after": "Six ewes returned and counted unharmed, regrouped at fold, hunt completed, no bounty; effects ended as specified, resources unchanged except actual expirations.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
