@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001",
+  "base_commit": "747a791dda82b87346f5e646c2153c705eb1ff7f",
+  "source_checkpoint": "D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001",
+  "destination_checkpoint": "D370-1045-ORSAVEN-TOBIN-FIRST-CONVERSATION-COMPLETE-INTRODUCTION-001",
+  "source_evidence": "Exact player 'ok let continue with tobin' directs continuation to the mutually confirmed D370 10:00 family meeting, under V's earlier express agreement to accompany Cirren and wait nearby, not to attend the private conversation. D369 afternoon/evening ordinary quiet Copper Hart downtime, no new purchases or specific V dialogue/choices invented. Prepaid D369→370 secure town night completed, weighted LR0→2/6, all HP/HD and resources already full, no further full LR or feature spend. Inn covers meals/horse care; rations6/feed8 unchanged. Dawn370 routine Tamsin check-in under standing order, no substantive report inferred. Cirren independently leaves breastplate and +1 Shield safely in his paid inn room for this ordinary family meeting, wears clean dark coat, retains holy symbol and personal case/ordinary dagger; currently AC12 unarmored without shield, no equipment sold, lost or transferred. V accompanies him on ordinary city walk, Mara/Fenar choose to remain at Copper Hart for the private appointment. D370~09:55 Sabine welcomes both, confirms Tobin actually arrived. Adult Tobin visibly turns toward Cirren; Cirren thanks V and enters; Sabine closes door. V waits in adjoining office, private first conversation not narrated from V's viewpoint or accessed magically. D370~10:45 conversation ends voluntarily. Cirren emerges visibly relieved, independently shares only his own summary: Tobin asked why now; Cirren acknowledges explaining absence is not the same as being there, listens to son's life and does not demand forgiveness; they agree to continue writing and would like another meeting next time Cirren is in Orsaven, no date or binding arrangement. Tobin voluntarily accompanies Cirren into reception, having heard about V from Cirren during the meeting, asks if V is the friend who came with him; first introduction after private conversation, consent to this greeting only, no private address, Liora attendance, full reconciliation, forgiveness or family obligations assumed. Tobin is not recruited or tied to a new case. No contested check: ordinary voluntary meeting, honest exchange and both men's independently chosen limited continuation, no forced trust or success roll. No new quest, material reward, expense, travel outside city, letter delivery unrelated to meeting, diplomatic/estate outcome or other unplayed preparation converted to fact. D370~10:45 pause for V's response to Tobin.",
+  "pending_action": "D370~10:45 Orsaven, Sabine Okoro's Concord office reception. V and Cirren present with Sabine and Tobin; private father-son meeting has actually concluded, Cirren voluntarily shares limited summary: honest conversation, agreed to continue correspondence and would like future visit when he returns, no fixed date, forgiveness/full reconciliation or family address disclosed. Tobin steps out voluntarily and asks V if he is Cirren's friend who accompanied him; V's reply pending. Mara/Fenar at Copper Hart with coach/four healthy horses. Cirren voluntarily left breastplate and +1 Shield secured in his inn room, current AC12 unarmored, recover AC19 on reequipping; HP51/51 HD6/6 slots4/3/3 CD2/2, no concentration. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried; dice delegated. F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40. Prepaid D369→370 secure overnight completed LR0→2/6, remaining paid night370→371, rations6/feed8, dawn Tamsin370 accounted. V purse2758gp5sp6cp, Serpent Dart300 balance target395, rare offers unheld, Helm future inquiry. Confidential cooperation packet in Crown outgoing custody, separate commission dossier dispatched368, Crown1600/Coris1100 unpaid. Hessa1000gp remittance and shared funds notice pending delivery; priority survey target372–373, no new report. Steward/Elara letters pending; D363 depot report latest. Three companion epics UNINTRODUCED, family meeting separate. Owner reconciliation pending; original prior backlog and supplement remain.",
+  "depends_on": [
+    "PLAY-REC-D369-ORSAVEN-TOBIN-MEETING-CONFIRMED-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Prepaid ordinary quiet overnight, mutually confirmed voluntary private meeting and independent family conversation; no contested outcome or coercive check."
+  },
+  "events": [
+    {
+      "event_id": "D370-COPPER-HART-PREPAID-OVERNIGHT-001",
+      "accepted": true,
+      "evidence": "Quiet secure inn night D369→370 actually completed, all resources already full; routine dawn Tamsin exchange, included provisions, no new charges.",
+      "before": "D369 afternoon, LR0/6, two nights prepaid remaining.",
+      "after": "D370 dawn LR2/6, one prepaid night remains; no other resource change.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001",
+      "accepted": true,
+      "evidence": "Exact player 'ok let continue with tobin' directs continuation to the mutually confirmed D370 10:00 family meeting, under V's earlier express agreement to accompany Cirren and wait nearby, not to attend the private conversation. D369 afternoon/evening ordinary quiet Copper Hart downtime, no new purchases or specific V dialogue/choices invented. Prepaid D369→370 secure town night completed, weighted LR0→2/6, all HP/HD and resources already full, no further full LR or feature spend. Inn covers meals/horse care; rations6/feed8 unchanged. Dawn370 routine Tamsin check-in under standing order, no substantive report inferred. Cirren independently leaves breastplate and +1 Shield safely in his paid inn room for this ordinary family meeting, wears clean dark coat, retains holy symbol and personal case/ordinary dagger; currently AC12 unarmored without shield, no equipment sold, lost or transferred. V accompanies him on ordinary city walk, Mara/Fenar choose to remain at Copper Hart for the private appointment. D370~09:55 Sabine welcomes both, confirms Tobin actually arrived. Adult Tobin visibly turns toward Cirren; Cirren thanks V and enters; Sabine closes door. V waits in adjoining office, private first conversation not narrated from V's viewpoint or accessed magically. D370~10:45 conversation ends voluntarily. Cirren emerges visibly relieved, independently shares only his own summary: Tobin asked why now; Cirren acknowledges explaining absence is not the same as being there, listens to son's life and does not demand forgiveness; they agree to continue writing and would like another meeting next time Cirren is in Orsaven, no date or binding arrangement. Tobin voluntarily accompanies Cirren into reception, having heard about V from Cirren during the meeting, asks if V is the friend who came with him; first introduction after private conversation, consent to this greeting only, no private address, Liora attendance, full reconciliation, forgiveness or family obligations assumed. Tobin is not recruited or tied to a new case. No contested check: ordinary voluntary meeting, honest exchange and both men's independently chosen limited continuation, no forced trust or success roll. No new quest, material reward, expense, travel outside city, letter delivery unrelated to meeting, diplomatic/estate outcome or other unplayed preparation converted to fact. D370~10:45 pause for V's response to Tobin.",
+      "before": "D370 meeting confirmed, V agreed to accompany Cirren and stay nearby; no actual reunion yet.",
+      "after": "Private first meeting completed willingly; future letters and potential visit agreed, not forgiveness; Cirren shares limited summary, Tobin voluntarily introduces himself to V, who has not responded.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
