@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "DYNAMIC-ENCOUNTER-INDEX-V1",
+  "upstream": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "sourceManifest": "prep/dm-only/bestiary-index/59e39df/manifest.json",
+  "rawSources": {
+    "total_source_files": 114,
+    "raw_statblocks": 4684,
+    "legacy_source_candidates": 3809,
+    "excluded_postcutover_or_revised": 875,
+    "unclassified": 0,
+    "unique_legacy_name_source_keys": 3809,
+    "grouped_identity_records": 3480,
+    "multiple_source_groups": 309,
+    "explicit_legacy_reprint_links": 275,
+    "same_name_alternatives": 301,
+    "embedded_variant_refs": 238,
+    "named_or_npc_flags": 1194,
+    "missing_explicit_habitat": 2976
+  },
+  "classification": {
+    "reference": 1195,
+    "conditional": 2323,
+    "generic_role": 80,
+    "natural_candidate": 211
+  },
+  "classifiedProfiles": 3809,
+  "identityGroups": 3480,
+  "engine": "prep/dm-only/bestiary-index/dynamic-v1/engine.js",
+  "policy": "prep/dm-only/bestiary-index/dynamic-v1/world-policy.json",
+  "shards": [
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/natural_candidate-01.json",
+      "kind": "natural_candidate",
+      "count": 211,
+      "min": "Abominable Yeti|MM",
+      "max": "Young Kruthik|MTF"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/generic_role-01.json",
+      "kind": "generic_role",
+      "count": 80,
+      "min": "Abjurer|VGM",
+      "max": "Warlord|VGM"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-01.json",
+      "kind": "conditional",
+      "count": 400,
+      "min": "Aarakocra Simulacrum|SKT",
+      "max": "Chimeric Rat|IDRotF"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-02.json",
+      "kind": "conditional",
+      "count": 400,
+      "min": "Chimeric Weasel|IDRotF",
+      "max": "Fire Giant Dreadnought|MPMM"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-03.json",
+      "kind": "conditional",
+      "count": 400,
+      "min": "Fire Giant Dreadnought|VGM",
+      "max": "Jiangshi|VRGR"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-04.json",
+      "kind": "conditional",
+      "count": 400,
+      "min": "Junior Drow Priestess of Lolth|WDMM",
+      "max": "Razorvine Blight|MPP"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-05.json",
+      "kind": "conditional",
+      "count": 400,
+      "min": "Reaper of Bhaal|BGDIA",
+      "max": "Thopter (Owl)|PSK"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-06.json",
+      "kind": "conditional",
+      "count": 323,
+      "min": "Thopter (Pseudodragon)|PSK",
+      "max": "Zorbo|ToA"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/reference-01.json",
+      "kind": "reference",
+      "count": 400,
+      "min": "\"The Demogorgon\"|IMR",
+      "max": "Hanne Hallen|OotA"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/reference-02.json",
+      "kind": "reference",
+      "count": 400,
+      "min": "Harkina Hunt|BGDIA",
+      "max": "Pow Ming|SKT"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/reference-03.json",
+      "kind": "reference",
+      "count": 395,
+      "min": "Preeta Kreepa|WDMM",
+      "max": "Zythan|CoA"
+    }
+  ],
+  "testReport": "prep/dm-only/bestiary-index/dynamic-v1/test-report.json",
+  "runtimeRouting": {
+    "monster": "load natural_candidate shards plus conditional shard(s) for exact grounded admission refs; reference/unknown held",
+    "humanoid": "load generic_role shards plus conditional shard(s) for exact grounded species/faction admissions; no automatic ancestry-to-allegiance",
+    "environment_social_discovery": "no profile reads required; use context policy templates"
+  },
+  "automaticAdmission": "provisional ecology with explicit source habitat or reviewed natural-history prior and matching context. No world census implied.",
+  "conditionalAdmission": "exact source ref, current region, origin/purpose/habitat/weight/basis, activity and additional copy/climate/affiliation/access evidence when relevant. No forced preclassification of unsupported habitat/political origins."
+}

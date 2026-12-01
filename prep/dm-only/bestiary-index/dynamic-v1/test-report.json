@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "test_type": "deterministic synthetic filter and boundary regression, no RNG and no play",
+  "tests": [
+    "all legacy profiles classified exactly once",
+    "no revised profile in classification",
+    "all raw identity groups preserved",
+    "Crownsunder ordinary monster plan nonempty",
+    "Crownsunder no imperial ancestry or faction auto spawn",
+    "generic humanoid group choices present",
+    "no unnamed source NPC imported",
+    "no duplicated family or gaps",
+    "first and last face resolve",
+    "owl only when actual light fits",
+    "freshwater admits reviewed Eblis ecology",
+    "freshwater excludes saltwater creatures",
+    "arctic excludes tropical predators",
+    "orc allowed with explicit independent local evidence",
+    "Dominion denied without overseas logistics and operation",
+    "explicit foreign operation can pass without ancestry inference",
+    "repeat adjustment retains identity not extinction",
+    "confirmed absence honored",
+    "all category boundaries",
+    "severity boundaries",
+    "ordinary occurrence and one encounter day cap",
+    "mandatory quiet day and secured night",
+    "environment facts not fabricated",
+    "social and discovery category plans",
+    "reject country-continent mismatch"
+  ],
+  "passed": 25,
+  "failed": 0,
+  "classification": {
+    "reference": 1195,
+    "conditional": 2323,
+    "generic_role": 80,
+    "natural_candidate": 211
+  },
+  "fixtures": {
+    "rethwyn_caereth_day": {
+      "monsterFamilies": 84,
+      "humanoidFamilies": 7,
+      "monsterWeightTotal": 271,
+      "humanoidWeightTotal": 15,
+      "environment": "blocked without evidenced hazard; actual weather/context required",
+      "social": 7,
+      "discovery": 4
+    },
+    "rethwyn_caereth_night": {
+      "monsterFamilies": 87
+    },
+    "upper_miregate_freshwater": {
+      "monsterFamilies": 74
+    },
+    "frostbound_arctic_coastal": {
+      "monsterFamilies": 16
+    }
+  },
+  "limits": "Source metadata and deterministic natural-history priors are screening, not a verified ecology census. Conditional/named/copy records are classified and retained, not automatic residents. Full selected source mechanics and world context require DM verification. No tested fixture is a live table or newly placed actor."
+}

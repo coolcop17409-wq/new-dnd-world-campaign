@@ -1,0 +1,32 @@
+{
+  "region": "synthetic-test-context-not-live",
+  "country": "Crownsunder",
+  "continent": "Orath",
+  "worldRefs": [
+    "world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3",
+    "world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96",
+    "world/politics/foundations-divinity.md @1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+    "world/politics/iron-dominion.md @53b6f98da9f501f455bbefe96375e28cbb750d3a"
+  ],
+  "habitats": [
+    "grassland",
+    "hill",
+    "forest"
+  ],
+  "climate": "temperate",
+  "light": "day",
+  "water": "none",
+  "facts": [
+    "settled",
+    "farmland",
+    "trade",
+    "household_retainers",
+    "local_watch",
+    "hunting",
+    "burrowable_ground",
+    "open_flight"
+  ],
+  "admissions": [],
+  "population": [],
+  "recentFamilies": []
+}
