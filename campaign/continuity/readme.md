@@ -33,4 +33,4 @@ Current edition `ATLAS-SILVERWARD-MINE-001` groups the cartway refuge and stone 
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=BUSY | token=OOC-BESTIARY-REGIONAL-INDEX-D384-001 | owner=live-OOC-preparation | acquired_UTC=2026-12-01T23:10:00Z | scope=rules-and-private-bestiary-region-prep | previous=state=IDLE | previous_token=OOC-COMPANION-RELATIONSHIPS-D369-001 | released_UTC=2026-12-01T19:08:47.235Z | result=VERIFIED | owner_commit=76cd5e53533ba2e0688a53f096f7cb635460a6c5 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=OOC-BESTIARY-REGIONAL-INDEX-D384-001 | released_UTC=2026-12-01T23:23:45.377Z | result=VERIFIED | owner_commit=4b5f61c30657341a840102106f6cc80e19e494df | recovery=prep/dm-only/bestiary-index/README.md;prep/dm-only/encounter-regions/README.md
