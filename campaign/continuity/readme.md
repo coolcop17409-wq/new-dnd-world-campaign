@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Current edition `ATLAS-D368-ORSAVEN-CONCORD-OFFICE-001` adds Sabine Okoro's established Concord office as a searchable Orsaven return point while preserving the Day 367 Orseld itinerary and all open-bearing limits. [Verified publication, versions and output hashes](../../assets/README.md#atlas-review).
+Current edition `ATLAS-SILVERWARD-OFFICIAL-001` fixes the seven Silverward locations, including the ancestral seat. [Publication record](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-SILVERWARD-FIXED-20261201155944 | owner=Maintain campaign atlas | expires_UTC=2026-12-01T16:24:44.784Z | scope=Adopt seven player-designated Silverward atlas positions | base_head=958e9e9ff7e3b0c8158dcf38f91c10d7ef7053d9
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-SILVERWARD-FIXED-20261201155944 | released_UTC=2026-12-01T16:02:44.734Z | result=VERIFIED | owner_commit=488874cdedc0d9459c4c54117a4b3eee37490537 | recovery=assets/README.md#atlas-review
