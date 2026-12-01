@@ -250,3 +250,9 @@ Player ruling `ATLAS-SILVERWARD-OFFICIAL-001` adopts the original seven marker c
 The customs branch leaves the coach road at mile 36 from Orsaven. The Silverward cartway begins at mile 48. Beyond the crossing, the foot route to the ancestral seat runs 24 terrain miles west-northwest.
 
 Player ruling `ATLAS-CAUL-VAISHNAVI-001` names the seat **Vaishnavi ancestral seat**, formerly indexed as “Ancestral seat above Silverward”. Its position and foot approach are unchanged. The same ruling authorizes an official pin for **Lady Ysendre Caul’s manor** (Caul’s Mansion). The adopted pin lies north of the Western customs tower, about 10.7 miles in a straight line at the regional scale. The Day 334 coach journey from the tower followed a rough 12-mile approach to the manor’s south gate and took eight hours. The compass placement is an atlas decision. Played journey `D334-TOWER-MANOR-TRAVEL-ARRIVAL-001`.
+
+### Silverward Mine
+
+**Silverward Mine** is the area on the Silverward cartway that contains the limestone refuge and the stone cut. Approaching from Orsaven, the refuge lies seven rough miles before Silverward Crossing and the stone cut lies six rough miles before the crossing. The mine workings are reached through the stone cut.
+
+Atlas grouping `ATLAS-SILVERWARD-MINE-001` retains both official marker centers in the table above. The regional area label uses the stone cut as its map anchor.
