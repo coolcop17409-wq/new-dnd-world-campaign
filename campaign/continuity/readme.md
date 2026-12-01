@@ -33,4 +33,4 @@ Current edition `ATLAS-CAUL-VAISHNAVI-001` pins Lady Caul’s manor and names th
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-CAUL-VAISHNAVI-20261201160656 | released_UTC=2026-12-01T16:11:39.171Z | result=VERIFIED | owner_commit=8cf960f60dfeb1aff5c8688adba8819395a618da | recovery=assets/README.md#atlas-review
+CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-SILVERWARD-MINE-20261201161229 | owner=Atlas | scope=Silverward Mine area | claimed_UTC=2026-12-01T16:12:29.989Z | expires_UTC=2026-12-01T16:37:29.989Z
