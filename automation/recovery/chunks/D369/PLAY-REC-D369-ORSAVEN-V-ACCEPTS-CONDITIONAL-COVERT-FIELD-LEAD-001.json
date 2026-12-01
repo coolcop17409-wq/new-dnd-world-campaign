@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D369-ORSAVEN-V-ACCEPTS-CONDITIONAL-COVERT-FIELD-LEAD-001",
+  "base_commit": "cf8f18f367dd31c04752b774aba4610f8f8a1145",
+  "source_checkpoint": "D369-1235-ORSAVEN-COVERT-CELL-PROPOSAL-DISPATCH-PENDING-001",
+  "destination_checkpoint": "D369-1245-ORSAVEN-CONDITIONAL-FIELD-LEAD-ACCEPTED-PACKET-READY-001",
+  "source_evidence": "Exact player 'Yes' answers frontier-security official's question whether V would be willing to lead field operations should both Crowns agree. D369~12:35–12:45 existing Orsaven royal correspondence office. V accepts willingness to lead proposed joint group's field operations CONDITIONAL on actual assent of both Crowns and negotiated mandate. This does not create appointment, military oath, authority, agreed pay, budget, accepted mission or treaty. Existing official agrees to include V's willingness and covert-cell proposal in confidential invitation to Crownsunder. Cirren independently advocates reliable intelligence, operational independence and clear objectives, not being disposable state agents; official acknowledges reasonable topics for negotiation. No new roll needed for voluntary willingness and official agreement to include proposal. Separate existing offer of no-fee official transmission: V's immediate 'Yes' is interpreted as accepting field-lead question and inclusion in invitation, not as unambiguously authorizing physical dispatch of the separate packet. Secretary prepares consolidated sealed packet (D347 counterproposal, D369 liaison annex and confidential meeting invitation, proposed small joint group and V's conditional willingness); ready for transmission, actual dispatch not yet established. No new recipient assent, Elara knowledge, hostile knowledge, authority, funding or field operation. All other pending facts unchanged.",
+  "pending_action": "D369~12:45 Orsaven royal correspondence office, V/C/F/Mara with secretary and existing frontier-security official. V willingly agrees to lead field operations of proposed confidential joint group if both Crowns agree and terms negotiated. No group yet formed or appointment/mission/pay/authority. Secretary prepares combined confidential diplomatic packet incl D347 counterproposal, D369 liaison annex/invitation and group proposal/V willingness; ready for no-fee official dispatch, V next decision confirm sending or stipulate terms first. Elara can represent V's interests only, no sovereign signatory power. Veyr knowledge uncertain, no confirmed senior alert. D363 field report latest: twelve watch contain nine depot occupants, four civilians inside, surrender demand failed. D368 separate commission dossier dispatched to Caereth, Crown1600 unpaid and Coris1100 conditional. V purse2758gp5sp6cp, Hessa1000gp remittance pending, shared SW/seat mandate, Crown priority circuit ordered target372–373 no report. Copper Hart prepaid through371, rations6 feed8, LR0/6, Tamsin369 accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3; C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40. All gear coach/four horses intact, dice delegated. Serpent Dart300 balance target395, rare offers unheld, Helm future inquiry. Sabine holds Cirren reply, Tobin meeting pending, V agreed accompany. Steward/Elara letters pending. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D369-ORSAVEN-COVERT-BILATERAL-CELL-PROPOSAL-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary conditional agreement and preparation of proposed terms, no contested authorization or diplomacy outcome."
+  },
+  "events": [
+    {
+      "event_id": "D369-V-CONDITIONAL-COVERT-FIELD-LEAD-WILLINGNESS-001",
+      "accepted": true,
+      "evidence": "Exact player 'Yes' answers frontier-security official's question whether V would be willing to lead field operations should both Crowns agree. D369~12:35–12:45 existing Orsaven royal correspondence office. V accepts willingness to lead proposed joint group's field operations CONDITIONAL on actual assent of both Crowns and negotiated mandate. This does not create appointment, military oath, authority, agreed pay, budget, accepted mission or treaty. Existing official agrees to include V's willingness and covert-cell proposal in confidential invitation to Crownsunder. Cirren independently advocates reliable intelligence, operational independence and clear objectives, not being disposable state agents; official acknowledges reasonable topics for negotiation. No new roll needed for voluntary willingness and official agreement to include proposal. Separate existing offer of no-fee official transmission: V's immediate 'Yes' is interpreted as accepting field-lead question and inclusion in invitation, not as unambiguously authorizing physical dispatch of the separate packet. Secretary prepares consolidated sealed packet (D347 counterproposal, D369 liaison annex and confidential meeting invitation, proposed small joint group and V's conditional willingness); ready for transmission, actual dispatch not yet established. No new recipient assent, Elara knowledge, hostile knowledge, authority, funding or field operation. All other pending facts unchanged.",
+      "before": "Official asks whether V would lead if both Crowns agree.",
+      "after": "V accepts conditional willingness; official incorporates proposal in prepared confidential packet, dispatch and bilateral approval pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
