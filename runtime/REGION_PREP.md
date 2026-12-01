@@ -1,37 +1,23 @@
 # Region prep — DM ONLY / NONAUTHORITATIVE
-ADMIN-QUEST-D368-20261201-01; source f9795ca257beb195ac555bc01f8f0967af26f53f.
-owner_checkpoint_id: D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001; campaign/continuity/campaign-state.md @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged.
-recovery_cursor: automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001.json @84cad6352cb8b389ae43513fd89f3e79b1e8106d → D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001.
-latest_played_event_id: D368-CIRREN-TOBIN-INVITATION-RESPONSE-RELAY-001.
-One accepted successor to verified36811:00,40minutes elapsed; prior ordered suffix retained. Chunked mode @2a59932f62b2f38ae20c09a1116b83c692c8bcbe. Latest owners/recovery win; review and effect ACKs in private index §ADMIN-QUEST-D368-20261201-01.
+OOC-LIVE-REFRESH-D369-20261201-001; source main c087c17c709cd160a11ef6b6fa35825d23d12a19.
+owner_checkpoint_id: D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001 (unchanged).
+recovery_cursor: automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-TOBIN-MEETING-CONFIRMED-001.json @757b0c2f1ecddec12898c2cf31ccf3e37b448c4d → D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001.
+Use SCENE_CACHE for current resources and accepted facts. This scoped refresh does not replace older owning records or repair the unresolved suffix.
 
-## Region / current choice
-Day368~11:40 Orsaven, Ossent; V/Mara/Cirren/Fenar at Sabine's Concord office. V's answer to Cirren's request for nearby support at an eventual meeting is pending. Reply already handed to Sabine; no actual delivery/date/venue assent. Helm inquiry deferred to another city when V chooses to go. No new travel, purchase or paid lodging; resources SCENE_CACHE.
-Crown, noble/chartered rights, households, trades and private relationships coexist. Correspondence links independent teachers/schools/libraries, not a central teleport authority. Family channels do not grant House V private addresses. Ordinary meals, craft and companionship may remain quiet.
-Canon: world/politics/human-states.md Ossent, institutions-wardens.md Correspondence, languages-magic-trade.md finite reserves/recharge/specialist access. Atlas ATLAS-D368-ORSAVEN-CONCORD-OFFICE-001 owner1c16e3384d1080597d015e9a1c4f28839af1a411: searchable Orsaven child, no exact street pin or new transport network.
+## Region and next decision
+Orsaven, Ossent, Copper Hart D369~13:30. All four party members together, prepaid through371. Quiet afternoon valid; V may choose other business/downtime. D370 10:00 at Sabine's Concord office: Cirren and Tobin confirmed first private conversation, V accompanies and waits nearby. No re-asking prior assent, no presumed reconciliation, Liora presence, third party access or family address.
+Orsaven's courts, guilds, temples, trades and private households remain independent. The Correspondence is a loose scholarly exchange, not a universal teleport authority. Existing atlas registers Concord office as Orsaven child, no surveyed street pin or new transport network.
+Confidential Crown cooperation proposal in outgoing custody, no departure/receipt/assent. Commission dossier actually dispatched368, unpaid. Watch handles depot, D363 report last known. Avoid compulsory return or another mandatory clue chase. Hessa's SW/seat shared-fund authority supersedes older ringfence;1000gp funded remittance pending receipt. Crown priority survey target372–373, no inspection/deed outcome inferred. New messages and money must follow actual in-world receipts, not OOC revisions.
 
-## Played / known
-Third private letter received368; Cirren shared invitation and independently wrote sealed acceptance reply. Sabine holds it for confidential forwarding. Neutral office/private first conversation proposed, subject to Tobin's wishes; no reunion, forgiveness, Liora attendance or address disclosure. Original letter Cirren's.
-General transport theory known; local access11 failed12/17/22. V declined augmentation/local continuation, intends future-city Helm inquiry. No confirmed caster/circle/sigil/helm stock/fee/service; no source promised.
-367 evidence handoff/translation complete; Crown1600 forwarding claim unpaid/unassessed, Coris1100 no verified reply, diplomatic counterproposal uncollected. Depot outcome unknown since362. Desen referral done, verdict/48gp restitution pending.
-Serpent Dart150deposit/300delivery balance,target395 not completion. Rare offers unheld/unpurchased; no future availability guarantee.
-
-## Delivery slate
+## Scoped delivery slate
 | Status / owner | Informed opening / next trigger | Boundary |
 |---|---|---|
-| Family invitation ACCEPTED by Cirren / dm-cirren-family-mentor.md | Current request for V's nearby support; real forwarding and Tobin's preferences next | V answer pending, no meeting/date/attendance assumed. |
-| Helm inquiry DEFERRED / dm-orsaven-framework.md | Actual visit to another chosen city and targeted inquiry | No local retry, provider, stock, order or travel chosen. |
-| Observatory OR-OS-OR-B UNINTRODUCED / same owner | Actual informed scholarly contact;2citymi uphill,120gp40+80 | No offer/source presence/incident assumed; do not interrupt family scene. |
-| Mara project UNINTRODUCED / dm-covenant-aftercare.md | Shared-goals conversation; municipal counterfoil/binder proposal | No trip/answer/assent; separate physical relay HOLD. |
+| Family meeting ACCEPTED / dm-cirren-family-mentor.md | Actual arrival D370 10:00; Cirren takes leave; V nearby | First conversation private. Let Cirren choose what to share. G1/G2/G3 pass ordinary meeting. |
+| Cirren independent case UNINTRODUCED / same owner | Professional visit to Sabine; actual factor/notice source | Separate from family; no automatic new job or reward. |
+| Fenar epic UNINTRODUCED / dm-standing-story-directions.md | Compatible home conversation or actual informed stable/road contact | Local outing has meaningful whole-day travel implication; do not displace appointment. Remote travel conditional. |
+| Mara scholarly epic UNINTRODUCED / dm-covenant-aftercare.md | Shared-goals conversation, actual Correspondence contact or catalogue access | Separate Covenant packet can close independently; no booked travel or finding. |
+Helm inquiry DEFERRED until another chosen city, not a new local roll. Other previously prepared observatory, archive, regional adventures retain their status and source gates; do not dump an option list or force another crisis. One fitting opening when compatible. No prep counts as player discovery.
 
-## Private readiness
-Family bounded G1/G2 PASS, G3 PASS ordinary conversation; actual meeting logistics CONDITIONAL. Independent Cirren response was played; do not repeat handover. Alternatives consented attendance, letters, privacy or respectful distance; no reconciliation roll or monetary reward. Closed mentor/court events remain closed and independent.
-Transport G1/G2 research framing retained; specific trip G3 HOLD for real provider/item/destination, authority, capacity, costs and exact2014/campaign recharge qualification. Circle material theory is not a quote or sustainable caster supply; observatory work cannot automatically unlock service.
-Observatory bounded rescue/containment packet unchanged, not re-audited. Stone DefenderMTF blob acfdc49a791dda52bbc4907e66aae370406f6f94/profile in dm-orsaven-framework.md; actual visual/party/positions preflight before approach.
-Rules QDF-1 @811e84c0669334a66d8eabffdfbb08a0f92a60b4; dm-procedures.md @6d9f223bc6e40d716ac16f5108166578f31a7c91; combat-recovery/travel-communication govern. Random tables/quiet days/caps untouched; no draws.
-
-## Private late reports — not party knowledge
-Estate325c95f77b3c9b21ba33dd2ca262e82277d630d1: D368-EST-SEAT-JOINT-RESTORATION-PLAN-001 prepares preservation/survey, roof/archive, lawful access, cistern and eventual habitation phases. Dedicated Seat cash0; Crossing funds ring-fenced.36+36 survey proposals not commissioned or paid; no cofunding request sent, sponsor agreed, Crown inspection received or new title. Hessa/Voss roles do not imply a meeting or instant exchange.
-Silverward hall closed after359 failure; engineer369 booked12gp after actual inspection/report, unperformed/unpaid. Exterior animal bookings369/376 future, no indoor safety certification. Tower cash2982.80/liability87.60 stays owner-sourced.
-Newer approved tax register/Day360 assessment at ab4f1f3a6316620134a959189c150a72f3afcd7c supersedes missing-base captions: receivables posted, unpaid; no collection or V news. Maintenance retains49 schedule-reference plus2 tax prerequisite_ref findings; no blanket validation pass.
-Market2e119d6a25a0b84e5f61ff2c41e87895beec2f7d records unchanged original orders/offers; no helm sourcing success. Exact ACKs/current older-owner cursor in private index. Prior exact brief archived.
+## Pins / readiness
+Read latest dm-only-secret-quest-outlines.md @c3bbc72d37f5309b49229643beb081c104573fda, dm-orsaven-framework.md @956a479851ca1080ce1cc5cca32f04d7ff39240c, dm-cirren-family-mentor.md @be746c9117e6485af339e41c55de1133fab442c2, dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, dm-covenant-aftercare.md @9a82f97aa9b136c3a71b8d37ded5bd7ad6608e72. Epic/relationship revisions verified at commits 7d0c2666b456b1e42d15c298396c73921e56b1c5 and 76cd5e53533ba2e0688a53f096f7cb635460a6c5. G1/G2 local openings pass; G3 limited to actual specified encounters, refresh positions, participants, equipment, rest and route before engagement. Remote route/transport costs/access require actual choice and evidence. Known prepared site truth remains fixed, DM-only. No new time, dialogue, relationship outcome, rolls, quest acceptance, payment, estate cash or market result.
+Prior private estate/tax and market notes remain source-owned; older snapshot's separate-seat ringfencing is superseded by accepted D368 player correction. Engineer appointment is not completed work. See existing estate/maintenance handoff receipts and HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001; earlier validation findings persist. Prior cache edition preserved in Git history.
