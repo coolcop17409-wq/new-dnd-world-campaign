@@ -1,0 +1,1158 @@
+{
+  "schema": 1,
+  "status": "complete_metadata_index_not_regional_approval",
+  "upstream_repository": "5etools-mirror-3/5etools-src",
+  "upstream_commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "upstream_index_blob": "53a02f9c87d250ce3a89bd6b9af7038839095b52",
+  "source_date_metadata": {
+    "path": "js/parser.js",
+    "blob_sha": "c8d65b3fb91510de4f7ccb45038cd832f3ffa715"
+  },
+  "edition_policy": "Legacy-source publication date before 2024-09-17, explicit revised-source/edition exclusions; verify individual version and dependencies before use. New unknown sources fail closed. Publication date is screening, not final mechanic approval.",
+  "counts": {
+    "total_source_files": 114,
+    "raw_statblocks": 4684,
+    "legacy_source_candidates": 3809,
+    "excluded_postcutover_or_revised": 875,
+    "unclassified": 0,
+    "unique_legacy_name_source_keys": 3809,
+    "grouped_identity_records": 3480,
+    "multiple_source_groups": 309,
+    "explicit_legacy_reprint_links": 275,
+    "same_name_alternatives": 301,
+    "embedded_variant_refs": 238,
+    "named_or_npc_flags": 1194,
+    "missing_explicit_habitat": 2976
+  },
+  "source_files": [
+    {
+      "source": "AATM",
+      "path": "data/bestiary/bestiary-aatm.json",
+      "blob_sha": "df25d21dadd9b522f18e5cd96e497850c4cd73a2",
+      "source_date": "2023-10-17",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "ABH",
+      "path": "data/bestiary/bestiary-abh.json",
+      "blob_sha": "eaa63055cb84a76a712b6143672efb56ae26f42f",
+      "source_date": "2025-11-11",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 5,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AI",
+      "path": "data/bestiary/bestiary-ai.json",
+      "blob_sha": "43ab009e70d157976a15fbd00d9c337a694d1ce2",
+      "source_date": "2019-06-18",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 22,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AitFR-ISF",
+      "path": "data/bestiary/bestiary-aitfr-isf.json",
+      "blob_sha": "a9a0d4b473dfd9331ba069ffd8d7a36e9fc7e4a5",
+      "source_date": "2021-06-30",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AitFR-THP",
+      "path": "data/bestiary/bestiary-aitfr-thp.json",
+      "blob_sha": "84c9495902d9026a900482eecaf6047a9273aeec",
+      "source_date": "2021-07-07",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AitFR-DN",
+      "path": "data/bestiary/bestiary-aitfr-dn.json",
+      "blob_sha": "b3fc50e7b38c705be85e6dbc98d96328d9fe57db",
+      "source_date": "2021-07-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 4,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AitFR-FCD",
+      "path": "data/bestiary/bestiary-aitfr-fcd.json",
+      "blob_sha": "dc07b8522449ad4088da89aab2274da1f7167ed5",
+      "source_date": "2021-07-28",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AU",
+      "path": "data/bestiary/bestiary-au.json",
+      "blob_sha": "1f4d1f6fa01c7a8e50d5a364b57b5635ac0ab19d",
+      "source_date": "2026-09-15",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 23,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AUD",
+      "path": "data/bestiary/bestiary-aud.json",
+      "blob_sha": "5f15d85f9d35fdf061e3adfd5a65a104c0c27542",
+      "source_date": "2026-09-15",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 6,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "AWM",
+      "path": "data/bestiary/bestiary-awm.json",
+      "blob_sha": "ac43b6ce6f52020d2e5da94105cb98b59bf56a5d",
+      "source_date": "2019-11-12",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 11,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "BAM",
+      "path": "data/bestiary/bestiary-bam.json",
+      "blob_sha": "53b19f47e02d99a3f507722fc9c6784f8286f29a",
+      "source_date": "2022-08-16",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 72,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "BGDIA",
+      "path": "data/bestiary/bestiary-bgdia.json",
+      "blob_sha": "6837fa6d883f99abf684867236eb6ed5fb24d9a6",
+      "source_date": "2019-09-17",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 53,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "BGG",
+      "path": "data/bestiary/bestiary-bgg.json",
+      "blob_sha": "00b7e9989ee8ece1e5eabe84dfcfbe37ab2fb98e",
+      "source_date": "2023-08-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 72,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "BMT",
+      "path": "data/bestiary/bestiary-bmt.json",
+      "blob_sha": "ba799a1b5fd8e3d31f58e9680d148f35d7533371",
+      "source_date": "2023-11-14",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 41,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "CM",
+      "path": "data/bestiary/bestiary-cm.json",
+      "blob_sha": "943bd56277e3b5d843c447f2decb2246c74261da",
+      "source_date": "2021-03-16",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 42,
+      "shard": "part-01.json"
+    },
+    {
+      "source": "CoA",
+      "path": "data/bestiary/bestiary-coa.json",
+      "blob_sha": "bc3ab586631f7ae53177a337cea54d61462642f8",
+      "source_date": "2023-10-30",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 61,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "CoS",
+      "path": "data/bestiary/bestiary-cos.json",
+      "blob_sha": "35277c50cb17d452951f5d9087baa8ea042897e6",
+      "source_date": "2016-03-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 97,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "CRCotN",
+      "path": "data/bestiary/bestiary-crcotn.json",
+      "blob_sha": "dc5716e444d9649e528a45af19f78d4ce0f9bc48",
+      "source_date": "2022-03-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 67,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DC",
+      "path": "data/bestiary/bestiary-dc.json",
+      "blob_sha": "542bf89623340e114895db66de2500b7d8ee222b",
+      "source_date": "2019-06-24",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 5,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DIP",
+      "path": "data/bestiary/bestiary-dip.json",
+      "blob_sha": "03855d6757eabe00290bc0dce92e28fec7c8cb58",
+      "source_date": "2019-06-24",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 6,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DitLCoT",
+      "path": "data/bestiary/bestiary-ditlcot.json",
+      "blob_sha": "9d2cc1cbfe9050768252e2f5ce5b7ecf394cd9f2",
+      "source_date": "2024-03-26",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DMG",
+      "path": "data/bestiary/bestiary-dmg.json",
+      "blob_sha": "cfdab666931356fd699e25f465c310cbaf25767f",
+      "source_date": "2014-12-09",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DoD",
+      "path": "data/bestiary/bestiary-dod.json",
+      "blob_sha": "72270495907a5cfbf1b49299344178e3bf8d2144",
+      "source_date": "2021-09-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DoSI",
+      "path": "data/bestiary/bestiary-dosi.json",
+      "blob_sha": "78ea8ac0d030b4c752ea2237843a9ad0dcc68a92",
+      "source_date": "2022-07-31",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 10,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DrDe-BD",
+      "path": "data/bestiary/bestiary-drde-bd.json",
+      "blob_sha": "23c160825135f6bdfa2523b6ca00902ad6a0b48d",
+      "source_date": null,
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 1,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "DSotDQ",
+      "path": "data/bestiary/bestiary-dsotdq.json",
+      "blob_sha": "8c43b139801287a62ef4dac7d76471c582ebecc5",
+      "source_date": "2022-11-22",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 58,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "EFA",
+      "path": "data/bestiary/bestiary-efa.json",
+      "blob_sha": "23ba772d235eac4d6d7e2fa30a62592d27d1d3c6",
+      "source_date": "2025-12-09",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 27,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "EGW",
+      "path": "data/bestiary/bestiary-egw.json",
+      "blob_sha": "abe28fefc6267443ffff48f4dde40b6e2a9c2af3",
+      "source_date": "2020-03-17",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 48,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "ERLW",
+      "path": "data/bestiary/bestiary-erlw.json",
+      "blob_sha": "5a16d86a3175eaeb333dec8900ee67a25c100d6f",
+      "source_date": "2019-11-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 41,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "ESK",
+      "path": "data/bestiary/bestiary-esk.json",
+      "blob_sha": "050ee5c5610bc671a90376b7cc659c4d497359de",
+      "source_date": "2019-06-24",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-02.json"
+    },
+    {
+      "source": "FRAiF",
+      "path": "data/bestiary/bestiary-fraif.json",
+      "blob_sha": "051cc648c972a52a5d481c19226e2eeb9dca1a15",
+      "source_date": "2025-11-11",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 42,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "FTD",
+      "path": "data/bestiary/bestiary-ftd.json",
+      "blob_sha": "1fb07fc0be62c676ce9ca3bfc962c2bfa8a39155",
+      "source_date": "2021-11-26",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 85,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "GGR",
+      "path": "data/bestiary/bestiary-ggr.json",
+      "blob_sha": "6e4f5f96c589e9fbc2fd1d7c2dc1667f6e234fcd",
+      "source_date": "2018-11-20",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 79,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "GoS",
+      "path": "data/bestiary/bestiary-gos.json",
+      "blob_sha": "78ae9a35e6878365ca9598fda76456f0febdc679",
+      "source_date": "2019-05-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 57,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "GotSF",
+      "path": "data/bestiary/bestiary-gotsf.json",
+      "blob_sha": "ec9c988de36102e3dd3a07eff398a20839d24b60",
+      "source_date": "2023-08-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "HAT-TG",
+      "path": "data/bestiary/bestiary-hat-tg.json",
+      "blob_sha": "a1230c9fd12f4f95467a03a428ec550707be5ab9",
+      "source_date": "2023-03-06",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 7,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "HftT",
+      "path": "data/bestiary/bestiary-hftt.json",
+      "blob_sha": "799c64107ec69a9bd0715a1a4343b2a5e2fee610",
+      "source_date": "2019-05-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "HoL",
+      "path": "data/bestiary/bestiary-hol.json",
+      "blob_sha": "9801fb995160b0b3f583172da02767bc994c6c71",
+      "source_date": "2021-05-18",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 4,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "HotB",
+      "path": "data/bestiary/bestiary-hotb.json",
+      "blob_sha": "458b6bd857e24b4b0b62e230cb051cfd0bda8b38",
+      "source_date": "2025-09-16",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 11,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "HotDQ",
+      "path": "data/bestiary/bestiary-hotdq.json",
+      "blob_sha": "4b139d2b68172064d0d59685761ffc2c13838fa4",
+      "source_date": "2014-08-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 23,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "ICC",
+      "path": "data/bestiary/bestiary-icc.json",
+      "blob_sha": "b7d62d28e5497fd44f026f91e67f0e91548a1161",
+      "source_date": "2026-11-17",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 23,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "IDRotF",
+      "path": "data/bestiary/bestiary-idrotf.json",
+      "blob_sha": "c1343f0009fbde585b5f7af05e6b92fb041dbefb",
+      "source_date": "2020-09-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 83,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "IMR",
+      "path": "data/bestiary/bestiary-imr.json",
+      "blob_sha": "4fc99ea47a1da01738e832b720f74c6af3672e3b",
+      "source_date": "2019-11-12",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 26,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "JttRC",
+      "path": "data/bestiary/bestiary-jttrc.json",
+      "blob_sha": "282e9a098b011f21ee6e689a05758226effd7cdf",
+      "source_date": "2022-07-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 71,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "KftGV",
+      "path": "data/bestiary/bestiary-kftgv.json",
+      "blob_sha": "7548a10db4ec5b6170f508f05a8dde52a011d0a8",
+      "source_date": "2023-02-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 57,
+      "shard": "part-03.json"
+    },
+    {
+      "source": "KKW",
+      "path": "data/bestiary/bestiary-kkw.json",
+      "blob_sha": "be4e535ff219889499bbcb0faa1a02430ef63ec0",
+      "source_date": "2018-11-20",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "LFL",
+      "path": "data/bestiary/bestiary-lfl.json",
+      "blob_sha": "8f13baea417997bd64c0d2838c178bedc1ab0777",
+      "source_date": "2025-11-18",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 8,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "LLK",
+      "path": "data/bestiary/bestiary-llk.json",
+      "blob_sha": "9ced5e87f3a07740879492fabb77f319b3fe330e",
+      "source_date": "2018-11-10",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 13,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "LMoP",
+      "path": "data/bestiary/bestiary-lmop.json",
+      "blob_sha": "b946e0d7a43619694cd2f31e202462450adbd72d",
+      "source_date": "2014-07-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 9,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "LoX",
+      "path": "data/bestiary/bestiary-lox.json",
+      "blob_sha": "0df000613a774b4310ca7baabb55e6e2c66c21ac",
+      "source_date": "2022-08-16",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 15,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "LR",
+      "path": "data/bestiary/bestiary-lr.json",
+      "blob_sha": "6396ad1591108a6217eeb7ce77e346eda7472771",
+      "source_date": "2019-09-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 6,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "LRDT",
+      "path": "data/bestiary/bestiary-lrdt.json",
+      "blob_sha": "873b320861095ef9c62cef3e0f2774b3fafb0f38",
+      "source_date": "2024-04-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MaBJoV",
+      "path": "data/bestiary/bestiary-mabjov.json",
+      "blob_sha": "7bc4fc93c3370d25dde18e6fce84df85a3e2ebfd",
+      "source_date": "2021-10-05",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 56,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MCV1SC",
+      "path": "data/bestiary/bestiary-mcv1sc.json",
+      "blob_sha": "b915e9754bc565fd709bd909eab601d391908143",
+      "source_date": "2022-04-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 10,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MCV2DC",
+      "path": "data/bestiary/bestiary-mcv2dc.json",
+      "blob_sha": "2ecf7f801fc12b54f5f2863bc0d118dfb5d0d32b",
+      "source_date": "2022-12-05",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 11,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MCV3MC",
+      "path": "data/bestiary/bestiary-mcv3mc.json",
+      "blob_sha": "6c294f2120a5409a2f002332a69972b906aaa8f6",
+      "source_date": "2023-03-28",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 5,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MCV4EC",
+      "path": "data/bestiary/bestiary-mcv4ec.json",
+      "blob_sha": "912b5a1a2a9abc005e80055a7ec44dbad5886643",
+      "source_date": "2023-09-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 25,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MisMV1",
+      "path": "data/bestiary/bestiary-mismv1.json",
+      "blob_sha": "b648b8603e6fc09e6910c3592015f003ef0a3cde",
+      "source_date": "2023-05-03",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 6,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MFF",
+      "path": "data/bestiary/bestiary-mff.json",
+      "blob_sha": "82a7d9fd83057bfbb6f8bb92b308ed7cb98bd9a3",
+      "source_date": "2019-11-12",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 18,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MGELFT",
+      "path": "data/bestiary/bestiary-mgelft.json",
+      "blob_sha": "d016a652110dfa80fc55afa1abd72f95737d6b0a",
+      "source_date": "2020-12-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 6,
+      "shard": "part-04.json"
+    },
+    {
+      "source": "MM",
+      "path": "data/bestiary/bestiary-mm.json",
+      "blob_sha": "ea2a16def25116746411fa1de80c346444228759",
+      "source_date": "2014-09-30",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 450,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "MPMM",
+      "path": "data/bestiary/bestiary-mpmm.json",
+      "blob_sha": "a693f02080806bd61afe8dafe8d723b60146e96a",
+      "source_date": "2022-01-25",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 261,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "MPP",
+      "path": "data/bestiary/bestiary-mpp.json",
+      "blob_sha": "fe036ba22521034d8f900ff6d595d5c6cbdf9d62",
+      "source_date": "2023-10-17",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 54,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "MOT",
+      "path": "data/bestiary/bestiary-mot.json",
+      "blob_sha": "e4f63016f56d9e8c300265da463a6d6eab35b85e",
+      "source_date": "2020-06-02",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 51,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "MTF",
+      "path": "data/bestiary/bestiary-mtf.json",
+      "blob_sha": "acfdc49a791dda52bbc4907e66aae370406f6f94",
+      "source_date": "2018-05-29",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 140,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NF",
+      "path": "data/bestiary/bestiary-nf.json",
+      "blob_sha": "295a4a53a9cd04d600ffcda44b8947462a480b64",
+      "source_date": "2025-11-11",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 6,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-TCMC",
+      "path": "data/bestiary/bestiary-nrh-tcmc.json",
+      "blob_sha": "e5d6619002fb272949fb00f94c11510babd544dd",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-AVitW",
+      "path": "data/bestiary/bestiary-nrh-avitw.json",
+      "blob_sha": "3bf4f24244947723b3dfbd7dc580b0e4d8154bbe",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-ASS",
+      "path": "data/bestiary/bestiary-nrh-ass.json",
+      "blob_sha": "461915e8794888f2b615aecb914a5744c4348640",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-CoI",
+      "path": "data/bestiary/bestiary-nrh-coi.json",
+      "blob_sha": "3002cb315f588e1f3b3b5256b5d4c6a8e76c663a",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-TLT",
+      "path": "data/bestiary/bestiary-nrh-tlt.json",
+      "blob_sha": "2bd1c1010ee23c1792e6f543308bc8edbf50233c",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 0,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-AWoL",
+      "path": "data/bestiary/bestiary-nrh-awol.json",
+      "blob_sha": "83955c5518de9516bd3c983e5c265da683179929",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "NRH-AT",
+      "path": "data/bestiary/bestiary-nrh-at.json",
+      "blob_sha": "4adde4427345f1a8619d8636fc37fc6a74633a24",
+      "source_date": "2021-09-01",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 3,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "OotA",
+      "path": "data/bestiary/bestiary-oota.json",
+      "blob_sha": "76e2a40a5dc5d17d2a3f64af89cb0f12884f17f0",
+      "source_date": "2015-09-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 103,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "OoW",
+      "path": "data/bestiary/bestiary-oow.json",
+      "blob_sha": "5acbd7af78c53bc379674e18619a7b0ab1fa4729",
+      "source_date": "2019-06-18",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 17,
+      "shard": "part-05.json"
+    },
+    {
+      "source": "PaBTSO",
+      "path": "data/bestiary/bestiary-pabtso.json",
+      "blob_sha": "2811711c0581cb12d1872f23142d8faedd2a32ab",
+      "source_date": "2023-09-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 56,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "PHB",
+      "path": "data/bestiary/bestiary-phb.json",
+      "blob_sha": "0fe47f7063b1876be25bb35fa311984e3bb583cf",
+      "source_date": "2014-08-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 5,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "PL",
+      "path": "data/bestiary/bestiary-pl.json",
+      "blob_sha": "6ceeb5a1cf15f662fd7ab3a182a8a22ec8383cf8",
+      "source_date": "2026-10-13",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 14,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "PotA",
+      "path": "data/bestiary/bestiary-pota.json",
+      "blob_sha": "b7cacc8846d3746e62d6d12aa254c89204f36570",
+      "source_date": "2015-04-07",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 59,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "QftIS",
+      "path": "data/bestiary/bestiary-qftis.json",
+      "blob_sha": "65cd6c809709a21c18596fd900e679ee96c0dec2",
+      "source_date": "2024-07-16",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 49,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "RHW",
+      "path": "data/bestiary/bestiary-rhw.json",
+      "blob_sha": "ad75d1efc766433d10df5d0a6142ecc5214750b8",
+      "source_date": "2026-06-16",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 70,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "RMBRE",
+      "path": "data/bestiary/bestiary-rmbre.json",
+      "blob_sha": "0149b6158cfe6fccfe999b61107871d686f08d8c",
+      "source_date": "2019-11-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 9,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "RoT",
+      "path": "data/bestiary/bestiary-rot.json",
+      "blob_sha": "dc1e9bcfd120fa2c25b9f3da5f6c23ca665fb9b7",
+      "source_date": "2014-11-04",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 25,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "RtG",
+      "path": "data/bestiary/bestiary-rtg.json",
+      "blob_sha": "171a3d5c10ba6f1a4029221229cd2b1011698e49",
+      "source_date": "2021-05-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-06.json"
+    },
+    {
+      "source": "RWG",
+      "path": "data/bestiary/bestiary-rwg.json",
+      "blob_sha": "71b7f231c4966a7d4f02252acac3e67bfee79514",
+      "source_date": "2026-09-15",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 1,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "SADS",
+      "path": "data/bestiary/bestiary-sads.json",
+      "blob_sha": "2b8f36b52b51db2d1bb27efe845482aa4449414e",
+      "source_date": "2019-12-12",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "SCC",
+      "path": "data/bestiary/bestiary-scc.json",
+      "blob_sha": "0c8a0110c911c134077af294bf1ea3d525d3feb7",
+      "source_date": "2021-12-07",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 47,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "SDW",
+      "path": "data/bestiary/bestiary-sdw.json",
+      "blob_sha": "6c76a725039df7dddaa6c951c4c0de094b4a94f4",
+      "source_date": "2019-06-24",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 6,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "SKT",
+      "path": "data/bestiary/bestiary-skt.json",
+      "blob_sha": "3984264be8c3ab09b1b3fade03f29724f3ef723b",
+      "source_date": "2016-09-06",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 105,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "SLW",
+      "path": "data/bestiary/bestiary-slw.json",
+      "blob_sha": "069b815eacfbbd509af6a19c5759026117335671",
+      "source_date": "2019-06-24",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 7,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "TCE",
+      "path": "data/bestiary/bestiary-tce.json",
+      "blob_sha": "041b737329559021fdb8056ed56ab09f501dc8a3",
+      "source_date": "2020-11-17",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 20,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "TTP",
+      "path": "data/bestiary/bestiary-ttp.json",
+      "blob_sha": "e71560573867a87c96afe0cfa8d3ad2a8527dd06",
+      "source_date": "2017-09-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 5,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "TftYP",
+      "path": "data/bestiary/bestiary-tftyp.json",
+      "blob_sha": "56b1b507c22a9fb584357f5b61a5844f51ced569",
+      "source_date": null,
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 133,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "ToA",
+      "path": "data/bestiary/bestiary-toa.json",
+      "blob_sha": "e784e2c4b2b3db31e55ba2549f1116e6a5b7e302",
+      "source_date": "2017-09-19",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 89,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "ToFW",
+      "path": "data/bestiary/bestiary-tofw.json",
+      "blob_sha": "2a5b36a0ba077d01f8080bd37405e89ce70f9d2e",
+      "source_date": "2023-10-17",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 19,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "VD",
+      "path": "data/bestiary/bestiary-vd.json",
+      "blob_sha": "1fabf2c2f2f2720c97627cd8615259180a611514",
+      "source_date": "2022-06-09",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 1,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "VEoR",
+      "path": "data/bestiary/bestiary-veor.json",
+      "blob_sha": "081c8302dd92b89a9c768ed6b1ea6099c9824315",
+      "source_date": "2024-05-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 69,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "VGM",
+      "path": "data/bestiary/bestiary-vgm.json",
+      "blob_sha": "096692c78697e6eb42fa2133565afca0a2a40baf",
+      "source_date": "2016-11-15",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 143,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "VRGR",
+      "path": "data/bestiary/bestiary-vrgr.json",
+      "blob_sha": "dca320866cca2ee0abce5ad1bb504904e137538e",
+      "source_date": "2021-05-18",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 35,
+      "shard": "part-07.json"
+    },
+    {
+      "source": "XGE",
+      "path": "data/bestiary/bestiary-xge.json",
+      "blob_sha": "f30bf94179569e87276e4717cc28f2544b0a8bc2",
+      "source_date": "2017-11-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 2,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "WBtW",
+      "path": "data/bestiary/bestiary-wbtw.json",
+      "blob_sha": "494891a722880f73df874bc9bfe7f94ebe468c90",
+      "source_date": "2021-09-21",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 52,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "WDH",
+      "path": "data/bestiary/bestiary-wdh.json",
+      "blob_sha": "66f6f46917f2998da23cccccbfc994990b34feec",
+      "source_date": "2018-09-18",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 95,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "WDMM",
+      "path": "data/bestiary/bestiary-wdmm.json",
+      "blob_sha": "9318b99dfe5d483a1673cef1d765fea432d9fdb3",
+      "source_date": "2018-11-20",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 110,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "WoW",
+      "path": "data/bestiary/bestiary-wow.json",
+      "blob_sha": "0d3089510daff94a9674c8929cbce71146e9425b",
+      "source_date": "2026-11-17",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 87,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "WttHC",
+      "path": "data/bestiary/bestiary-wtthc.json",
+      "blob_sha": "ce5a3d785f1bf7331e45f5fc8ef8133a65ce35a5",
+      "source_date": "2025-10-07",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 31,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "XDMG",
+      "path": "data/bestiary/bestiary-xdmg.json",
+      "blob_sha": "6f252ea0903bfd4c75df6bd94aee479f4107bf65",
+      "source_date": "2024-11-12",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 2,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "XMM",
+      "path": "data/bestiary/bestiary-xmm.json",
+      "blob_sha": "ce5936008fed6600d64acd5450736551c87099bf",
+      "source_date": "2025-02-18",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 503,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "XPHB",
+      "path": "data/bestiary/bestiary-xphb.json",
+      "blob_sha": "b58c3f60c64044e7b68135cf281ef0d4a5ca82c4",
+      "source_date": "2024-09-17",
+      "edition_screen": "excluded_revised_or_postcutover",
+      "statblock_records": 15,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "PSA",
+      "path": "data/bestiary/bestiary-ps-a.json",
+      "blob_sha": "37456138b4ec4809641b1c7932cc0e5f80730fa9",
+      "source_date": "2017-07-06",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 24,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "PSD",
+      "path": "data/bestiary/bestiary-ps-d.json",
+      "blob_sha": "538518fa2e7873651b97f5bf6da58a16c0c1210f",
+      "source_date": "2018-07-31",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 7,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "PSI",
+      "path": "data/bestiary/bestiary-ps-i.json",
+      "blob_sha": "8b89f71acd96ee3a5938e554ce8da473e2dab8cd",
+      "source_date": "2016-07-12",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 20,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "PSK",
+      "path": "data/bestiary/bestiary-ps-k.json",
+      "blob_sha": "c73fde8c559592f88356da256a7b93c25fe227bd",
+      "source_date": "2017-02-16",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 27,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "PSX",
+      "path": "data/bestiary/bestiary-ps-x.json",
+      "blob_sha": "8b5756c273f441460070b9234527f99c5954c0e8",
+      "source_date": "2018-01-09",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 47,
+      "shard": "part-08.json"
+    },
+    {
+      "source": "PSZ",
+      "path": "data/bestiary/bestiary-ps-z.json",
+      "blob_sha": "ba64f949df864d30270b5c65025fa202165b0db8",
+      "source_date": "2016-04-27",
+      "edition_screen": "legacy_candidate",
+      "statblock_records": 43,
+      "shard": "part-08.json"
+    }
+  ],
+  "raw_shards": [
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-01.json",
+      "blob_sha": "f8e2225c43e818dfdc5f06c017ada35c0e5fe6cf",
+      "files": 15
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-02.json",
+      "blob_sha": "1cd3817327505d521d418c7fa802e68d4b2a43c5",
+      "files": 15
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-03.json",
+      "blob_sha": "3985661755b96be9a3871a454bf1a04ab96bef5b",
+      "files": 15
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-04.json",
+      "blob_sha": "3bfbc1eb300774da26bc929266dcdcdabd27b299",
+      "files": 15
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-05.json",
+      "blob_sha": "86f92a841e6f08ae623b7036f98b8f8fdb01d3fe",
+      "files": 15
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-06.json",
+      "blob_sha": "1db118185aae8ee8fdd177aa7242b2ff965c750e",
+      "files": 9
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-07.json",
+      "blob_sha": "53f0c48637fc2f657023a388f73b1c1a56566485",
+      "files": 15
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/part-08.json",
+      "blob_sha": "961d390a5a7dbfee942a36855e51c4b4b8796b7d",
+      "files": 15
+    }
+  ],
+  "identity_shards": [
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/groups-01.json",
+      "count": 600,
+      "range": [
+        "\"the demogorgon\"|imr",
+        "cloud giant of evil air|bgg"
+      ]
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/groups-02.json",
+      "count": 600,
+      "range": [
+        "cloud giant smiling one|mpmm",
+        "garret levistusson|llk"
+      ]
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/groups-03.json",
+      "count": 600,
+      "range": [
+        "gas spore|mm",
+        "krell grohlg|gos"
+      ]
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/groups-04.json",
+      "count": 600,
+      "range": [
+        "krenko|kkw",
+        "quenthel baenre|oota"
+      ]
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/groups-05.json",
+      "count": 600,
+      "range": [
+        "quetzalcoatlus|mpmm",
+        "thought spy|ggr"
+      ]
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/59e39df/groups-06.json",
+      "count": 480,
+      "range": [
+        "thousand teeth|gos",
+        "zythan|coa"
+      ]
+    }
+  ],
+  "source_date_missing": [
+    "DrDe-BD",
+    "TftYP"
+  ],
+  "date_conflicts": [],
+  "unresolved_reprint_reference_shapes": [],
+  "coverage_notes": [
+    "Part-06 reported six path construction errors; corrected filenames from exact upstream index were retrieved in part-08. Complete coverage verified against all 114 indexed paths; do not count stale per-shard attempts as missing.",
+    "Identity grouping is conservative mechanical alias grouping (same normalized name + explicit legacy reprintedAs target). All source variants and embedded version references remain accessible; this is NOT a count of species. Different names within one family require regional group-level deduplication. NPC flags are advisory and not proof of generic eligibility. Unknown habitat requires ecological review.",
+    "Only extracted factual metadata and references are stored, not copied complete statblocks or setting prose. Read original source record and dependencies to verify actual mechanics before activating."
+  ]
+}
