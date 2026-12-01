@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
+  "base_commit": "296a4b4f74410f34055eb0846f5891ff06274885",
+  "source_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+  "destination_checkpoint": "D369-1215-ORSAVEN-BILATERAL-INVITATION-FORWARDING-DECISION-001",
+  "source_evidence": "Exact player 'Ok lets go see about the false flags and cooperation' authorizes follow-up with existing Ossent royal correspondence/security contacts about Hollow Pennant suppression, actual evidence/commission forwarding and bilateral cooperation, and advocacy for practical next steps, not a new battlefield expedition, diplomatic treaty, binding concession or unchosen dispatch of separate Crown reply. D369~11:00–12:15 party visits established royal correspondence office, presents limited credentials/previous evidence receipt. Actual independent offsite development newly adjudicated from last confirmed D362 evening positions, not inferred from elapsed days: D363 morning at disused toll-fort the existing lead Ossent Veteran of 12-person containment force renews surrender demand after actual capture of command leadership is established in presence of returning escort, offers lawful custody not immunity; nine remaining depot occupants and four civilian laborers remain fixed. Advantage from prolonged containment and proof of command loss, CHA+0, predeclared DC14 surrender,10–13 negotiated civilian release only, <10 continued containment. Genuine Python secrets receipt c34787c64111a1b22a1123ba835cca03 d20 faces8,8 keep8=8, fails both thresholds; Q and remaining garrison refuse; no new enemy casualties, escape, assault, reinforcement, forced surrender or civilian evacuation. Four returning escort members remain separately responsible for eight earlier command prisoners; existing 12 hold depot routes (P11 remains in watch custody). Existing officer writes actual short dated D363 field report and entrusts to returning escort on their known waystation/junction route; report reaches road-junction guard post by D364 morning, ordinary onward Crown courier departs D364 on known 4 rough miles plus72 road mile corridor and reaches Orsaven correspondence/security office D368 after ordinary multi-day movement, made available D369 on V inquiry. No novel supernatural communication, invented immediate distant observation, courier fee to V, or additional soldiers. Report supports command disruption and failed renewed demand as of D363 morning; later fort status not independently known. Officials maintain their own responsibility, do not request V intervention or declare total suppression. D367 accepted sealed certified intelligence case and claim1600gp actually dispatched D368 via ordinary official courier on established Orsaven–Caereth commercial diplomatic corridor, official outgoing register verified at D369 inquiry; original local exhibits remain Ossent custody, V retains certified copies, delivery/assessment/payment order/cash not confirmed. No imposed requirement to identify Rhelka/Vask personally to receive commission. D347 sealed counterproposal remains official custody. Using corroborated new frontier case and earlier limited reciprocal-information proposal, V advocates practical cooperation; actual Help from Mara and Guidance from Cirren, genuine same receipt c34787c64111a1b22a1123ba835cca03 advantage14,3 keep14 +Persuasion7 +Guidance2=23 vsDC12 endorsement,DC16 practical liaison/exchange annex,DC21 invitation for confidential bilateral meeting subject counterpart assent; all met. Competent royal security/correspondence officials authorize proposed practical annex to earlier written D347 counterproposal: designated liaison officers (not joint army), reciprocal sharing of authenticated raid warnings/evidence, mutually agreed specific inquiries, consultation before retaliation for disputed attacks, protection of sensitive military information and right to suspend misuse, existing sovereignty/dynastic claims unchanged; offer confidential meeting of authorized representatives from both governments when Crownsunder agrees. This is an authorized limited exploratory diplomatic invitation, no enacted treaty, independent recognition, suspension/renunciation of claims, alliance, mandatory military deployment, or unlimited access. Official offers to dispatch sealed D347 Crown reply plus newly approved annex and case reference to actual Caereth recipient through ordinary official correspondence at no V fee rather than require V to carry personally; separate diplomatic dispatch still awaits V choice, do not conflate with already dispatched commission dossier. Elara in Caereth can support as V's authorized household representative, not sign for either kingdom, no knowledge/reply inferred. All resources/cash/provisions/estate and family facts unchanged. D369~12:15 correspondence office next choice authorize forwarding/reply or further discussion.",
+  "pending_action": "D369~12:15 Orsaven royal correspondence office, V/C/F/Mara present. Actual D363 field report reached Orsaven D368, newly communicated: 12 watch contain nine remaining depot occupants; renewed surrender demand8/DC14 failed, four civilian laborers not released, no later capture, injuries, reinforcements or escape confirmed. Watch handles operation independently, no return mission. Forward camp and command defeated, planned attack prevented; 7 camp+8 command+P11 previously transferred alive, P4 prior death unchanged. D367 certified commission case and request1600gp accepted for forwarding, actual official dispatch D368 confirmed outgoing register, Caereth receipt/payment not yet verified; original exhibits Ossent, V certified copies/receipts. New cooperation advocacy Persuasion23/DC21: Ossent authorized invitation for confidential exploratory meeting plus concrete reciprocal intelligence/liaison annex to D347 limited counterproposal; preserve sovereignty/claims and military safeguards, not treaty or alliance. Sealed reply and annex available official custody; offer no-fee forwarding to Caereth instead of personal journey; V next decision whether authorize separate diplomatic transmission. Elara may assist but not already informed/authorized to sign. Purse2758gp5sp6cp, Serpent Dart300 balance target395, rare offers unheld, future Helm inquiry. Hessa1000gp funded remittance pending delivery, shared SW/seat mandate, Crown priority inspection planned D369 departure target Silverward372–373; no actual new report. Copper Hart prepaid through371, LR0/6 after dawn369 full rest, rations6 feed8, dawn Tamsin accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40; coach/four horses healthy. Sabine holds Cirren response, V agrees accompany/wait nearby, Tobin date pending. Steward/Elara letters pending, Coris1100 conditional, no other change. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
+    "PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001",
+    "PLAY-REC-D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "c34787c64111a1b22a1123ba835cca03",
+        "rolls": [
+          {
+            "id": "D363.Orseld_watch.renewed_depot_surrender_demand",
+            "sides": 20,
+            "faces": [
+              8,
+              8
+            ]
+          },
+          {
+            "id": "D369.V.orsaven_frontier_cooperation.persuasion_advantage",
+            "sides": 20,
+            "faces": [
+              14,
+              3
+            ]
+          },
+          {
+            "id": "D369.V.orsaven_frontier_cooperation.guidance",
+            "sides": 4,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D363-ORSELD-DEPOT-RENEWED-DEMAND-FIELD-REPORT-001",
+      "accepted": true,
+      "evidence": "Existing lead watch Veteran renews demand on actual field-command capture; 8/DC14 and below civilian release threshold10, fort remains occupied, observed no further casualties. Dated report conveyed by returning escort to post and ordinary courier, received D368, revealed D369.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    },
+    {
+      "event_id": "D368-CROWN-FRONTIER-CLAIM-OFFICIAL-DISPATCH-001",
+      "accepted": true,
+      "evidence": "D369 office confirms actual D368 dispatch of D367 accepted certified dossier/1600gp claim to commissioning Caereth councillor. No receipt/approval/payment yet.",
+      "owner_paths": [
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D369-OSSENT-BILATERAL-COOPERATION-INVITATION-001",
+      "accepted": true,
+      "evidence": "Actual V Persuasion23/DC21 yields competent officials' limited liaison annex and confidential bilateral talks invitation, all conditional on Crownsunder assent, no treaty/claims concessions. Separate forwarding offered at no fee, V decision pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
