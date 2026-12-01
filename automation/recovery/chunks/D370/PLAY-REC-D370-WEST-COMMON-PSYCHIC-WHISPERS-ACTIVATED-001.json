@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-PSYCHIC-WHISPERS-ACTIVATED-001",
+  "base_commit": "76a38a52d298c6cbb82c60360fd64b47a5819ec5",
+  "source_checkpoint": "D370-1510-WEST-COMMON-THREE-LEUCROTTAS-OBSERVED-PLAN-PENDING-001",
+  "destination_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+  "source_evidence": "Exact player 'psi link' accepts Fenar's request and explicitly authorizes activating Psychic Whispers now. D370~15:10 high lookout, V uses action and selects visible willing Fenar and Cirren (within PB3; Nell not included), free first activation since full LR D369. Actual user-visible Python receipt effbe59789358723905d3e4582f5b4d6 d6=3, duration3h through ~18:10; link allows V and each chosen creature two-way telepathic speech within1 mile, no shared automatic senses or direct Fenar-Cirren link; V may relay. Free use1→0, Psi6/6 unchanged; no concentration. Fenar telepathically asks V to take nearest leucrotta and intends descending ramp when he strikes; no movement, attack, surprise, initiative, spell, Rage, Shift, MP, other resources or combat action yet. All three remain observed and full HP; no enemy reaction detected, no guaranteed surprise. V next decision attack or other tactic.",
+  "pending_action": "D370~15:10 western sheep common lookout (0,60,z15), V/C/F behind parapet. Nell sheltered west gate(0,30), Mara Copper Hart. Psychic Whispers active V↔F and V↔C until~18:10, within1 mile, free use0/1 Psi6/6. Fenar telepathically asks V strike nearest then she descends ramp; V next action pending, no initiative or attacks. Six ewes alive center(60,30). L1 south cut(40,0,z-10)~76ft, L2 east apron(80,30,z0)~87ft, L3 north ramp(35,60,z0)~38ft from stand; all AC14 HP67 speed50, VGM p169 leucrotta; keen smell, mimicry DC14 Insight if only hearing, bite+6 1d8+4 crit3dice, hooves+6 2d6+4, BA disengage after hooves or rampage after melee reduces target0. Half cover peeking/full cover crouched; no guaranteed surprise. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 cloak+Luckstone attuned2/3; sword/Galepierce Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration. F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40 THP0. Purse2250gp6cp supplies21/28, LR2/6, inn prepaid370→371, Tamsin370 accounted. Other obligations unchanged. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-HIGH-STAND-THREE-LEUCROTTAS-SIGHTED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "effbe59789358723905d3e4582f5b4d6",
+        "rolls": [
+          {
+            "id": "D370.V.Psychic_Whispers.duration_hours",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-V-PSYCHIC-WHISPERS-FREE-USE-001",
+      "accepted": true,
+      "evidence": "Exact player 'psi link' accepts Fenar's request and explicitly authorizes activating Psychic Whispers now. D370~15:10 high lookout, V uses action and selects visible willing Fenar and Cirren (within PB3; Nell not included), free first activation since full LR D369. Actual user-visible Python receipt effbe59789358723905d3e4582f5b4d6 d6=3, duration3h through ~18:10; link allows V and each chosen creature two-way telepathic speech within1 mile, no shared automatic senses or direct Fenar-Cirren link; V may relay. Free use1→0, Psi6/6 unchanged; no concentration. Fenar telepathically asks V to take nearest leucrotta and intends descending ramp when he strikes; no movement, attack, surprise, initiative, spell, Rage, Shift, MP, other resources or combat action yet. All three remain observed and full HP; no enemy reaction detected, no guaranteed surprise. V next decision attack or other tactic.",
+      "before": "Free Whispers1/1, Psi6/6, no active link.",
+      "after": "Free Whispers0/1, Psi6/6, V-linked Fenar/Cirren for3h until~18:10, no concentration.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
