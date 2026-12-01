@@ -33,4 +33,4 @@ Current edition `ATLAS-SILVERWARD-OFFICIAL-001` fixes the seven Silverward locat
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-SILVERWARD-FIXED-20261201155944 | released_UTC=2026-12-01T16:02:44.734Z | result=VERIFIED | owner_commit=488874cdedc0d9459c4c54117a4b3eee37490537 | recovery=assets/README.md#atlas-review
+CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-CAUL-VAISHNAVI-20261201160656 | owner=Atlas | scope=Caul manor and Vaishnavi ancestral seat | claimed_UTC=2026-12-01T16:06:56.887Z | expires_UTC=2026-12-01T16:31:56.887Z
