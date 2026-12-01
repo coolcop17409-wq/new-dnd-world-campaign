@@ -1,0 +1,25 @@
+{
+  "request_id": "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+  "lane": "estates",
+  "source": {
+    "kind": "accepted_play",
+    "checkpoint_id": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+    "campaign_day": 368
+  },
+  "request": "Reconcile actual 1000gp remittance and implement Hessa's owner-directed standing shared Silverward/ancestral-seat fund authority.",
+  "scope": [
+    "Read automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001.json at c0a06562e9694fa0467f598e4379c2d318a25e71. Preserve event IDs D368-SW-AS-CAPITAL-REMIT-1000-001 and D368-HESSA-SW-AS-SHARED-FUNDS-RULING-001. Coordinate with D338/D344 existing handoffs. Single actual owner debit 100000cp from375856 to275856cp. Principal held in Exchange forwarding custody, not Hessa cash until receipt/settlement. No fee or duplicate contribution. Coordinate character-owner reconciliation; do not repost if already present.",
+    "Latest explicit correction overrides all older ringfencing/no-cross-use rules for Hessa's two properties only. Treat all available Hessa-administered Silverward and ancestral-seat funds (remaining startup money, actual realized profits, later contributions on receipt) as interchangeable. No fixed allocation, discretionary reserve or repeated player approvals. Attribute actual revenues, expenses, liabilities, assets and internal allocations to proper property for profitability and audit. No double-counted cash, income or capital. No use of Voss's tower, other estate, personal or third-party money without distinct authorization.",
+    "Include standing correction in RULES/estate operating instructions and schedules. Resolve actual notice and remittance delivery as game time permits. Prioritize verified liabilities and feasible safe commercially justified restoration, mine, access roads and ordinary operations under existing authority, respect technical/legal/safety/guardian and resident prerequisites. Do not advance game time or invent work/receipts. Report actual shared liquidity and remaining funded actions, not 1500gp assumed current cash."
+  ],
+  "output_owner_paths": [
+    "data/estate/events.csv",
+    "data/estate/operational-checkpoint.csv",
+    "data/estate/README.md",
+    "campaign/continuity/rules-estate-economy.md",
+    "campaign/continuity/npcs.md",
+    "campaign/continuity/quests.md"
+  ],
+  "priority": "high",
+  "advances_gameplay": false
+}
