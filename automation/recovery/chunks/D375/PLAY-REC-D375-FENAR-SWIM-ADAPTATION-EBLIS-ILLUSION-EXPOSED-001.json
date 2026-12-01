@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D375-FENAR-SWIM-ADAPTATION-EBLIS-ILLUSION-EXPOSED-001",
+  "base_commit": "187d5427617f155f49132ee36e6871475ccad9ce",
+  "source_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+  "destination_checkpoint": "D375-2030-UPPER-MIREGATE-FENAR-EXPOSES-EBLIS-ILLUSION-001",
+  "source_evidence": "Exact player 'What on What the fuck haha? Fenar should have swim on her last short rest Fenar can you go see what that bird is talking about?' explicitly corrects Fenar's Bestial Soul selection at already completed D374→375 rest to SWIM, and asks Fenar independently to investigate talking bird. Accepted correction only: replace CLIMB40 with SWIM40 and underwater breathing (Barbarian6 Tasha 2020 Bestial Soul, fenar-features.csv @17b98c5cedabcb4bc5564ecc8cf83838ae77227c); walking40 unchanged, no Rage/Shift/MP expenditure, no new rest or reroll. D375~20:30 moored barge, Fenar amused but chooses cautious approach rather than entering opaque reeds alone; tells V she'll stay within sight, uses own swimming adaptation to swim ~20ft across calm shallows to waterline, then stands in shallow water at edge, with crew lanterns illuminating bank. Newly fixed local coordinates for continuity: deck nearest edge x=0, bank waterline x=20ft, creature x=35ft initially, reeds farther inland; all V/Mara/C and crew remain aboard, horses/coach secured. No surprise, initiative, forced V movement or resource choice. Eblis independently tries deception rather than attack against witnessed superior numbers; uses its one daily innate minor illusion (ToA p219, 2014, image of object within30ft, DC11) to create a small silver casket image at x=23ft, 3ft from Fenar on bank, and beckons her farther ashore. Fenar reaches with end of held greataxe haft from waterline to test casket without approaching bird, physical interaction passes through image, revealing it as illusion without check under 2014 minor illusion rules. She calls back that box is fake and remains in shallows, refuses to follow into reeds. Creature backs ~15ft farther inland to x=50ft from barge, 30ft from Fenar, wings half-open, still visible in lantern spill, no actual flight, attack, capture, damage, initiative, hostile spell or combat yet. Eblis HP26 AC13, innate minor illusion expended0/1 (illusion still present faint to Fenar until 1min or dismissal), blur/hypnotic pattern1/1 each; no other creatures or treasure confirmed. Actual elapsed less than minute, no passage/rest advance. No rolls: ordinary swimming within active speed and spell's physical-interaction rule; no uncertain attack or insight contested check. No damage or new limited resources, V next choice react to exposed deception. Original D375 travel and rest valid; owner reconciliation remains blocked.",
+  "pending_action": "D375~20:30+ upper Miregate, own BARGE01 moored; local ground coordinates x from deck edge: V/C/Mara/crew aboard x0, Fenar x20 in shallow water at bank edge with greataxe, Eblis x50 on bank, ~30ft Fenar/~50ft V at nearest deck edge; still visible, wings half-open. Minor illusion image of silver casket x23, Fenar physically exposed it and calls back fake; no real treasure identified. Creature deceptive, HP26 AC13 CR1 ToA p219, speed30 fly40, DC11 innate minor illusion0/1 (image active until1min or dismissal), blur/hypnotic pattern1/1 each, beak+5 twice d4+3. No initiative/attacks yet, no surprise, F in shallows with clear return swim, no other creatures established. V next choice. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried, dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing (CLIMB superseded dawn375), THP0. All gear intact; supplies6/8, purse2250gp6cp, LR0/6 after dawn375 full rest, second night pending, both stones dawn375 refreshed, Tamsin375 accounted, Meret ready1/1. Reedbed crew accrued12gp D373–375 unchanged. D375 night encounter already filled, anticipated upper landing D376 subject conditions; no new roll, loot, payment, rest, correspondence or travel. Other obligations unchanged, NO Orsaven–Miregate river link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Explicit rest adaptation correction, voluntary safe swim and physical interaction deterministically revealing minor illusion; no uncertain attack or check."
+  },
+  "events": [
+    {
+      "event_id": "D375-FENAR-BESTIAL-SOUL-SWIM-REST-CORRECTION-001",
+      "accepted": true,
+      "evidence": "Player explicitly corrects most recent actual qualifying rest D374→375 to SWIM40 and underwater breathing rather than previous CLIMB40. No new rest or cost.",
+      "before": "Fenar CLIMB40.",
+      "after": "Fenar SWIM40, underwater breathing, walking40; climb adaptation inactive.",
+      "owner_paths": [
+        "trackers/csv/fenar/fenar-features.csv",
+        "data/characters/events.csv",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D375-FENAR-INVESTIGATES-EBLIS-FAKE-CASKET-001",
+      "accepted": true,
+      "evidence": "Exact player 'What on What the fuck haha? Fenar should have swim on her last short rest Fenar can you go see what that bird is talking about?' explicitly corrects Fenar's Bestial Soul selection at already completed D374→375 rest to SWIM, and asks Fenar independently to investigate talking bird. Accepted correction only: replace CLIMB40 with SWIM40 and underwater breathing (Barbarian6 Tasha 2020 Bestial Soul, fenar-features.csv @17b98c5cedabcb4bc5564ecc8cf83838ae77227c); walking40 unchanged, no Rage/Shift/MP expenditure, no new rest or reroll. D375~20:30 moored barge, Fenar amused but chooses cautious approach rather than entering opaque reeds alone; tells V she'll stay within sight, uses own swimming adaptation to swim ~20ft across calm shallows to waterline, then stands in shallow water at edge, with crew lanterns illuminating bank. Newly fixed local coordinates for continuity: deck nearest edge x=0, bank waterline x=20ft, creature x=35ft initially, reeds farther inland; all V/Mara/C and crew remain aboard, horses/coach secured. No surprise, initiative, forced V movement or resource choice. Eblis independently tries deception rather than attack against witnessed superior numbers; uses its one daily innate minor illusion (ToA p219, 2014, image of object within30ft, DC11) to create a small silver casket image at x=23ft, 3ft from Fenar on bank, and beckons her farther ashore. Fenar reaches with end of held greataxe haft from waterline to test casket without approaching bird, physical interaction passes through image, revealing it as illusion without check under 2014 minor illusion rules. She calls back that box is fake and remains in shallows, refuses to follow into reeds. Creature backs ~15ft farther inland to x=50ft from barge, 30ft from Fenar, wings half-open, still visible in lantern spill, no actual flight, attack, capture, damage, initiative, hostile spell or combat yet. Eblis HP26 AC13, innate minor illusion expended0/1 (illusion still present faint to Fenar until 1min or dismissal), blur/hypnotic pattern1/1 each; no other creatures or treasure confirmed. Actual elapsed less than minute, no passage/rest advance. No rolls: ordinary swimming within active speed and spell's physical-interaction rule; no uncertain attack or insight contested check. No damage or new limited resources, V next choice react to exposed deception. Original D375 travel and rest valid; owner reconciliation remains blocked.",
+      "before": "Eblis 35ft from barge, all party aboard, minor illusion available, casket unconfirmed.",
+      "after": "Fenar safely at waterline20ft; minor illusion image tested and exposed; bird retreats to50ft from barge,30ft Fenar, no combat or injuries, next V decision.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
