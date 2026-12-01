@@ -33,4 +33,4 @@ Current edition `ATLAS-D368-ORSAVEN-CONCORD-OFFICE-001` adds Sabine Okoro's esta
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-D368-20261201-REVIEW | acquired_UTC=2026-12-01 15:10:15 UTC | expires_UTC=2026-12-01 15:23:00 UTC | operation=ADMIN-MAINT-D368-20261201-01 | scope=implementation status and existing maintenance receipt only | source_commit=11a7d53544d0c44397ae2d4786ff993dc2718a88 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D368-20261201-REVIEW | released_UTC=2026-12-01 15:12:40 UTC | result=PARTIAL_VERIFIED_SCOPED_REVIEW | owner_commit=26fe1ced6623b94ed45cda852f24d5834867f4c5 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
