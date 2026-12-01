@@ -1,0 +1,25 @@
+{
+  "status": "verified deterministic tool tests, not live rolls or CI",
+  "priorClassifierPass": 27,
+  "priorPersistedReadbackPass": 13,
+  "latestActivationChecks": [
+    "exact 3809 unique source profiles and 3480 identities",
+    "all habitat priors present",
+    "catalogue pins match engine and policy",
+    "ordinary fixture 199 monster and 7 humanoid families",
+    "freshwater fixture 203, marine leakage excluded",
+    "no automatic Dominion force"
+  ],
+  "fixtures": {
+    "ordinaryCrownsunderDay": 199,
+    "ordinaryCrownsunderNight": 201,
+    "ordinaryCrownsunderHumanoid": 7,
+    "freshwater": 203,
+    "arctic": 16,
+    "magicalWoodland": 381
+  },
+  "catalogueBlob": "f64380b3d286138358a22557f8cebd8d064677d0",
+  "engineBlob": "338e874ebd05813a0ed4e8b0887260436ceed319",
+  "policyBlob": "e8fa2e59aeddb548d02b28434ca6f47766693f30",
+  "limitations": "Synthetic contexts only; no campaign RNG, no asserted population census, no claim of full statblock resolution or CLI/Actions execution."
+}

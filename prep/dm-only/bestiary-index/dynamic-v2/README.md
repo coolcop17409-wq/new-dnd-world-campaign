@@ -1,0 +1,17 @@
+# Dynamic encounter generator v2 — active
+
+[Manifest](manifest.json) pins the complete dictionary-encoded [catalogue](catalogue.json), [engine](engine.js), and [world policy](world-policy.json), including all prior source/classifier/signal inputs. 3,809 legacy statblock profiles, 3,480 grouped identities; all have habitat priors: 833 published, 890 inherited, 194 strong inferred, 919 moderate inferred, 973 low inferred. Inference uses creature type, languages, senses, sourcebook, name, movement, inherited metadata and natural history. 777 natural candidates, 150 generic roles, 1,687 context-gated profiles, 1,195 reference-only profiles (including named setting/source figures). These are profiles, not census species or fixed regional pools. Keep conditional records accessible. Inferred habitats are plausible starting points, not confirmed regional population or geopolitical allegiance.
+
+## Live use
+Read the pinned engine, policy and compact catalogue at a material route/context change. Decode inside a tool:
+```js
+const profiles = cat.rows.map(row => Object.fromEntries(cat.columns.map((c,i) => [c,cat.dictionaries[i][row[i]]])));
+const engine = new Function("policy", code + "\nreturn createEncounterEngine(policy);")(policy);
+const plan = engine.plan(profiles, actualContext, category);
+```
+Context needs actual region, country, continent, worldRefs, habitats, climate, light, water, facts, admissions, population and recentFamilies. See [synthetic example](example-context.json); never treat it as actual campaign context. Conditional candidates need exact ref and grounded origin, motive, habitat, population/affiliation evidence and situations as relevant. Inference is allowed when source habitats are absent; do not fabricate an ongoing hazard or foreign operation to satisfy a gate. Preserve original occurrence/category/caps/severity rules. The engine performs no RNG: freeze eligible identity and situation ranges, then use genuinely executed visible dice and engine.pick with actual faces. Resolve full exact source mechanics and actual finite composition/terrain/motives before reveal. Keep selected source/context/table and roll receipts in accepted recovery. Empty pools are explicit blockers, not permission to change category or reroll. Existing revealed scenes stay fixed.
+
+CLI from a locally checked-out directory: `node cli.mjs plan monster example-context.json`, `node cli.mjs pick frozen-plan.json FACE`, `node cli.mjs travel travel-context.json`, `node cli.mjs category FACE`, `node cli.mjs severity FACE hostile`, `node cli.mjs profile "Ankheg|MM"`, `node cli.mjs check`. Connector-based execution works via pinned GitHub reads and a tool isolate; no need for a separate scheduled process or full source crawl. Do not paste the catalogue into the narrative context. Cache the plan and resolved selected statblocks.
+
+## Verification and maintenance
+[Report](test-report.json) records actual deterministic tool tests. The synthetic Crownsunder day fixture generated 199 monster families and seven humanoid role families, night 201 monster families; freshwater 203, arctic 16, magical woodland 381. These are test outputs, not a fixed regional census. The CLI wrapper was authored here; its underlying engine and catalogue were executed in the tool isolate, not Node or GitHub Actions. Rebuild only for material source/canon changes or verified classification bugs. No recurring manual regional-pool maintenance. Quest Development remains for authored quests. No gameplay or existing Day 384 encounter altered.

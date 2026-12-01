@@ -16,6 +16,10 @@ Adopted FULL-BESTIARY-REGIONAL-ELIGIBILITY-D384-001. Upstream [5etools-mirror-3/
 
 Identity grouping combines same normalized names and explicit legacy reprint links; it does not flatten mechanically distinct versions, resolve inherited modifiers or claim 3,480 unique biological species. Many records are named characters, professions, age forms, summons or setting-specific variants. Each region must group biological/organizational families and choose one version for its identity draw. Never weight an identity by number of reprints. All 3,809 name+source keys survive; no record silently replaced by revised content.
 
+## Active dynamic workflow
+
+[Dynamic v2](dynamic-v2/README.md) is the live selection route. All 3,809 legacy source profiles have habitat priors (833 published, 890 inherited, 2,086 inferred), and on-demand filtering generates weighted families from actual route context. No recurring manual regional-table maintenance. Earlier raw/identity shards and v1 remain source provenance.
+
 ## Use
 - Read manifest once when preparing a region. It contains all source paths, blob SHAs, publication dates, raw shard paths and identity-shard ranges.
 - Identity shards `59e39df/groups-01.json` through `groups-06.json` hold compact selection aliases and exact version references, CR/type, explicit habitats, movement, flags. Raw parts `part-01.json` through `part-08.json` also include trait/action/sense/type tags, copy refs, reprint refs, embedded variant refs and source/version metadata. Tags are search hints, not verified behavior or mechanics; missing fields stay unknown.
@@ -25,5 +29,5 @@ Identity grouping combines same normalized names and explicit legacy reprint lin
 ## Rebuild/coverage verification
 Read upstream `data/bestiary/index.json`, `data/books.json`, `data/adventures.json` and `js/parser.js` source metadata at one exact commit. Fetch every index path exactly, not guessed lowercase aliases (Plane Shift uses `ps-*`). Record each blob SHA, count and metadata, source dates, legacy/revised/unknown screen, copy/embedded-version/reprint pointers. No unknown source silently defaults to legacy. Generate sharded raw and identity views; group same normalized name and explicit eligible reprint targets transitively, preserving every name+source version. Cross-check source coverage against the upstream index, exact row count, group unique keys, every legacy variant present exactly once, and no excluded variants in groups. Verify each written shard and manifest before switching the pointer. Retain old pinned revisions used by past encounters. Update only changed coverage on material upstream changes; use already verified edition otherwise. Readback of all 114 paths and all six group shards confirmed 3,480 unique groups and 3,809 unique legacy source alternatives. Metadata only: no full proprietary statblocks or setting prose are copied. Source date screen excludes newer material unless verified otherwise.
 
-## Next owner
-Campaign Quest Development maintains scoped regional coverage, not world history or actual play. No active encounter, rolls, resources, NPC allegiance, world fauna or campaign time advanced by this index. Current scene stays as accepted D384. Existing sync backlog and migration tests remain separate.
+## Maintenance
+Repair only materially changed source, world rule or verified classification defect. Quest Development continues for authored adventures, not random-table expansion. Preserve versioned source pins and accepted play.

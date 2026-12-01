@@ -1,0 +1,108 @@
+{
+  "schema": 2,
+  "id": "DYNAMIC-ENCOUNTER-INDEX-V2",
+  "status": "active_on_demand",
+  "authority": "OOC-DYNAMIC-ENCOUNTER-GENERATOR-D384-001",
+  "upstream": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "classifiedProfiles": 3809,
+  "identityGroups": 3480,
+  "classification": {
+    "reference": 1195,
+    "conditional": 1687,
+    "natural_candidate": 777,
+    "generic_role": 150
+  },
+  "habitatConfidence": {
+    "low_inference": 973,
+    "moderate_inference": 919,
+    "inherited": 890,
+    "published": 833,
+    "strong_inference": 194
+  },
+  "signalInputs": [
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/signals-01.json",
+      "blob": "919366000ddb506a8ae2be6f69d6c4c9234b4559"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/signals-02.json",
+      "blob": "3db7afffe9d5b6a8dca5168a0ba45ec8b79ac2d3"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/signals-03.json",
+      "blob": "d240f4debf05b4f5c9ac5726bd13a2a0ea3e3481"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/signals-04.json",
+      "blob": "6d9788e40fac6eaba10cf8dede81501b7e6c3d28"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/signals-05.json",
+      "blob": "1e5b14f2262ff439bbd62b1dffa11426ebf451f7"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/signals-06.json",
+      "blob": "3df1faa58effc160379d1dbe27af70bcc267e685"
+    }
+  ],
+  "baseInputs": [
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/natural_candidate-01.json",
+      "blob": "2f7fea79ac77b32c5db91165f06eb66efc2e1cd2"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/generic_role-01.json",
+      "blob": "3177402a4df347df7590bfceb1f9ff64f96a8e65"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-01.json",
+      "blob": "16e78dc8dfaa524ec60440e0da37978ba8400512"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-02.json",
+      "blob": "d85c31c42317b4f96d69cd77a53393f94267716b"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-03.json",
+      "blob": "2709154804c834aa6a4075a4ae17b13b1e5728c1"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-04.json",
+      "blob": "bad527ff7e69493f941846f8005440982bf3d341"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-05.json",
+      "blob": "a11d0a867de186c7de1ef86804a05437a52f1e06"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/conditional-06.json",
+      "blob": "dbedb6894657c6ec2e2de02194007ad67658d737"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/reference-01.json",
+      "blob": "cf27ada7a700276c63e69cfe78dc820b01c743bd"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/reference-02.json",
+      "blob": "69e523d3700e7c4113d654c4b2b9c48a324f7b96"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v1/reference-03.json",
+      "blob": "e3597b061c86a35b03d845935d7239af3fb725f6"
+    }
+  ],
+  "catalogue": {
+    "path": "prep/dm-only/bestiary-index/dynamic-v2/catalogue.json",
+    "blob_sha": "f64380b3d286138358a22557f8cebd8d064677d0",
+    "encoding": "per-column-dictionary"
+  },
+  "engine": {
+    "path": "prep/dm-only/bestiary-index/dynamic-v2/engine.js",
+    "blob_sha": "338e874ebd05813a0ed4e8b0887260436ceed319"
+  },
+  "policy": {
+    "path": "prep/dm-only/bestiary-index/dynamic-v2/world-policy.json",
+    "blob_sha": "e8fa2e59aeddb548d02b28434ca6f47766693f30"
+  },
+  "limits": "Provisional ecological metadata, not a world census or resolved statblocks. Actual context, source mechanics and independent motives remain mandatory."
+}
