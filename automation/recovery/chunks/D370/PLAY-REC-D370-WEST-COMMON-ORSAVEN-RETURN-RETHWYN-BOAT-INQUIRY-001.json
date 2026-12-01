@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-ORSAVEN-RETURN-RETHWYN-BOAT-INQUIRY-001",
+  "base_commit": "81224ceef3e46939ad5ad8e1a9a6ab7ca9e37913",
+  "source_checkpoint": "D370-1515-WEST-COMMON-FLOCK-SECURED-GALEPIERCE-RECOVERED-001",
+  "destination_checkpoint": "D370-1815-ORSAVEN-COPPER-HART-RETHWYN-BOAT-ROUTE-PENDING-001",
+  "source_evidence": "Exact player 'Ok lets move on if there isnt anything else to do here. I say to Rethwyn manor by boat?' authorizes leaving completed west-common hunt and proposes water travel to Rethwyn manor, not a particular fare/booking, coach shipment, horse custody transfer or departure to Crownsunder. D370~15:15 Nell has all six ewes safely inside fold; all three leucrottas slain, no additional local objective or promised payment. Party leaves the three carcasses unharvested; no new loot, resource use or animal payment. Cirren and Fenar discuss the proposed route with V. Established geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 confirms Miregate upstream landing followed by road access to Rethwyn, actually operated in D237–238 return with two qualified small craft and coach recovered at upper landing. Orsaven principal trade network exists but its exact connection to this specific branch, through service, passenger/cargo fares and current passage unverified; Rethwyn manor not river frontage. Fenar/Cirren agree water route worth investigating; no invented direct connection. V/C/F leave Nell with her recovered flock and walk established 2-mile grass drove plus 6-mile road back to Orsaven, ~3h, same D370 ordinary outing whose daytime check already resolved d10053 (no duplicate random check or artificial new leg); no new encounter. ~18:15 return to familiar Copper Hart; Mara with coach/four healthy stabled horses, party reunited. Psychic Whispers expires naturally ~18:10, free use stays expended, no Psi dice cost. Mara notes coach and four horses require carriage-capable freight vessel/boat or independently authorized land transport/stabling alternative, proposes ordinary waterfront carrier inquiry for through route, schedule, load and total price; no carrier contacted, fare, route confirmation, departure, purchase or coach movement assumed. No extra packed rations/feed consumed because same prepaid inn day/outbound packed meal previously accounted; no new rest, healing, overnight or Tamsin contact. Last prepaid night370→371 available. No new quest introduced, no other event or correspondence assumed. Owner reconciliation remains blocked by older D325 chain; preserve chunk without overlapping boundary.",
+  "pending_action": "D370~18:15 Copper Hart Inn, Orsaven; V/Mara/Cirren/Fenar reunited, coach/four horses stabled healthy. Local hunt complete, Nell and six unharmed ewes at sheepfold, three leucrotta carcasses left unharvested; Galepierce carried. V proposed onward Rethwyn manor by boat; established upper Miregate landing and few-hour manor road plus prior D237–238 upriver return support possibility, but Orsaven–Miregate through connection/service, availability, timing and fares unconfirmed. Mara proposes ordinary waterfront freight/passenger inquiry with coach/four horses included; no booking or money committed. V next choice confirm inquiry/departure planning or other arrangements; last prepaid night370→371 not yet used. V48/48 AC19 MP3/7 Sup3/4 Psi6/6 AS0/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1 now inactive (expired18:10), cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried; V dice delegated. C51/51 AC19 slots4/3/2 CD2/2 HD6/6 no concentration. F47/59+6THP AC16 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 HD6/6. Purse2250gp6cp supplies21/28 LR0/6, Tamsin370 already accounted. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending, SW/seat shared funds, priority survey target372–373, correspondence/depot/diplomatic and companion status unchanged. No rest or further travel assumed; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Established same-day return route after completed hunt, daytime occurrence check already resolved; no uncertain check or carrier inquiry adjudicated."
+  },
+  "events": [
+    {
+      "event_id": "D370-WEST-COMMON-ORSAVEN-RETURN-001",
+      "accepted": true,
+      "evidence": "Exact player 'Ok lets move on if there isnt anything else to do here. I say to Rethwyn manor by boat?' authorizes leaving completed west-common hunt and proposes water travel to Rethwyn manor, not a particular fare/booking, coach shipment, horse custody transfer or departure to Crownsunder. D370~15:15 Nell has all six ewes safely inside fold; all three leucrottas slain, no additional local objective or promised payment. Party leaves the three carcasses unharvested; no new loot, resource use or animal payment. Cirren and Fenar discuss the proposed route with V. Established geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 confirms Miregate upstream landing followed by road access to Rethwyn, actually operated in D237–238 return with two qualified small craft and coach recovered at upper landing. Orsaven principal trade network exists but its exact connection to this specific branch, through service, passenger/cargo fares and current passage unverified; Rethwyn manor not river frontage. Fenar/Cirren agree water route worth investigating; no invented direct connection. V/C/F leave Nell with her recovered flock and walk established 2-mile grass drove plus 6-mile road back to Orsaven, ~3h, same D370 ordinary outing whose daytime check already resolved d10053 (no duplicate random check or artificial new leg); no new encounter. ~18:15 return to familiar Copper Hart; Mara with coach/four healthy stabled horses, party reunited. Psychic Whispers expires naturally ~18:10, free use stays expended, no Psi dice cost. Mara notes coach and four horses require carriage-capable freight vessel/boat or independently authorized land transport/stabling alternative, proposes ordinary waterfront carrier inquiry for through route, schedule, load and total price; no carrier contacted, fare, route confirmation, departure, purchase or coach movement assumed. No extra packed rations/feed consumed because same prepaid inn day/outbound packed meal previously accounted; no new rest, healing, overnight or Tamsin contact. Last prepaid night370→371 available. No new quest introduced, no other event or correspondence assumed. Owner reconciliation remains blocked by older D325 chain; preserve chunk without overlapping boundary.",
+      "before": "D370~15:15 west fold, V/C/F/Nell, hunt finished, Galepierce recovered, Whispers active until18:10.",
+      "after": "D370~18:15 Copper Hart, party reunited, three carcasses left unharvested, same-day return quiet, Whispers naturally expired, all other resources/custody unchanged.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D370-V-RETHWYN-BOAT-ROUTE-PROPOSED-001",
+      "accepted": true,
+      "evidence": "V proposes travel by boat; companions consider established Miregate landing and road, Mara identifies need for coach/horse capable route inquiry; no actual booking or route confirmation.",
+      "before": "No next travel route selected after hunt.",
+      "after": "Rethwyn via boat proposed, local through-service and transport inquiry pending, no money spent.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
