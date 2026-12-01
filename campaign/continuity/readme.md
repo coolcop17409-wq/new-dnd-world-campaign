@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Current edition `ATLAS-D367-ORSELD-ROUTE-OBSERVATION-001` records the accepted Orseld frontier itinerary and durable sites while leaving the toll-fort and command bearings explicitly unpinned. [Verified publication, versions and output hashes](../../assets/README.md#atlas-review).
+Current edition `ATLAS-D368-ORSAVEN-CONCORD-OFFICE-001` adds Sabine Okoro's established Concord office as a searchable Orsaven return point while preserving the Day 367 Orseld itinerary and all open-bearing limits. [Verified publication, versions and output hashes](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=CLAIMED | token=ATLAS-WT-D368-ORSAVEN-CONCORD-20261201-0807 | owner=Maintain campaign atlas | expires_UTC=2026-12-01 08:35:00 UTC | purpose=Add the accepted D368 Orsaven Concord office as a durable city-scale return point and review teleportation geography without inventing circles, sigils or routes. | base_head=a3ab582c703edc8543ed49d64bd8a9d71893f418
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-WT-D368-ORSAVEN-CONCORD-20261201-0807 | owner=Maintain campaign atlas | released_UTC=2026-12-01 08:16:00 UTC | result=VERIFIED | owner_commit=1c16e3384d1080597d015e9a1c4f28839af1a411 | recovery=assets/README.md#atlas-review
