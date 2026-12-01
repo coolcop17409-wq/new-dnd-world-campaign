@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001",
+  "base_commit": "58b993ecc7a83095da0f3b8e3637d2e80daccf1e",
+  "source_checkpoint": "D370-1115-ORSAVEN-FENAR-WEST-COMMON-HUNT-OFFERED-001",
+  "destination_checkpoint": "D370-1500-FENAR-WEST-COMMON-WOOL-GATE-RECON-DECISION-001",
+  "source_evidence": "Exact player 'Smile, ok then. Lets resupply and follow Fenar' accepts Nell's offered local hunt under Fenar's lead and ordinary resupply. D370~11:15–11:45 Copper Hart, Mara arranges +15 rations at5sp and +20 horse-feed units at5cp, existing D324 exact precedent, paid 850cp once; supplies6/8→21/28 (usual seven days), V purse225856→225006cp=2250gp6cp. Mara independently stays at prepaid Copper Hart with four healthy horses and coach; Cirren (AC19) joins V/Fenar, Nell volunteers as guide carrying her own horn; no fee, hire, bounty, new lodging or other transfer. D370~12:00 depart west gate, six road miles ordinary trade road then two miles grass drove, three hours total ordinary walking; source rules-travel-communication.md daytime encounter threshold1–15, actual visible Python receipt0e3cf8351c65a7c53f88313c3b5f1db1 d10053, no random encounter, one-day check done. Known fixed quest separate. Inn prepaid included provisions/horse care, ordinary packed meal from inn, no duplicate packed-stock charge yet, no overnight/rest progression. D370~15:00 arrive wool-gate, private source dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, OOC-COMPANION-EPICS-D369-001. DM fixes previously unspecified number at six missing breeding ewes using actual Nell tally (not a recovered prior number, not a death/recovery). Fenar visually compares two distinct large track sets at safe gate, concludes multiple predators without revealing count/identity; no skill roll for readily observable marks. Existing south-cut predator actually imitates previously learned lookout call 'Nell! Over here!' from beyond bank, Nell recognizes familiar voice and reports lookout safely home. No one reacts to lure by entering. All V/C/F/Nell at sheltered west wool-gate/fold side, closed gate, stone wall/slate sound baffle provides shelter, no initiative or detected attack, no assumed stealth or enemy knowledge. Show 100x60ft common, 15ft elevated north stand and ramp, ten-foot-deep south sheep road with visible dangerous lip, east lee pocket not yet visible. Fenar proposes cautious high-stand reconnaissance before moving strays, visible raised hand=stop and forward gesture=move, no reliance on voice; Nell holds gate from safe side, Cirren can support. V next decision to agree and approach the stand/alternative; do not place V on exposed ramp or spend limited features without assent. Three fixed CR3 leucrottas remain actual concealed DM-only keyed roster as prepared, no random substitutions or premature identification. No enemy attack, rescue, kill, escape, bounty, spell, rage, shift or personal exposure adjudicated. Fenar hunt accepted, other independent arcs unchanged.",
+  "pending_action": "D370~15:00 Western sheep common wool-gate, 8 miles from Orsaven west gate, V/C/Fenar/Nell sheltered west fold side, gate closed, Mara at Copper Hart with coach/four healthy horses. Six breeding ewes missing per Nell tally, two distinct track sets observed, false lookout voice called 'Nell! Over here!' beyond south bank; Nell confirms real lookout home. Fenar leads, proposes high-stand reconnaissance and visible stop/move signals before entering; V next choice whether to take ramp/stand or alternative. No initiative, no known monster identity/count, no attacks. PRIVATE fixed encounter three leucrottas VGM p169 CR3 AC14 HP67 each speed50 (south cut35ft from flock/east apron20ft/north ramp40ft), flock hidden in east lee pocket; 100x60ft common west fold/gate, flock60ft east, north stand15ft up broad ramp, south sunken road10ft deep sloped exits, slate baffle fold. All enemy HP/resources intact, positions keyed; verify actual sightlines/approach before engagement. Nell retains horn, can hold gate safely, no bounty. Resupply +15 rations/+20 feed 850cp paid, purse2250gp6cp, supplies21/28, inn included D370 provisions and horse care (no duplicate packed draw); road encounter d10053 no event; planned day trip actual3h outbound, ~3h return not yet. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40 THP0. LR2/6, last prepaid night370→371, dawn Tamsin370 accounted. Tobin meeting complete, 500gp gift already debited, no new family obligation. Serpent Dart300 balance target395; rare offers unheld, Helm future inquiry. Confidential cooperation proposal outgoing custody; commission dossier dispatched368, Crown1600/Coris1100 unpaid. Hessa1000gp remittance pending, shared SW/seat funds, Crown priority survey target372–373 no report. Steward/Elara letters pending; D363 depot report last known. Cirren independent guild case/Mara scholarly epic unintroduced. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-ORSAVEN-FENAR-WEST-COMMON-HUNT-OPENING-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "0e3cf8351c65a7c53f88313c3b5f1db1",
+        "rolls": [
+          {
+            "id": "D370.west_common.ordinary_road_day_encounter",
+            "sides": 100,
+            "faces": [
+              53
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001",
+      "accepted": true,
+      "evidence": "Established unit prices 5sp ration/5cp feed; actual +15/+20, 850cp debit.",
+      "before": "Purse225856cp; rations6/feed8.",
+      "after": "Purse225006cp; rations21/feed28.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D370-FENAR-WEST-COMMON-HUNT-ACCEPTED-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Exact player 'Smile, ok then. Lets resupply and follow Fenar' accepts Nell's offered local hunt under Fenar's lead and ordinary resupply. D370~11:15–11:45 Copper Hart, Mara arranges +15 rations at5sp and +20 horse-feed units at5cp, existing D324 exact precedent, paid 850cp once; supplies6/8→21/28 (usual seven days), V purse225856→225006cp=2250gp6cp. Mara independently stays at prepaid Copper Hart with four healthy horses and coach; Cirren (AC19) joins V/Fenar, Nell volunteers as guide carrying her own horn; no fee, hire, bounty, new lodging or other transfer. D370~12:00 depart west gate, six road miles ordinary trade road then two miles grass drove, three hours total ordinary walking; source rules-travel-communication.md daytime encounter threshold1–15, actual visible Python receipt0e3cf8351c65a7c53f88313c3b5f1db1 d10053, no random encounter, one-day check done. Known fixed quest separate. Inn prepaid included provisions/horse care, ordinary packed meal from inn, no duplicate packed-stock charge yet, no overnight/rest progression. D370~15:00 arrive wool-gate, private source dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, OOC-COMPANION-EPICS-D369-001. DM fixes previously unspecified number at six missing breeding ewes using actual Nell tally (not a recovered prior number, not a death/recovery). Fenar visually compares two distinct large track sets at safe gate, concludes multiple predators without revealing count/identity; no skill roll for readily observable marks. Existing south-cut predator actually imitates previously learned lookout call 'Nell! Over here!' from beyond bank, Nell recognizes familiar voice and reports lookout safely home. No one reacts to lure by entering. All V/C/F/Nell at sheltered west wool-gate/fold side, closed gate, stone wall/slate sound baffle provides shelter, no initiative or detected attack, no assumed stealth or enemy knowledge. Show 100x60ft common, 15ft elevated north stand and ramp, ten-foot-deep south sheep road with visible dangerous lip, east lee pocket not yet visible. Fenar proposes cautious high-stand reconnaissance before moving strays, visible raised hand=stop and forward gesture=move, no reliance on voice; Nell holds gate from safe side, Cirren can support. V next decision to agree and approach the stand/alternative; do not place V on exposed ramp or spend limited features without assent. Three fixed CR3 leucrottas remain actual concealed DM-only keyed roster as prepared, no random substitutions or premature identification. No enemy attack, rescue, kill, escape, bounty, spell, rage, shift or personal exposure adjudicated. Fenar hunt accepted, other independent arcs unchanged.",
+      "before": "Nell's hunt offered, whole party at Copper Hart, no departure.",
+      "after": "Hunt accepted; V/C/F/Nell at sheltered wool-gate after quiet 3h approach, Mara/coach/horses at inn; tally and tracks/call observed; next reconnaissance decision pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
