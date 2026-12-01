@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001",
+  "base_commit": "8f8be3187dabbe068e1d59991c2b2dfabb650929",
+  "source_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+  "destination_checkpoint": "D374-1100-MIREGATE-KEEP-ARRIVAL-MERET-RECEIVES-001",
+  "source_evidence": "Exact player 'Yea lets safe then sorry' authorizes safer bypass rather than driving into unknown floodwater and continuing the already chosen journey. D372~12:00 Fenar independently scouts higher eastern bank on foot with Cirren's meaningful Help checking ground and wheel clearance, while Mara remains with safe coach/horses; V not placed in hazardous water. Predeclared Survival +5 advantage DC13, success safe bypass ~1h lost, failure wider detour ~2h without crossing. Actual visible Python receipt afa9f88044c332c179a24ddb66b4f4ca d20 19,18 keep19+5=24 succeeds. Firm raised grass track around overflow verified on foot; four horses and coach follow safely, no check beyond verified passable ground, no injury/loss/cost. D372~13:00 back on dry road, progress ~36 route miles; onward 3h normal pace9mi, ~45 route miles by16:00, camp on higher dry land. Day372 random encounter already filled, no night check. D372→373 quiet ordinary wilderness overnight SR, LR3→4/6, no new feature/HD spend. D373 normal ordinary trade road (day trigger1–15/night1–7), actual day72, night93 quiet; 21 easy miles to mile66 then 1.5 rough miles at half pace in remaining hour, ~67.5 route miles by16:00, exposed safe campsite; D373→374 quiet wilderness overnight SR, LR4→5/6, no HP/resource change. D374 day43 quiet, last4.5 rough miles at1.5mph from~08:00, arrival Miregate Keep ~11:00. Actual receipt7f16685c74a914925b321572cb585f75 contains three occurrence rolls72,93,43; planned4-day max2 encounter days, one actual D372 environmental, no other event. Historical ~72mi route from archive/history-days-180-184.md @d76e1dbfdce0d81cfb1bcec1ef766da21d757fb5 retained conservative last6mi rough, no asserted current surveyed road improvement. D373 and D374 standard allocations3 rations/4 feed each, rations15→9/feed20→12, purse unchanged2250gp6cp. Tamsin daily routine contacts373/374 accounted, no new substantive reports inferred. V/C/F/Mara and four sound horses/coach arrive at familiar Miregate Keep. Meret Halwick personally receives party in courtyard, surprised by land arrival, learns no Orsaven pickup needed; she will coordinate boat and qualified crew for upper route from Miregate, no definite sailing/availability/livestock suitability confirmed, no new charter or payment. No new Meret stone activation, ready1/1, no fabricated earlier fleet movement/operational report, no new rest or meal/hospitality at keep yet. No new political/estate/quest outcome. Existing owner reconciliation backlog remains, no overlapping boundary.",
+  "pending_action": "D374~11:00 Miregate Keep courtyard, V/C/F/Mara with coach/four healthy horses, Meret present and aware party traveled by land and no Orsaven pickup required. Planned upper Miregate journey toward Rethwyn; House Reedbed Barge I local12t/upstream8t verified historical qualification, actual crew/availability/livestock deck/loading and departure status pending; Meret will coordinate routine checks, no fare or payment. V48/48 AC19 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried; dice delegated. C51/51 AC19 slots4/3/2 CD2/2 HD6/6 no concentration. F59/59+6THP AC16 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 HD4/6. LR5/6, no new overnight/full LR, supplies9/12 (three travel days remain), purse2250gp6cp, Meret stone ready1/1, Tamsin374 accounted. Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending last known, SW/seat shared funds, priority survey target372–373 no actual report received; remaining obligations/custody unchanged. Pending next V action at Miregate, including Meret's report/boat arrangements or other chosen action; no automatic expenditure or departure. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "afa9f88044c332c179a24ddb66b4f4ca",
+        "rolls": [
+          {
+            "id": "D372.Fenar.eastern_bank_safe_bypass_survival_adv",
+            "sides": 20,
+            "faces": [
+              19,
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "7f16685c74a914925b321572cb585f75",
+        "rolls": [
+          {
+            "id": "D373.Orsaven_Miregate.day_encounter",
+            "sides": 100,
+            "faces": [
+              72
+            ]
+          },
+          {
+            "id": "D373.Orsaven_Miregate.night_encounter",
+            "sides": 100,
+            "faces": [
+              93
+            ]
+          },
+          {
+            "id": "D374.Orsaven_Miregate.day_encounter",
+            "sides": 100,
+            "faces": [
+              43
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D372-MIREGATE-ROAD-FLOOD-SAFE-BYPASS-001",
+      "accepted": true,
+      "evidence": "Fenar with Cirren Help Survival adv19,18+5=24/DC13; eastern firm detour verified and traversed safely, ~1h, no damage/cost.",
+      "before": "D372 noon 36mi, halted before overflow.",
+      "after": "D372 13:00 safely past overflow, continue established route.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D372-374-MIREGATE-QUIET-ROAD-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Exact player 'Yea lets safe then sorry' authorizes safer bypass rather than driving into unknown floodwater and continuing the already chosen journey. D372~12:00 Fenar independently scouts higher eastern bank on foot with Cirren's meaningful Help checking ground and wheel clearance, while Mara remains with safe coach/horses; V not placed in hazardous water. Predeclared Survival +5 advantage DC13, success safe bypass ~1h lost, failure wider detour ~2h without crossing. Actual visible Python receipt afa9f88044c332c179a24ddb66b4f4ca d20 19,18 keep19+5=24 succeeds. Firm raised grass track around overflow verified on foot; four horses and coach follow safely, no check beyond verified passable ground, no injury/loss/cost. D372~13:00 back on dry road, progress ~36 route miles; onward 3h normal pace9mi, ~45 route miles by16:00, camp on higher dry land. Day372 random encounter already filled, no night check. D372→373 quiet ordinary wilderness overnight SR, LR3→4/6, no new feature/HD spend. D373 normal ordinary trade road (day trigger1–15/night1–7), actual day72, night93 quiet; 21 easy miles to mile66 then 1.5 rough miles at half pace in remaining hour, ~67.5 route miles by16:00, exposed safe campsite; D373→374 quiet wilderness overnight SR, LR4→5/6, no HP/resource change. D374 day43 quiet, last4.5 rough miles at1.5mph from~08:00, arrival Miregate Keep ~11:00. Actual receipt7f16685c74a914925b321572cb585f75 contains three occurrence rolls72,93,43; planned4-day max2 encounter days, one actual D372 environmental, no other event. Historical ~72mi route from archive/history-days-180-184.md @d76e1dbfdce0d81cfb1bcec1ef766da21d757fb5 retained conservative last6mi rough, no asserted current surveyed road improvement. D373 and D374 standard allocations3 rations/4 feed each, rations15→9/feed20→12, purse unchanged2250gp6cp. Tamsin daily routine contacts373/374 accounted, no new substantive reports inferred. V/C/F/Mara and four sound horses/coach arrive at familiar Miregate Keep. Meret Halwick personally receives party in courtyard, surprised by land arrival, learns no Orsaven pickup needed; she will coordinate boat and qualified crew for upper route from Miregate, no definite sailing/availability/livestock suitability confirmed, no new charter or payment. No new Meret stone activation, ready1/1, no fabricated earlier fleet movement/operational report, no new rest or meal/hospitality at keep yet. No new political/estate/quest outcome. Existing owner reconciliation backlog remains, no overlapping boundary.",
+      "before": "D372 LR3/6, supplies15/20, 36mi travelled, Meret not informed of land arrival.",
+      "after": "D374 11:00 arrived Miregate, LR5/6, supplies9/12, horses/coach intact, Meret receives and knows no Orsaven pickup needed, no boat committed.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
