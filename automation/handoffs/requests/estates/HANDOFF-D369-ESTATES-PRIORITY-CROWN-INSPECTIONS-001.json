@@ -1,0 +1,23 @@
+{
+  "request_id": "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001",
+  "lane": "estates",
+  "source": {
+    "kind": "accepted_play",
+    "checkpoint_id": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+    "campaign_day": 369
+  },
+  "request": "Implement the Crown priority assignment and coordinate actual inspection and hereditary deed outcomes without routine approval loops.",
+  "scope": [
+    "Read automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json at d4298b2f4b909324df4e0b1d3b13611dc155eb04. Preserve D369-ORSAVEN-CROWN-ESTATE-PRIORITY-ASSIGNMENT-001. Prior circuit had not departed; formal priority order issued D369 morning. Planned departure today, target Silverward inspection D372–373 subject actual travel/access. Ancestral seat next as access permits; expedite tower verification with Voss and competent local official if feasible. Do not count proposed departure or inspections as complete before actual eligible events.",
+    "Run parallel registry review for parcel, road/access, woodland, quarry/mineral rights; use existing grants and qualified engineer findings; process each qualifying deed independently without requiring complete restoration. Preserve real title, resident/public rights, structural and guardian safety prerequisites; no invented blanket grant or monopoly. Officials report directly to Hessa/Voss, no repeat routine V approvals or new fees.",
+    "Coordinate existing D369 Silverward engineer inspection at 12gp upon actual report; no duplicate procurement. Coordinate HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001 and earlier estate handoffs. Track actual travel, receipts, inspections, defects, safety isolation, decisions and lawful work only through confirmed game time; do not advance game time."
+  ],
+  "output_owner_paths": [
+    "data/estate/operational-checkpoint.csv",
+    "data/estate/events.csv",
+    "campaign/continuity/quests.md",
+    "campaign/continuity/npcs.md"
+  ],
+  "priority": "high",
+  "advances_gameplay": false
+}
