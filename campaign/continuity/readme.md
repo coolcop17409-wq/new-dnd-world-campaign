@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Current edition `ATLAS-CAUL-VAISHNAVI-001` pins Lady Caul’s manor and names the Vaishnavi ancestral seat. [Publication record](../../assets/README.md#atlas-review).
+Current edition `ATLAS-SILVERWARD-MINE-001` groups the cartway refuge and stone cut under Silverward Mine. [Publication record](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-SILVERWARD-MINE-20261201161229 | owner=Atlas | scope=Silverward Mine area | claimed_UTC=2026-12-01T16:12:29.989Z | expires_UTC=2026-12-01T16:37:29.989Z
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-SILVERWARD-MINE-20261201161229 | released_UTC=2026-12-01T16:14:59.438Z | result=VERIFIED | owner_commit=508695ef2b08500cc95bac85ea6aa0fe32b874ef | recovery=assets/README.md#atlas-review
