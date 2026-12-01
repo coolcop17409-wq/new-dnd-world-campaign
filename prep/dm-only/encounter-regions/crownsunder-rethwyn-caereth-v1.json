@@ -1,0 +1,1488 @@
+{
+  "schema": 1,
+  "id": "CROWNSUNDER-RETHWYN-CAERETH-V1",
+  "status": "screened_candidate_bank_not_a_fixed_draw_or_world_census",
+  "world_scope": "Orath / Crownsunder / established 1.5–2 coach-day Rethwyn rural manor–Caereth city road and immediate feasible adjacent microhabitat. Ordinary settled agricultural countryside, fields/hedges/woodland and rolling hills where actually observed, no surveyed unplayed feature or river asserted.",
+  "basis": {
+    "politics": "world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96",
+    "dominion": "world/politics/iron-dominion.md @53b6f98da9f501f455bbefe96375e28cbb750d3a",
+    "foundations": "world/politics/foundations-divinity.md @1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+    "geography": "world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3",
+    "played_route": "D313–314 and D384 accepted chunks",
+    "latest_accepted_scene": "D384-1200-CAERETH-ROAD-ORC-RAID-DECISION-001",
+    "master": "../bestiary-index/59e39df/manifest.json",
+    "upstream_commit": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+    "source_blobs": {
+      "MM": "ea2a16def25116746411fa1de80c346444228759",
+      "VGM": "096692c78697e6eb42fa2133565afca0a2a40baf",
+      "BGG": "00b7e9989ee8ece1e5eabe84dfcfbe37ab2fb98e",
+      "WBtW": "494891a722880f73df874bc9bfe7f94ebe468c90",
+      "MTF": "acfdc49a791dda52bbc4907e66aae370406f6f94",
+      "GGR": "6e4f5f96c589e9fbc2fd1d7c2dc1667f6e234fcd",
+      "MOT": "e4f63016f56d9e8c300265da463a6d6eab35b85e",
+      "ToA": "e784e2c4b2b3db31e55ba2549f1116e6a5b7e302",
+      "FTD": "1fb07fc0be62c676ce9ca3bfc962c2bfa8a39155",
+      "GoS": "78ae9a35e6878365ca9598fda76456f0febdc679"
+    }
+  },
+  "rules": {
+    "occurrence_and_type": "unchanged owning travel rules; ordinary road15% day/7% exposed night; one encounter day on planned two-day leg",
+    "weighting": "6/3/1 relative priors, not census probabilities. Remove every unmet gate before freezing ranges; predeclare exact cumulative integer ranges. Situations default equal only within the relevant family's actually feasible options; choose actual known motive when established.",
+    "composition": "actual severity only if hostile; design for actual participants per campaign V-level planning rule; natural solitary/pair/herd/pack or finite unit appropriate to profile and context, not mandatory numbers; verify each chosen profile and actual encounter budget before presenting. No blanket automatic battle, no new waves.",
+    "readiness": "Exact profile records in listed source files were opened and names/types/CR/traits/action headings reviewed; full resolved mechanical packet and regional context gates required before draw/activation as applicable. Missing source habitat tags explicitly reviewed for natural forms or held behind special gate. All candidate origins/rarities are proposed design priors, not established resident populations."
+  },
+  "monsters": [
+    {
+      "id": "ankheg",
+      "profile": "Ankheg|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open farmland/soil that supports tunneling",
+      "origin_role": "Convergence-compatible burrowing predator; no colony asserted",
+      "situations": [
+        {
+          "name": "tunneling under field edge",
+          "relative_weight": 1
+        },
+        {
+          "name": "active hunt",
+          "relative_weight": 1
+        },
+        {
+          "name": "collapse exposes hunting tunnel",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "bulette",
+      "profile": "Bulette|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open grassland or hilly ground with prey and burrow space",
+      "origin_role": "large-ranging subterranean predator; sparse near farms",
+      "situations": [
+        {
+          "name": "burrowing chase",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial clash",
+          "relative_weight": 1
+        },
+        {
+          "name": "road cuts across fresh feeding ground",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-boar",
+      "profile": "Giant Boar|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "woodland edge or grazing country",
+      "origin_role": "large boar-like omnivore",
+      "situations": [
+        {
+          "name": "rooting herd",
+          "relative_weight": 1
+        },
+        {
+          "name": "defensive charge",
+          "relative_weight": 1
+        },
+        {
+          "name": "crossing the track",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "griffon",
+      "profile": "Griffon|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open country within reach of appropriate nesting hills",
+      "origin_role": "aerial predator, not a dragon",
+      "situations": [
+        {
+          "name": "hunting herd",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending nest",
+          "relative_weight": 1
+        },
+        {
+          "name": "passing overhead",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "hippogriff",
+      "profile": "Hippogriff|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open or hilly country with prey",
+      "origin_role": "aerial omnivore/predator",
+      "situations": [
+        {
+          "name": "crossing valley",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial warning",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "peryton",
+      "profile": "Peryton|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "hills with plausible rocky roost; no direct claim of local nesting",
+      "origin_role": "rare flying hunter",
+      "situations": [
+        {
+          "name": "stalking living prey",
+          "relative_weight": 1
+        },
+        {
+          "name": "aerial pursuit",
+          "relative_weight": 1
+        },
+        {
+          "name": "recent kill",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "manticore",
+      "profile": "Manticore|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open rolling hills and enough hunting territory",
+      "origin_role": "large intelligent predator; no inferred army affiliation",
+      "situations": [
+        {
+          "name": "hunting from rise",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial challenge",
+          "relative_weight": 1
+        },
+        {
+          "name": "seeking wounded prey",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "displacer-beast",
+      "profile": "Displacer Beast|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "substantial woodland and prey; isolated woodland encounter",
+      "origin_role": "magical predator, not an automatic Kestrel escapee",
+      "situations": [
+        {
+          "name": "stalking",
+          "relative_weight": 1
+        },
+        {
+          "name": "rival predators",
+          "relative_weight": 1
+        },
+        {
+          "name": "ambushing trail prey",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "leucrotta",
+      "profile": "Leucrotta|VGM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open grass or dry pasture with prey, distinct from defeated Orsaven pack",
+      "origin_role": "mimicking predator; previous encounter in Ossent does not establish this population",
+      "situations": [
+        {
+          "name": "mimicry from hedgerow",
+          "relative_weight": 1
+        },
+        {
+          "name": "scavenging",
+          "relative_weight": 1
+        },
+        {
+          "name": "pursuing wild prey",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "ettercap",
+      "profile": "Ettercap|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "substantial wooded habitat and actual suitable web locations; not slain Rethwyn manor group",
+      "origin_role": "web-hunting monstrosity",
+      "situations": [
+        {
+          "name": "hunting network",
+          "relative_weight": 1
+        },
+        {
+          "name": "guarding prey storage",
+          "relative_weight": 1
+        },
+        {
+          "name": "intercepting prey",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-spider",
+      "profile": "Giant Spider|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "woods/rocky enclosed shelter; distinct from slain manor predators",
+      "origin_role": "web predator",
+      "situations": [
+        {
+          "name": "web across animal path",
+          "relative_weight": 1
+        },
+        {
+          "name": "hunting among branches",
+          "relative_weight": 1
+        },
+        {
+          "name": "lair disturbance",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-wasp",
+      "profile": "Giant Wasp|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "appropriate season and visible food/nest habitat",
+      "origin_role": "aerial insect predator",
+      "situations": [
+        {
+          "name": "hunting insects",
+          "relative_weight": 1
+        },
+        {
+          "name": "nest defense",
+          "relative_weight": 1
+        },
+        {
+          "name": "swarm movement",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "cockatrice",
+      "profile": "Cockatrice|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open pasture with food and cover",
+      "origin_role": "petrifying small predator, danger not guaranteed",
+      "situations": [
+        {
+          "name": "foraging flock",
+          "relative_weight": 1
+        },
+        {
+          "name": "defensive response",
+          "relative_weight": 1
+        },
+        {
+          "name": "predator encounter",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "axe-beak",
+      "profile": "Axe Beak|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open grassland/hills",
+      "origin_role": "large ground bird",
+      "situations": [
+        {
+          "name": "flock crossing",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial charge",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "blood-hawk",
+      "profile": "Blood Hawk|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open or wooded hunting country",
+      "origin_role": "flocking aerial predator",
+      "situations": [
+        {
+          "name": "hunting flock",
+          "relative_weight": 1
+        },
+        {
+          "name": "scavenging",
+          "relative_weight": 1
+        },
+        {
+          "name": "nest territory",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-eagle",
+      "profile": "Giant Eagle|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "open hills and flight access",
+      "origin_role": "intelligent aerial wildlife",
+      "situations": [
+        {
+          "name": "hunting",
+          "relative_weight": 1
+        },
+        {
+          "name": "flight across route",
+          "relative_weight": 1
+        },
+        {
+          "name": "protecting roost",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-owl",
+      "profile": "Giant Owl|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "woods or hills at dusk/night; day requires actual disturbance",
+      "origin_role": "intelligent nocturnal hunter",
+      "situations": [
+        {
+          "name": "silent hunt",
+          "relative_weight": 1
+        },
+        {
+          "name": "roost disturbance",
+          "relative_weight": 1
+        },
+        {
+          "name": "warning display",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "gorgon",
+      "profile": "Gorgon|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "substantial pasture or forest edge with enough territory",
+      "origin_role": "exceptional-looking petrifying monstrosity, rare provisional not ordinary livestock",
+      "situations": [
+        {
+          "name": "moving through open ground",
+          "relative_weight": 1
+        },
+        {
+          "name": "defensive charge",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial contest",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "dire-wolf",
+      "profile": "Dire Wolf|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "wooded hills with adequate prey",
+      "origin_role": "pack hunter",
+      "situations": [
+        {
+          "name": "tracking prey",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending kill",
+          "relative_weight": 1
+        },
+        {
+          "name": "ambush at cover",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "owlbear",
+      "profile": "Owlbear|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "large woodland patch",
+      "origin_role": "territorial forest predator",
+      "situations": [
+        {
+          "name": "foraging",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending den",
+          "relative_weight": 1
+        },
+        {
+          "name": "fighting rival",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "worg",
+      "profile": "Worg|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "wooded/rolling land with prey and credible independent existence; not proof of goblinoid group",
+      "origin_role": "intelligent predatory canid",
+      "situations": [
+        {
+          "name": "independent hunt",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial warning",
+          "relative_weight": 1
+        },
+        {
+          "name": "following wounded prey",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-elk",
+      "profile": "Giant Elk|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "wooded or open hills with sufficient forage",
+      "origin_role": "rare large herbivore",
+      "situations": [
+        {
+          "name": "migration",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial display",
+          "relative_weight": 1
+        },
+        {
+          "name": "fleeing predator",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "aurochs",
+      "profile": "Aurochs|VGM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "grazing country with range and water",
+      "origin_role": "large wild bovid",
+      "situations": [
+        {
+          "name": "herd crossing",
+          "relative_weight": 1
+        },
+        {
+          "name": "rutting clash",
+          "relative_weight": 1
+        },
+        {
+          "name": "predator alarm",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-badger",
+      "profile": "Giant Badger|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "wooded banks and soil",
+      "origin_role": "burrowing omnivore",
+      "situations": [
+        {
+          "name": "digging",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending young",
+          "relative_weight": 1
+        },
+        {
+          "name": "disrupted burrow",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-weasel",
+      "profile": "Giant Weasel|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "hedges and grassland",
+      "origin_role": "small predator",
+      "situations": [
+        {
+          "name": "stalking rodents",
+          "relative_weight": 1
+        },
+        {
+          "name": "crossing hedgerow",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending den",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-wolf-spider",
+      "profile": "Giant Wolf Spider|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "field margins and wooded cover",
+      "origin_role": "mobile arachnid predator",
+      "situations": [
+        {
+          "name": "active stalking",
+          "relative_weight": 1
+        },
+        {
+          "name": "hunting insects",
+          "relative_weight": 1
+        },
+        {
+          "name": "retreating to cover",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "harpy",
+      "profile": "Harpy|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "hills/wooded rocky escarpment with nesting and feeding opportunity",
+      "origin_role": "intelligent predatory flyer, no source-setting faction",
+      "situations": [
+        {
+          "name": "luring prey",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending roost",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-poisonous-snake",
+      "profile": "Giant Poisonous Snake|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "suitable warm season and sheltered habitat",
+      "origin_role": "ambush predator",
+      "situations": [
+        {
+          "name": "basking",
+          "relative_weight": 1
+        },
+        {
+          "name": "hunting rodents",
+          "relative_weight": 1
+        },
+        {
+          "name": "defensive strike if disturbed",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "wolf",
+      "profile": "Wolf|MM",
+      "weight": 6,
+      "rarity": "common",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "grassland/woods with prey; no automatic threat",
+      "origin_role": "ordinary pack predator",
+      "situations": [
+        {
+          "name": "distant hunt",
+          "relative_weight": 1
+        },
+        {
+          "name": "guarding kill",
+          "relative_weight": 1
+        },
+        {
+          "name": "movement across route",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "brown-bear",
+      "profile": "Brown Bear|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "substantial woods or hills",
+      "origin_role": "omnivore",
+      "situations": [
+        {
+          "name": "foraging",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending cubs",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-toad",
+      "profile": "Giant Toad|MM",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "actual wet ditch/pond/marsh with prey",
+      "origin_role": "amphibious ambush predator",
+      "situations": [
+        {
+          "name": "hunting at water",
+          "relative_weight": 1
+        },
+        {
+          "name": "defending feeding place",
+          "relative_weight": 1
+        },
+        {
+          "name": "crossing wet ground",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-constrictor",
+      "profile": "Giant Constrictor Snake|MM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "sufficiently warm riparian forest or water habitat; not generic cold field",
+      "origin_role": "large aquatic/woodland predator",
+      "situations": [
+        {
+          "name": "hunting at water",
+          "relative_weight": 1
+        },
+        {
+          "name": "resting after feed",
+          "relative_weight": 1
+        },
+        {
+          "name": "constricting prey",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "deinonychus",
+      "profile": "Deinonychus|VGM",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "reviewed temperate Convergence-compatible grass/woodland refuge with sufficient prey; no established local population claim",
+      "origin_role": "pack-capable terrestrial predator",
+      "situations": [
+        {
+          "name": "pursuit of prey",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial stalking",
+          "relative_weight": 1
+        },
+        {
+          "name": "pack crossing",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-tick",
+      "profile": "Giant Tick|BGG",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "wooded grass margins with large hosts; source habitat missing, provisional parasite ecology justified by host feeding",
+      "origin_role": "large blood-feeding monstrosity; source-specific giant world not imported",
+      "situations": [
+        {
+          "name": "feeding on animal",
+          "relative_weight": 1
+        },
+        {
+          "name": "ambush in vegetation",
+          "relative_weight": 1
+        },
+        {
+          "name": "recently dislodged from host",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-dragonfly",
+      "profile": "Giant Dragonfly|WBtW",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "actual freshwater/wet meadow, active season; source habitat missing, reviewed insect ecology",
+      "origin_role": "giant flying insect, no Feywild origin presumed",
+      "situations": [
+        {
+          "name": "aerial hunting",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial crossing",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding over water",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-snail",
+      "profile": "Giant Snail|WBtW",
+      "weight": 3,
+      "rarity": "uncommon",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "moist woodland/vegetated edge; source habitat missing, reviewed mollusk ecology",
+      "origin_role": "giant grazing mollusk; source setting not imported",
+      "situations": [
+        {
+          "name": "crossing path",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        },
+        {
+          "name": "withdrawing into shell",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "giant-swan",
+      "profile": "Giant Swan|WBtW",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "actual pond/stream with sufficient habitat; source habitat missing, reviewed waterfowl ecology",
+      "origin_role": "large water bird",
+      "situations": [
+        {
+          "name": "nest defense",
+          "relative_weight": 1
+        },
+        {
+          "name": "crossing water",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "spotted-lion",
+      "profile": "Spotted Lion|BGG",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "large sufficient prey range in remote uplands only after ecological review, not settled fields by default",
+      "origin_role": "huge predator; source habitat missing, exceptional local range gate",
+      "situations": [
+        {
+          "name": "pack hunt",
+          "relative_weight": 1
+        },
+        {
+          "name": "feeding",
+          "relative_weight": 1
+        },
+        {
+          "name": "territorial confrontation",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "eblis",
+      "profile": "Eblis|ToA",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "actual substantial freshwater marsh/river reeds; distinct from slain D375 bird",
+      "origin_role": "intelligent deceptive wading predator; known on upper Miregate, not every creek",
+      "situations": [
+        {
+          "name": "watching passing prey",
+          "relative_weight": 1
+        },
+        {
+          "name": "fishing",
+          "relative_weight": 1
+        },
+        {
+          "name": "deceptive lure chosen to fit actual motive",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    },
+    {
+      "id": "snapping-turtle",
+      "profile": "Giant Snapping Turtle|ToA",
+      "weight": 1,
+      "rarity": "rare",
+      "regional_status": "provisional_ecology_candidate",
+      "gate": "actual deep freshwater with adequate prey and warm enough conditions",
+      "origin_role": "large aquatic ambush predator",
+      "situations": [
+        {
+          "name": "basking",
+          "relative_weight": 1
+        },
+        {
+          "name": "hunting at shoreline",
+          "relative_weight": 1
+        },
+        {
+          "name": "disturbance",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "apply exact current microhabitat/season and cause; verify full source mechanics and predeclare eligible identity/situation ranges; if context gate fails omit before draw"
+    }
+  ],
+  "humanoids": [
+    {
+      "id": "defected-soldiers",
+      "weight": 3,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Veteran|MM",
+        "Soldier|GGR",
+        "Scout|MM"
+      ],
+      "origin_role": "Local former/rogue soldiers, never automatically the Crownsunder Crown; finite plausible detachment",
+      "situations": [
+        {
+          "name": "fleeing a watch pursuit",
+          "relative_weight": 1
+        },
+        {
+          "name": "trying to overpower a small existing road station",
+          "relative_weight": 1
+        },
+        {
+          "name": "fighting a pursuing patrol",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "sworn-household-feud",
+      "weight": 3,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Knight|MM",
+        "Guard|MM",
+        "Veteran|MM"
+      ],
+      "origin_role": "Local sworn household retainers in a bounded private dispute; create independent houses only as needed and don't overwrite actual political owners",
+      "situations": [
+        {
+          "name": "two sworn parties confronting one another in open ground",
+          "relative_weight": 1
+        },
+        {
+          "name": "one group besieging a defensible farm",
+          "relative_weight": 1
+        },
+        {
+          "name": "armed attempt to free a detained retainer",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "rogue-free-company",
+      "weight": 3,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Veteran|MM",
+        "Archer|VGM",
+        "Soldier|GGR"
+      ],
+      "origin_role": "Independent local or lawfully arrived mercenary force; actual rogue command or broken contract before hostility",
+      "situations": [
+        {
+          "name": "violent seizure of an existing defensible crossing",
+          "relative_weight": 1
+        },
+        {
+          "name": "confrontation with former employer's retainers",
+          "relative_weight": 1
+        },
+        {
+          "name": "hostile withdrawal after an actual dispute",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "wanted-fugitive-group",
+      "weight": 3,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Scout|MM",
+        "Thug|MM",
+        "Bandit Captain|MM"
+      ],
+      "origin_role": "Local armed fugitives and pursuing authority where cause is viable; distinct from routine theft",
+      "situations": [
+        {
+          "name": "pursuit across farmland",
+          "relative_weight": 1
+        },
+        {
+          "name": "cornered fugitives confronting watch",
+          "relative_weight": 1
+        },
+        {
+          "name": "group escaping through difficult terrain",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "military-scouts-in-danger",
+      "weight": 1,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Scout|MM",
+        "Archer|VGM",
+        "Soldier|GGR"
+      ],
+      "origin_role": "Local patrol/reconnaissance under material danger; avoid claiming another state attack; social category if simply traveling",
+      "situations": [
+        {
+          "name": "pursuit by an independently fixed armed group",
+          "relative_weight": 1
+        },
+        {
+          "name": "dangerous clash at a terrain choke point",
+          "relative_weight": 1
+        },
+        {
+          "name": "scouts signaling a developing threat",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "coercive-arms-escort",
+      "weight": 1,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Gladiator|MM",
+        "Veteran|MM",
+        "Guard|MM"
+      ],
+      "origin_role": "Independent local paid armed escort using serious coercion; actual employer, target and cause fixed before reveal",
+      "situations": [
+        {
+          "name": "attempted violent abduction",
+          "relative_weight": 1
+        },
+        {
+          "name": "escort attacked by rescuers",
+          "relative_weight": 1
+        },
+        {
+          "name": "detention escalates into open fighting",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "organized-violent-hunt",
+      "weight": 1,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Scout|MM",
+        "Rubblebelt Stalker|GGR",
+        "Berserker|MM"
+      ],
+      "origin_role": "Local hunters/armed specialists whose specific actions create real threat; no imported Ravnican culture; not merely a poaching permit dispute",
+      "situations": [
+        {
+          "name": "pursuit endangers occupied homestead",
+          "relative_weight": 1
+        },
+        {
+          "name": "escaped dangerous captive animal turns hunt into multi-sided conflict",
+          "relative_weight": 1
+        },
+        {
+          "name": "violent conflict between competing armed hunting groups",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "local-violent-partisans",
+      "weight": 1,
+      "conditional_weight": null,
+      "regional_status": "provisional_local_role",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Veteran|MM",
+        "Scout|MM",
+        "Berserker|MM"
+      ],
+      "origin_role": "Faction grounded in known hereditary conflict and actual local causes, no unsupported Crown policy or automatic Pennant survivors",
+      "situations": [
+        {
+          "name": "defending temporary barricade against another armed group",
+          "relative_weight": 1
+        },
+        {
+          "name": "assault on a contested local strongpoint",
+          "relative_weight": 1
+        },
+        {
+          "name": "moving to recover detained companions",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "professional-assassins",
+      "weight": 0,
+      "conditional_weight": 1,
+      "regional_status": "exceptional_gated",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Assassin|MM",
+        "Spy|MM"
+      ],
+      "origin_role": "Exceptional independent professional contract; zero weight without a credible independent target and reason",
+      "situations": [
+        {
+          "name": "intercepting independently fixed target",
+          "relative_weight": 1
+        },
+        {
+          "name": "escape after thwarted attempt",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    },
+    {
+      "id": "violent-occult-retinue",
+      "weight": 0,
+      "conditional_weight": 1,
+      "regional_status": "exceptional_gated",
+      "species": "choose credible local/mixed civic population separately from allegiance; no ancestry inference",
+      "profiles": [
+        "Cultist|MM",
+        "Cult Fanatic|MM",
+        "Veteran|MM"
+      ],
+      "origin_role": "Exceptional specific local evidence or independently prepared causal site; no generic cult spawn or automatic Regency link",
+      "situations": [
+        {
+          "name": "defending actual fixed ritual site",
+          "relative_weight": 1
+        },
+        {
+          "name": "pursuing escaped captive",
+          "relative_weight": 1
+        }
+      ],
+      "activation": "verify actual local cause, physical setting, informed actors, finite means and faction context before admitting; known actors override hypothetical roles; if no material danger use social category only where originally rolled/appropriate; never silently recategorize after draw"
+    }
+  ],
+  "held_families": [
+    {
+      "family": "Iron Dominion organized orc/goblinoid military force",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Exceptional; separate distant Arden theater; no ordinary weight on Orath. Requires established actual purpose, route, travel/logistics and evidence; armed group alone is not proof of imperial command."
+    },
+    {
+      "family": "Independent orc/orog/goblin/hobgoblin/bugbear group",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "No routine military/raider weight on this road absent grounded resident community or feasible travel purpose. Mixed ordinary citizens/traders possible per local culture; nationality and loyalty independent. Do not invent diaspora village."
+    },
+    {
+      "family": "Gnoll Hunter|VGM / other organized nonhuman predators",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Requires evidence or reviewed habitat-compatible population with actual local range and independent motive; prior distant groups do not establish this route. No ordinary ready group here without further review."
+    },
+    {
+      "family": "Harengon Brigand|WBtW / Satyr Thornbearer|MOT / Firbolg Wanderer|BGG / Lizardfolk Scaleshield|GoS",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Intelligent species/community/route origin must be independently grounded; no random generic warbands."
+    },
+    {
+      "family": "Giant Ram|BGG / Giant Lynx|BGG / Giant Goose|BGG / Giant Ox|BGG / Grinning Cat|BGG",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "These published profiles are fey, not mundane giant animals. Require actual magical/ecological explanation; do not automatically use forest habitat."
+    },
+    {
+      "family": "Flail Snail|VGM",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Elemental; requires viable local unusual ecology and source traits. Not a routine grazing snail."
+    },
+    {
+      "family": "Choker|MTF / Meazel|MTF / Adult Kruthik|MTF",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Require appropriate isolated habitat/underground access and actual magical/causal ecology; no ordinary road-spawn."
+    },
+    {
+      "family": "Fleecemane Lion|MOT / Nyx-Fleece Ram|MOT / Two-Headed Cerberus|MOT / Blood-Toll Harpy|MOT",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Unusual Theros-linked profiles; source lore and divine/underworld causes not imported. Admit only independently justified after origin review."
+    },
+    {
+      "family": "Liondrake|FTD and true dragons",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Rare/exceptional; actual territory, draconic canon and prey supply; no routine roll just because CR fits."
+    },
+    {
+      "family": "Veyran covert group",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Exceptional inland context; requires actual campaign evidence or approved independently grounded operation, not a new unproved Pennant cell. Ordinary citizens not automatic enemies."
+    },
+    {
+      "family": "Undead, constructs, extraplanar, named NPC, spell summons",
+      "weight": 0,
+      "status": "held_until_material_gate",
+      "reason": "Specific causal origin/maintenance site and campaign-approved abilities required. Named setting NPC never imported automatically."
+    }
+  ],
+  "other_categories": [
+    {
+      "category": "environment",
+      "families": [
+        {
+          "id": "drainage/flood",
+          "gate": "actual rain or overflowing water/low crossing",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "slope failure",
+          "gate": "actual hillside/earthworks/unstable geology",
+          "weight": 1,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "wind damage",
+          "gate": "actual severe wind or exposed trees",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "livestock panic",
+          "gate": "actual herd and material hazard rather than automatic property rescue",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "route erosion/bridge failure",
+          "gate": "actual damaged structure and alternative",
+          "weight": 1,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "wildfire/smoke",
+          "gate": "credible weather and ignition",
+          "weight": 1,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "magical disturbance",
+          "gate": "actual independent causal site/phenomenon",
+          "weight": 0,
+          "regional_status": "held_until_material_gate"
+        }
+      ]
+    },
+    {
+      "category": "social",
+      "families": [
+        {
+          "id": "market-bound household travelers",
+          "gate": "actual route trade/customs",
+          "weight": 6,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "military patrol or returning veterans",
+          "gate": "actual local jurisdiction; routine if neutral",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "pastoral seasonal movement",
+          "gate": "actual herd, access and season",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "Tyr/Chauntea pilgrims or traveling cleric",
+          "gate": "appropriate independent local faith and goal",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "trade caravan or craftspeople",
+          "gate": "actual feasible goods/route",
+          "weight": 6,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "funeral or remembrance group",
+          "gate": "independent local household context",
+          "weight": 1,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "travelling scholars, animal handlers or surveyors",
+          "gate": "genuine profession/destination not quest bait",
+          "weight": 1,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "independent overseas travelers",
+          "gate": "feasible trade/entry and separate citizenship/loyalty",
+          "weight": 0,
+          "regional_status": "held_until_material_gate"
+        }
+      ]
+    },
+    {
+      "category": "discovery",
+      "families": [
+        {
+          "id": "unexpected local wildlife traces",
+          "gate": "source-supported ecology, not forced combat",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "abandoned stonework/old route trace",
+          "gate": "existing landscape, no invented known site or ancestry link",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "unusual natural formation",
+          "gate": "actual geography",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "regional ceremony/custom",
+          "gate": "season and community fit",
+          "weight": 3,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "credible independently reported event",
+          "gate": "actual source knowledge/time",
+          "weight": 1,
+          "regional_status": "provisional_context_candidate"
+        },
+        {
+          "id": "pre-Convergence artifact/ruin",
+          "gate": "specific causal site, finite trace, no automatic treasure or ancestry tie",
+          "weight": 0,
+          "regional_status": "held_until_material_gate"
+        },
+        {
+          "id": "strategic political/military news",
+          "gate": "actual event evidence and travel time, not automatic conflict",
+          "weight": 0,
+          "regional_status": "held_until_material_gate"
+        }
+      ]
+    }
+  ],
+  "current_scene_boundary": "The D384 actual occurrence 5/category53/identity37/severity21 and revealed five Orcs plus Orog are not replaced by this design-only work. Its convenience-table regional admission was defective; no silent reroll. Await explicit player authorization for any correction, retaining ratification, travel, day/resources and original dice receipts; if corrected, preserve valid occurrence/category and applicable severity, explicitly void only unsupported identity/situation scope and draw against predeclared valid local table. No future events rolled.",
+  "next_review": "Before further open-design travel, filter current region context and mechanically verify exact relevant choices; next reachable corridor/current chosen route first; do not invent all-world population assignments."
+}

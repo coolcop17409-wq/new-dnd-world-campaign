@@ -245,10 +245,11 @@
       "source": "DrDe-BD",
       "path": "data/bestiary/bestiary-drde-bd.json",
       "blob_sha": "23c160825135f6bdfa2523b6ca00902ad6a0b48d",
-      "source_date": null,
+      "source_date": "2025-07-08",
       "edition_screen": "excluded_revised_or_postcutover",
       "statblock_records": 1,
-      "shard": "part-02.json"
+      "shard": "part-02.json",
+      "source_date_evidence": "data/adventures.json: Dragon Delves: Baker's Doesn't (DrDe-BD)"
     },
     {
       "source": "DSotDQ",
@@ -857,10 +858,11 @@
       "source": "TftYP",
       "path": "data/bestiary/bestiary-tftyp.json",
       "blob_sha": "56b1b507c22a9fb584357f5b61a5844f51ced569",
-      "source_date": null,
+      "source_date": "2017-03-24",
       "edition_screen": "legacy_candidate",
       "statblock_records": 133,
-      "shard": "part-07.json"
+      "shard": "part-07.json",
+      "source_date_evidence": "data/adventures.json: all seven TftYP chapter entries published 2017-03-24"
     },
     {
       "source": "ToA",
@@ -1144,15 +1146,13 @@
       ]
     }
   ],
-  "source_date_missing": [
-    "DrDe-BD",
-    "TftYP"
-  ],
+  "source_date_missing": [],
   "date_conflicts": [],
   "unresolved_reprint_reference_shapes": [],
   "coverage_notes": [
     "Part-06 reported six path construction errors; corrected filenames from exact upstream index were retrieved in part-08. Complete coverage verified against all 114 indexed paths; do not count stale per-shard attempts as missing.",
     "Identity grouping is conservative mechanical alias grouping (same normalized name + explicit legacy reprintedAs target). All source variants and embedded version references remain accessible; this is NOT a count of species. Different names within one family require regional group-level deduplication. NPC flags are advisory and not proof of generic eligibility. Unknown habitat requires ecological review.",
-    "Only extracted factual metadata and references are stored, not copied complete statblocks or setting prose. Read original source record and dependencies to verify actual mechanics before activating."
+    "Only extracted factual metadata and references are stored, not copied complete statblocks or setting prose. Read original source record and dependencies to verify actual mechanics before activating.",
+    "The two aggregate/chapter date keys absent from the parser regex were verified in upstream adventures.json at the same pinned revision. All 114 source dates screened; individual version/approved mechanics still required."
   ]
 }

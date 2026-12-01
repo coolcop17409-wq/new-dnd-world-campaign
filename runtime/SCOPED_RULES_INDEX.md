@@ -13,7 +13,8 @@ All detailed RULES remain authoritative in their existing owning files. The head
 | Travel pace, region route, time, random encounter cap | `campaign/continuity/rules-travel-communication.md` → `## Travel and geography` and `## TRAVEL ENCOUNTER D100 — PLAYER-APPROVED` |
 | Couriers/communication | `campaign/continuity/rules-travel-communication.md` → `## Communication and messenger birds` |
 | Quest openings, consequences, local relevance | `campaign/continuity/rules-quest-design.md` → `## Three readiness gates`, `## Journey design`; `rules-dm-procedures.md` → `## Story delivery contract` |
-| New monster/statblock | `data/bestiary/index.json` → pinned actual source's 2014 statblock and dependencies; `rules-dm-procedures.md` `## Pacing and encounter design` |
+| New monster/statblock | `prep/dm-only/bestiary-index/README.md` → exact pinned upstream source's 2014 statblock/dependencies; RULES DM procedures → MONSTER SELECTION AND STAT-BLOCK SOURCE |
+| New random encounter identity/situation | `prep/dm-only/encounter-regions/README.md` → relevant route table/eligibility gates; RULES TRAVEL → FULL-BESTIARY-REGIONAL-ELIGIBILITY-D384-001. Read current small table only; never use master seed as a ready regional draw. |
 | Prominent scene visuals | `rules-dm-procedures.md` → `## Visual-first scene delivery`; apply once at meaningful transitions, use existing approved images |
 | Routine market inquiry vs purchase | `rules-dm-procedures.md` → `## Fast magic-item inquiry`; actual shop tables only at genuine locale inquiry |
 
