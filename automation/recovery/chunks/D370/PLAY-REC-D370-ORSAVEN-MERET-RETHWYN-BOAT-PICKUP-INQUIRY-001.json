@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-ORSAVEN-MERET-RETHWYN-BOAT-PICKUP-INQUIRY-001",
+  "base_commit": "3efcad83b6d2e5acba2efb217d367005d326b00b",
+  "source_checkpoint": "D370-1815-ORSAVEN-COPPER-HART-RETHWYN-BOAT-ROUTE-PENDING-001",
+  "destination_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+  "source_evidence": "Exact player 'We should have a suitable vessel already, I will contact Meret by stone and let here know our arrival and needs' explicitly authorizes the separate V/Meret Sending Stone use and informing Meret of the party's intended boat journey from Orsaven toward Rethwyn with four travelers, coach and four horses; exact V wording not prescribed, message within25 words, no fixed arrival date asserted. At D370~18:15 Copper Hart the V/Meret pair is available after dawn, no earlier D370 activation in recovered chain; one shared use1→0/1 until dawn371, immediate reply, separate Tamsin pair unchanged. Source inventory.md @96307948ad3ec769939ed3d030e36255f4dd2f64 establishes two independent pairs and RB-BARGE-01 House ownership, local12t/qualified8t upper corridor with qualified master and two deckhands, RB-BARGE-02 local10t only, skiff/punt rated2 travelers plus operator each, River Heron independently owned. geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 confirms earlier upper landing route but no established Orsaven through link. Meret independently replies exactly 'Our twelve-ton barge is qualified upriver for eight tons. I’ll check horse transport, Orsaven access and availability, then arrange the earliest safe pickup.' (25 words or fewer.) She accepts routine coordination under existing authority; no extra approval sought for ordinary inquiry. No guarantee of barge's current position, customer commitment, livestock deck/ramp suitability, through passage, crew readiness, confirmed pickup day, actual dispatch, charge, or additional estate expenditure. Current later estate operational checkpoint/events content unavailable in connector read, so no invented operational status. No dice: voluntary immediate known-contact message and prudent response; no feasibility or uncertain outcome adjudicated. V's actual instruction and Meret receipt/reply accepted. No new rest, travel, funds, supplies, healing or quest movement. No new boundary due to existing owner-chain blocker.",
+  "pending_action": "D370~18:15 Copper Hart, Orsaven; V/C/F/Mara, coach/four horses healthy and stabled. Meret has received intended Rethwyn boat travel and four travelers/coach/four horses needs via separate stone, will check RB-BARGE-01 (12t local,8t tested upper freight corridor), livestock suitability, actual availability and Orsaven connection, coordinate earliest safe pickup and report; no confirmed dispatch, ETA or price yet. V/Meret shared stone0/1 until dawn371, Tamsin370 accounted separately. No actual boat booked or moved, no payment. V48/48 AC19 MP3/7 Sup3/4 Psi6/6 AS0/1 SW1/1 PastLife3/3 PsiRecovery1/1 HD7/7 freeWhispers0/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried, dice delegated. C51/51 AC19 slots4/3/2 CD2/2 HD6/6 no concentration. F47/59+6THP AC16 Rage3/4 inactive Shift2/3 inactive MP6/6 CLIMB40 HD6/6. Purse2250gp6cp supplies21/28 LR0/6, last prepaid night370→371 remains. All other commitments unchanged; Crown1600/Coris1100 unpaid, Serpent Dart300 balance target395, Hessa1000gp remittance pending, SW/seat shared funds, priority survey target372–373, correspondence/depot/diplomatic/companion status unchanged. V next choice evening or rest/other action while Meret coordinates; no automatic overnight. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-ORSAVEN-RETURN-RETHWYN-BOAT-INQUIRY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Explicit voluntary Sending Stone communication with established steward; no contested or uncertain transport outcome determined."
+  },
+  "events": [
+    {
+      "event_id": "D370-V-MERET-RETHWYN-BOAT-ARRANGEMENT-STONE-001",
+      "accepted": true,
+      "evidence": "Exact player 'We should have a suitable vessel already, I will contact Meret by stone and let here know our arrival and needs' explicitly authorizes the separate V/Meret Sending Stone use and informing Meret of the party's intended boat journey from Orsaven toward Rethwyn with four travelers, coach and four horses; exact V wording not prescribed, message within25 words, no fixed arrival date asserted. At D370~18:15 Copper Hart the V/Meret pair is available after dawn, no earlier D370 activation in recovered chain; one shared use1→0/1 until dawn371, immediate reply, separate Tamsin pair unchanged. Source inventory.md @96307948ad3ec769939ed3d030e36255f4dd2f64 establishes two independent pairs and RB-BARGE-01 House ownership, local12t/qualified8t upper corridor with qualified master and two deckhands, RB-BARGE-02 local10t only, skiff/punt rated2 travelers plus operator each, River Heron independently owned. geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 confirms earlier upper landing route but no established Orsaven through link. Meret independently replies exactly 'Our twelve-ton barge is qualified upriver for eight tons. I’ll check horse transport, Orsaven access and availability, then arrange the earliest safe pickup.' (25 words or fewer.) She accepts routine coordination under existing authority; no extra approval sought for ordinary inquiry. No guarantee of barge's current position, customer commitment, livestock deck/ramp suitability, through passage, crew readiness, confirmed pickup day, actual dispatch, charge, or additional estate expenditure. Current later estate operational checkpoint/events content unavailable in connector read, so no invented operational status. No dice: voluntary immediate known-contact message and prudent response; no feasibility or uncertain outcome adjudicated. V's actual instruction and Meret receipt/reply accepted. No new rest, travel, funds, supplies, healing or quest movement. No new boundary due to existing owner-chain blocker.",
+      "before": "Meret unaware of new boat travel proposal; separate V/Meret pair available1/1.",
+      "after": "Meret notified of destination and transport requirements, agrees ordinary coordination, pair0/1 until dawn371; no expenditure or vessel commitment.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
