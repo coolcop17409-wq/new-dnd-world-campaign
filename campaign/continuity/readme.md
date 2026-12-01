@@ -33,4 +33,4 @@ Current edition `ATLAS-SILVERWARD-MINE-001` groups the cartway refuge and stone 
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=WT-TAX-20261201162612506 | worker=Estates | acquired_UTC=2026-12-01T16:26:12.506Z | expires_UTC=2026-12-01T16:36:12.506Z | recovery=data/estate/operational-checkpoint.csv#D368-WT-COLLECTION-VARIANCE-001
+CAMPAIGN_WRITER | state=IDLE | previous_token=WT-TAX-20261201162612506 | released_UTC=2026-12-01T16:26:55.899Z | result=VERIFIED | owner_commit=9889fb6a88aba45d34b8341208ecd2275b547e28 | recovery=data/estate/operational-checkpoint.csv#D368-WT-COLLECTION-VARIANCE-001
