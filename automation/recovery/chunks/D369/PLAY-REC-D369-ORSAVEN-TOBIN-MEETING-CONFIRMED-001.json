@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D369-ORSAVEN-TOBIN-MEETING-CONFIRMED-001",
+  "base_commit": "96a9a2f017fe6c4888cbb82f0df9c988718715fd",
+  "source_checkpoint": "D369-1305-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-ACCEPTED-001",
+  "destination_checkpoint": "D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001",
+  "source_evidence": "Exact player 'Lets go' accepts Mara's immediately preceding suggestion to return to Copper Hart to check for news from Sabine. D369~13:05–13:30 party walks back to inn. Newly adjudicated ordinary confidential family arrangements, not recovered prior event: Sabine had Cirren's willing D368 reply in forwarding custody; she uses existing private family channel within ordinary local reach, conveys his proposed neutral venue and first private conversation to Tobin. Tobin independently confirms the offered meeting at Sabine's office next morning D370 at10:00, first conversation father and son alone, ordinary public/neutral office exit and V welcome to wait nearby. Sabine informs Cirren via sealed note delivered to Copper Hart as previously planned, no family address or private wording disclosed, no fee, forced reunion, Liora attendance, forgiveness or promise of continued contact. Cirren reads and shares time and venue with his companions. No roll: willing existing invitation and functioning local confidential relay; not a contested persuasion gate. V has not attended the meeting or advanced past D369 afternoon. No expense, resource use, new overnight, quest/estate/payment or diplomatic developments.",
+  "pending_action": "D369~13:30 Copper Hart Inn, Orsaven, V/C/F/Mara together. Sabine's sealed note actually received/read by Cirren; Tobin has voluntarily confirmed first private father-son meeting D370 10:00 at Sabine Okoro's Concord office. V previously agreed to accompany Cirren and wait nearby; no meeting held, no reconciliation or Liora attendance established. No new cost, no rest/time beyond13:30. V purse2758gp5sp6cp, Copper Hart prepaid through371, rations6/feed8, LR0/6, Tamsin369 accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3; C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40; all gear coach/four horses intact, dice delegated. Confidential bilateral proposal in Crown outgoing custody, actual dispatch/receipt and assent pending; no new authority or appointment, separate D368 commission dossier dispatched1600gp unpaid, Coris1100 unpaid. Hessa1000gp remittance pending; shared SW/seat funds, Crown priority survey ordered target372–373, no report. D363 depot report last known, no later result. Serpent Dart300 balance target395, rare offers unheld, Helm future inquiry. Steward/Elara letters pending. Next V choice afternoon/downtime until meeting; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D369-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-001",
+    "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Independent willing family response and ordinary functioning relay, no contested check."
+  },
+  "events": [
+    {
+      "event_id": "D369-CIRREN-TOBIN-PRIVATE-MEETING-CONFIRMED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Lets go' accepts Mara's immediately preceding suggestion to return to Copper Hart to check for news from Sabine. D369~13:05–13:30 party walks back to inn. Newly adjudicated ordinary confidential family arrangements, not recovered prior event: Sabine had Cirren's willing D368 reply in forwarding custody; she uses existing private family channel within ordinary local reach, conveys his proposed neutral venue and first private conversation to Tobin. Tobin independently confirms the offered meeting at Sabine's office next morning D370 at10:00, first conversation father and son alone, ordinary public/neutral office exit and V welcome to wait nearby. Sabine informs Cirren via sealed note delivered to Copper Hart as previously planned, no family address or private wording disclosed, no fee, forced reunion, Liora attendance, forgiveness or promise of continued contact. Cirren reads and shares time and venue with his companions. No roll: willing existing invitation and functioning local confidential relay; not a contested persuasion gate. V has not attended the meeting or advanced past D369 afternoon. No expense, resource use, new overnight, quest/estate/payment or diplomatic developments.",
+      "before": "Tobin invited meeting; Cirren reply held by Sabine, time pending.",
+      "after": "Mutually agreed meeting D370 10:00 at Sabine's office, no reunion yet.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "trackers/csv/cirren/cirren-inventory.csv"
+      ]
+    }
+  ]
+}
