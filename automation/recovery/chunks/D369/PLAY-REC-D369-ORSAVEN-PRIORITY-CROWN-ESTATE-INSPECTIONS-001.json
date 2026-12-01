@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
+  "base_commit": "5f34cb5c6ec8414f7c230c80da03dccfa535e1e5",
+  "source_checkpoint": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+  "destination_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+  "source_evidence": "Exact player 'Lets go see if I can get inspections and all the boring official estate stuff moved up and prioritized' authorizes ordinary overnight at prepaid Copper Hart and next morning visit to existing Orsaven royal land-records office seeking expedited processing of D326/D347 conditional hereditary recovery grants for Silverward, western customs tower, ancestral seat and associated land/resource/access rights. D368→369 quiet secure city overnight, LR4/6→6/6 completes LR at dawn then resets 0/6; V/C/F all HP, HD and resources already full, no new recovery beyond completion, meals/horse care in prepaid booking, no extra personal expense or ration/feed draw, dawn Tamsin contact accounted per standing rule, no particular reply. D369~09:00–11:00 Mara helps present existing grants, survey material and new D368 1000gp funded restoration draft (receipt not yet confirmed), Cirren proactive Guidance. Source D347 grant recovery record and D368 estate results HANDOFF-D338/HANDOFF-D344 confirm Silverward engineer booked D369 at12gp payable after actual report; no Crown completed survey/inspection report known as of elapsed D368. Genuine Python secrets receipt878be88cccfaa8c986d2adb71f99a730: predeclared independent existing circuit status d20 face4 (1–6 delayed dispatch,7–14 on circuit,15–20 preliminary notes returned but not certified); registrar confirms original survey dispatch delayed by competing Crown work, no completed survey or deeds to claim. V priority negotiation advantage14,14+Persuasion7+Guidance3=24 succeeds DC12 tracked case lead, DC16 priority coordinated dates and independent safe parcel acceptance, DC20 parallel rights review, earliest safe release and direct steward reporting. Competent land-disposition officer elevates same existing circuit to Crown priority and issues actual written priority assignment to send surveyor/condition inspector today; planned departure afternoon D369 not actual observed journey or guaranteed arrival. Existing ~3-day route supports estimated Silverward arrival/inspection D372–373, dependent on actual travel and access. Ancestral seat inspection next as safe access permits, 24 terrain miles from Silverward, western customs tower verification expedited with Voss via competent local official if feasible or existing circuit; concrete schedule/report due on actual field route, no fabricated completion or independent second team guaranteed. Registry concurrently researches surrounding parcels, mineral, quarry, woodland, road/easement rights; accepts each qualifying property independently rather than waiting for entire restoration/circuit. Incorporate qualified Silverward engineer's actual D369 findings when produced, no redundant inspection mandate, do not equate structural hall test with Crown parcel/title review. Existing terms remain: zero price/bond, no full reconstruction required, actual parcel/title availability and safe secured or appropriately isolated hazards, access and existing resident/public rights, no monopoly or mineral franchise presumed. Registrar assigns single office lead and direct coordination with Hessa/Voss, prioritizes written decision/report via existing communication; V not required to attend routine inspection or reapply. No fees, bribes, new funding or formal title certification today. Earlier Hessa shared-fund ruling and 1000gp in transit remain effective, no duplicated contribution or assumed Hessa receipt. D369 estate engineer/payroll/collection outcomes remain actual-condition dependent, request scoped handoff for time-eligible execution only. Tobin meeting/reply not yet observed. Current D369~11:00 Orsaven, all prior state preserved except real LR and priority authorization.",
+  "pending_action": "D369~11:00 Orsaven royal land-records office, V/C/F/Mara together. Crown official granted priority on existing three property recovery cases (genuine Persuasion24/DC20); registrar's status check d20=4 confirms originally assigned circuit delayed, no completed field report. Written priority instructions issued for Crown surveyor/condition inspector planned D369 departure, target Silverward D372–373 inspection subject travel/access, seat next and tower expedited via Voss/competent field verification; separate parallel registry work on parcels/access/mineral/woodland rights, independent release of qualifying deeds, direct steward reporting, no fee or new title yet. Existing Silverward qualified engineer booked D369 at12gp after actual report, result not yet established, use findings to avoid duplication. D368→369 prepaid quiet secure overnight completed full LR (4+2→6, reset0/6); V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3, sword/Galepierce Hadiya quill unattuned Wasp Needles carried, dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40. Coach/four healthy horses. Purse2758gp5sp6cp, rations6 feed8, inn prepaid through371 (D369 and370 nights remain), normal provisions covered, dawn Tamsin369 accounted. 1000gp funded draft in forwarding custody for Hessa, receipt pending, Hessa shared Silverward/seat liquidity mandate, no tower cash sharing. Serpent Dart300gp balance target395, rare offers unheld, future Helm inquiry. Sabine holds Cirren reply to Tobin, V agrees accompany/wait nearby, meeting date pending; steward/Elara correspondence replies pending. Crown1600 Coris1100 outstanding, toll-fort unconfirmed, D347 counterproposal uncollected. V next action; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001"
+  ],
+  "rng_evidence": {
+    "status": "executed",
+    "generator": "python.secrets.randbelow",
+    "batch_id": "878be88cccfaa8c986d2adb71f99a730",
+    "rolls": [
+      {
+        "id": "D369.royal_land_office.existing_circuit_status",
+        "sides": 20,
+        "faces": [
+          4
+        ]
+      },
+      {
+        "id": "D369.V.royal_land_office.priority_persuasion_advantage",
+        "sides": 20,
+        "faces": [
+          14,
+          14
+        ]
+      },
+      {
+        "id": "D369.V.royal_land_office.guidance",
+        "sides": 4,
+        "faces": [
+          3
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D369-COPPER-HART-LONG-REST-COMPLETE-001",
+      "accepted": true,
+      "evidence": "Prepaid secure town night completes full long rest; LR4+2=6 reset0; party already fully recovered.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D369-ORSAVEN-CROWN-ESTATE-PRIORITY-ASSIGNMENT-001",
+      "accepted": true,
+      "evidence": "Exact player 'Lets go see if I can get inspections and all the boring official estate stuff moved up and prioritized' authorizes ordinary overnight at prepaid Copper Hart and next morning visit to existing Orsaven royal land-records office seeking expedited processing of D326/D347 conditional hereditary recovery grants for Silverward, western customs tower, ancestral seat and associated land/resource/access rights. D368→369 quiet secure city overnight, LR4/6→6/6 completes LR at dawn then resets 0/6; V/C/F all HP, HD and resources already full, no new recovery beyond completion, meals/horse care in prepaid booking, no extra personal expense or ration/feed draw, dawn Tamsin contact accounted per standing rule, no particular reply. D369~09:00–11:00 Mara helps present existing grants, survey material and new D368 1000gp funded restoration draft (receipt not yet confirmed), Cirren proactive Guidance. Source D347 grant recovery record and D368 estate results HANDOFF-D338/HANDOFF-D344 confirm Silverward engineer booked D369 at12gp payable after actual report; no Crown completed survey/inspection report known as of elapsed D368. Genuine Python secrets receipt878be88cccfaa8c986d2adb71f99a730: predeclared independent existing circuit status d20 face4 (1–6 delayed dispatch,7–14 on circuit,15–20 preliminary notes returned but not certified); registrar confirms original survey dispatch delayed by competing Crown work, no completed survey or deeds to claim. V priority negotiation advantage14,14+Persuasion7+Guidance3=24 succeeds DC12 tracked case lead, DC16 priority coordinated dates and independent safe parcel acceptance, DC20 parallel rights review, earliest safe release and direct steward reporting. Competent land-disposition officer elevates same existing circuit to Crown priority and issues actual written priority assignment to send surveyor/condition inspector today; planned departure afternoon D369 not actual observed journey or guaranteed arrival. Existing ~3-day route supports estimated Silverward arrival/inspection D372–373, dependent on actual travel and access. Ancestral seat inspection next as safe access permits, 24 terrain miles from Silverward, western customs tower verification expedited with Voss via competent local official if feasible or existing circuit; concrete schedule/report due on actual field route, no fabricated completion or independent second team guaranteed. Registry concurrently researches surrounding parcels, mineral, quarry, woodland, road/easement rights; accepts each qualifying property independently rather than waiting for entire restoration/circuit. Incorporate qualified Silverward engineer's actual D369 findings when produced, no redundant inspection mandate, do not equate structural hall test with Crown parcel/title review. Existing terms remain: zero price/bond, no full reconstruction required, actual parcel/title availability and safe secured or appropriately isolated hazards, access and existing resident/public rights, no monopoly or mineral franchise presumed. Registrar assigns single office lead and direct coordination with Hessa/Voss, prioritizes written decision/report via existing communication; V not required to attend routine inspection or reapply. No fees, bribes, new funding or formal title certification today. Earlier Hessa shared-fund ruling and 1000gp in transit remain effective, no duplicated contribution or assumed Hessa receipt. D369 estate engineer/payroll/collection outcomes remain actual-condition dependent, request scoped handoff for time-eligible execution only. Tobin meeting/reply not yet observed. Current D369~11:00 Orsaven, all prior state preserved except real LR and priority authorization.",
+      "before": "Conditional grants and uncompleted ordinary Crown circuit.",
+      "after": "Formal priority order for departure today, independent decisions and parallel registry review; actual travel, inspection, rights and deeds pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "data/estate/operational-checkpoint.csv"
+      ]
+    }
+  ]
+}
