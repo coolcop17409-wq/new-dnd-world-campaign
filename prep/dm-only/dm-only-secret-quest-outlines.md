@@ -2,15 +2,18 @@
 
 DM ONLY — quest index
 Current standards: QDF-1 and current economic/epic directions. Scoped reconciliation ADMIN-QUEST-D368-20261201-01: D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001. Older reviews are provenance, not resume instructions.
+Companion rows and delivery guidance refreshed through D369-CIRREN-TOBIN-PRIVATE-MEETING-CONFIRMED-001 (D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001). The earlier general review below retains its own coverage.
+
 ## Current quest delivery — ADMIN-QUEST-D368-20261201-01
 Source main f9795ca257beb195ac555bc01f8f0967af26f53f; latest accepted D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001; automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001.json @84cad6352cb8b389ae43513fd89f3e79b1e8106d. One new accepted successor to verified36811:00,40minutes elapsed. Saved owner D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001 @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged; original accepted recovery owns the pause. Prior verified quest completion74e8f26978fa02614f8f323a1acb043f6a5d5425 retained as provenance.
 
 | Owner / lead | Scoped readiness / actual status | Informed opening / next step / boundary |
 |---|---|---|
-| dm-cirren-family-mentor.md / family meeting | Bounded social G1/G2/G3 retained; invitation ACCEPTED by Cirren, forwarding pending | Cirren already handed Sabine his sealed reply. V's answer to accompanying him and staying nearby is pending. Sabine agreed to arrange; actual dispatch/delivery/date/venue assent unknown. No automatic reunion or V attendance. |
+| dm-cirren-family-mentor.md / family meeting | CONFIRMED, upcoming. Bounded G1/G2/G3 pass. | Tobin confirmed Day 370 at 10:00 at Sabine Okoro’s Concord office. Cirren and Tobin will have the first conversation alone. V agreed to accompany Cirren and wait nearby. At Day 369, 13:30, the party is at the Copper Hart and V’s afternoon is open. |
 | dm-orsaven-framework.md / transport; dm-estate-ancestry.md / site | Theory known, original local access FAILED11; future-city Helm inquiry DEFERRED | V declined local continuation/augmentation. Next actual chosen city visit and targeted inquiry; no provider/stock/fee/order/travel chosen. Specific trip G3 HOLD. |
 | dm-orsaven-framework.md / OR-OS-OR-B | Existing bounded G1/G2/G3 retained; UNINTRODUCED | Next actual informed scholarly contact,120gp40+80,2citymi uphill. No source presence/offer/incident established368; preserve family conversation. |
 | dm-covenant-aftercare.md / Mara archive | Bounded ordinary archive DELIVERABLE; personal proposal UNINTRODUCED | Shared direction conversation; Mara knows her own question. No trip made; separate physical relay G3 HOLD. |
+| dm-standing-story-directions.md / Fenar’s family account | UNINTRODUCED. Personal conversation ready. | A quiet question about home or the house gives Fenar an opening to tell V what she wants Hedra to hear. Check an actual route before any letter or journey. |
 
 Frontier1600/Coris1100 claims unpaid; field handoffs complete. New estate/atlas/market records below do not create party news or offered quests. Quiet companionship remains valid.
 Older-owner work: dm-only-three-divine-deaths-glass-spear.md now has a concrete Nobanion evidence-comparison packet. Source/site/date/physical execution still HOLD; not an eligible family-scene hook. Next cursor fixes one geographically supported independent source and its actual route/date/site before clue presentation, without repeating completed comparison design.
@@ -58,6 +61,10 @@ Per-file verified batch blobs (before this final receipt/release):
 Semantic scope fingerprint `3bd0df0f6dd23f59768fe09905c22d845984fb0882a8187b589dabf9e6489d1a` covers saved308 checkpoint, accepted320 checkpoint, estate close319/elapsed320 noon, market due320=0, current quest320 and Atlas-D320 scoped review; excludes timestamps, writer slot and maintenance narrative. Exact audit blob pins above remain separate.
 
 ## Design review coverage — QDF-1
+
+### Companion review — OOC-COMPANIONS-D369-REVIEW-001
+
+Accepted source D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001 at 40f6a155c56e41fa80ca602695fcd8f0b384ddd1. The 11 accepted successors from Day 368 11:40 establish V’s assent, separate personal letters to Elara, Mara’s personal coin and Tobin’s confirmed appointment. U1/S6: removed repeated consent/forwarding prompts. The first private meeting is ready when reached. P/Q5: gave Fenar a question rooted in her voluntary family role, a correspondence or in-person path and a personal endpoint. Her journey still needs itinerary, and her separate investigation still needs an independent source/site. Mara’s existing archive/salvage packet already supports an ordinary records route, optional recovery, missing-witness fallback and early closure. Refined her own spoken opening and choice about credit and privacy. Both personal projects remain unintroduced. Refusal, ordinary failure or an unavailable contact can leave a relationship intact. No commissioned payment applies. Next review these companion owners at actual meeting, offered inquiry, authorized travel or new evidence. The general review cursor below keeps its separate scope.
 
 ### Current scoped review — ADMIN-QUEST-D368-20261201-01
 Source main f9795ca257beb195ac555bc01f8f0967af26f53f; latest accepted D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001; automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001.json @84cad6352cb8b389ae43513fd89f3e79b1e8106d. One new accepted successor to verified36811:00,40minutes elapsed. Saved owner D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001 @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged; original accepted recovery owns the pause. Prior verified quest completion74e8f26978fa02614f8f323a1acb043f6a5d5425 retained as provenance.
