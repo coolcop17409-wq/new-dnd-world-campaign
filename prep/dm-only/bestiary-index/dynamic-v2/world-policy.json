@@ -1,0 +1,1426 @@
+{
+  "schema": 1,
+  "id": "DYNAMIC-ENCOUNTER-POLICY-V2",
+  "upstream": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "evidence": {
+    "world": "world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3",
+    "politics": "world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96",
+    "dominion": "world/politics/iron-dominion.md @53b6f98da9f501f455bbefe96375e28cbb750d3a",
+    "foundations": "world/politics/foundations-divinity.md @1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+    "priorReview": "prep/dm-only/encounter-regions/crownsunder-rethwyn-caereth-v1.json @1ae2e779c71eca7777e85c82f21ce7f48440320b",
+    "rules": "campaign/continuity/rules-travel-communication.md @7fa93400c2d961a9ad7577612a20c11d58a92e9c"
+  },
+  "countries": {
+    "arden": [
+      "iron dominion",
+      "kheldorn",
+      "talveren",
+      "aundar",
+      "zafira",
+      "oathmark",
+      "talassar",
+      "charter coast",
+      "ashcrown",
+      "frostbound"
+    ],
+    "orath": [
+      "veyr",
+      "veyr commonwealth",
+      "veyran commonwealth",
+      "ossent",
+      "crownsunder",
+      "drusk",
+      "allhaven",
+      "ilvaran",
+      "dunwall",
+      "stormhold"
+    ],
+    "namarra": [
+      "open table accord",
+      "lastlight",
+      "elderweald",
+      "vathrune",
+      "thornveil",
+      "talassar",
+      "charter coast",
+      "vhalzareth"
+    ]
+  },
+  "sourcePriority": [
+    "MM",
+    "VGM",
+    "MTF",
+    "MPMM"
+  ],
+  "habitats": [
+    "arctic",
+    "desert",
+    "forest",
+    "grassland",
+    "hill",
+    "mountain",
+    "swamp",
+    "underdark",
+    "urban",
+    "coastal",
+    "underwater"
+  ],
+  "commonFauna": [
+    "wolf",
+    "boar",
+    "deer",
+    "elk",
+    "brown bear",
+    "black bear",
+    "giant rat",
+    "rat",
+    "badger",
+    "weasel",
+    "bat",
+    "fox",
+    "hare",
+    "eagle",
+    "hawk",
+    "owl",
+    "frog",
+    "lizard",
+    "spider",
+    "raven",
+    "goat",
+    "sheep",
+    "horse",
+    "cow",
+    "ox",
+    "mule"
+  ],
+  "predators": [
+    "ankheg",
+    "bulette",
+    "griffon",
+    "hippogriff",
+    "peryton",
+    "manticore",
+    "displacer beast",
+    "leucrotta",
+    "ettercap",
+    "cockatrice",
+    "owlbear",
+    "worg",
+    "harpy",
+    "gorgon",
+    "chimera",
+    "giant tick",
+    "eblis",
+    "winter wolf",
+    "death dog",
+    "kruthik",
+    "grick",
+    "basilisk",
+    "carrion crawler",
+    "phase spider",
+    "rust monster",
+    "roper",
+    "umber hulk",
+    "hook horror",
+    "chull",
+    "chuul",
+    "hydra",
+    "purple worm",
+    "remorhaz",
+    "wyvern",
+    "tressym",
+    "piercer",
+    "darkmantle",
+    "grick alpha",
+    "giant strider",
+    "stirge"
+  ],
+  "herbivoreHints": [
+    "boar",
+    "deer",
+    "elk",
+    "goat",
+    "ram",
+    "cow",
+    "ox",
+    "aurochs",
+    "bison",
+    "mammoth",
+    "elephant",
+    "hare",
+    "rabbit",
+    "horse",
+    "pony",
+    "mule",
+    "camel",
+    "titanothere",
+    "brontosaurus",
+    "triceratops",
+    "ankylosaurus",
+    "hadrosaurus",
+    "snail",
+    "tortoise"
+  ],
+  "huntTags": [
+    "pounce",
+    "pack tactics",
+    "web sense",
+    "web walker",
+    "blood frenzy",
+    "blood drain",
+    "rampage",
+    "keen smell",
+    "keen senses",
+    "keen sight and smell",
+    "keen hearing and smell"
+  ],
+  "habitatOverrides": {
+    "bat": {
+      "h": [
+        "forest",
+        "hill",
+        "underdark",
+        "urban"
+      ],
+      "l": "night",
+      "b": "forage"
+    },
+    "frog": {
+      "h": [
+        "swamp",
+        "forest",
+        "underwater"
+      ],
+      "w": "freshwater",
+      "b": "forage"
+    },
+    "hawk": {
+      "h": [
+        "grassland",
+        "hill",
+        "mountain",
+        "forest"
+      ],
+      "b": "predator"
+    },
+    "lizard": {
+      "h": [
+        "forest",
+        "grassland",
+        "desert",
+        "hill"
+      ],
+      "b": "forage"
+    },
+    "spider": {
+      "h": [
+        "forest",
+        "grassland",
+        "hill",
+        "underdark",
+        "urban"
+      ],
+      "b": "predator"
+    },
+    "weasel": {
+      "h": [
+        "forest",
+        "grassland",
+        "hill"
+      ],
+      "b": "predator"
+    },
+    "fox": {
+      "h": [
+        "forest",
+        "grassland",
+        "hill",
+        "arctic"
+      ],
+      "b": "predator"
+    },
+    "hare": {
+      "h": [
+        "grassland",
+        "forest",
+        "hill",
+        "arctic"
+      ],
+      "b": "grazer"
+    },
+    "mountain goat": {
+      "h": [
+        "mountain",
+        "hill"
+      ],
+      "b": "grazer"
+    },
+    "seal": {
+      "h": [
+        "coastal",
+        "underwater",
+        "arctic"
+      ],
+      "w": "saltwater",
+      "b": "predator"
+    },
+    "walrus": {
+      "h": [
+        "coastal",
+        "underwater",
+        "arctic"
+      ],
+      "w": "saltwater",
+      "c": [
+        "cold"
+      ],
+      "b": "forage"
+    },
+    "giant walrus": {
+      "h": [
+        "coastal",
+        "underwater",
+        "arctic"
+      ],
+      "w": "saltwater",
+      "c": [
+        "cold"
+      ],
+      "b": "forage"
+    },
+    "sperm whale": {
+      "h": [
+        "underwater",
+        "coastal"
+      ],
+      "w": "saltwater",
+      "b": "predator"
+    },
+    "octopus": {
+      "h": [
+        "coastal",
+        "underwater"
+      ],
+      "w": "saltwater",
+      "b": "predator"
+    },
+    "sea horse": {
+      "h": [
+        "coastal",
+        "underwater"
+      ],
+      "w": "saltwater",
+      "b": "forage"
+    },
+    "giant coral snake": {
+      "h": [
+        "coastal",
+        "underwater"
+      ],
+      "w": "saltwater",
+      "c": [
+        "warm",
+        "tropical"
+      ],
+      "b": "predator"
+    },
+    "giant sea eel": {
+      "h": [
+        "coastal",
+        "underwater"
+      ],
+      "w": "saltwater",
+      "b": "predator"
+    },
+    "giant snapping turtle": {
+      "h": [
+        "swamp",
+        "underwater"
+      ],
+      "w": "freshwater",
+      "c": [
+        "temperate",
+        "warm",
+        "tropical"
+      ],
+      "b": "predator"
+    },
+    "giant crayfish": {
+      "h": [
+        "swamp",
+        "underwater"
+      ],
+      "w": "freshwater",
+      "b": "forage"
+    },
+    "giant dragonfly": {
+      "h": [
+        "swamp",
+        "forest",
+        "grassland"
+      ],
+      "w": "freshwater_nearby",
+      "b": "predator"
+    },
+    "giant snail": {
+      "h": [
+        "forest",
+        "swamp",
+        "grassland"
+      ],
+      "b": "grazer",
+      "req": [
+        "moist_vegetation"
+      ]
+    },
+    "giant swan": {
+      "h": [
+        "swamp",
+        "underwater"
+      ],
+      "w": "freshwater_nearby",
+      "b": "forage"
+    },
+    "giant tick": {
+      "h": [
+        "forest",
+        "grassland"
+      ],
+      "b": "parasite",
+      "req": [
+        "large_hosts"
+      ]
+    },
+    "spotted lion": {
+      "h": [
+        "grassland",
+        "hill"
+      ],
+      "b": "predator",
+      "req": [
+        "large_prey_range"
+      ]
+    },
+    "eblis": {
+      "h": [
+        "swamp",
+        "underwater"
+      ],
+      "w": "freshwater_nearby",
+      "b": "predator",
+      "req": [
+        "substantial_reeds"
+      ]
+    },
+    "giant fly": {
+      "h": [
+        "forest",
+        "grassland",
+        "swamp",
+        "urban"
+      ],
+      "b": "forage"
+    },
+    "giant canary": {
+      "h": [
+        "forest",
+        "grassland",
+        "hill"
+      ],
+      "b": "forage",
+      "req": [
+        "reviewed_giant_avian_ecology"
+      ]
+    },
+    "titanothere": {
+      "h": [
+        "grassland",
+        "hill"
+      ],
+      "b": "grazer",
+      "req": [
+        "large_prey_range",
+        "reviewed_megafauna_ecology"
+      ]
+    },
+    "knucklehead trout": {
+      "h": [
+        "underwater"
+      ],
+      "w": "freshwater",
+      "c": [
+        "cold"
+      ],
+      "b": "forage",
+      "req": [
+        "reviewed_local_fish_ecology"
+      ]
+    },
+    "deep spider": {
+      "h": [
+        "underdark"
+      ],
+      "b": "predator",
+      "req": [
+        "reviewed_cave_ecology"
+      ]
+    },
+    "sword spider": {
+      "h": [
+        "forest",
+        "underdark"
+      ],
+      "b": "predator",
+      "req": [
+        "reviewed_spider_ecology"
+      ]
+    },
+    "female steeder": {
+      "h": [
+        "underdark"
+      ],
+      "b": "predator",
+      "req": [
+        "reviewed_cave_ecology"
+      ]
+    },
+    "male steeder": {
+      "h": [
+        "underdark"
+      ],
+      "b": "predator",
+      "req": [
+        "reviewed_cave_ecology"
+      ]
+    },
+    "giant riding lizard": {
+      "h": [
+        "underdark"
+      ],
+      "b": "forage",
+      "req": [
+        "reviewed_cave_ecology"
+      ]
+    },
+    "giant subterranean lizard": {
+      "h": [
+        "underdark"
+      ],
+      "b": "predator",
+      "req": [
+        "reviewed_cave_ecology"
+      ]
+    },
+    "hulking crab": {
+      "h": [
+        "coastal",
+        "underwater"
+      ],
+      "w": "saltwater",
+      "b": "forage"
+    },
+    "huge giant crab": {
+      "h": [
+        "coastal",
+        "underwater"
+      ],
+      "w": "saltwater",
+      "b": "forage"
+    }
+  },
+  "roles": [
+    {
+      "id": "rogue_soldiers",
+      "weight": 3,
+      "all": [
+        "local_watch"
+      ],
+      "any": [
+        "military",
+        "household_retainers",
+        "frontier"
+      ],
+      "roles": [
+        "soldier",
+        "officer",
+        "archer",
+        "scout"
+      ],
+      "situations": [
+        [
+          "armed pursuit of deserters",
+          1,
+          "conditional",
+          [
+            "local_watch"
+          ]
+        ],
+        [
+          "attack on an existing watch position",
+          1,
+          "hostile",
+          [
+            "watchpost"
+          ]
+        ],
+        [
+          "fighting pursuing militia",
+          1,
+          "hostile",
+          [
+            "military"
+          ]
+        ],
+        [
+          "armed fugitives seeking escape through terrain",
+          2,
+          "conditional",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "sworn_household_conflict",
+      "weight": 3,
+      "all": [
+        "household_retainers"
+      ],
+      "any": [
+        "settled",
+        "frontier"
+      ],
+      "roles": [
+        "officer",
+        "soldier",
+        "fighter",
+        "archer"
+      ],
+      "situations": [
+        [
+          "two retinues confront each other over an actual sworn obligation",
+          2,
+          "conditional",
+          []
+        ],
+        [
+          "armed action at a defensible farm",
+          1,
+          "hostile",
+          [
+            "farmland"
+          ]
+        ],
+        [
+          "attempt to liberate a detained retainer",
+          1,
+          "conditional",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "independent_armed_company",
+      "weight": 3,
+      "all": [],
+      "any": [
+        "trade",
+        "military",
+        "frontier"
+      ],
+      "roles": [
+        "officer",
+        "soldier",
+        "archer",
+        "fighter",
+        "scout"
+      ],
+      "situations": [
+        [
+          "violent confrontation after a broken independent contract",
+          2,
+          "hostile",
+          []
+        ],
+        [
+          "pursuit of a rival force",
+          1,
+          "conditional",
+          []
+        ],
+        [
+          "retreat from a violent dispute",
+          1,
+          "conditional",
+          []
+        ],
+        [
+          "taking a defensible crossing by force",
+          1,
+          "hostile",
+          [
+            "crossing"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fugitives",
+      "weight": 3,
+      "all": [
+        "local_watch"
+      ],
+      "any": [
+        "settled",
+        "trade"
+      ],
+      "roles": [
+        "rogue",
+        "fighter",
+        "scout",
+        "officer"
+      ],
+      "situations": [
+        [
+          "armed pursuit across terrain",
+          2,
+          "conditional",
+          []
+        ],
+        [
+          "cornered fugitives attacking watch",
+          1,
+          "hostile",
+          []
+        ],
+        [
+          "dangerous escape from lawful custody",
+          1,
+          "conditional",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "frontier_clash",
+      "weight": 3,
+      "all": [
+        "frontier",
+        "military"
+      ],
+      "any": [],
+      "roles": [
+        "soldier",
+        "officer",
+        "archer",
+        "scout"
+      ],
+      "situations": [
+        [
+          "two locally grounded detachments clash",
+          2,
+          "hostile",
+          []
+        ],
+        [
+          "reconnaissance is discovered and pursued",
+          2,
+          "conditional",
+          []
+        ],
+        [
+          "armed force attempts to seize an existing position",
+          1,
+          "hostile",
+          [
+            "watchpost"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "violent_hunting_company",
+      "weight": 1,
+      "all": [
+        "hunting"
+      ],
+      "any": [
+        "farmland",
+        "wilderness"
+      ],
+      "roles": [
+        "scout",
+        "archer",
+        "fighter"
+      ],
+      "situations": [
+        [
+          "hunt endangers people at an occupied place",
+          1,
+          "hostile",
+          [
+            "settled"
+          ]
+        ],
+        [
+          "a dangerous quarry turns hunt into a multi-sided fight",
+          2,
+          "conditional",
+          []
+        ],
+        [
+          "violent confrontation between hunting groups",
+          1,
+          "hostile",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "coercive_escort",
+      "weight": 1,
+      "all": [
+        "settled",
+        "trade"
+      ],
+      "any": [],
+      "roles": [
+        "soldier",
+        "officer",
+        "fighter",
+        "rogue"
+      ],
+      "situations": [
+        [
+          "armed coercion at a credible location",
+          1,
+          "hostile",
+          []
+        ],
+        [
+          "violent attempt to abduct a specified person",
+          1,
+          "hostile",
+          []
+        ],
+        [
+          "escort attacked by independent rescuers",
+          1,
+          "conditional",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "local_partisans",
+      "weight": 1,
+      "all": [
+        "documented_local_conflict"
+      ],
+      "any": [
+        "frontier",
+        "household_retainers"
+      ],
+      "roles": [
+        "soldier",
+        "officer",
+        "scout",
+        "fighter"
+      ],
+      "situations": [
+        [
+          "fighting over a temporary defensive position",
+          2,
+          "hostile",
+          []
+        ],
+        [
+          "pursuing an independently established adversary",
+          1,
+          "conditional",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "criminal_robbery",
+      "weight": 1,
+      "all": [
+        "trade"
+      ],
+      "any": [
+        "settled",
+        "wilderness"
+      ],
+      "roles": [
+        "rogue",
+        "fighter",
+        "scout",
+        "officer"
+      ],
+      "situations": [
+        [
+          "robbery in progress",
+          1,
+          "hostile",
+          []
+        ],
+        [
+          "armed thieves trying to escape a pursuit",
+          2,
+          "conditional",
+          []
+        ]
+      ]
+    },
+    {
+      "id": "cult_or_assassins",
+      "weight": 1,
+      "all": [
+        "specific_occult_or_assassination_cause"
+      ],
+      "any": [],
+      "roles": [
+        "caster",
+        "rogue",
+        "fighter",
+        "officer"
+      ],
+      "situations": [
+        [
+          "defending a real ritual or pursuing a fixed target",
+          1,
+          "hostile",
+          []
+        ],
+        [
+          "retreat after a thwarted operation",
+          1,
+          "conditional",
+          []
+        ]
+      ]
+    }
+  ],
+  "other": {
+    "environment": [
+      [
+        "flood_or_drainage",
+        3,
+        [
+          "rain_or_high_water"
+        ],
+        [],
+        [
+          "water inundates low crossing",
+          "camp drainage overtops",
+          "bank erodes near road"
+        ]
+      ],
+      [
+        "slope_or_rock",
+        3,
+        [
+          "unstable_slope"
+        ],
+        [],
+        [
+          "rockfall",
+          "failed slope",
+          "unstable earthwork"
+        ]
+      ],
+      [
+        "wind_damage",
+        3,
+        [
+          "strong_wind"
+        ],
+        [],
+        [
+          "fallen tree",
+          "windborne debris",
+          "exposed terrain hazard"
+        ]
+      ],
+      [
+        "herd_panic",
+        3,
+        [
+          "livestock_present"
+        ],
+        [],
+        [
+          "stampede crosses route",
+          "animals trapped at narrow ground"
+        ]
+      ],
+      [
+        "damaged_infrastructure",
+        3,
+        [
+          "damaged_infrastructure"
+        ],
+        [],
+        [
+          "failed bridge or road surface",
+          "blocked known passage"
+        ]
+      ],
+      [
+        "wildfire",
+        1,
+        [
+          "fire_conditions"
+        ],
+        [],
+        [
+          "smoke and wildfire spread",
+          "fire obstructs route"
+        ]
+      ],
+      [
+        "cold_or_heat",
+        3,
+        [
+          "dangerous_weather"
+        ],
+        [],
+        [
+          "dangerous exposure",
+          "weather impedes movement"
+        ]
+      ],
+      [
+        "magical_aftermath",
+        1,
+        [
+          "actual_magical_hazard"
+        ],
+        [],
+        [
+          "fixed local anomaly or aftermath"
+        ]
+      ]
+    ],
+    "social": [
+      [
+        "household_travelers",
+        6,
+        [
+          "settled"
+        ],
+        [],
+        [
+          "family visits relatives",
+          "household procession",
+          "travelers share local custom"
+        ]
+      ],
+      [
+        "trade_caravan",
+        6,
+        [
+          "trade"
+        ],
+        [],
+        [
+          "merchant traffic",
+          "craftsperson carrying goods",
+          "carriers pause to exchange news"
+        ]
+      ],
+      [
+        "patrol_or_veterans",
+        3,
+        [
+          "local_watch"
+        ],
+        [],
+        [
+          "watch patrol",
+          "returning veterans",
+          "local escort"
+        ]
+      ],
+      [
+        "seasonal_herd",
+        3,
+        [
+          "farmland"
+        ],
+        [],
+        [
+          "pastoral movement",
+          "animals changing grazing area"
+        ]
+      ],
+      [
+        "pilgrims",
+        3,
+        [
+          "settled"
+        ],
+        [],
+        [
+          "faith travelers with local purpose",
+          "remembrance or pilgrimage"
+        ]
+      ],
+      [
+        "scholars_or_surveyors",
+        1,
+        [],
+        [
+          "settled",
+          "trade"
+        ],
+        [
+          "traveling scholar",
+          "qualified surveyor"
+        ]
+      ],
+      [
+        "wildlife_observation",
+        3,
+        [],
+        [
+          "farmland",
+          "wilderness"
+        ],
+        [
+          "ordinary travelers observe wildlife",
+          "hunters compare actual sightings"
+        ]
+      ],
+      [
+        "overseas_visitors",
+        1,
+        [
+          "verified_foreign_travel"
+        ],
+        [],
+        [
+          "independent lawful travelers"
+        ]
+      ]
+    ],
+    "discovery": [
+      [
+        "wildlife_trace",
+        3,
+        [],
+        [
+          "farmland",
+          "wilderness"
+        ],
+        [
+          "tracks",
+          "shed material",
+          "evidence of ordinary ecological activity"
+        ]
+      ],
+      [
+        "old_route_trace",
+        3,
+        [
+          "settled"
+        ],
+        [],
+        [
+          "old stonework or wayfinding detail consistent with geography"
+        ]
+      ],
+      [
+        "natural_formation",
+        3,
+        [],
+        [
+          "wilderness",
+          "farmland"
+        ],
+        [
+          "unusual natural formation",
+          "geological exposure"
+        ]
+      ],
+      [
+        "local_custom",
+        3,
+        [
+          "settled"
+        ],
+        [],
+        [
+          "local observance",
+          "ordinary cultural object or practice"
+        ]
+      ],
+      [
+        "credible_news",
+        1,
+        [
+          "informed_news_source"
+        ],
+        [],
+        [
+          "specific news with grounded source and transmission"
+        ]
+      ],
+      [
+        "convergence_relic",
+        1,
+        [
+          "specific_ancient_site_cause"
+        ],
+        [],
+        [
+          "bounded material trace, no automatic ancestry link or reward"
+        ]
+      ]
+    ]
+  },
+  "terrainRisk": {
+    "patrolled": [
+      7,
+      3
+    ],
+    "ordinary": [
+      15,
+      7
+    ],
+    "frontier": [
+      30,
+      20
+    ],
+    "remote": [
+      40,
+      30
+    ],
+    "monster_territory": [
+      50,
+      40
+    ]
+  },
+  "classificationAuthority": "Player-directed best-guess ecological screening uses creature type, name, language, senses, movement, inherited metadata and sourcebook context. Inference is not population canon.",
+  "sourceHabitatHints": {
+    "IDRotF": [
+      "arctic",
+      "mountain",
+      "hill",
+      "coastal"
+    ],
+    "ToA": [
+      "forest",
+      "swamp",
+      "grassland"
+    ],
+    "TTP": [
+      "coastal",
+      "forest",
+      "swamp"
+    ],
+    "GoS": [
+      "coastal",
+      "underwater",
+      "swamp"
+    ],
+    "LR": [
+      "coastal",
+      "underwater"
+    ],
+    "OotA": [
+      "underdark"
+    ],
+    "WDMM": [
+      "underdark",
+      "urban"
+    ],
+    "TftYP": [
+      "underdark",
+      "hill",
+      "mountain"
+    ],
+    "PaBTSO": [
+      "underdark",
+      "forest",
+      "hill"
+    ],
+    "CoS": [
+      "forest",
+      "hill",
+      "urban"
+    ],
+    "VRGR": [
+      "forest",
+      "urban",
+      "swamp"
+    ],
+    "WBtW": [
+      "forest",
+      "swamp",
+      "grassland"
+    ],
+    "BGG": [
+      "hill",
+      "mountain",
+      "forest",
+      "grassland"
+    ],
+    "SKT": [
+      "mountain",
+      "hill",
+      "grassland"
+    ],
+    "PotA": [
+      "hill",
+      "mountain",
+      "underdark"
+    ],
+    "SDW": [
+      "coastal",
+      "swamp",
+      "forest"
+    ],
+    "SLW": [
+      "coastal",
+      "hill"
+    ],
+    "DC": [
+      "coastal",
+      "underdark"
+    ],
+    "MOT": [
+      "grassland",
+      "hill",
+      "coastal",
+      "forest"
+    ],
+    "EGW": [
+      "forest",
+      "hill",
+      "grassland"
+    ],
+    "ERLW": [
+      "urban",
+      "forest",
+      "hill"
+    ],
+    "GGR": [
+      "urban"
+    ],
+    "SCC": [
+      "urban",
+      "forest"
+    ],
+    "PSA": [
+      "desert",
+      "grassland"
+    ],
+    "PSD": [
+      "forest",
+      "grassland"
+    ],
+    "PSI": [
+      "forest",
+      "urban",
+      "swamp"
+    ],
+    "PSX": [
+      "forest",
+      "swamp",
+      "coastal"
+    ],
+    "PSZ": [
+      "mountain",
+      "forest",
+      "grassland"
+    ],
+    "PSK": [
+      "urban",
+      "grassland"
+    ],
+    "BGDIA": [
+      "urban",
+      "underdark"
+    ],
+    "CoA": [
+      "underdark"
+    ],
+    "MPP": [
+      "urban",
+      "underdark"
+    ]
+  },
+  "typeHabitatHints": {
+    "beast": [
+      "forest",
+      "grassland",
+      "hill"
+    ],
+    "monstrosity": [
+      "forest",
+      "hill",
+      "grassland",
+      "underdark"
+    ],
+    "aberration": [
+      "underdark",
+      "swamp",
+      "forest"
+    ],
+    "fey": [
+      "forest",
+      "hill",
+      "swamp"
+    ],
+    "plant": [
+      "forest",
+      "swamp",
+      "grassland"
+    ],
+    "ooze": [
+      "underdark",
+      "swamp",
+      "urban"
+    ],
+    "giant": [
+      "hill",
+      "mountain",
+      "forest"
+    ],
+    "humanoid": [
+      "urban",
+      "grassland",
+      "hill",
+      "forest"
+    ],
+    "dragon": [
+      "mountain",
+      "hill",
+      "forest"
+    ],
+    "elemental": [
+      "mountain",
+      "underdark",
+      "swamp"
+    ],
+    "undead": [
+      "underdark",
+      "urban",
+      "forest"
+    ],
+    "construct": [
+      "urban",
+      "underdark"
+    ],
+    "fiend": [
+      "underdark",
+      "urban"
+    ],
+    "celestial": [
+      "mountain",
+      "hill"
+    ],
+    "unknown": []
+  }
+}
