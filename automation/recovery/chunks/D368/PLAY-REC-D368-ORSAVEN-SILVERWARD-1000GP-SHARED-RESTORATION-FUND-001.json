@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001",
+  "base_commit": "ffcdd26868be9e3aea5b2b814dfddd6bee84a14e",
+  "source_checkpoint": "D368-1730-ORSAVEN-ANCIENT-COINS-SOLD-MARA-GIFT-001",
+  "destination_checkpoint": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+  "source_evidence": "Exact player 'Send 1000 gold to Silverward to continuing expenses and Ancestral seat restoration' followed by explicit correction 'She can mix it, all her coin can be used for both Silverward and the ancestorial seat' authorizes actual additional1000gp remittance and standing shared-fund authority for Hessa Marr. At D368~17:30–18:00 Orsaven Exchange, Mara arranges funded1000gp draft payable to Hessa through established commercial correspondence/remittance contacts, accepted into secure forwarding with receipt. No additional fee, new local agreed term not universal tariff. Actual V personal debit100000cp once, purse3758gp5sp6cp→2758gp5sp6cp; principal held in remittance custody until actual receipt/settlement, not already spendable in Hessa's hands. Latest player correction SUPERSEDES prior separate-capital ringfencing/no-cross-use restriction for Hessa's Silverward and Vaishnavi ancestral-seat funds only: all available Hessa-administered money belonging to these two properties, including remaining D338500gp startup capital, realized operating profits, this new contribution upon receipt and later funds under same remit, can be allocated freely to either property, including ordinary continuing expenses, actual obligations, safe commercially viable mine development, access roads and phased ancestral restoration under existing mandate. Maintain shared available liquidity without double counting; attribute actual revenue, expense, liability, asset and internal allocation to correct property for reporting/profitability. Transfers between these two accounts under Hessa's direction need no further V approval and are not revenue or new owner capital. No artificial reserve, fixed split or delay for routine decisions; respect actual cash, due liabilities, lawful access/rights, qualified technical and safety checks, resident rights, archival/guardian preservation and no borrowing without separate authority. Does not authorize use of Blackthorn, Miregate reaches, Western Customs Tower, other separately administered property, V personal funds beyond this actual1000gp, or third-party/client/earmarked custodial assets. Voss coordinates seat work with Hessa but tower's separately controlled cash remains separate. Do not duplicate D338 transfer or report total capital as current cash. Hessa's mandate updated; actual notice of correction/receipt pending, include instruction with remittance. No receipt date, construction, payroll settlement, new contract, appraisal or completed work fabricated. Create linked estates handoff to reconcile source-paired owner debit, remittance and shared pool policy, execute eligible work through actual confirmed cutoff only.",
+  "pending_action": "D368~18:00 Orsaven, V/C/F/Mara together, receipt for funded1000gp additional Silverward/ancestral-seat remittance in Mara custody; draft entrusted to Exchange/forwarder, Hessa receipt/settlement not yet confirmed. V personal purse2758gp5sp6cp after actual single debit; no fee. Latest explicit rule: Hessa may use ALL available funds she administers for Silverward and ancestral seat interchangeably, including residual original500gp startup capital, profits, new contribution once received; separately attribute actual site revenue/expense/liabilities/asset costs and internal allocations without duplicate cash or revenue. No authority over Voss tower or other estate cash. Actual notification/receipt and spending pending; earlier operating work and owner journal unchanged. D331 coins sold245gp and one gifted to Mara; coffer/keepsakes retained25gp, prior gifts preserved. Serpent Dart300gp balance target395, rare offers unheld, future Helm inquiry. Copper Hart three nights through371 prepaid, LR4/6 no further overnight, rations6 feed8 D368 covered, dawn Tamsin accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3; sword/Galepierce, Hadiya quill unattuned, Wasp Needles carried, dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40. Coach/four healthy horses. Sabine holds Cirren reply, V agreed accompany/wait nearby, actual Tobin meeting pending. Four steward packets plus Elara packet forwarding custody, replies pending. Crown1600 and Coris1100 outstanding, toll-fort outcome unconfirmed, D347 sealed counterproposal uncollected. Next V choice evening. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D368-ORSAVEN-ANCIENT-COINS-SALE-MARA-KEEPSAKE-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Explicit authorized funded remittance and owner-directed standing shared-fund policy."
+  },
+  "events": [
+    {
+      "event_id": "D368-SW-AS-CAPITAL-REMIT-1000-001",
+      "accepted": true,
+      "evidence": "1000gp funded draft accepted in Exchange forwarding custody for Hessa; actual V debit100000cp once, no fee; receipt by Hessa pending.",
+      "before": "V purse3758gp5sp6cp",
+      "after": "V purse2758gp5sp6cp; remittance principal1000gp in transit.",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "data/estate/events.csv",
+        "data/estate/operational-checkpoint.csv",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D368-HESSA-SW-AS-SHARED-FUNDS-RULING-001",
+      "accepted": true,
+      "evidence": "Exact user 'She can mix it, all her coin can be used for both Silverward and the ancestorial seat' overrides ringfencing for these two properties. Actual expenses/revenues separately attributed; no double-counting or authority over other funds.",
+      "before": "Silverward startup and seat restoration funding restricted to prior separate designated scopes.",
+      "after": "Hessa's available Silverward and seat funds fully interchangeable under standing mandate; all actual obligations and funding gates remain.",
+      "owner_paths": [
+        "campaign/continuity/rules-estate-economy.md",
+        "data/estate/README.md",
+        "data/estate/operational-checkpoint.csv",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
