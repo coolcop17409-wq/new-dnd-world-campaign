@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D375-UPPER-MIREGATE-EBLIS-SLAIN-001",
+  "base_commit": "d14d1ab934618b5733ac0ab676f0ade7b67834fa",
+  "source_checkpoint": "D375-2030-UPPER-MIREGATE-FENAR-EXPOSES-EBLIS-ILLUSION-001",
+  "destination_checkpoint": "D375-2031-UPPER-MIREGATE-EBLIS-SLAIN-COMBAT-COMPLETE-001",
+  "source_evidence": "Exact player 'sigh, kill the bird Standard combat procedures roll for me' authorizes lethal combat against exposed Eblis, ordinary V tactical actions and delegated dice; does not grant unrelated limited feature expenditure, spending or speech. D375~20:30 upper Miregate moored BARGE01. Both sides aware, no surprise. V/C aboard x0, Fenar shallows x20, Eblis x50. Creature verified 2014 ToA p219 AC13 HP26 Dex+3 Wis+2, see https://onyx5e.com/en/bestiary/eblis/. Initiative actual receipt1b20a2445fa6206327b389be565e67c7: V20+5=25, C10+2=12, F7+2=9, Eblis1+3=4. Mara/crew protect horses aboard and do not participate in attacks. R1 V uses ordinary movement around lashed coach on deck, breaks line of sight behind its solid body, BA Cunning Action Hide d20(16)+11=27 vs PP14 succeeds. Peeks out and throws main Psychic Blade within60ft at visible Eblis, advantage20,10 keep natural20 (+9=29), crit; damage 2d6(4,3)+Dex4+critical Sneak Attack4d6(2,1,3,6)=23 psychic, HP26→3. Attack reveals V, no other V movement/feature/spell/attack, no resource expenditure, BA/action spent. C independently casts Toll the Dead from deck within60, Eblis WIS16+2=18/DC16 succeeds, no damage, no spell slot or Spiritual Weapon expended against nearly dead lone target. F independently moves from waterline x20 onto bank to x45 within5ft Eblis, 25ft within movement40, chooses Reckless ordinary greataxe mechanically, attack adv12,19 keep19+8=27 hits AC13, d12(3)+STR5=8 slashing, Eblis3→0 slain. No Rage/Shift/MP expended, no second attack rolled. All combat action and damage rolls actual receipt94af4ec342991406b48914aa50ea198a. Combat ends before Eblis turn, no enemy spells or attacks, no injury, no automatic treasure or search. F independently returns safely across shallows to boat after fight, active swim40 and underwater breathing retained, no new roll; crew remain moored, no further encounter, rest, or passage yet. Bird corpse on bank x50, no loot claimed, no casket exists. No significant limited resource expenditure or damage; upcoming overnight eligible if actually completed, no rest inferred. Existing owner reconciliation backlog blocks overlapping boundary; preserve accepted combat chunk and no false sync claim.",
+  "pending_action": "D375~20:31 upper Miregate rural sheltered mooring, one Eblis slain in R1, corpse on bank ~50ft from deck, illusory casket no real treasure; no looting/search. Fenar back aboard with greataxe, V/C/Mara and three crew, four horses/coach secure. All alive and uninjured, combat ended, no initiative. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive, cloak+Luckstone attuned2/3 sword/Galepierce carried, dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration. F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing, THP0, Reckless exposure expires next turn/seconds, no active combat. Supplies6/8, purse2250gp6cp, LR0/6, second night not completed, Tamsin375 accounted, Meret ready1/1. Reedbed crew accrued12gp D373–375 unchanged. D375 random encounter used, upper landing D376 anticipated subject conditions. No new payments, rewards, rests, correspondence, or travel. Next V choice after kill. NO river connection Orsaven–Miregate. Other obligations unchanged, owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D375-FENAR-SWIM-ADAPTATION-EBLIS-ILLUSION-EXPOSED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "1b20a2445fa6206327b389be565e67c7",
+        "rolls": [
+          {
+            "id": "D375.Eblis.initiative.V",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D375.Eblis.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D375.Eblis.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D375.Eblis.initiative.Eblis",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "94af4ec342991406b48914aa50ea198a",
+        "rolls": [
+          {
+            "id": "D375.Eblis.R1.V.hide",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D375.Eblis.R1.V.psychic_blade_attack",
+            "sides": 20,
+            "faces": [
+              20,
+              10
+            ]
+          },
+          {
+            "id": "D375.Eblis.R1.V.psychic_blade_damage",
+            "sides": 6,
+            "faces": [
+              4,
+              3
+            ]
+          },
+          {
+            "id": "D375.Eblis.R1.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              2,
+              1,
+              3,
+              6
+            ]
+          },
+          {
+            "id": "D375.Eblis.R1.Cirren.toll_the_dead_Wis_save",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D375.Eblis.R1.Fenar.reckless_axe_1",
+            "sides": 20,
+            "faces": [
+              12,
+              19
+            ]
+          },
+          {
+            "id": "D375.Eblis.R1.Fenar.axe_damage_1",
+            "sides": 12,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D375-UPPER-MIREGATE-EBLIS-COMBAT-R1-SLAIN-001",
+      "accepted": true,
+      "evidence": "Exact player 'sigh, kill the bird Standard combat procedures roll for me' authorizes lethal combat against exposed Eblis, ordinary V tactical actions and delegated dice; does not grant unrelated limited feature expenditure, spending or speech. D375~20:30 upper Miregate moored BARGE01. Both sides aware, no surprise. V/C aboard x0, Fenar shallows x20, Eblis x50. Creature verified 2014 ToA p219 AC13 HP26 Dex+3 Wis+2, see https://onyx5e.com/en/bestiary/eblis/. Initiative actual receipt1b20a2445fa6206327b389be565e67c7: V20+5=25, C10+2=12, F7+2=9, Eblis1+3=4. Mara/crew protect horses aboard and do not participate in attacks. R1 V uses ordinary movement around lashed coach on deck, breaks line of sight behind its solid body, BA Cunning Action Hide d20(16)+11=27 vs PP14 succeeds. Peeks out and throws main Psychic Blade within60ft at visible Eblis, advantage20,10 keep natural20 (+9=29), crit; damage 2d6(4,3)+Dex4+critical Sneak Attack4d6(2,1,3,6)=23 psychic, HP26→3. Attack reveals V, no other V movement/feature/spell/attack, no resource expenditure, BA/action spent. C independently casts Toll the Dead from deck within60, Eblis WIS16+2=18/DC16 succeeds, no damage, no spell slot or Spiritual Weapon expended against nearly dead lone target. F independently moves from waterline x20 onto bank to x45 within5ft Eblis, 25ft within movement40, chooses Reckless ordinary greataxe mechanically, attack adv12,19 keep19+8=27 hits AC13, d12(3)+STR5=8 slashing, Eblis3→0 slain. No Rage/Shift/MP expended, no second attack rolled. All combat action and damage rolls actual receipt94af4ec342991406b48914aa50ea198a. Combat ends before Eblis turn, no enemy spells or attacks, no injury, no automatic treasure or search. F independently returns safely across shallows to boat after fight, active swim40 and underwater breathing retained, no new roll; crew remain moored, no further encounter, rest, or passage yet. Bird corpse on bank x50, no loot claimed, no casket exists. No significant limited resource expenditure or damage; upcoming overnight eligible if actually completed, no rest inferred. Existing owner reconciliation backlog blocks overlapping boundary; preserve accepted combat chunk and no false sync claim.",
+      "before": "Eblis26HP on bank, Fenar shallows, no initiative, V commands lethal combat.",
+      "after": "Eblis slain R1 by V23 psychic plus Fenar8 slashing; Cirren cantrip save succeeded; all party aboard unharmed, no resources spent, no loot/search/rest or travel.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
