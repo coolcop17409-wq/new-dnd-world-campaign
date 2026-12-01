@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D368-ORSAVEN-ANCIENT-COINS-SALE-MARA-KEEPSAKE-001",
+  "base_commit": "651ce040ce85a39de95c79e29d5d288afc7e5542",
+  "source_checkpoint": "D368-1710-ORSAVEN-SURPLUS-SOLD-VALUABLES-APPRAISED-001",
+  "destination_checkpoint": "D368-1730-ORSAVEN-ANCIENT-COINS-SOLD-MARA-GIFT-001",
+  "source_evidence": "Exact player 'Sell the ancient coins except 1 for Mara' authorizes sale of the remaining D331 Silverward historical coffer coin collection except one coin gifted to Mara, not sale of coffer, other keepsakes, original documents or Mara's two prior gifted coins. D368~17:10–17:30 Orsaven, Mara selects one ordinary historical coin willingly; local antiquarian Quillan values it at5gp as part of already appraised250gp coin collection, consistent with comparable ancient North Thorn silver coin sale at5gp each; newly adjudicated individual appraisal, no assertion of exact previously unrecorded collection count or denomination. Buyer agrees full remaining245gp collectible valuation and receives all other coins from this specific collection, pays245gp to V once. No additional bargaining requested or contested check, no fee, no fabricated official title finding, no disclosure of unrelated private provenance or artifacts. V personally gifts the single reserved coin to Mara, now her own third distinct gifted historical coin (prior Eastwatch and North Thorn gifts retained), not one of V's liquid assets. Coffer and nonmagical keepsakes group appraised25gp remains intact in Mara's custodial care, two metal leaves/ceramic container and other archival evidence retained. D331 original group metal estimate180gp included in250gp appraisal, not additional proceeds. Personal purse3513gp5sp6cp→3758gp5sp6cp (+24500cp, 351356→375856cp); no other financial, equipment, rest, quest or custody changes.",
+  "pending_action": "D368~17:30 Orsaven Copper Hart, V/C/F/Mara together. D331 Silverward historical coin collection sold in entirety except one coin gifted to Mara (5gp appraisal); actual245gp received once, purse3758gp5sp6cp. Mara retains three distinct gifted ancient coins, original coffer/other keepsakes25gp appraised in custodial care, historical records and other artifacts preserved. Cirren previous spare shield sold5gp to his personal funds, V/C/F equipped gear and magic unchanged. Known magic acquisition-reference3518gp, component425gp, Serpent Dart balance300 target395, rare offers unheld, future Helm inquiry. Three nights D368→371 prepaid, no overnight elapsed, LR4/6, rations6 feed8 D368 inn covered, dawn Tamsin accounted. V48/48 AC19 HD7/7(3d10+4d8) MP7/7 Sup4/4 Psi6/6 PastLife3/3 PsiRecovery1/1 AS1/1 SW1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce Hadiya quill unattuned Wasp Needles carried dice delegated. C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 CLIMB40. Coach/four healthy horses. Sabine holds Cirren reply to Tobin, V agrees accompany/wait nearby, actual meeting date pending. Four steward packets plus Elara packet in forwarding custody, replies pending. Crown1600 and Coris1100 pending, toll-fort unconfirmed, D347 diplomatic counterproposal uncollected. Next V choice evening/downtime etc; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Authorized routine sale at established appraisal, mutually willing buyer and gift recipient."
+  },
+  "events": [
+    {
+      "event_id": "D368-SILVERWARD-ANCIENT-COINS-SALE-MARA-GIFT-001",
+      "accepted": true,
+      "evidence": "Exact player 'Sell the ancient coins except 1 for Mara' authorizes sale of the remaining D331 Silverward historical coffer coin collection except one coin gifted to Mara, not sale of coffer, other keepsakes, original documents or Mara's two prior gifted coins. D368~17:10–17:30 Orsaven, Mara selects one ordinary historical coin willingly; local antiquarian Quillan values it at5gp as part of already appraised250gp coin collection, consistent with comparable ancient North Thorn silver coin sale at5gp each; newly adjudicated individual appraisal, no assertion of exact previously unrecorded collection count or denomination. Buyer agrees full remaining245gp collectible valuation and receives all other coins from this specific collection, pays245gp to V once. No additional bargaining requested or contested check, no fee, no fabricated official title finding, no disclosure of unrelated private provenance or artifacts. V personally gifts the single reserved coin to Mara, now her own third distinct gifted historical coin (prior Eastwatch and North Thorn gifts retained), not one of V's liquid assets. Coffer and nonmagical keepsakes group appraised25gp remains intact in Mara's custodial care, two metal leaves/ceramic container and other archival evidence retained. D331 original group metal estimate180gp included in250gp appraisal, not additional proceeds. Personal purse3513gp5sp6cp→3758gp5sp6cp (+24500cp, 351356→375856cp); no other financial, equipment, rest, quest or custody changes.",
+      "before": "Original historical coin lot250gp appraised in Mara custody; V purse3513gp5sp6cp.",
+      "after": "Remaining collection sold245gp, one coin gifted Mara5gp appraised, V purse3758gp5sp6cp. Coffer/keepsakes and records preserved.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/npcs.md",
+        "trackers/csv/v/v-inventory.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
