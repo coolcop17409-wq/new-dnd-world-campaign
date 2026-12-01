@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001",
+  "base_commit": "72d10bf1e50faeb3e82559220d8289f11e585ba4",
+  "source_checkpoint": "D383-1600-RETHWYN-SEVERIN-SIGNED-ASSENT-RECEIVED-001",
+  "destination_checkpoint": "D384-1200-CAERETH-ROAD-ORC-RAID-DECISION-001",
+  "source_evidence": "Exact player 'Yes tree are stronger together. Lets got to Caereth tomorrow as well' accepts ratification of the previously presented signed consent-based three-House association and directs next-morning ordinary journey to Caereth. D383~16:00–17:00 Rethwyn manor, V and Elara sign counterparts of the agreed principles; Severin's signed assent already received, no new negotiation or check. Private association of Houses Vaishnavi, Severin, Rethwyn effective by all three heads' express assent. V senior coordinating chair, each retains separate title, identity, property, finances, staff, internal authority and lawful obligations, each one consultative council voice; agreed intelligence, trade and diplomatic cooperation and case-specific mutual defense; actual consent of affected houses required for binding military/fiscal/treaty/property commitments, no fealty, forced levy or false express claim of collective authorization. Elara authorized as Caereth representative of mutually agreed association positions alongside separate D315 Vaishnavi representation and independent Rethwyn authority. No sovereign recognition, royal office, legal title merger, property/coin transfer, or Crown acceptance. Elara retains original signed counterpart set in household custody; V receives authenticated counterpart/copy of all three assents, Cirren can retain copy as document custodian; Elara's clerk prepares certified copy for Edric/Severin through existing priority commercial post, accepted into household outgoing custody D383, no actual dispatch or delivery yet and no personal fee. Elara independently agrees to accompany party to city residence, provides own horse/provisions and one extra travel day of ordinary packed provisions for party (3 ration-person-days and4 horse-feed animal-days) from household hospitality, freely offered, no V purchase or estate charge; sufficient for two-day planned leg. D383→384 actual quiet secure hosted night adds2 weighted LR units2→4/6; all resources/HP/HD already full, no feature spend. D384 dawn routine Tamsin contact and both stones recharge, no specific new remote report. Depart ~08:00 D384 normal coach pace on established 1.5–2-day Rethwyn–Caereth road (geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 and D313–314 actual route), plan2 days random encounter cap1 day, ordinary trade road daytime1–15/exposed night1–7. Actual visible RNG batch003a1ae167840d1bbaa70a5d6b7bc114 D384 occurrence5, type53 humanoid/organized predator. Before identity draw context-eligible regional table based on random-encounter-catalogue.md @cc07d27238d415112b8f8fa52dafc700d81438d6 and Crownsunder culture: 01–12 Gnoll hunters VGM;13–22 gnoll flesh gnawers VGM;23–32 hobgoblin patrol/war band MM/VGM;33–40 orc hunters/raiders MM;41–49 goblin/worg hunting MM;50–58 bugbear-led robbers MM;59–66 rogue mercenary archers VGM;67–74 veteran deserters MM;75–81 harengon brigands WBtW;82–87 satyr thornbearers MOT;88–94 displaced lizardfolk MM/GoS;95–100 bounty company MM. Actual receipt cb334ea31981fb59390c88c23f458f37 face37 independent orc raiding band attacking stock-driving party, no state or racial affiliation inferred. Actual severity receipt d7ffc3f65e8a9d29267f53e6123d1012 face21 manageable; fix finite 5 ordinary Orcs CR1/2 + one Orog CR2 leader, no additional reinforcements, published 2014 MM pp246–247 profiles verified: Orc AC13 HP15 initiative+1 speed30 PP10 darkvision60, greataxe+5 d12+3, javelin+5 d6+3 range30/120, Aggressive BA move toward visible hostile creature; Orog AC18 HP42 initiative+1 speed30 PP10 darkvision60, two greataxe attacks +6 d12+4 or javelin+6 d6+4 range30/120, same Aggressive. Actual threat at D384~12:00 after ~12 route miles: raiders trying to seize livestock and forcibly subdue two adult drovers, no affiliation to V plots, no casualties/damage rolled or adjudicated in current scene, two drovers alive (one pinned beside wagon wheel, other behind wagon), four cattle tethered beyond. Party sees through road bend from safe distance; no surprise/initiative, no automatic hostile action against V yet. Local coordinates feet from halted coach x0 along road toward stock cart x70,y0, roadside hedges y±15. V/C/Mara/F/Elara near coach x0, Fenar reins, orc A x55,y-10, B x60,y10, C x70,y-5 near drover, D x78,y10 and E x85,y-10 near cattle; Orog x65,y5 near wagon, wagon grants half/full cover where obstructing, hedges conceal movement. Initial nearest raider ~55ft, leader~65ft, no guaranteed hiding or attack. Raiders occupied with coercion/theft, unaware of party's exact intent; they want livestock and quick escape, may fight interference or withdraw if losses, do not guarantee outcomes. Elara independently draws her blade and chooses to protect Mara/coach/horses unless actual need, no combat stats/participation assumed; V chooses intervention/approach/avoid. Standard D384 supplies allocated once 3 ration/4 feed, from3/4 +3/4 household provision→6/8→3/4; no purse change. D384 random encounter day used (cap1), no D384 night check or D385 travel roll; no rest or onward travel yet. D383 other news retained; no unrelated estate/Crown payment or quest outcome inferred. Existing owner reconciliation backlog, no overlapping boundary.",
+  "pending_action": "D384~12:00 ordinary Rethwyn–Caereth road, ~12 miles since manor, planned2-day trip to Caereth. Ratified private Three-House Association effective D383, V coordinating chair, autonomy and explicit consent preserved; Elara represents agreed interests in Caereth; V retains signed-assent counterpart, Elara originals, Edric certified copy in household outgoing custody, no actual post/delivery, no public recognition. V/C/F/Mara/Elara near halted coach at road bend x0, four healthy V horses plus Elara's own provisioned horse. Visible finite raiding band five Orcs (A x55,-10 B x60,10 C x70,-5 D x78,10 E x85,-10; each HP15 AC13 speed30) and Orog leader x65,5 HP42 AC18 speed30; two living drovers beside/behind wagon x70,0; four cattle beyond. Orcs Aggressive BA toward visible hostile, axe+5 d12+3/javelin+5 d6+3 range30/120; Orog two axe+6 d12+4/javelin+6 d6+4; PP10 initiative+1 each. Wagon and roadside hedge cover; nearest~55ft, leader~65ft, no surprise/initiative/attacks yet. Elara guarding coach with Mara; V next decision. D384 encounter occurrence5/type53/id37/severity21, one day used planned cap1; no night check, no D385 rolls. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive, cloak+Luckstone attuned2/3 sword/Galepierce carried, dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 Rage4/4 Shift3/3 inactive MP6/6 HD6/6 SWIM40 underwater breathing THP0. LR4/6 after hosted night, supplies3/4 after D384 allocation (1 day), purse2250gp6cp. Tamsin384 accounted, Meret ready1/1. Crown1600 approved payment order not collected, bilateral proposal under review, Coris1100 unpaid, inspections complete but no deeds, Hessa1000 settled373, BARGE01 at Miregate, Serpent Dart300 balance target395. NO Orsaven–Miregate connection. No time/expense/mission beyond authorized ratification and travel. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D383-RETHWYN-SEVERIN-ASSOCIATION-REPLY-RECEIVED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "003a1ae167840d1bbaa70a5d6b7bc114",
+        "rolls": [
+          {
+            "id": "D384.Rethwyn_Caereth.day_encounter",
+            "sides": 100,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D384.Rethwyn_Caereth.day_encounter_type",
+            "sides": 100,
+            "faces": [
+              53
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "cb334ea31981fb59390c88c23f458f37",
+        "rolls": [
+          {
+            "id": "D384.Rethwyn_Caereth.humanoid_identity",
+            "sides": 100,
+            "faces": [
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "d7ffc3f65e8a9d29267f53e6123d1012",
+        "rolls": [
+          {
+            "id": "D384.Rethwyn_Caereth.orc_raiding_band.severity",
+            "sides": 100,
+            "faces": [
+              21
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001",
+      "accepted": true,
+      "evidence": "V expressly accepts signing with Elara and existing Severin assent. Private association effective with agreed consent-based limits; V senior chair, Elara agreed interests representative; counterpart custody and Edric outgoing copy recorded, no royal recognition or costs.",
+      "before": "Severin signed assent received; V/Elara ratification pending.",
+      "after": "Three heads assented, private association effective, no automatic binding obligations on individual houses.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md",
+        "world/politics/human-states.md"
+      ]
+    },
+    {
+      "event_id": "D384-RETHWYN-HOSTED-NIGHT-CAERETH-DEPARTURE-001",
+      "accepted": true,
+      "evidence": "D383 secure hosted night adds2 LR units2→4; Elara willingly accompanies, supplies3/4 supplement, D384 travel3/4 allocation, no personal cost. Dawn contacts accounted, departure08:00, 12mi by noon.",
+      "before": "D383 afternoon LR2/6 supplies3/4.",
+      "after": "D384 noon LR4/6 supplies3/4, party en route.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D384-CAERETH-ROAD-ORC-RAID-OBSERVED-001",
+      "accepted": true,
+      "evidence": "Actual occurrence5/type53/identity37/severity21, five orcs and one orog fixed, two drovers threatened, cattle/wagon and actual geometry, no combat or V choice yet.",
+      "before": "Party traveling ordinary trade road.",
+      "after": "Halted at visible raid, V decision pending, no damage or combat yet.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
