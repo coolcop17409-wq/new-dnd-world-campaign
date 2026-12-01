@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001",
+  "base_commit": "9482430ea1ce70f76bdf18fdbbc4689c71793e77",
+  "source_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+  "destination_checkpoint": "D370-WEST-COMMON-R3-V-TURN-TWO-LEUCROTTAS-DEAD-001",
+  "source_evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+  "pending_action": "D370~15:10+, WEST-COMMON R3 V17 turn. Init F22 R3 completed, V17 CURRENT, L1 south13, L3 dead12, C5, L2 dead3. Coordinates ft xE yN: V(47.3,47.6) AC19 HP48/48; action/BA/move30/reaction refreshed. L1(40,50) AC14 HP44/67 (~7.7ft from V, ~7.1ft C, no ally within5 at current geometry), reaction ready, in C SG aura, intends escape when own turn after seeing two allies killed; actual outcome pending. C(35,55) HP51/51 AC19 slots4/3/2 CD2/2, SG concentration DC16 3d8 radiant radius15, V/F/Nell/ewes excluded. F(60,35) HP47/59 +6THP, AC16 Rage3/4 active claws, Shift2/3 active1min starting R3, MP6/6 CLIMB40, Reckless exposure until R4, reaction ready. L2 corpse(80,30), L3 corpse(65,40) with Galepierce still lodged recoverable. All six ewes alive at(60,30), Nell west gate(0,30), Mara Copper Hart. V Sup3/4 MP7/7 Psi6/6 PastLife3/3 PsiRecovery1/1 AS0/1 SW1/1 HD7/7 freeWhispers0/1; Whispers to C/F until18:10, cloak+Luckstone attuned2/3. No hidden status; L1 just outside melee range, no current close-hostile disadvantage, use actual reach/line geometry. Psychic ready main allowed per D308. Purse2250gp6cp supplies21/28, LR0/6 after wilderness combat, last prepaid night370→371, Tamsin370 accounted. All other campaign status unchanged. Combat still active; no owner sync.",
+  "depends_on": [
+    "PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "34a10fe31a3e28903931698c73c890f4",
+        "rolls": [
+          {
+            "id": "D370.west_common.R2.V.melee_psychic_blade.L1.attack",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.V.melee_psychic_blade.L1.damage",
+            "sides": 6,
+            "faces": [
+              1,
+              4
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L1.spirit_guardians.Wis",
+            "sides": 20,
+            "faces": [
+              13
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L1.spirit_guardians.damage",
+            "sides": 8,
+            "faces": [
+              8,
+              5,
+              1
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L1.bite.Cirren.attack",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L1.hooves.Cirren.attack",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L1.toll_the_dead.Wis",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.V.readied_psychic_blade.L2.attack",
+            "sides": 20,
+            "faces": [
+              17
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.V.readied_psychic_blade.L2.damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.V.readied_psychic_blade.L2.sneak",
+            "sides": 6,
+            "faces": [
+              5,
+              2
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L2.bite.Fenar.attack",
+            "sides": 20,
+            "faces": [
+              9,
+              3
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L2.hooves.Fenar.attack",
+            "sides": 20,
+            "faces": [
+              1,
+              12
+            ]
+          },
+          {
+            "id": "D370.west_common.R2.L2.hooves.Fenar.damage",
+            "sides": 6,
+            "faces": [
+              4,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "4ac1547024456e5845758aaf27be4fad",
+        "rolls": [
+          {
+            "id": "D370.west_common.R3.Fenar.double_claw_rend_greataxe.L2.adv",
+            "sides": 20,
+            "faces": [
+              1,
+              6
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.double_claw_rend_greataxe.damage",
+            "sides": 12,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.beast_claw.L2.adv",
+            "sides": 20,
+            "faces": [
+              11,
+              6
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.beast_claw.L2.damage",
+            "sides": 6,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.extra_beast_claw.L2.adv",
+            "sides": 20,
+            "faces": [
+              7,
+              15
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.extra_beast_claw.L2.damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.longtooth_fang_shift.L2.adv",
+            "sides": 20,
+            "faces": [
+              11,
+              18
+            ]
+          },
+          {
+            "id": "D370.west_common.R3.Fenar.longtooth_fang_shift.damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001",
+      "accepted": true,
+      "evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+      "before": "R2 V17, L1 67HP adjacent, AS1/1, V reaction available.",
+      "after": "L1 58HP after V9, V moves30ft, AS0/1, readied L2 attack.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D370-WEST-COMMON-R2-SG-ENEMY-TURNS-V-READY-001",
+      "accepted": true,
+      "evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+      "before": "L1 58HP L2 67HP, F51HP, C51HP, SG active, V ready attack.",
+      "after": "L1 44HP, L2 53HP, F47HP, C51HP, SG retained, V reaction spent; R3 starts.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv",
+        "campaign/continuity/campaign-state.md"
+      ]
+    },
+    {
+      "event_id": "D370-WEST-COMMON-R3-FENAR-KILLS-L2-SHIFT-001",
+      "accepted": true,
+      "evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+      "before": "R3 F22, L2 53HP, F47HP Shift3/3.",
+      "after": "L2 killed, F47HP+6THP Shift2/3 active, six ewes alive, V R3 next.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
