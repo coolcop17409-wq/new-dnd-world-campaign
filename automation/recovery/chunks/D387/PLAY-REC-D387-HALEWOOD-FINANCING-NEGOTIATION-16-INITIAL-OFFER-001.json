@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D387-HALEWOOD-FINANCING-NEGOTIATION-16-INITIAL-OFFER-001",
+  "base_commit": "ef1f58d73cbb38245d7c4b83611d34571d2c261f",
+  "source_checkpoint": "D387-0900-CAERETH-HALEWOOD-REVISED-STRATEGIC-HELM-OFFER-001",
+  "destination_checkpoint": "D387-0910-CAERETH-HALEWOOD-FINANCING-INITIAL16-PENDING-001",
+  "source_evidence": "Exact player: 'I will be honest Master Halewood. We will not be able to afford this helm even after restoration for at least 2 years. But I want to offer you a way we can repay this debt. If you allow those terms. And try to convince him for a long term payment at the best rate/deal.' Authorizes negotiation, not acceptance, credit signature, pledge, down payment or limited V resource use. Halewood considers financing the 18000gp restored acquisition under existing recovery partnership. Elara independently provides meaningful negotiation Help (credible explanation of staged noble-house revenues without unverified estate forecast, pledge or guarantee); Cirren voluntarily gives legal Guidance before discussion, no spell slot, consumed on check; V delegated dice, proficient Persuasion+6 +Luckstone1. Fixed before RNG: total<15 no firm financing;15–19 3000gp at successful restored handover, 15000gp balance over2 campaign years,6% annual simple interest on outstanding principal;20–23 zero down,3 years,4% annual outstanding;24–27 zero down,4 years,2% annual outstanding;28+ zero down,4 years,0%. All tiers equal principal installments every90 campaign days, first due90 days after actual functioning handover, conditional on mutually accepted restoration and sale agreement, helm alone security, no lien on other property. Genuine visible Python secrets receipt655fee124282d17c2debd3b5b425a758: adv d20 faces5,2 keep5 +7 +Guidance4=16. Initial result meets DC15, not20/24/28. Initial offered terms: no pre-expedition deposit, 3000gp only at successful restoration/handover, then eight quarterly principal installments1875gp plus1.5% per quarter on opening principal (first interest225gp, first total2100gp; declining interest, total interest approximately1012.50gp before any copper rounding). Debt does not arise before accepted contract and actual restored delivery. Upon separately agreed handover/payment terms V may possess/use/attune; retained title/security interest in helm alone pending payoff, ordinary agreed default notice and cure/settlement, no seizure of estates, no magical revocation, no other commitments. Precise credit documentation and default provisions would be settled before acceptance, no new fee. Halewood acknowledges V's existing resources and is reluctant to extend more generous unsecured credit; does not demand guarantee or make repayment certainty claim. This is a provisional initial result, player may elect Commanding Presence (Battle Master4/4, d8) on same original check before final acceptance, or other legally eligible augmentation under current campaign rules; no new d20, no automatic limited resource expenditure. Higher-tier initial thresholds not met; no automatic Psi-Bolstered Knack for a successful baseline check. All V resources remain full, Guidance resolved. D387~09:10 same study, V decision pending. Previous 12000gp as-is and 18000gp conditional outright partnership offer remain; no accepted financing, purchase, expedition departure, gold, title, resource, supplies or other state changes. Existing owner reconciliation pending; no overlapping boundary.",
+  "pending_action": "D387~09:10 Halewood's Caereth study with V/Elara/Mara/Cirren/Fenar. Original authentic dormant helm and recovery partnership as revised; owner indicative restored30000gp/as-is12000gp/partnership purchase18000gp. Financing Persuasion16, adv5,2 +7 +Guidance4, receipt655fee124282d17c2debd3b5b425a758. Predeclared tiers15=3000 down at working handover +2yr6% on15000 principal;20=zero down3yr4%;24=zero down4yr2%;28=zero down4yr0%. Current initial offer tier15, eight quarterly principal1875 plus1.5% on remaining opening principal, first due90 days post-handover, first2100gp, no pre-expedition deposit, helm alone security. No financing/purchase accepted, no debt or down payment. V may explicitly authorize eligible augmentation (Commanding Presence d8, superiority4/4) on same check, or negotiate/decline; no reroll or forced use. No expedition acceptance or departure; route/site readiness pending. Purse3838gp1sp6cp, supplies21/28, LR2/6, Tamsin387 accounted Meret ready1/1. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Crown commission paid1800/1800, V knows private CIRCLE-CAERETH-CROWN-ARRIVAL-001 sequence, planned arrivals coordinate security; recognition pending, confidential reply outgoing custody actual dispatch/delivery/talk date unestablished, case-by-case operations only. Coris1100 unpaid, Ossent Silverward/tower/seat reports complete383 deeds pending. Bag399 Serpent's Fang2400 Rod350 conditional Boots399 conditional unchanged, Serpent Dart300 balance target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D387-HALEWOOD-ECONOMIC-INTERACTION-REDO-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "655fee124282d17c2debd3b5b425a758",
+        "rolls": [
+          {
+            "id": "D387.V.Halewood.financing.persuasion_adv",
+            "sides": 20,
+            "faces": [
+              5,
+              2
+            ]
+          },
+          {
+            "id": "D387.V.Halewood.financing.guidance",
+            "sides": 4,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D387-HALEWOOD-LONG-TERM-FINANCE-INITIAL-PERSUASION16-001",
+      "accepted": true,
+      "evidence": "Exact player: 'I will be honest Master Halewood. We will not be able to afford this helm even after restoration for at least 2 years. But I want to offer you a way we can repay this debt. If you allow those terms. And try to convince him for a long term payment at the best rate/deal.' Authorizes negotiation, not acceptance, credit signature, pledge, down payment or limited V resource use. Halewood considers financing the 18000gp restored acquisition under existing recovery partnership. Elara independently provides meaningful negotiation Help (credible explanation of staged noble-house revenues without unverified estate forecast, pledge or guarantee); Cirren voluntarily gives legal Guidance before discussion, no spell slot, consumed on check; V delegated dice, proficient Persuasion+6 +Luckstone1. Fixed before RNG: total<15 no firm financing;15–19 3000gp at successful restored handover, 15000gp balance over2 campaign years,6% annual simple interest on outstanding principal;20–23 zero down,3 years,4% annual outstanding;24–27 zero down,4 years,2% annual outstanding;28+ zero down,4 years,0%. All tiers equal principal installments every90 campaign days, first due90 days after actual functioning handover, conditional on mutually accepted restoration and sale agreement, helm alone security, no lien on other property. Genuine visible Python secrets receipt655fee124282d17c2debd3b5b425a758: adv d20 faces5,2 keep5 +7 +Guidance4=16. Initial result meets DC15, not20/24/28. Initial offered terms: no pre-expedition deposit, 3000gp only at successful restoration/handover, then eight quarterly principal installments1875gp plus1.5% per quarter on opening principal (first interest225gp, first total2100gp; declining interest, total interest approximately1012.50gp before any copper rounding). Debt does not arise before accepted contract and actual restored delivery. Upon separately agreed handover/payment terms V may possess/use/attune; retained title/security interest in helm alone pending payoff, ordinary agreed default notice and cure/settlement, no seizure of estates, no magical revocation, no other commitments. Precise credit documentation and default provisions would be settled before acceptance, no new fee. Halewood acknowledges V's existing resources and is reluctant to extend more generous unsecured credit; does not demand guarantee or make repayment certainty claim. This is a provisional initial result, player may elect Commanding Presence (Battle Master4/4, d8) on same original check before final acceptance, or other legally eligible augmentation under current campaign rules; no new d20, no automatic limited resource expenditure. Higher-tier initial thresholds not met; no automatic Psi-Bolstered Knack for a successful baseline check. All V resources remain full, Guidance resolved. D387~09:10 same study, V decision pending. Previous 12000gp as-is and 18000gp conditional outright partnership offer remain; no accepted financing, purchase, expedition departure, gold, title, resource, supplies or other state changes. Existing owner reconciliation pending; no overlapping boundary.",
+      "before": "18000gp restored partnership price, no credit terms.",
+      "after": "Initial persuasion16/DC15; conditional two-year financing at6%,3000 down on working handover, other tiers not met, same-check augmentation or decision pending, no actual obligation.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    }
+  ]
+}
