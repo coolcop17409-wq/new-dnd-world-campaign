@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001",
+  "base_commit": "77e4446958920b163db57f7a89da0a43a3df3e99",
+  "source_checkpoint": "D386-2030-CAERETH-FAMILY-LEISURE-DINNER-COMPLETE-001",
+  "destination_checkpoint": "D387-0800-CAERETH-RETHWYN-BREAKFAST-DECISION-001",
+  "source_evidence": "Exact player 'Next day' authorizes ordinary overnight and morning following accepted D386 20:30 family dinner at Rethwyn city residence, not choosing a new quest, item purchase, meeting or political action. Actual quiet secure hosted night D386→387 completes qualifying safe-city Short Rest and adds2 weighted Long Rest units0→2/6; not full Long Rest. All party HP/HD/class pools already full, no optional Second Wind/Psi Recovery use, no spent resources restored or fabricated. Elara household voluntarily provides customary breakfast and horse care; no personal fee, no packed ration/feed consumption. D387 dawn routine Tamsin exchange per standing order accounted, both Sending Stone pairs recharge, no specific business report or additional remote outcome asserted. D387~08:00 party together at breakfast, Mara and Elara interested in visiting Halewood if V chooses; Nera's earned letter still in V custody, no booked appointment, arrival, condition disclosure, price, acquisition/quest acceptance. No Crown recognition decision, confidential reply actual dispatch/delivery/meeting date, Coris reply or Ossent estate deed inferred from mere passage of one night. No roll required for routine safe household night; no random town encounter. No extra spending, magical cast, travel or other change. Existing owner reconciliation pending; no overlapping boundary.",
+  "pending_action": "D387~08:00 Caereth Rethwyn city residence breakfast, V/Elara/Mara/Cirren/Fenar together, coach/four V horses and Elara horse healthy. Secure hosted night D386→387 LR0→2/6, qualifying Short Rest all pools already full, no new full LR. Tamsin387 accounted Meret ready1/1. Purse3838gp1sp6cp, supplies21 ration/28 feed (7 travel days) unchanged. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. V holds Nera's introduction to Rennic Halewood; may choose visit today, no appointment or quest/offer/condition disclosed. Crown frontier commission fully paid1800/1800 (200 advance315+1600 collected386), no receivable/remittance. V personally knows private CIRCLE-CAERETH-CROWN-ARRIVAL-001 sigil sequence, coordinate future planned arrival with security. Three-House recognition recommendation lodged, pending competent decision; V counterpart/Elara originals retained; confidential exploratory reply official outgoing custody, actual dispatch/delivery/talk date not established, V case-by-case operations only. Coris1100 unpaid; Ossent Silverward/tower/seat reports complete383 deeds pending. Bag399 Serpent's Fang2400 Rod350 conditional Boots399 conditional unchanged. Serpent Dart300 balance target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. V next choice after breakfast. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D386-CAERETH-FAMILY-LEISURE-DAY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Routine player-directed secure hosted overnight; no consequential uncertain action or exposed camp."
+  },
+  "events": [
+    {
+      "event_id": "D387-CAERETH-SECURE-HOSTED-NIGHT-001",
+      "accepted": true,
+      "evidence": "Exact player 'Next day' authorizes ordinary overnight and morning following accepted D386 20:30 family dinner at Rethwyn city residence, not choosing a new quest, item purchase, meeting or political action. Actual quiet secure hosted night D386→387 completes qualifying safe-city Short Rest and adds2 weighted Long Rest units0→2/6; not full Long Rest. All party HP/HD/class pools already full, no optional Second Wind/Psi Recovery use, no spent resources restored or fabricated. Elara household voluntarily provides customary breakfast and horse care; no personal fee, no packed ration/feed consumption. D387 dawn routine Tamsin exchange per standing order accounted, both Sending Stone pairs recharge, no specific business report or additional remote outcome asserted. D387~08:00 party together at breakfast, Mara and Elara interested in visiting Halewood if V chooses; Nera's earned letter still in V custody, no booked appointment, arrival, condition disclosure, price, acquisition/quest acceptance. No Crown recognition decision, confidential reply actual dispatch/delivery/meeting date, Coris reply or Ossent estate deed inferred from mere passage of one night. No roll required for routine safe household night; no random town encounter. No extra spending, magical cast, travel or other change. Existing owner reconciliation pending; no overlapping boundary.",
+      "before": "D386~20:30 family dinner complete, LR0/6.",
+      "after": "D387~08:00 breakfast, LR2/6, no other resource change, next V decision.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
