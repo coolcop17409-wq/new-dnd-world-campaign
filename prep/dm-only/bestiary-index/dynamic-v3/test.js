@@ -10,6 +10,7 @@ function testEncounterV3(engine,profiles,context){
   const grick=m.rows.find(f=>f.id==="fauna:grick");
   assert(grick?.variants.some(v=>v.ref==="Grick|MM")&&grick.variants.some(v=>v.ref==="Grick Alpha|MM"),"ordinary Grick and Alpha are independently reachable");
   const g=engine.profilePlan(m,grick.from,grick.situations.rows[0].from);
+  assert(g.table.rows.find(x=>x.sources.rows.some(y=>y.id==="Grick|MM")).weight>g.table.rows.find(x=>x.sources.rows.some(y=>y.id==="Grick Alpha|MM")).weight,"ordinary variant has higher prior than alpha");
   assert(g.table.rows.some(x=>x.sources.rows.some(y=>y.id==="Grick|MM"))&&g.table.rows.some(x=>x.sources.rows.some(y=>y.id==="Grick Alpha|MM")),"both Grick variant ranges positive");
   const rogue=h.rows.find(f=>f.id==="role:rogue_soldiers");
   assert(rogue?.variants.some(v=>v.ref==="Mage|MM"),"organized military template can draw appropriate specialist caster");
@@ -35,11 +36,12 @@ function testEncounterV3(engine,profiles,context){
   assert(rogue.variants.every(v=>sourceSet.has(v.ref)),"all eligible role sources reachable through nonhostile company composition");
   let shapes=new Set(),mixedThree=false,firstRoster=null;
   for(const g of selected.table.rows){engine.verifyRanges(g.sources);for(const s of g.sources.rows){
-    engine.verifyRanges(s.profile.composition);for(const c of s.profile.composition.rows){engine.verifyRanges(c.versions);for(const r of c.versions.rows){
+    engine.verifyRanges(s.profile.composition);for(const top of s.profile.composition.rows){engine.verifyRanges(top.forms);for(const c of top.forms.rows){engine.verifyRanges(c.versions);for(const r of c.versions.rows){
       assert(r.roster.reduce((n,u)=>n+u.count,0)<=4,"finite roster count");
+      assert(r.kind===top.id,"topology mapping");
       shapes.add(r.kind);if(r.kind==="mixed_three")mixedThree=true;
-    }}
-    if(!firstRoster){const c=s.profile.composition.rows[0];firstRoster=engine.selectRoster(selected,{group:g.from,source:s.from,composition:c.from,version:c.versions.rows[0].from});}
+    }}}
+    if(!firstRoster){const t=s.profile.composition.rows[0],c=t.forms.rows[0];firstRoster=engine.selectRoster(selected,{group:g.from,source:s.from,topology:t.from,composition:c.from,version:c.versions.rows[0].from});}
   }}
   assert(shapes.has("solo")&&shapes.has("uniform")&&shapes.has("mixed")&&mixedThree,"multiple topology options including mixed three");
   assert(firstRoster.mechanicsPending,"mechanics gate preserved");
@@ -47,9 +49,42 @@ function testEncounterV3(engine,profiles,context){
   assert(knownBudget.adjustedXP===1900&&knownBudget.medium===2250&&knownBudget.deadly===5100,"actual house design V7 x3 and 2014 multiplier");
   const hs=engine.selectionPlan(h,rogue.from,rogue.situations.rows.find(s=>s.hostility==="conditional").from,{hostile:true,severity:"serious",party:{vLevel:7,participants:3},grouping:{basis:"synthetic military company",maxIndividuals:6,sameFamilyMix:true}});
   assert(!hs.blocked,"serious roster available");
-  for(const g of hs.table.rows)for(const s of g.sources.rows)for(const c of s.profile.composition.rows)for(const r of c.versions.rows)assert(r.screenBand==="serious","no severity substitution");
+  for(const g of hs.table.rows)for(const s of g.sources.rows)for(const top of s.profile.composition.rows)for(const c of top.forms.rows)for(const r of c.versions.rows)assert(r.screenBand==="serious","no severity substitution");
   const impossible=engine.selectionPlan(hp,o.from,o.situations.rows[0].from,{hostile:true,severity:"overwhelming",party:{vLevel:7,participants:3},grouping:{basis:"synthetic solitary individual",maxIndividuals:1,sameFamilyMix:false}});
   assert(!!impossible.blocked&&impossible.table.sides===0,"impossible composition fails closed");
+  // Check complete reachable composition paths in a synthetic singleton
+  // grouping fixture. A real group/hostility/terrain can narrow this later.
+  function compositionWitnesses(pl){
+    const seen=new Set(),pending=[];
+    for(const f of pl.rows)for(const s of f.situations.rows){
+      const hostility=s.hostility==="hostile",bands=hostility?["manageable","serious","deadly","overwhelming"]:[null];
+      for(const severity of bands){
+        const q=engine.selectionPlan(pl,f.from,s.from,{hostile:hostility,severity,party:{vLevel:7,participants:3},grouping:{basis:"synthetic single-actor feasibility probe only",maxIndividuals:1,sameFamilyMix:false}});
+        for(const gr of q.table.rows)for(const src of gr.sources.rows){
+          const top=src.profile.composition.rows[0],form=top.forms.rows[0];
+          const exact=engine.selectRoster(q,{group:gr.from,source:src.from,topology:top.from,composition:form.from,version:form.versions.rows[0].from});
+          assert(exact.roster.length===1&&exact.roster[0].count===1,"reachable full exact-profile roster path");seen.add(exact.anchor);
+        }
+      }
+    }
+    for(const f of pl.rows)for(const v of f.variants)if(!seen.has(v.ref))pending.push(v.ref);
+    assert(!pending.length,"all eligible exact profiles have a full composition witness: "+pending.join(","));
+    return {reachable:seen.size,expected:pl.eligibleExactRefs};
+  }
+  const fullMonster=compositionWitnesses(m),fullHumanoid=compositionWitnesses(h);
+  const gob=plan("humanoid",{...context,admissions:[admitted("Goblin|MM")]});
+  const gf=gob.rows.find(f=>f.id==="people:goblin");
+  const mixed=engine.selectionPlan(gob,gf.from,gf.situations.rows[0].from,{hostile:false,severity:null,party:{vLevel:7,participants:3},grouping:{basis:"synthetic goblin traveling group",maxIndividuals:3,sameFamilyMix:false,pairings:[{anchorRef:"Goblin|MM",supportRef:"Worg|MM",maxCount:2,basis:"synthetic established goblin-worg cooperation"}]}});
+  const gobSource=mixed.table.rows[0].sources.rows[0],top=gobSource.profile.composition.rows.find(x=>x.id==="mixed");
+  assert(top.forms.rows.some(r=>r.versions.rows.some(v=>v.roster.some(u=>u.ref==="Goblin|MM")&&v.roster.some(u=>u.ref==="Worg|MM"))),"grounded mixed-species composition is reachable");
+  const unguided=engine.selectionPlan(gob,gf.from,gf.situations.rows[0].from,{hostile:false,severity:null,party:{vLevel:7,participants:3},grouping:{basis:"synthetic goblin only",maxIndividuals:3,sameFamilyMix:false}});
+  assert(!unguided.table.rows[0].sources.rows[0].profile.composition.rows.some(t=>t.id==="mixed"),"no ungrounded cross-species mixing");
+  const archer=profiles.find(v=>v.ref==="Archer|VGM");
+  const duplicate=engine.plan([...profiles,{...archer,ref:"Archer|SYNTHETIC-REPRINT"}],context,"humanoid");
+  const dr=duplicate.rows.find(f=>f.id===rogue.id);
+  const dt=engine.profilePlan(duplicate,dr.from,dr.situations.rows[0].from).table;
+  const rt=engine.profilePlan(h,rogue.from,rogue.situations.rows[0].from).table;
+  assert(dr.weight===rogue.weight&&duplicate.sides===h.sides&&dt.sides===rt.sides,"additional reprint does not inflate family or variant-group odds");
   const night=audit(plan("monster",{...context,light:"night"}));
   const water=audit(plan("monster",{...context,water:"freshwater",habitats:["grassland","forest","swamp","underwater"],facts:[...context.facts,"water_access","reviewed_aquatic_ecology"]}));
   const cold=audit(plan("monster",{...context,climate:"cold",habitats:["arctic","mountain","hill"]}));
@@ -57,5 +92,5 @@ function testEncounterV3(engine,profiles,context){
   assert(engine.category(53)==="humanoid"&&engine.category(42)==="monster"&&engine.severity(21,true)==="manageable","existing category/severity unchanged");
   assert(engine.travelPlan({risk:"ordinary",period:"day",encounterDays:0,consecutive:0,plannedDays:2,eventToday:false}).trigger===15,"existing travel risk");
   assert(engine.travelPlan({risk:"ordinary",period:"day",encounterDays:1,consecutive:0,plannedDays:2,eventToday:false}).blocked==="leg_or_rolling_cap","existing encounter cap");
-  return {assertions,monster:{families:m.eligibleFamilies,weightedDie:m.sides,...ma},humanoid:{families:h.eligibleFamilies,weightedDie:h.sides,...ha,rogueExactProfiles:rogue.variants.length},night,water,cold,mixedShapes:[...shapes].sort(),hostileSeriousEligible:hs.table.rows.flatMap(g=>g.sources.rows).length,explicitOrcAdmission:o.variants.map(v=>v.ref),auditCounts:{monster:m.auditCounts,humanoid:h.auditCounts},limitations:"Deterministic metadata/selection tests only; not campaign RNG, a regional census, complete exact statblock resolution, or proof of every possible context."};
+  return {assertions,monster:{families:m.eligibleFamilies,weightedDie:m.sides,...ma,fullCompositionWitness:fullMonster},humanoid:{families:h.eligibleFamilies,weightedDie:h.sides,...ha,rogueExactProfiles:rogue.variants.length,fullCompositionWitness:fullHumanoid},night,water,cold,mixedShapes:[...shapes].sort(),hostileSeriousEligible:hs.table.rows.flatMap(g=>g.sources.rows).length,explicitOrcAdmission:o.variants.map(v=>v.ref),auditCounts:{monster:m.auditCounts,humanoid:h.auditCounts},limitations:"Deterministic metadata/selection tests only; not campaign RNG, a regional census, complete exact statblock resolution, or proof of every possible context."};
 }

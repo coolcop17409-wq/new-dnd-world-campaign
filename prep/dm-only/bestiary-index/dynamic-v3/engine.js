@@ -33,7 +33,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
     }
     // Legacy statblocks of sapient peoples can use a non-humanoid type. Preserve
     // that actual mechanical type; require political/ecological evidence instead.
-    if((r.kind==="natural_candidate"||r.kind==="conditional")&&r.type==="monstrosity"&&["yuan-ti","gnoll","minotaur","centaur","thri-kreen"].includes(s)&&Number(r.intelligence??0)>=6){
+    if((r.kind==="natural_candidate"||r.kind==="conditional")&&r.type==="monstrosity"&&["yuan-ti","gnoll","centaur","thri-kreen"].includes(s)&&Number(r.intelligence??0)>=6){
       r={...r,kind:"conditional",species:s,family:"people:"+s,organized:true,origin:"sapient organized population; mechanical type retained",classificationCorrection:"species-bearing sapient monstrosity"};
     }
     if(r.kind==="conditional"&&(r.type==="humanoid"||r.type==="giant"||r.organized))r.organized=true;
@@ -67,7 +67,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   function variant(r,weight,situations,c){
     return {id:r.ref,ref:r.ref,group:r.group,family:r.family,cr:r.cr,role:r.role,weight,
       type:r.type,species:r.species,habitatConfidence:r.habitatConfidence,origin:admit(c,r)?.origin??r.origin,
-      affiliation:admit(c,r)?.affiliation??null,situations:situations.rows.map(({id,weight,hostility,requires})=>({id,weight,hostility,requires:requires??[]}))};
+      affiliation:admit(c,r)?.affiliation??null,explicitWeight:!!admit(c,r),situations:situations.rows.map(({id,weight,hostility,requires})=>({id,weight,hostility,requires:requires??[]}))};
   }
   const sitKey=s=>s.id+" ["+s.hostility+"]";
   function situationsFor(variants){
@@ -81,6 +81,19 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   function makeFamily(id,variants,c,weight,extra={}){
     if(!variants.length)return null;
     const repeat=arr(c.recentFamilies).includes(id)&&!arr(c.population).some(x=>x.family===id&&x.keepWeight);
+    const min=Math.min(...variants.map(v=>crNumber(v.cr))), distinct=new Set(variants.map(v=>v.group)).size;
+    variants=variants.map(v=>{
+      let variantWeight=v.weight;
+      // Do not make an alpha/elite equally common merely because both
+      // underlying ecological weights are rare. This relative rarity prior
+      // affects only the intra-family draw, not family occurrence.
+      if(!v.explicitWeight&&extra.kind!=="local_role_family"&&distinct>1&&Number.isFinite(min)){
+        const cr=crNumber(v.cr),elite=/\b(alpha|ancient|elder|greater|chief|queen|king|elite|warlord)\b/i.test(v.ref.split("|")[0]);
+        if(cr>min&&(elite||cr>=min+3))variantWeight=1;
+        else if(cr===min&&!elite&&variants.some(x=>crNumber(x.cr)>min))variantWeight=Math.max(3,v.weight);
+      }
+      return {...v,variantWeight};
+    });
     return {id,weight:repeat?Math.max(1,Math.floor(weight/2)):weight,kind:extra.kind??"creature_family",selectedRef:null,
       variants,alternatives:variants.map(v=>v.ref),situations:situationsFor(variants),...extra};
   }
@@ -140,7 +153,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   function compatible(f,s){return f.variants.filter(v=>v.situations.some(x=>sitKey(x)===s.id));}
   function variantTable(variants){
     const groups=new Map();for(const v of variants){if(!groups.has(v.group))groups.set(v.group,[]);groups.get(v.group).push(v);}
-    return table([...groups.entries()].map(([id,vs])=>({id,weight:Math.max(...vs.map(v=>v.weight)),sources:table(vs.map(v=>({id:v.ref,weight:1,profile:v})))})));
+    return table([...groups.entries()].map(([id,vs])=>({id,weight:Math.max(...vs.map(v=>v.variantWeight??v.weight)),sources:table(vs.map(v=>({id:v.ref,weight:1,profile:v})))})));
   }
   function profilePlan(pl,familyFace,situationFace){
     const f=pick(pl,familyFace),s=pick(f.situations,situationFace);
@@ -167,6 +180,8 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   function validateComposition(c){
     if(!c||typeof c.basis!=="string"||!c.basis.trim()||!positive(c.maxIndividuals)||c.maxIndividuals>20||typeof c.sameFamilyMix!=="boolean")throw Error("Freeze grounded grouping basis, maximum 1–20 individuals and sameFamilyMix boolean before rolls");
     for(const [ref,n] of Object.entries(c.maxByRef??{}))if(!positive(n)||n>c.maxIndividuals)throw Error("Invalid exact-profile grouping limit "+ref);
+    for(const [ref,basis] of Object.entries(c.excludedRefs??{}))if(typeof basis!=="string"||!basis.trim())throw Error("Exact exclusion needs grounded reason "+ref);
+    for(const [k,w] of Object.entries(c.topologyWeights??{}))if(!["solo","uniform","mixed","mixed_three"].includes(k)||!positive(w))throw Error("Topology weights must be positive, explicit and frozen");
     for(const x of arr(c.pairings))if((!x.anchorRef&&!x.anchorGroup)||!x.supportRef||!x.basis||!positive(x.maxCount)||x.maxCount>c.maxIndividuals)throw Error("Cross-family companion needs exact pairing and evidence");
     if(c.severityOverride&&(!c.severityOverride.basis||!c.severityOverride.bands))throw Error("Tactical severity screen override requires a predeclared documented basis and bands");
     if(c.severityOverride){const v=c.severityOverride.bands;if(!Array.isArray(v)||v.length!==3||v.some(x=>!Number.isFinite(x)||x<=0)||!(v[0]<v[1]&&v[1]<v[2]))throw Error("Severity bounds must be three increasing positive adjusted XP cutoffs");}
@@ -176,13 +191,15 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
     validateComposition(c);
     if(typeof hostile!=="boolean"||hostile&&!["manageable","serious","deadly","overwhelming"].includes(severity)||!hostile&&severity!=null)throw Error("Resolve actual hostility; severity only for actually hostile encounters");
     if(s.hostility==="hostile"&&!hostile||s.hostility==="nonhostile"&&hostile)throw Error("Cannot contradict selected situation hostility");
-    const max=c.maxIndividuals, sameLimit=Math.min(max,c.maxByRef?.[anchor.ref]??max);
+    const max=c.maxIndividuals;
+    const limitFor=v=>Math.min(max,c.maxByRef?.[v.ref]??(f.kind==="local_role_family"&&crNumber(v.cr)>=5?1:max));
+    const sameLimit=limitFor(anchor);
     const supports=new Map();
-    if(c.sameFamilyMix)for(const v of compatible(f,s))if(v.group!==anchor.group)supports.set(v.ref,{v,limit:Math.min(max-1,c.maxByRef?.[v.ref]??max-1),basis:c.basis});
+    if(c.sameFamilyMix)for(const v of compatible(f,s))if(v.group!==anchor.group&&!c.excludedRefs?.[v.ref])supports.set(v.ref,{v,limit:Math.min(max-1,limitFor(v)),basis:c.basis});
     for(const x of arr(c.pairings))if(x.anchorRef===anchor.ref||x.anchorGroup===anchor.group){
       const v=pl.supportPool.find(v=>v.ref===x.supportRef);
       if(!v)throw Error("Pairing support is not context-eligible: "+x.supportRef);
-      if(v.group!==anchor.group)supports.set(v.ref,{v,limit:Math.min(max-1,x.maxCount,c.maxByRef?.[v.ref]??max-1),basis:x.basis});
+      if(v.group!==anchor.group&&!c.excludedRefs?.[v.ref])supports.set(v.ref,{v,limit:Math.min(max-1,x.maxCount,limitFor(v)),basis:x.basis});
     }
     const bySignature=new Map(),supportList=[...supports.values()];
     const unit=(v,count)=>({ref:v.ref,group:v.group,cr:v.cr,role:v.role,count});
@@ -208,7 +225,14 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
       for(let n=1;n<=a.limit&&n+2<=max;n++)add([unit(anchor,1),unit(a.v,n),unit(d.v,1)],"mixed_three",[c.basis,a.basis,d.basis]);
       for(let n=2;n<=d.limit&&n+2<=max;n++)add([unit(anchor,1),unit(a.v,1),unit(d.v,n)],"mixed_three",[c.basis,a.basis,d.basis]);
     }
-    return table([...bySignature.values()].map(g=>({id:g.id,weight:g.weight,versions:table([...g.forms.values()])})));
+    const byTopology=new Map();
+    for(const g of bySignature.values()){
+      const kind=[...g.forms.values()][0].kind;
+      if(!byTopology.has(kind))byTopology.set(kind,[]);
+      byTopology.get(kind).push({id:g.id,weight:1,versions:table([...g.forms.values()])});
+    }
+    const defaults={solo:3,uniform:3,mixed:3,mixed_three:1};
+    return table([...byTopology.entries()].map(([id,forms])=>({id,weight:c.topologyWeights?.[id]??defaults[id],forms:table(forms)})));
   }
   function selectionPlan(pl,familyFace,situationFace,options){
     const f=pick(pl,familyFace),s=pick(f.situations,situationFace);
@@ -216,6 +240,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
     const c=validateComposition(options.grouping);
     const vs=compatible(f,s),valid=[],blocked=[];
     for(const v of vs){
+      if(c.excludedRefs?.[v.ref]){blocked.push({ref:v.ref,reason:"frozen grouping exclusion: "+c.excludedRefs[v.ref]});continue;}
       const roster=compositionOptions(pl,f,s,v,c,options.party,options.hostile,options.severity??null);
       if(roster.sides)valid.push({...v,composition:roster});
       else blocked.push({ref:v.ref,reason:"no compatible finite roster at frozen severity/grouping; no substitution or reroll"});
@@ -226,8 +251,8 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   function selectRoster(selection,faces){
     if(selection.blocked)throw Error(selection.blocked);
     const group=pick(selection.table,faces.group),source=pick(group.sources,faces.source),p=source.profile;
-    const form=pick(p.composition,faces.composition),roster=pick(form.versions,faces.version);
-    return {family:selection.family,situation:selection.situation,anchor:p.ref,variantGroup:group.id,composition:form.id,roster:roster.roster,budget:roster.budget,screenBand:roster.screenBand,bases:roster.bases,mechanicsPending:true};
+    const topology=pick(p.composition,faces.topology),form=pick(topology.forms,faces.composition),roster=pick(form.versions,faces.version);
+    return {family:selection.family,situation:selection.situation,anchor:p.ref,variantGroup:group.id,topology:topology.id,composition:form.id,roster:roster.roster,budget:roster.budget,screenBand:roster.screenBand,bases:roster.bases,mechanicsPending:true};
   }
   function verifyRanges(t){
     let next=1,ids=new Set();
@@ -237,13 +262,13 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   function auditReachability(pl){
     verifyRanges(pl);const reached=new Set();
     for(const f of pl.rows){
-      verifyRanges(f.situations);
+      verifyRanges(f.situations);const localReached=new Set();
       for(const s of f.situations.rows){
         if(!f.variants?.length)continue;
         const t=variantTable(compatible(f,s));verifyRanges(t);
-        for(const g of t.rows){verifyRanges(g.sources);for(const p of g.sources.rows){if(p.profile.ref!==p.id)throw Error("Source mapping mismatch");reached.add(p.id);}}
+        for(const g of t.rows){verifyRanges(g.sources);for(const p of g.sources.rows){if(p.profile.ref!==p.id)throw Error("Source mapping mismatch");reached.add(p.id);localReached.add(p.id);}}
       }
-      for(const v of arr(f.variants))if(!reached.has(v.ref))throw Error("Unreachable eligible exact profile "+v.ref);
+      for(const v of arr(f.variants))if(!localReached.has(v.ref))throw Error("Unreachable eligible exact profile in family "+f.id+": "+v.ref);
     }
     const expected=new Set(pl.audit.filter(a=>a.status==="eligible_anchor").map(a=>a.ref));
     if(reached.size!==expected.size||[...expected].some(x=>!reached.has(x)))throw Error("Audit mismatch");
