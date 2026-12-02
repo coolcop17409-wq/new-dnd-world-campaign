@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-COMBAT-INITIATIVE-001",
+  "base_commit": "6f45080ce5904b28d7ac5d255fac0ff89fbaee5f",
+  "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-WARNING-V-DECISION-001",
+  "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R1-V-001",
+  "source_evidence": "Prior accepted dialogue after guardian warning: V observed it was clearly guarding something; companions described visible paired bronze armillary/sighting instruments and noted protection appears specific. V challenged folio inference of post-Convergence construction and suggested scholars may have sought a way home. Cirren conceded field evidence of post-Convergence work does not conclusively establish foundation date or ultimate motives; return-home possibility remains a hypothesis, not a change to fixed underlying prep truth or confirmed new plot. Fenar speculated about departure, Cirren failure; no new item, discovery, roll, movement, or verified abandonment explanation. Exact current player 'We need to take that down and see what its guarding' establishes commitment to fight guardian rather than obey warning. No specific attack/action/spending delegated. Initiative begins before any attack; no surprise, all participants aware. H fixed Helmed Horror AC20 HP60, speed30 fly30, blindsight60, Dex+1, at(40,40,z20), shield/longsword, defending instrument; V(40,35,z20) 5ft away already within boundary, F(40,25,z20), C(35,25,z20) outside. Visible genuine Python secrets receipt batch65e55e3f819b67dce6f779575cdce28a: V d20 16+5=21, H20+1=21, F9+2=11, C3+2=5. DM resolves PC/monster initiative tie V before H; order V21 H21 F11 C5. No attack, movement beyond prior confirmed positions, action, reaction, bonus action or resource spent; no damage. Fenar ready to fight, Cirren agrees while urging protection of instruments. D389~17:11, first V turn pending. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Prior owner reconciliation backlog remains.",
+  "pending_action": "D389~17:11, archive D combat R1 V21 first, H21 F11 C5. Coordinates feet: V(40,35,z20) within protected boundary y30, H(40,40,z20) 5ft melee, F(40,25,z20) 15ft from H, C(35,25,z20) outside line. Bronze instrument pedestal beyond H, protected alcove x20–55/y30–45, half-wall actual cover/line of effect; ordinary archive x15–50/y5–20, service grate(45,5), exit(0,20), waterworks stair(10,0). H60/60 AC20, blindsight60 blind beyond, speed30 fly30, STR18 DEX13 CON16 INT10 WIS10 CHA10, longsword +6 two attacks 1d8+4 slashing shield; resistance nonmagical nonadamantine BPS; immune force necrotic poison and blinded/charmed/deafened/frightened/paralyzed/petrified/poisoned/stunned; Magic Resistance advantage saves vs spells/other magical effects, fixed immunities Fireball Heat Metal Lightning Bolt; no free attacks; pursuing beyond marked area not authorized by its guard directive. V chooses first action, BA, move, reaction all available. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce dice delegated; C51/51 AC19 HD6 slots4/3/3 CD2 no concentration; F59/59 AC16 HD6 Rage4 Shift3 MP6 CLIMB40 THP0. No new expenditures or damage. Folio V-held, band unrecovered; original station's foundation date and motives uncertain to V, post-Convergence work established, return-home idea not confirmed. P2 dead B; P1 alive16/32 fled Ethereal beyond contact. Rope anchored. LR4/6 Tamsin389 accounted Meret ready1/1. Mara at pathhead12 rough miles away with coach/four horses, no link. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Halewood signed deal notes original folio V-held; conditional financing18000gp4yr2% zero down upon actual restored handover, no debt. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-ARCHIVE-GUARDIAN-BOUNDARY-WARNING-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "65e55e3f819b67dce6f779575cdce28a",
+        "rolls": [
+          {
+            "id": "D389.Archive.Guardian.initiative.Valenthia",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D389.Archive.Guardian.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              9
+            ]
+          },
+          {
+            "id": "D389.Archive.Guardian.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D389.Archive.Guardian.initiative.Guardian",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-ARCHIVE-GUARDIAN-HOSTILITIES-INITIATIVE-001",
+      "accepted": true,
+      "evidence": "Prior accepted dialogue after guardian warning: V observed it was clearly guarding something; companions described visible paired bronze armillary/sighting instruments and noted protection appears specific. V challenged folio inference of post-Convergence construction and suggested scholars may have sought a way home. Cirren conceded field evidence of post-Convergence work does not conclusively establish foundation date or ultimate motives; return-home possibility remains a hypothesis, not a change to fixed underlying prep truth or confirmed new plot. Fenar speculated about departure, Cirren failure; no new item, discovery, roll, movement, or verified abandonment explanation. Exact current player 'We need to take that down and see what its guarding' establishes commitment to fight guardian rather than obey warning. No specific attack/action/spending delegated. Initiative begins before any attack; no surprise, all participants aware. H fixed Helmed Horror AC20 HP60, speed30 fly30, blindsight60, Dex+1, at(40,40,z20), shield/longsword, defending instrument; V(40,35,z20) 5ft away already within boundary, F(40,25,z20), C(35,25,z20) outside. Visible genuine Python secrets receipt batch65e55e3f819b67dce6f779575cdce28a: V d20 16+5=21, H20+1=21, F9+2=11, C3+2=5. DM resolves PC/monster initiative tie V before H; order V21 H21 F11 C5. No attack, movement beyond prior confirmed positions, action, reaction, bonus action or resource spent; no damage. Fenar ready to fight, Cirren agrees while urging protection of instruments. D389~17:11, first V turn pending. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Prior owner reconciliation backlog remains.",
+      "before": "Guardian warning, no combat",
+      "after": "R1 initiative V21 H21 F11 C5; V next action, no attack or resource change",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
