@@ -1,0 +1,29 @@
+{
+  "region": "synthetic-rethwyn-caereth-road",
+  "country": "Crownsunder",
+  "continent": "Orath",
+  "worldRefs": [
+    "world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3",
+    "world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96",
+    "synthetic test context modeled on D384 travel; not campaign facts"
+  ],
+  "habitats": [
+    "grassland",
+    "hill",
+    "forest"
+  ],
+  "climate": "temperate",
+  "light": "day",
+  "water": "none",
+  "facts": [
+    "settled",
+    "farmland",
+    "trade",
+    "household_retainers",
+    "local_watch",
+    "open_flight"
+  ],
+  "admissions": [],
+  "population": [],
+  "recentFamilies": []
+}
