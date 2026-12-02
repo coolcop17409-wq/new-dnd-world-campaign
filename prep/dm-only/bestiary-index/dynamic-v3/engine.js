@@ -124,6 +124,8 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
     const genericReached=new Set();
     for(const t of policy.roles){
       if(!has(c,t.all)||!any(c,t.any))continue;
+      const rolePopulation=arr(c.population).find(x=>x.family==="role:"+t.id);
+      if(rolePopulation?.weight===0)continue;
       const ss=b.scenarioRows(t.situations,c);
       if(!ss.sides)continue;
       const allowed=new Set(t.roles);
@@ -134,7 +136,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
         const cr=crNumber(r.cr), w=cr<=1?6:cr<=4?3:1;
         const v=variant(r,w,ss,c);genericReached.add(r.ref);support.set(v.ref,v);return v;
       });
-      if(category==="humanoid"&&vs.length)rows.push(makeFamily("role:"+t.id,vs,c,t.weight,{kind:"local_role_family",roleFamily:t.id}));
+      if(category==="humanoid"&&vs.length)rows.push(makeFamily("role:"+t.id,vs,c,rolePopulation?.weight??t.weight,{kind:"local_role_family",roleFamily:t.id}));
     }
     for(const {r,a} of generic){
       a.status=genericReached.has(r.ref)?"eligible":"gated";
@@ -179,7 +181,9 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
   }
   function validateComposition(c){
     if(!c||typeof c.basis!=="string"||!c.basis.trim()||!positive(c.maxIndividuals)||c.maxIndividuals>20||typeof c.sameFamilyMix!=="boolean")throw Error("Freeze grounded grouping basis, maximum 1–20 individuals and sameFamilyMix boolean before rolls");
+    if(c.minIndividuals!=null&&(!positive(c.minIndividuals)||c.minIndividuals>c.maxIndividuals))throw Error("Invalid minimum group size");
     for(const [ref,n] of Object.entries(c.maxByRef??{}))if(!positive(n)||n>c.maxIndividuals)throw Error("Invalid exact-profile grouping limit "+ref);
+    for(const [ref,n] of Object.entries(c.minByRef??{}))if(!positive(n)||n>(c.maxByRef?.[ref]??c.maxIndividuals))throw Error("Invalid minimum exact-profile grouping size "+ref);
     for(const [ref,basis] of Object.entries(c.excludedRefs??{}))if(typeof basis!=="string"||!basis.trim())throw Error("Exact exclusion needs grounded reason "+ref);
     for(const [k,w] of Object.entries(c.topologyWeights??{}))if(!["solo","uniform","mixed","mixed_three"].includes(k)||!positive(w))throw Error("Topology weights must be positive, explicit and frozen");
     for(const x of arr(c.pairings))if((!x.anchorRef&&!x.anchorGroup)||!x.supportRef||!x.basis||!positive(x.maxCount)||x.maxCount>c.maxIndividuals)throw Error("Cross-family companion needs exact pairing and evidence");
@@ -204,7 +208,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
     const bySignature=new Map(),supportList=[...supports.values()];
     const unit=(v,count)=>({ref:v.ref,group:v.group,cr:v.cr,role:v.role,count});
     const add=(roster,kind,bases)=>{
-      const n=roster.reduce((x,u)=>x+u.count,0);if(n>max)return;
+      const n=roster.reduce((x,u)=>x+u.count,0);if(n>max||n<(c.minIndividuals??1)||roster.some(u=>u.count<(c.minByRef?.[u.ref]??1)))return;
       const result=hostile?budget(roster,party):null;
       let band=result?.band;
       if(hostile&&c.severityOverride&&result.adjustedXP!=null){const [a,b,d]=c.severityOverride.bands;band=result.adjustedXP<a?"manageable":result.adjustedXP<b?"serious":result.adjustedXP<d?"deadly":"overwhelming";}

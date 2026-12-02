@@ -45,6 +45,10 @@ function testEncounterV3(engine,profiles,context){
   }}
   assert(shapes.has("solo")&&shapes.has("uniform")&&shapes.has("mixed")&&mixedThree,"multiple topology options including mixed three");
   assert(firstRoster.mechanicsPending,"mechanics gate preserved");
+  const plural=engine.selectionPlan(h,rogue.from,rogue.situations.rows.find(s=>s.hostility==="conditional").from,{hostile:false,severity:null,party:{vLevel:7,participants:3},grouping:{basis:"synthetic plural group",minIndividuals:2,maxIndividuals:3,sameFamilyMix:true}});
+  assert(!plural.blocked&&plural.table.rows.every(g=>g.sources.rows.every(s=>s.profile.composition.rows.every(t=>t.id!=="solo"))),"frozen plural minimum removes singleton without arbitrary replacement");
+  const roleAbsent=plan("humanoid",{...context,population:[{family:"role:rogue_soldiers",region:context.region,basis:"synthetic verified role absence",weight:0}]});
+  assert(!roleAbsent.rows.some(f=>f.id==="role:rogue_soldiers"),"explicit regional role absence gate");
   const knownBudget=engine.budget([{cr:"2",count:1},{cr:"1/2",count:5}],{vLevel:7,participants:3});
   assert(knownBudget.adjustedXP===1900&&knownBudget.medium===2250&&knownBudget.deadly===5100,"actual house design V7 x3 and 2014 multiplier");
   const hs=engine.selectionPlan(h,rogue.from,rogue.situations.rows.find(s=>s.hostility==="conditional").from,{hostile:true,severity:"serious",party:{vLevel:7,participants:3},grouping:{basis:"synthetic military company",maxIndividuals:6,sameFamilyMix:true}});
