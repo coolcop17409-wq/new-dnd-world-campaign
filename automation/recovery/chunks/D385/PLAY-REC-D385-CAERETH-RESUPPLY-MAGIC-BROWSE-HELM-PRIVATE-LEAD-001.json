@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+  "base_commit": "a6c6f873e9cb9bc672343be5ef0d7ded239f315b",
+  "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+  "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+  "source_evidence": "Exact player 'First lets resupply, and shop for magic items. Especially interested int he helm of teleportation' authorizes normal replenishment to standing seven travel days and inquiry only for magic. At Caereth after D385 16:30 city-house arrival, ordinary market supplies received 21 ration-person-days at5sp=10gp5sp, 28 horse-feed days at5cp=1gp4sp, total11gp9sp. D300 accepted benchmark in inventory.md@96307948ad3ec769939ed3d030e36255f4dd2f64. Purse2250gp6cp→2238gp1sp6cp; supply0/0→21/28; no further consumption. Elara arranges normal household receipt/animal care without V charge. Scoped return review of relevant available local lots only; Dealers@15f7f01ab5115fca0d0f776f83760ddfc42e4b43, Rules@75cd47483ee0f1dca3e5399f0048c66c3f7adba6, Stock/Events current before inquiry. No concrete funded buyer before past due dates, incoming supplier, hold, or moved owner. Preserve original custodians. Frozen open-lot 35%, conditional development d3 1–2 withdrawal,3 price -5%; working tool10% reduction only, no release. D375-CAERETH-THISTLEPOINT-CUTLERY-REVIEW d10052>35 no change Serpent's Fang 1 offered2400gp, next403. D379-CAERETH-KING-S-ROAD-CARTERS-REVIEW d1007<=35 development3 price reduction420→399gp, one original Bag of Holding offered, same title/custody, next407. D385-CAERETH-HIGHSPAN-SCAFFOLD-YARD-REVIEW d10030>10 no change Immovable Rod working tool350gp conditional on tested reliable replacement bracing, next426 (+41). Actual local enquiries/price confirmation via trade counters and referrals: Bag399gp (2014 DMG 500lb/64cuft, 15lb bag); Serpent's Fang2400gp (CM p98 longsword, extra1d10 poison on hit); Immovable Rod350gp plus tested replacement bracing, not immediate handover; Stairwright's Last Boots of Striding and Springing399gp conditional fitted ordinary replacement included, two days, attunement, minimum walking30ft, triple jump bounded by movement, D353 last review next391 not due. No purchase, hold, deposit, acceptance, restock of withdrawn goods or magic item possession. Other non-offer/dealer specialist maintenance not adjudicated in this scoped live browse. D385 late afternoon targeted Helm of Teleportation sourcing in Caereth, distinct actual city from deferred D368 Orsaven failure, no old reroll. No Helm public stock anywhere in current Stock; prior D368 records no supplier, no existing circle/sigil. World Correspondence institutions@7f50bf59e3b49c01cdb9d622a9238a1d33560d57 and finite magic/trade@084883c06830bcf597655f526841bbfd88baa794; local noble/merchant channels support a new specifically requested independent private sourcing contact (not generic stock respawn). V with Elara meaningful Help via her local introductions; Cirren voluntarily casts Guidance before the conversation, safe/legal touch, one d4 no slot, consumed on check; no other feature. Frozen DC12 learned contact,17 qualified specialist referral,22 credible private Helm holder plus introduction (not sale). Genuine receipt a83765b74fb75b2f1d9ea3a201eb3bac advantage19,12 keep19 +7 Persuasion (incl Luckstone) +4 Guidance=30 vs22 SUCCESS. Newly introduced independent Caereth magical-goods appraiser Nera Vellin (not existing historical NPC); receives party through Elara's referral, earns future brokerage work by matching serious buyers, no present fee. Vellin has personally examined a rare Helm of Teleportation held privately in Caereth by retired expedition mage Rennic Halewood, who has asked her to identify serious potential buyers as he winds down distant expeditions. New DM-established source as actual played result of targeted inquiry, not already public stock or guaranteed purchase. Appraiser gives V a written introduction to Halewood, can be presented at his Caereth house tomorrow morning (no booked meeting or consent to a sale inferred). No firm seller price, charge condition, recharge regime, availability guarantee, commission terms, order, hold or deposit. Rare price guide2000–5000gp only indicative; owner must set terms. Known 2014 DMG helm requires attunement, 3 charges, spend1 to cast Teleport as action, standard regain1d3 at dawn; actual particular item infrastructure/recharge rules and condition must be confirmed with owner/Identify before purchase per D368 accepted world/PC mechanics distinction. Teleport same plane, caster+up to8 willing creatures, familiarity/associated object/known permanent circle matter, no automatic coach+passengers transport or new circle. No fee for inquiry, no travel, no independent Crown collection. Appraiser lead may be pursued separately from Crown1600gp payable; no promise of any actual acquisition or price. At D385~18:00 in Caereth, evening trade closing, no dinner/overnight or new royal contact; prior ownership reconciliation backlog preserved, no overlapping boundary.",
+  "pending_action": "D385~18:00 Caereth, party reunited at/near familiar Rethwyn city residence after ordinary resupply and trade inquiry. Purse2238gp1sp6cp; packed21 ration-person-days/28 feed animal-days (7 travel days). New credible private Helm lead: appraiser Nera Vellin personally examined retired expedition mage Rennic Halewood's privately held Helm of Teleportation, he seeks serious prospective buyers; V holds written introduction, may visit tomorrow morning, no booked meeting/firm quote/confirmed charge condition/recharge regime/hold/order/deposit. Genuine sourcing30 (adv19,12 +7 + Guidance4) vs DC22. Current actual market options Bag of Holding399gp, Serpent's Fang2400gp, Immovable Rod350gp plus reliable tested replacement bracing, Boots of Striding and Springing399gp incl ordinary fitted replacement after2 days; none purchased/held. Scoped D375/D379/D385 stock review legs pending owners. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 Guidance resolved no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Mara/Elara/coach/four V horses and Elara own horse healthy. LR5/6 (no significant resource spend); Tamsin385 accounted, Meret ready1/1. D384 encounter resolved, D385 route complete. Crown1600gp approved payment order not collected, bilateral proposal under review, Coris1100 unpaid, inspections complete no deeds, Hessa1000 settled373, BARGE01 at Miregate, Serpent Dart300 balance target395; no Orsaven–Miregate connection. No new accepted magic commitment, dinner/night or other action. V next choice. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a83765b74fb75b2f1d9ea3a201eb3bac",
+        "rolls": [
+          {
+            "id": "D375.Caereth.serpents_fang.review",
+            "sides": 100,
+            "faces": [
+              52
+            ]
+          },
+          {
+            "id": "D379.Caereth.bag_of_holding.review",
+            "sides": 100,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D379.Caereth.bag_of_holding.development",
+            "sides": 3,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D385.Caereth.immovable_rod.review",
+            "sides": 100,
+            "faces": [
+              30
+            ]
+          },
+          {
+            "id": "D385.V.helm_sourcing.persuasion_adv",
+            "sides": 20,
+            "faces": [
+              19,
+              12
+            ]
+          },
+          {
+            "id": "D385.V.helm_sourcing.guidance",
+            "sides": 4,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001",
+      "accepted": true,
+      "evidence": "Exact player 'First lets resupply, and shop for magic items. Especially interested int he helm of teleportation' authorizes normal replenishment to standing seven travel days and inquiry only for magic. At Caereth after D385 16:30 city-house arrival, ordinary market supplies received 21 ration-person-days at5sp=10gp5sp, 28 horse-feed days at5cp=1gp4sp, total11gp9sp. D300 accepted benchmark in inventory.md@96307948ad3ec769939ed3d030e36255f4dd2f64. Purse2250gp6cp→2238gp1sp6cp; supply0/0→21/28; no further consumption. Elara arranges normal household receipt/animal care without V charge.",
+      "before": "Purse2250gp6cp, packed0/0",
+      "after": "Purse2238gp1sp6cp, packed21/28",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D375-CAERETH-THISTLEPOINT-CUTLERY-REVIEW",
+      "accepted": true,
+      "evidence": "Scoped due review D375, receipt52>35, no change; next403. See PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "before": "1 offered2400gp, next375",
+      "after": "1 offered2400gp, next403",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/magic-shops/stock.csv",
+        "trackers/csv/magic-shops/dealers.csv",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    },
+    {
+      "event_id": "D379-CAERETH-KING-S-ROAD-CARTERS-REVIEW",
+      "accepted": true,
+      "evidence": "Scoped due review D379, receipt7<=35 development3, 420→399gp, same custody/qty, next407. See PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "before": "1 offered420gp, next379",
+      "after": "1 offered399gp, next407",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/magic-shops/stock.csv",
+        "trackers/csv/magic-shops/dealers.csv",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    },
+    {
+      "event_id": "D385-CAERETH-HIGHSPAN-SCAFFOLD-YARD-REVIEW",
+      "accepted": true,
+      "evidence": "Scoped due review D385, receipt30>10, no change, same conditions; next426. See PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "before": "Working tool350gp plus replacement, next385",
+      "after": "Same, next426",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/magic-shops/stock.csv",
+        "trackers/csv/magic-shops/dealers.csv",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    },
+    {
+      "event_id": "D385-CAERETH-MAGIC-MARKET-BROWSE-001",
+      "accepted": true,
+      "evidence": "Scoped return review of relevant available local lots only; Dealers@15f7f01ab5115fca0d0f776f83760ddfc42e4b43, Rules@75cd47483ee0f1dca3e5399f0048c66c3f7adba6, Stock/Events current before inquiry. No concrete funded buyer before past due dates, incoming supplier, hold, or moved owner. Preserve original custodians. Frozen open-lot 35%, conditional development d3 1–2 withdrawal,3 price -5%; working tool10% reduction only, no release. D375-CAERETH-THISTLEPOINT-CUTLERY-REVIEW d10052>35 no change Serpent's Fang 1 offered2400gp, next403. D379-CAERETH-KING-S-ROAD-CARTERS-REVIEW d1007<=35 development3 price reduction420→399gp, one original Bag of Holding offered, same title/custody, next407. D385-CAERETH-HIGHSPAN-SCAFFOLD-YARD-REVIEW d10030>10 no change Immovable Rod working tool350gp conditional on tested reliable replacement bracing, next426 (+41). Actual local enquiries/price confirmation via trade counters and referrals: Bag399gp (2014 DMG 500lb/64cuft, 15lb bag); Serpent's Fang2400gp (CM p98 longsword, extra1d10 poison on hit); Immovable Rod350gp plus tested replacement bracing, not immediate handover; Stairwright's Last Boots of Striding and Springing399gp conditional fitted ordinary replacement included, two days, attunement, minimum walking30ft, triple jump bounded by movement, D353 last review next391 not due. No purchase, hold, deposit, acceptance, restock of withdrawn goods or magic item possession. Other non-offer/dealer specialist maintenance not adjudicated in this scoped live browse.",
+      "before": "No current inquiry; prior stock and reviews",
+      "after": "Four current options presented, no commitment",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    },
+    {
+      "event_id": "D385-CAERETH-V-HELM-PRIVATE-HOLDER-INTRODUCTION-001",
+      "accepted": true,
+      "evidence": "D385 late afternoon targeted Helm of Teleportation sourcing in Caereth, distinct actual city from deferred D368 Orsaven failure, no old reroll. No Helm public stock anywhere in current Stock; prior D368 records no supplier, no existing circle/sigil. World Correspondence institutions@7f50bf59e3b49c01cdb9d622a9238a1d33560d57 and finite magic/trade@084883c06830bcf597655f526841bbfd88baa794; local noble/merchant channels support a new specifically requested independent private sourcing contact (not generic stock respawn). V with Elara meaningful Help via her local introductions; Cirren voluntarily casts Guidance before the conversation, safe/legal touch, one d4 no slot, consumed on check; no other feature. Frozen DC12 learned contact,17 qualified specialist referral,22 credible private Helm holder plus introduction (not sale). Genuine receipt a83765b74fb75b2f1d9ea3a201eb3bac advantage19,12 keep19 +7 Persuasion (incl Luckstone) +4 Guidance=30 vs22 SUCCESS. Newly introduced independent Caereth magical-goods appraiser Nera Vellin (not existing historical NPC); receives party through Elara's referral, earns future brokerage work by matching serious buyers, no present fee. Vellin has personally examined a rare Helm of Teleportation held privately in Caereth by retired expedition mage Rennic Halewood, who has asked her to identify serious potential buyers as he winds down distant expeditions. New DM-established source as actual played result of targeted inquiry, not already public stock or guaranteed purchase. Appraiser gives V a written introduction to Halewood, can be presented at his Caereth house tomorrow morning (no booked meeting or consent to a sale inferred). No firm seller price, charge condition, recharge regime, availability guarantee, commission terms, order, hold or deposit. Rare price guide2000–5000gp only indicative; owner must set terms. Known 2014 DMG helm requires attunement, 3 charges, spend1 to cast Teleport as action, standard regain1d3 at dawn; actual particular item infrastructure/recharge rules and condition must be confirmed with owner/Identify before purchase per D368 accepted world/PC mechanics distinction. Teleport same plane, caster+up to8 willing creatures, familiarity/associated object/known permanent circle matter, no automatic coach+passengers transport or new circle. No fee for inquiry, no travel, no independent Crown collection. Appraiser lead may be pursued separately from Crown1600gp payable; no promise of any actual acquisition or price.",
+      "before": "D368 Orsaven sourcing failed, future city intent only",
+      "after": "New Caereth Vellin/Halewood lead, V holds introduction, no sale or quote",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md",
+        "trackers/csv/magic-shops/dealers.csv",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    }
+  ]
+}
