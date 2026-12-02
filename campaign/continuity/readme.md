@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Current edition `ATLAS-SILVERWARD-MINE-001` groups the cartway refuge and stone cut under Silverward Mine. [Publication record](../../assets/README.md#atlas-review).
+Current edition `ATLAS-D386-MIREGATE-ROUTE-001` covers the Orsaven–Miregate–Rethwyn journey and Caereth access through Day 386. [Publication record](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-MIREGATE-D386-20261202080150 | owner=Atlas | scope=Orsaven–Miregate–Caereth route | claimed_UTC=2026-12-02T08:01:51.446Z | expires_UTC=2026-12-02T08:26:51.446Z
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-MIREGATE-D386-20261202080150 | released_UTC=2026-12-02T08:07:56.021Z | result=VERIFIED | owner_commit=b78da735a177e24b2fa606e2576f1c86fb7a825c | recovery=assets/README.md#atlas-review
