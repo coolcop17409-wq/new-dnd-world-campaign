@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-BRIDGE-R3-ROPE-SECURED-SECOND-SPIDER-REVEALED-001",
+  "base_commit": "813de59bd082baddd73d30650014fa8522af4e8b",
+  "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R3-V-001",
+  "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-ROPE-SECURED-P2-R4-V-001",
+  "source_evidence": "Exact player 'ok... lets try to get over to the other side with a rope and we can get over safely' at R3 V21 authorizes ordinary rope crossing preparations and crossing when safe, not unassisted jump or limited resource spend. Scoped actual gear check: V inventory @b7ac8f24412e9860a9e3b770dffdafdeb4034ce1 confirms intact V-owned 50ft hemp rope recovered from harness D228, freely available in coach stores; other old Day44 and Fenar coils have unresolved custody and are NOT used. Interpret requested expedition rope use and previous ordinary carried adventuring gear as player-authorized packing of that existing intact D130 coil at departure from pathhead, a bounded mundane equipment-custody clarification, not new purchase, extra coil, or return to Mara; disclose assumption. V uses R3 action to secure near end to stable western stone pier (25,20,z20), moves from(30,25,z20) to(25,20,z20); no longer assume Hidden from newly revealed P2 after working openly. No check for sound accessible stone anchor and ordinary knot tying. P1 initiative15 stays Ethereal and withdraws30ft east to corresponding(130,20,z15) beyond east deck, avoiding party, Dodge; remove from current immediate combat as withdrawing, still alive16/32 and no declared future encounter/clearance. F initiative12 uses STR20 running long jump over actual 10ft horizontal gap, clear 10ft run-up along sound west deck, starts(25,20,z20), moves back5 to20, runs10 to30, jumps10 to40 and advances5 to stable east pier(45,20,z20), total30 movement <=40; climbing adaptation retained, no check/MP/Rage/Shift. Carries remaining rope and uses action to fasten it at east pier, rope now secured between two sound anchors across 10ft gap, no cut or consumed item; near/far anchors about20ft apart, line not a new walkable bridge, V/C can use assisted hand-over-hand/safety tether or safer alternate shelf; neither crosses while hostile approach unresolved. Existing P2 (75,30,z30), Material AC13 HP32, notices Fenar on east deck and reveals movement, ordinary mutual sight, no surprise or automatic attack, joins actual encounter. Genuine batch9e619059ef249e654b76cfb5fee28395 P2 initiative d20face5+2=7; joins R3 after F, before C. P2 climbs down from high alcove to east deck and advances toward Fenar, vertical10ft and horizontal20ft, ends (55,20,z20), ten feet from F under established center-distance geometry, cannot bite with remaining movement. As P2 enters clear sight/effect within60ft of C, C's prior held Toll the Dead triggers; genuine batch4e16cf7868dadcb79e5fd717926224c5 WIS+0 face15/DC16 fail, full-health2d8 faces5,6=11 necrotic, HP32→21, C reaction used and held concentration ends. P2 still above half HP on own turn, continues stalking rather than retreat, no phase shift; uses Ready action one Bite when accessible living prey enters within5ft of it, reaction available, no attack or damage yet. C initiative4 reaction refreshes, casts Toll the Dead again on visible injured P2, no spell slot; same genuine batch WIS+0 face15/DC16 fail, 2d12 faces8,9=17 necrotic, P2 HP21→4/32. P2 currently Material and critically wounded, may choose retreat on next own turn, no free phase shift or unrolled movement on C turn. No additional unlisted monster or hazard. End R3 at R4 V21. Order V21 F12 P2 7 C4; P1 alive withdrawn Ethereal outside immediate contact. V action/BA/movement/reaction refreshed, not hidden from P2; F east deck with line secured and no readied attack, C west deck no concentration. No party damage or adventuring limited resources spent, LR4/6 unchanged, no rest or money/provisions change. V chooses next action; safe crossing paused while P2 remains near Fenar. Existing owner reconciliation pending, no overlapping boundary.",
+  "pending_action": "D389~16:40+18s Bridge of Horizons, R4 V21 turn; active order V21/Fenar12/P2 phase spider7/Cirren4. V(25,20,z20) stable west pier, action/BA/move/reaction available, no assumed Hide; C(15,20,z20) west deck, reaction available, no concentration; F(45,20,z20) safe east pier, CLIMB40, rope secured, no active Rage/Shift. One V-owned intact D130 50ft hemp rope from existing coach stores treated as packed expedition gear by explicit requested use, secured between west/east piers spanning actual10ft gap; not expended, no additional rope assumed; V/C not across, crossing paused until actual safety. P2 Material HP4/32 AC13 at(55,20,z20) 10ft from F, visible, Ready one Bite if accessible living prey enters within5ft, reaction available, expires next P2 turn. P2 init7 genuine d20 5+2; C held Toll the Dead reaction save15 vs16 fail 2d8(5,6)=11, then C action save15 vs16 fail 2d12(8,9)=17, total28 necrotic. P1 HP16/32 Ethereal withdrawn to(130,20,z15) outside immediate combat, alive, no declared site clearance, no return guaranteed. West platform x0–30 y10–30 z20 gap x30–40 east deck x40–100; floor z0, south stair15,5 and shelf y0–5 east stair85,5; buttresses20,10/65,30 and parapet cover, actual LOS. Party V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce dice delegated; C51/51 AC19 HD6 slots4/3/3 CD2; F59/59 AC16 HD6 Rage4 Shift3 MP6 climb40 THP0. LR4/6 Tamsin389 accounted Meret ready1/1. Mara with healthy coach/four horses at pathhead12 rough miles away no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16, group6 rations Mara6/16. Signed Halewood recovery/conditional 18000gp financing agreement and notes V-held; objectives not recovered, no working helm/debt. Crown paid1800/1800, private Caereth circle known, association recognition pending, confidential reply outgoing custody last verified, Coris1100 unpaid, Ossent three deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-BRIDGE-R2-V-HIDE-READY-SPIDER-RETREATS-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "9e619059ef249e654b76cfb5fee28395",
+        "rolls": [
+          {
+            "id": "D389.Bridge.R3.P2.initiative",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "4e16cf7868dadcb79e5fd717926224c5",
+        "rolls": [
+          {
+            "id": "D389.Bridge.R3.P2.Toll_the_Dead_reaction_WIS",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D389.Bridge.R3.Cirren.Toll_the_Dead_reaction_damage",
+            "sides": 8,
+            "faces": [
+              5,
+              6
+            ]
+          },
+          {
+            "id": "D389.Bridge.R3.P2.Toll_the_Dead_action_WIS",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D389.Bridge.R3.Cirren.Toll_the_Dead_action_damage",
+            "sides": 12,
+            "faces": [
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-BRIDGE-R3-SECURED-ROPE-FENAR-CROSSES-SECOND-SPIDER-CIRREN-28-DAMAGE-001",
+      "accepted": true,
+      "evidence": "Exact player 'ok... lets try to get over to the other side with a rope and we can get over safely' at R3 V21 authorizes ordinary rope crossing preparations and crossing when safe, not unassisted jump or limited resource spend. Scoped actual gear check: V inventory @b7ac8f24412e9860a9e3b770dffdafdeb4034ce1 confirms intact V-owned 50ft hemp rope recovered from harness D228, freely available in coach stores; other old Day44 and Fenar coils have unresolved custody and are NOT used. Interpret requested expedition rope use and previous ordinary carried adventuring gear as player-authorized packing of that existing intact D130 coil at departure from pathhead, a bounded mundane equipment-custody clarification, not new purchase, extra coil, or return to Mara; disclose assumption. V uses R3 action to secure near end to stable western stone pier (25,20,z20), moves from(30,25,z20) to(25,20,z20); no longer assume Hidden from newly revealed P2 after working openly. No check for sound accessible stone anchor and ordinary knot tying. P1 initiative15 stays Ethereal and withdraws30ft east to corresponding(130,20,z15) beyond east deck, avoiding party, Dodge; remove from current immediate combat as withdrawing, still alive16/32 and no declared future encounter/clearance. F initiative12 uses STR20 running long jump over actual 10ft horizontal gap, clear 10ft run-up along sound west deck, starts(25,20,z20), moves back5 to20, runs10 to30, jumps10 to40 and advances5 to stable east pier(45,20,z20), total30 movement <=40; climbing adaptation retained, no check/MP/Rage/Shift. Carries remaining rope and uses action to fasten it at east pier, rope now secured between two sound anchors across 10ft gap, no cut or consumed item; near/far anchors about20ft apart, line not a new walkable bridge, V/C can use assisted hand-over-hand/safety tether or safer alternate shelf; neither crosses while hostile approach unresolved. Existing P2 (75,30,z30), Material AC13 HP32, notices Fenar on east deck and reveals movement, ordinary mutual sight, no surprise or automatic attack, joins actual encounter. Genuine batch9e619059ef249e654b76cfb5fee28395 P2 initiative d20face5+2=7; joins R3 after F, before C. P2 climbs down from high alcove to east deck and advances toward Fenar, vertical10ft and horizontal20ft, ends (55,20,z20), ten feet from F under established center-distance geometry, cannot bite with remaining movement. As P2 enters clear sight/effect within60ft of C, C's prior held Toll the Dead triggers; genuine batch4e16cf7868dadcb79e5fd717926224c5 WIS+0 face15/DC16 fail, full-health2d8 faces5,6=11 necrotic, HP32→21, C reaction used and held concentration ends. P2 still above half HP on own turn, continues stalking rather than retreat, no phase shift; uses Ready action one Bite when accessible living prey enters within5ft of it, reaction available, no attack or damage yet. C initiative4 reaction refreshes, casts Toll the Dead again on visible injured P2, no spell slot; same genuine batch WIS+0 face15/DC16 fail, 2d12 faces8,9=17 necrotic, P2 HP21→4/32. P2 currently Material and critically wounded, may choose retreat on next own turn, no free phase shift or unrolled movement on C turn. No additional unlisted monster or hazard. End R3 at R4 V21. Order V21 F12 P2 7 C4; P1 alive withdrawn Ethereal outside immediate contact. V action/BA/movement/reaction refreshed, not hidden from P2; F east deck with line secured and no readied attack, C west deck no concentration. No party damage or adventuring limited resources spent, LR4/6 unchanged, no rest or money/provisions change. V chooses next action; safe crossing paused while P2 remains near Fenar. Existing owner reconciliation pending, no overlapping boundary.",
+      "before": "R3 V21, all three west side, P1 ethereal withdrawing16hp, P2 unengaged.",
+      "after": "R4 V21, Fenar east, V/C west, rope securely anchored; P1 withdraws, P2 enters at7, 28 necrotic from C reduces it to4/32, no party damage/resources; pending V.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
