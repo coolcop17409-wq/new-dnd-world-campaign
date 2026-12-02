@@ -16,7 +16,7 @@ Source main 30a61378ccaa7dc3af35834656f8bd199d67aaaa. Saved owner D325; latest a
 
 D388-EST-VERIFIED: inspection/submission, settled draft and barge return known from D383; later local activity undelivered. ADMIN-MARKET-D368-20261201-01: original local deferral consumed; personal holder/partnership later established by accepted D385–387 play, no general stock or additional order. ATLAS-D386-MIREGATE-ROUTE-001: overland transfer at Miregate and upper water route distinct. ATLAS-PENDING / PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001 / CROWNSUNDER-NW-PATHHEAD: publicly traversed approximate 48 road miles northwest of Caereth to inhabited last coach access, keeper identifies two onward paths. No surveyed pin, private interior or new staffed service claim. Next Atlas check: accepted route at next edition. Active travel policy is v3 per later D384 player ruling; no recurring pool work. Original D387 rewrite OOC-HELM-ECONOMIC-REDO-D387-001 retained at 30a61378ccaa7dc3af35834656f8bd199d67aaaa.
 
-Verification pending independent readback.
+Verified all 12 owner, briefing and archive bodies at 12fc54d6083f5861f7e51694920a2ab33309a5a3. Both archived editions match their original Git blobs. Saved checkpoint and accepted recovery suffix stayed stable.
 
 Older-owner work: dm-only-three-divine-deaths-glass-spear.md now has a concrete Nobanion evidence-comparison packet. Source/site/date/physical execution still HOLD; not an eligible family-scene hook. Next cursor fixes one geographically supported independent source and its actual route/date/site before clue presentation, without repeating completed comparison design.
 
