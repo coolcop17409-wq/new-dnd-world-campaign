@@ -1,6 +1,10 @@
 <!-- Source: Google Doc 12cdmQAxepOHUdMwWK_o4wJMTFBna8A2MYrtoXmSN1cM, tab t.c7zwiaeumm3n; title: DM — ESTATE & ANCESTRY; snapshot revision: AHj4eMQQWUFzX4nqnJE4XD9xIpinX55NSBC93YKWmeqP2puDuVpKRtBC4aPEDUmwBxoHRUaL8bUsJfEYsBeNYHpzMj9KHDsKnqRFdJuvmA -->
 
-## Current revealed progress — ADMIN-QUEST-D368-20261201-01
+## Revealed update — ADMIN-QUEST-D388-20261202-01
+
+PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001: Elara’s news reached the party at the manor. Silverward, western tower and ancestral-seat inspection reports completed and submitted. Hessa received the 1,000 gp draft D373 and the barge returned safely. Deeds, mineral rights, structural clearance and later local details require their own evidence and actual communication. D388-EST-VERIFIED governs finances; no new report reached the trailhead. Coris 1,100 gp outstanding. Reopen only on a genuine reply, site visit or Crown action.
+
+## Historical revealed progress through Day 368 — ADMIN-QUEST-D368-20261201-01
 Source main f9795ca257beb195ac555bc01f8f0967af26f53f; latest accepted D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001; automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001.json @84cad6352cb8b389ae43513fd89f3e79b1e8106d. One new accepted successor to verified36811:00,40minutes elapsed. Saved owner D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001 @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged; original accepted recovery owns the pause. Prior verified quest completion74e8f26978fa02614f8f323a1acb043f6a5d5425 retained as provenance.
 
 REVEALED / PLAYED: Silverward331 service/drainage/voluntary guardian agreements remain completed; original instrument/dedication remain in place. Day338 mine examination identified likely galena that may bear silver, not an assay/reserve/valuable asset. Party returned to Silverward without claiming ore/10gp46sp/equipment. Hessa's mine specialist inquiry and actual six-day work report were heard338; V then transferred500gp startup capital and authorized bounded affordable lawful development, not an unlimited later transfer.
