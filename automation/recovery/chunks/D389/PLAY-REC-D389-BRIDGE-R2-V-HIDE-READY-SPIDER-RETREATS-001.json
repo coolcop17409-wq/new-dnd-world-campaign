@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-BRIDGE-R2-V-HIDE-READY-SPIDER-RETREATS-001",
+  "base_commit": "5b708253cf5dc97381d0ed431c1576a7b307c9e9",
+  "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R2-V-001",
+  "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R3-V-001",
+  "source_evidence": "Exact player 'Hide and ready an attack when the spider reappears' at R2 V21. V uses Cunning Action Hide behind existing west stone lip at(30,25,z20), no move/crossing. Stealth +11, genuine visible Python secrets batch43197c9a752d2c21d8d7edf583b33a5b d20 FACE3=14; beats P1 PP10 if P1 reappears and concealment remains legal; no omniscient check against absent observer or guarantee hiding from all enemies. V Readies one main ranged psychic sword attack on a spider's perceptible reappearance within60ft with clear line/effect; D308 accepted explicit Ready main Psychic Blade exception in rules-combat-recovery.md supersedes older prohibition, no extra blade, surge, maneuver or automatic reaction use. P1 initiative15 wounded16/32 and previously retreated Ethereal; chooses to continue withdrawing beneath east deck, 25ft east from(75,20,z15) to(100,20,z15), stays Ethereal, Dodge action, no visible reappearance or attack; no trigger for any readied action. P1 not slain or site cleared, no attack roll, save or damage. P2 Material at(75,30,z30) high alcove unchanged, no fresh audible disturbance or actual detection/contact; still not participating, no initiative roll. Fenar12 at(25,20,z20) maintains cover and re-Readies one Double-Claw Rend against visible hostile spider within melee reach, no Rage/Shift/MP; previous untriggered Ready expires. Cirren4 at(15,20,z20) lets prior untriggered held Toll the Dead expire and re-Readies same cantrip against visible hostile spider within60ft and clear effect, concentration maintained for newly readied casting, no slot. V R2 Ready expires untriggered at start R3; reaction/action/BA refreshed, Hide14 remains subject actual perception/cover. End R2 and stop at R3 V21, approx12s since initiative. No damage/limited resources spent; LR4/6 unchanged. V may decide to continue waiting or move/inspect. No new hidden foe or forced spider reappearance, no new clock advance beyond one round.",
+  "pending_action": "D389~16:40+12s Bridge of Horizons, R3 V21 turn, order V21/P1 15/Fenar12/Cirren4. V(30,25,z20) crouched behind west lip, Stealth14 (R2 face3+11; compare relevant PP10 if legal), prior Ready main psychic blade expired untriggered, action/BA/movement/reaction available. P1 HP16/32 Ethereal(100,20,z15) withdrew25ft east under east deck, Dodge until start P1 turn, not visible or targetable by ordinary Material attack; no return guaranteed, no longer within normal60ft range even if material at current x. P2 Material HP32/32 AC13(75,30,z30) unengaged high alcove, no initiative, no actual alert/appearance. F(25,20,z20) CLIMB40, Ready greataxe reskin melee if hostile spider visible within reach, reaction ready; C(15,20,z20) Ready Toll the Dead on visible hostile spider within60ft clear effect, held cantrip concentration, reaction ready, no slots spent. Gap uncrossed, west deck x0–30 y10–30 z20, gap x30–40 10ft, east x40–100 z20, floor z0, south stair(15,5) and shelf y0–5 toward east stair(85,5), buttresses20,10/65,30, parapet half cover. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3, sword/Galepierce, dice delegated. C51/51 AC19 HD6 slots4/3/3 CD2; F59/59 AC16 HD6 Rage4 Shift3 MP6 climb40 THP0. LR4/6 Tamsin389 accounted Meret ready1/1. Mara at trailhead12 rough mi with healthy coach/four horses, no link. Purse3838gp1sp6cp, aggregate rations12/feed16, group6 ration-person-days Mara6/16. Signed Halewood deal unchanged, no band/folio recovered, no debt/working helm. Crown commission paid1800/1800, Caereth circle known, recognition pending, confidential reply outgoing custody last verified, Coris1100 unpaid, Ossent three deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. V next choice. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-BRIDGE-R1-V-HIDE-PSYCHIC-STRIKE-SPIDER-ETHEREAL-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "43197c9a752d2c21d8d7edf583b33a5b",
+        "rolls": [
+          {
+            "id": "D389.Bridge.R2.V.hide",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-BRIDGE-R2-HIDE-READY-NO-REAPPEARANCE-001",
+      "accepted": true,
+      "evidence": "Exact player 'Hide and ready an attack when the spider reappears' at R2 V21. V uses Cunning Action Hide behind existing west stone lip at(30,25,z20), no move/crossing. Stealth +11, genuine visible Python secrets batch43197c9a752d2c21d8d7edf583b33a5b d20 FACE3=14; beats P1 PP10 if P1 reappears and concealment remains legal; no omniscient check against absent observer or guarantee hiding from all enemies. V Readies one main ranged psychic sword attack on a spider's perceptible reappearance within60ft with clear line/effect; D308 accepted explicit Ready main Psychic Blade exception in rules-combat-recovery.md supersedes older prohibition, no extra blade, surge, maneuver or automatic reaction use. P1 initiative15 wounded16/32 and previously retreated Ethereal; chooses to continue withdrawing beneath east deck, 25ft east from(75,20,z15) to(100,20,z15), stays Ethereal, Dodge action, no visible reappearance or attack; no trigger for any readied action. P1 not slain or site cleared, no attack roll, save or damage. P2 Material at(75,30,z30) high alcove unchanged, no fresh audible disturbance or actual detection/contact; still not participating, no initiative roll. Fenar12 at(25,20,z20) maintains cover and re-Readies one Double-Claw Rend against visible hostile spider within melee reach, no Rage/Shift/MP; previous untriggered Ready expires. Cirren4 at(15,20,z20) lets prior untriggered held Toll the Dead expire and re-Readies same cantrip against visible hostile spider within60ft and clear effect, concentration maintained for newly readied casting, no slot. V R2 Ready expires untriggered at start R3; reaction/action/BA refreshed, Hide14 remains subject actual perception/cover. End R2 and stop at R3 V21, approx12s since initiative. No damage/limited resources spent; LR4/6 unchanged. V may decide to continue waiting or move/inspect. No new hidden foe or forced spider reappearance, no new clock advance beyond one round.",
+      "before": "R2 V turn, P1 Ethereal wounded at75,20,15.",
+      "after": "R3 V turn; Hide14, P1 Ethereal at100,20,15, all readied actions untriggered, resources unchanged.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
