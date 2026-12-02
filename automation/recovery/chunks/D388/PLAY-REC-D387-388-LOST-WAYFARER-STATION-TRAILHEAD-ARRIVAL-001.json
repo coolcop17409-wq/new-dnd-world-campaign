@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001",
+  "base_commit": "e9f19c85e881faa24cc13981db1f99a32a8bde3a",
+  "source_checkpoint": "D387-0935-CAERETH-HELM-RECOVERY-AGREEMENT-PREPARATIONS-PENDING-001",
+  "destination_checkpoint": "D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001",
+  "source_evidence": "Exact player 'Then this is our next stop' authorizes proceeding to accepted Lost Wayfarer's Station expedition, ordinary preparation and travel, not unrelated spending, entering unseen hazard, pledging estate collateral or accepting an altered contract. Scoped approach preflight: prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e, accepted recovery agreement @5e410baa7078f1f538cd0278cbea35a334556c97, world/politics/geography-seats.md @ab5f705608f582688cc3073a535bc5b16fdadefb (Crownsunder/Ossent fertile lowlands, Orseld Hills and wooded uplands; Caereth northwestern separate approach consistent), assets/README.md @993e5d4c405b29dbe0ba70e08f5bfd99c8b9ef42 current atlas v64 route register, rules-travel-communication.md including active v3. Adopt Halewood's actual route sketch as approximate local route: 48 normal trade-road miles northwest from Caereth to an inhabited upland pathhead, then about12 rough-path miles to station, a full walking day in difficult terrain; distinct from northern stronghold, western hamlet and southwest Rethwyn/Miregate route. Local pathhead is newly established by this played approach; no exact surveyed coordinates or verified atlas pin claimed, atlas exact placement remains a follow-up. Site G3 mechanical preflight remains necessary before entering any hazardous area; routine route G2/G3 only. Plan outward3 travel days, cap floor(.7*3)=2 encounter days, return separately actual itinerary, seven carried provision days sufficient for six travel days plus one exploration day; recommend resupply before longer delay, no extra purchases authorized or inferred. Elara independently chooses to remain in Caereth for acknowledged House representation and ongoing political matters; warm farewell, not a change of relationship or new pledge. V/Mara/Cirren/Fenar depart ~10:00 D387 with coach and four healthy V horses, ordinary existing packed gear/provisions, Halewood papers; Elara own horse stays Rethwyn residence. D387 ordinary trade-road daytime threshold15%, exposed night7%; actual visible RNG batch1ec4cda37bcd7d50a90ee5f82e6b5dc4 faces100 day and77 night, both quiet. ~24 road miles by18:00, camp on ordinary firm roadside ground. D387 standard ration3/feed4 allocation21/28→18/24. Before intended qualifying wilderness Short Rest, V standing Day245–246 Psi Recovery priority triggers on missing die: bonus action PsiRecovery1→0, Psi5→6/6, no roll; V full HP, no Second Wind or HD. Quiet full wilderness night D387→388 qualifies V four-hour motionless Short Rest and companions ordinary Short Rest, Sup3→4/4, PsiRecovery0→1/1; PastLife remains2/3, no long rest. Recovery use is ordinary pre-rest recovery per standing mandate not significant adventuring expenditure, town negotiation had not reset city rest; wilderness night LR2→3/6. D388 routine Tamsin dawn accounted, both pairs recharge, no specific new remote report. D388 second ordinary 24-mile trade-road leg, predeclared daytime threshold15%, actual visible batch411d6c2203ccf0bce82f26992fac1d4f d10042 quiet, no category/severity or night roll yet. Arrive late afternoon~16:30 at inhabited wooded upland trailhead, last practical coach-access point on Halewood sketch, ~48 total approximate road miles from city, party/four V horses/coach healthy. D388 standard ration3/feed4 allocation18/24→15/20 (five packed days). A local path keeper knows old wayhouse and confirms two approach options from the trailhead: stepped ridge about12 rough path miles (one walking day), sheltered lower drainage cut longer and less exposed; no current site occupancy/danger knowledge inferred. No hire, toll, lodging, stable fee, secured coach arrangement, Mara separation, overnight or D389 occurrence yet. Need choose actual coach/horse care and approach before walking; Mara can volunteer to remain with coach or join subject to safe arrangements, no decision assumed. No new threat or altered fixed roster. All other contract, Crown, estate and custody facts unchanged; no extra cash or debt accrued. Owner reconciliation pending; no overlapping boundary.",
+  "pending_action": "D388~16:30 at newly reached inhabited wooded upland trailhead northwest of Caereth, approx48 road miles along Halewood sketch, last practical coach access, not surveyed atlas pin. V/Mara/Cirren/Fenar together with coach/four V horses healthy; Elara voluntarily stayed in Caereth Rethwyn residence for House affairs, her horse with her. D387 road occurrence100>15, night77>7; D388 road42>15 quiet, 0 encounter days used of outward3-day leg cap2, consecutive0. D388 night not yet resolved; shelter/coach custody, path and onward departure await V. Local path keeper confirms ridge route12 rough path miles (~1 full walking day) or longer sheltered drainage approach, both lead toward old wayhouse/station; exact distance of alternate not verified, no current hostile observation, no tactical contact. Seven days originally carried, consumed 2 ×3 rations and4 feed, now15/20 (5 days), purse3838gp1sp6cp unchanged; no purchase, booking, stable fee or hire. D387→388 quiet qualifying wilderness night LR2→3/6; pre-SR standing PsiRecovery5→6 psi and recovery use refresh, Sup3→4; PastLife2/3 unchanged, all other resources full, no full LR. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Tamsin388 accounted Meret ready1/1. Signed recovery/conditional financing memorandum and route/locker/repair notes V-held, helm/originals Halewood; recovery band and survey records pending, 18000gp sale upon actual restored handover, zero down, 4yr2% quarterly, no debt or due dates yet. Crown commission paid1800/1800; private CIRCLE-CAERETH-CROWN-ARRIVAL-001 sequence V-known. Three-House recognition recommendation pending, diplomatic reply outgoing custody last verified, no new political report. Coris1100 unpaid; Ossent site reports complete383 deeds pending. Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Site tactical readiness still HOLD before hazardous entry; approach and coach arrangements pending V. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D387-HALEWOOD-HELM-RECOVERY-PARTNERSHIP-FINANCING-ACCEPTED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "1ec4cda37bcd7d50a90ee5f82e6b5dc4",
+        "rolls": [
+          {
+            "id": "D387.Caereth_northwest_road.day_occurrence",
+            "sides": 100,
+            "faces": [
+              100
+            ]
+          },
+          {
+            "id": "D387.Caereth_northwest_road.night_occurrence",
+            "sides": 100,
+            "faces": [
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "411d6c2203ccf0bce82f26992fac1d4f",
+        "rolls": [
+          {
+            "id": "D388.Caereth_northwest_road.day_occurrence",
+            "sides": 100,
+            "faces": [
+              42
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Exact player 'Then this is our next stop' authorizes proceeding to accepted Lost Wayfarer's Station expedition, ordinary preparation and travel, not unrelated spending, entering unseen hazard, pledging estate collateral or accepting an altered contract. Scoped approach preflight: prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e, accepted recovery agreement @5e410baa7078f1f538cd0278cbea35a334556c97, world/politics/geography-seats.md @ab5f705608f582688cc3073a535bc5b16fdadefb (Crownsunder/Ossent fertile lowlands, Orseld Hills and wooded uplands; Caereth northwestern separate approach consistent), assets/README.md @993e5d4c405b29dbe0ba70e08f5bfd99c8b9ef42 current atlas v64 route register, rules-travel-communication.md including active v3. Adopt Halewood's actual route sketch as approximate local route: 48 normal trade-road miles northwest from Caereth to an inhabited upland pathhead, then about12 rough-path miles to station, a full walking day in difficult terrain; distinct from northern stronghold, western hamlet and southwest Rethwyn/Miregate route. Local pathhead is newly established by this played approach; no exact surveyed coordinates or verified atlas pin claimed, atlas exact placement remains a follow-up. Site G3 mechanical preflight remains necessary before entering any hazardous area; routine route G2/G3 only. Plan outward3 travel days, cap floor(.7*3)=2 encounter days, return separately actual itinerary, seven carried provision days sufficient for six travel days plus one exploration day; recommend resupply before longer delay, no extra purchases authorized or inferred. Elara independently chooses to remain in Caereth for acknowledged House representation and ongoing political matters; warm farewell, not a change of relationship or new pledge. V/Mara/Cirren/Fenar depart ~10:00 D387 with coach and four healthy V horses, ordinary existing packed gear/provisions, Halewood papers; Elara own horse stays Rethwyn residence. D387 ordinary trade-road daytime threshold15%, exposed night7%; actual visible RNG batch1ec4cda37bcd7d50a90ee5f82e6b5dc4 faces100 day and77 night, both quiet. ~24 road miles by18:00, camp on ordinary firm roadside ground. D387 standard ration3/feed4 allocation21/28→18/24. Before intended qualifying wilderness Short Rest, V standing Day245–246 Psi Recovery priority triggers on missing die: bonus action PsiRecovery1→0, Psi5→6/6, no roll; V full HP, no Second Wind or HD. Quiet full wilderness night D387→388 qualifies V four-hour motionless Short Rest and companions ordinary Short Rest, Sup3→4/4, PsiRecovery0→1/1; PastLife remains2/3, no long rest. Recovery use is ordinary pre-rest recovery per standing mandate not significant adventuring expenditure, town negotiation had not reset city rest; wilderness night LR2→3/6. D388 routine Tamsin dawn accounted, both pairs recharge, no specific new remote report. D388 second ordinary 24-mile trade-road leg, predeclared daytime threshold15%, actual visible batch411d6c2203ccf0bce82f26992fac1d4f d10042 quiet, no category/severity or night roll yet. Arrive late afternoon~16:30 at inhabited wooded upland trailhead, last practical coach-access point on Halewood sketch, ~48 total approximate road miles from city, party/four V horses/coach healthy. D388 standard ration3/feed4 allocation18/24→15/20 (five packed days). A local path keeper knows old wayhouse and confirms two approach options from the trailhead: stepped ridge about12 rough path miles (one walking day), sheltered lower drainage cut longer and less exposed; no current site occupancy/danger knowledge inferred. No hire, toll, lodging, stable fee, secured coach arrangement, Mara separation, overnight or D389 occurrence yet. Need choose actual coach/horse care and approach before walking; Mara can volunteer to remain with coach or join subject to safe arrangements, no decision assumed. No new threat or altered fixed roster. All other contract, Crown, estate and custody facts unchanged; no extra cash or debt accrued. Owner reconciliation pending; no overlapping boundary.",
+      "before": "D387~09:35 signed partnership in Caereth, no travel, LR2/6, supplies21/28, Sup3/4 Psi5/6 PastLife2/3.",
+      "after": "D388~16:30 upland trailhead, two quiet road days, one quiet wilderness night, LR3/6, supplies15/20, Sup4/4 Psi6/6 PastLife2/3, no expenditure, Elara stays Caereth, approach decision pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
