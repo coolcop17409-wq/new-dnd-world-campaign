@@ -93,3 +93,8 @@ The player's explicit request to determine/reconcile the omitted cost is resolve
 New economic event types ending `_after_event` use `reference_id` to name an exact same-day predecessor event. The ledger preserves legacy ordering for all other rows and rejects missing, cross-day or cyclic predecessors. This records production before its reservation and adopted opening corrections before dependent remaining-day earnings; it never bypasses physical, liability, prerequisite or amount checks.
 
 A new `tax_adjustment_before_event` can name an original same-day tax adjustment on the same estate and liability. This preserves the sequence of a retrospective reassessment followed by an existing credit without rewriting the original row. All balance checks still apply.
+
+
+## D388 estate reconciliation of the Day368 shared-fund order
+
+Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi ancestral seat. From receipt of V’s instructions on Day373 she may use available capital and realized receipts for either site, after actual obligations. Record site-specific expenses, assets, earnings and balanced internal allocations. Other estates and third-party assets stay separate. The Exchange accepted V’s 1,000 gp on Day368 and paid Hessa on Day373. The D383 steward report confirms receipt and the three submitted Crown field inspections. See data/estate/operational-checkpoint.csv under D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001 and D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001.

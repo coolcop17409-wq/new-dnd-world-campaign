@@ -707,3 +707,8 @@ D325-ORSAVEN-NIGHTGLASS-AUTHENTICATED-SURVEY-COMPARISON-001 — Edric D290 reque
 ### Western Ossent stewards • Day 356
 
 Hessa Marr holds the separate Silverward startup account funded on Day 338. On Day 344 she accepted responsibility for coordinating road, site and commercial assessments. Aldren Voss received her forwarded instructions at the tower on Day 347. He handles lawful access, records, restitution, security inquiries and voluntary trade introductions. Each steward knows their own work and the correspondence they actually received. D356-EST-REGIONAL in the estate operational journal gives the field findings, separate funding and earliest incoming reports.
+
+
+## D388 estate reconciliation of the Day368 shared-fund order
+
+Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi ancestral seat. From receipt of V’s instructions on Day373 she may use available capital and realized receipts for either site, after actual obligations. Record site-specific expenses, assets, earnings and balanced internal allocations. Other estates and third-party assets stay separate. The Exchange accepted V’s 1,000 gp on Day368 and paid Hessa on Day373. The D383 steward report confirms receipt and the three submitted Crown field inspections. See data/estate/operational-checkpoint.csv under D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001 and D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001.

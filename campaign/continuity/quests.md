@@ -770,3 +770,8 @@ D325-NIGHTGLASS-CORIS-DOCUMENTARY-EVIDENCE-FORWARDING-001 — At express request
 ### Silverward regional recovery • Player-known through the Day 347 grant hearing
 
 V funded the crossing with 500gp on Day 338 and asked Hessa and Voss to coordinate the crossing, western customs tower and ancestral seat on Day 344. The Crown gave V signed conditional recovery grants for the bounded tower and seat on Day 347 and retained the earlier crossing grant. Structural safety, resident rights and parcel limits govern development. The ore prospect has a separate mineral-rights inquiry. Later local progress is available from the responsible stewards and registry on actual contact. See D356-EST-DM in the estate operational journal.
+
+
+## D388 estate reconciliation of the Day368 shared-fund order
+
+Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi ancestral seat. From receipt of V’s instructions on Day373 she may use available capital and realized receipts for either site, after actual obligations. Record site-specific expenses, assets, earnings and balanced internal allocations. Other estates and third-party assets stay separate. The Exchange accepted V’s 1,000 gp on Day368 and paid Hessa on Day373. The D383 steward report confirms receipt and the three submitted Crown field inspections. See data/estate/operational-checkpoint.csv under D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001 and D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001.
