@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D386-CAERETH-CROWN-FRONTIER-1600GP-COLLECTED-001",
+  "base_commit": "5c1e2dffba4e3cc85186b778e249f6dc7513d2ff",
+  "source_checkpoint": "D386-1050-CAERETH-CROWN-ARRIVAL-CIRCLE-INSPECTED-001",
+  "destination_checkpoint": "D386-1105-CAERETH-FRONTIER-COMMISSION-PAID-001",
+  "source_evidence": "Exact player 'Great, lets collect' authorizes physical collection of the already approved remaining1600gp Crownsunder frontier intelligence commission, not spending, depositing or reallocating it. D386~10:50–11:05 V and Elara proceed with palace attendant from outer royal arrival chamber to treasury's ordinary receiving counter, present existing commission credentials and verified payment authorization. Treasurer checks the existing order and payee, tenders full1600gp in gold; V receives and acknowledges payment, treasury marks this one order discharged. No fee, deduction, additional reward or duplicate payment; total1800gp commission now paid in full including earlier D315 200gp advance. Personal purse2238gp1sp6cp +1600gp =3838gp1sp6cp, custody V/party personal funds, no bank/estate transfer or new storage promise. Prior lawful remittance alternative is superseded by actual local collection; never also remit the same order. No contested check, no new V oath or contract, no political recognition or mission accepted. V and Elara rejoin companions in palace reception after collection, D386~11:05, coach and horses remain at Rethwyn residence. Other current matters unchanged, including confirmed private Caereth permanent circle sequence knowledge, association recommendation pending, confidential reply in outgoing custody, Coris1100 outstanding, Ossent three deeds pending. No additional expenditure, rest or travel provisions. Existing owner reconciliation backlog; durable immutable receipt for later idempotent financial/quest/state posting, no overlapping boundary.",
+  "pending_action": "D386~11:05 Caereth palace reception, V/Elara/Mara/Cirren/Fenar together, coach/horses at Rethwyn city house. Approved1600gp frontier commission collected in full from Crown treasury once; earlier200 advance +1600 now =1800/1800 paid, no remaining receivable/remittance. Personal purse3838gp1sp6cp; no deposit/estate allocation. V knows private CIRCLE-CAERETH-CROWN-ARRIVAL-001 sigil sequence, future planned arrival arrange palace security, no actual teleport/service. Three-House recognition recommendation and certified agreement copy lodged, competent decision pending; V counterpart/Elara originals retained. Confidential exploratory reply signed/outgoing custody, no actual dispatch/delivery/talk date or joint mandate; V case-by-case missions only. Coris1100 unpaid; Ossent Silverward/tower/seat inspections completed383 deeds pending. Supplies21/28 (7 travel days), LR0/6 after386 full LR, Tamsin386 accounted Meret ready1/1. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Nera letter to Rennic Halewood retained, may visit but no appointment/quote/order/condition disclosed. Bag399 Serpent's Fang2400 Rod350 conditional Boots399 conditional unchanged. Serpent Dart300 balance target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. V next choice after completed collection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D386-CAERETH-CROWN-ARRIVAL-CIRCLE-SEQUENCE-LEARNED-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Player authorizes collection of confirmed approved payment already prepared by treasury; routine identity/credential verification and tender, no uncertainty requiring check."
+  },
+  "events": [
+    {
+      "event_id": "D386-CROWN-FRONTIER-COMMISSION-FINAL-1600GP-PAYMENT-001",
+      "accepted": true,
+      "evidence": "Exact player 'Great, lets collect' authorizes physical collection of the already approved remaining1600gp Crownsunder frontier intelligence commission, not spending, depositing or reallocating it. D386~10:50–11:05 V and Elara proceed with palace attendant from outer royal arrival chamber to treasury's ordinary receiving counter, present existing commission credentials and verified payment authorization. Treasurer checks the existing order and payee, tenders full1600gp in gold; V receives and acknowledges payment, treasury marks this one order discharged. No fee, deduction, additional reward or duplicate payment; total1800gp commission now paid in full including earlier D315 200gp advance. Personal purse2238gp1sp6cp +1600gp =3838gp1sp6cp, custody V/party personal funds, no bank/estate transfer or new storage promise. Prior lawful remittance alternative is superseded by actual local collection; never also remit the same order. No contested check, no new V oath or contract, no political recognition or mission accepted. V and Elara rejoin companions in palace reception after collection, D386~11:05, coach and horses remain at Rethwyn residence. Other current matters unchanged, including confirmed private Caereth permanent circle sequence knowledge, association recommendation pending, confidential reply in outgoing custody, Coris1100 outstanding, Ossent three deeds pending. No additional expenditure, rest or travel provisions. Existing owner reconciliation backlog; durable immutable receipt for later idempotent financial/quest/state posting, no overlapping boundary.",
+      "before": "Approved1600gp unpaid, prior200 paid, V2238gp1sp6cp.",
+      "after": "Actual1600gp collected once; total1800/1800 paid, remaining0, V3838gp1sp6cp.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
