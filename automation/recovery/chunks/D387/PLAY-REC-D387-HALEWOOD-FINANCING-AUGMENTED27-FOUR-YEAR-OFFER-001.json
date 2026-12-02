@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D387-HALEWOOD-FINANCING-AUGMENTED27-FOUR-YEAR-OFFER-001",
+  "base_commit": "c3f0d0f9c2ee5f4926a976a45d0a074883fcec12",
+  "source_checkpoint": "D387-0910-CAERETH-HALEWOOD-FINANCING-INITIAL16-PENDING-001",
+  "destination_checkpoint": "D387-0915-CAERETH-HALEWOOD-FINANCING-FINAL27-PENDING-001",
+  "source_evidence": "Exact player 'Use superiority dice, knack, and past' explicitly authorizes eligible feature augmentation of the same pending financing Persuasion check, not a new check, further bargaining, acceptance, purchase or debt. Original genuine total16 (adv5,2+7+Guidance4) and receipt655fee124282d17c2debd3b5b425a758 retained, not re-executed/copied. Before new RNG temporary scoped adjudication for this graduated concession check: apply one Commanding Presence d8 and one Knowledge from a Past Life d6; if next higher concession DC is still unmet, Psi-Bolstered Knack d6 may attempt that failed target and spends one Psi die only if it actually reaches a higher tier; not a general RAW change or automatic improvement of a successful ordinary check. Genuine visible Python secrets receipt aaa3a4d43c0d44b066f883ecd75f6c5d: d8 FACE4, Past Life d6 FACE1, subtotal21 meets20 but misses next24; Knack d6 FACE6 improves to27 meeting24 but missing28, so ONE Psi die spent. One Superiority Die4→3/4, PastLife3→2/3, Psi6→5/6, no other feature or spell slot spent; no new d20. Final27/DC24 success, DC28 not met. Under frozen initial concession tiers, Halewood offers zero down, 4 campaign years, 2% annual simple interest on opening outstanding principal, quarterly payments every90 campaign days, first due90 days after actual restored working helm handover. Principal18000gp, 16 equal principal installments1125gp, each plus0.5% interest on opening balance; first1215gp, last1130.625gp before copper rounding, total interest765gp and total repayment18765gp before copper rounding. No new fee, estate pledge or pre-expedition deposit. Helm alone security; V can possess/use/attune once restored and handed over subject to accepted contract and agreed title/default/cure provisions. No financing agreement, quest acceptance, possession, payment, principal obligation, new expenditure, departure or guarantee of repair yet. Initial tier15 quote superseded by successful augmentation, no other rewind. D387~09:15 Halewood study. Town LR2/6 unchanged per town activity rules; all other counters unchanged. Owner reconciliation pending.",
+  "pending_action": "D387~09:15 Halewood's Caereth study, V/Elara/Mara/Cirren/Fenar present. Authentic dormant Helm of Teleportation and existing recovery partnership; 18000gp price on successful restoration. Same financing Persuasion original16 +Commanding Presence4 +PastLife1 +Knack6=27 vs24 success,28 miss; scoped graduated-check Knack adjudication and executed receipt aaa3a4d43c0d44b066f883ecd75f6c5d. Final offer zero down, 4 campaign years, 2% annual simple interest on outstanding principal, 16 quarterly equal principal1125gp +0.5% interest per quarter, first1215gp due90 days post actual working handover, total interest765gp before copper rounding, total18765gp. Helm alone security, no estate lien, no pre-expedition deposit. Ownership/use/credit/default details subject explicit agreement. V decision accept terms, negotiate, decline or another action. No purchase, debt, expedition acceptance/departure, title/custody or money change. Route/site readiness still pending. Purse3838gp1sp6cp, supplies21/28, LR2/6, Tamsin387 accounted Meret ready1/1. V48/48 AC19 HD7/7 MP7/7 Sup3/4 Psi5/6 AS1/1 SW1/1 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Crown frontier commission paid1800/1800, V knows private CIRCLE-CAERETH-CROWN-ARRIVAL-001 sequence, planned arrivals coordinate security; recognition pending, confidential reply outgoing custody actual dispatch/delivery/talk date unestablished, case-by-case operations only. Coris1100 unpaid; Ossent Silverward/tower/seat reports complete383 deeds pending. Bag399 Serpent's Fang2400 Rod350 conditional Boots399 conditional unchanged; Serpent Dart300 balance target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D387-HALEWOOD-FINANCING-NEGOTIATION-16-INITIAL-OFFER-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "aaa3a4d43c0d44b066f883ecd75f6c5d",
+        "rolls": [
+          {
+            "id": "D387.V.Halewood.financing.commanding_presence",
+            "sides": 8,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D387.V.Halewood.financing.past_life",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D387.V.Halewood.financing.psi_bolstered_knack",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001",
+      "accepted": true,
+      "evidence": "Exact player 'Use superiority dice, knack, and past' explicitly authorizes eligible feature augmentation of the same pending financing Persuasion check, not a new check, further bargaining, acceptance, purchase or debt. Original genuine total16 (adv5,2+7+Guidance4) and receipt655fee124282d17c2debd3b5b425a758 retained, not re-executed/copied. Before new RNG temporary scoped adjudication for this graduated concession check: apply one Commanding Presence d8 and one Knowledge from a Past Life d6; if next higher concession DC is still unmet, Psi-Bolstered Knack d6 may attempt that failed target and spends one Psi die only if it actually reaches a higher tier; not a general RAW change or automatic improvement of a successful ordinary check. Genuine visible Python secrets receipt aaa3a4d43c0d44b066f883ecd75f6c5d: d8 FACE4, Past Life d6 FACE1, subtotal21 meets20 but misses next24; Knack d6 FACE6 improves to27 meeting24 but missing28, so ONE Psi die spent. One Superiority Die4→3/4, PastLife3→2/3, Psi6→5/6, no other feature or spell slot spent; no new d20. Final27/DC24 success, DC28 not met. Under frozen initial concession tiers, Halewood offers zero down, 4 campaign years, 2% annual simple interest on opening outstanding principal, quarterly payments every90 campaign days, first due90 days after actual restored working helm handover. Principal18000gp, 16 equal principal installments1125gp, each plus0.5% interest on opening balance; first1215gp, last1130.625gp before copper rounding, total interest765gp and total repayment18765gp before copper rounding. No new fee, estate pledge or pre-expedition deposit. Helm alone security; V can possess/use/attune once restored and handed over subject to accepted contract and agreed title/default/cure provisions. No financing agreement, quest acceptance, possession, payment, principal obligation, new expenditure, departure or guarantee of repair yet. Initial tier15 quote superseded by successful augmentation, no other rewind. D387~09:15 Halewood study. Town LR2/6 unchanged per town activity rules; all other counters unchanged. Owner reconciliation pending.",
+      "before": "Provisional16; two year6% financing; V Sup4 Psi6 PastLife3.",
+      "after": "27, DC24 tier: four year2%, zero down; V Sup3 Psi5 PastLife2, no agreement or debt.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "data/characters/events.csv",
+        "trackers/csv/magic-shops/events.csv"
+      ]
+    }
+  ]
+}
