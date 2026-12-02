@@ -1,0 +1,21 @@
+{
+  "request_id": "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+  "lane": "estates",
+  "source_commit": "c0a06562e9694fa0467f598e4379c2d318a25e71",
+  "verified_commit": "6faf6c24a3350f27f04d071ea1efebdbd81fe427",
+  "status": "complete",
+  "summary": "Verified the one 1000gp personal remittance, forwarded Day368, received Day373. Shared stewardship is active for Crossing and Seat. The 24gp internal allocation balances on both sides. Combined cash 1165.20gp, actual liabilities 44gp, available 1121.20gp at the checked cutoff. Funding is resolved; technical work remains in its separate records.",
+  "owner_refs": [
+    "data/characters/events.csv#D368-SW-AS-CAPITAL-REMIT-1000-001-VALENTHIA-PURSE-CP",
+    "data/estate/events.csv#D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001-CAPITAL",
+    "data/estate/operational-checkpoint.csv#D368-HESSA-SW-AS-SHARED-FUNDS-RULING-001",
+    "data/estate/operational-checkpoint.csv#D388-HESSA-SHARED-CASH",
+    "data/estate/operational-checkpoint.csv#D384-SEAT-SURVEY-SLOT",
+    "campaign/continuity/rules-estate-economy.md",
+    "data/estate/README.md",
+    "campaign/continuity/npcs.md",
+    "campaign/continuity/quests.md"
+  ],
+  "blocker": null,
+  "next_trigger": "Use actual shared receipts/obligations for ongoing work. Earliest Day389 for the exterior survey report and deeper hall diagnostic, subject to actual performance."
+}

@@ -1,0 +1,19 @@
+{
+  "request_id": "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001",
+  "lane": "estates",
+  "source_commit": "d4298b2f4b909324df4e0b1d3b13611dc155eb04",
+  "verified_commit": "6faf6c24a3350f27f04d071ea1efebdbd81fe427",
+  "status": "partial",
+  "summary": "Three scoped field inspections and actual transmission verified from the original Day383 circuit face20. Silverward exterior and prior bounded grant, Seat accessible grounds, and Tower footprint/free passage remain separate. Subsequent registry reviews returned two bounded clarifications; no new deed issued. Hessa/Voss have standing authority for routine follow-through.",
+  "owner_refs": [
+    "data/estate/operational-checkpoint.csv#D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001",
+    "data/estate/operational-checkpoint.csv#D384-WT-PARCEL-REGISTRY",
+    "data/estate/operational-checkpoint.csv#D384-AS-PARCEL-REGISTRY",
+    "data/estate/operational-checkpoint.csv#D388-SW-MINERAL",
+    "data/estate/operational-checkpoint.csv#D385-SW-FOOTING-ENQUIRY",
+    "campaign/continuity/npcs.md",
+    "campaign/continuity/quests.md"
+  ],
+  "blocker": "Tower needs endorsed occupied-footprint/public-way overlay. Seat needs signed accessible boundary description excluding the restricted interior. Silverward mineral/sample authority lies outside the original grant; the lawful holder must consent.",
+  "next_trigger": "On arrival of each returned registry enquiry, the surveyor and competent local official endorse that parcel description and send it back. Process each independent deed on actual receipt; separate mineral holder consent and report delivery to V."
+}

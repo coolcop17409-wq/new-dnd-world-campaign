@@ -33,4 +33,4 @@ Current edition `ATLAS-D386-MIREGATE-ROUTE-001` covers the Orsaven–Miregate–
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=EST388-20261202 | worker=estates | ops=E388 | acquired_UTC=2026-12-02T11:27:02.072346+00:00 | heartbeat_UTC=2026-12-02T11:27:02.072346+00:00 | expires_UTC=2026-12-02T11:37:02.072346+00:00 | recovery=data/estate/operational-checkpoint.csv#D388-EST-START
+CAMPAIGN_WRITER | state=IDLE | previous_token=EST388-20261202 | released_UTC=2026-12-02T11:30:26.007719+00:00 | result=VERIFIED | owner_commit=6faf6c24a3350f27f04d071ea1efebdbd81fe427 | recovery=data/estate/operational-checkpoint.csv#D388-EST-VERIFIED
