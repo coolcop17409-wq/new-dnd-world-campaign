@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D387-HALEWOOD-EXPLAINS-EXPEDITION-BARGAIN-001",
+  "base_commit": "76a830c4a7415da7d91a098f8747992bfa64d9ab",
+  "source_checkpoint": "D387-0900-CAERETH-HALEWOOD-HELM-OFFER-PENDING-001",
+  "destination_checkpoint": "D387-0905-CAERETH-HALEWOOD-FAIRNESS-DISCUSSION-PENDING-001",
+  "source_evidence": "Exact player speech 'Unless this expedition is outrageously dangerous I fear we may be ripping you off' expresses concern for fairness, not acceptance or counteroffer. Halewood responds voluntarily: he values his lost colleagues' research and wants it preserved, has retired and cannot personally undertake another expedition, and an inert helm is not the same as a liquid sum or a working item. He acknowledges the last collapse killed one colleague through injuries; he cannot guarantee the station's present condition or safety, does not claim overwhelming danger, and does not want anyone risking their life merely for papers. He knowingly maintains both original offers: 3600gp as-is dormant with notes, or recovery of intact focusing band and survey records/equivalent mutually accepted evidence plus 1200gp on successful restoration/working handover, no advance. The 2400gp difference is his voluntarily offered in-kind service credit, not a cash bounty or objectively realized valuation. No revised terms, extra enemies, concealed costs or guarantee created in response to V's concern. Offers remain negotiable; V has not accepted either. D387~09:05 same study. The intervening clarification of the two payment arrangements repeated already disclosed terms and made no separate change; no duplicate event or charge. No roll, purchase, expense, custody transfer, new commitment or expedition departure. Owner reconciliation pending.",
+  "pending_action": "D387~09:05 in Rennic Halewood's Caereth residence, V/Elara/Mara/Cirren/Fenar present; coach and horses at Rethwyn residence. Authentic dormant owner-held Helm of Teleportation missing integral focusing band; band in former expedition emergency locker, records sought. Halewood voluntarily explains bargain and unknown present danger; retains standing offers3600gp dormant outright OR recovery plus1200gp on restored working handover, no deposit, no V acceptance. Exact expedition route/site readiness remains conditional before departure, no increased threat because of player's remark. V next decision. Purse3838gp1sp6cp, supplies21/28, LR2/6, Tamsin387 accounted Meret ready1/1. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Crown frontier commission fully paid1800/1800; V knows private CIRCLE-CAERETH-CROWN-ARRIVAL-001 sequence, planned arrivals coordinate security. Three-House recognition pending; confidential exploratory reply official outgoing custody, actual dispatch/delivery/talk date unconfirmed, V case-by-case operations only. Coris1100 unpaid; Ossent Silverward/tower/seat reports complete383 deeds pending. Serpent Dart300 balance target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. No other changes. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D387-CAERETH-HALEWOOD-HELM-RESTORATION-OFFER-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Owner voluntarily explains existing proposed bargain; player expresses concern, no new bargaining request or contested decision."
+  },
+  "events": [
+    {
+      "event_id": "D387-HALEWOOD-EXPLAINS-VOLUNTARY-RESTORATION-CREDIT-001",
+      "accepted": true,
+      "evidence": "Exact player speech 'Unless this expedition is outrageously dangerous I fear we may be ripping you off' expresses concern for fairness, not acceptance or counteroffer. Halewood responds voluntarily: he values his lost colleagues' research and wants it preserved, has retired and cannot personally undertake another expedition, and an inert helm is not the same as a liquid sum or a working item. He acknowledges the last collapse killed one colleague through injuries; he cannot guarantee the station's present condition or safety, does not claim overwhelming danger, and does not want anyone risking their life merely for papers. He knowingly maintains both original offers: 3600gp as-is dormant with notes, or recovery of intact focusing band and survey records/equivalent mutually accepted evidence plus 1200gp on successful restoration/working handover, no advance. The 2400gp difference is his voluntarily offered in-kind service credit, not a cash bounty or objectively realized valuation. No revised terms, extra enemies, concealed costs or guarantee created in response to V's concern. Offers remain negotiable; V has not accepted either. D387~09:05 same study. The intervening clarification of the two payment arrangements repeated already disclosed terms and made no separate change; no duplicate event or charge. No roll, purchase, expense, custody transfer, new commitment or expedition departure. Owner reconciliation pending.",
+      "before": "Two offers pending; V questions fairness.",
+      "after": "Owner explains personal value and unknown site safety, original offers unchanged; V decision pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
