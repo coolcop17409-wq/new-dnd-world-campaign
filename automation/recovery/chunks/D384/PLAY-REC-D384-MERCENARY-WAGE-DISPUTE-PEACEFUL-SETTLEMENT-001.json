@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D384-MERCENARY-WAGE-DISPUTE-PEACEFUL-SETTLEMENT-001",
+  "base_commit": "3cddb0378fabc7450bc53c45fa458b38eb3ec8b8",
+  "source_checkpoint": "D384-1200-CAERETH-ROAD-MERCENARY-DISPUTE-HEARING-001",
+  "destination_checkpoint": "D384-1205-CAERETH-ROAD-MERCENARY-DISPUTE-RESOLVED-001",
+  "source_evidence": "Exact V speech: 'A crate was broken during the journey isnt the fault of these men. you as the proprietor must bear its cost'. V remains beside coach, addresses merchant's factor (representative, not proven actual owner), no promise or financial commitment. Cirren voluntarily supports V by asking driver for direct eyewitness account; driver confirms axle broke and escorts helped unload/reload, consistent with previously fixed cause and distinct from disputed liability. Factor has motive to protect merchant's accounts but can pay contract wage in full with a clear witness account of accidental equipment failure. Before RNG set DC15 to persuade factor to honor full escort wage, V Persuasion proficient +6 from v-skills.csv plus equipped Luckstone +1, Cirren meaningful Help advantage per Day173 ruling; no Guidance because conspicuous magic in tense armed dispute could escalate, no other limited features authorized. Genuine visible batch116dae2b581175f4ac972db8cdc728a3 d20 faces12,5 keep12 +7=19 vs15 SUCCESS. Ordinary local escort contract set at 2gp/person/day consistent with campaign regular guard wage; four guards six days total48gp, no V funding. Factor acknowledges wagon/axle failure is proprietor's cost and agrees to full wage rather than deduct crate damage; counts 48gp from merchant funds into quartermaster custody for company's wages (not V funds or loot). Quartermaster accepts payment, lowers/safely stows weapon; three adepts independently release bridle and clear wagon's passage, no pursuit or attack. Both civilians uninjured, no capture, no initiative, no damage, no spell or consumable, no reward/XP/milestone forced. Cirren witnesses actual payment and factor notes the axle failure in his own account; no V signature or contract assumed. ~5 minutes for discussion/payment, D384~12:05 same road, party remains at coach, no onward journey or rest. Encounter completed, day cap already used. All prior association, resources, custody and unresolved obligations unchanged. Existing owner reconciliation backlog blocks overlapping boundary; retain immutable completed-encounter entry for next valid owner sync.",
+  "pending_action": "D384~12:05 ordinary Rethwyn–Caereth coach road, ~12 miles since manor. V's persuasive intervention succeeds 19/DC15 (adv12,5 +6 Persuasion +1 Luckstone, Cirren eyewitness Help, no Guidance). Driver corroborated axle failure; merchant's factor paid full agreed48gp from his merchant funds to local four-person company; all three adepts release blockade and quartermaster stows mace, no conflict remains, no reward/personal payment/loot. Wagon and driver free to depart; party remains beside halted coach; V next decision whether to continue to Caereth or otherwise act, no further travel presumed. V3 selected encounter resolved without combat/damage; no initiative or resource expenditure. Day384 occurrence5/category53 and cap1 used, no night check or D385 roll. Three-House Association ratified D383 unchanged; V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0; Mara/Elara/coach/four V horses and Elara's own horse healthy. LR4/6 supplies3/4 purse2250gp6cp Tamsin384 accounted Meret ready1/1. Crown1600 approved payment order not collected, bilateral proposal under review, Coris1100 unpaid, inspections complete no deeds, Hessa1000 settled373, BARGE01 at Miregate, Serpent Dart300 balance target395; no Orsaven–Miregate connection. Owner reconciliation pending; no overlapping boundary.",
+  "depends_on": [
+    "PLAY-REC-D384-V-INTERVENES-MERCENARY-WAGE-DISPUTE-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "116dae2b581175f4ac972db8cdc728a3",
+        "rolls": [
+          {
+            "id": "D384.V.mercenary_wages.persuasion_advantage",
+            "sides": 20,
+            "faces": [
+              12,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D384-CAERETH-ROAD-V-PERSUADES-FACTOR-FULL-ESCORT-WAGES-PAID-001",
+      "accepted": true,
+      "evidence": "Exact V speech: 'A crate was broken during the journey isnt the fault of these men. you as the proprietor must bear its cost'. V remains beside coach, addresses merchant's factor (representative, not proven actual owner), no promise or financial commitment. Cirren voluntarily supports V by asking driver for direct eyewitness account; driver confirms axle broke and escorts helped unload/reload, consistent with previously fixed cause and distinct from disputed liability. Factor has motive to protect merchant's accounts but can pay contract wage in full with a clear witness account of accidental equipment failure. Before RNG set DC15 to persuade factor to honor full escort wage, V Persuasion proficient +6 from v-skills.csv plus equipped Luckstone +1, Cirren meaningful Help advantage per Day173 ruling; no Guidance because conspicuous magic in tense armed dispute could escalate, no other limited features authorized. Genuine visible batch116dae2b581175f4ac972db8cdc728a3 d20 faces12,5 keep12 +7=19 vs15 SUCCESS. Ordinary local escort contract set at 2gp/person/day consistent with campaign regular guard wage; four guards six days total48gp, no V funding. Factor acknowledges wagon/axle failure is proprietor's cost and agrees to full wage rather than deduct crate damage; counts 48gp from merchant funds into quartermaster custody for company's wages (not V funds or loot). Quartermaster accepts payment, lowers/safely stows weapon; three adepts independently release bridle and clear wagon's passage, no pursuit or attack. Both civilians uninjured, no capture, no initiative, no damage, no spell or consumable, no reward/XP/milestone forced. Cirren witnesses actual payment and factor notes the axle failure in his own account; no V signature or contract assumed. ~5 minutes for discussion/payment, D384~12:05 same road, party remains at coach, no onward journey or rest. Encounter completed, day cap already used. All prior association, resources, custody and unresolved obligations unchanged. Existing owner reconciliation backlog blocks overlapping boundary; retain immutable completed-encounter entry for next valid owner sync.",
+      "before": "Mercenary company blocks wagon, factor disputes deduction, V asked for peaceful settlement.",
+      "after": "Factor pays company48gp, blockade released peacefully, no party resources changed, V next choice at D384~12:05.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
