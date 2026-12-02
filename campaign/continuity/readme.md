@@ -33,4 +33,4 @@ Current edition `ATLAS-SILVERWARD-MINE-001` groups the cartway refuge and stone 
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=OOC-DYNAMIC-ENCOUNTER-GENERATOR-D384-001 | released_UTC=2026-12-01T23:56:42.777Z | result=VERIFIED | owner_commit=9c6de9dd7c76ec17db2d418e8f390722311be3d2 | recovery=prep/dm-only/bestiary-index/dynamic-v2/manifest.json;prep/dm-only/bestiary-index/dynamic-v2/test-report.json
+CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-MIREGATE-D386-20261202080150 | owner=Atlas | scope=Orsaven–Miregate–Caereth route | claimed_UTC=2026-12-02T08:01:51.446Z | expires_UTC=2026-12-02T08:26:51.446Z
