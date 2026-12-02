@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-BRIDGE-R4-V-HIDE-PSYCHIC-KILL-ROPE-CROSSING-001",
+  "base_commit": "1556144e9f69538f08964543dda6c96b1ce0d83f",
+  "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-ROPE-SECURED-P2-R4-V-001",
+  "destination_checkpoint": "D389-1642-BRIDGE-OF-HORIZONS-COMBAT-END-EAST-DECK-001",
+  "source_evidence": "Exact player 'hide and attack' at R4 V21. V at(25,20,z20) uses Cunning Action Hide behind west stone pier, then peeks from cover while visible P2 watches Fenar. Legal actual concealment, clear line of effect at moment of attack, P2 approximately30ft distant, no cover from firing angle. Stealth expertise10+Luckstone1 vs P2 passive10; ranged psychic sword +9 (Dex4 PB3 Archery2) vsAC13, Sneak2d6 when hidden. Genuine visible Python receipt460d97d2a3f147cbf18208f7163fa4cc: Hide d20face7+11=18 succeeds, advantage attack faces16,7 keep16+9=25 hit, psychic damage d6face4+4=8 plus sneak faces5,3=8 total16. P2 HP4→0, killed, no readied bite triggered and no further turn, reaction expired. V BA/action used and revealed from Hide on hit; no bonus blade or other resource. P1 remains alive HP16/32, previously withdrew Ethereal to(130,20,z15) beyond immediate area, no new attack/return or magical reappearance. Immediate Bridge of Horizons encounter ends after V's R4 strike, no new enemies/rolls, no claim whole site cleared. Resume player's prior explicitly authorized safe rope crossing, paused only for hostile contact: Fenar remains east and assists at anchor, V and Cirren individually use already secured sound 50ft hemp line to cross by ordinary unhurried hand-over-hand climbing across actual10ft gap (normal climbing movement, no jump or hazardous footing; Fenar helps pull onto solid east lip, no new rope or limited feature). No need for ability check on secure ordinary line with assistance absent actual adverse condition; no combat action economy after immediate encounter ended. Both V/C reach east deck near pier; rope remains anchored for retreat, not cut/recovered or expended. Approx D38916:42. V(45,20,z20), C(45,25,z20), F(50,20,z20), dead P2(55,20,z20), tower entrance(100,20,z20) about55ft farther east. No automatic further exploration or looting, no attack on other creature. All party HP and limited resources unchanged, LR4/6 unchanged (only at-will attacks/cantrips, no damage or significant limited use); no rest, supplies, cash, XP/milestone or unrelated effects. Signed Halewood contract unchanged, both objectives pending. Existing owner reconciliation backlog, retain completed encounter and crossing in immutable recovery, no overlapping boundary.",
+  "pending_action": "D389~16:42 Bridge of Horizons east platform, immediate combat ended: P2 dead0/32 at(55,20,z20), V Hide18 adv16,7+9=25 vs13, damage16 psychic from d6(4)+4+SA(5,3), genuine receipt460d97d2a3f147cbf18208f7163fa4cc. P1 alive16/32 withdrew Ethereal to(130,20,z15) prior R3, not pursued, no guarantee entire complex safe. V(45,20,z20), C(45,25,z20), F(50,20,z20) successfully crossed following prior rope instruction after combat, no hazard/damage; original V-owned D130 50ft rope secured to piers(25,20)/(45,20) z20 for return; no expenditure/retrieval. Tower entrance(100,20,z20) about55ft farther east; not entered, other areas unexplored, no objective recovered. No initiative active, next V decision. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce dice delegated; C51/51 AC19 HD6 slots4/3/3 CD2 no concentration; F59/59 AC16 HD6 Rage4 Shift3 MP6 CLIMB40 THP0. LR4/6 Tamsin389 accounted Meret ready1/1. Mara at pathhead12 rough miles away with healthy coach/four horses no link/contact. Purse3838gp1sp6cp, aggregate rations12/feed16, group6 ration-person-days Mara6/16. Signed Halewood recovery and conditional financing18000gp4yr2% zero down/helm collateral, notes V-held; band/folio unrecovered, no working helm/debt. Crown paid1800/1800, Caereth circle V-known, association recognition pending, confidential reply outgoing custody last verified, Coris1100 unpaid, Ossent three deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-BRIDGE-R3-ROPE-SECURED-SECOND-SPIDER-REVEALED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "460d97d2a3f147cbf18208f7163fa4cc",
+        "rolls": [
+          {
+            "id": "D389.Bridge.R4.V.hide",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D389.Bridge.R4.V.psychic_blade",
+            "sides": 20,
+            "faces": [
+              16,
+              7
+            ]
+          },
+          {
+            "id": "D389.Bridge.R4.V.psychic_damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D389.Bridge.R4.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              5,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-BRIDGE-R4-V-PSYCHIC-STRIKE-P2-KILLED-SAFE-ROPE-CROSSING-001",
+      "accepted": true,
+      "evidence": "Exact player 'hide and attack' at R4 V21. V at(25,20,z20) uses Cunning Action Hide behind west stone pier, then peeks from cover while visible P2 watches Fenar. Legal actual concealment, clear line of effect at moment of attack, P2 approximately30ft distant, no cover from firing angle. Stealth expertise10+Luckstone1 vs P2 passive10; ranged psychic sword +9 (Dex4 PB3 Archery2) vsAC13, Sneak2d6 when hidden. Genuine visible Python receipt460d97d2a3f147cbf18208f7163fa4cc: Hide d20face7+11=18 succeeds, advantage attack faces16,7 keep16+9=25 hit, psychic damage d6face4+4=8 plus sneak faces5,3=8 total16. P2 HP4→0, killed, no readied bite triggered and no further turn, reaction expired. V BA/action used and revealed from Hide on hit; no bonus blade or other resource. P1 remains alive HP16/32, previously withdrew Ethereal to(130,20,z15) beyond immediate area, no new attack/return or magical reappearance. Immediate Bridge of Horizons encounter ends after V's R4 strike, no new enemies/rolls, no claim whole site cleared. Resume player's prior explicitly authorized safe rope crossing, paused only for hostile contact: Fenar remains east and assists at anchor, V and Cirren individually use already secured sound 50ft hemp line to cross by ordinary unhurried hand-over-hand climbing across actual10ft gap (normal climbing movement, no jump or hazardous footing; Fenar helps pull onto solid east lip, no new rope or limited feature). No need for ability check on secure ordinary line with assistance absent actual adverse condition; no combat action economy after immediate encounter ended. Both V/C reach east deck near pier; rope remains anchored for retreat, not cut/recovered or expended. Approx D38916:42. V(45,20,z20), C(45,25,z20), F(50,20,z20), dead P2(55,20,z20), tower entrance(100,20,z20) about55ft farther east. No automatic further exploration or looting, no attack on other creature. All party HP and limited resources unchanged, LR4/6 unchanged (only at-will attacks/cantrips, no damage or significant limited use); no rest, supplies, cash, XP/milestone or unrelated effects. Signed Halewood contract unchanged, both objectives pending. Existing owner reconciliation backlog, retain completed encounter and crossing in immutable recovery, no overlapping boundary.",
+      "before": "R4 V turn west deck, P2 HP4, F across, secured rope.",
+      "after": "P2 killed, P1 previously fled alive, immediate combat ended, V/C/F east deck via prior authorized rope crossing, no party damage or expenditures, next choice.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
