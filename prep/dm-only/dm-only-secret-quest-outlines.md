@@ -4,6 +4,10 @@ DM ONLY — quest index
 Current standards: QDF-1 and current economic/epic directions. Scoped reconciliation ADMIN-QUEST-D368-20261201-01: D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001. Older reviews are provenance, not resume instructions.
 Companion rows and delivery guidance refreshed through D369-CIRREN-TOBIN-PRIVATE-MEETING-CONFIRMED-001 (D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001). The earlier general review below retains its own coverage.
 
+## Scoped D385 player-directed artifact acquisition preparation — OOC-HELM-WONDER-D385-001
+
+[Helm acquisition owner](dm-helm-teleportation.md) / CR-HELM-01: current D385 18:00 accepted private lead only, earned Nera Vellin introduction to Rennic Halewood retained exactly (recovery @901ca029b88e654162071d1fba941345297d7514). G1 PASS developed private design; G2/G3 PASS for ordinary informed interview only; field route G2 CONDITIONAL, site mechanics G3 HOLD pending scoped preflight. New independent acquisition/restoration adventure prepared in response to player interest; no offered quest terms, purchase, condition disclosure, departure, date advance or resource use. Next trigger: actual player choice to visit Halewood; complete field preflight only if relevant. Public QUESTS and CAMPAIGN_STATE unchanged. Do not rely on older D368 deferred sourcing row over D385 actual lead.
+
 ## Current quest delivery — ADMIN-QUEST-D368-20261201-01
 Source main f9795ca257beb195ac555bc01f8f0967af26f53f; latest accepted D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001; automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001.json @84cad6352cb8b389ae43513fd89f3e79b1e8106d. One new accepted successor to verified36811:00,40minutes elapsed. Saved owner D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001 @7fae4d119b354e2d665b00bf5cd014720303ab48 unchanged; original accepted recovery owns the pause. Prior verified quest completion74e8f26978fa02614f8f323a1acb043f6a5d5425 retained as provenance.
 
