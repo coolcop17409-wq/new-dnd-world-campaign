@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D384-DYNAMIC-V3-MERCENARY-CONTRACT-ENCOUNTER-CORRECTION-001",
+  "base_commit": "e12256ad450018700171fef86fe0ec1f014a450e",
+  "source_checkpoint": "D384-1200-CAERETH-ROAD-DYNAMIC-ROGUE-SOLDIERS-DECISION-001",
+  "destination_checkpoint": "D384-1200-CAERETH-ROAD-DYNAMIC-V3-MERCENARY-DISPUTE-DECISION-001",
+  "source_evidence": "Explicit player 'great then lets redo this encounter one more time' following v3 activation. Targeted replacement only of unengaged D384 v2 rogue-soldier observation and its family11/situation1, event D384-CAERETH-ROAD-ORC-RAID-SUPERSEDED-DYNAMIC-ROGUE-SOLDIERS-001 in PLAY-REC-D384-DYNAMIC-V2-ROGUE-SOLDIERS-ENCOUNTER-CORRECTION-001 @16dc9357c8c6926df974fcf675a633a7fd822433; preserve immutable audit trail and earlier original orc raid supersession. Original D383 alliance ratification, D384 hosted night/departure, actual occurrence5/category53 receipt003a1ae167840d1bbaa70a5d6b7bc114, cap1 used remain accepted; no new occurrence/category roll or copied RNG receipt. V3 executed from pinned engine, exact ranges frozen and selectRoster verified; reproducible inputs {\"commit\":\"e12256ad450018700171fef86fe0ec1f014a450e\",\"manifest_blob\":\"73ad385f7edebc912b96afb3f18f1e08204bddb5\",\"input_blobs\":[\"338e874ebd05813a0ed4e8b0887260436ceed319\",\"f64380b3d286138358a22557f8cebd8d064677d0\",\"e8fa2e59aeddb548d02b28434ca6f47766693f30\",\"8dcb9d839200636ce629f49a545b25217129ef15\"],\"context\":{\"region\":\"rethwyn-caereth-ordinary-coach-road\",\"country\":\"Crownsunder\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3\",\"world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96\",\"PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001 (travel facts only; encounter superseded)\"],\"habitats\":[\"grassland\",\"hill\",\"forest\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"settled\",\"farmland\",\"trade\",\"household_retainers\",\"local_watch\",\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[]},\"category\":\"humanoid\",\"audit\":{\"profilesAccounted\":3809,\"eligibleExactProfiles\":51,\"reachableExactProfiles\":51,\"reachability\":1},\"familyFace\":8,\"situationFace\":4,\"severityFace\":62,\"options\":{\"hostile\":true,\"severity\":\"serious\",\"party\":{\"vLevel\":7,\"participants\":3},\"grouping\":{\"basis\":\"Independent local hired company in active violence after broken contract; finite 2–6 members, compatible military and specialist roles, no foreign affiliation or unsupported species.\",\"minIndividuals\":2,\"maxIndividuals\":6,\"sameFamilyMix\":true}},\"faces\":{\"group\":65,\"source\":1,\"topology\":1,\"composition\":24,\"version\":1},\"selectedFamily\":\"role:independent_armed_company\",\"selectedSituation\":\"violent confrontation after a broken independent contract\",\"selectedAnchor\":\"Thug|MM\",\"topology\":\"mixed\",\"composition\":\"mixed:martial arts adept|mpmm*3+thug|mm*1\",\"selectedRoster\":[{\"ref\":\"Martial Arts Adept|MPMM\",\"count\":3,\"cr\":\"3\"},{\"ref\":\"Thug|MM\",\"count\":1,\"cr\":\"1/2\"}],\"adjustedXP\":4400,\"sourceSingleton\":\"Thug MM only: source=1 deterministic, no d1\"}. Original family d14 ranges 1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent company,9–11 rogue soldiers,12–14 household conflict; independent company d4 1 pursuit,2 retreat,3–4 violent confrontation. Frozen grouping before severity, serious roster variant d77 62–67 Thug MM, exact source singleton, topology d4 1–3 mixed 4 mixed_three, d30 form24 selects three adepts + thug, supporting source d2 1 MPMM 2 VGM. Actual new receipts below. Adjusted XP (3*700+100)*2=4400, serious between Medium2250 and Deadly5100. Road runs along x, hedges y±15; party/coach at x0, Fenar reins, Cirren and V beside coach, Elara and Mara near coach, no blade drawn or intervention assumed. Independent local four-person human hired company, not foreign, no faction link to V/Elara. Prior completed escort contract for regional merchant's wagon; merchant's factor refused agreed wages, claiming a disputed deduction. Company forcibly stops factor and driver at wagon demanding pay; factor's bag remains his, no adjudicated attack, damage, grapple or casualties. Actual hostile violence directed toward wagon party, not yet V. Three unarmored trained martial artists in travel wraps and sturdy boots (A x55,-5, B x65,10, C x75,-8); mace-bearing leather-armored quartermaster D x65,-8 with heavy crossbow slung; factor x70,-3 and driver x76,3 by wagon x70,0. A stands in front of road-facing wagon; B holds wagon's bridle, no mechanical grapple; C blocks escape on foot. Quartermaster strikes wooden wagon side with mace in anger and demands pay; both noncombatants alive and uninjured as established, wagon intact, no damage roll. Company wants wages and will use force to prevent departure; factor wants to retain funds/escape; merits not known to V, no automatic bounty, no hidden reinforcements or compulsory combat. Nearest~55ft; wagon cover. No initiative, surprise, attack roll, movement by V or time advance. Exact source reads 5etools-mirror-3/5etools-src @59e39dfbedd660ddaa044eed05972fe52c1b1f0c. Martial Arts Adept MPMM172 data/bestiary/bestiary-mpmm.json @a693f02080806bd61afe8dafe8d723b60146e96a, medium humanoid CR3 each AC16 Unarmored Defense, HP60 each, speed40, Str11 Dex17 Con13 Int11 Wis16 Cha10, init+3, PP13, Acrobatics/Insight/Stealth+5, Common. Multiattack three unarmed strikes OR five darts. Unarmed +5 reach5 1d8+3 bludgeoning; once per turn on hit choose DC13 Dex or prone OR DC13 Str or pushed up to10ft directly away. Dart +5 range20/60 1d4+3 piercing. Reaction Deflect Missile when hit by ranged weapon attack reduces damage 1d10+3, catch if zero and small/free hand. Thug MM350 data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759 medium humanoid CR1/2 AC11 leather HP32 speed30 Str15 Dex11 Con14 Int10 Wis10 Cha11 init+0 PP10 Intimidation+2 Common, Pack Tactics advantage with nonincapacitated ally within5ft of target, multiattack two melee attacks, mace+4 reach5 1d6+2 bludgeoning, heavy crossbow+2 range100/400 1d10 piercing. No spells or copy dependencies, no source blending. No new time, purchases, resource use or V choice. Existing owner backlog, no overlapping boundary.",
+  "pending_action": "D384~12:00 ordinary Rethwyn–Caereth road, ~12 miles since manor; ratified Three-House Association effective D383; all prior ratification/custody/departure preserved. V3 replacement: family d14=8 independent armed company, situation d4=4 violent confrontation after broken contract, severity d100=62 serious, variant d77=65 Thug MM (source singleton), topology d4=1 mixed, composition d30=24, support d2=1 MPMM. Three Martial Arts Adepts HP60 AC16 each speed40 init+3 and one Thug HP32 AC11 speed30 init+0; exact stats and positions in this chunk. Road runs along x, hedges y±15; party/coach at x0, Fenar reins, Cirren and V beside coach, Elara and Mara near coach, no blade drawn or intervention assumed. Independent local four-person human hired company, not foreign, no faction link to V/Elara. Prior completed escort contract for regional merchant's wagon; merchant's factor refused agreed wages, claiming a disputed deduction. Company forcibly stops factor and driver at wagon demanding pay; factor's bag remains his, no adjudicated attack, damage, grapple or casualties. Actual hostile violence directed toward wagon party, not yet V. Three unarmored trained martial artists in travel wraps and sturdy boots (A x55,-5, B x65,10, C x75,-8); mace-bearing leather-armored quartermaster D x65,-8 with heavy crossbow slung; factor x70,-3 and driver x76,3 by wagon x70,0. A stands in front of road-facing wagon; B holds wagon's bridle, no mechanical grapple; C blocks escape on foot. Quartermaster strikes wooden wagon side with mace in anger and demands pay; both noncombatants alive and uninjured as established, wagon intact, no damage roll. Company wants wages and will use force to prevent departure; factor wants to retain funds/escape; merits not known to V, no automatic bounty, no hidden reinforcements or compulsory combat. Nearest~55ft; wagon cover. No initiative, surprise, attack roll, movement by V or time advance. V next decision. D384 occurrence5/type53 retained, one encounter day used cap1, no D384 night or D385 roll. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1 inactive, cloak+Luckstone attuned2/3 sword/Galepierce carried, dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2; F59/59 AC16 Rage4/4 Shift3/3 inactive MP6/6 HD6/6 SWIM40 underwater breathing THP0. LR4/6 after hosted night, supplies3/4 after D384 allocation (1 day), purse2250gp6cp. Tamsin384 accounted, Meret ready1/1. Crown1600 approved payment order not collected, bilateral proposal under review, Coris1100 unpaid, inspections complete but no deeds, Hessa1000 settled373, BARGE01 at Miregate, Serpent Dart300 balance target395. NO Orsaven–Miregate connection. No other changes. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D384-DYNAMIC-V2-ROGUE-SOLDIERS-ENCOUNTER-CORRECTION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "83e0a32065123f0269f1f61032f984ab",
+        "rolls": [
+          {
+            "id": "D384.v3.replacement.family",
+            "sides": 14,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D384.v3.replacement.independent_armed_company.situation",
+            "sides": 4,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "df318dff9a0aaeeb17995927e594a46d",
+        "rolls": [
+          {
+            "id": "D384.v3.replacement.hostile_severity",
+            "sides": 100,
+            "faces": [
+              62
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "b079ef0666a06c34bec01473d65de4f3",
+        "rolls": [
+          {
+            "id": "D384.v3.replacement.variant_group",
+            "sides": 77,
+            "faces": [
+              65
+            ]
+          },
+          {
+            "id": "D384.v3.replacement.topology",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D384.v3.replacement.composition",
+            "sides": 30,
+            "faces": [
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "04995da2f07a5cb25bb650abea09c22a",
+        "rolls": [
+          {
+            "id": "D384.v3.replacement.support_source_version",
+            "sides": 2,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D384-CAERETH-ROAD-DYNAMIC-ROGUE-SOLDIERS-SUPERSEDED-V3-MERCENARY-COMPANY-001",
+      "accepted": true,
+      "evidence": "Explicit player 'great then lets redo this encounter one more time' following v3 activation. Targeted replacement only of unengaged D384 v2 rogue-soldier observation and its family11/situation1, event D384-CAERETH-ROAD-ORC-RAID-SUPERSEDED-DYNAMIC-ROGUE-SOLDIERS-001 in PLAY-REC-D384-DYNAMIC-V2-ROGUE-SOLDIERS-ENCOUNTER-CORRECTION-001 @16dc9357c8c6926df974fcf675a633a7fd822433; preserve immutable audit trail and earlier original orc raid supersession. Original D383 alliance ratification, D384 hosted night/departure, actual occurrence5/category53 receipt003a1ae167840d1bbaa70a5d6b7bc114, cap1 used remain accepted; no new occurrence/category roll or copied RNG receipt. V3 executed from pinned engine, exact ranges frozen and selectRoster verified; reproducible inputs {\"commit\":\"e12256ad450018700171fef86fe0ec1f014a450e\",\"manifest_blob\":\"73ad385f7edebc912b96afb3f18f1e08204bddb5\",\"input_blobs\":[\"338e874ebd05813a0ed4e8b0887260436ceed319\",\"f64380b3d286138358a22557f8cebd8d064677d0\",\"e8fa2e59aeddb548d02b28434ca6f47766693f30\",\"8dcb9d839200636ce629f49a545b25217129ef15\"],\"context\":{\"region\":\"rethwyn-caereth-ordinary-coach-road\",\"country\":\"Crownsunder\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3\",\"world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96\",\"PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001 (travel facts only; encounter superseded)\"],\"habitats\":[\"grassland\",\"hill\",\"forest\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"settled\",\"farmland\",\"trade\",\"household_retainers\",\"local_watch\",\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[]},\"category\":\"humanoid\",\"audit\":{\"profilesAccounted\":3809,\"eligibleExactProfiles\":51,\"reachableExactProfiles\":51,\"reachability\":1},\"familyFace\":8,\"situationFace\":4,\"severityFace\":62,\"options\":{\"hostile\":true,\"severity\":\"serious\",\"party\":{\"vLevel\":7,\"participants\":3},\"grouping\":{\"basis\":\"Independent local hired company in active violence after broken contract; finite 2–6 members, compatible military and specialist roles, no foreign affiliation or unsupported species.\",\"minIndividuals\":2,\"maxIndividuals\":6,\"sameFamilyMix\":true}},\"faces\":{\"group\":65,\"source\":1,\"topology\":1,\"composition\":24,\"version\":1},\"selectedFamily\":\"role:independent_armed_company\",\"selectedSituation\":\"violent confrontation after a broken independent contract\",\"selectedAnchor\":\"Thug|MM\",\"topology\":\"mixed\",\"composition\":\"mixed:martial arts adept|mpmm*3+thug|mm*1\",\"selectedRoster\":[{\"ref\":\"Martial Arts Adept|MPMM\",\"count\":3,\"cr\":\"3\"},{\"ref\":\"Thug|MM\",\"count\":1,\"cr\":\"1/2\"}],\"adjustedXP\":4400,\"sourceSingleton\":\"Thug MM only: source=1 deterministic, no d1\"}. Original family d14 ranges 1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent company,9–11 rogue soldiers,12–14 household conflict; independent company d4 1 pursuit,2 retreat,3–4 violent confrontation. Frozen grouping before severity, serious roster variant d77 62–67 Thug MM, exact source singleton, topology d4 1–3 mixed 4 mixed_three, d30 form24 selects three adepts + thug, supporting source d2 1 MPMM 2 VGM. Actual new receipts below. Adjusted XP (3*700+100)*2=4400, serious between Medium2250 and Deadly5100. Road runs along x, hedges y±15; party/coach at x0, Fenar reins, Cirren and V beside coach, Elara and Mara near coach, no blade drawn or intervention assumed. Independent local four-person human hired company, not foreign, no faction link to V/Elara. Prior completed escort contract for regional merchant's wagon; merchant's factor refused agreed wages, claiming a disputed deduction. Company forcibly stops factor and driver at wagon demanding pay; factor's bag remains his, no adjudicated attack, damage, grapple or casualties. Actual hostile violence directed toward wagon party, not yet V. Three unarmored trained martial artists in travel wraps and sturdy boots (A x55,-5, B x65,10, C x75,-8); mace-bearing leather-armored quartermaster D x65,-8 with heavy crossbow slung; factor x70,-3 and driver x76,3 by wagon x70,0. A stands in front of road-facing wagon; B holds wagon's bridle, no mechanical grapple; C blocks escape on foot. Quartermaster strikes wooden wagon side with mace in anger and demands pay; both noncombatants alive and uninjured as established, wagon intact, no damage roll. Company wants wages and will use force to prevent departure; factor wants to retain funds/escape; merits not known to V, no automatic bounty, no hidden reinforcements or compulsory combat. Nearest~55ft; wagon cover. No initiative, surprise, attack roll, movement by V or time advance. Exact source reads 5etools-mirror-3/5etools-src @59e39dfbedd660ddaa044eed05972fe52c1b1f0c. Martial Arts Adept MPMM172 data/bestiary/bestiary-mpmm.json @a693f02080806bd61afe8dafe8d723b60146e96a, medium humanoid CR3 each AC16 Unarmored Defense, HP60 each, speed40, Str11 Dex17 Con13 Int11 Wis16 Cha10, init+3, PP13, Acrobatics/Insight/Stealth+5, Common. Multiattack three unarmed strikes OR five darts. Unarmed +5 reach5 1d8+3 bludgeoning; once per turn on hit choose DC13 Dex or prone OR DC13 Str or pushed up to10ft directly away. Dart +5 range20/60 1d4+3 piercing. Reaction Deflect Missile when hit by ranged weapon attack reduces damage 1d10+3, catch if zero and small/free hand. Thug MM350 data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759 medium humanoid CR1/2 AC11 leather HP32 speed30 Str15 Dex11 Con14 Int10 Wis10 Cha11 init+0 PP10 Intimidation+2 Common, Pack Tactics advantage with nonincapacitated ally within5ft of target, multiattack two melee attacks, mace+4 reach5 1d6+2 bludgeoning, heavy crossbow+2 range100/400 1d10 piercing. No spells or copy dependencies, no source blending. No new time, purchases, resource use or V choice. Existing owner backlog, no overlapping boundary.",
+      "before": "D384 noon unengaged v2 rogue soldiers; old raid already superseded; prior alliance/travel and occurrence/type accepted.",
+      "after": "D384 same noon; only v2 encounter replaced with genuine v3 selected mixed mercenary roster and active contractual confrontation. No initiative, V action or time/resources changed.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
