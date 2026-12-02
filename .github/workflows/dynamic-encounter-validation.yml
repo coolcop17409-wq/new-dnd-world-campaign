@@ -1,0 +1,25 @@
+name: Dynamic encounter validation
+on:
+  push:
+    paths:
+      - 'prep/dm-only/bestiary-index/dynamic-v2/**'
+      - 'prep/dm-only/bestiary-index/dynamic-v3/**'
+      - '.github/workflows/dynamic-encounter-validation.yml'
+  pull_request:
+    paths:
+      - 'prep/dm-only/bestiary-index/dynamic-v2/**'
+      - 'prep/dm-only/bestiary-index/dynamic-v3/**'
+      - '.github/workflows/dynamic-encounter-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-reachability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node prep/dm-only/bestiary-index/dynamic-v3/cli.mjs check

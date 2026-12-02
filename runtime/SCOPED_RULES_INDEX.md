@@ -14,7 +14,7 @@ All detailed RULES remain authoritative in their existing owning files. The head
 | Couriers/communication | `campaign/continuity/rules-travel-communication.md` → `## Communication and messenger birds` |
 | Quest openings, consequences, local relevance | `campaign/continuity/rules-quest-design.md` → `## Three readiness gates`, `## Journey design`; `rules-dm-procedures.md` → `## Story delivery contract` |
 | New monster/statblock | `prep/dm-only/bestiary-index/README.md` → exact pinned upstream source's 2014 statblock/dependencies; RULES DM procedures → MONSTER SELECTION AND STAT-BLOCK SOURCE |
-| New random encounter identity/situation | `prep/dm-only/bestiary-index/dynamic-v2/README.md` → pinned engine, catalogue, policy; RULES TRAVEL → DYNAMIC-ENCOUNTER-GENERATOR-D384-001. Filter actual context, freeze ranges, roll genuinely, resolve exact mechanics. No recurring manual regional banks. |
+| New random encounter identity/situation/roster | `prep/dm-only/bestiary-index/dynamic-v3/README.md` and manifest → v3 engine, pinned v2 catalogue/policy/helper; RULES TRAVEL → OOC-DYNAMIC-ENCOUNTER-REACHABILITY-D384-001. Freeze grounded ranges; select family, situation, severity if hostile, variant, exact source, topology, finite roster and supporting versions by genuine dice. Audit reachability, resolve exact mechanics, never silently substitute. |
 | Prominent scene visuals | `rules-dm-procedures.md` → `## Visual-first scene delivery`; apply once at meaningful transitions, use existing approved images |
 | Routine market inquiry vs purchase | `rules-dm-procedures.md` → `## Fast magic-item inquiry`; actual shop tables only at genuine locale inquiry |
 

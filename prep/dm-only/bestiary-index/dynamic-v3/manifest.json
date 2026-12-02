@@ -1,0 +1,45 @@
+{
+  "schema": 3,
+  "id": "DYNAMIC-ENCOUNTER-GENERATOR-V3",
+  "authority": "OOC-DYNAMIC-ENCOUNTER-REACHABILITY-D384-001",
+  "status": "active_on_demand",
+  "upstream": "59e39dfbedd660ddaa044eed05972fe52c1b1f0c",
+  "classifiedProfiles": 3809,
+  "identityGroups": 3480,
+  "inputs": [
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/engine.js",
+      "blob_sha": "338e874ebd05813a0ed4e8b0887260436ceed319"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/catalogue.json",
+      "blob_sha": "f64380b3d286138358a22557f8cebd8d064677d0"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/world-policy.json",
+      "blob_sha": "e8fa2e59aeddb548d02b28434ca6f47766693f30"
+    }
+  ],
+  "files": [
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/engine.js",
+      "blob_sha": "8dcb9d839200636ce629f49a545b25217129ef15"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/test.js",
+      "blob_sha": "dfc135f1f2c0a16b0f86821dd8c60372b42448fd"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/route-test-context.json",
+      "blob_sha": "50fd8513fa9b17e899906ec05d4be3b84197b29e"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/cli.mjs",
+      "blob_sha": "9c6cb1c3c9e89e7d53039f1dcc8a25402f279420"
+    }
+  ],
+  "classifier": "v2 ecological priors plus v3 contextual species and generic-role correction; audit every profile per actual context",
+  "selection": "family -> situation -> actual hostility/severity -> distinct variant group -> exact source -> composition topology -> group size/support signature -> exact supporting source roster",
+  "testReport": "prep/dm-only/bestiary-index/dynamic-v3/test-report.json",
+  "limits": "Context eligibility is not a population census or statblock resolution. Mechanical restrictions and explicit gates remain. Finite roster planning defaults to at most 20 individuals; author battles with larger forces separately. No existing scene or gameplay roll changed."
+}

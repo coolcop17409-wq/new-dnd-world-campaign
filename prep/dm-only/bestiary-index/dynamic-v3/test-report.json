@@ -1,0 +1,109 @@
+{
+  "status": "PASS: deterministic tests executed from staged GitHub file readback in tool isolate",
+  "stagedCommit": "c4db6a4e4f29c40a519ac305b5f9e6891ab329df",
+  "sourcePins": [
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/engine.js",
+      "blob_sha": "338e874ebd05813a0ed4e8b0887260436ceed319"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/catalogue.json",
+      "blob_sha": "f64380b3d286138358a22557f8cebd8d064677d0"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v2/world-policy.json",
+      "blob_sha": "e8fa2e59aeddb548d02b28434ca6f47766693f30"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/engine.js",
+      "blob_sha": "8dcb9d839200636ce629f49a545b25217129ef15"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/test.js",
+      "blob_sha": "dfc135f1f2c0a16b0f86821dd8c60372b42448fd"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/route-test-context.json",
+      "blob_sha": "50fd8513fa9b17e899906ec05d4be3b84197b29e"
+    },
+    {
+      "path": "prep/dm-only/bestiary-index/dynamic-v3/cli.mjs",
+      "blob_sha": "9c6cb1c3c9e89e7d53039f1dcc8a25402f279420"
+    }
+  ],
+  "results": {
+    "assertions": 119452,
+    "monster": {
+      "families": 186,
+      "weightedDie": 286,
+      "profilesAccounted": 3809,
+      "eligibleExactProfiles": 195,
+      "reachableExactProfiles": 195,
+      "reachability": 1,
+      "fullCompositionWitness": {
+        "reachable": 195,
+        "expected": 195
+      }
+    },
+    "humanoid": {
+      "families": 6,
+      "weightedDie": 14,
+      "profilesAccounted": 3809,
+      "eligibleExactProfiles": 51,
+      "reachableExactProfiles": 51,
+      "reachability": 1,
+      "rogueExactProfiles": 39,
+      "fullCompositionWitness": {
+        "reachable": 51,
+        "expected": 51
+      }
+    },
+    "night": {
+      "profilesAccounted": 3809,
+      "eligibleExactProfiles": 197,
+      "reachableExactProfiles": 197,
+      "reachability": 1
+    },
+    "water": {
+      "profilesAccounted": 3809,
+      "eligibleExactProfiles": 220,
+      "reachableExactProfiles": 220,
+      "reachability": 1
+    },
+    "cold": {
+      "profilesAccounted": 3809,
+      "eligibleExactProfiles": 14,
+      "reachableExactProfiles": 14,
+      "reachability": 1
+    },
+    "mixedShapes": [
+      "mixed",
+      "mixed_three",
+      "solo",
+      "uniform"
+    ],
+    "hostileSeriousEligible": 35,
+    "explicitOrcAdmission": [
+      "Orc|MM",
+      "Orog|MM"
+    ],
+    "auditCounts": {
+      "monster": {
+        "excluded": 1195,
+        "gated": 2366,
+        "eligible_other_category_or_support": 51,
+        "eligible_anchor": 195,
+        "noncombat_or_review": 2
+      },
+      "humanoid": {
+        "excluded": 1195,
+        "gated": 2366,
+        "eligible_anchor": 51,
+        "eligible_other_category_or_support": 195,
+        "noncombat_or_review": 2
+      }
+    },
+    "limitations": "Deterministic metadata/selection tests only; not campaign RNG, a regional census, complete exact statblock resolution, or proof of every possible context."
+  },
+  "ci": "Node CLI and scoped Actions workflow authored; hosted CI status not yet verified. No gameplay roll or encounter correction created."
+}

@@ -14,11 +14,11 @@ Adopted FULL-BESTIARY-REGIONAL-ELIGIBILITY-D384-001. Upstream [5etools-mirror-3/
 | Legacy records flagged NPC/named-review | 1,194 |
 | Legacy records with no explicit environment tag | 2,976 |
 
-Identity grouping combines same normalized names and explicit legacy reprint links; it does not flatten mechanically distinct versions, resolve inherited modifiers or claim 3,480 unique biological species. Many records are named characters, professions, age forms, summons or setting-specific variants. Each region must group biological/organizational families and choose one version for its identity draw. Never weight an identity by number of reprints. All 3,809 name+source keys survive; no record silently replaced by revised content.
+Identity grouping combines same normalized names and explicit legacy reprint links; it does not flatten mechanically distinct versions, resolve inherited modifiers or claim 3,480 unique biological species. Many records are named characters, professions, age forms, summons or setting-specific variants. Each region groups biological/organizational families; select a distinct variant and exact version in separate weighted nested draws. Never weight an identity by number of reprints. All 3,809 name+source keys survive; no record silently replaced by revised content.
 
 ## Active dynamic workflow
 
-[Dynamic v2](dynamic-v2/README.md) is the live selection route. All 3,809 legacy source profiles have habitat priors (833 published, 890 inherited, 2,086 inferred), and on-demand filtering generates weighted families from actual route context. No recurring manual regional-table maintenance. Earlier raw/identity shards and v1 remain source provenance.
+[Dynamic v3](dynamic-v3/README.md) is the live selection route. All 3,809 legacy source profiles retain habitat priors (833 published, 890 inherited, 2,086 inferred). V3 audits every exact record, corrects generic-role classification and dynamically builds weighted family/situation, distinct variant, exact-source and composition tables. Every eligible distinct variant/source has a positive path under compatible context; no reprint weight inflation. V2 code/catalogue/policy remain pinned inputs and historical evidence. No recurring manual regional-table maintenance.
 
 ## Use
 - Read manifest once when preparing a region. It contains all source paths, blob SHAs, publication dates, raw shard paths and identity-shard ranges.
