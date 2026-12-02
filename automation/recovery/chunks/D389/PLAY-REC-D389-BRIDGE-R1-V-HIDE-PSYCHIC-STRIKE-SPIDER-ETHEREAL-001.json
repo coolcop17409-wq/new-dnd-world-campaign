@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-BRIDGE-R1-V-HIDE-PSYCHIC-STRIKE-SPIDER-ETHEREAL-001",
+  "base_commit": "211b707934d6cd57f6cd4c47ba4ee75d667dc272",
+  "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R1-V-001",
+  "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R2-V-001",
+  "source_evidence": "Exact player 'hide, move to get line of sight, attack' at R1 V21 authorizes Cunning Action Hide, safe repositioning and main ranged psychic sword Attack; no bonus blade/limited features. From V(20,20,z20) use west stone lip/deck total visual concealment from P1 as legal hiding place; move to firing angle at (30,25,z20), within30ft normal move, no gap crossing, fall or hazardous footing. P1 attention on Fenar; V remains unseen behind lip until moment of attack, direct ray into gap below east deck clears solid stone, no cover to P1 from this angle, normal range60. Predeclared Stealth+11 (expertise10 incl Dex, +1 Luckstone) vs P1 PP10; if hidden attack advantage, +9 (Dex4 PB3 approved Archery2) vsAC13, Sneak2d6. Genuine visible Python receipt f1b2c8b8d2f741aae74e36cf2b2e21d0: Hide14+11=25 success; ranged psychic blade adv12,10 keep12+9=21 hit; d6 face4+4=8 plus sneak d6(3,5)=8 total16 psychic, P1 HP32→16/32. Attack exposes V, no longer hidden from P1, one BA and action used, movement within limit; no reaction used, no other resource. P1 initiative15 wounded and facing multiple foes, independently abandons exposed prey rather than attacking through unsupported air gap; uses Ethereal Jaunt BA Material→Ethereal, moves30ft east along corresponding underdeck route to (75,20,z15) and takes Dodge action while retreating into shelter. Still alive, no damage/attack, no second BA or planar pursuit; cannot be seen or normally attacked by material party. Its intent avoid this contested prey, may react if actually threatened/opportunity later; not removed from combat or declared site clear. P2 at (75,30,z30) high alcove not in contact/participating, no invented new detection, no extra roll or action. Fenar initiative12 independently uses her corrected climb40 to ascend5ft to stable deck then move5ft west to (25,20,z20); chooses Ready one Double-Claw Rend [greataxe mechanics] against a spider that becomes visible within melee reach, reaction available, no Rage/Shift/MP or attack yet. Cirren initiative4 at (15,20,z20) holds position behind cover, readies Toll the Dead on hostile spider becoming visible and within60ft with clear line of effect; cantrip held with concentration per 2014 Ready spell, no spell slot, reaction available, spell/trigger expires at next C turn if unused. No attack roll/save/extra resource unless actual trigger. Advance to R2 V21 immediately; D389~16:40 +1 combat round (6s), no other travel or time. No party damage or adventuring limited resources spent, LR4/6 unchanged. No new objective custody, no random encounter or other plot effect. Same authored site @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 and P1/P2 finite roster. Owner reconciliation pending, no overlapping boundary.",
+  "pending_action": "D389~16:40+6s Bridge of Horizons, R2 V21 turn, order V21/P1 15/Fenar12/Cirren4. V(30,25,z20) west lip after Hide25/PP10 then psychic sword attack advantage12,10+9=21 vs13, damage16 (4+4+3+5); P1 HP16/32, now ETHEREAL at(75,20,z15) beneath east platform, wounded retreat, Dodge until start its next turn, no Material LOS/attack possible absent legal plane access. V no longer hidden after attack, BA/action/move refresh on R2, reaction available. F(25,20,z20) safe west deck, CLIMB40, Ready one Double-Claw Rend if hostile spider becomes visible and enters melee reach, expires next F turn, reaction available; no active Rage/Shift. C(15,20,z20) west deck, Ready Toll the Dead hostile visible spider within60ft with clear line of effect, holding cantrip concentration until trigger/next C turn, reaction available, no slot. P2 Material HP32 AC13(75,30,z30) still separate unengaged high alcove, no initiative. Current P1 is hidden by planar separation, not ordinary Hide. West deck x0–30 y10–30 z20, gap x30–40 10ft, east deck x40–100 z20, floor z0, south stair at15,5 down to shelf y0–5 and east stair85,5; buttresses20,10 and65,30 cover; parapet half. No crossing yet. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3, sword/Galepierce carried, dice delegated; C51/51 AC19 HD6 slots4/3/3 CD2 concentration Ready cantrip only; F59/59 AC16 HD6 Rage4 Shift3 MP6 CLIMB40 THP0. LR4/6 Tamsin389 accounted Meret ready1/1. Mara at trailhead12 rough mi, healthy horses/coach, no link. Purse3838gp1sp6cp, aggregate rations12/feed16, group6 ration-person-days, Mara6/16. Signed Halewood agreement unchanged; no band/folio recovered or debt. Crown paid1800/1800, Caereth circle known, recognition pending, confidential reply outgoing custody last verified, Coris1100 unpaid, Ossent three deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. V next choice in combat/approach. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-UPPER-ARCADES-FENAR-CLIMB-CORRECTION-SPIDER-INITIATIVE-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f1b2c8b8d2f741aae74e36cf2b2e21d0",
+        "rolls": [
+          {
+            "id": "D389.Bridge.R1.V.hide",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D389.Bridge.R1.V.psychic_blade",
+            "sides": 20,
+            "faces": [
+              12,
+              10
+            ]
+          },
+          {
+            "id": "D389.Bridge.R1.V.psychic_blade_damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D389.Bridge.R1.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-BRIDGE-R1-V-PSYCHIC-SNEAK-16-SPIDER-ETHEREAL-001",
+      "accepted": true,
+      "evidence": "Exact player 'hide, move to get line of sight, attack' at R1 V21 authorizes Cunning Action Hide, safe repositioning and main ranged psychic sword Attack; no bonus blade/limited features. From V(20,20,z20) use west stone lip/deck total visual concealment from P1 as legal hiding place; move to firing angle at (30,25,z20), within30ft normal move, no gap crossing, fall or hazardous footing. P1 attention on Fenar; V remains unseen behind lip until moment of attack, direct ray into gap below east deck clears solid stone, no cover to P1 from this angle, normal range60. Predeclared Stealth+11 (expertise10 incl Dex, +1 Luckstone) vs P1 PP10; if hidden attack advantage, +9 (Dex4 PB3 approved Archery2) vsAC13, Sneak2d6. Genuine visible Python receipt f1b2c8b8d2f741aae74e36cf2b2e21d0: Hide14+11=25 success; ranged psychic blade adv12,10 keep12+9=21 hit; d6 face4+4=8 plus sneak d6(3,5)=8 total16 psychic, P1 HP32→16/32. Attack exposes V, no longer hidden from P1, one BA and action used, movement within limit; no reaction used, no other resource. P1 initiative15 wounded and facing multiple foes, independently abandons exposed prey rather than attacking through unsupported air gap; uses Ethereal Jaunt BA Material→Ethereal, moves30ft east along corresponding underdeck route to (75,20,z15) and takes Dodge action while retreating into shelter. Still alive, no damage/attack, no second BA or planar pursuit; cannot be seen or normally attacked by material party. Its intent avoid this contested prey, may react if actually threatened/opportunity later; not removed from combat or declared site clear. P2 at (75,30,z30) high alcove not in contact/participating, no invented new detection, no extra roll or action. Fenar initiative12 independently uses her corrected climb40 to ascend5ft to stable deck then move5ft west to (25,20,z20); chooses Ready one Double-Claw Rend [greataxe mechanics] against a spider that becomes visible within melee reach, reaction available, no Rage/Shift/MP or attack yet. Cirren initiative4 at (15,20,z20) holds position behind cover, readies Toll the Dead on hostile spider becoming visible and within60ft with clear line of effect; cantrip held with concentration per 2014 Ready spell, no spell slot, reaction available, spell/trigger expires at next C turn if unused. No attack roll/save/extra resource unless actual trigger. Advance to R2 V21 immediately; D389~16:40 +1 combat round (6s), no other travel or time. No party damage or adventuring limited resources spent, LR4/6 unchanged. No new objective custody, no random encounter or other plot effect. Same authored site @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 and P1/P2 finite roster. Owner reconciliation pending, no overlapping boundary.",
+      "before": "R1 V at west platform, P1 material HP32, F on west lip, no attacks.",
+      "after": "R2 V at west edge, P1 HP16 Ethereal retreat, F returned/Ready melee, C Ready cantrip; no party damage/limited resource use; next V turn.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
