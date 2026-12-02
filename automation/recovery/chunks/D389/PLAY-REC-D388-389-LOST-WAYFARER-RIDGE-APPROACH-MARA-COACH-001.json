@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001",
+  "base_commit": "369df04cc4f52d40c8be119c92de3ff1af4190f5",
+  "source_checkpoint": "D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001",
+  "destination_checkpoint": "D389-1630-LOST-WAYFARER-WAYHOUSE-EXTERIOR-APPROACH-DECISION-001",
+  "source_evidence": "Exact player 'Hmm I think Mara should stay with the carriage when we continue. We can get her once we confirm the dangers are cleared if we need. Let go the quicker route.' authorizes Mara staying at the inhabited trailhead to safeguard coach and four horses, and V/Cirren/Fenar taking the 12-mile ridge approach. Mara voluntarily agrees; local path keeper permits ordinary use of a fenced yard adjacent to inhabited trailhead, no charged lodging/stable/hire or guarantee of absolute safety. Party uses own provisions and ordinary camp arrangements; D388 evening road-edge camp is treated as wilderness, not secured town. D388 night occurrence predeclared ordinary exposed road7%; genuine visible batch485a7052f99a3e4db55d96fba8ff12df d10066>7 quiet. Qualifying wilderness night D388→389 LR3→4/6; Short Rest all pools already full, no Second Wind/Psi Recovery/HD needed. D389 routine Tamsin contact accounted, both stone pairs recharge, no specific new estate news. At D389 morning departure Mara remains with coach/four V horses in pathkeeper-permitted yard, holding7 person-day rations and20 animal-feed days of existing stocks; V/Cirren/Fenar carry8 ration-person-days for Cirren and Fenar (V Reborn no food), established expedition papers, normal carried adventuring gear; no invented extra hire, purchase, supplies or psychic link. D389 daytime remote wooded upland ridge trail risk40% predeclared, actual same batch d10093>40 quiet; no category/roster/severity rolls. Outward3-day journey completes with zero random encounter days, cap2 never reached. Approximately12 difficult trail miles over full walking day, following Halewood sketch via old stone steps and wooded ridge; ordinary navigation no uncertain check, no injury. D389 standard food allocation3 total (Mara1, Cirren/Fenar2), feed4 for horses at trailhead; stocks15/20→12/16 aggregate, separated carry group6 ration-person-days (3 days for2), Mara6 ration-person-days and16 feed animal-days (4 horse days). No fee/purchase/forage or other expense; purse3838gp1sp6cp. Return requires roughly one path day plus two coach days, with only one full exploration day in combined provisions before resupply/alternate food/feed arrangements are needed; no invented consumption or forced spending. D389~16:30 actual party reaches exterior of abandoned old survey wayhouse at station approach, from safe exterior sees broken ridge architecture among trees and route's old stone arrows toward station; no entry, technical inspection, monster observation, initiative, hazard test, camp/night check, or objective retrieval yet. Physical relation: wayhouse on last ridge approach, visible ruined main station upslope beyond a short exposed stone approach; exact tactical distances/entry map not yet fixed, do not enter dangerous gallery or reveal hidden opposition until scoped site G3 preflight from prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e. V can inspect exterior/wayhouse, observe route or choose camp; Mara not within immediate Help range or guaranteed magically reachable. No new event at coach beyond Mara's actual stay, no extra time or expense. All prior contract/Crown/estate facts preserved. Owner reconciliation pending; no overlapping boundary.",
+  "pending_action": "D389~16:30 outside abandoned survey wayhouse on ridge approach to Lost Wayfarer's Station, NW Crownsunder uplands; V/Cirren/Fenar together, main station exterior visible upslope, no hazardous entry or hostile contact. Mara voluntarily remains at inhabited trailhead ~12 rough path miles away, with healthy coach/four V horses in permitted fenced yard, no hire fee or magical link, no assumed return until actual travel/contact. D388 night66>7 and D389 daytime93>40 quiet, outward3-day leg complete0/2 encounter days, no D389 night roll. D388→389 qualifying wilderness night LR3→4/6, all Short Rest pools full; no full LR. V48/48 AC19 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6/6 slots4/3/3 CD2/2 no concentration; F59/59 AC16 HD6/6 Rage4/4 Shift3/3 inactive MP6/6 SWIM40 underwater breathing THP0. Tamsin389 accounted Meret ready1/1. Purse3838gp1sp6cp, aggregate supplies12 ration/16 feed after D389 allocation, group carries6 ration-person-days (3 days for C/F), Mara6 ration-person-days and16 feed (4 days for four horses); remaining planned return1 path+2 road days, only one full extra exploration day on current combined stores; no purchases or fees. Signed Halewood recovery/conditional financing memorandum and copied route/locker/repair notes V-held, helm/originals Halewood-held; missing band and research recovery pending, 18000gp at actual functioning handover financed4yr2% no debt yet. Site G3 HOLD for hazardous entry, exterior approach reached; next V choice survey wayhouse/exterior or rest/other approach. Crown commission paid1800/1800; private Caereth circle sequence known; Three-House recognition pending, confidential reply outgoing custody last verified, no new political reports; Coris1100 unpaid, Ossent site reports complete383 deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "485a7052f99a3e4db55d96fba8ff12df",
+        "rolls": [
+          {
+            "id": "D388.Lost_Wayfarer_trailhead.night_occurrence",
+            "sides": 100,
+            "faces": [
+              66
+            ]
+          },
+          {
+            "id": "D389.Lost_Wayfarer_ridge.day_occurrence",
+            "sides": 100,
+            "faces": [
+              93
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Exact player 'Hmm I think Mara should stay with the carriage when we continue. We can get her once we confirm the dangers are cleared if we need. Let go the quicker route.' authorizes Mara staying at the inhabited trailhead to safeguard coach and four horses, and V/Cirren/Fenar taking the 12-mile ridge approach. Mara voluntarily agrees; local path keeper permits ordinary use of a fenced yard adjacent to inhabited trailhead, no charged lodging/stable/hire or guarantee of absolute safety. Party uses own provisions and ordinary camp arrangements; D388 evening road-edge camp is treated as wilderness, not secured town. D388 night occurrence predeclared ordinary exposed road7%; genuine visible batch485a7052f99a3e4db55d96fba8ff12df d10066>7 quiet. Qualifying wilderness night D388→389 LR3→4/6; Short Rest all pools already full, no Second Wind/Psi Recovery/HD needed. D389 routine Tamsin contact accounted, both stone pairs recharge, no specific new estate news. At D389 morning departure Mara remains with coach/four V horses in pathkeeper-permitted yard, holding7 person-day rations and20 animal-feed days of existing stocks; V/Cirren/Fenar carry8 ration-person-days for Cirren and Fenar (V Reborn no food), established expedition papers, normal carried adventuring gear; no invented extra hire, purchase, supplies or psychic link. D389 daytime remote wooded upland ridge trail risk40% predeclared, actual same batch d10093>40 quiet; no category/roster/severity rolls. Outward3-day journey completes with zero random encounter days, cap2 never reached. Approximately12 difficult trail miles over full walking day, following Halewood sketch via old stone steps and wooded ridge; ordinary navigation no uncertain check, no injury. D389 standard food allocation3 total (Mara1, Cirren/Fenar2), feed4 for horses at trailhead; stocks15/20→12/16 aggregate, separated carry group6 ration-person-days (3 days for2), Mara6 ration-person-days and16 feed animal-days (4 horse days). No fee/purchase/forage or other expense; purse3838gp1sp6cp. Return requires roughly one path day plus two coach days, with only one full exploration day in combined provisions before resupply/alternate food/feed arrangements are needed; no invented consumption or forced spending. D389~16:30 actual party reaches exterior of abandoned old survey wayhouse at station approach, from safe exterior sees broken ridge architecture among trees and route's old stone arrows toward station; no entry, technical inspection, monster observation, initiative, hazard test, camp/night check, or objective retrieval yet. Physical relation: wayhouse on last ridge approach, visible ruined main station upslope beyond a short exposed stone approach; exact tactical distances/entry map not yet fixed, do not enter dangerous gallery or reveal hidden opposition until scoped site G3 preflight from prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e. V can inspect exterior/wayhouse, observe route or choose camp; Mara not within immediate Help range or guaranteed magically reachable. No new event at coach beyond Mara's actual stay, no extra time or expense. All prior contract/Crown/estate facts preserved. Owner reconciliation pending; no overlapping boundary.",
+      "before": "D388~16:30 trailhead, party together, LR3/6, food15/feed20, approach decision.",
+      "after": "D389~16:30 wayhouse exterior, V/C/F present, Mara remains coach trailhead, LR4/6, separated provisions6+6/feed16, all healthy, no entry.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
