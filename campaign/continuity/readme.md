@@ -33,4 +33,4 @@ Current edition `ATLAS-D386-MIREGATE-ROUTE-001` covers the Orsaven–Miregate–
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ADMIN-QUEST-D388-20261202-01 | released_UTC=2026-12-02T12:07:24.048Z | result=VERIFIED | owner_commit=12fc54d6083f5861f7e51694920a2ab33309a5a3 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
+CAMPAIGN_WRITER | state=ACTIVE | token=MARKET-D388-20261202-140918 | worker=scheduled-markets | operations=ADMIN-MARKET-D388-20261202-01 | acquired_UTC=2026-12-02 14:09:18 UTC | heartbeat_UTC=2026-12-02 14:09:18 UTC | expires_UTC=2026-12-02T14:19:18.000Z | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D388-20261202-01
