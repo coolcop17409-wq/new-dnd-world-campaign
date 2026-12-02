@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-BOUNDARY-WARNING-001",
+  "base_commit": "b8853613dbcdda96d9e1d2a05f2cda9f8b1b2493",
+  "source_checkpoint": "D389-1710-ARCHIVE-FOLIO-HISTORICAL-INTERPRETATION-001",
+  "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-WARNING-V-DECISION-001",
+  "source_evidence": "Catch up prior accepted dialogue: V asked why this place was abandoned. Cirren explained Halewood found it already abandoned, proposed completion/dispersal of surveying work as conjecture, and suggested original archive records; no established reason, date of abandonment or exact centuries gap, no search or check performed. Exact current player 'approach the guardian' authorizes movement toward armored figure. V moves from ordinary desk(40,10,z20) north past bronze boundary y30 to (40,35,z20), first step inside protected instrument zone. Following fixed area D prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, H at(40,40,z20) activates on crossing, turns to face V, raises shield and sword defensively and interposes itself between V and instrument; warning only, no attack or initiative until player persists or strikes. V stops in response to warning, no contact with instrument, no attack or resource expenditure. Fenar moves to(40,25,z20) ready but not attacking, Cirren(35,25,z20), both outside boundary. No creature identification check, no spoken warning. H retains HP60 AC20, exact stats fixed in prep. Time approx D38917:11. No rolls required, no new enemy or pursuit. V next action. Original folio remains V-held; band not recovered. Existing reconciliation backlog pending.",
+  "pending_action": "D389~17:11 archive D protected instrument alcove warning: V(40,35,z20) 5ft past bronze boundary y30, H at(40,40,z20), 5ft from V, animated and defensively interposing with sword/shield; warning, no combat/attack yet. H Helmed Horror HP60 AC20, fixed protected equipment only; attacks if struck or visitor persists beyond warning, stops pursuit at boundary. F(40,25,z20), C(35,25,z20) outside line. No instrument touched; no new limited resource, initiative or roll. V chooses next action. Folio in V custody, band outstanding, shaft grate(45,5) and stair(10,0) unexplored; western entrance(0,20). Reason and date of abandonment unknown; Cirren's completion/dispersal explanation explicitly hypothesis; no exact centuries gap established. Station post-Convergence survey institute, no proven helm/spider link. P2 dead; P1 fled Ethereal alive16/32 beyond immediate contact. Rope anchored across bridge. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6 slots4/3/3 CD2 no concentration; F59/59 AC16 HD6 Rage4 Shift3 MP6 CLIMB40 THP0. LR4/6 Tamsin389 accounted Meret ready1/1. Mara at pathhead12 rough mi with healthy coach/four horses no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16, group6 rations Mara6/16. Halewood signed agreement/notes and original folio V-held; helm Halewood-held, no handover/debt, conditional18000gp4yr2% zero down. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent three deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-ARCHIVE-FOLIO-HISTORICAL-STUDY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Ordinary movement and pre-authored guardian's noncombat warning; prior dialogue conjecture only."
+  },
+  "events": [
+    {
+      "event_id": "D389-ARCHIVE-GUARDIAN-WARNS-AT-BOUNDARY-001",
+      "accepted": true,
+      "evidence": "Catch up prior accepted dialogue: V asked why this place was abandoned. Cirren explained Halewood found it already abandoned, proposed completion/dispersal of surveying work as conjecture, and suggested original archive records; no established reason, date of abandonment or exact centuries gap, no search or check performed. Exact current player 'approach the guardian' authorizes movement toward armored figure. V moves from ordinary desk(40,10,z20) north past bronze boundary y30 to (40,35,z20), first step inside protected instrument zone. Following fixed area D prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, H at(40,40,z20) activates on crossing, turns to face V, raises shield and sword defensively and interposes itself between V and instrument; warning only, no attack or initiative until player persists or strikes. V stops in response to warning, no contact with instrument, no attack or resource expenditure. Fenar moves to(40,25,z20) ready but not attacking, Cirren(35,25,z20), both outside boundary. No creature identification check, no spoken warning. H retains HP60 AC20, exact stats fixed in prep. Time approx D38917:11. No rolls required, no new enemy or pursuit. V next action. Original folio remains V-held; band not recovered. Existing reconciliation backlog pending.",
+      "before": "Party in ordinary archive, guardian motionless.",
+      "after": "V at guardian warning point, companions outside boundary, no initiative or damage, awaiting V decision.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
