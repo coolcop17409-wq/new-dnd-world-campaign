@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-UPPER-ARCADES-FENAR-CLIMB-CORRECTION-SPIDER-INITIATIVE-001",
+  "base_commit": "eb3638b0057e8a625bb3700baed37980dceffed3",
+  "source_checkpoint": "D389-1630-LOST-WAYFARER-REVISED-MILESTONE-EXTERIOR-DECISION-001",
+  "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R1-V-001",
+  "source_evidence": "Prior two accepted post-rewind replies were not durably saved: V observed 'This place seems like it came from somewhere much further advanced than now... plucked out of time and place 1200 years into our past to crumble into what it is now. It must have been a marvel when it worked... Mara would love this.' This is V's speculation, not established pre-Convergence provenance. Cirren discussed surveyors' organized work, Fenar and Cirren affectionately considered Mara's interest, no new fact/time/resource change. Next player 'Lets start with [the upper arcades] ... It may give us a clearer view of where everything is.' authorized actual A→B approach (~120ft path), party V/C/F reached western stable elevated platform at D389~16:40, saw archive tower, lower hydraulic section, shelf route, deeper fault works, actual 10ft gap x30–40 z20 above rubble z0 and old webbing/bones/tremor; no hazard crossing or enemy contact yet. This entry catches up those exact previously accepted changes once, without replay, on last verified corrected exterior checkpoint. Current exact player 'Fenar should have climb speed. She can safely test the bridge'. Treat as player correction of Fenar's current Bestial Soul adaptation selected at last qualifying D388→389 rest: CLIMB40, including difficult surfaces/ceilings without check, replaces previous SWIM40 and underwater breathing (not both), no new rest, rage, MP or resource charge. Verified trackers/csv/fenar/fenar-features.csv states one adaptation at qualifying rest; prior actual newer recovery had SWIM40; explicit player correction governs. Fenar voluntarily scouts cautiously with her climbing ability rather than leaping blind into occupied gap; V and C stay west deck (20,20,z20) and (15,20,z20), Fenar climbs down a stable exposed western stone lip to (30,20,z15), still clinging to west support, no check for difficult stone climb or instability, confirms west support sturdy and sees the gap/east underside. Her exposed position gives clear mutual sight of P1 Large phase spider beneath east lip (45,20,z15),15ft horizontally distant; no actual Hide attempt or automatic surprise; she warns V/C aloud, spider turns toward her as accessible prey and starts stalking/attack intent, no free attack or movement. P2 remains at (75,30,z30) in high alcove separated by deck/columns, unalerted/not yet participating, no invented move/roll; may join only on actual detection. V and C hear warning but from atop west deck cannot yet see P1 below deck without changing angle, no targeting through solid floor. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, P1/P2 MM334 AC13 HP32 speed30 climb30 Dex+2 Bite+4 reach5 1d10+2 piercing then DC11 Con4d8 poison half on success, special stable poisoned/paralyzed if poison knocks out; BA Ethereal Jaunt, no extra BA/reaction/hidden attack. Initiative triggered before attack, neither side surprised: actual visible batch ef1e81cfff83548ada072d1a7c418813 d20 V16+5=21 (Dex4+Luckstone1), Cirren2+2=4, Fenar10+2=12, P1 13+2=15. Order V21 P1 15 Fenar12 C4. Round1 V turn pending; no action, damage, rage, shift, slot or other resource spent. D389~16:40, no additional time beyond approach and scout; stable daylight fading, underdeck dim, actual sightlines apply. No Mara contact or rest, no consumption. No extra danger beyond fixed authored roster. Prior owner checkpoint stale; catchup and current event saved together, no overlapping sync boundary.",
+  "pending_action": "D389~16:40 Lost Wayfarer's Station Bridge of Horizons, round1 initiative V21 → P1 phase spider15 → Fenar12 → Cirren4, V turn first. No surprise, attacks/damage/actions yet. Coordinates feet x east/y north/z elevation. West platform x0–30 y10–30 z20, gap x30–40 10ft, east platform x40–100 z20, floor z0, intact stair at(15,5) down to south shelf y0–5 and east stair(85,5), buttresses(20,10)/(65,30) full cover where blocked, parapet half. V(20,20,20), C(15,20,20), F(30,20,15) climbing on west support, clear sight to P1(45,20,15) under east lip 15ft from F. V/C hear her warning but deck obstructs P1, must move to angle for sight/ranged targeting, no full cover bypass. P1 Material HP32/32 AC13 speed30 climb30, init15, +4 Bite reach5 1d10+2 piercing then DC11CON 4d8 poison half success; poison-caused0 stable poisoned1h/paralyzed while poisoned; BA shift Material/Ethereal once; no special reaction. P2 Material HP32 AC13 (75,30,30) high alcove not yet participating, no roll/detection; actual commotion may alert; private roster rest unchanged. Fenar current adaptation CLIMB40 difficult surfaces/ceilings without check replaces SWIM40+water breathing by explicit player correction to latest rest; no change to HP/Rage/Shift/MP. F reports west lip stable and living large spider beneath other side; east deck not yet tested, no claim safe. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; C51/51 AC19 HD6 slots4/3/3 CD2 no concentration; F59/59 AC16 HD6 Rage4 Shift3 inactive MP6 climb40 THP0. LR4/6 Tamsin389 accounted Meret ready1/1. Mara with coach/four horses at trailhead12 rough miles away, no link. Purse3838gp1sp6cp rations12 total/feed16, group6 ration-person-days Mara6/16. Signed Halewood deal unchanged, no band/folio recovered, no debt/working helm. Crown commission paid1800/1800, Caereth circle known, three-House recognition pending, confidential reply outgoing custody last verified, Coris1100 unpaid, Ossent three deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Prior V observation about provenance speculation only. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-LOST-WAYFARER-PLAYER-AUTHORIZED-MILESTONE-REDESIGN-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "ef1e81cfff83548ada072d1a7c418813",
+        "rolls": [
+          {
+            "id": "D389.upper_arcades.initiative.V",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D389.upper_arcades.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D389.upper_arcades.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D389.upper_arcades.initiative.Phase Spider",
+            "sides": 20,
+            "faces": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-UPPER-ARCADES-APPROACH-FENAR-CLIMB-CORRECTION-PHASE-SPIDER-INITIATIVE-001",
+      "accepted": true,
+      "evidence": "Prior two accepted post-rewind replies were not durably saved: V observed 'This place seems like it came from somewhere much further advanced than now... plucked out of time and place 1200 years into our past to crumble into what it is now. It must have been a marvel when it worked... Mara would love this.' This is V's speculation, not established pre-Convergence provenance. Cirren discussed surveyors' organized work, Fenar and Cirren affectionately considered Mara's interest, no new fact/time/resource change. Next player 'Lets start with [the upper arcades] ... It may give us a clearer view of where everything is.' authorized actual A→B approach (~120ft path), party V/C/F reached western stable elevated platform at D389~16:40, saw archive tower, lower hydraulic section, shelf route, deeper fault works, actual 10ft gap x30–40 z20 above rubble z0 and old webbing/bones/tremor; no hazard crossing or enemy contact yet. This entry catches up those exact previously accepted changes once, without replay, on last verified corrected exterior checkpoint. Current exact player 'Fenar should have climb speed. She can safely test the bridge'. Treat as player correction of Fenar's current Bestial Soul adaptation selected at last qualifying D388→389 rest: CLIMB40, including difficult surfaces/ceilings without check, replaces previous SWIM40 and underwater breathing (not both), no new rest, rage, MP or resource charge. Verified trackers/csv/fenar/fenar-features.csv states one adaptation at qualifying rest; prior actual newer recovery had SWIM40; explicit player correction governs. Fenar voluntarily scouts cautiously with her climbing ability rather than leaping blind into occupied gap; V and C stay west deck (20,20,z20) and (15,20,z20), Fenar climbs down a stable exposed western stone lip to (30,20,z15), still clinging to west support, no check for difficult stone climb or instability, confirms west support sturdy and sees the gap/east underside. Her exposed position gives clear mutual sight of P1 Large phase spider beneath east lip (45,20,z15),15ft horizontally distant; no actual Hide attempt or automatic surprise; she warns V/C aloud, spider turns toward her as accessible prey and starts stalking/attack intent, no free attack or movement. P2 remains at (75,30,z30) in high alcove separated by deck/columns, unalerted/not yet participating, no invented move/roll; may join only on actual detection. V and C hear warning but from atop west deck cannot yet see P1 below deck without changing angle, no targeting through solid floor. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, P1/P2 MM334 AC13 HP32 speed30 climb30 Dex+2 Bite+4 reach5 1d10+2 piercing then DC11 Con4d8 poison half on success, special stable poisoned/paralyzed if poison knocks out; BA Ethereal Jaunt, no extra BA/reaction/hidden attack. Initiative triggered before attack, neither side surprised: actual visible batch ef1e81cfff83548ada072d1a7c418813 d20 V16+5=21 (Dex4+Luckstone1), Cirren2+2=4, Fenar10+2=12, P1 13+2=15. Order V21 P1 15 Fenar12 C4. Round1 V turn pending; no action, damage, rage, shift, slot or other resource spent. D389~16:40, no additional time beyond approach and scout; stable daylight fading, underdeck dim, actual sightlines apply. No Mara contact or rest, no consumption. No extra danger beyond fixed authored roster. Prior owner checkpoint stale; catchup and current event saved together, no overlapping sync boundary.",
+      "before": "D38916:30 corrected exterior, prior unsaved upper approach/dialogue and prior SWIM adaptation.",
+      "after": "D38916:40 western bridge; Fenar CLIMB40, first spider mutual detection, genuine R1 initiative V first, no attacks or resource spend.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/fenar/fenar-features.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
