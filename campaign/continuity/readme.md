@@ -33,4 +33,4 @@ Current edition `ATLAS-D386-MIREGATE-ROUTE-001` covers the Orsaven–Miregate–
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-D388-20261202-REVIEW | owner=Campaign Record Maintenance | acquired_UTC=2026-12-02 15:10:29 UTC | heartbeat_UTC=2026-12-02 15:10:29 UTC | expires_UTC=2026-12-02T15:20:29.000Z | scope=two maintenance receipts and scoped verification report; no gameplay | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D388-20261202-REVIEW | owner=Campaign Record Maintenance | released_UTC=2026-12-02 15:13:56 UTC | result=VERIFIED_SCOPED_REVIEW_SYNC_BLOCKED | owner_commit=d62b0eb05e9084c32946f95c65cd20543a1950a5 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json

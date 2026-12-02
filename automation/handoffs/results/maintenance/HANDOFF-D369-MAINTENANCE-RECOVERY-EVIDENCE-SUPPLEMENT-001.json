@@ -1,0 +1,187 @@
+{
+  "request_id": "HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001",
+  "lane": "maintenance",
+  "status": "partial",
+  "operation_id": "ADMIN-MAINT-D388-20261202-01",
+  "source_commit": "c2fb817db9917ddd664c71f91fe7afc5f2320e25",
+  "source_request_blob": "a98eb3478b084fdbd0a330e6ed4657e9c32fd7cd",
+  "verified_commit": "d62b0eb05e9084c32946f95c65cd20543a1950a5",
+  "summary": "Eleven pinned originals/17 event objects and exact checkpoint chain verified. Five supplied before/after additions and one unchanged RNG wrapper pass current schema/RNG checks in isolated compatibility candidates. Recorded verified progress for the existing backlog; no immutable edit, new boundary, overlapping transport, owner posting or gameplay.",
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/d62b0eb05e9084c32946f95c65cd20543a1950a5/automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/handoffs/requests/maintenance/HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json"
+  ],
+  "blocker": "Candidate evidence verified, not applied: current immutable-boundary reader accepts only original envelopes and has no approved supplement adapter. Existing earlier29checks plus seven newer path mismatches remain, as do four original checks addressed only in these local candidates; no valid covering boundary/transport. No claim of current owner synchronization.",
+  "next_trigger": "Existing source-bound repair/compatibility procedure must retain exact original hashes and candidate evidence, then a legitimate correction-aware covering boundary and central claimed owner worker. Reuse this request and D325 backlog; no reroll or new overlapping queue.",
+  "parent_request_id": "HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001",
+  "tests": [
+    {
+      "command": "validate_chunk(path, original, digest(entry)) and validate_rng(current mode rng_gate) on each of59 new originals; exact Git blob checks",
+      "result": "59 originals/101 unique new event IDs;11 failing checks across10 originals, exact findings below. All417 older blobs unchanged. RNG structure is not execution attestation."
+    },
+    {
+      "command": "11 supplement blob pins, continuous source/destination assertions; isolated deepcopy candidates with five supplied event before/after pairs; check(journal) and validate_rng",
+      "result": "PASS for three compatibility candidates; original flat generator/batch/roll data match supplied nested receipt exactly; originals not modified or automatically accepted by boundary reader."
+    },
+    {
+      "command": "automation.handoffs.validate.check on isolated two maintenance request/result pairs; match all51 prior estate findings to current Complete Prerequisite rows",
+      "exit_code": 0,
+      "result": "PASS both receipts; all51 exact matched prerequisites Complete; no other lane receipt modified"
+    }
+  ],
+  "tested_commit": "c2fb817db9917ddd664c71f91fe7afc5f2320e25",
+  "verified_progress": {
+    "source_request_commit": "c087c17c709cd160a11ef6b6fa35825d23d12a19",
+    "eleven_original_pins": [
+      {
+        "path": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
+        "blob": "da0682a2b277fb4a532bd94a4634bcf116a630f2"
+      },
+      {
+        "path": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001.json",
+        "blob": "36a18a8fe6f9d1763eb2bfaa3a124028f95c65c0"
+      },
+      {
+        "path": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-ANCIENT-COINS-SALE-MARA-KEEPSAKE-001.json",
+        "blob": "df86cc9f2b546dcf1d7bfed4298d2f0ea0989251"
+      },
+      {
+        "path": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001.json",
+        "blob": "9f3b6c70b4f43742b52b396ea27cfbb8d1f269af"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
+        "blob": "7fff335f5087c70900a78b268a3fac496e5b4326"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+        "blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-COVERT-BILATERAL-CELL-PROPOSAL-001.json",
+        "blob": "846524920dd1b60e81178cad6f01dc02d7223655"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-V-ACCEPTS-CONDITIONAL-COVERT-FIELD-LEAD-001.json",
+        "blob": "e43103757a59bb171b7babd9ab2d450fd05754da"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-COVERT-COMMISSION-FUNDING-PROPOSAL-001.json",
+        "blob": "a2de29d0e3dea7ebe38646db02ebc0430ecfb63e"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-001.json",
+        "blob": "afe872c40fcb511614809954d8bfe36326ca5009"
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-TOBIN-MEETING-CONFIRMED-001.json",
+        "blob": "757b0c2f1ecddec12898c2cf31ccf3e37b448c4d"
+      }
+    ],
+    "events": 17,
+    "checkpoint_chain": "continuous",
+    "repair_candidates": [
+      {
+        "path": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
+        "source_blob": "da0682a2b277fb4a532bd94a4634bcf116a630f2",
+        "event_metadata": [
+          {
+            "event_id": "D368-CIRREN-V-COMPANY-ACCEPTED-001",
+            "before": "Cirren asked V to accompany him to an eventual meeting and wait nearby; V had not answered.",
+            "after": "V explicitly agreed ('Yes my friend'); actual date/venue/meeting not yet established."
+          }
+        ],
+        "candidate_errors": []
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
+        "source_blob": "7fff335f5087c70900a78b268a3fac496e5b4326",
+        "event_metadata": [
+          {
+            "event_id": "D369-COPPER-HART-LONG-REST-COMPLETE-001",
+            "before": "D368 evening at Copper Hart; prepaid secure overnight ahead, LR4/6, party HP/HD/resources already full.",
+            "after": "D369 dawn actual secure overnight qualifies +2, LR6/6 completes and resets0/6, already-full pools unchanged; no new fee/packed supplies consumed."
+          }
+        ],
+        "candidate_errors": []
+      },
+      {
+        "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+        "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+        "event_metadata": [
+          {
+            "event_id": "D363-ORSELD-DEPOT-RENEWED-DEMAND-FIELD-REPORT-001",
+            "before": "D362 evening twelve watch contain nine occupants of depot with four civilians; first demand failed and later status unknown.",
+            "after": "D363 renewed demand8/DC14 and below civilian release10 fails; same occupied fort/containment, no later outcome; report via returning escort/post/courier reaches Orsaven D368 and revealed D369."
+          },
+          {
+            "event_id": "D368-CROWN-FRONTIER-CLAIM-OFFICIAL-DISPATCH-001",
+            "before": "D367 certified dossier and1600gp claim accepted into official forwarding custody; actual dispatch unconfirmed.",
+            "after": "D369 outgoing register verifies actual D368 official dispatch to Caereth commissioning councillor; no delivery, approval or payment."
+          },
+          {
+            "event_id": "D369-OSSENT-BILATERAL-COOPERATION-INVITATION-001",
+            "before": "D347 limited conditional counterproposal in official custody; no bilateral meeting invitation.",
+            "after": "Persuasion23/DC21 secures proposed practical liaison annex and confidential invitation for bilateral talks; separate forwarding offered, counterpart assent and treaty absent."
+          }
+        ],
+        "candidate_errors": []
+      }
+    ],
+    "rng_evidence_compatibility": {
+      "status": "rolled",
+      "receipts": [
+        {
+          "schema_version": 1,
+          "generator": "python.secrets.randbelow",
+          "batch_id": "878be88cccfaa8c986d2adb71f99a730",
+          "rolls": [
+            {
+              "id": "D369.royal_land_office.existing_circuit_status",
+              "sides": 20,
+              "faces": [
+                4
+              ]
+            },
+            {
+              "id": "D369.V.royal_land_office.priority_persuasion_advantage",
+              "sides": 20,
+              "faces": [
+                14,
+                14
+              ]
+            },
+            {
+              "id": "D369.V.royal_land_office.guidance",
+              "sides": 4,
+              "faces": [
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "rng_equivalence": "Original generator,32hex batch_id and all roll IDs/sides/faces identical. No independent live-tool execution attestation; no new dice.",
+    "candidate_publication": "Metadata here only; originals and boundary reader unchanged",
+    "source_status": "Four validator checks across three originals remain invalid until approved source-bound compatibility handling; five event before/after pairs account for ten missing fields."
+  },
+  "latest_owner_checkpoint": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
+  "latest_accepted_checkpoint": "D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001",
+  "advances_gameplay": false,
+  "final_source_recheck": {
+    "head": "d62b0eb05e9084c32946f95c65cd20543a1950a5",
+    "checkpoint_blob": "7fae4d119b354e2d665b00bf5cd014720303ab48",
+    "latest_accepted_blob": "8ea055e55f25cfa9782180ba65b474f22955b04a",
+    "original_chunk_count": 476,
+    "all_originals_unchanged": true,
+    "checked_utc": "2026-12-02 15:13:56 UTC",
+    "only_scoped_paths_changed": [
+      "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
+      "campaign/continuity/readme.md"
+    ]
+  }
+}
