@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001",
+  "base_commit": "2735a88173483183b13852da19afc2cdc6009b2d",
+  "source_checkpoint": "D389-1731-FREIGHT-ROPER-R1-V-TURN-001",
+  "destination_checkpoint": "D389-1731-FREIGHT-ROPER-R2-V-FENAR-GRAPPLED-001",
+  "source_evidence": "Exact player 'Oo fuck... thats what was feeding\n\nHide, attack, move' at R1 V10. V at(45,65,15) uses Cunning Action Hide behind opaque screen x40–50/y60; genuine Stealth8+11=19 vs R passive16, peeks from open edge firing angle(50,65,15) while R occupied by exposed allies, direct clear line, no cover bonus to R from this angle; normal psychic blade range60, adv18,6+9=27 vs20 hit, d6(3)+4+SA2d6(4,5)=16 psychic, R90→74. Attack exposes V, moves west to(35,65,15) behind same stone screening, total20ft movement; total cover along R→V ray, not automatically Hidden after attack; no limited use, no fall or crossing. F R1: standing DM tactic and actual adopted feature Outrageous Athleticism 2 MP grants speed+30 until end turn, consulted fenar-features.csv and rules-combat-recovery; F MP6→4; BA Rage claws Rage3→2, uses climb40 and augmented movement to descend intact north ledge 15ft then take clear west-side path around pillar and rubble to (70,40,0) within5ft of R, approx45ft movement including rubble, no fall/check; no ceiling piercer directly above route. Reckless greataxe adv5,14+8=22 hit d12(3)+7=10 slashing; claws adv8,8+9=17 miss,4,8+9=17 miss. R74→64. R2 R14: four tendril attacks, target F first at melee reach (adv due Reckless)15,7+7=22 vs16 hit, one tendril HP10 AC20 grapples/restrains F, disadv STR checks/saves, escapeDC15; three normal attacks on exposed C AC19 faces10,6,8 totals17,13,15 all miss. Reel does not need to move already adjacent F; no forced damage. Bite against F with adv17,4+7=24 hit, 4d8(5,6,4,2)+4=21 piercing halved by Rage floor10, F49→39. C R2: BA ongoing Spiritual Weapon at(75,40,0), attacks restraining tendril AC20, d20face3+8=11 miss; action Toll the Dead on R, WIS13+3=16 meets DC16 succeeds, zero damage. No extra spell slots. R HP64, tendril HP10, F grappled/restrained within5ft and conscious, C and V unhurt; V turn R2. No other foe movement/identification or initiative; fixed Piercers await actual prey opportunity, no scripted extra drops. Genuine four batches included. No unapproved limited feature for V, no quest custody change. Time~D38917:31+12s. Owner reconciliation pending.",
+  "pending_action": "D389~17:31+12s Lost Wayfarer E, R2 V10 turn; initiative R14 C13 V10 F5. V(35,65,z15) west upper ledge behind opaque screen x40–50/y60, total cover from R, not Hidden, full30ft/action/BA/reaction available. F(70,40,z0) within5ft of R(75,35,z0), HP39/59 AC16, raging Beast claws, Rage2/4, MP4/6 (OA boost expired), Shift3/3 inactive HD6 CLIMB40 THP0, grappled and restrained by one live tendril AC20 HP10 immune psychic/poison; escapeDC15 action, STR checks/saves disadvantage, attacks disadvantage, Reckless still grants attacks against F advantage until her turn. F conscious/not incapacitated so V can Sneak Attack on body from clear angle without disadvantage; psychic ineffective against tendril, physical dart +9 normal range20/max60 can target tendril with actual long-range disadvantage, other actual ally attacks possible. Roper HP64/93 AC20, PP16 darkvision60 speed10/climb10, STR18 DEX8 CON17 INT7 WIS16 CHA6; tendril+7 reach50, up to4, grapple/restraint escapeDC15, Reel25, Bite+7 4d8+4 reach5, replacement tendril on next turn if destroyed, no body damage from severing. C(60,65,z15) HP51/51 AC19 HD6 slots4/2/2 CD2, Light shield bright20/dim20 expires~18:30, SW at(75,40,z0) active until~17:32 +8 1d8+5 force BA move20/attack, no concentration; C not grappled, no reaction spent. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3 sword/Galepierce dice delegated. Ledge x25–95/y60–70/z15, shaft25,65, screens x40–50/y60 and x65–70/y60, stair95,65, floor z0 roof30, pillars30,25/55,40/85,55 radius5, rubble difficult as fixed. PRIVATE piercers HP22 at(55,20,30)/(80,50,30) motionless/not participating; no party direct-under contact. Locker(90,40) band inside not yet visually identified/recovered. LR0/6 Tamsin389 accounted Meret ready1/1. Folio V-held, H destroyed archive instruments intact. P2 phase spider dead B, P1 phase spider withdrew Ethereal alive16/32; rope anchored. Mara at trailhead12 rough mi away with healthy coach/four horses no link. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Halewood signed deal notes/folio V-held, dormant helm owner-held, conditional18000gp4yr2% zero down on working handover, no debt. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-FREIGHT-LEDGE-ROPER-ROUND1-V-TURN-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "10e24bb5bb9a93a683164b6845e4abc4",
+        "rolls": [
+          {
+            "id": "D389.Freight.R1.V.hide",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.V.psychic_blade",
+            "sides": 20,
+            "faces": [
+              18,
+              6
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.V.psychic_damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "40b2cc60291f10f65ee99c806f004c04",
+        "rolls": [
+          {
+            "id": "D389.Freight.R1.Fenar.greataxe",
+            "sides": 20,
+            "faces": [
+              5,
+              14
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.Fenar.greataxe_damage",
+            "sides": 12,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.Fenar.claw1",
+            "sides": 20,
+            "faces": [
+              8,
+              8
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.Fenar.claw2",
+            "sides": 20,
+            "faces": [
+              4,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "314e961ab0816f423b878221b8693886",
+        "rolls": [
+          {
+            "id": "D389.Freight.R2.R.tendril1.Fenar",
+            "sides": 20,
+            "faces": [
+              15,
+              7
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.R.tendril2.Cirren",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.R.tendril3.Cirren",
+            "sides": 20,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.R.tendril4.Cirren",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.R.bite.Fenar",
+            "sides": 20,
+            "faces": [
+              17,
+              4
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.R.bite_damage",
+            "sides": 8,
+            "faces": [
+              5,
+              6,
+              4,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "18781408d442cafdc3495a36a2480fdb",
+        "rolls": [
+          {
+            "id": "D389.Freight.R2.C.spiritual_weapon_tendril",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.R.toll_the_dead_WIS",
+            "sides": 20,
+            "faces": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001",
+      "accepted": true,
+      "evidence": "Exact player 'Oo fuck... thats what was feeding\n\nHide, attack, move' at R1 V10. V at(45,65,15) uses Cunning Action Hide behind opaque screen x40–50/y60; genuine Stealth8+11=19 vs R passive16, peeks from open edge firing angle(50,65,15) while R occupied by exposed allies, direct clear line, no cover bonus to R from this angle; normal psychic blade range60, adv18,6+9=27 vs20 hit, d6(3)+4+SA2d6(4,5)=16 psychic, R90→74. Attack exposes V, moves west to(35,65,15) behind same stone screening, total20ft movement; total cover along R→V ray, not automatically Hidden after attack; no limited use, no fall or crossing. F R1: standing DM tactic and actual adopted feature Outrageous Athleticism 2 MP grants speed+30 until end turn, consulted fenar-features.csv and rules-combat-recovery; F MP6→4; BA Rage claws Rage3→2, uses climb40 and augmented movement to descend intact north ledge 15ft then take clear west-side path around pillar and rubble to (70,40,0) within5ft of R, approx45ft movement including rubble, no fall/check; no ceiling piercer directly above route. Reckless greataxe adv5,14+8=22 hit d12(3)+7=10 slashing; claws adv8,8+9=17 miss,4,8+9=17 miss. R74→64. R2 R14: four tendril attacks, target F first at melee reach (adv due Reckless)15,7+7=22 vs16 hit, one tendril HP10 AC20 grapples/restrains F, disadv STR checks/saves, escapeDC15; three normal attacks on exposed C AC19 faces10,6,8 totals17,13,15 all miss. Reel does not need to move already adjacent F; no forced damage. Bite against F with adv17,4+7=24 hit, 4d8(5,6,4,2)+4=21 piercing halved by Rage floor10, F49→39. C R2: BA ongoing Spiritual Weapon at(75,40,0), attacks restraining tendril AC20, d20face3+8=11 miss; action Toll the Dead on R, WIS13+3=16 meets DC16 succeeds, zero damage. No extra spell slots. R HP64, tendril HP10, F grappled/restrained within5ft and conscious, C and V unhurt; V turn R2. No other foe movement/identification or initiative; fixed Piercers await actual prey opportunity, no scripted extra drops. Genuine four batches included. No unapproved limited feature for V, no quest custody change. Time~D38917:31+12s. Owner reconciliation pending.",
+      "before": "R1 V turn, R90HP, F49HP, no grapple; F Rage3 MP6.",
+      "after": "R2 V turn, R64HP, F39HP grappled/restrained Rage2 active MP4; V behind total cover, C at ledge Light/SW; V resources unchanged.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
