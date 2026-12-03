@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001",
+  "base_commit": "ed0e20b84e02b1f5423b0a3681bb9d7a58a6f222",
+  "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R1-V-CORRECTED-START-001",
+  "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R2-V-001",
+  "source_evidence": "Exact player 'hide and attack' R1 V21 from corrected starting positions outside protected zone. V uses Cunning Action Hide behind opaque stone partition, safe short ordinary movement to actual clear firing angle (35,25,z20), remains outside protected boundary. Hide d20 8+11=19 vs guardian PP14 succeeds while solid cover conceals; per predeclared situational ruling alert guardian's blindsight60 detects V when he exposes himself to shoot through clear path, no unseen-attacker advantage, no ally within5ft yet, hence no Sneak Attack. Main ranged psychic sword attack +9 face11=20 vs AC20 hit, d6 3+4=7 psychic, H60→53. Psychic not among H immunities; no V limited resources. H becomes hostile but holds guard station(40,40,z20) rather than pursue ranged attacker outside protected zone; Ready single longsword attack at first intruder within5ft, not multiattack as reaction. Fenar independently BA Rage claws, 4→3, moves from(40,25) to(40,35,z20); H readied strike triggers before her first attack/announcement of Reckless; natural20 critical, 2d8(5,2)+4=11 slashing, rage resistance floor5, F59→54. H reaction spent, no more attacks this turn. F uses Attack action, Reckless on first STR melee attack, legal two attacks plus extra claw: axe adv20,16 nat20 crit 2d12(4,2)+7=13 resisted nonmagical floor6; claw1 adv3,11 keep11+9=20 hit d6(4)+8=12 magical; claw2 adv20,19 nat20 crit 2d6(2,1)+8=11 magical. Total29, H53→24. F rage active rounds1 elapsed, reckless grants attack advantage against F until start next F turn, Shift3 MP6 unchanged. Cirren chooses radiant Spirit Guardians instead of default force/necrotic options given ineffective damage types against this guardian; moves from(30,20) to(35,25,z20), south of bronze boundary with clear line to H at distance15ft, casts action level3, slots4/3/3→4/3/2, concentration1min? correction: 10 minutes, allies excluded, radiant 3d8 WIS DC16 half, H magic resistance advantage. No damage merely casting aura onto stationary H; first save when H starts next turn within area, speed halved in area, no concentration check yet. C reaction remains available. No additional spell or attack. R2 V first, H24/60, Fenar54/59, V48/48 C51/51. V no longer hidden; F now within5ft guardian, available Sneak Attack if no disadvantage, V action/BA/move/reaction refreshed. Significant combat damage and companion rage/L3 spend break party peaceful wilderness long rest progression 4/6→0/6; no rest. Same D389~17:11+6s. No damage to instrument, loot, new enemies or other events. All rolls exact receipts, no invented dice.",
+  "pending_action": "D389~17:11+6s archive D R2 V21 first, H21 F11 C5. V(35,25,z20) outside boundary with line of effect, not hidden, action/BA/move30/reaction available; H(40,40,z20) HP24/60 AC20 within protected alcove, reaction spent until start H turn, no readied attack remaining. F(40,35,z20) within5ft H, HP54/59 AC16, Rage3/4 active claws, Reckless until start her next turn (attackers have advantage against F), Shift3/3 inactive MP6 HD6 climb40 THP0. Cirren(35,25,z20) HP51/51 AC19 HD6 slots4/3/2 CD2, concentration radiant Spirit Guardians 15ft aura WIS DC16 3d8 radiant half, 10min duration, allies excluded, H inside aura, no initial damage until H starts turn (or enters on a turn); H Magic Resistance advantage on save, movement halved in area; C reaction available. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce dice delegated. H blindsight60, speed30 fly30, STR18 DEX13 CON16 INT10 WIS10 CHA10, longsword+6 two attacks 1d8+4 slashing shield; resistance nonmagical nonadamantine BPS; immune force necrotic poison and blinded/charmed/deafened/frightened/paralyzed/petrified/poisoned/stunned; Magic Resistance and fixed Fireball Heat Metal Lightning Bolt immunity. No pursuit beyond guard threshold. Fenar adjacent enables V Sneak Attack without Hide advantage if no disadvantage. Bronze protected boundary y30, half wall actual cover, instrument undamaged. Folio recovered V-held, band outstanding, grate(45,5), stair(10,0), exit(0,20); P2 dead B, P1 fled Ethereal alive16/32 outside contact. Rope anchored. LR0/6 after significant fight damage and limited resources; Tamsin389 accounted Meret ready1/1. Mara pathhead12 rough mi with healthy coach/four horses, no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Signed Halewood agreement and original folio V-held, no handover or debt, conditional18000gp4yr2% zero down. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-ARCHIVE-GUARDIAN-STARTING-POSITION-CORRECTION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "26466db854a560e773b1a90752a1cc43",
+        "rolls": [
+          {
+            "id": "D389.Archive.R1.V.hide",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.V.psychic_blade",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.V.psychic_damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8ce70695cda1769a49cdee3438ee6eff",
+        "rolls": [
+          {
+            "id": "D389.Archive.R1.H.readied_longsword",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.H.longsword_damage",
+            "sides": 8,
+            "faces": [
+              5,
+              2
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.Fenar.greataxe",
+            "sides": 20,
+            "faces": [
+              20,
+              16
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.Fenar.greataxe_damage",
+            "sides": 12,
+            "faces": [
+              4,
+              2
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.Fenar.claw1",
+            "sides": 20,
+            "faces": [
+              3,
+              11
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.Fenar.claw1_damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.Fenar.claw2",
+            "sides": 20,
+            "faces": [
+              20,
+              19
+            ]
+          },
+          {
+            "id": "D389.Archive.R1.Fenar.claw2_damage",
+            "sides": 6,
+            "faces": [
+              2,
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001",
+      "accepted": true,
+      "evidence": "Exact player 'hide and attack' R1 V21 from corrected starting positions outside protected zone. V uses Cunning Action Hide behind opaque stone partition, safe short ordinary movement to actual clear firing angle (35,25,z20), remains outside protected boundary. Hide d20 8+11=19 vs guardian PP14 succeeds while solid cover conceals; per predeclared situational ruling alert guardian's blindsight60 detects V when he exposes himself to shoot through clear path, no unseen-attacker advantage, no ally within5ft yet, hence no Sneak Attack. Main ranged psychic sword attack +9 face11=20 vs AC20 hit, d6 3+4=7 psychic, H60→53. Psychic not among H immunities; no V limited resources. H becomes hostile but holds guard station(40,40,z20) rather than pursue ranged attacker outside protected zone; Ready single longsword attack at first intruder within5ft, not multiattack as reaction. Fenar independently BA Rage claws, 4→3, moves from(40,25) to(40,35,z20); H readied strike triggers before her first attack/announcement of Reckless; natural20 critical, 2d8(5,2)+4=11 slashing, rage resistance floor5, F59→54. H reaction spent, no more attacks this turn. F uses Attack action, Reckless on first STR melee attack, legal two attacks plus extra claw: axe adv20,16 nat20 crit 2d12(4,2)+7=13 resisted nonmagical floor6; claw1 adv3,11 keep11+9=20 hit d6(4)+8=12 magical; claw2 adv20,19 nat20 crit 2d6(2,1)+8=11 magical. Total29, H53→24. F rage active rounds1 elapsed, reckless grants attack advantage against F until start next F turn, Shift3 MP6 unchanged. Cirren chooses radiant Spirit Guardians instead of default force/necrotic options given ineffective damage types against this guardian; moves from(30,20) to(35,25,z20), south of bronze boundary with clear line to H at distance15ft, casts action level3, slots4/3/3→4/3/2, concentration1min? correction: 10 minutes, allies excluded, radiant 3d8 WIS DC16 half, H magic resistance advantage. No damage merely casting aura onto stationary H; first save when H starts next turn within area, speed halved in area, no concentration check yet. C reaction remains available. No additional spell or attack. R2 V first, H24/60, Fenar54/59, V48/48 C51/51. V no longer hidden; F now within5ft guardian, available Sneak Attack if no disadvantage, V action/BA/move/reaction refreshed. Significant combat damage and companion rage/L3 spend break party peaceful wilderness long rest progression 4/6→0/6; no rest. Same D389~17:11+6s. No damage to instrument, loot, new enemies or other events. All rolls exact receipts, no invented dice.",
+      "before": "R1 V, H60/60, all party full HP, outside line, no actions used.",
+      "after": "R2 V, H24/60, F54/59 Rage3 active, C L3 slots2 concentration SG, LR reset, V unchanged.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "trackers/csv/fenar/fenar-character.csv",
+        "trackers/csv/cirren/cirren-character.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
