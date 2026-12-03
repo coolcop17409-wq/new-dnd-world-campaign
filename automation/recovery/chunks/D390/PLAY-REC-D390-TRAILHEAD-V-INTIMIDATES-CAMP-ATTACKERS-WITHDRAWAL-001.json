@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TRAILHEAD-V-INTIMIDATES-CAMP-ATTACKERS-WITHDRAWAL-001",
+  "base_commit": "b7443f8c7f8690a071cd05ed60f9969b7397ba96",
+  "source_checkpoint": "D390-1700-TRAILHEAD-OCCUPIED-CAMP-ATTACK-V-DECISION-001",
+  "destination_checkpoint": "D390-1701-TRAILHEAD-CAMP-ATTACKERS-BACKING-AWAY-001",
+  "source_evidence": "Exact player speech 'What the hells is going on here! Stop immediately. Or we will put you down permanently' directed at two attackers from V's current yard-gate position. Fenar independently steps up beside V and visibly supports threat with weapon and teeth, meaningful eligible Help; Cirren has not cast Guidance prior to spontaneous shouted demand, no retroactive augmentation. Predeclared Intimidation+7 with advantage, DC15 interrupt and reassess, DC20 abandon immediate reprisal and attempt withdrawal; lower failure prepares hostile response. Genuine visible Python secrets receipt batch55817d1ce1fe952291e8c62f99c27a77, d20faces14,20 keep20+7=27 succeeds DC20. Green-cloaked Druid dismisses held Produce Flame, judges unexpected capable opposition not worth dying for, urges dark-robed enchanter (newly spoken name Aldren, heard by V) to leave. Enchanter angry but chooses to abandon this immediate attack, lowers staff, spits and says 'Fine. Keep them.' Both back away east along road, still alive and armed, no forced surrender, magical compulsion, guarantee of future conduct or confession. No initiative, hostile spell, attack roll, damage or limited resource expenditure. Party stays at gate V(0,0), F(5,-5) visibly near V, C(0,5), Mara(-5,0) tending horses. Attackers begin retreat from previous positions, approximately Druid(70,-5), Enchanter(85,10) after backing10ft, no longer threatening civilians directly, not yet gone; V can allow departure, question, pursue, or prioritize fire and victims. Camp occupants remain five adults, actual burning canvas continues, one traveler still attempting to extinguish it, no invented casualty or extinguishment. Civilian woman calls that attackers wanted two people they sheltered; actual escaped coerced laborers remain among group, no definitive identity/claim beyond witnessed conduct and her testimony. D390~17:01, no extra encounter or night check. All prior objective custody, travel and resource counts unchanged. No forced combat/loot or V speech beyond exact user words.",
+  "pending_action": "D390~17:01 inhabited upland trailhead on trade-road terminus48mi NW Caereth; V/C/F/Mara reunited with four healthy horses and coach in fenced yard. Revised encounter interrupted by V Intimidation27/DC20; two attackers now beginning voluntary withdrawal east along road: Druid MM AC11 HP27 init+1 speed30 STR10 DEX12 CON13 INT12 WIS15 CHA11 Medicine+4 Nature+3 Perception+4 PP14, spell DC12 attack+4, slots4/3, no concentration, Produce Flame dismissed; cantrips Druidcraft Produce Flame Shillelagh, L1 Entangle Longstrider Speak with Animals Thunderwave, L2 Animal Messenger Barkskin; quarterstaff+2 reach5 1d6 or two-hand1d8, Shillelagh+4 1d8+2, Produce Flame+4 range30 1d8 fire. Enchanter VGM AC15 Mage Armor (L1 spent1, slots3/3/3/3/2; duration8h), HP40 init+2 speed30 STR9 DEX14 CON11 INT17 WIS12 CHA11, Int save+6 Wis save+4 Arcana/History+6 PP11; DC14 attack+6, cantrips Friends Mage Hand Mending Message, L1 Charm Person Mage Armor Magic Missile, L2 Hold Person Invisibility Suggestion, L3 Fireball Haste Tongues, L4 Dominate Beast Stoneskin, L5 Hold Monster; quarterstaff+2 1d6-1 or 1d8-1. Instinctive Charm reaction ready, recharges after enchantment spell lvl1+, before hit/miss vs visible attacker within30ft DC14 Wis save; failed retarget closest creature other than attacker/enchanter, tie chosen by attacker; exact source. Neither concentrating, no damage. Druid(70,-5), Enchanter Aldren(85,10), V(0,0), F(5,-5), C(0,5), Mara(-5,0) yard gate/coach behind. Road east-west x y±10; camp awning/travelers(85,-10), burning outer canvas(80,-20), wagons(85,-15),(95,5) cover by line, northern brush difficult; five adult civilians unharmed, two escaped coerced laborers among them PRIVATE, two attackers finite local coercive company reprisal (no link V, no hidden reinforcements). Both attackers ceased immediate reprisal and are backing away alive, armed; no initiative, no spell attacks, no party resource use. One civilian still attempts to extinguish burning outer canvas; woman says attackers sought two sheltered travelers, testimony not yet corroborated. V chooses whether to let attackers go, question/pursue, or assist camp. No forced resolution. Original occurrence22/40 type44 severity73 retained; revised roster verified Druid + Enchanter raw2250 adjusted3375, original dispute withdrawn; D390 encounter day1/2 cap, streak1, skip night occurrence. V48/48 AC19 HD7 MP7 Sup4 AS1 SW1 Psi6 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3; F59/59 AC16 HD3/6 Rage2/4 Shift2/3 inactive MP6 CLIMB40 THP0; C51/51 AC19 HD6 slots4/2/1 CD2 no concentration. LR1/6, Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated; remaining two road days. Original folio, intact-appearing focusing band, Galepierce, own 50ft rope and detached bronze sighting tube all V-held; tube taken D390~06:30 at western wayhouse, associated object for preceding six months~180d; no working helm/teleport/debt. Comparison inconclusive. Signed Halewood agreement 18000gp conditional4yr2% zero down on functioning handover; Halewood private history unrevealed. Station H/Roper/P2 slain, P1 alive16/32 withdrew, W1 isolated, piercers unengaged; instruments intact. Mara not yet fully briefed. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TRAILHEAD-REDO-OCCUPIED-CAMP-MAGES-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "55817d1ce1fe952291e8c62f99c27a77",
+        "rolls": [
+          {
+            "id": "D390.trailhead.V.intimidation",
+            "sides": 20,
+            "faces": [
+              14,
+              20
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TRAILHEAD-V-THREAT-INTERRUPTS-CAMP-REPRISAL-001",
+      "accepted": true,
+      "evidence": "Exact player speech 'What the hells is going on here! Stop immediately. Or we will put you down permanently' directed at two attackers from V's current yard-gate position. Fenar independently steps up beside V and visibly supports threat with weapon and teeth, meaningful eligible Help; Cirren has not cast Guidance prior to spontaneous shouted demand, no retroactive augmentation. Predeclared Intimidation+7 with advantage, DC15 interrupt and reassess, DC20 abandon immediate reprisal and attempt withdrawal; lower failure prepares hostile response. Genuine visible Python secrets receipt batch55817d1ce1fe952291e8c62f99c27a77, d20faces14,20 keep20+7=27 succeeds DC20. Green-cloaked Druid dismisses held Produce Flame, judges unexpected capable opposition not worth dying for, urges dark-robed enchanter (newly spoken name Aldren, heard by V) to leave. Enchanter angry but chooses to abandon this immediate attack, lowers staff, spits and says 'Fine. Keep them.' Both back away east along road, still alive and armed, no forced surrender, magical compulsion, guarantee of future conduct or confession. No initiative, hostile spell, attack roll, damage or limited resource expenditure. Party stays at gate V(0,0), F(5,-5) visibly near V, C(0,5), Mara(-5,0) tending horses. Attackers begin retreat from previous positions, approximately Druid(70,-5), Enchanter(85,10) after backing10ft, no longer threatening civilians directly, not yet gone; V can allow departure, question, pursue, or prioritize fire and victims. Camp occupants remain five adults, actual burning canvas continues, one traveler still attempting to extinguish it, no invented casualty or extinguishment. Civilian woman calls that attackers wanted two people they sheltered; actual escaped coerced laborers remain among group, no definitive identity/claim beyond witnessed conduct and her testimony. D390~17:01, no extra encounter or night check. All prior objective custody, travel and resource counts unchanged. No forced combat/loot or V speech beyond exact user words.",
+      "before": "Two mages actively threatening roadside civilians; canvas burning.",
+      "after": "V's threat succeeds; both cease reprisal and begin withdrawal; camp fire and civilian testimony remain actionable; no combat or expenditure.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
