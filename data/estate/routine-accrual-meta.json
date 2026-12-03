@@ -1,8 +1,8 @@
 {
-  "last_confirmed_closed_day": 387,
+  "last_confirmed_closed_day": 403,
   "source_opening_day": 182,
-  "evidence": "D388-EST-ACCOUNTING-RECON and D388-COVERAGE-Blackthorn; source D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001",
-  "last_accounted_day": 387,
-  "open_day": 388,
-  "open_day_activity": "D388-COVERAGE-Blackthorn; Day388 16:30 remains open. Production, accrued cost, tax and Carrow reconciled through387; no full Day388 shift counted."
+  "evidence": "D404-COVERAGE-Blackthorn; D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-001",
+  "last_accounted_day": 403,
+  "open_day": 404,
+  "open_day_activity": "Day404 11:00: earned payroll settled, commissioning and accepted morning work only. No Day404 full shift/close."
 }
