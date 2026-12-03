@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TRAILHEAD-R2-CORRECTED-ACTION-SURGE-DRUID-SLAIN-001",
+  "base_commit": "8ff3120791fb5d4b4787156880bd79238369c3ef",
+  "source_checkpoint": "D390-1701-TRAILHEAD-R2-V-FENAR-INTERCEPTED-DRUID-001",
+  "destination_checkpoint": "D390-1701-TRAILHEAD-R3-V-DRUID-SLAIN-ALDREN-VISIBLE-001",
+  "source_evidence": "Player correction 'if I missed I would have used action surge to attack green again' replaces only the uncompleted R2 Ready choice after the first attack missed. Preserve prior exact player 'move forward, action surge attack green, hold action to attack aldren when fenar is in melee' and actual normal move from V(25,15) to (50,0) via road, within30ft including first difficult step. Green-cloaked Druid at(100,-5) HP6/27 AC11 within60ft, F adjacent enables Sneak Attack. Original genuine batch0a0f4ad0a2021009ac5dbf9b789ec6d2 d20face1 first Psychic Blade natural1 miss stands. Explicit correction changes subsequent Action Surge additional action from Ready to second Attack against green mage; AS1→0/1. Previous uncompleted readied shot against Aldren (genuine batch f1d8bc9652aeccddddb97a7571072760 faces16, damage5, Sneak3/4 total16) and its triggering dependent Aldren move toward Fenar are voided, audit only, no reaction spent, no damage to Aldren from that sequence, no reroll of first attack. No R2 chunk was saved before interruption; record corrected causal sequence here. Genuine new batch75e755ad6e983efb0caa7bf1b92a73c2 second psychic d20face16+9=25 hits AC11, damage6+4 + Sneak5,3=18; Druid6→0, slain (lethal ranged attack), no concentration or new Druid action. V has no further selected BA, reaction unused. Aldren sees ally killed; independently abandons further assault and attempts escape, L2 Invisibility on self, slots3/2/3/3/2→3/1/3/3/2, concentration, moves30ft east from(105,10) to(135,10); no Hide action, audible running footsteps on dirt/gravel reveal approximate position. Fenar not in reach at start, no OA, no free escape. C at(75,-15) spends action with willing nearby civilian help to pull localized burning outer canvas free and smother it using available blanket and loose earth, fire extinguished, damaged canvas remains, no casualty or new expense, no spell. Druid dead skips turn. Fenar follows Aldren's footsteps, moves35ft by open roadside to(130,10), within40, no extra MP. Uses Rage BA (2/4→1/4), claws form, retained Shift1/3 active THP6, no fang BA this turn. Reckless first STR melee attack cancels disadvantage against invisible known-position target. No other creature within melee reach for legal Instinctive Charm redirect; no reaction assumed. Genuine batch5a4843db7f276c23042811b714f63088: Double-Claw Rend5+8=13 misses AC15; claw1 face11+9=20 hits d6face3+8=11, Aldren40→29, CON18+0 succeeds DC10; claw2 face11+9=20 hits d6face4+8=12, Aldren29→17, CON3+0 fails DC10, invisibility ends. No body injury to party. Aldren alive visible, no automatic surrender or further action. End R2, R3 V23. Current independent retreat intent remains, no extra foes. All prior testimony, damage to shelter, expedition and resources except described unchanged. Time D390~17:01+12s, LR0/6 already. No overlapping owner sync boundary.",
+  "pending_action": "D390~17:01+12s Crownsunder NW upland trailhead, R3 V23 turn then Aldren19 C18 F3; green Druid slain0/27 at(100,-5). V(50,0) HP48/48 AC19, visible on road, normal move30/action/BA/reaction ready, AS0/1, HD7 MP7 Sup4 Psi6 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3 sword/Galepierce carried dice delegated. Aldren Enchanter VGM(135,10) visible HP17/40 AC15 Mage Armor; L2 Invisibility ended on failed CON3 save, slots3/1/3/3/2, no concentration, speed30, STR9 DEX14 CON11 INT17 WIS12 CHA11, Int save+6 Wis save+4, DC14 attack+6, PP11, cantrips Friends Mage Hand Mending Message, L1 Charm Person Mage Armor Magic Missile, L2 Hold Person Invisibility Suggestion, L3 Fireball Haste Tongues, L4 Dominate Beast Stoneskin, L5 Hold Monster; Instinctive Charm reaction ready, before hit/miss visible attacker within30ft, WIS DC14, actual eligible alternate target constraints; no auto surrender. F(130,10) adjacent Aldren, HP59/59 THP6 AC16 HD3/6, Rage1/4 active Beast claws, Shift1/3 active Longtooth, MP4/6 CLIMB40, Reckless exposure until next F turn. F adjacent enables V SA against Aldren without disadvantage; Aldren approx85ft from V, needs move at least25ft east for psychic60ft and clear line (actual wagon cover near95,5; northern verge rough). C(75,-15) HP51/51 AC19 HD6 slots4/2/1 CD2 no concentration, has just assisted civilians extinguish outer canvas fire, no casualty, damaged canvas remains. Five civilians unharmed near(85,-10), two escaped coerced laborers PRIVATE, testimony remains evidence not independently authenticated to V. Mara(-5,0) at coach/four healthy horses behind yard. Road east-west y±10, wagons(85,-15),(95,5), northern woods difficult, open east/west. Only Aldren remains active foe, trying to escape, actual choices. Druid slain after corrected surge; prior void Ready shot against Aldren excluded. LR0/6 Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated, encounter day1/2 cap streak1 skip night occurrence, two road days remaining. Original folio, intact-appearing band, Galepierce, own rope, detached bronze sighting tube V-held (associated object from wayhouse D390~06:30 within preceding6 months); signed Halewood 18000gp4yr2% zero down conditional functioning handover, no debt/helm yet, private provenance unrevealed, no testimony presumption. Station state unchanged, Mara not yet fully briefed. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TRAILHEAD-R1-V-STRIKE-FENAR-INTERCEPT-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "0a0f4ad0a2021009ac5dbf9b789ec6d2",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R2.V.psychic_blade_green_mage",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "75e755ad6e983efb0caa7bf1b92a73c2",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R2.corrected.V.action_surge_psychic_blade_green",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.V.psychic_damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              5,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "5a4843db7f276c23042811b714f63088",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R2.corrected.Fenar.greataxe",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.Fenar.claw1",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.Fenar.claw1_damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.Aldren.invisibility_concentration_after_claw1",
+            "sides": 20,
+            "faces": [
+              18
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.Fenar.claw2",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.Fenar.claw2_damage",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D390.trailhead.R2.corrected.Aldren.invisibility_concentration_after_claw2",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TRAILHEAD-R2-CORRECTED-SURGE-DRUID-SLAIN-ALDREN-PURSUED-001",
+      "accepted": true,
+      "evidence": "Player correction 'if I missed I would have used action surge to attack green again' replaces only the uncompleted R2 Ready choice after the first attack missed. Preserve prior exact player 'move forward, action surge attack green, hold action to attack aldren when fenar is in melee' and actual normal move from V(25,15) to (50,0) via road, within30ft including first difficult step. Green-cloaked Druid at(100,-5) HP6/27 AC11 within60ft, F adjacent enables Sneak Attack. Original genuine batch0a0f4ad0a2021009ac5dbf9b789ec6d2 d20face1 first Psychic Blade natural1 miss stands. Explicit correction changes subsequent Action Surge additional action from Ready to second Attack against green mage; AS1→0/1. Previous uncompleted readied shot against Aldren (genuine batch f1d8bc9652aeccddddb97a7571072760 faces16, damage5, Sneak3/4 total16) and its triggering dependent Aldren move toward Fenar are voided, audit only, no reaction spent, no damage to Aldren from that sequence, no reroll of first attack. No R2 chunk was saved before interruption; record corrected causal sequence here. Genuine new batch75e755ad6e983efb0caa7bf1b92a73c2 second psychic d20face16+9=25 hits AC11, damage6+4 + Sneak5,3=18; Druid6→0, slain (lethal ranged attack), no concentration or new Druid action. V has no further selected BA, reaction unused. Aldren sees ally killed; independently abandons further assault and attempts escape, L2 Invisibility on self, slots3/2/3/3/2→3/1/3/3/2, concentration, moves30ft east from(105,10) to(135,10); no Hide action, audible running footsteps on dirt/gravel reveal approximate position. Fenar not in reach at start, no OA, no free escape. C at(75,-15) spends action with willing nearby civilian help to pull localized burning outer canvas free and smother it using available blanket and loose earth, fire extinguished, damaged canvas remains, no casualty or new expense, no spell. Druid dead skips turn. Fenar follows Aldren's footsteps, moves35ft by open roadside to(130,10), within40, no extra MP. Uses Rage BA (2/4→1/4), claws form, retained Shift1/3 active THP6, no fang BA this turn. Reckless first STR melee attack cancels disadvantage against invisible known-position target. No other creature within melee reach for legal Instinctive Charm redirect; no reaction assumed. Genuine batch5a4843db7f276c23042811b714f63088: Double-Claw Rend5+8=13 misses AC15; claw1 face11+9=20 hits d6face3+8=11, Aldren40→29, CON18+0 succeeds DC10; claw2 face11+9=20 hits d6face4+8=12, Aldren29→17, CON3+0 fails DC10, invisibility ends. No body injury to party. Aldren alive visible, no automatic surrender or further action. End R2, R3 V23. Current independent retreat intent remains, no extra foes. All prior testimony, damage to shelter, expedition and resources except described unchanged. Time D390~17:01+12s, LR0/6 already. No overlapping owner sync boundary.",
+      "before": "R2 V turn, green mage6/27 and Aldren40/40, original miss, player corrects surge choice.",
+      "after": "Corrected R2 complete; green mage slain, Aldren17/40 visible beside raging Fenar, camp fire extinguished, V surge spent, R3 V turn.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
