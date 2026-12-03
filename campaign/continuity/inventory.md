@@ -1,3 +1,7 @@
+## Current Sending Stones recharge correction (OOC-D394-SENDING-STONES-LONG-REST-001)
+
+The two matched pairs remain in existing custody with independent shared charges. Per the player's explicit Day394 ruling in rules-combat-recovery.md, each pair restores one shared use only at completion of a qualifying Long Rest. Older once-per-dawn descriptions below apply to past accepted play only. D394 current accepted availability: V/Tamsin 0/1, V/Meret 1/1. No new item, call, charge, custody or expenditure.
+
 CURRENT ACCEPTED UPDATE PLAY-D308-CROWNSUNDER-TRAVEL-PERYTON-VERIFIED-COMBAT-SYNC-001
 
 Day308~10:20 Crownsunder road; verified peryton combat ends R4. P3 dead near Fenar(20,5,0); P1 15/33 and P2 11/33 fled toward hills, no pursuit. V near coach(0,-5,0)42/48 AC19 HD7/7 Sup4/4 Psi6/6 MP7/7 PastLife3/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers1/1 cloak+Luckstone attuned; dice delegated until stop. Fenar48/59 AC14 Rage3/4 active claws magical Shift2/3 active THP0 MP6/6 HD6/6. Cirren40/51 AC18 slots4/3/3 CD2/2 HD6/6 no concentration. Mara sheltered healthy, 4 harnessed horses and coach intact. LongRest0/6, purse391gp9sp6cp, rations21/feed28 PixieDust1. Custody and route Lady Elara rural manor first unchanged. D308 encounter used, D309 random quiet mandatory. V chooses postcombat action; no rest, healing, harvesting or travel yet.
