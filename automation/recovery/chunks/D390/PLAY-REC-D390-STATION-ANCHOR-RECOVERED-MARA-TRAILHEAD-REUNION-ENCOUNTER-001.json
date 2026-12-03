@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-STATION-ANCHOR-RECOVERED-MARA-TRAILHEAD-REUNION-ENCOUNTER-001",
+  "base_commit": "7dab74e9a7e53f405d7e3c972689bf7eb2e61e62",
+  "source_checkpoint": "D390-0600-WAYHOUSE-REST-COMPLETE-V-DECISION-001",
+  "destination_checkpoint": "D390-1700-TRAILHEAD-MARA-REUNITED-ARMED-COMPANY-DISPUTE-DECISION-001",
+  "source_evidence": "Exact player 'Yes... lets finish and head back to Mara. And take something of importance that belongs here so we can teleport back eventually'. Prior two conversations: V questioned Halewood's provenance and hypothesized helm was discovered at station; Cirren and Fenar considered possible origins and proposed comparing focusing band to instruments. D385/D387 accepted sources confirm Halewood described damage, ownership and expedition but no established original acquisition history; don't promote V hypothesis to truth. Current ordinary comparison uses accessible archive via drained C route; V meaningfully helps Cirren align band and diagrams; Cirren self-casts known Guidance, eligible safe check, Investigation expertise+7 DC14, genuine advantage7,19 keep19 +7 +Guidance1=27. Outcome: band and sighting devices designed for different functions; no unique maker evidence establishes common origin, no proof of Halewood lying, no claim exact alloy or spell effect measured; need actual helm and provenance account. No magical activation or damage. V explicitly authorizes taking a site-associated object; selects one original detached engraved bronze sighting tube from damaged wayhouse's known bronze tubes, not removed from intact functional instrument, mundane historical artifact no sale/extra monetary valuation, no new quest. V physical custody on D390~06:30, origin intact western wayhouse apron, appropriate associated-object anchor for 2014 Teleport within preceding six months (~180 campaign days, refresh before ~D570; not a permanent circle or automatic transport, future cast requires functioning attuned helm and exact spell mechanics). Leave main instruments intact. Recover original V-owned D130 50ft hemp rope by untying both ends via safe access from C/D to B, no jump, loss, extra coil or duplicate purchase; P1 not encountered, no new claim fully cleared. Daily routine Tamsin exchange accounted D390 under standing rule, shared charge used, no new specific report/approval invented; Meret independent ready. Departure after early study, full ~12 rough miles on known return path, actual D390 allocation already reserved (unallocated stocks9/12; group4+Mara5 ration-person-days), no double consumption. Return planned 3 travel days (ridge1+trade-road2), cap2 encounter days. Remote wilderness occurrence d10022<=40, category44 dangerous humanoids; no night encounter check on triggered day. Active pinned v3 engine actually executed via connector, audit 3809 profiles. Initial isolated ridge facts remote/woodland/trail/open_flight yielded zero eligible humanoid families; not rerolled, substituted or treated quiet. Scoped correction grounded in actual D388 arrival and D389 itinerary: return day terminates at inhabited last coach-access point on 48mi normal trade road, so place triggered event on real trailhead trade-road approach rather than ungrounded isolated-ridge armed group. Disclosed to player; same occurrence/type retained. Context country Crownsunder, continent Orath, region Crownsunder-northwest-upland-trade-road-trailhead-approach, habitats hill/forest, temperate/day/water none, facts settled,trade,wilderness,open_flight, admissions/population/recentFamilies empty. Audit 51 eligible exact profiles, 51 reachable; family d5 range1 coercive escort,2 criminal robbery,3–5 independent armed company, face3 selects company; situation d4 1 pursuit rival conditional,2 retreat dispute conditional,3–4 violent confrontation after broken independent contract hostile, face4. Before severity freeze grouping basis 'Small independent locally hired road-clearance/security company at trade-road terminus in dispute with its civilian contracting paymaster; 1–6 armed personnel, same company roles cooperate, no unsupported foreign/species pairings', maxIndividuals6,minIndividuals1,sameFamilyMix true,pairings[]; actual hostile dispute not V-targeted, V/C/F baseline level7×3, severity d10073 serious. Actual pinned selectionPlan variant d82 face4 Acolyte|MM group2–7; source singleton1; topology d4 2 mixed (1–3), composition d30 face3 mixed:acolyte|mm*1+bandit captain|mm*3, supporting exact-version singleton1; roster Acolyte|MM×1, Bandit Captain|MM×3, count4 raw1400 adjusted2800, Medium2250 Hard3300 Deadly5100, serious. Engine pins v3 engine8dcb9d839200636ce629f49a545b25217129ef15; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30; exact MM legacy source verified 5etools-mirror-3/5etools-src commit59e39dfbedd660ddaa044eed05972fe52c1b1f0c blob ea2a16def25116746411fa1de80c346444228759. Actual local company: three experienced armed independent company officers (Bandit Captain mechanics, not assertion of bandit criminal identity) and their junior chaplain (Acolyte mechanics); separate civilian paymaster contracted them for road security/clearance, payment dispute escalated before party arrival. Visible one officer holding drawn blade by toppled crate, paymaster on ground with bruised mouth, two armed associates standing around, chaplain urging restraint; no rolled attack by or against V, no initiative, no actual party hostility or demand, player may ignore/observe/intervene. Reunite with Mara at fenced pathhead yard ~17:00 after one path day, four horses/coach safe and accounted, no new hire/cost or automatic dispatch. Mara sees sighting tube but has not yet been briefed. Party safe at yard gate ~60ft from dispute, weapons stowed, potential bypass, no forced response. D390 event day 1/2 cap and consecutive streak1; no night/rest yet. No damage/significant adventuring limited-use spend; LR1/6 unchanged. All objectives/gear/purse and rest resources retained. No full owner sync claimed; recovery verified, owner reconciliation pending.",
+  "pending_action": "D390~17:00 inhabited upland pathhead on normal trade-road terminus 48mi NW of Caereth, V/C/F reunite with Mara and four healthy horses/coach at fenced yard gate. V recovered original folio, intact-appearing focusing band, Galepierce and own 50ft rope; one new original detached bronze sighting tube from Lost Wayfarer's Station western wayhouse apron taken D390~06:30, V-held mundane artifact/Teleport associated object valid within last six months (~180 days, before ~D570) for wayhouse destination, no permanent circle or functioning helm. Comparison Investigation27/DC14 (adv7,19+7+Guidance1) inconclusive common origin; no established provenance, no evidence contradicting Halewood beyond unknown acquisition history. Mara has not yet been told story in full. Visible ongoing local independent company/paymaster dispute ~60ft from gate: three officers (MM Bandit Captain AC15 HP65 each speed30 Str15 Dex16 Con14 Int14 Wis11 Cha14, saves Str+4 Dex+5 Wis+2, PP10, +5 scimitar 1d6+3 melee5, dagger1d4+3 melee5/range20/60, multiattack2scimitar+dagger melee or2 ranged daggers, reaction Parry+2AC against one visible melee hit wielding weapon), one junior chaplain (MM Acolyte AC10 HP9 speed30 Str10 Dex10 Con10 Int10 Wis14 Cha11 PP12, club+2 1d4, spellDC12 +4, slots3L1 Bless/Cure Wounds/Sanctuary, Light/Sacred Flame/Thaumaturgy), civilian paymaster down and shouting after disagreement, toppled crate. All four armed-company NPCs independent motives; not foreign/faction army, not automatically hostile to V, no initiative, no party attack yet. Encounter d10022/40 type44 family3/5 situation4/4 severity73 serious; roster selected exact as receipts, raw1400 adjusted2800. Travel return leg3days cap2 encountered1/2, streak1; D390 day encounter used, no following night occurrence roll. V next decision speak to Mara/ignore/watch/approach dispute; no forced intervention. V48/48 AC19 HD7 MP7 Sup4 AS1 SW1 Psi6 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3; F59/59 AC16 HD3/6 Rage2/4 Shift2/3 inactive MP6 CLIMB40 THP0; C51/51 AC19 HD6 slots4/2/1 CD2 no concentration. LR1/6, Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 already D390 allocated, reunified group stock9, no new charges. Remaining return2 road days. Signed Halewood deal notes/folio/band V-held; dormant helm owner-held, conditional18000gp4yr2% zero down on actual functioning handover, no debt/payment. Site principal areas visited, H/Roper/P2 slain, P1 fled alive16/32, water weird alive isolated sump, ceiling piercers unengaged, instruments intact; not entirely safe. Crown paid1800/1800, private Caereth circle known, association recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "b3e69c151c70809f64595e485bd2c2e2",
+        "rolls": [
+          {
+            "id": "D390.station.band_comparison.investigation",
+            "sides": 20,
+            "faces": [
+              7,
+              19
+            ]
+          },
+          {
+            "id": "D390.station.band_comparison.guidance",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D390.return_ridge.daytime_encounter",
+            "sides": 100,
+            "faces": [
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "75610f762ff9c16229a5b9d5e8a17d1c",
+        "rolls": [
+          {
+            "id": "D390.return_ridge.encounter_category",
+            "sides": 100,
+            "faces": [
+              44
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "3dff5bca3e98ac2c1e20d9428f7be1b4",
+        "rolls": [
+          {
+            "id": "D390.return_ridge.humanoid_family",
+            "sides": 5,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D390.return_ridge.humanoid_situation",
+            "sides": 4,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f2da077cbe5180de265bf6deb7810062",
+        "rolls": [
+          {
+            "id": "D390.return_ridge.hostile_severity",
+            "sides": 100,
+            "faces": [
+              73
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "51d3a71d2bcb974bd1880a04f95af0cf",
+        "rolls": [
+          {
+            "id": "D390.return_ridge.variant_group",
+            "sides": 82,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D390.return_ridge.topology",
+            "sides": 4,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D390.return_ridge.composition",
+            "sides": 30,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-STATION-STUDY-ASSOCIATED-OBJECT-RETURN-MARA-001",
+      "accepted": true,
+      "evidence": "Exact player 'Yes... lets finish and head back to Mara. And take something of importance that belongs here so we can teleport back eventually'. Prior two conversations: V questioned Halewood's provenance and hypothesized helm was discovered at station; Cirren and Fenar considered possible origins and proposed comparing focusing band to instruments. D385/D387 accepted sources confirm Halewood described damage, ownership and expedition but no established original acquisition history; don't promote V hypothesis to truth. Current ordinary comparison uses accessible archive via drained C route; V meaningfully helps Cirren align band and diagrams; Cirren self-casts known Guidance, eligible safe check, Investigation expertise+7 DC14, genuine advantage7,19 keep19 +7 +Guidance1=27. Outcome: band and sighting devices designed for different functions; no unique maker evidence establishes common origin, no proof of Halewood lying, no claim exact alloy or spell effect measured; need actual helm and provenance account. No magical activation or damage. V explicitly authorizes taking a site-associated object; selects one original detached engraved bronze sighting tube from damaged wayhouse's known bronze tubes, not removed from intact functional instrument, mundane historical artifact no sale/extra monetary valuation, no new quest. V physical custody on D390~06:30, origin intact western wayhouse apron, appropriate associated-object anchor for 2014 Teleport within preceding six months (~180 campaign days, refresh before ~D570; not a permanent circle or automatic transport, future cast requires functioning attuned helm and exact spell mechanics). Leave main instruments intact. Recover original V-owned D130 50ft hemp rope by untying both ends via safe access from C/D to B, no jump, loss, extra coil or duplicate purchase; P1 not encountered, no new claim fully cleared. Daily routine Tamsin exchange accounted D390 under standing rule, shared charge used, no new specific report/approval invented; Meret independent ready. Departure after early study, full ~12 rough miles on known return path, actual D390 allocation already reserved (unallocated stocks9/12; group4+Mara5 ration-person-days), no double consumption. Return planned 3 travel days (ridge1+trade-road2), cap2 encounter days. Remote wilderness occurrence d10022<=40, category44 dangerous humanoids; no night encounter check on triggered day. Active pinned v3 engine actually executed via connector, audit 3809 profiles. Initial isolated ridge facts remote/woodland/trail/open_flight yielded zero eligible humanoid families; not rerolled, substituted or treated quiet. Scoped correction grounded in actual D388 arrival and D389 itinerary: return day terminates at inhabited last coach-access point on 48mi normal trade road, so place triggered event on real trailhead trade-road approach rather than ungrounded isolated-ridge armed group. Disclosed to player; same occurrence/type retained. Context country Crownsunder, continent Orath, region Crownsunder-northwest-upland-trade-road-trailhead-approach, habitats hill/forest, temperate/day/water none, facts settled,trade,wilderness,open_flight, admissions/population/recentFamilies empty. Audit 51 eligible exact profiles, 51 reachable; family d5 range1 coercive escort,2 criminal robbery,3–5 independent armed company, face3 selects company; situation d4 1 pursuit rival conditional,2 retreat dispute conditional,3–4 violent confrontation after broken independent contract hostile, face4. Before severity freeze grouping basis 'Small independent locally hired road-clearance/security company at trade-road terminus in dispute with its civilian contracting paymaster; 1–6 armed personnel, same company roles cooperate, no unsupported foreign/species pairings', maxIndividuals6,minIndividuals1,sameFamilyMix true,pairings[]; actual hostile dispute not V-targeted, V/C/F baseline level7×3, severity d10073 serious. Actual pinned selectionPlan variant d82 face4 Acolyte|MM group2–7; source singleton1; topology d4 2 mixed (1–3), composition d30 face3 mixed:acolyte|mm*1+bandit captain|mm*3, supporting exact-version singleton1; roster Acolyte|MM×1, Bandit Captain|MM×3, count4 raw1400 adjusted2800, Medium2250 Hard3300 Deadly5100, serious. Engine pins v3 engine8dcb9d839200636ce629f49a545b25217129ef15; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30; exact MM legacy source verified 5etools-mirror-3/5etools-src commit59e39dfbedd660ddaa044eed05972fe52c1b1f0c blob ea2a16def25116746411fa1de80c346444228759. Actual local company: three experienced armed independent company officers (Bandit Captain mechanics, not assertion of bandit criminal identity) and their junior chaplain (Acolyte mechanics); separate civilian paymaster contracted them for road security/clearance, payment dispute escalated before party arrival. Visible one officer holding drawn blade by toppled crate, paymaster on ground with bruised mouth, two armed associates standing around, chaplain urging restraint; no rolled attack by or against V, no initiative, no actual party hostility or demand, player may ignore/observe/intervene. Reunite with Mara at fenced pathhead yard ~17:00 after one path day, four horses/coach safe and accounted, no new hire/cost or automatic dispatch. Mara sees sighting tube but has not yet been briefed. Party safe at yard gate ~60ft from dispute, weapons stowed, potential bypass, no forced response. D390 event day 1/2 cap and consecutive streak1; no night/rest yet. No damage/significant adventuring limited-use spend; LR1/6 unchanged. All objectives/gear/purse and rest resources retained. No full owner sync claimed; recovery verified, owner reconciliation pending.",
+      "before": "Rest complete at station wayhouse, V/C/F separated from Mara, band/folio recovered, rope anchored, no associated object.",
+      "after": "Comparison performed, original sighting tube and rope in V custody, party reunified at trailhead, selected independent company dispute visible, V next action.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/inventory.md",
+        "trackers/csv/v/v-inventory.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
