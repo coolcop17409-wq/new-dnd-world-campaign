@@ -12,10 +12,11 @@
 
 **History and development.** The 1,000 gp draft reached her D373 and news reached the household D383.
 
-**Independent next move, conditional.** Advance feasible work and report measured results by a real route.
+**Independent next move, conditional.** Compare what can be repaired from the accessible exterior with the shared fund’s obligations and the public footpath. Decide whether to authorize a repair within her mandate and what separate test would justify opening water service. Run eligible Crossing services on their own terms while mineral access is unresolved.
 
 ## Evidence
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json` · `D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001`
 - `data/estate/operational-checkpoint.csv`
+- `data/estate/operational-checkpoint.csv` · `D404-ESTATE-DM-POINTER`

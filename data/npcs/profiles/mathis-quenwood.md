@@ -12,7 +12,7 @@
 
 **History and development.** D205 conviction and the D325 report of life imprisonment and a failed appeal close the prosecution.
 
-**Independent next move, conditional.** May act only through means actually available in custody. Preserve the verdict and distinct financial inquiry.
+**Independent next move, conditional.** From custody he has one limited interest of his own: what account of the diverted funds survives him. At a lawful opportunity he can answer an accounting question, ask to deal through counsel, or stay silent. A self-serving explanation needs corroboration. His conviction and his victims’ claims stand.
 
 ## Evidence
 

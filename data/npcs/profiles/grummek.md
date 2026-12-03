@@ -12,7 +12,7 @@
 
 **History and development.** Warned of the stone. No employment was agreed.
 
-**Independent next move, conditional.** Continue guarding the Deep Heart or respond to an actual disturbance.
+**Independent next move, conditional.** Listen for a change in the stone near the Deep Heart and inspect the accessible side of a disturbance. If quarry workers approach the bitter stone, give them the warning he can support. He can refuse a survey that threatens the place he guards.
 
 ## Evidence
 

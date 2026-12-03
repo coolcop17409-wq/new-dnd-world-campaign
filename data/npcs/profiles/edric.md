@@ -12,7 +12,7 @@
 
 **History and development.** His signed field-book request reached the Orsaven map room.
 
-**Independent next move, conditional.** Tend the collection and route real correspondence.
+**Independent next move, conditional.** Take a loose extract in the Hall’s working files, match it to the original it came from and decide whether a visiting reader can use a supervised copy. Preserving provenance and attending to other readers occupy him while letters travel. Only mail actually received can change his advice.
 
 ## Evidence
 

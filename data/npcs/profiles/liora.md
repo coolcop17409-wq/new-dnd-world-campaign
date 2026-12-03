@@ -2,17 +2,17 @@
 
 **Focus.** Private family contact through established correspondence. Whereabouts are protected.
 
-**Identity and motivation.** Has her own life and a stake in family privacy. Further ambitions are open.
+**Identity and motivation.** Has a life with her family and values control over her own correspondence. Her private interests can occupy her even during a long silence.
 
 **Resources and relationships.** Own relationships with Tobin and Sabine.
 
-**Knowledge.** Her knowledge of the private meeting requires actual communication.
+**Knowledge.** Only an actual message can tell her about the private meeting or the gift her adult son received. No onward transfer or disclosure is established.
 
 **Concessions and boundaries.** May correspond or decline. Neither a relative nor a successful check can grant her consent.
 
 **History and development.** Evidence of her letters is distinct from direct contact with V.
 
-**Independent next move, conditional.** Choose what to share if an actual invitation or letter reaches her.
+**Independent next move, conditional.** Spend an afternoon on something she wants to preserve from her own family, with the person who remembers it best. She chooses what stays within the household, whether to share it with Tobin, and what forwarding instructions to give Sabine if anyone asks for her address.
 
 ## Evidence
 

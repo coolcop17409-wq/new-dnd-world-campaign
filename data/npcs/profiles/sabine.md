@@ -12,7 +12,7 @@
 
 **History and development.** Hosted Tobin and Cirren’s first private meeting.
 
-**Independent next move, conditional.** Consider a professional approach on its merits. New private mail needs an actual sender and recipient.
+**Independent next move, conditional.** Handle a factor’s claim by asking what the worker witnessed and who has permission to see it. Help the worker preserve the testimony while protecting a private address. She can decline to put her name on a claim she cannot verify, even for a friend. Forward personal letters separately.
 
 ## Evidence
 

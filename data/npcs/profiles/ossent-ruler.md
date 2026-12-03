@@ -14,11 +14,12 @@
 
 **Concessions and boundaries.** Officials can explore a response within their remit. The standing dispute over the rival throne claim remains politically material.
 
-**History and development.** The dynastic dispute predates V. Separate the institutions’ evidenced responses from any personal decision or change of view.
+**History and development.** The D387 reply reached the competent Ossent offices around D394–395. No substantive return had reached Caereth by its D404 briefing. Office custody establishes a route for ordinary diplomacy. Personal receipt, a treaty and military commitments each need their own evidence.
 
-**Independent next move, conditional.** Govern within domestic constraints. An actual briefing, competing petition or frontier development may create a choice independent of V.
+**Independent next move, conditional.** When frontier business reaches the court, weigh two demands on the same officials: keeping lawful traffic moving and defending Ossent’s succession position. Seek terms for intelligence cooperation the court can accept while the claim remains disputed. A royal choice requires an actual briefing; officers can continue correspondence under their own authority.
 
 ## Evidence
 
 - `world/politics/human-states.md`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json` · `D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json` · `D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001`

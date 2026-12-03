@@ -16,7 +16,7 @@
 
 **History and development.** V heard the title and role from Caul. No contemporary encounter, completed rite or new deployment.
 
-**Independent next move, conditional.** Without V pursue existing records and patrons. Any attempt involving this claimant needs credible identification, means and opportunity.
+**Independent next move, conditional.** Work through the old attestations he actually holds to find which oaths conflict and which patron could corroborate one. Use the result to contest admission or withhold his endorsement. This can gain or cost influence even if no present heir is identified and no binding ever works.
 
 ## Opposition
 

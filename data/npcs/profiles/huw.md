@@ -8,11 +8,11 @@
 
 **Knowledge.** Can testify to his own observations when he returns. His evidence has not reached V or Mara.
 
-**Concessions and boundaries.** Can report partial findings. A documented safe route is required for the balance.
+**Concessions and boundaries.** Can give Mara partial findings or recommend withdrawal. The 120 gp balance requires documented safe access or containment under his agreement. A sketch of the limit alone cannot qualify the civilian party.
 
 **History and development.** Accepted scoped work and mobilization from Mara. No surname established.
 
-**Independent next move, conditional.** Return by a real route and describe the limits of inspection. Success, delay and a narrowed assignment remain possible.
+**Independent next move, conditional.** Get his four-person party home with a sketch everyone can stand behind. Ask each person where direct observation ended, mark discrepant recollections and give Mara the limits even if that costs the clearance balance. On another job the same standard protects his crew and his reputation.
 
 ## Evidence
 

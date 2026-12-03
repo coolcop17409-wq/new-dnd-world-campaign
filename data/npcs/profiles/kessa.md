@@ -12,7 +12,7 @@
 
 **History and development.** The tracker preserves their family relationship and shared grief over Nobanion. Personal contact with V remains unestablished.
 
-**Independent next move, conditional.** She can decide when a joke gives way to serious family business.
+**Independent next move, conditional.** Propose a friendly contest at the Rest and invite someone else to set a challenge that can beat her. Getting the household laughing again is worth losing. If spirits are low or nobody wants to play, take the hint and spend the evening with one willing companion.
 
 ## Evidence
 

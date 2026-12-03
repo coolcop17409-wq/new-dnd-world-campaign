@@ -14,12 +14,15 @@
 
 **Concessions and boundaries.** Can arrange ordinary authorized work and voluntary hospitality. Unsafe areas, unsupported appointments and extraordinary expenses have separate gates.
 
-**History and development.** Showed V and Elara the operating works during the D397–404 visit. Former companions and invited households made independent choices to attend.
+**History and development.** Showed V and Elara the operating works and reported North Quay’s completed five-ton pickup and 210 gp sale with Hedda. Accepted the upper-east chambers brief, including Elara’s hearth, reading space and privacy. The invitation covers existing workers and specifically invited households. Each can decline and keep any private produce.
 
-**Independent next move, conditional.** Prioritize authorized master-chamber work within available means, and continue bounded invitation follow-up under actual travel and consent rules.
+**Independent next move, conditional.** Keep the yard and workers’ lodging usable while managing the upper-east chambers brief. Compare the hearth and window work once the tradespeople have measurements and prices. Offer suitable ground on the agreed rent-free terms when an invited household or current worker expresses interest.
 
 ## Evidence
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json` · `D397-404-BLACKTHORN-WEEK-TOUR-INTRODUCTIONS-AND-HOUSEHOLD-001`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-MASTER-CHAMBERS-RESTORATION-PRIORITY-001.json` · `D404-BLACKTHORN-LORDS-CHAMBERS-RESTORATION-PRIORITY-001`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-INVITED-HOUSEHOLDS-AND-WORKERS-ELIGIBILITY-001.json` · `D404-BT-RESIDENT-ELIGIBILITY-CLARIFICATION-001`
+- `data/estate/operational-checkpoint.csv` · `D404-ESTATE-DM-POINTER`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json` · `D401-BT-NORTH-QUAY-SEASONING-INSPECTION-001`

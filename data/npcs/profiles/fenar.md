@@ -16,10 +16,11 @@
 
 **History and development.** Joined voluntarily, brought six ewes home in the West Common hunt and later chose Mara’s field assignment. Her relationship with Mara has an independent history.
 
-**Independent next move, conditional.** Can help plan safe approaches or choose to discuss home. Any letter to Hedra needs a writer and a real route.
+**Independent next move, conditional.** Use the West Common hunt in her work with the survey party. Ask a willing partner to stand where a warning cannot be seen and work out a second signal or a stop point. She wants the last person in line to get home even if the best hunter is elsewhere. At home the households decide which signals and shelter arrangements they will use.
 
 ## Evidence
 
 - `trackers/csv/fenar/fenar-roleplay.csv`
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json` · `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001`
+- `automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json` · `D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001`

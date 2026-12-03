@@ -12,7 +12,7 @@
 
 **History and development.** The tracker preserves their family relationship and shared grief over Nobanion. Personal contact with V remains unestablished.
 
-**Independent next move, conditional.** She decides whose safety demands her attention.
+**Independent next move, conditional.** Work out who could make a descent unaided and who wants company if travel grows difficult. Offer the slower walker her own time, hear a refusal and leave the choice with the household. Her concern for her younger sisters need not decide anyone else’s route.
 
 ## Evidence
 

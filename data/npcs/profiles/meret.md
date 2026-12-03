@@ -12,10 +12,11 @@
 
 **History and development.** Reported the returned barge through the established channel.
 
-**Independent next move, conditional.** Pursue viable local work with available capacity and pass on material outcomes.
+**Independent next move, conditional.** For a crop that yields bran, ask who owns it, price the handling and decide whether to seek a buyer or retain it. Compare the next rotation with the grower and give booked shifts the promised mill capacity. A further cargo still needs its own crew, space and customer.
 
 ## Evidence
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json` · `D379-MERET-BARGE-RETURN-STONE-REPORT-001`
 - `data/estate/operational-checkpoint.csv`
+- `data/estate/operational-checkpoint.csv` · `D403-MG-FARM-ACCEPTED`

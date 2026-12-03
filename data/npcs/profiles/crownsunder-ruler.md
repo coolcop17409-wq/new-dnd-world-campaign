@@ -14,11 +14,12 @@
 
 **Concessions and boundaries.** Limited exploratory talks can proceed through competent officials. Suspension of the throne claim would be a consequential concession.
 
-**History and development.** The dynastic dispute predates V. Separate the institutions’ evidenced responses from any personal decision or change of view.
+**History and development.** The Crown and Assembly granted the three-house association limited written recognition on D404. The acknowledgement covers the association’s actual remit. Verify a personal briefing before attributing knowledge or a private position to the sovereign.
 
-**Independent next move, conditional.** Govern within domestic constraints. An actual briefing, competing petition or frontier development may create a choice independent of V.
+**Independent next move, conditional.** When the assembly weighs frontier expenditure, ask which crossings and trading towns would actually receive protection and what the guarantee would cost. Decide which position the Crown can sustain before asking for cooperation. Ordinary crown business can proceed while the councillor waits for an answer from Ossent.
 
 ## Evidence
 
 - `world/politics/human-states.md`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json` · `D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json` · `D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001`

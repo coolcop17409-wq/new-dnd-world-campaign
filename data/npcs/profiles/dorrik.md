@@ -12,7 +12,7 @@
 
 **History and development.** The tracker preserves their family relationship and shared grief over Nobanion. Personal contact with V remains unestablished.
 
-**Independent next move, conditional.** He may teach, challenge or hear her out on his own terms.
+**Independent next move, conditional.** Set up a practice pairing where the experienced fighter has to judge when to call a halt. Let the learner repeat the bout and make that call. Losing a practice round is an acceptable price if someone learns the judgment to keep a partner safe.
 
 ## Evidence
 

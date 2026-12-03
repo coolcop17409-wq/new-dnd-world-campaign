@@ -2,7 +2,7 @@
 
 **Focus.** Seen during the D397–404 Blackthorn visit.
 
-**Identity and motivation.** Wants useful ordinary work after harming people with a dangerous uncontrolled ability. Keeps his own travel journal.
+**Identity and motivation.** Wants useful ordinary work. His uncontrolled ability can endanger people, and he chooses to avoid exposing them to it. Keeps his own travel journal.
 
 **Resources and relationships.** Tamsin can offer suitable work. The journal and the decision to stay are his.
 
@@ -12,7 +12,7 @@
 
 **History and development.** Chose his own name, accepted hospitality and later met V and Elara during their visit.
 
-**Independent next move, conditional.** Can continue ordinary work, inquire or leave within actual means.
+**Independent next move, conditional.** Keep his travel journal in his own hands and look for a piece of ordinary work worth doing well. If Tamsin has suitable work, ask to try it with ordinary tools and judge whether he likes it by the result. Guest hospitality and useful work are separate choices.
 
 ## Evidence
 

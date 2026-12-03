@@ -12,7 +12,7 @@
 
 **History and development.** The relationship ended amicably.
 
-**Independent next move, conditional.** Attend to her own trade until an actual crossing of routes or message makes contact possible.
+**Independent next move, conditional.** Before moving her goods, ask other carters what actually got through on the last leg. Compare the value of traveling together with the cost of waiting. She can choose a different market or remain with the caravan even when a personal reunion would take her elsewhere.
 
 ## Evidence
 

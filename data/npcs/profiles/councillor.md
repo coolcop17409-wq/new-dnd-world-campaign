@@ -10,10 +10,11 @@
 
 **Concessions and boundaries.** Can seek advice. No new House vote, levy, compulsory commission or date was conceded.
 
-**History and development.** Confirmed limited recognition and Elara’s consultative role.
+**History and development.** The D386 reply to Ossent was dispatched D387. The competent offices acknowledged receipt around D394–395. At the D404 briefing there was still no substantive return. The D405–410 follow-up window remains an estimate. Crownsunder separately gave written, limited recognition to the three houses.
 
-**Independent next move, conditional.** Contact V and Elara on actual reply or eligible consultation. Timing must follow real business and delivery.
+**Independent next move, conditional.** Review a trade or security concern with the officers who can act on it. Separate what they can settle in Caereth from what requires a reply from Ossent. Invite Elara when her remit fits an actual discussion. If the courier is late, pursue the diplomatic channel in office rather than sending V on an errand.
 
 ## Evidence
 
 - `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json` · `D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json` · `D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001`

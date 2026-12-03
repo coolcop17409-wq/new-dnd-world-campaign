@@ -12,7 +12,7 @@
 
 **History and development.** The D289 advance and later 1,100 gp remittance completed the documented payments.
 
-**Independent next move, conditional.** Consider new submissions only on their own terms. No repeat claim follows from future contact.
+**Independent next move, conditional.** Distinguish what the fund bought on the completed commission from what a later scholar could reproduce from the copies. Apply that standard to the next genuine submission or decline to sponsor it. Keep the originals with their custodians and the settled award closed.
 
 ## Evidence
 

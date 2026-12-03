@@ -37,6 +37,12 @@ Record identity (background, age, appearance, voice and mannerisms), psychology 
 4. Use the existing per-response immutable recovery and normal boundary sync. Include stable event ID, actual time, actors, prerequisite or scheme, evidence, knowledge holders, route and any domain effects. Preserve partial stages and exact receipts on retry. Update the latest milestone, relationship or profile only when changed. Resolve success, failure, exposure, abandonment, escalation, compromise, rival intervention and permanent loss on their merits. A prepared branch is never a completed milestone.
 5. Quest Development prepares private ambitions, rivalries, independent choices and setbacks. Record Maintenance reconciles accepted events, including knowledge delivery and changed relationships. Estate Ledger Updates supplies original IDs for actual operations, costs or information reaching the individual. Existing consumer handoffs carry these effects once. Real-world scheduled runs cannot advance a scheme through fictional time, fabricate a reply or choose for V.
 
+## What they would do without V
+
+When developing or updating an S, A or B profile, give the person a specific choice they can make in their own life, with the means, place and knowledge they actually have. Include what a refusal, failed attempt or competing obligation would change. If liberty, contact or authority is unknown, name the missing evidence instead of filling the gap with an invented action. The conditional next move is unplayed preparation. Only accepted developments belong in the event index.
+
+A disclosed project can have undisclosed milestones. In that case keep its single scheme row in the private index under its existing ID. Look up the actor there before resolving an eligible action. The shared profile carries only the last disclosed position. Review the latest accepted recovery and local estate records at the same in-game cutoff, and track who could have received each result.
+
 ## Live scene packet
 
 The mandatory seven-question interaction gate is in `campaign/continuity/rules-dm-procedures.md` under **Significant recurring NPC encounters**. Answer silently in the verified scene packet. Reuse answers until time, knowledge, location, relationships, resources or the player’s actual approach changes. Surface the result through the NPC’s words and actions.

@@ -1,6 +1,6 @@
 # Sergeant Rill Desen
 
-**Focus.** Orsaven Watch, last evidenced through financial-trail work.
+**Focus.** Orsaven Watch. The ferry case reached targeted referral on D347. New work concerns protected evidence and the response of the prosecutor or magistrate.
 
 **Identity and motivation.** Wants reliable evidence that the Watch and court can use.
 
@@ -10,11 +10,12 @@
 
 **Concessions and boundaries.** Can refer leads or take evidence. Cannot promise a verdict, restitution distribution or appointment.
 
-**History and development.** Supervised the courthouse reserve and later reported Quenwood’s disposition.
+**History and development.** Reported the upheld life sentence and the court’s restitution order in the Quenwood case. Separately, in the ferry inquiry Sornell signed, the original joint freight-fee book and Lot 27 evidence were secured, and Desen referred the case. The D347 report still records 48 gp held. No distribution, arrest or verdict followed from the referral.
 
-**Independent next move, conditional.** Follow up through lawful witnesses and records as evidence becomes available.
+**Independent next move, conditional.** Keep the signed statement and the original fee book available to the prosecutors. Arrange contact with the witness through the protected channel if a material question arises. Refer any restitution distribution to the competent authority. He can carry the case without further undercover work by V.
 
 ## Evidence
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D325/PLAY-REC-D325-ORSAVEN-DESEN-QUENWOOD-DISPOSITION-001.json` · `D325-ORSAVEN-QUENWOOD-PUBLIC-DISPOSITION-001`
+- `automation/recovery/chunks/D347/PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001.json` · `D347-DESEN-FERRY-RECORDS-SECURED-PROSECUTION-REFERRAL-001`

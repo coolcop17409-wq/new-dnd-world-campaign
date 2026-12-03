@@ -10,11 +10,12 @@
 
 **Concessions and boundaries.** May advise from his desk. Further field participation and a correspondent’s response are their own decisions.
 
-**History and development.** Mara received access to an annotated copy. First installment paid.
+**History and development.** Retains the original folio and shared an annotated copy with Mara. On D394 the first installment was prepaid. The outstanding balance was 16,875 gp and the next installment falls on D574. There is no D484 collection. Isen’s forwarding route establishes neither delivery nor an answer.
 
-**Independent next move, conditional.** Decide what research to share and handle ordinary correspondence. Check the finance owner when the next installment falls due.
+**Independent next move, conditional.** Work from his retained folio in the Caereth workshop. Compare one of the old instrument readings with Mara’s annotated copy and record where his recollection differs. He can help at his desk even if Isen never answers. The next payment comes due under the existing agreement.
 
 ## Evidence
 
 - `automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json` · `D394-MARA-HALEWOOD-SCHOLARLY-COLLABORATION-INTRODUCTION-001`
 - `automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json` · `D394-HELM-OF-TELEPORTATION-FINANCED-HANDOVER-18000GP-001`
+- `automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-FIRST-QUARTER-1215GP-PREPAID-001.json` · `D394-HALEWOOD-HELM-INSTALLMENT-01-1215GP-ADVANCE-PAID-001`

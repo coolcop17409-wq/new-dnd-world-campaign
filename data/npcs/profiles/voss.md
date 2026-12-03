@@ -1,6 +1,6 @@
 # Aldren Voss
 
-**Focus.** At the tower. Oversees lawful access, records and the actual workforce.
+**Focus.** At the Western Customs Tower. Runs the staffed station and its voluntary services under the terms that have reached him. Estate operations record the latest local instruments and bookings.
 
 **Identity and motivation.** Wants the crossing to operate on workable, lawful terms.
 
@@ -12,10 +12,12 @@
 
 **History and development.** Accepted the D335 appointment after the station handover.
 
-**Independent next move, conditional.** Process eligible local business and report evidence to affected offices.
+**Independent next move, conditional.** Work the staffed brokerage desk with the factor and keep the public way free for a traveler who declines its services. Prepare the next voluntary match and quarterly register from completed transactions. A future booking earns a fee only on actual service.
 
 ## Evidence
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-APPOINTED-TOWER-TAXATION-SETTLEMENT-PROPOSAL-001.json` · `D335-VOSS-APPOINTED-TOWER-STEWARD-POLICY-PROPOSAL-001`
 - `data/estate/operational-checkpoint.csv`
+- `data/estate/operational-checkpoint.csv` · `D391-WT-BOUNDED-INSTRUMENT`
+- `data/estate/operational-checkpoint.csv` · `D404-WT-FACTOR-NEXT`

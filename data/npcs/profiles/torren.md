@@ -12,7 +12,7 @@
 
 **History and development.** The brothers arrived D261 and kept their established jobs.
 
-**Independent next move, conditional.** Pursue normal ranger duties with his own local priorities.
+**Independent next move, conditional.** Walk an accessible approach and distinguish a newly obstructed stretch from a path that is merely little used. Bring the useful observation to Tamsin or the workers who use it. An unsafe route can stay closed without requiring a new expedition.
 
 ## Evidence
 

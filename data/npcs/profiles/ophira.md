@@ -12,7 +12,7 @@
 
 **History and development.** Public introduction D172 and a bounded note D180.
 
-**Independent next move, conditional.** Pursue relevant work among multiple clients and respond to actual contact.
+**Independent next move, conditional.** Approach another owner who needs a charter copy or restoration specification, check what rights the client can substantiate and decide whether the commission is worth taking. Her practice earns her living across several clients. A refusal at one reception sends her back to the rest of her trade.
 
 ## Evidence
 

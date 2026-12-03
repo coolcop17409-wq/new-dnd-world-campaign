@@ -14,12 +14,14 @@
 
 **Concessions and boundaries.** Can advise and advocate. Cannot pledge another house’s assets or forces. A personal relationship confers no power to do so.
 
-**History and development.** Civil marriage registered D314. Three houses ratified the association D383. On D404 Elara chose to lead the political discussion and the councillor accepted her contribution.
+**History and development.** Civil marriage registered D314. Three houses ratified the association D383 and received limited written recognition D404. Elara chose to lead the political discussion and accepted a voice at relevant consultations. At Blackthorn she also chose a hearth, reading space and privacy, and offered to help Tamsin furnish the chambers.
 
-**Independent next move, conditional.** On actual notice, choose her own advice on frontier communities and trade. Between meetings she has her own household and correspondence.
+**Independent next move, conditional.** Choose one question for the frontier consultation and seek the views of people her household actually deals with. She can form and defend a Rethwyn position before the councillor sets a date. For a shared position she must hear the other affected houses. She also has a personal choice about the hearth and reading space she offered to help furnish at Blackthorn.
 
 ## Evidence
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json` · `D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json` · `D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json` · `D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-MASTER-CHAMBERS-RESTORATION-PRIORITY-001.json` · `D404-BLACKTHORN-LORDS-CHAMBERS-RESTORATION-PRIORITY-001`

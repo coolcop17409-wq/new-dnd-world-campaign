@@ -16,7 +16,7 @@
 
 **History and development.** Caul described the office. Its present secret operations and their details have separate discovery gates.
 
-**Independent next move, conditional.** Pursue eligible patronage and respond to a credible disruption using surviving resources; no sacrifice or progress occurs on a scheduled tick.
+**Independent next move, conditional.** Use an available mortal intermediary to sound out a family about burial patronage on terms it could freely refuse. Decide whether the mortuary privilege and expense are worth pursuing. A rival patron, a refusal or a family insisting on keeping its own rites can cost the office standing without involving V.
 
 ## Opposition
 

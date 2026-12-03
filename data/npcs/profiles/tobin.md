@@ -14,9 +14,9 @@
 
 **Concessions and boundaries.** Can accept a letter or a visit. No future date or promise of forgiveness.
 
-**History and development.** Moved from letters to one private meeting on D370. Accepted V’s personal gift without promising access.
+**History and development.** Chose a private first meeting with Cirren on D370. He later accepted V’s 500 gp personal gift and spoke of using it with his mother. Its further disposition remains his decision. No onward transfer is recorded.
 
-**Independent next move, conditional.** May write back in his own time. Silence has no automatic emotional interpretation.
+**Independent next move, conditional.** Seek out someone who makes a useful household object and ask to learn one part of the craft. He chooses whether a lesson is worth the time or cost. His gift can stay untouched, and an afternoon spent on something for himself carries no obligation to report back to his father.
 
 ## Evidence
 

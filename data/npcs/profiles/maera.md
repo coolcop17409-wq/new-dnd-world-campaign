@@ -12,7 +12,7 @@
 
 **History and development.** The tracker preserves their family relationship and shared grief over Nobanion. Personal contact with V remains unestablished.
 
-**Independent next move, conditional.** She may choose a hunt or practical work over a ceremonial reception.
+**Independent next move, conditional.** Choose a hunting route by the sign actually on the ground and whether a slower companion can make the return. Bring that firsthand trail knowledge to a household decision if asked. Weather or tracks can make her turn back with nothing.
 
 ## Evidence
 

@@ -12,7 +12,7 @@
 
 **History and development.** Accepted the posting and arrived with Torren D261.
 
-**Independent next move, conditional.** Continue his own work and relationships at the Hold.
+**Independent next move, conditional.** On an ordinary guard shift, make sure a newcomer can reach the occupied rooms without walking into unsafe works. Tell the next guard which approach was actually checked. Off duty, seek out Torren for a meal if their shifts allow it.
 
 ## Evidence
 

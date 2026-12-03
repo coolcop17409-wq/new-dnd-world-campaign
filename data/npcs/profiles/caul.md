@@ -14,9 +14,9 @@
 
 **Concessions and boundaries.** Ordered two captives released and relinquished the station. Terms require free departure, compensation and no compulsion. Future recognition depends on conduct.
 
-**History and development.** D334 personal recognition was followed by the actual D335 release and handover. She received the draft late D335. Receipt alone supplies no response.
+**History and development.** Recognized V on D334 and agreed to pursue a voluntary trial under conditions. The two captives were released and the tower handed over D335. A later policy draft reached her about 23:50 D335. The D356 incentive proposal still required negotiation, independent healer review and each donor’s informed consent.
 
-**Independent next move, conditional.** Can consider a feasible pilot, seek lawful terms or decline. An actual community, healer, willing participants, funds and communication gate any result.
+**Independent next move, conditional.** Compare what her manor promises its tenants with what it can afford if people leave. She can hear a household willing to discuss the terms, change an offer, or find that nobody wants it. The household can walk away. Any donor pilot needs a willing community, individual consent, independent healer and funding before the first session.
 
 ## Opposition
 
@@ -29,3 +29,5 @@ Opposition centers on the regent’s claimed authority over people who may wish 
 - `automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json` · `D335-TOWER-RELEASE-ORDER-DELIVERED-TWO-CAPTIVES-FREED-001`
 - `automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json` · `D335-WESTERN-TOWER-POSSESSION-KEYS-HANDED-TO-V-001`
 - `data/estate/operational-checkpoint.csv`
+- `automation/recovery/chunks/D334/PLAY-REC-D334-V-ACCEPTS-CONDITIONAL-RECOGNITION-VOLUNTARY-REFORM-TRIAL-001.json` · `D334-V-ACCEPTS-CONDITIONAL-RECOGNITION-VOLUNTARY-REFORM-TRIAL-001`
+- `data/estate/operational-checkpoint.csv` · `D356-WT-CAUL-VOLUNTARY-DONOR-PROPOSAL-001`

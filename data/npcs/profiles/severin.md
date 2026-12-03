@@ -16,7 +16,7 @@
 
 **History and development.** His signed assent reached Elara and preceded D383 ratification. The later request is a separate decision.
 
-**Independent next move, conditional.** If the request reaches him he may consent, set limits, propose an alternative or decline. A reply needs a return route.
+**Independent next move, conditional.** Keep the Hall useful to scholars without losing custody of its originals. With Edric, distinguish a request that can be met with a supervised copy from one that exposes the collection or household. Apply that distinction to the new request only if it reaches him. He can propose a different way to arrange a visit.
 
 ## Evidence
 

@@ -16,7 +16,7 @@
 
 **History and development.** Met his mentor at Larchwater. After letters via Sabine, he and Tobin held their first private meeting on D370 and allowed further correspondence.
 
-**Independent next move, conditional.** Can write or await a reply and independently prepare the survey. A further visit needs a willing recipient and a real arrangement.
+**Independent next move, conditional.** At the residence, work through the inscription notes with Mara and mark which conclusions a witness could actually support. In his own time he can send Tobin a letter about his ordinary life with room for a reply. He can do both while the Orsaven guild case remains unknown to him.
 
 ## Evidence
 

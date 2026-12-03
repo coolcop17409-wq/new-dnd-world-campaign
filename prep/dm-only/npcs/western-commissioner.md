@@ -16,7 +16,7 @@
 
 **History and development.** D359 losses and D367 evidentiary handoff constrain the program, independent of whether she has learned the details.
 
-**Independent next move, conditional.** On a real report, choose whether to suppress exposure, withdraw, negotiate or commit a finite available asset. Until then use her existing remit and ordinary priorities.
+**Independent next move, conditional.** At her logistics post, compare expected dispatches and expenditures with the returns actually in her hands. Preserve supplies for a working route or withhold a further allocation when she cannot account for the last one. Missing paperwork gives reason to inquire, not knowledge of who interrupted the route.
 
 ## Opposition
 
