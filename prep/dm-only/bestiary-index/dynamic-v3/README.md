@@ -2,6 +2,10 @@
 
 **OOC-DYNAMIC-ENCOUNTER-REACHABILITY-D384-001**, player approved. Supersedes v2 selection behavior, not the pinned v2 catalogue/ecological inputs or existing campaign mechanics. [Manifest](manifest.json) pins v3 code/tests and immutable v2 inputs. [Test report](test-report.json) documents actually executed deterministic checks. All 3,809 legacy source profiles and 3,480 underlying identity groups remain. No new fixed regional pool, population census or required scheduled bestiary work.
 
+## D390 situation variety correction
+
+The v3 engine retains the immutable v2 catalogue and policy inputs while expanding context-gated role-family situation pools. Supply the six latest actual open-design encounter situation labels in `context.recentSituations`, plus established shared thematic identifiers in `context.recentThemes`. Review accepted recovery and owning play history; do not leave both empty just because history was not checked. The engine suppresses recently repeated themes before constructing weighted situation ranges when fresh eligible choices exist; if none exist, it preserves the constrained choices and profile reachability. This is not a ban on genuine continuing conflicts or a reason to soften hostile encounters. Fixed encounters bypass random planning as before. New templates require actual local causal grounding; they are not facts about existing local institutions. The D390 trailhead regression verifies 12 eligible company situations (one contract-dispute weight out of 13), 11 after recent contract-theme suppression, proper terrain gates, genuine hostile options, and unchanged full eligible-profile reachability. See the updated test report. No previously played or revealed encounter is rewritten by this prospective change.
+
 ## Selection is now complete, not family-only
 
 1. Apply actual travel risk, caps, quiet days and occurrence/category d100 unchanged. Bind actual country/continent, route, habitat, climate, light, water, settlement, local facts, independent actors, admissions and recent family evidence. Use v2's published/inherited/inferred ecology priors with v3's role/species corrections.
