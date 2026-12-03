@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Published through Day 386. [Atlas edition and partial Day 404 recovery](../../assets/README.md#atlas-review).
+Published through Day 407. [Current atlas edition and verified outputs](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-D407-20261203-01 | claimed_UTC=2026-12-03 | scope=atlas-coordinate-and-publication-repair
+CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-12-03 | token=ATLAS-D407-20261203-01
