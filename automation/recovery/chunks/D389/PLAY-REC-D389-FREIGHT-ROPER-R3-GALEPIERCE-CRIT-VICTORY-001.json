@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-FREIGHT-ROPER-R3-GALEPIERCE-CRIT-VICTORY-001",
+  "base_commit": "043af4934d8f319a40af109a19d31cf6d102788b",
+  "source_checkpoint": "D389-1731-FREIGHT-ROPER-R3-V-FENAR-GRAPPLED-CIRREN-FREED-001",
+  "destination_checkpoint": "D389-1731-FREIGHT-ROPER-SLAIN-GALEPIERCE-DEPLOYED-001",
+  "source_evidence": "Exact player 'get within 40 feet, quicktoss galepeice dart, hold attack on next turn'. At current V(55,65,z15) clear ledge opening, R(75,35,z0) is ~39ft spatial/~30–35ft grid; already inside Galepierce normal40ft range, no need to descend, no extra movement beyond maintaining firing angle. Verified single physical Galepierce Dart row in V inventory: doubles normal throwing ranges (40/120), no stated +1, no infinite ammo or returning trait. Interpret target as Roper body (both conscious adjacent allies permit Sneak Attack); disclose target, no extra unapproved resource. Quick Toss BA spends one d8 superiority die3→2; ranged dart +9 vs AC20 no disadvantage, genuine batch173cee1407284e65caf1b83517247859 natural20 critical, weapon2d4(4,4)+4=12, superiority2d8(1,4)=5, SA4d6(6,4,6,4)=20, total37 piercing, R42→5. Single magical dart now deployed lodged in Roper body, recoverable but not yet retrieved, no duplicate mundane dart or inferred magic return. V uses action to Ready one main Psychic Blade per approved D308 exception on Fenar's next visible attack; no Action Surge. F turn independently prioritizes cutting her attached tendril, Reckless first greataxe attack advantage cancels restraint disadvantage; genuine batch5911befb3e524f497474fc9ebc8286d1 natural20, 2d12(7,11)+7=25 damage destroys attached tendril HP10→0, no body damage; F freed. V reaction triggers after Fenar's strike, d20face7+9=16 miss AC20, no damage or SA; consumes reaction. F follows with Reckless magical claw advantage16,17 keep17+9=26 hits, d6face1+8=9 damage R5→0, destroyed before further attacks or R4 Spirit Guardians save. Roper dead, all tendrils release, encounter ended; no auto new enemy, neither fixed piercer identified/engaged, no forced drop, no claim whole cavern safe. F HP35/59 THP0 unchanged from previous turn, rage and shift still active immediately after combat (end on their own actual timing or voluntarily as authorized by F), C HP51/51 concentration Spirit Guardians and SW/Light remain active, V48/48. No further slot/MP/Psi expenditure. Roper corpse at(75,35,z0), Galepierce embedded, V still upper ledge, no retrieval, no locker recovery, no new move or time beyond combat. D389~17:31, immediate encounter ended, V next decision. Owner reconciliation pending.",
+  "pending_action": "D389~17:31 end of R3, freight cavern E, Roper dead0/93 at(75,35,z0), Fenar freed at(70,40,z0) HP35/59 AC16 THP0 Rage2/4 active claws (until normal expiry/end), Shift2/3 active Longtooth (until normal expiry), MP4/6 HD6 CLIMB40. Cirren(75,40,z0) HP51/51 AC19 HD6 slots4/2/1 CD2 concentration radiant Spirit Guardians15ft DC16 3d8 half active, SW(75,40,z0) active until~17:32, Light shield bright20/dim20 active until~18:30. V(55,65,z15) elevated firing gap HP48/48 AC19 HD7 MP7 Sup2/4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 inherited sword carried; single Galepierce physical dart lodged in dead Roper, NOT retrieved, still V-owned. V Ready reaction used missed, immediate combat ended. F severed tendril crit25, claw9 killed Roper. No other initiative/contact. PRIVATE two fixed Piercers HP22 AC15 at(55,20,30)/(80,50,30) remain motionless/unidentified, no new detection or movement presumed, actual senses and Spirit Guardians geometry apply if moving or their turn begins within aura; no whole site clearance. Locker wedged cradle(90,40), band within not yet confirmed visually or recovered. Ledge x25–95/y60–70/z15, shaft25,65, stone screens x40–50/y60 and x65–70/y60, stairs95,65, pillars30,25/55,40/85,55, rubble fixed. LR0/6 Tamsin389 accounted Meret ready1/1. Original folio V-held, H destroyed archive instruments intact, P2 phase spider dead, P1 fled Ethereal alive16/32; rope anchored B. Mara pathhead12 rough mi with coach/four healthy horses, no link. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Halewood deal notes/folio V-held, dormant helm owner-held, conditional18000gp4yr2% zero down on actual working handover, no debt. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. V next decision; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "173cee1407284e65caf1b83517247859",
+        "rolls": [
+          {
+            "id": "D389.Freight.R3.V.galepierce_quick_toss",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.V.galepierce_damage",
+            "sides": 4,
+            "faces": [
+              4,
+              4
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.V.superiority_damage",
+            "sides": 8,
+            "faces": [
+              1,
+              4
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              6,
+              4,
+              6,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "5911befb3e524f497474fc9ebc8286d1",
+        "rolls": [
+          {
+            "id": "D389.Freight.R3.Fenar.greataxe",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.Fenar.greataxe_damage",
+            "sides": 12,
+            "faces": [
+              7,
+              11
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.V.readied_psychic_blade",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.Fenar.claw1",
+            "sides": 20,
+            "faces": [
+              16,
+              17
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.Fenar.claw1_damage",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-FREIGHT-ROPER-GALEPIERCE-CRITICAL-FENAR-FINISH-001",
+      "accepted": true,
+      "evidence": "Exact player 'get within 40 feet, quicktoss galepeice dart, hold attack on next turn'. At current V(55,65,z15) clear ledge opening, R(75,35,z0) is ~39ft spatial/~30–35ft grid; already inside Galepierce normal40ft range, no need to descend, no extra movement beyond maintaining firing angle. Verified single physical Galepierce Dart row in V inventory: doubles normal throwing ranges (40/120), no stated +1, no infinite ammo or returning trait. Interpret target as Roper body (both conscious adjacent allies permit Sneak Attack); disclose target, no extra unapproved resource. Quick Toss BA spends one d8 superiority die3→2; ranged dart +9 vs AC20 no disadvantage, genuine batch173cee1407284e65caf1b83517247859 natural20 critical, weapon2d4(4,4)+4=12, superiority2d8(1,4)=5, SA4d6(6,4,6,4)=20, total37 piercing, R42→5. Single magical dart now deployed lodged in Roper body, recoverable but not yet retrieved, no duplicate mundane dart or inferred magic return. V uses action to Ready one main Psychic Blade per approved D308 exception on Fenar's next visible attack; no Action Surge. F turn independently prioritizes cutting her attached tendril, Reckless first greataxe attack advantage cancels restraint disadvantage; genuine batch5911befb3e524f497474fc9ebc8286d1 natural20, 2d12(7,11)+7=25 damage destroys attached tendril HP10→0, no body damage; F freed. V reaction triggers after Fenar's strike, d20face7+9=16 miss AC20, no damage or SA; consumes reaction. F follows with Reckless magical claw advantage16,17 keep17+9=26 hits, d6face1+8=9 damage R5→0, destroyed before further attacks or R4 Spirit Guardians save. Roper dead, all tendrils release, encounter ended; no auto new enemy, neither fixed piercer identified/engaged, no forced drop, no claim whole cavern safe. F HP35/59 THP0 unchanged from previous turn, rage and shift still active immediately after combat (end on their own actual timing or voluntarily as authorized by F), C HP51/51 concentration Spirit Guardians and SW/Light remain active, V48/48. No further slot/MP/Psi expenditure. Roper corpse at(75,35,z0), Galepierce embedded, V still upper ledge, no retrieval, no locker recovery, no new move or time beyond combat. D389~17:31, immediate encounter ended, V next decision. Owner reconciliation pending.",
+      "before": "Roper42/93, Fenar restrained35/59, V superiority3/4, Galepierce carried.",
+      "after": "Roper dead, Fenar freed35/59, superiority2/4, Galepierce lodged in corpse pending retrieval, companions' spells and temporary effects still active; no objective recovery.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "campaign/continuity/quests.md",
+        "data/characters/events.csv",
+        "trackers/csv/v/v-character.csv",
+        "trackers/csv/v/v-inventory.csv"
+      ]
+    }
+  ]
+}
