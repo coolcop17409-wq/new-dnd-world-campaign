@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TRAILHEAD-R3-CIRREN-SLAYS-ALDREN-COMBAT-END-001",
+  "base_commit": "2b484b3eadde7f72d6339b189cbcf56a0b36f80e",
+  "source_checkpoint": "D390-1701-TRAILHEAD-R3-V-FIRST-BLADE-MISSED-BA-PENDING-001",
+  "destination_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-SLAIN-AFTERMATH-PENDING-001",
+  "source_evidence": "Exact player 'Sure' authorizes V's bonus Psychic Blade against Aldren after the first blade missed R3; no other resource spend. At V(80,-5) to Aldren(135,10) clear line within60ft; F adjacent, Sneak Attack available. Genuine visible Python secrets batch b6735fca469fd13e5a86d980b13e404a face2+9=11 misses AC15; no damage, no Psi or Superiority use, V BA spent. Aldren at17HP seeks escape and uses his last L2 Hold Person on Fenar (L2 1→0, DC14 Wisdom). Genuine batch f10d64c0185d7aaf8a8fbdb31748ab0a F WIS20+2=22 succeeds; no paralysis, no concentration retained. Aldren moves east from(135,10) toward(165,10), provokes F's opportunity claw when departing reach. F reaction spent, Reckless advantage applies only on her own turn; no legal other target in her reach for Instinctive Charm redirection. Face7+9=16 hits AC15, d6face3+8=11 piercing/slashing natural claw damage (Beast Claws mechanically slashing), Aldren17→6HP, continues his move to(165,10). Cirren, fire extinguished and civilians safe, moves30ft to(105,-5) through open southern road approach, 60ft on standard 5ft-square distance rule, clear sight/line. Casts known Toll the Dead on injured Aldren, no spell slot or concentration; Aldren WIS save face10+4=14 fails DC16, 2d12 faces5,4=9 necrotic, Aldren6→0 slain; actual receipt c826fa92a1d2f511baf22a1ae583cb5c. No more targets; Fenar does not make another attack. End combat before F's R3 turn; Druid dead at(100,-5), Aldren dead at(165,10), F(130,10), C(105,-5), V(80,-5). No party HP damage, new limited feature expenditure by party, or unapproved loot/XP/cash/award. F active Rage and Shift/6THP remain with real timers; F reaction used in R3, no combat active. V reaction unused; action and BA used R3, AS0/1. All five civilians unharmed; burned canvas already extinguished, damage remains. The actual spoken claims are still testimony; no compelled confession or verified accounting/restitution yet. Mara coach/horses safe at yard. D390~17:01+18 seconds, encounter ended, day count unchanged, LR0/6. V decides aftermath including tending survivors, examining or leaving bodies, and whether to investigate further. No automatic loot, spend, payment, quest or travel. Recovery owner reconciliation remains pending; do not open overlapping owner sync while prior boundary remains unresolved.",
+  "pending_action": "D390~17:01:18 inhabited NW Crownsunder trailhead, combat concluded both attackers slain: green-cloaked MM Druid0/27 at(100,-5), Aldren VGM Enchanter0/40 at(165,10), no active concentration/hostile spells. Last R3 V BA Psychic Blade2+9=11 miss; F Hold Person WIS20+2=22/DC14 save, OA claw7+9=16 hits 11 damage; C Toll the Dead Aldren WIS10+4=14/DC16 fail, 2d12=5+4=9 lethal. No further F turn or attacks. V(80,-5) HP48/48 AC19 HD7/7 MP7/7 Sup4/4 AS0/1 SW1/1 Psi6/6 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive; cloak/Luckstone attuned2/3 sword/Galepierce carried, dice delegated. F(130,10) HP59/59 THP6 AC16 HD3/6 Rage1/4 active Beast Claws ≤10min from R2, Shift1/3 active Longtooth ≤1min from R1, MP4/6 CLIMB40, reaction spent last R3, Reckless exposure until next F turn if relevant. C(105,-5) HP51/51 AC19 HD6/6 slots4/2/1 CD2/2 no concentration, Toll cantrip no slot. Five civilian travelers alive/unharmed near(85,-10), two escaped coerced laborers DM-private, one woman says sheltering two travelers; male said 'You kept us in chains!' Aldren said they fled their work camp. Actual motives fixed, testimony not fully verified by V. Burned canvas at(80,-20) extinguished, damage remains; no compensation assessed or paid. Bodies and gear unsearched/uncollected; no new gold, fees, loot, XP or reward presumed. Mara(-5,0) at coach and four healthy horses behind yard. V next choice aftermath: speak with civilians, assess damage/needs, search or leave bodies, continue journey or rest at actual site if desired. No forced action. LR0/6 Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated, encounter day1/2 cap streak1 skip night occurrence, two road days remaining. Original folio, intact-appearing band, Galepierce, own rope, detached bronze sighting tube V-held (associated object from wayhouse D390~06:30 within preceding6 months); signed Halewood 18000gp4yr2% zero down conditional functioning handover, no debt/helm yet, private provenance unrevealed, no testimony presumption. Station state unchanged, Mara not yet fully briefed. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TRAILHEAD-R3-V-PSYCHIC-BLADE-MISS-BA-PENDING-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "b6735fca469fd13e5a86d980b13e404a",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R3.V.bonus_blade_Aldren",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f10d64c0185d7aaf8a8fbdb31748ab0a",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R3.Fenar.hold_person_WIS",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D390.trailhead.R3.Fenar.opportunity_claw",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D390.trailhead.R3.Fenar.opportunity_claw_damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "c826fa92a1d2f511baf22a1ae583cb5c",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R3.Aldren.toll_the_dead_WIS",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D390.trailhead.R3.Cirren.toll_the_dead_damage",
+            "sides": 12,
+            "faces": [
+              5,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TRAILHEAD-R3-ALDREN-SLAIN-COMBAT-END-001",
+      "accepted": true,
+      "evidence": "Exact player 'Sure' authorizes V's bonus Psychic Blade against Aldren after the first blade missed R3; no other resource spend. At V(80,-5) to Aldren(135,10) clear line within60ft; F adjacent, Sneak Attack available. Genuine visible Python secrets batch b6735fca469fd13e5a86d980b13e404a face2+9=11 misses AC15; no damage, no Psi or Superiority use, V BA spent. Aldren at17HP seeks escape and uses his last L2 Hold Person on Fenar (L2 1→0, DC14 Wisdom). Genuine batch f10d64c0185d7aaf8a8fbdb31748ab0a F WIS20+2=22 succeeds; no paralysis, no concentration retained. Aldren moves east from(135,10) toward(165,10), provokes F's opportunity claw when departing reach. F reaction spent, Reckless advantage applies only on her own turn; no legal other target in her reach for Instinctive Charm redirection. Face7+9=16 hits AC15, d6face3+8=11 piercing/slashing natural claw damage (Beast Claws mechanically slashing), Aldren17→6HP, continues his move to(165,10). Cirren, fire extinguished and civilians safe, moves30ft to(105,-5) through open southern road approach, 60ft on standard 5ft-square distance rule, clear sight/line. Casts known Toll the Dead on injured Aldren, no spell slot or concentration; Aldren WIS save face10+4=14 fails DC16, 2d12 faces5,4=9 necrotic, Aldren6→0 slain; actual receipt c826fa92a1d2f511baf22a1ae583cb5c. No more targets; Fenar does not make another attack. End combat before F's R3 turn; Druid dead at(100,-5), Aldren dead at(165,10), F(130,10), C(105,-5), V(80,-5). No party HP damage, new limited feature expenditure by party, or unapproved loot/XP/cash/award. F active Rage and Shift/6THP remain with real timers; F reaction used in R3, no combat active. V reaction unused; action and BA used R3, AS0/1. All five civilians unharmed; burned canvas already extinguished, damage remains. The actual spoken claims are still testimony; no compelled confession or verified accounting/restitution yet. Mara coach/horses safe at yard. D390~17:01+18 seconds, encounter ended, day count unchanged, LR0/6. V decides aftermath including tending survivors, examining or leaving bodies, and whether to investigate further. No automatic loot, spend, payment, quest or travel. Recovery owner reconciliation remains pending; do not open overlapping owner sync while prior boundary remains unresolved.",
+      "before": "R3 V first blade missed, BA pending, Aldren17HP.",
+      "after": "V bonus blade misses; Fenar resists Hold Person and damages fleeing Aldren to6HP; Cirren Toll kills him. Both hostile spellcasters dead, all civilians and party unharmed, aftermath pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
