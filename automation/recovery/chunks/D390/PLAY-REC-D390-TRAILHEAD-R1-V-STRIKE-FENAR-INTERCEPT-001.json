@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TRAILHEAD-R1-V-STRIKE-FENAR-INTERCEPT-001",
+  "base_commit": "1b07f558d8370930783a4f4259b3ad4ff8bcc623",
+  "source_checkpoint": "D390-1701-TRAILHEAD-RESTITUTION-REFUSED-V-DECISION-001",
+  "destination_checkpoint": "D390-1701-TRAILHEAD-R2-V-FENAR-INTERCEPTED-DRUID-001",
+  "source_evidence": "Exact player 'No you are not. move hide attack' addresses departing attackers, authorizes V normal movement, Cunning Action Hide and attack, no augmentation or other V limited resource. Hostile commitment starts initiative before movement, all aware/no surprise. Genuine batch35ec450838260304ea2d06e8f1222d71 V18+5=23, Aldren17+2=19, C16+2=18, Druid4+1=5, F1+2=3. V moves from(0,0) through open road to(20,10) then 5ft difficult verge to(25,15) within30ft movement, behind tree/brush, hides with BA. Target nearest green-cloaked Druid(70,-5), PP14, AC11, within60ft normal psychic blade range and clear peek firing angle. Genuine batch132058475bdbc1c1ccc7de930e2ce1b0 Stealth14+11=25, adv attack13,11 keep13+9=22 hit, psychic6+4 and Sneak3+1 total14, Druid27→13 HP; V revealed, no other spend. Aldren at(85,10) retaliates to stop pursuer while covering retreat, casts L2 Hold Person on visible V within60ft using one slot; genuine batch2a278f5e61b0aca237b7424d24a0b86e V WIS16+2=18 vsDC14 succeeds, no paralyzed, no target/concentration retained. Aldren moves20ft east to(105,10) behind north side of wagon(95,5); actual cover line governs. Cirren independently prioritizes civilians and fire, Dashes from(30,5) to(75,-15) by safe roadside path, within5ft of burning canvas edge at(80,-20); no action left for spell or extinguish this turn; nearby adults continue containing fire with blanket, no casualty/new damage or guaranteed complete extinction. Druid wounded chooses Entangle from(70,-5) covering V/F in 20ft square x5–25/y-5–15, L1 slot1, concentration, DC12 STR. Same genuine batch V face1-1=0 fails restrained, F6+8=14 succeeds, no restraint on F. Druid moves30ft east to(100,-5) to join Aldren; no attack. Fenar independently prioritizes intercepting perpetrators, use verified Outrageous Athleticism2MP speed40→70 this turn, Dash action, route around southern edge of entangled ground via y-10 to(100,0) adjacent Druid, within140 movement even allowing detour, no other terrain hazard. Uses Shift BA (2/3→1/3), gains6THP, Longtooth activation fang attack with Reckless advantage Strength +9 vsAC11. Genuine batch4b0a3cd14340b2fd831b0c0a231c813c adv13,7 keep13+9=22 hit, d6face1+6=7 piercing, Druid13→6 HP. Druid CON concentration face4+1=5 fails DC10, Entangle ends immediately, V freed and ground normal. Fenar does not Rage this turn; Reckless exposure persists until next turn, OA speed boost expires. Stop at start R2 V23, all V action/BA/reaction/move ready; no V limited resource or injury, F no actual injury, C no spell. LR1→0/6 because F significant adventuring limited resources, no rest. Original fire still being contained, C beside it, five civilians alive and unharmed as observed, no claim extinguished. No additional travel time beyond ~6sec, no extra rolls, no new opposition or unapproved V resource. Mara protects coach/horses. Prior encounter selection/withdrawal/accountability demands retained. Current user choices target/move, etc.",
+  "pending_action": "D390~17:01+6s inhabited Crownsunder NW upland trailhead, combat R2 V23 first, Aldren19 C18 Druid5 F3. V(25,15) at wooded northern verge, HP48/48 AC19, not hidden, no restraint/paralysis, action/BA/movement30/reaction ready. Druid MM(100,-5) HP6/27 AC11 speed30 init5, STR10 DEX12 CON13 WIS15, save CON+1, spell DC12 attack+4 slots3/3, no concentration/Produce Flame. Cantrips Druidcraft Produce Flame Shillelagh, L1 Entangle Longstrider Speak with Animals Thunderwave, L2 Animal Messenger Barkskin; quarterstaff+2 1d6/1d8, Shillelagh+4 1d8+2, Produce Flame+4 range30 1d8 fire. Aldren Enchanter VGM(105,10) HP40/40 AC15 Mage Armor, slots3/2/3/3/2, no concentration, speed30 STR9 DEX14 CON11 INT17 WIS12 CHA11, Int save+6 Wis save+4, PP11, DC14 attack+6, cantrips Friends Mage Hand Mending Message, L1 Charm Person Mage Armor Magic Missile, L2 Hold Person Invisibility Suggestion, L3 Fireball Haste Tongues, L4 Dominate Beast Stoneskin, L5 Hold Monster; Instinctive Charm reaction ready before hit/miss visible attacker within30ft DC14 WIS, on fail closest alternate target; actual source. F(100,0) adjacent Druid, 10ft from Aldren, HP59/59 THP6, AC16 HD3/6 Rage2/4 inactive Shift1/3 active Longtooth until~17:02, MP4/6, CLIMB40, Reckless exposure until start F turn; OA speed expired. C(75,-15) at burning canvas, HP51/51 AC19 HD6 slots4/2/1 CD2 no concentration, no spell spent; civilians still containing fire, not fully extinguished. Mara(-5,0) at coach/yard, all four horses safe, no combat actions. Five civilians near(85,-10), unharmed as observed, two escaped laborers private. Fire(80,-20); wagons(85,-15),(95,5), road x-axis y±10; northern wooded slope difficult, actual cover line; both enemy mages alive, retreat intent/defensive retaliation, no additional enemies. V72–80ft from foes by grid; can move east for normal 60ft psychic range, F within5ft Druid enables SA if no disadvantage. V HD7 MP7 Sup4 AS1 SW1 Psi6 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3 sword/Galepierce carried, dice delegated. LR0/6 significant F resource spend. Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated. Return leg day1 encounter consumed, streak1, skip night check, two road days left. Original folio/intact-appearing focusing band/Galepierce/own rope/sighting tube V-held, no new transfer or debt; Halewood private provenance unrevealed and no truth presumption. Signed conditional18000gp4yr2% zero down on working handover. Station exploration/foes unchanged. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TRAILHEAD-V-DEMANDS-RESTITUTION-ATTACKERS-REFUSE-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "35ec450838260304ea2d06e8f1222d71",
+        "rolls": [
+          {
+            "id": "D390.trailhead.initiative.V",
+            "sides": 20,
+            "faces": [
+              18
+            ]
+          },
+          {
+            "id": "D390.trailhead.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D390.trailhead.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D390.trailhead.initiative.Green-cloaked mage",
+            "sides": 20,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D390.trailhead.initiative.Aldren",
+            "sides": 20,
+            "faces": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "132058475bdbc1c1ccc7de930e2ce1b0",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R1.V.hide",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.V.psychic_blade",
+            "sides": 20,
+            "faces": [
+              13,
+              11
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.V.psychic_damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              3,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "2a278f5e61b0aca237b7424d24a0b86e",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R1.V.hold_person_WIS",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.V.entangle_STR",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.Fenar.entangle_STR",
+            "sides": 20,
+            "faces": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "4b0a3cd14340b2fd831b0c0a231c813c",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R1.Fenar.shift_fangs",
+            "sides": 20,
+            "faces": [
+              13,
+              7
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.Fenar.shift_fangs_damage",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D390.trailhead.R1.Druid.entangle_concentration",
+            "sides": 20,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TRAILHEAD-COMBAT-R1-V-STRIKE-ENTANGLE-FENAR-INTERCEPT-001",
+      "accepted": true,
+      "evidence": "Exact player 'No you are not. move hide attack' addresses departing attackers, authorizes V normal movement, Cunning Action Hide and attack, no augmentation or other V limited resource. Hostile commitment starts initiative before movement, all aware/no surprise. Genuine batch35ec450838260304ea2d06e8f1222d71 V18+5=23, Aldren17+2=19, C16+2=18, Druid4+1=5, F1+2=3. V moves from(0,0) through open road to(20,10) then 5ft difficult verge to(25,15) within30ft movement, behind tree/brush, hides with BA. Target nearest green-cloaked Druid(70,-5), PP14, AC11, within60ft normal psychic blade range and clear peek firing angle. Genuine batch132058475bdbc1c1ccc7de930e2ce1b0 Stealth14+11=25, adv attack13,11 keep13+9=22 hit, psychic6+4 and Sneak3+1 total14, Druid27→13 HP; V revealed, no other spend. Aldren at(85,10) retaliates to stop pursuer while covering retreat, casts L2 Hold Person on visible V within60ft using one slot; genuine batch2a278f5e61b0aca237b7424d24a0b86e V WIS16+2=18 vsDC14 succeeds, no paralyzed, no target/concentration retained. Aldren moves20ft east to(105,10) behind north side of wagon(95,5); actual cover line governs. Cirren independently prioritizes civilians and fire, Dashes from(30,5) to(75,-15) by safe roadside path, within5ft of burning canvas edge at(80,-20); no action left for spell or extinguish this turn; nearby adults continue containing fire with blanket, no casualty/new damage or guaranteed complete extinction. Druid wounded chooses Entangle from(70,-5) covering V/F in 20ft square x5–25/y-5–15, L1 slot1, concentration, DC12 STR. Same genuine batch V face1-1=0 fails restrained, F6+8=14 succeeds, no restraint on F. Druid moves30ft east to(100,-5) to join Aldren; no attack. Fenar independently prioritizes intercepting perpetrators, use verified Outrageous Athleticism2MP speed40→70 this turn, Dash action, route around southern edge of entangled ground via y-10 to(100,0) adjacent Druid, within140 movement even allowing detour, no other terrain hazard. Uses Shift BA (2/3→1/3), gains6THP, Longtooth activation fang attack with Reckless advantage Strength +9 vsAC11. Genuine batch4b0a3cd14340b2fd831b0c0a231c813c adv13,7 keep13+9=22 hit, d6face1+6=7 piercing, Druid13→6 HP. Druid CON concentration face4+1=5 fails DC10, Entangle ends immediately, V freed and ground normal. Fenar does not Rage this turn; Reckless exposure persists until next turn, OA speed boost expires. Stop at start R2 V23, all V action/BA/reaction/move ready; no V limited resource or injury, F no actual injury, C no spell. LR1→0/6 because F significant adventuring limited resources, no rest. Original fire still being contained, C beside it, five civilians alive and unharmed as observed, no claim extinguished. No additional travel time beyond ~6sec, no extra rolls, no new opposition or unapproved V resource. Mara protects coach/horses. Prior encounter selection/withdrawal/accountability demands retained. Current user choices target/move, etc.",
+      "before": "Attackers refusing accountability, no combat.",
+      "after": "Round1 completed; Druid wounded6/27, Aldren40/40, V freed from Entangle, Fenar adjacent Druid, C at fire; R2 V turn.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv",
+        "trackers/csv/fenar/fenar-character.csv"
+      ]
+    }
+  ]
+}
