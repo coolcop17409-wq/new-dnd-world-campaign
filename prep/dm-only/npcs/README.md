@@ -4,6 +4,22 @@ The repository is public. These records govern in-game revelation. Do not narrat
 
 Use the same stable IDs and CSV schemas as `data/npcs/`. The private registry identifies people whose identity or significance would itself give away a discovery. For someone with a disclosed profile, use the identical ID for a private supplement. Read only rows for actors relevant to the current interaction or eligible elapsed-time check.
 
+## Finding someone V has never met
+
+Use `registry.csv` for undisclosed actors, `contact.csv` for V’s personal encounter history across **both** registries, and `schemes.csv` for their eligible plans. Filter by the relevant region, office, private source or actor ID. Consult the local roster when the party changes region and the relevant scheme when elapsed time, an actual report or a change in resources makes a move feasible. A person elsewhere can achieve a local objective without being placed in V’s path.
+
+| Starting point | People to look up privately |
+| --- | --- |
+| Caereth, western Orath and international diplomacy | The existing local court, the western commissioner, the Surgeon and the separate senior peers. For a report traveling to the Veyran government, use Vask, Veyt or Korr according to the office it actually reaches. |
+| Orsaven and the Ossent frontier | The Warden and dealer, Voski at the relief landing inquiry, Creel at the arsenal, Rou after the silk-market arrests, Marrat on the bell project, and the Wychstone claimant. |
+| Companion interests | The Concord factor, convenor and two witnesses, Vey at the Orsaven reading, Flintmeasure and Vath at Harrowdelve, and Tor at the upper byre. |
+| Other regional routes | The eastern Veyran touring company and patron, the northern founder and rival claimant, and Stormhold’s junior custodian and concession negotiator. Use the specific regional packet and its actual entry conditions. |
+| Distant state business | The Dominion emperor and Gruumsh have distinct decisions. Lolth has her own houses and channels in Vhalzareth. A reference to a distant power supplies no personal intelligence or invitation. |
+
+In `contact.csv`, **met** requires an accepted personal encounter. **indirect_only** means there is evidence of a title, name, letter, report or office reaching V and no established personal encounter. **unmet** means the person is explicitly unintroduced or the reviewed campaign sources establish no personal encounter. It makes no claim about ordinary cultural knowledge or pre-awakening memories. Use **uncertain** if the record cannot distinguish a meeting from another interaction. A companion meeting an NPC and an official receiving a letter do not establish that V personally met its ultimate subject.
+
+After an actual introduction, update the contact row with its original evidence. When a name or role becomes player-known, reuse the same ID for its disclosed registry entry and profile, and keep unrevealed aims, schemes and incident details here. For a title learned before a meeting, disclose only the title and what the source actually conveyed. An alias, public office, disguised encounter or later revelation of allegiance never creates a second person. The field outline owns site layout, opposition and fixed premises. An unplayed setup is neither a new event nor a running clock.
+
 | Actor | Narrow source for unrevealed material |
 | --- | --- |
 | Caul | `caul.md` and the opening disposition in `prep/dm-only/ashen-regency-field-operations-dm-only.md` |

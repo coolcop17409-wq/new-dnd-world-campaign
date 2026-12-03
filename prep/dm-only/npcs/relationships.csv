@@ -1,3 +1,12 @@
 from_id,to_id,trust,respect,affection,fear,resentment,loyalty,shared_interests,basis,source
 program-physician,western-commissioner,,,,,,Institutional chain of command,Preserving the Western Program,Knowledge travels through the actual command chain.,prep/dm-only/long-arc-two-antagonists-dm-only.md
 pale-chancellor,amber-exarch,,,,,,,Contested dynastic endorsement,Distinct aims and separate facilities. No joint deployment or shared present knowledge.,prep/dm-only/long-arc-two-antagonists-dm-only.md
+sera-veyt,deren-korr,,,,,,,Disputed authority over military supply staffing.,Veyt suspects wrongdoing. The allegation and her request for wider screening are distinct from proof.,world/politics/veyr-regional-security.md
+deren-korr,sera-veyt,,,,,,,Review of arrests and restoration of supply competence.,Korr contests the effects on his army and need not share her suspicions.,world/politics/veyr-regional-security.md
+dominion-emperor,gruumsh,,,,,,,Continued expansion under delegated authority.,Emperor’s office and empowerment depend on Gruumsh. The emperor pursues lasting indispensability.,world/politics/iron-dominion.md
+necromantic-surgeon,pale-chancellor,,,,,,,Possible access to peer knowledge and patronage.,The Surgeon resents disposable mortal status. Peer membership remains an ambition.,prep/dm-only/long-arc-two-antagonists-dm-only.md
+ves-tern,idren-pell,,,,,,,Conflict over what the recorded withdrawal represents.,She controls her testimony. The dossier does not give her knowledge of who signed the order.,prep/dm-only/dm-cirren-family-mentor.md
+oren-vath,dena-flintmeasure,,,,,,,Disputed local history of the missing bridge crew.,Gauges and oral tradition are separately held. Neither witnessed Year Zero.,prep/dm-only/dm-covenant-aftercare.md
+stormhold-junior-custodian,stormhold-negotiator,,,,,,,Competing positions on a particular concession.,The custodian can seek evidence and a review. The fixer cannot command the custodians.,prep/dm-only/dm-orath-regional-arcs.md
+veyr-troupe-impresario,veyr-theatre-patron,,,,,,,Conflicting interests over a staged ending and audience safety.,The company owns its decision to perform or cancel. Knowledge of the sponsor requires evidence.,prep/dm-only/dm-orath-regional-arcs.md
+northern-bellfounder,foundry-claimant,,,,,,,Competing rights to the abandoned casting hall.,"Burial, recovery of the family pattern and restoring machinery are separate aims.",prep/dm-only/dm-orath-regional-arcs.md

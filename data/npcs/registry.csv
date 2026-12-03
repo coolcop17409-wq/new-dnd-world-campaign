@@ -4,6 +4,7 @@ a-03,A-03,C,"Contact register · Early campaign, ancestry and Thornmere",,automa
 a-04,A-04,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,A-04
 voss,Aldren Voss,B,Western Customs Tower steward,data/npcs/profiles/voss.md,campaign/continuity/npcs.md,Aldren Voss
 amabel-stroud,Amabel Stroud,C,Artifact conservator,,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json,Amabel Stroud
+amber-exarch,Amber Exarch,S,Priest-ruler named by Caul,data/npcs/profiles/amber-exarch.md,automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001.json,Amber Exarch
 ansel-brigg,Ansel Brigg,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Ansel Brigg
 anwen-marlowe,Anwen Marlowe,C,Iven’s sister,,campaign/continuity/npcs.md,Anwen Marlowe
 aven,Aven,B,Former A-01 and voluntary guest,data/npcs/profiles/aven.md,campaign/continuity/npcs.md,Aven
@@ -22,6 +23,7 @@ cirren,Cirren Seventh,A,Concord investigator and Knowledge cleric,data/npcs/prof
 constable-brina-duntry,Constable Brina Duntry,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Constable Brina Duntry
 corin,Corin,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Bram and Corin
 coris,Coris Tallen,B,Scholarly fund agent,data/npcs/profiles/coris.md,automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json,Coris Tallen
+program-physician,Corven Nask,S,Director named in Kestrel records,data/npcs/profiles/program-physician.md,automation/recovery/chunks/D281/PLAY-REC-D281-V-KESTREL-VAULT-EVIDENCE-REAGENTS-SECURED-001.json,Corven Nask
 corvin-dast,Corvin Dast,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Corvin Dast
 dagna-muir,Dagna Muir,C,Historical surveyor,,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json,Dagna Muir
 darric,Darric,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Darric
@@ -117,6 +119,7 @@ ophira,Ophira Drel,B,Antiquarian and commercial contact,data/npcs/profiles/ophir
 oren-vask,Oren Vask,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Oren Vask
 orlo-brenn,Orlo Brenn,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Tavin Kress / Orlo Brenn
 orren-pike,Orren Pike,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Orren Pike / Nellis Ward / Tilda Brunt
+pale-chancellor,Pale Chancellor,S,Scholar and jurist named by Caul,data/npcs/profiles/pale-chancellor.md,automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001.json,Pale Chancellor
 pell-merrow-expedition,Pell (Merrow expedition),C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Holt / Senn / Garron / Pell
 pellam-greave,Pellam Greave,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Pellam Greave
 pellin-arkwright,Pellin Arkwright,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Pellin Arkwright

@@ -231,3 +231,6 @@ Railroading; illusory choices; endlessly withheld answers; escalation by uncause
 ## Recurring characters in quest development
 
 Use `data/npcs/README.md` and the scoped private NPC index at `prep/dm-only/npcs/README.md`. Before a consequential arc is ready, identify which people would act even without V, their own success conditions, reachable knowledge, limited means, rivals and the changes they can survive or suffer. Give companions and allies interests and personal relationships outside the present commission. Carry prior concessions, defeats and spent resources into the next outline. Link new private actor/plan material by stable ID. Keep dates as eligibility checks and alternative outcomes in prep until live adjudication or verified accepted evidence.
+
+
+Include consequential people V has never met in that review. Check the relevant regional or faction outline for its decision-makers on more than one side, including someone who wants an outcome unrelated to V. Reuse an existing person or role before creating one. Index recurring people and their independent projects privately before the first player-facing clue. For a proposed move, identify what local event makes it possible, who can impede it, and how its consequences might eventually become observable. The existing Quest Development run maintains this coverage as it revises each arc.

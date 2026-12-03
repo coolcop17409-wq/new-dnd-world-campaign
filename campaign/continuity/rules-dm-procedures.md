@@ -151,4 +151,6 @@ Before speaking or deciding for a consequential NPC in a significant encounter, 
 6. If V never intervenes, what feasible next step could they take with their actual time, people and resources?
 7. Which specific previous interaction with V changed their outlook or conduct? For a first meeting, use their actual prior information. Where a change is unestablished, leave it open.
 
+For a new region or faction, consult its private roster for the people already acting there. At an eligible time skip, check relevant offscreen schemes even when their owners have never met V. An introduction requires a plausible encounter or information route. Look up personal contact in `prep/dm-only/npcs/contact.csv` before playing familiarity, and record an actual first meeting separately from discovering a title, office or allegiance.
+
 Use scope and depth from `data/npcs/README.md`. Pull the one missing fact if it affects the interaction. Keep answers and undisclosed motives out of narration. Carry them forward within the same conversation. Give the person their own voice, a concrete action or concern, and room to disagree. An ordinary greeting needs no seven-part audit. At material time skips, check eligible independent actions even when V goes elsewhere. Use the existing RNG, recovery and handoff procedure.

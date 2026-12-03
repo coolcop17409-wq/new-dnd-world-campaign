@@ -23,7 +23,7 @@ Existing `campaign/continuity/npcs.md` and `npcs-contact-register.md` preserve t
 | B · recurring officials, nobles, merchants, adventurers | Concise profile of motivation, current work, obligations, knowledge, terms and prior decisions. |
 | C · minor or incidental | Identity or group description, dated location or last contact, evidence locator. |
 
-Promote on demonstrated recurring stakes, sustained responsibility or a consequential relationship. Demote or retire after an arc ends or involvement recedes. Preserve the ID, history and unresolved obligations. Priority is editorial. It grants no encounter, survival, loyalty or escalation. Add newly significant people at their first consequential introduction. Before a promoted actor is used, reconcile their latest evidence and any private outline.
+Promote on demonstrated recurring stakes, sustained responsibility or a consequential relationship. Demote or retire after an arc ends or involvement recedes. Preserve the ID, history and unresolved obligations. Priority is editorial. It grants no encounter, survival, loyalty or escalation. Index a consequential person as soon as a regional outline, political office or faction plan establishes an independent stake, even before V hears their name. Use the DM-only registry for an unrevealed person and keep the source’s role ID or title when a name is unestablished. Before an introduction or promotion, reconcile current play with the source and any private outline. A first meeting can reveal a name or occupation while leaving allegiance and plans private.
 
 ## Profile fields
 

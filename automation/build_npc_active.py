@@ -47,8 +47,22 @@ def evidence(path, private):
     return ref
 
 
+def validate_contacts(actors, contacts):
+    seen = set()
+    for row in contacts:
+        actor = row["npc_id"]
+        unique(seen, actor, "contact record")
+        require(actor in actors and actors[actor]["profile"], f"Contact requires a profiled actor: {actor}")
+        require(row["v_contact"] in {"met", "indirect_only", "unmet", "uncertain"}, f"Invalid contact state: {actor}")
+        require(row["evidence"].strip(), f"Missing contact evidence: {actor}")
+        evidence(row["source"], True)
+    expected = {actor for actor, row in actors.items() if row["profile"]}
+    require(seen == expected, f"Missing contact records: {sorted(expected - seen)}")
+
+
 def validate():
     actors = {}
+    shared = set()
     for folder in (PUBLIC, PRIVATE):
         for row in rows(folder, "registry.csv"):
             actor = row["npc_id"]
@@ -61,7 +75,9 @@ def validate():
                 require(row["profile"] == str(expected), f"Invalid profile path: {actor}")
                 require("**Focus.** " in read(expected), f"Missing profile focus: {actor}")
             actors[actor] = row
-    shared = {a for a, r in actors.items() if not r["profile"].startswith(str(PRIVATE) + "/")}
+            if folder == PUBLIC:
+                shared.add(actor)
+    validate_contacts(actors, rows(PRIVATE, "contact.csv"))
     seen = {"relationships.csv": set(), "schemes.csv": set(), "events.csv": set()}
     for folder in (PUBLIC, PRIVATE):
         allowed = set(actors) if folder == PRIVATE else shared

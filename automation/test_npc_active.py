@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from automation.build_npc_active import CACHE, FOCUS, read, render, validate
+from automation.build_npc_active import CACHE, FOCUS, PRIVATE, ROOT, read, render, rows, validate, validate_contacts
 
 
 class RecurringNPCPacketTests(unittest.TestCase):
@@ -26,6 +26,22 @@ class RecurringNPCPacketTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "disclosed profile"):
             render(self.scene(focus), self.actors)
         self.assertNotIn("prep/dm-only", render(self.cache, self.actors))
+
+    def test_private_registry_is_excluded_and_known_titles_use_disclosed_profiles(self):
+        private_ids = {row["npc_id"] for row in rows(PRIVATE, "registry.csv")}
+        self.assertTrue(private_ids.isdisjoint(self.actors))
+        focus = json.loads(FOCUS.search(self.cache).group(1))
+        focus["reachable"] = []
+        for actor, row in self.actors.items():
+            if row["profile"] and (ROOT / PRIVATE / (actor + ".md")).is_file():
+                focus["present"] = [actor]
+                packet = render(self.scene(focus), self.actors)
+                self.assertIn("../" + row["profile"], packet)
+                self.assertNotIn("prep/dm-only", packet)
+
+    def test_profile_without_contact_history_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "Missing contact records"):
+            validate_contacts({"unseen": {"profile": "example.md"}}, [])
 
     def test_mismatched_checkpoint_cannot_reuse_old_roster(self):
         focus = {"source": "campaign/continuity/campaign-state.md", "checkpoint": "unrelated-checkpoint-fixture",

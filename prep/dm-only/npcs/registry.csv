@@ -1,5 +1,30 @@
 npc_id,name,tier,role,profile,evidence_path,lookup
 western-commissioner,Field Commissioner Rhelka Soud,S,Western Program commander,prep/dm-only/npcs/western-commissioner.md,prep/dm-only/veyr-western-program-field-operations-dm-only.md,Field Commissioner Rhelka Soud
-pale-chancellor,Pale Chancellor,S,Deathless peer,prep/dm-only/npcs/pale-chancellor.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,Pale Chancellor
-amber-exarch,Amber Exarch,S,Mortuary peer,prep/dm-only/npcs/amber-exarch.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,Amber Exarch
-program-physician,Director-Physician Corven Nask,S,Western Program research director,prep/dm-only/npcs/program-physician.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,Director-Physician Corven Nask
+ilyra-vask,First Marshal Ilyra Vask,S,Commonwealth ruler,prep/dm-only/npcs/ilyra-vask.md,world/politics/veyr-regional-security.md,First Marshal Ilyra Vask
+sera-veyt,Director Sera Veyt,S,Commonwealth Service Directorate director,prep/dm-only/npcs/sera-veyt.md,prep/dm-only/veyr-western-program-field-operations-dm-only.md,Director Sera Veyt
+deren-korr,Marshal Deren Korr,A,Field marshal and Directorate rival,prep/dm-only/npcs/deren-korr.md,world/politics/veyr-regional-security.md,Marshal Deren Korr
+dominion-emperor,Mortal emperor of the Iron Dominion,S,Imperial governor beneath Gruumsh,prep/dm-only/npcs/dominion-emperor.md,world/politics/iron-dominion.md,Emperor and delegated authority
+gruumsh,Gruumsh,S,Supreme ruler of the Iron Dominion,prep/dm-only/npcs/gruumsh.md,world/politics/iron-dominion.md,living Gruumsh
+lolth,Lolth,S,Concealed ruler of Vhalzareth,prep/dm-only/npcs/lolth.md,world/politics/elves-underdark.md,Lolth is alive
+necromantic-surgeon,The necromantic Surgeon,S,Mortal specialist seeking elevation into the Peerage,prep/dm-only/npcs/necromantic-surgeon.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,PROJECT 4 — VITAL SURGERY
+idren-pell,Idren Pell,A,Concord freight panel convenor,prep/dm-only/npcs/idren-pell.md,prep/dm-only/dm-cirren-family-mentor.md,Idren Pell
+ves-tern,Ves Tern,B,Freight tallywoman,prep/dm-only/npcs/ves-tern.md,prep/dm-only/dm-cirren-family-mentor.md,Ves Tern
+ansel-marrin,Ansel Marrin,B,Concord relief factor,prep/dm-only/npcs/ansel-marrin.md,prep/dm-only/dm-cirren-family-mentor.md,Ansel Marrin
+oda-lell,Oda Lell,B,Former freight claimant,prep/dm-only/npcs/oda-lell.md,prep/dm-only/dm-cirren-family-mentor.md,Oda Lell
+dena-voski,Dena Voski,B,Dunwall boatwright and relief-route witness,prep/dm-only/npcs/dena-voski.md,prep/dm-only/dm-relief-route.md,Dena Voski
+janna-creel,Janna Creel,A,Arsenal pensioners’ spokeswoman,prep/dm-only/npcs/janna-creel.md,prep/dm-only/dm-arsenal.md,Janna Creel
+ruzena-talvik,Warden Ruzena Talvik,A,Itinerant Warden of Tyr,prep/dm-only/npcs/ruzena-talvik.md,prep/dm-only/dm-warden-of-tyr.md,Warden Ruzena Talvik
+warden-relic-dealer,Orsaven dealer in the Warden’s relic,B,Antiquarian seller of a falsely represented credential,prep/dm-only/npcs/warden-relic-dealer.md,prep/dm-only/dm-warden-of-tyr.md,WRT-DEALER
+ina-tor,Ina Tor,B,Keeper of the upper byre,prep/dm-only/npcs/ina-tor.md,prep/dm-only/dm-standing-story-directions.md,Ina Tor
+sella-vey,Sella Vey,B,Orsaven paper conservator,prep/dm-only/npcs/sella-vey.md,prep/dm-only/dm-covenant-aftercare.md,Sella Vey
+dena-flintmeasure,Dena Flintmeasure,B,Harrowdelve bridge surveyor,prep/dm-only/npcs/dena-flintmeasure.md,prep/dm-only/dm-covenant-aftercare.md,Dena Flintmeasure
+oren-vath,Oren Vath,A,Harrowdelve quarry archivist and scholarly rival,prep/dm-only/npcs/oren-vath.md,prep/dm-only/dm-covenant-aftercare.md,Oren Vath
+ysol-marrat,Lieutenant Ysol Marrat,B,Ossent frontier patrol officer,prep/dm-only/npcs/ysol-marrat.md,prep/dm-only/dm-border-countryside.md,Lieutenant Ysol Marrat
+ket-rou,Ket Rou,B,Silk-market neighbor and arcade owner’s sister,prep/dm-only/npcs/ket-rou.md,prep/dm-only/dm-silk-market.md,Ket Rou
+wychstone-lease-claimant,Wychstone maintenance-lease claimant,B,Local claimant to seasonal maintenance rights,prep/dm-only/npcs/wychstone-lease-claimant.md,prep/dm-only/dm-wychstone-hold.md,WYT-PATRON
+stormhold-negotiator,Stormhold concession negotiator,A,House negotiator behind a disputed concession,prep/dm-only/npcs/stormhold-negotiator.md,prep/dm-only/dm-orath-regional-arcs.md,FIXED house negotiator forged
+stormhold-junior-custodian,Stormhold junior custodian,B,Custodian seeking accountable oversight,prep/dm-only/npcs/stormhold-junior-custodian.md,prep/dm-only/dm-orath-regional-arcs.md,S junior custodian
+veyr-theatre-patron,Eastern Veyran theatre patron,A,Private patron seeking censorship,prep/dm-only/npcs/veyr-theatre-patron.md,prep/dm-only/dm-orath-regional-arcs.md,FIXED private patron hired
+veyr-troupe-impresario,Eastern Veyran touring impresario,B,Theatre manager responsible to the company and audience,prep/dm-only/npcs/veyr-troupe-impresario.md,prep/dm-only/dm-orath-regional-arcs.md,S outspoken actor
+northern-bellfounder,Northern Veyran bell-founder,B,Widowed founder and custodian of a family craft,prep/dm-only/npcs/northern-bellfounder.md,prep/dm-only/dm-orath-regional-arcs.md,S widowed founder
+foundry-claimant,Northern Veyran foundry claimant,B,Rival claimant seeking an early restart,prep/dm-only/npcs/foundry-claimant.md,prep/dm-only/dm-orath-regional-arcs.md,rival claimant wants the machinery restarted
