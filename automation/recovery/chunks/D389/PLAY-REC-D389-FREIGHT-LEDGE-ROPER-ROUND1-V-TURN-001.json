@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-FREIGHT-LEDGE-ROPER-ROUND1-V-TURN-001",
+  "base_commit": "6d1698936a61fc8777424507853e7ce9b46a95e1",
+  "source_checkpoint": "D389-1730-FREIGHT-CAVERN-LIGHT-STONE-FLOOR-OBSERVED-001",
+  "destination_checkpoint": "D389-1731-FREIGHT-ROPER-R1-V-TURN-001",
+  "source_evidence": "Exact player 'well lets light the shield again and go futherinto the darkness'. Cirren voluntarily recasts known Light on his shield (~17:30, bright20 dim additional20, lasts1h, no slot or concentration); previous pebble light ends. V/C/F cautiously advance east along north ledge, not descend. F leads to(55,65,z15) gap between screens, V(45,65,z15) and C(40,65,z15) screened from R by broken stone screen x40–50 at y60. No preselected V combat action or limited resource. Roper at fixed (75,35,z0) reveals living tendrils to attack accessible Fenar; darkvision60, line from R to F clears screen, distance within50ft. Fenar notices motion and warns companions; they are alert to predator signs, no surprise/free attack. Actual initiative receipt 6b4f292cf9c5eedec0a9874d4c68e5b7 V5+5=10 F3+2=5 C11+2=13 R15-1=14; order R14 C13 V10 F5. R turn targets only exposed F (AC16) with four tendrils +7; genuine batch84d42bad3d10e8756f60db82506c6f8a faces6,2,5,7 totals13,9,12,14 all miss; none grappled/restrained, Reel has no target, Bite unavailable at distance, R remains stationary. No fall, damage or movement. C moves along ledge to(60,65,z15) within30ft including passing ally square; Light exposes R in dim illumination (distance ~37ft), unobstructed spell line. C elects Toll the Dead against uninjured R, then BA Spiritual Weapon at level2, legitimate bonus-action spell + action cantrip; genuine batch39f61afbfb8ee15a34bdf72ce84f72c0 R WIS7+3=10 fails DC16, 2d8 faces2,1=3 necrotic; Spiritual Weapon attack10+8=18 misses AC20, weapon adjacent R at(75,40,z0), duration1min, no concentration. C slots4/3/2→4/2/2, no other spend. R HP93→90, F49/59 unchanged, V48/48 C51/51. Stop R1 V10 turn. Neither ceiling piercer moved, revealed or participates; fixed positions remain. No band/locker acquisition or confirmed sight of locker; no new enemy. Prior prep pinned @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Time ~17:31. No rest or provisions change.",
+  "pending_action": "D389~17:31 Lost Wayfarer's Station E north ledge combat R1 V10 turn, initiative R14 C13 V10 F5. V(45,65,z15) behind screen x40–50/y60, F(55,65,z15) exposed ledge, C(60,65,z15) exposed with Light on shield bright20 dim additional20, expires~18:30; pebble dark. Roper R(75,35,z0) HP90/93 AC20, PP16 darkvision60, speed10/climb10, STR18 DEX8 CON17 INT7 WIS16 CHA6, +7 tendrils reach50, 4 attacks, escape DC15, restrained/disadv STR checks/saves, tendril AC20 HP10 immune psychic/poison, destroy frees and no body damage, Reel25ft, Bite+7 4d8+4 reach5; no tendril attached or active restraint. R4 misses on F, no reel/bite, C TTD3 damage, SW missed. Spiritual Weapon at(75,40,z0) active 1min, +8 1d8+5 force, BA movement20 and attack on C turns, nonconcentration. R dimly lit from C, V currently screened; can move east to open firing angle within60ft; R's darkvision means hide behind solid cover possible but emergence alone not guaranteed advantage. V action/BA/movement/reaction all available; no ally adjacent to R, no auto Sneak. North ledge x25–95 y60–70 z15, shaft(25,65) safe retreat, screens x40–50/y60 and x65–70/y60, stair(95,65) to floor; pillars(30,25),(55,40),(85,55) radius5, difficult rubble x35–55/y10–25 and x70–95/y35–50, roof30. PRIVATE P1/P2 piercers remain motionless at(55,20,30)/(80,50,30) HP22 AC15, not yet in initiative, no contact. Locker wedged on cradle(90,40) band inside, not yet identified/recovered. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive, cloak+Luckstone attuned2/3 sword/Galepierce dice delegated; F49/59 AC16 HD6 Rage3/4 inactive Shift3/3 inactive MP6 CLIMB40 THP0; C51/51 AC19 HD6 slots4/2/2 CD2 no concentration, Light/SW active. LR0/6 Tamsin389 accounted Meret ready1/1. Folio V-held, H destroyed archive instruments intact. P2 phase spider dead B, P1 phase spider fled Ethereal16/32; rope anchored B. Mara at trailhead12 rough mi with coach/four healthy horses no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16, group6 rations Mara6/16. Halewood signed agreement notes/folio V-held; dormant helm Halewood-held, conditional18000gp4yr2% zero down on working handover, no debt. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-FREIGHT-CAVERN-LIGHT-STONE-DROPPED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "6b4f292cf9c5eedec0a9874d4c68e5b7",
+        "rolls": [
+          {
+            "id": "D389.Freight.initiative.Valenthia",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D389.Freight.initiative.Fenar",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D389.Freight.initiative.Cirren",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D389.Freight.initiative.Cavern predator",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "84d42bad3d10e8756f60db82506c6f8a",
+        "rolls": [
+          {
+            "id": "D389.Freight.R1.R.tendril1",
+            "sides": 20,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.R.tendril2",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.R.tendril3",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.R.tendril4",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "39f61afbfb8ee15a34bdf72ce84f72c0",
+        "rolls": [
+          {
+            "id": "D389.Freight.R1.R.toll_the_dead_WIS",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.C.toll_the_dead_damage",
+            "sides": 8,
+            "faces": [
+              2,
+              1
+            ]
+          },
+          {
+            "id": "D389.Freight.R1.C.spiritual_weapon",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-FREIGHT-ROPER-INITIATIVE-FIRST-TURNS-001",
+      "accepted": true,
+      "evidence": "Exact player 'well lets light the shield again and go futherinto the darkness'. Cirren voluntarily recasts known Light on his shield (~17:30, bright20 dim additional20, lasts1h, no slot or concentration); previous pebble light ends. V/C/F cautiously advance east along north ledge, not descend. F leads to(55,65,z15) gap between screens, V(45,65,z15) and C(40,65,z15) screened from R by broken stone screen x40–50 at y60. No preselected V combat action or limited resource. Roper at fixed (75,35,z0) reveals living tendrils to attack accessible Fenar; darkvision60, line from R to F clears screen, distance within50ft. Fenar notices motion and warns companions; they are alert to predator signs, no surprise/free attack. Actual initiative receipt 6b4f292cf9c5eedec0a9874d4c68e5b7 V5+5=10 F3+2=5 C11+2=13 R15-1=14; order R14 C13 V10 F5. R turn targets only exposed F (AC16) with four tendrils +7; genuine batch84d42bad3d10e8756f60db82506c6f8a faces6,2,5,7 totals13,9,12,14 all miss; none grappled/restrained, Reel has no target, Bite unavailable at distance, R remains stationary. No fall, damage or movement. C moves along ledge to(60,65,z15) within30ft including passing ally square; Light exposes R in dim illumination (distance ~37ft), unobstructed spell line. C elects Toll the Dead against uninjured R, then BA Spiritual Weapon at level2, legitimate bonus-action spell + action cantrip; genuine batch39f61afbfb8ee15a34bdf72ce84f72c0 R WIS7+3=10 fails DC16, 2d8 faces2,1=3 necrotic; Spiritual Weapon attack10+8=18 misses AC20, weapon adjacent R at(75,40,z0), duration1min, no concentration. C slots4/3/2→4/2/2, no other spend. R HP93→90, F49/59 unchanged, V48/48 C51/51. Stop R1 V10 turn. Neither ceiling piercer moved, revealed or participates; fixed positions remain. No band/locker acquisition or confirmed sight of locker; no new enemy. Prior prep pinned @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Time ~17:31. No rest or provisions change.",
+      "before": "Party near shaft, Light pebble on floor, no encounter.",
+      "after": "Party moves along ledge, Light on shield, Roper revealed and R/C turns resolved; V turn pending, one C level2 slot used.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv",
+        "trackers/csv/cirren/cirren-character.csv"
+      ]
+    }
+  ]
+}
