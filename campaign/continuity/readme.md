@@ -33,4 +33,4 @@ Published through Day 386. [Atlas edition and partial Day 404 recovery](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-D404-20261203-REVIEW | owner=Campaign Record Maintenance | acquired_UTC=2026-12-03T15:15:00Z | expires_UTC=2026-12-03T15:25:00Z | source_commit=0e770767df5731fce335e6e702ebbfab45b7ef72 | scope=existing maintenance report and backlog receipt only; no gameplay owners | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D404-20261203-REVIEW | released_UTC=2026-12-03T15:15:39Z | result=PARTIAL | owner_commit=29fa717a0f5599faac615c427c2ba46ed41a95f0 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
