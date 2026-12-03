@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TIMBER-CAMP-ALDREN-NONLETHAL-KNOCKOUT-001",
+  "base_commit": "8459981040725d76b32a99d794924d52c0d005b8",
+  "source_checkpoint": "D390-1817-TIMBER-CAMP-ALDREN-ADMISSION-CIRREN-OBJECTION-V-DECISION-001",
+  "destination_checkpoint": "D390-1817-TIMBER-CAMP-BOTH-PRISONERS-UNCONSCIOUS-DECISION-001",
+  "source_evidence": "Exact player 'I know… Im just kidding :) I knock him out again' explicitly withdraws any suggestion of execution and authorizes nonlethal incapacitation of the bound conscious Aldren. V makes an ordinary melee Psychic Blade attack via inherited sword, +7 vs AC15, advantage because wrists and feet bound preventing effective defense. Genuine visible Python secrets batch d22136cae47ea9051efed3427d72ecdc: d20 faces18,14 keep18+7=25 hits; d6 face3+4=7 psychic damage; Aldren 1→0HP, excess6<40 max. Explicit 2014 melee knockout choice renders target unconscious and stable, no death saves or additional Medicine check. No Sneak Attack or limited resource spent. Recovery d4 face3 hours from this new knockout, due D390 approximately21:17 if uninterrupted. Previous recovery time no longer applies. No further attack, execution, search, entry, release or renewed restraint expenditure; existing bindings/disarmament remain. Cirren disapproves of unnecessary roughness but checks that Aldren remains stable; no automatic agreement with violence. Druid still stable0/27 with prior recovery due~19:01:24. Both alive, no concentration. Current scene remains camp approach ~18:17, party full HP and resources otherwise unchanged, coach and horses safe, Jory present, camp not searched. No new quest resolution, money or loot.",
+  "pending_action": "D390~18:17 at modest timber camp clearing entrance east of inhabited NW Crownsunder trailhead, reached by existing coach and four healthy horses on inspected passable cart track ~one hour from trailhead. Two prisoners bound with V's one original intact recovered 50ft rope deployed in coach custody; both staffs and carried component pouches held separately by Cirren as safety/evidence, no loot/title change/full search. Green-cloaked MM Druid HP0/27 stable unconscious, recovery d4=2h due ~19:01:24 if uninterrupted; Aldren VGM Enchanter HP0/40 unconscious stable bound/disarmed, deliberately knocked out via melee at~18:17, new d4=3h natural recovery due~21:17 if uninterrupted, both no active concentration, Aldren Mage Armor duration remaining, Druid slots3/3 Aldren3/0/3/3/2. V near stopped coach ~60ft from shelter HP48/48 AC19 HD7/7 MP7/7 Sup4/4 AS0/1 SW1/1 Psi6/6 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak/Luckstone attuned2/3 sword/Galepierce carried dice delegated. V Medicine6+2=8 failed, C stabilized Druid16+8=24. F beside coach guarding captives HP59/59 THP6 AC16 HD3/6 Rage1/4 voluntarily ended, Shift1/3 duration expired, THP6 retained, MP4/6 CLIMB40, F Medicine4+2=6 failed then10+2=12 succeeded Aldren. C beside coach guarding captives HP51/51 AC19 HD6 slots4/2/1 CD2 no concentration. Jory willingly guides V to recognized timber work clearing, Lenna and three other adults stayed at trailhead alive/unharmed, original damaged canvas fire extinguished. Visible rough plank shelter, felled timber stacks, chopping block, lean-to and cart track; no visible armed people or other active threat, fixed two-person company only, no hidden reinforcements. Jory indicates belongings reportedly in shelter; not searched or confirmed. No assault/entry yet. Aldren claims eleven years' enchantment study/expensive apprenticeship and previous paid influence work (not independently verified), admits choosing compelled timber labor to avoid paying wages; Jory directly challenges him. V asks Cirren if he agrees to killing Aldren; Cirren expressly opposes execution of secured defenseless prisoners, advocates lawful accountability and victim restitution. V clarifies execution was a joke, then actually nonlethally knocks Aldren unconscious; both alive stable. Mara driving, coach stopped ~60ft outside work clearing, four horses healthy, retreat road clear. No magic, healing kits, costs, loot or new rest. V next decision inspect camp/recover verified possessions/evidence, arrange lawful custody, or another explicit choice; no further attack or entry presumed. Cirren's moral judgment is independent; no automatic party agreement or legal verdict. LR0/6 Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated, encounter day1/2 cap streak1 skip night occurrence, two road days remaining. Original folio, intact-appearing band, Galepierce, own rope, detached bronze sighting tube V-held (associated object from wayhouse D390~06:30 within preceding6 months); signed Halewood 18000gp4yr2% zero down conditional functioning handover, no debt/helm yet, private provenance unrevealed, no testimony presumption. Station state unchanged, Mara not yet fully briefed. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TIMBER-CAMP-ALDREN-ADMISSION-CIRREN-OPPOSES-EXECUTION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "d22136cae47ea9051efed3427d72ecdc",
+        "rolls": [
+          {
+            "id": "D390.timber_camp.V.nonlethal_melee",
+            "sides": 20,
+            "faces": [
+              18,
+              14
+            ]
+          },
+          {
+            "id": "D390.timber_camp.V.nonlethal_damage",
+            "sides": 6,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D390.timber_camp.Aldren.stable_recovery_hours_after_knockout",
+            "sides": 4,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TIMBER-CAMP-ALDREN-NONLETHAL-MELEE-KNOCKOUT-001",
+      "accepted": true,
+      "evidence": "Exact player 'I know… Im just kidding :) I knock him out again' explicitly withdraws any suggestion of execution and authorizes nonlethal incapacitation of the bound conscious Aldren. V makes an ordinary melee Psychic Blade attack via inherited sword, +7 vs AC15, advantage because wrists and feet bound preventing effective defense. Genuine visible Python secrets batch d22136cae47ea9051efed3427d72ecdc: d20 faces18,14 keep18+7=25 hits; d6 face3+4=7 psychic damage; Aldren 1→0HP, excess6<40 max. Explicit 2014 melee knockout choice renders target unconscious and stable, no death saves or additional Medicine check. No Sneak Attack or limited resource spent. Recovery d4 face3 hours from this new knockout, due D390 approximately21:17 if uninterrupted. Previous recovery time no longer applies. No further attack, execution, search, entry, release or renewed restraint expenditure; existing bindings/disarmament remain. Cirren disapproves of unnecessary roughness but checks that Aldren remains stable; no automatic agreement with violence. Druid still stable0/27 with prior recovery due~19:01:24. Both alive, no concentration. Current scene remains camp approach ~18:17, party full HP and resources otherwise unchanged, coach and horses safe, Jory present, camp not searched. No new quest resolution, money or loot.",
+      "before": "Aldren conscious 1/40 HP, bound and disarmed.",
+      "after": "Aldren unconscious stable 0/40 HP, bound and disarmed; recovery due approximately21:17. Druid unchanged.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
