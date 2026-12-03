@@ -96,5 +96,26 @@ function testEncounterV3(engine,profiles,context){
   assert(engine.category(53)==="humanoid"&&engine.category(42)==="monster"&&engine.severity(21,true)==="manageable","existing category/severity unchanged");
   assert(engine.travelPlan({risk:"ordinary",period:"day",encounterDays:0,consecutive:0,plannedDays:2,eventToday:false}).trigger===15,"existing travel risk");
   assert(engine.travelPlan({risk:"ordinary",period:"day",encounterDays:1,consecutive:0,plannedDays:2,eventToday:false}).blocked==="leg_or_rolling_cap","existing encounter cap");
-  return {assertions,monster:{families:m.eligibleFamilies,weightedDie:m.sides,...ma,fullCompositionWitness:fullMonster},humanoid:{families:h.eligibleFamilies,weightedDie:h.sides,...ha,rogueExactProfiles:rogue.variants.length,fullCompositionWitness:fullHumanoid},night,water,cold,mixedShapes:[...shapes].sort(),hostileSeriousEligible:hs.table.rows.flatMap(g=>g.sources.rows).length,explicitOrcAdmission:o.variants.map(v=>v.ref),auditCounts:{monster:m.auditCounts,humanoid:h.auditCounts},limitations:"Deterministic metadata/selection tests only; not campaign RNG, a regional census, complete exact statblock resolution, or proof of every possible context."};
+
+  // D390 regression: exact real route facts, no invented crossing/watchpost.
+  const trail={...context,region:"synthetic-upland-trailhead-D390",habitats:["hill","forest"],facts:["settled","trade","wilderness","open_flight"],recentFamilies:[],recentThemes:[],recentSituations:[]};
+  const fresh=plan("humanoid",trail),company=fresh.rows.find(x=>x.id==="role:independent_armed_company");
+  assert(company.situations.rows.length>=10,"trailhead independent company has ten or more genuinely distinct eligible situations");
+  const payment=company.situations.rows.find(x=>x.theme==="contract_payment_dispute");
+  assert(payment?.weight===1&&payment.weight/company.situations.sides<=0.1,"contract dispute no more than 10 percent of this trailhead family");
+  assert(!company.situations.rows.some(x=>x.requires.includes("crossing")||x.requires.includes("watchpost")),"new situations respect actual location gates");
+  assert(company.situations.rows.some(x=>x.hostility==="hostile"&&x.theme==="raid_theft")&&company.situations.rows.some(x=>x.hostility==="hostile"&&x.theme==="targeted_person"),"distinct genuine hostile motives, no pacification quota");
+  const diverse=plan("humanoid",{...trail,recentSituations:["violent confrontation after a broken independent contract"]});
+  const dc=diverse.rows.find(x=>x.id===company.id);
+  assert(!dc.situations.rows.some(x=>x.theme==="contract_payment_dispute"),"recent contract theme excluded BEFORE draw");
+  assert(dc.situations.rows.length>=9,"ample alternatives after thematic suppression");
+  audit(diverse);
+  const multi=plan("humanoid",{...trail,recentThemes:["contract_payment_dispute","raid_theft","coercion_captivity"]});
+  assert(!multi.rows.find(x=>x.id===company.id).situations.rows.some(x=>["contract_payment_dispute","raid_theft","coercion_captivity"].includes(x.theme)),"multiple recent themes excluded when alternatives exist");
+  audit(multi);
+  const constrained=plan("humanoid",{...trail,recentThemes:[...new Set(fresh.rows.flatMap(x=>x.situations.rows.map(s=>s.theme)))]});
+  assert(constrained.sides>0&&constrained.eligibleExactRefs===fresh.eligibleExactRefs,"all-recent constrained candidate fallback preserves reachable profiles");
+  audit(constrained);
+
+  return {situationVariety:{trailheadCompanySituations:company.situations.rows.length,contractWeight:payment.weight,totalWeight:company.situations.sides,afterRecentContract:dc.situations.rows.length,allRecentFallbackReachable:constrained.eligibleExactRefs},assertions,monster:{families:m.eligibleFamilies,weightedDie:m.sides,...ma,fullCompositionWitness:fullMonster},humanoid:{families:h.eligibleFamilies,weightedDie:h.sides,...ha,rogueExactProfiles:rogue.variants.length,fullCompositionWitness:fullHumanoid},night,water,cold,mixedShapes:[...shapes].sort(),hostileSeriousEligible:hs.table.rows.flatMap(g=>g.sources.rows).length,explicitOrcAdmission:o.variants.map(v=>v.ref),auditCounts:{monster:m.auditCounts,humanoid:h.auditCounts},limitations:"Deterministic metadata/selection tests only; not campaign RNG, a regional census, complete exact statblock resolution, or proof of every possible context."};
 }
