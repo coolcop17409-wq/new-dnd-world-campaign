@@ -33,4 +33,4 @@ Published through Day 386. [Atlas edition and partial Day 404 recovery](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ESTATES-D404-20261203 | worker=estates | ops=D388-404 | acquired_UTC=2026-12-03T10:45:07+00:00 | heartbeat_UTC=2026-12-03T10:45:07+00:00 | expires_UTC=2026-12-03T10:55:07+00:00
+CAMPAIGN_WRITER | state=ACTIVE | token=ESTATES-D404-20261203 | worker=estates | ops=D388-404 | acquired_UTC=2026-12-03T10:48:16+00:00 | heartbeat_UTC=2026-12-03T10:48:16+00:00 | expires_UTC=2026-12-03T10:58:16+00:00
