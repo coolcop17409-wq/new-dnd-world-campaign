@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-FREIGHT-CAVERN-LIGHT-STONE-DROPPED-001",
+  "base_commit": "76be878bdfb5e95d0b1d43f4c28c8993b66ffa5a",
+  "source_checkpoint": "D389-1729-FREIGHT-CAVERN-NORTH-LEDGE-SCOUT-DECISION-001",
+  "destination_checkpoint": "D389-1730-FREIGHT-CAVERN-LIGHT-STONE-FLOOR-OBSERVED-001",
+  "source_evidence": "Exact player 'can you drop a stone with light on it down cirren?' Cirren voluntarily fulfills request: picks up mundane loose pebble at north ledge, casts his known 2014 Light cantrip (touch, 1h, bright20ft/dim20ft beyond, no concentration/slot); previous Light on his shield ends immediately because spell recast. Drops glowing pebble over ledge near (30,60,z0), 15ft below ledge; settles on rubble, no attack, no target or check for ordinary drop. Light originates at pebble, near floor lit, further cavern still dim/dark and occluded by stone. Reveals scattered animal skeletons, drag grooves trending east between natural rock formations, hanging pointed formations; no automatic identification of false-appearance creatures or locker. Audible clatter ordinary, no free monster attack, creature movement, initiative, or unwarranted guarantee of safety. Party remains on north ledge near shaft opening. Time D389~17:30, Light expires~18:30 unless recast/dismissed; no slots or limited resources spent. Fixed site and resources unchanged.",
+  "pending_action": "D389~17:30 Lost Wayfarer's Station E north ledge, V(25,65,z15), F(30,65,z15), C(25,70,z15). Cirren recast Light on loose pebble dropped at(30,60,z0), bright20/dim additional20, expires~18:30; shield no longer illuminated, no concentration. Party observed floor skeletons, eastward drag marks, hanging stone formations; no actual foe identified, locker still not located visually. Shaft retreat intact; ledge x25–95 y60–70 z15, screens x40–50/y60 & x65–70/y60, stairs at(95,65), floor z0 roof30; pillars(30,25),(55,40),(85,55), rubble as fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. PRIVATE fixed Roper HP93 AC20(75,35,0), Piercers HP22 AC15(55,20,30)/(80,50,30) remain motionless, no active initiative, no actual contact; locker(90,40) on wedged freight cradle, unrecovered. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce dice delegated; F49/59 AC16 HD6 Rage3/4 inactive Shift3/3 inactive MP6 CLIMB40 THP0; C51/51 AC19 HD6 slots4/3/2 CD2 no concentration. LR0/6 Tamsin389 accounted Meret ready1/1. Folio V-held, band outstanding, H destroyed archive instruments intact; no confirmed reason abandonment/return-home motive. P2 dead B, P1 fled Ethereal alive16/32; rope anchored across B. Mara at trailhead12 rough mi with healthy coach/four horses no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Signed Halewood deal notes/folio V-held, dormant helm Halewood-held, conditional18000gp4yr2% zero down on working handover, no debt. Crown paid1800/1800, private Caereth circle known, association recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending. V next decision.",
+  "depends_on": [
+    "PLAY-REC-D389-FREIGHT-SHAFT-DESCENT-NORTH-LEDGE-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "At-will Light and unopposed ordinary pebble drop; visible environmental observations only."
+  },
+  "events": [
+    {
+      "event_id": "D389-FREIGHT-CAVERN-LIGHT-PEBBLE-DROPPED-001",
+      "accepted": true,
+      "evidence": "Exact player 'can you drop a stone with light on it down cirren?' Cirren voluntarily fulfills request: picks up mundane loose pebble at north ledge, casts his known 2014 Light cantrip (touch, 1h, bright20ft/dim20ft beyond, no concentration/slot); previous Light on his shield ends immediately because spell recast. Drops glowing pebble over ledge near (30,60,z0), 15ft below ledge; settles on rubble, no attack, no target or check for ordinary drop. Light originates at pebble, near floor lit, further cavern still dim/dark and occluded by stone. Reveals scattered animal skeletons, drag grooves trending east between natural rock formations, hanging pointed formations; no automatic identification of false-appearance creatures or locker. Audible clatter ordinary, no free monster attack, creature movement, initiative, or unwarranted guarantee of safety. Party remains on north ledge near shaft opening. Time D389~17:30, Light expires~18:30 unless recast/dismissed; no slots or limited resources spent. Fixed site and resources unchanged.",
+      "before": "Light on Cirren shield; party on ledge.",
+      "after": "Light on pebble at floor; shield dark; near floor observed, party remains on ledge.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
