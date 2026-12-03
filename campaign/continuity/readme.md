@@ -33,4 +33,4 @@ Published through Day 386. [Atlas edition and partial Day 404 recovery](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=NPC-REGISTRY-1796317357513 | released_UTC=2026-12-03T17:03:10.059Z | result=VERIFIED | owner_commit=ce655e84fe738637560a99857e660dacc212a65a | recovery=data/npcs/README.md
+CAMPAIGN_WRITER | state=ACTIVE | token=NPC-HANDOFF-1796317450578 | worker=owner-directed-admin | operation=NPC-HANDOFF-01 | acquired_UTC=2026-12-03T17:04:10.578Z | heartbeat_UTC=2026-12-03T17:04:10.578Z | expires_UTC=2026-12-03T17:14:10.578Z | recovery=automation/handoffs/results/quests/HANDOFF-D337-QUESTS-ANCESTRAL-SEAT-APPROACH-001.json
