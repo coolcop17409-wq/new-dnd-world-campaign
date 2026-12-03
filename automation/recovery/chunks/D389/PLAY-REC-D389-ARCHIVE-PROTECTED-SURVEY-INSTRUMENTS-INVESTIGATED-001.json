@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-ARCHIVE-PROTECTED-SURVEY-INSTRUMENTS-INVESTIGATED-001",
+  "base_commit": "302d286a036fbd722dac92a887b0e016b48e2b75",
+  "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-DEFEATED-INSTRUMENTS-ACCESSIBLE-001",
+  "destination_checkpoint": "D389-1723-ARCHIVE-PROTECTED-INSTRUMENTS-STUDIED-001",
+  "source_evidence": "Exact player 'Investigage' interpreted as investigate the now accessible protected survey instruments, following guardian defeat. V moves into alcove near pedestal with Cirren, Fenar keeps watch near destroyed guardian. Cirren examines graduated bronze rings and gently rotates an intact outer ring, compares day/night and terrestrial sighting scales against accessible expedition diagrams. Ordinary study reveals two complementary astronomical and landmark-bearing measuring devices, precisely aligned stone mountings and a repeatable coordinate/reference framework for comparing measurements at different places in the changed world. Practical relevance to reliable maps and destination knowledge for magical travel; not demonstrated as spellcasting apparatus, planar gate, teleportation circle, source of helm, or a method of returning to original worlds. Physical arrangement and post-Convergence geographical references support prior post-Convergence surveying interpretation; foundation date and original founders' broader ambitions not conclusively proven to V. No direct evidence for reason/date of abandonment or return-home success/failure. This is grounded ordinary study authorized by fixed revised prep area D @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5; no additional secret conspiracy, treasure, code or power introduced. No magical detection attempted, item removed, guardian wreck looted, damage or expenditure. V retains expedition folio. Approx D38917:23 (about 12 minutes investigation after combat). H remains destroyed, survey instruments undamaged, no other enemy contact. V next decision. Owner reconciliation pending.",
+  "pending_action": "D389~17:23 archive D protected alcove, V and Cirren beside intact paired survey instruments around(50,40,z20), Fenar watches near guardian wreck(40,35,z20). H destroyed0/60, sword/shield/armor uncollected. Study establishes precise celestial and terrestrial landmark measurement instruments forming shared geographical reference/coordinate system; practical value to mapping and destination knowledge, no evidence of active teleportation machine, homeward gate, confirmed motive or abandonment cause, no conclusive original foundation date. Nothing removed or broken, no Detect Magic cast. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce carried dice delegated; F49/59 AC16 HD6 Rage3/4 inactive Shift3/3 inactive MP6 CLIMB40 THP0; C51/51 AC19 HD6 slots4/3/2 CD2 no concentration. LR0/6 Tamsin389 accounted Meret ready1/1. Folio original V-held; band outstanding, freight grate(45,5), stair(10,0), exit(0,20). P2 dead B, P1 fled Ethereal alive16/32 outside contact, rope anchored across bridge. Mara at pathhead12 rough mi away with healthy coach/four horses no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Halewood signed agreement and notes/folio V-held; helm Halewood-held, conditional18000gp4yr2% zero down on actual working handover, no debt. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-ARCHIVE-GUARDIAN-R2-ACTION-SURGE-FENAR-VICTORY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Accessible ordinary study of plainly measurable and documented instruments, as specified by prepared site; no contested action or concealed discovery requiring roll."
+  },
+  "events": [
+    {
+      "event_id": "D389-ARCHIVE-PROTECTED-INSTRUMENTS-STUDIED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Investigage' interpreted as investigate the now accessible protected survey instruments, following guardian defeat. V moves into alcove near pedestal with Cirren, Fenar keeps watch near destroyed guardian. Cirren examines graduated bronze rings and gently rotates an intact outer ring, compares day/night and terrestrial sighting scales against accessible expedition diagrams. Ordinary study reveals two complementary astronomical and landmark-bearing measuring devices, precisely aligned stone mountings and a repeatable coordinate/reference framework for comparing measurements at different places in the changed world. Practical relevance to reliable maps and destination knowledge for magical travel; not demonstrated as spellcasting apparatus, planar gate, teleportation circle, source of helm, or a method of returning to original worlds. Physical arrangement and post-Convergence geographical references support prior post-Convergence surveying interpretation; foundation date and original founders' broader ambitions not conclusively proven to V. No direct evidence for reason/date of abandonment or return-home success/failure. This is grounded ordinary study authorized by fixed revised prep area D @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5; no additional secret conspiracy, treasure, code or power introduced. No magical detection attempted, item removed, guardian wreck looted, damage or expenditure. V retains expedition folio. Approx D38917:23 (about 12 minutes investigation after combat). H remains destroyed, survey instruments undamaged, no other enemy contact. V next decision. Owner reconciliation pending.",
+      "before": "Guardian defeated, paired instruments intact but not investigated.",
+      "after": "V and companions examine intact instruments and understand shared geographical reference purpose; no confirmed additional power, motive or item recovery.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
