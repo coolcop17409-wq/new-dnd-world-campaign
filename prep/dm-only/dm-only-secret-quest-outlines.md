@@ -16,7 +16,7 @@ Accepted through D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-0
 
 **Consumer ACKs.** D404-EST-VERIFY / D404-ESTATE-DM-POINTER: Tamsin’s North Quay report was received in person. Separate Hessa/Voss results stay local until contact. D404-ATLAS-ESTATE-SERVICES stays with Atlas pending its own ACK. ATLAS-D404-WAYFARER-001 consumes the prior trailhead pointer in verified geography; publication of the new interactive master is still partial, last verified v64. ADMIN-MARKET-D388-20261202-01: its actual D385 offers and then-dormant helm record were dated correctly; D394 accepted handover supersedes ongoing availability of that unique item. The Serpent Dart’s D395 target passed without a verified maker notice or collection. No shop, inventory or money posting. No live-sync owner advancement inferred from compatibility state. Next independent checks are dated or triggered in the owners. Older rotation retains its recorded source-location task after imminent work.
 
-Publication pending readback.
+Verified all eleven intended record, briefing and archive bodies at f64942a79f166c201a4ceba488737f8cc3911e13. Both prior briefings match the archived blobs. Saved checkpoint, recovery and quest queue did not move during the batch.
 
 ## Historical D390 testimony independence correction — OOC-HALEWOOD-TESTIMONY-INDEPENDENCE-D390-002
 

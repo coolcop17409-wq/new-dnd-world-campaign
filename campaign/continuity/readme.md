@@ -33,4 +33,4 @@ Published through Day 386. [Atlas edition and partial Day 404 recovery](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ADMIN-QUEST-D404-20261203-01 | owner=Campaign Quest Development | claimed_UTC=2026-12-03T12:00:53.725Z | expires_UTC=2026-12-03T12:10:53.726Z | scope=Day404 quest owners and DM briefs | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=ADMIN-QUEST-D404-20261203-01 | released_UTC=2026-12-03T12:01:25.707Z | result=VERIFIED | owner_commit=f64942a79f166c201a4ceba488737f8cc3911e13 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
