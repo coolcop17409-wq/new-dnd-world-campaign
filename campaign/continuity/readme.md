@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Current edition `ATLAS-D386-MIREGATE-ROUTE-001` covers the Orsaven–Miregate–Rethwyn journey and Caereth access through Day 386. [Publication record](../../assets/README.md#atlas-review).
+Published through Day 386. [Atlas edition and partial Day 404 recovery](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-D404-WAYFARER-20261203080009 | owner=Atlas | scope=Wayfarer approach and Blackthorn access | claimed_UTC=2026-12-03T08:00:09.937Z | expires_UTC=2026-12-03T08:25:09.937Z
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-D404-WAYFARER-20261203080009 | released_UTC=2026-12-03T08:05:44.280Z | result=PARTIAL_GEOGRAPHY_VERIFIED_MASTER_SAVE_FAILED | owner_commit=84aa06704854f3f9f4348f58b47d177f6be15663 | recovery=assets/README.md#wayfarer-publication-recovery
