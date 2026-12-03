@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TRAILHEAD-ATTACKERS-DEATH-SAVES-STABILIZED-CORRECTION-001",
+  "base_commit": "2abd870d74013a125339cb02fd2828cc608ae593",
+  "source_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-SLAIN-AFTERMATH-PENDING-001",
+  "destination_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-STABLE-ALIVE-DECISION-001",
+  "source_evidence": "Explicit player correction 'Not yet, death saves… and we stablelize' overrides premature slain/dead declarations in R2/R3, not actual damage, combat rolls, earlier spell slots, actions, injuries or resources. Apply 2014 0HP unconscious/death saves to both actual opponents; neither suffered massive-damage instant death (Druid 6HP before18 damage excess12<27; Aldren6HP before9 damage excess3<40). No nonlethal ranged attack claim. Druid's skipped R2 and R3 initiative death saves filled with genuine receipt278f4a6ceb9f31072e359453f6bbaa45 faces9 and2, two failures, neither wakes or acts so previously accepted combat remains unchanged. At R3 after Cirren's Toll the Dead drops Aldren, Druid's R3 save and F turn resolved; Aldren has not reached first death save yet. F moves from(130,10) to(160,10), within5ft Aldren(165,10), action Medicine+2 DC10 face4+2=6 fails. R4 V(80,-5) moves15ft to(95,-5) adjacent Druid(100,-5), uses authorized stabilization Medicine WIS1+Luckstone1=+2 face6+2=8 fails DC10. Aldren R4 death save face5 one failure, remains unconscious. Cirren at(105,-5) adjacent Druid uses action Medicine proficiency+8, face16+8=24 succeeds DC10, stable at0HP and death successes/failures reset, before Druid's next save. These four rolls genuine batch b86ee7fc539e184b8280139bb3185cc2. F R4 retries Medicine DC10 face10+2=12, genuine batch e44a46a5305fb0d293c282c24e028a57, Aldren stable0HP, death counters reset. No further death saves while stable, both remain unconscious, no regained HP or automatic healing/kit consumption. No additional spells, slots, class features, costs, attacks or loot; no Guidance retroactively or unavailable Help. Actual active house Rage/Shift durations continue subject to existing timers; no damage/feature spend. End initiative after R4 F; approximate 17:01:24, both alive, stable and unsearched. No restraints, confiscation, interrogation or automatic waking. Five civilians unharmed, canvas extinguished but damaged, Mara/coach safe. Preserve all accepted combat damage/slots, original quest/gear, travel, encounter count and finances. This correction supersedes only death declarations and dependent narration in earlier R2/R3 chunks; previous exact receipts retained. No inferred civilian response to earlier erroneous declaration. Owner reconciliation pending.",
+  "pending_action": "D390~17:01:24 inhabited NW Crownsunder trailhead, combat ended after R4 stabilization. Green-cloaked MM Druid at(100,-5) HP0/27 unconscious STABLE ALIVE (prior two failed saves9,2 reset); Aldren VGM Enchanter at(165,10) HP0/40 unconscious STABLE ALIVE (prior one failed save5 reset), both death counters0/0; neither restrained/searched/disarmed, no automatic waking, no active hostile concentration. Druid slots3/3, Aldren Mage Armor AC15 duration remaining, slots3/0/3/3/2. V(95,-5) HP48/48 AC19 HD7/7 MP7/7 Sup4/4 AS0/1 SW1/1 Psi6/6 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive cloak/Luckstone attuned2/3 sword/Galepierce carried dice delegated. V Medicine6+2=8 failed, C stabilized Druid16+8=24. F(160,10) HP59/59 THP6 AC16 HD3/6 Rage1/4 active Beast claws ≤10min from R2, Shift1/3 active Longtooth ≤1min from R1, MP4/6 CLIMB40, F Medicine4+2=6 failed then10+2=12 succeeded Aldren. C(105,-5) HP51/51 AC19 HD6 slots4/2/1 CD2 no concentration. Five civilians alive/unharmed near(85,-10), testimony concerning chains/work camp/sheltered fugitives not independently authenticated, two coerced laborers private; damaged canvas fire extinguished. Mara(-5,0) with coach/four healthy horses. No spell slots, healing kits, additional resources, gold or loot consumed in stabilization. V next decision secure/disarm/question after actual recovery, investigate civilians or other action; no assumed restraint, movement, sleep, recovery, spending or departure. LR0/6 Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated, encounter day1/2 cap streak1 skip night occurrence, two road days remaining. Original folio, intact-appearing band, Galepierce, own rope, detached bronze sighting tube V-held (associated object from wayhouse D390~06:30 within preceding6 months); signed Halewood 18000gp4yr2% zero down conditional functioning handover, no debt/helm yet, private provenance unrevealed, no testimony presumption. Station state unchanged, Mara not yet fully briefed. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TRAILHEAD-R3-CIRREN-SLAYS-ALDREN-COMBAT-END-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "278f4a6ceb9f31072e359453f6bbaa45",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R2.corrected.Druid.death_save",
+            "sides": 20,
+            "faces": [
+              9
+            ]
+          },
+          {
+            "id": "D390.trailhead.R3.corrected.Druid.death_save",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "b86ee7fc539e184b8280139bb3185cc2",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R3.Fenar.stabilize_Aldren",
+            "sides": 20,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D390.trailhead.R4.V.stabilize_Druid",
+            "sides": 20,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D390.trailhead.R4.Aldren.death_save",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D390.trailhead.R4.Cirren.stabilize_Druid",
+            "sides": 20,
+            "faces": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "e44a46a5305fb0d293c282c24e028a57",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R4.Fenar.stabilize_Aldren_retry",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TRAILHEAD-ATTACKERS-DEATH-DECLARATIONS-CORRECTED-STABILIZED-001",
+      "accepted": true,
+      "evidence": "Explicit player correction 'Not yet, death saves… and we stablelize' overrides premature slain/dead declarations in R2/R3, not actual damage, combat rolls, earlier spell slots, actions, injuries or resources. Apply 2014 0HP unconscious/death saves to both actual opponents; neither suffered massive-damage instant death (Druid 6HP before18 damage excess12<27; Aldren6HP before9 damage excess3<40). No nonlethal ranged attack claim. Druid's skipped R2 and R3 initiative death saves filled with genuine receipt278f4a6ceb9f31072e359453f6bbaa45 faces9 and2, two failures, neither wakes or acts so previously accepted combat remains unchanged. At R3 after Cirren's Toll the Dead drops Aldren, Druid's R3 save and F turn resolved; Aldren has not reached first death save yet. F moves from(130,10) to(160,10), within5ft Aldren(165,10), action Medicine+2 DC10 face4+2=6 fails. R4 V(80,-5) moves15ft to(95,-5) adjacent Druid(100,-5), uses authorized stabilization Medicine WIS1+Luckstone1=+2 face6+2=8 fails DC10. Aldren R4 death save face5 one failure, remains unconscious. Cirren at(105,-5) adjacent Druid uses action Medicine proficiency+8, face16+8=24 succeeds DC10, stable at0HP and death successes/failures reset, before Druid's next save. These four rolls genuine batch b86ee7fc539e184b8280139bb3185cc2. F R4 retries Medicine DC10 face10+2=12, genuine batch e44a46a5305fb0d293c282c24e028a57, Aldren stable0HP, death counters reset. No further death saves while stable, both remain unconscious, no regained HP or automatic healing/kit consumption. No additional spells, slots, class features, costs, attacks or loot; no Guidance retroactively or unavailable Help. Actual active house Rage/Shift durations continue subject to existing timers; no damage/feature spend. End initiative after R4 F; approximate 17:01:24, both alive, stable and unsearched. No restraints, confiscation, interrogation or automatic waking. Five civilians unharmed, canvas extinguished but damaged, Mara/coach safe. Preserve all accepted combat damage/slots, original quest/gear, travel, encounter count and finances. This correction supersedes only death declarations and dependent narration in earlier R2/R3 chunks; previous exact receipts retained. No inferred civilian response to earlier erroneous declaration. Owner reconciliation pending.",
+      "before": "Erroneously declared Druid and Aldren dead at 0HP; combat damage established.",
+      "after": "Both alive, unconscious and stable at 0HP, all actual attacks and damage retained, genuine death saves and stabilization actions resolved.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
