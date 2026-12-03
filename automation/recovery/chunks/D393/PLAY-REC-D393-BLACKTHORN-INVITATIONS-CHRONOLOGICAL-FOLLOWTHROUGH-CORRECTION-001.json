@@ -1,0 +1,470 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+  "base_commit": "07fe3e7609af0347743c773c86cc927c32d9f3d8",
+  "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+  "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+  "source_evidence": "Player explicitly directs redo of neglected D245–393 follow-through, preserving original genuine rolls, chronological distinct opportunities and stopping upon arrival, including Imani/Ulric and all invitations. Sources: NPCS @21fdfa56fd7c04092a2fc4b8fa38a0b602ed45f4, QUESTS @884aebcdbac0fc8354094a06afecbfe8bbfcefda, estate operational-checkpoint @8c95ea5d3494b58ca4dab8ced3250dbef34ed6e3 BT-246-CORRESPONDENCE-AUDIT, rules-travel-communication @1824af1cb849b8b33e49d25e12efb58d95e807b5, geography-seats known legal road; D293 survivor retro @f7ee9892752b3dddf7b465415585d649f57e5912; D285 actual invitation with D286 correction (face-to-face prior to departure, no courier expense). Prior D393 original @47bc6ce5d173c641bb8a14fa487623e96ac811a6 remains immutable incl receipt bec28864c67753aca6f27699d50f8f18 and Coris1100 approval. New retrospective adjudication of independent elapsed background, not recovered historical letters. Frozen before RNG: ten-day ordinary follow-ups, 14-day civil reviews, prior modifiers where available. Travel success includes suitable arrangement and completed trip after separately rolled booking/transit duration; family 14–24 days, Davin 6–13, Thornmere 21–35, Sedgecross 21–30, provisional adjudicated intervals not surveyed mileage or exact departure dates. No duplicate opportunities while booking/travel underway. No permanent residence, medical cure, new construction, explicit fare, employment, expenses or unrecorded later departure assumed. Last confirmed arrival, no guarantee of present residence. Estate follow-up must reconcile actual delegated routine hosting/work/costs from new facts, not assume zero cost or invent past invoices/payroll; no personal purse change or new V obligation. Current correspondence summary corrected at unchanged D393~13:00; no extra stone use or mail fee.\nStanding player-directed procedure: Tamsin and other competent delegated stewards/authorized contacts track all open accepted hospitality/work/visit invitations and pending prerequisite/reply/transport arrangements. Follow suitable ordinary transport opportunities approximately every 7–14 elapsed campaign days (10-day default in this correction), arrange voluntary suitable escorts and follow booked departures to actual arrival; no duplicate bookings or new travel checks once arrived. Medical/legal reviews at actual jurisdiction/care intervals (14-day default here), only as relevant and elapsed. Stop/reclassify on voluntary decline, independent alternative, completed reply, actual arrival or genuine blocker; respect privacy, consent, ongoing supervision. Routine delegated arrangements within actual means require no repeated V authorization; material extraordinary costs and actual employment/medical approvals remain separate. Record unresolved prerequisite, responsible person, next review date, actual communication and arrival. Do not advance future game time or force travel simply to meet a schedule. No new V speech, stone use, cash, employment, treatment, or game-time passage.\nGrik/Sella/Nib/Pippa D152 assent 9+5=14/DC10 and D245 arrival failure1+2=3/DC10 preserved. D255 1+5=6/DC10 fail; D265 2+5=7 fail; D275 19+5=24 success, d11=6 ->13+6=19 days booking/transit, actual joint arrival D294 via willing suitable shared escort and existing welcome. Original D393 genuine1+5=6/DC10 application superseded because journey complete; no duplicate arrival or further travel checks. No forced work or exact route.\nD251 fitness17+2=19/DC10 and note received261 preserved. D271 7+4=11/DC10 transport success, d8=3 ->5+3=8 days, arrival D279 voluntary guest/prospective employee. Original D393 17+4=21 and arrival d20=16 (D355+16=D371) remain raw, application superseded by earlier actual arrival. No retroactive employment/payroll; actual work assessment/arrangements under ordinary Tamsin mandate separate.\nD183 ordinary recovery; D202/229 and D254 5+3=8/DC12 failed civil reviews preserved. D268 2+3=5 fail; D282 5+3=8 fail; D296 10+3=13/DC12 civil discharge success. D306 voluntary transport20+3=23/DC10 success, d15=6 ->20+6=26 days, arrival D332. Original D393 later16+3=19/DC12 remains raw but application superseded. Voluntary visit, not forced permanent residency/employment.\nD200/209/238 failures preserved. D260 originally scheduled review15+2=17/DC14 succeeds for supervised travel only, not full release/cure. D270 appropriate supervised arrangement18+2=20/DC14 success, d15=11 ->20+11=31 days, actual approved supervised visit arrival D301. Proper authorization/supervision part of arrangement; no indefinite custody transfer, research consent, subsequent return/departure or ongoing expenses assumed. Original D393 later3+2=5/DC14 preserved raw but obsolete application superseded; last confirmed arrival Blackthorn.\nA03 intermediary D214/no reply preserved. D256 4+2=6/DC12, D266 1+2=3, D276 4+2=6 fail; D286 14+2=16 succeeds voluntary reply; D393 genuine note remains confirmation of independent life/no relocation, not forced travel. Odran earlier D196/234 no replies preserved, D256 12+1=13/DC12 personal reply, no employment offer or location claim. Elias/A02 chose Eastwatch care/letters, no new recruitment without consent; Aven arrived245, Rusk/Torren actual arrival261/work262 unchanged; Lysa Marr declined, no repeated pressure.\nD285 offer to 11, D286 correction and D293 actual previous results preserved (P1/5/6 departed, P2/3/4/10 plans, P11 safe contact pending, P7–9 flat transfer failures). New consensual reply windows d20 1–5 no reply,6–14 alternative closes invitation,15–20 interested: D303 P1=18 interested,P2=6 alternative,P3=11 alternative,P4=10 alternative,P5=8 alternative,P6=1 no reply,P7=17 interested,P8=7 alternative,P9=19 interested,P10=13 alternative,P11=17 interested; D313 P6=15 interested. Interested former flat patients readiness+2/DC15: D317 P7=5+2=7 and P9=9+2=11 fail; D331 P7=14+2=16 succeeds supported travel, P9=12+2=14 fail; P9 D345 10+2=12,D359 10+2=12,D373 2+2=4,D387 2+2=4 all fail; next actual review D401, still interested, no cure or guaranteed ongoing paid care/location. Maintain consenting care-intermediary contacts; prior D299 care end no extension or new payment invented. Suitable legal escort+actual safe available lodging joint check+3/DC12, no new room or unlimited capacity; success implies willing ordinary host/occupied lodging and completed journey after d10+20 days. D313 P1=14+3=17 success duration10+20=30 arrival343; P11=12+3=15 success duration1+20=21 arrival334. D323 P6=3+3=6 fail, D333 P6=14+3=17 success duration1+20=21 arrival354. D341 P7=7+3=10 fail, D351 P7=12+3=15 success duration3+20=23 arrival374 by supported travel. Four voluntary arrivals, six independent alternative preferences (P2/3/4/5/8/10), one outstanding P9; no jobs, full recovery, coerced relocation or exact final residence for alternate choices. No duplicate D285 payment, no assumed use of existing 22gp6sp restricted contingency, no new expense amount or unpaid wage fabricated.",
+  "pending_action": "D393~13:00 Caereth Rethwyn city residence, V reunited with Elara, Mara/C/F present, coach/four healthy V horses in household care; Jory voluntarily remains at watch station giving testimony. Green-cloaked mage and Aldren each alive conscious1HP, disarmed and under actual city watch guarded custody, no party custody, no legal verdict or sentence; watch holds original camp sales/labor ledger, recorded witness statements and asset inventory, two staffs and component pouches; Cirren holds ordinary written custody/evidence receipt. V original50ft rope recovered intact after watch replaced bindings. Lenna and three other adults voluntarily remain together in possession of timber camp, shelter, cut timber, tools and 23gp4sp operating cash as restitution claim pending lawful adjudication; no V property, no established sale or adjudicated title, no wider camp threat or additional captives. Four ordinary camp ration-person-days inventoried 2d6=3+1, voluntarily provided and consumed for prisoners' escort; Jory supplied two person-days from V party stores. D390 late return trailhead overnight quiet, D391/392 actual day37/night28/day38 quiet, leg complete one encounter day of cap2. V48/48 AC19 HD7/7 MP7/7 Sup4/4 AS1/1 SW1/1 Psi6/6 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive, cloak/Luckstone attuned2/3 sword/Galepierce carried dice delegated. F59/59 THP6 AC16 HD3/6 Rage1/4 Shift1/3 inactive MP6/6 CLIMB40; C51/51 AC19 HD6/6 slots4/2/1 CD2/2 no concentration. LR4/6 after quiet secure-city night D392→393; qualifying SR, all short-rest pools already full; no LR. Tamsin393 accounted, Meret1/1. Purse3838gp1sp6cp unchanged, unallocated rations1/feed4, D392 allocations already charged; D393 hosted breakfast/horse care, no packed deduction or new purchases. Galepierce, original rope, detached bronze sighting tube, signed counterpart and recovery/route/repair copies V-held; original research folio and intact recovered focusing band now delivered to Halewood under agreed contract; Halewood retains helm, begins careful ordinary workshop restoration estimated 1–2 days; no functional item delivery yet. tube from station wayhouse D390~06:30 associated-object window six months; no working helm yet. Signed Halewood conditional18000gp4yr2% zero down on actual functioning handover, no debt/payment. Halewood has now offered a provenance account (inheritance from teacher Sella Brannock 18 years earlier, survey association link, previous four transits/two research round trips, exhausted before final expedition, colleagues Isen Dareth/Lysa Harlowe), not yet independently authenticated; actual interior stamp visible, bequest/inventory, technical papers and workshop notebook offered on table for inspection, not transferred. Additional Halewood testimony: teacher acquired helm from a private surveyor-family collection as he understands it; cites inherited paper's old in-kind disposition to a field surveyor upon association dissolution, acknowledges intervening custody gaps, says teacher's helm was complete but exhausted and she did not operate it. Offered paper drawn forward, not authenticated. Halewood further claims Isen Dareth built a small costly apparatus using refined arcane materials to replenish the intact enchantment, funded by pooled professional earnings/experimentation; two separate two-charge replenishments, two private research round trips to previously surveyed destinations. Opens own workshop notebook to technical diagrams; historical performance, costs and documents not independently authenticated. No new PC recharge rule or general recipe. Private unrevealed facts remain private; no testimony assumed true; Mara informed of Halewood's invitation and V's actual expedition offer; accepts and has authority to prepare research proposal, consult Halewood on D394, identify scholars and assess safe preservation/logistics/budget. No hires, spending, site claim, completed research or journey authorized yet. V reiterates library promise; Mara sees possible foundational research collection, not substitution for library. Station exploration/foes unchanged. Elara returned from discreet competent land-office inquiry: identified Wayfarer complex/immediate disused grounds recorded in residual Crown administration, no later private grant located; exact parcel and genuine prior claims subject confirmation. Officer offers bounded zero-purchase-price hereditary recovery charter, exclusive archaeological authorization and custody/ownership of lawfully recovered finds, preservation and protection against conflicting regrant/arbitrary confiscation under ordinary law, public access/existing lawful rights preserved, ordinary taxes, final deed after boundary and safe-access confirmation. V accepted the offered terms; Elara completed ordinary filing and competent officer signed/registered conditional hereditary recovery charter favoring V/House Vaishnavi. V holds signed counterpart, office retains official counterpart. Zero purchase price/fee, exclusive archaeological authorization and lawful finds custody/ownership, bounded site protection against conflicting regrant/arbitrary confiscation under ordinary law; existing rights/public paths protected, ordinary taxes, final hereditary deed still conditional on surveyed parcel boundaries and documented safe access/containment. No broad adjacent land/mineral/woodland grant, completed survey, clearance, estate income or new hires. Elara may handle routine survey/confirmation coordination. No helm/research details disclosed to office. Crown paid1800/1800, private Caereth arrival circle known, association recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. V thanked Halewood and chose to continue unchanged deal; field objectives delivered, restoration begins, expected 1–2 workshop days conditional on actual completion/inspection. Halewood voluntarily invites Mara to future scholarly collaboration and access to study/copy recovered records; Cirren relays invitation at residence, Mara expresses enthusiasm and intends to speak with him on return D394, no actual new research or separate appointment yet. Historical claims remain unauthenticated despite V's expression of trust; original folio now Halewood-held. D392 dinner and hosted night completed; D393 Elara reports completed signed conditional recovery charter and delivers counterpart; may coordinate routine survey and confirmation. Mara can undertake ordinary preparation independently, present material expedition requirements/budget before commitment; Halewood D394 return remains. D393 corrected correspondence: Grik/Sella/Nib/Pippa physically arrived D294, Davin D279, Ulric D301 supervised visit (not blanket discharge), Imani D296 civil discharge and D332 arrival. Last confirmed reached Blackthorn; no further travel checks; no permanent residence, post-arrival employment, return or expenses inferred. A03 replied D286 and D393 independent-life note retained, Odran D256 personal acknowledgment. Aven and brothers unchanged, Elias/A02 remain Eastwatch by choice. Sedgecross P11 D334, P1 D343, P6 D354, P7 D374 arrived; P2/3/4/5/8/10 chose alternatives; P9 interested but medically unsupported for travel as of D387, next review D401. Original later D393 dice preserved and same-journey/clearance application superseded; Coris approved1100gp remittance instructions held, no cash yet. Standing 7–14 day follow-through now binding. No game time, cash, resource or chosen V action changed. Latest owner estate data through D388 partial; D383 field reports known, no new final deed. V next decision collect approved1100gp, other city activity, or rest before Halewood D394. No independent verification of earlier operation/ownership yet, no automatic payment, acquisition, first teleport, rest or purchase. Private testimony correction remains binding. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D393-CORRESPONDENCE-GUESTS-CORIS-APPROVAL-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "b98d1f168cbe4cc5367500276e0d0acf",
+        "rolls": [
+          {
+            "id": "D255.Grik_family.travel",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D256.A03.reply",
+            "sides": 20,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D256.Odran.reply",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D260.Ulric.civil",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D265.Grik_family.travel",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D266.A03.reply",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D268.Imani.civil",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D270.Ulric.travel",
+            "sides": 20,
+            "faces": [
+              18
+            ]
+          },
+          {
+            "id": "D270.Ulric.booking_to_arrival_days",
+            "sides": 15,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D271.Davin.travel",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D271.Davin.booking_to_arrival_days",
+            "sides": 8,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D275.Grik_family.travel",
+            "sides": 20,
+            "faces": [
+              19
+            ]
+          },
+          {
+            "id": "D275.Grik_family.booking_to_arrival_days",
+            "sides": 11,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D276.A03.reply",
+            "sides": 20,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D282.Imani.civil",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D286.A03.reply",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D296.Imani.civil",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D306.Imani.travel",
+            "sides": 20,
+            "faces": [
+              20
+            ]
+          },
+          {
+            "id": "D306.Imani.booking_to_arrival_days",
+            "sides": 15,
+            "faces": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "ed84e8cd81f3b1fa9695ff04d56125f9",
+        "rolls": [
+          {
+            "id": "D303.Sedgecross.P1.invitation_response",
+            "sides": 20,
+            "faces": [
+              18
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P2.invitation_response",
+            "sides": 20,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P3.invitation_response",
+            "sides": 20,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P4.invitation_response",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P5.invitation_response",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P6.invitation_response",
+            "sides": 20,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P7.invitation_response",
+            "sides": 20,
+            "faces": [
+              17
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P8.invitation_response",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P9.invitation_response",
+            "sides": 20,
+            "faces": [
+              19
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P10.invitation_response",
+            "sides": 20,
+            "faces": [
+              13
+            ]
+          },
+          {
+            "id": "D303.Sedgecross.P11.invitation_response",
+            "sides": 20,
+            "faces": [
+              17
+            ]
+          },
+          {
+            "id": "D313.Sedgecross.P1.carrier_and_lodging",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D313.Sedgecross.P1.booking_to_arrival_days",
+            "sides": 10,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D313.Sedgecross.P6.invitation_response",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D313.Sedgecross.P11.carrier_and_lodging",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D313.Sedgecross.P11.booking_to_arrival_days",
+            "sides": 10,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D317.Sedgecross.P7.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D317.Sedgecross.P9.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              9
+            ]
+          },
+          {
+            "id": "D323.Sedgecross.P6.carrier_and_lodging",
+            "sides": 20,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D331.Sedgecross.P7.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D331.Sedgecross.P9.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D333.Sedgecross.P6.carrier_and_lodging",
+            "sides": 20,
+            "faces": [
+              14
+            ]
+          },
+          {
+            "id": "D333.Sedgecross.P6.booking_to_arrival_days",
+            "sides": 10,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D341.Sedgecross.P7.carrier_and_lodging",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D345.Sedgecross.P9.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D351.Sedgecross.P7.carrier_and_lodging",
+            "sides": 20,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D351.Sedgecross.P7.booking_to_arrival_days",
+            "sides": 10,
+            "faces": [
+              3
+            ]
+          },
+          {
+            "id": "D359.Sedgecross.P9.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D373.Sedgecross.P9.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D387.Sedgecross.P9.supported_transfer_readiness",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D393-RETRO-GRIK-FAMILY-D294-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Grik/Sella/Nib/Pippa D152 assent 9+5=14/DC10 and D245 arrival failure1+2=3/DC10 preserved. D255 1+5=6/DC10 fail; D265 2+5=7 fail; D275 19+5=24 success, d11=6 ->13+6=19 days booking/transit, actual joint arrival D294 via willing suitable shared escort and existing welcome. Original D393 genuine1+5=6/DC10 application superseded because journey complete; no duplicate arrival or further travel checks. No forced work or exact route.",
+      "before": "D245 failed arrival; D393 later failed check interpreted as still absent.",
+      "after": "D294 four arrived; later absence superseded; travel checks stop.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    },
+    {
+      "event_id": "D393-RETRO-DAVIN-D279-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "D251 fitness17+2=19/DC10 and note received261 preserved. D271 7+4=11/DC10 transport success, d8=3 ->5+3=8 days, arrival D279 voluntary guest/prospective employee. Original D393 17+4=21 and arrival d20=16 (D355+16=D371) remain raw, application superseded by earlier actual arrival. No retroactive employment/payroll; actual work assessment/arrangements under ordinary Tamsin mandate separate.",
+      "before": "D251 fitness; D393 recorded D371 arrival.",
+      "after": "D279 supersedes D371; no duplicate arrival or payroll.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    },
+    {
+      "event_id": "D393-RETRO-IMANI-D296-D332-CLEARANCE-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "D183 ordinary recovery; D202/229 and D254 5+3=8/DC12 failed civil reviews preserved. D268 2+3=5 fail; D282 5+3=8 fail; D296 10+3=13/DC12 civil discharge success. D306 voluntary transport20+3=23/DC10 success, d15=6 ->20+6=26 days, arrival D332. Original D393 later16+3=19/DC12 remains raw but application superseded. Voluntary visit, not forced permanent residency/employment.",
+      "before": "D254 failed review; D393 later clearance no arrival.",
+      "after": "D296 discharge; D332 arrival; later status superseded.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    },
+    {
+      "event_id": "D393-RETRO-ULRIC-D260-D301-SUPERVISED-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "D200/209/238 failures preserved. D260 originally scheduled review15+2=17/DC14 succeeds for supervised travel only, not full release/cure. D270 appropriate supervised arrangement18+2=20/DC14 success, d15=11 ->20+11=31 days, actual approved supervised visit arrival D301. Proper authorization/supervision part of arrangement; no indefinite custody transfer, research consent, subsequent return/departure or ongoing expenses assumed. Original D393 later3+2=5/DC14 preserved raw but obsolete application superseded; last confirmed arrival Blackthorn.",
+      "before": "D260 scheduled review unadjudicated; D393 later failure.",
+      "after": "D260 approved supervised travel, D301 arrival; no permanent transfer.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    },
+    {
+      "event_id": "D393-RETRO-OUTSTANDING-PERSONAL-INVITATION-RESPONSES-001",
+      "accepted": true,
+      "evidence": "A03 intermediary D214/no reply preserved. D256 4+2=6/DC12, D266 1+2=3, D276 4+2=6 fail; D286 14+2=16 succeeds voluntary reply; D393 genuine note remains confirmation of independent life/no relocation, not forced travel. Odran earlier D196/234 no replies preserved, D256 12+1=13/DC12 personal reply, no employment offer or location claim. Elias/A02 chose Eastwatch care/letters, no new recruitment without consent; Aven arrived245, Rusk/Torren actual arrival261/work262 unchanged; Lysa Marr declined, no repeated pressure.",
+      "before": "A03 and Odran lacked replies by D246; D393 A03 note.",
+      "after": "A03 D286 reply, D393 independent choice retained; Odran D256 personal reply.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    },
+    {
+      "event_id": "D393-RETRO-SEDGECROSS-VOLUNTARY-INVITATION-FOLLOWTHROUGH-001",
+      "accepted": true,
+      "evidence": "D285 offer to 11, D286 correction and D293 actual previous results preserved (P1/5/6 departed, P2/3/4/10 plans, P11 safe contact pending, P7–9 flat transfer failures). New consensual reply windows d20 1–5 no reply,6–14 alternative closes invitation,15–20 interested: D303 P1=18 interested,P2=6 alternative,P3=11 alternative,P4=10 alternative,P5=8 alternative,P6=1 no reply,P7=17 interested,P8=7 alternative,P9=19 interested,P10=13 alternative,P11=17 interested; D313 P6=15 interested. Interested former flat patients readiness+2/DC15: D317 P7=5+2=7 and P9=9+2=11 fail; D331 P7=14+2=16 succeeds supported travel, P9=12+2=14 fail; P9 D345 10+2=12,D359 10+2=12,D373 2+2=4,D387 2+2=4 all fail; next actual review D401, still interested, no cure or guaranteed ongoing paid care/location. Maintain consenting care-intermediary contacts; prior D299 care end no extension or new payment invented. Suitable legal escort+actual safe available lodging joint check+3/DC12, no new room or unlimited capacity; success implies willing ordinary host/occupied lodging and completed journey after d10+20 days. D313 P1=14+3=17 success duration10+20=30 arrival343; P11=12+3=15 success duration1+20=21 arrival334. D323 P6=3+3=6 fail, D333 P6=14+3=17 success duration1+20=21 arrival354. D341 P7=7+3=10 fail, D351 P7=12+3=15 success duration3+20=23 arrival374 by supported travel. Four voluntary arrivals, six independent alternative preferences (P2/3/4/5/8/10), one outstanding P9; no jobs, full recovery, coerced relocation or exact final residence for alternate choices. No duplicate D285 payment, no assumed use of existing 22gp6sp restricted contingency, no new expense amount or unpaid wage fabricated.",
+      "before": "D293 patient statuses, D285 invitation, no subsequent individual Blackthorn arrivals documented.",
+      "after": "Four arrivals D334/343/354/374, six alternatives, one medical blocker D401 review.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md"
+      ]
+    },
+    {
+      "event_id": "D393-STANDING-DELEGATED-INVITATION-FOLLOWTHROUGH-7-14-DAY-001",
+      "accepted": true,
+      "evidence": "Standing player-directed procedure: Tamsin and other competent delegated stewards/authorized contacts track all open accepted hospitality/work/visit invitations and pending prerequisite/reply/transport arrangements. Follow suitable ordinary transport opportunities approximately every 7–14 elapsed campaign days (10-day default in this correction), arrange voluntary suitable escorts and follow booked departures to actual arrival; no duplicate bookings or new travel checks once arrived. Medical/legal reviews at actual jurisdiction/care intervals (14-day default here), only as relevant and elapsed. Stop/reclassify on voluntary decline, independent alternative, completed reply, actual arrival or genuine blocker; respect privacy, consent, ongoing supervision. Routine delegated arrangements within actual means require no repeated V authorization; material extraordinary costs and actual employment/medical approvals remain separate. Record unresolved prerequisite, responsible person, next review date, actual communication and arrival. Do not advance future game time or force travel simply to meet a schedule. No new V speech, stone use, cash, employment, treatment, or game-time passage.",
+      "before": "Prior periodic follow-through not consistently enforced.",
+      "after": "Standing 7–14 elapsed-day follow-up and documented closure/next review.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/rules-dm-procedures.md",
+        "campaign/continuity/rules-travel-communication.md"
+      ]
+    }
+  ]
+}
