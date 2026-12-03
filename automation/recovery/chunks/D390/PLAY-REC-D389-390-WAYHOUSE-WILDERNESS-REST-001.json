@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001",
+  "base_commit": "5be3b92ae311e50c48a0eb6915bc0e855514b605",
+  "source_checkpoint": "D389-1758-WAYHOUSE-REMAINING-SECTIONS-EXPLORED-001",
+  "destination_checkpoint": "D390-0600-WAYHOUSE-REST-COMPLETE-V-DECISION-001",
+  "source_evidence": "Exact player 'Yes, lets rest... Its like whoever was here just disappeared suddenly and unexpectedly... maybethey actualy were successful at returning to their home... and just couldnt prepare for it' authorizes overnight rest on intact western sheltered wayhouse apron A. Cirren and Fenar discuss sudden opportunity to return home as hypothesis, not established cause of abandonment or new hidden plot. C/F rest ordinary full night, V spends required four consecutive motionless hours, then keeps watch as able; camp away from occupied habitats. Fixed prep A @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 permits camp on intact west apron and explicitly no encounter rolls simply for staying at quest site; apply finite resident ecology: no surviving creature has an actual reason or approach to camp this night, no encounter or invented random roll, night completes peacefully. Time D389~18:00 to D390~06:00. Wilderness Short Rest for all, 1 weighted Long Rest unit (0→1/6), NOT a Long Rest. Verified rules-combat-recovery.md: V HP48/48 and Psi6/6 full before rest so no standing pre-rest Second Wind or Psi Recovery expenditure, AS0→1/1, Sup2→4/4, MP7 unchanged, SW1 and PsiRecovery1 unchanged, PastLife2/3 and freeWhispers1 unchanged. Fenar independently spends 3 available d12 Hit Dice sequentially while injured, genuine visible Python secrets batch8418e648e6dbe450f1d63323a557550c: faces7,6,8 +CON2 each=9+8+10, capped healing 24, HP35→59/59, HD6→3/6; MP4→6/6; Rage2/4 and Shift2/3 unchanged per D246 rule, CLIMB40 retained as independent choice at qualifying rest, no other active features or THP. C HP51/51 HD6/6 CD2/2 already full, slots4/2/1 unchanged, Light on shield expires ~18:30 previous evening, no concentration. No automatic slot recharge or HD restoration. D390 dawn both sending stones refresh; Tamsin daily routine may be handled under established standing instruction but no specific new message or report is invented or claimed sent in this rest entry; Meret ready1/1. D389 daily ration/feed allocation already charged during approach; do not charge twice. D390 dawn daily allocation set aside for new day from existing stocks (2 group ration-person-days and 1 Mara ration-person-day, 4 horse-feed animal-days), aggregate available unallocated 12→9 ration and16→12 feed, group6→4, Mara6→5 and16→12; remote Mara allocation ordinary planned care not proof of observed new events at trailhead. D390 allocation covers the day and is not charged again at later travel, actual separate custody remains. No new purchases, fees, expenses, or transfer. V still at wayhouse with C/F, both field objectives V-held, original rope anchored B. Mara remains at trailhead12 rough miles away, no actual contact or return. No claim whole site cleared. Owner reconciliation backlog pending, no overlapping owner sync boundary.",
+  "pending_action": "D390~06:00 sheltered western apron of Lost Wayfarer's Station wayhouse A, overnight wilderness Short Rest completed; LR1/6. V48/48 AC19 HD7/7 MP7/7 Sup4/4 AS1/1 SW1/1 Psi6/6 PastLife2/3 PsiRecovery1/1 freeWhispers1/1 inactive, cloak/Luckstone attuned2/3 sword/Galepierce carried dice delegated. F59/59 AC16 HD3/6 (genuine d12 7,6,8 +2 each, 24 capped healing), Rage2/4 inactive Shift2/3 inactive MP6/6 CLIMB40 retained THP0. C51/51 AC19 HD6/6 slots4/2/1 CD2/2 no concentration, Light expired. Both Sending Stones ready at dawn; Tamsin390 routine not yet specifically accounted in this entry, no report invented, Meret1/1. D390 ration/feed allocation reserved once; unallocated stocks9 ration-person-days/12 feed animal-days, group4, Mara5/12; covers D390 already, do not duplicate; D389 already charged. Purse3838gp1sp6cp. Original folio, intact-appearing focusing band and Galepierce V-held. Original 50ft V rope remains anchored across B gap. All five principal areas visited; C reservoir drained, W1 alive isolated lower sump, H destroyed, Roper dead, two ceiling Piercers unengaged E, P2 phase spider dead, P1 alive16/32 fled Ethereal outside immediate contact; no whole site clearance. Paired survey instruments intact, purpose known, cause of abandonment and potential home-return remain hypotheses only, no new evidence. Mara at pathhead12 rough miles away, no link/contact or guaranteed new report. Return requires 1 path day and 2 road days, D390 allocation already covers today; remaining 9/12 supports three further days if staying today, no resupply or purchase authorized. Halewood signed deal notes/folio/band V-held, dormant helm owner-held, conditional18000gp4yr2% zero down on working handover only; no debt/payment. Crown paid1800/1800, private Caereth circle V-known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. V next choice at dawn: return, further study, or assess remaining site hazards; no automatic movement. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-WATERWORKS-DRAINED-WAYHOUSE-SURVEY-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8418e648e6dbe450f1d63323a557550c",
+        "rolls": [
+          {
+            "id": "D390.Fenar.short_rest.hit_die_1",
+            "sides": 12,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D390.Fenar.short_rest.hit_die_2",
+            "sides": 12,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D390.Fenar.short_rest.hit_die_3",
+            "sides": 12,
+            "faces": [
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Yes, lets rest... Its like whoever was here just disappeared suddenly and unexpectedly... maybethey actualy were successful at returning to their home... and just couldnt prepare for it' authorizes overnight rest on intact western sheltered wayhouse apron A. Cirren and Fenar discuss sudden opportunity to return home as hypothesis, not established cause of abandonment or new hidden plot. C/F rest ordinary full night, V spends required four consecutive motionless hours, then keeps watch as able; camp away from occupied habitats. Fixed prep A @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 permits camp on intact west apron and explicitly no encounter rolls simply for staying at quest site; apply finite resident ecology: no surviving creature has an actual reason or approach to camp this night, no encounter or invented random roll, night completes peacefully. Time D389~18:00 to D390~06:00. Wilderness Short Rest for all, 1 weighted Long Rest unit (0→1/6), NOT a Long Rest. Verified rules-combat-recovery.md: V HP48/48 and Psi6/6 full before rest so no standing pre-rest Second Wind or Psi Recovery expenditure, AS0→1/1, Sup2→4/4, MP7 unchanged, SW1 and PsiRecovery1 unchanged, PastLife2/3 and freeWhispers1 unchanged. Fenar independently spends 3 available d12 Hit Dice sequentially while injured, genuine visible Python secrets batch8418e648e6dbe450f1d63323a557550c: faces7,6,8 +CON2 each=9+8+10, capped healing 24, HP35→59/59, HD6→3/6; MP4→6/6; Rage2/4 and Shift2/3 unchanged per D246 rule, CLIMB40 retained as independent choice at qualifying rest, no other active features or THP. C HP51/51 HD6/6 CD2/2 already full, slots4/2/1 unchanged, Light on shield expires ~18:30 previous evening, no concentration. No automatic slot recharge or HD restoration. D390 dawn both sending stones refresh; Tamsin daily routine may be handled under established standing instruction but no specific new message or report is invented or claimed sent in this rest entry; Meret ready1/1. D389 daily ration/feed allocation already charged during approach; do not charge twice. D390 dawn daily allocation set aside for new day from existing stocks (2 group ration-person-days and 1 Mara ration-person-day, 4 horse-feed animal-days), aggregate available unallocated 12→9 ration and16→12 feed, group6→4, Mara6→5 and16→12; remote Mara allocation ordinary planned care not proof of observed new events at trailhead. D390 allocation covers the day and is not charged again at later travel, actual separate custody remains. No new purchases, fees, expenses, or transfer. V still at wayhouse with C/F, both field objectives V-held, original rope anchored B. Mara remains at trailhead12 rough miles away, no actual contact or return. No claim whole site cleared. Owner reconciliation backlog pending, no overlapping owner sync boundary.",
+      "before": "D389 evening A, LR0/6, V AS0 Sup2, F35/59 HD6 MP4, C slots4/2/1; unallocated rations12 feed16 after D389.",
+      "after": "D390 dawn A, LR1/6, V AS1 Sup4, F59/59 HD3 MP6, C slots unchanged; D390 allocation reserved once, unallocated rations9 feed12; all other facts unchanged.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv",
+        "trackers/csv/v/v-character.csv",
+        "trackers/csv/fenar/fenar-character.csv"
+      ]
+    }
+  ]
+}
