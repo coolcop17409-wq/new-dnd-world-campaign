@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-R2-ACTION-SURGE-FENAR-VICTORY-001",
+  "base_commit": "1e0f6324173a45fd9b8628d011dba4e38d1e42b8",
+  "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R2-V-001",
+  "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-DEFEATED-INSTRUMENTS-ACCESSIBLE-001",
+  "source_evidence": "Exact player 'Attack, action surge hold attack to hit the next turn'. R2 V ranged main Psychic Blade +9, Fenar adjacent enables Sneak Attack 2d6, no disadvantage, guardian AC20. Genuine 19+9=28 hit, damage6+4+3+1=14, H24→10. Explicitly spend AS1→0, additional action Ready main Psychic Blade under approved D308 exception, perceptible trigger guardian raises sword to strike Fenar on H turn, no bonus attack/spend. H begins turn in radiant Spirit Guardians, WIS+0 advantage Magic Resistance faces7,20 success DC16, 3d8(7,3,2)=12 halved6, H10→4. H raises sword at adjacent Fenar, V reaction triggers: d20 2+9=11 miss, no damage/SA; reaction spent. H uses multiattack two longsword attacks +6 with advantage against previously reckless Fenar AC16: faces13,1→19 hit, d8 2+4=6 halved3 by Rage; faces16,4→22 hit d8 1+4=5 halved2, F54→49. Fenar R2 maintains Rage, reckless Double-Claw Rend greataxe +8, faces16,17→25 hit, d12 3+STR5+Rage2=10, H nonmagical resistance halves5, H4→0 destroyed, no subsequent attacks or Shift. Combat ends; no further hostility or guardian revival assumed. Fenar independently ends Rage with available BA; Cirren voluntarily ends concentration to facilitate safe instrument study, no extra spell/slot. All guardian equipment remains on floor, not acquired or identified; protected instruments undamaged, now accessible for V's chosen inspection. No automatic search, new discovery, crossing, loot or restoration. Preserve actual rounds and clock ~17:11:12 D389, LR already reset0/6, no rest or supply change. All other resources unchanged. Owner reconciliation pending.",
+  "pending_action": "D389~17:11:12 archive D, guardian encounter over, H destroyed0/60 at(40,40,z20), sword/shield/armor on floor uncollected, survey instruments intact and no remaining guardian barrier; V(35,25,z20) outside bronze boundary, F(40,35,z20) adjacent to wreck, C(35,25,z20). V chooses approach/study of protected instruments or other action; no inspection, loot or new conclusion yet. V48/48 AC19 HD7 MP7 Sup4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak+Luckstone attuned2/3 sword/Galepierce dice delegated; F49/59 AC16 HD6 Rage3/4 inactive, Shift3/3 inactive MP6 climb40 THP0; C51/51 AC19 HD6 slots4/3/2 CD2 no concentration. LR0/6, Tamsin389 accounted Meret ready1/1. Folio V-held, focusing band unrecovered, freight grate(45,5), stair(10,0), exit(0,20); no confirmed reason for abandonment, return-home hypothesis unproven. P2 dead B; P1 alive16/32 fled Ethereal outside contact; V's intact rope anchored across gap. Mara at trailhead12 rough miles away with coach/four healthy horses no link/contact. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Halewood signed agreement and original folio V-held; dormant helm owner-held, no working handover or debt, conditional18000gp4yr2% zero down. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Fixed site @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5; owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "e1ba3b346198f47bda299b24d81843be",
+        "rolls": [
+          {
+            "id": "D389.Archive.R2.V.psychic_blade",
+            "sides": 20,
+            "faces": [
+              19
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.V.psychic_damage",
+            "sides": 6,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.V.sneak_attack",
+            "sides": 6,
+            "faces": [
+              3,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "450877860a8060649391de97ee2da7dd",
+        "rolls": [
+          {
+            "id": "D389.Archive.R2.H.Spirit_Guardians_WIS",
+            "sides": 20,
+            "faces": [
+              7,
+              20
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.C.Spirit_Guardians_damage",
+            "sides": 8,
+            "faces": [
+              7,
+              3,
+              2
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.V.readied_psychic_blade",
+            "sides": 20,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.H.longsword1",
+            "sides": 20,
+            "faces": [
+              13,
+              1
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.H.longsword1_damage",
+            "sides": 8,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.H.longsword2",
+            "sides": 20,
+            "faces": [
+              16,
+              4
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.H.longsword2_damage",
+            "sides": 8,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "dd714372f791b52ddcd47c7418124b1f",
+        "rolls": [
+          {
+            "id": "D389.Archive.R2.Fenar.greataxe",
+            "sides": 20,
+            "faces": [
+              16,
+              17
+            ]
+          },
+          {
+            "id": "D389.Archive.R2.Fenar.greataxe_damage",
+            "sides": 12,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-ARCHIVE-GUARDIAN-R2-COMBAT-RESOLVED-001",
+      "accepted": true,
+      "evidence": "Exact player 'Attack, action surge hold attack to hit the next turn'. R2 V ranged main Psychic Blade +9, Fenar adjacent enables Sneak Attack 2d6, no disadvantage, guardian AC20. Genuine 19+9=28 hit, damage6+4+3+1=14, H24→10. Explicitly spend AS1→0, additional action Ready main Psychic Blade under approved D308 exception, perceptible trigger guardian raises sword to strike Fenar on H turn, no bonus attack/spend. H begins turn in radiant Spirit Guardians, WIS+0 advantage Magic Resistance faces7,20 success DC16, 3d8(7,3,2)=12 halved6, H10→4. H raises sword at adjacent Fenar, V reaction triggers: d20 2+9=11 miss, no damage/SA; reaction spent. H uses multiattack two longsword attacks +6 with advantage against previously reckless Fenar AC16: faces13,1→19 hit, d8 2+4=6 halved3 by Rage; faces16,4→22 hit d8 1+4=5 halved2, F54→49. Fenar R2 maintains Rage, reckless Double-Claw Rend greataxe +8, faces16,17→25 hit, d12 3+STR5+Rage2=10, H nonmagical resistance halves5, H4→0 destroyed, no subsequent attacks or Shift. Combat ends; no further hostility or guardian revival assumed. Fenar independently ends Rage with available BA; Cirren voluntarily ends concentration to facilitate safe instrument study, no extra spell/slot. All guardian equipment remains on floor, not acquired or identified; protected instruments undamaged, now accessible for V's chosen inspection. No automatic search, new discovery, crossing, loot or restoration. Preserve actual rounds and clock ~17:11:12 D389, LR already reset0/6, no rest or supply change. All other resources unchanged. Owner reconciliation pending.",
+      "before": "H24/60, V AS1/1, F54/59 raging, C concentrating Spirit Guardians.",
+      "after": "H destroyed, V AS0/1, F49/59 Rage3/4 inactive, C slots4/3/2 no concentration, protected instruments intact and accessible. No additional objective acquired.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv",
+        "campaign/continuity/quests.md"
+      ]
+    }
+  ]
+}
