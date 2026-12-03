@@ -6,15 +6,8 @@
   "source_commit": "2328d9e608ca466c39d035b8b58195209c020bc8",
   "source_checkpoint": "D338-0658-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001",
   "owner_refs": [
-    {
-      "path": "prep/dm-only/dm-estate-ancestry.md",
-      "section": "Ancestral-seat first expedition — ADMIN-QUEST-D338-20261127-01",
-      "blob_sha": "4aa1dc81789fd3304693fa1de51f34a71a621c0b"
-    },
-    {
-      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
-      "section": "Current scoped review — ADMIN-QUEST-D338-20261127-01"
-    }
+    "prep/dm-only/dm-estate-ancestry.md @4aa1dc81789fd3304693fa1de51f34a71a621c0b · Ancestral-seat first expedition — ADMIN-QUEST-D338-20261127-01",
+    "prep/dm-only/dm-only-secret-quest-outlines.md @0e95bdb347bf6466f128496923506a7cf27fc1f8 · Current scoped review — ADMIN-QUEST-D338-20261127-01"
   ],
   "verified_commit": "9f7527f2eea3fd1b556c2f077c0c6bb5f54ab37f",
   "blocker": null,
