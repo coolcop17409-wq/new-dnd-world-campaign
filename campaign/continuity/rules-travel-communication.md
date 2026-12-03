@@ -1,3 +1,7 @@
+## Current Sending Stones rule (OOC-D394-SENDING-STONES-LONG-REST-001)
+
+Player-directed D394 OOC update: both V/Tamsin and V/Meret pairs have one shared use per completed Long Rest, not per dawn. See rules-combat-recovery.md for the governing recharge ruling. D199 daily-contact instructions apply only when a real charge is available; do not invent another use on intervening days. Stewards continue delegated work, scheduled follow-through and ordinary correspondence independently; material new commitments still require actual authorization. No automatic daily delivery, new fees or extra magical contact. The Day180 non-interruption exception, message/reply word limits, and historical accepted communications are preserved. As of D394~08:50 Tamsin spent 0/1, Meret ready 1/1; no new action or recovery.
+
 <!-- Source: Google Doc 1F0NshIRsq70AwPTzRWZ7yULWFt6UUNUReh854-RlAB4, tab t.nz6owiap0t4b; title: RULES — TRAVEL & COMMUNICATION; snapshot revision: AHj4eMRdUfJTQfnZ1m2n4LIieGRkpFbgNcCYkmUtJIfxKEbHM9Ax5DE1ByEYxe0AlMh2hFoG-ctlHNuI38Bgj5wpmjdN-OoJcWrIEktV5w -->
 
 RULES — TRAVEL & COMMUNICATION
