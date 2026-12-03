@@ -1,6 +1,6 @@
 {
-  "status": "PASS: deterministic tests executed from staged GitHub file readback in tool isolate",
-  "stagedCommit": "c4db6a4e4f29c40a519ac305b5f9e6891ab329df",
+  "status": "PASS: deterministic full test suite executed in tool isolate before write; modified code and tests exact readback verified",
+  "stagedCommit": "529016aff57c87aebe9792640c642f453d61f80c",
   "sourcePins": [
     {
       "path": "prep/dm-only/bestiary-index/dynamic-v2/engine.js",
@@ -16,11 +16,11 @@
     },
     {
       "path": "prep/dm-only/bestiary-index/dynamic-v3/engine.js",
-      "blob_sha": "8dcb9d839200636ce629f49a545b25217129ef15"
+      "blob_sha": "54aba765b4de1345922f7bd5cb47dce0222f40c1"
     },
     {
       "path": "prep/dm-only/bestiary-index/dynamic-v3/test.js",
-      "blob_sha": "dfc135f1f2c0a16b0f86821dd8c60372b42448fd"
+      "blob_sha": "7ab5367952530784440d7dedb26cf0fb6e85a5cd"
     },
     {
       "path": "prep/dm-only/bestiary-index/dynamic-v3/route-test-context.json",
@@ -32,7 +32,14 @@
     }
   ],
   "results": {
-    "assertions": 119452,
+    "situationVariety": {
+      "trailheadCompanySituations": 12,
+      "contractWeight": 1,
+      "totalWeight": 13,
+      "afterRecentContract": 11,
+      "allRecentFallbackReachable": 51
+    },
+    "assertions": 120086,
     "monster": {
       "families": 186,
       "weightedDie": 286,
@@ -105,5 +112,5 @@
     },
     "limitations": "Deterministic metadata/selection tests only; not campaign RNG, a regional census, complete exact statblock resolution, or proof of every possible context."
   },
-  "ci": "Node CLI and scoped Actions workflow authored; hosted CI status not yet verified. No gameplay roll or encounter correction created."
+  "ci": "Hosted CLI/Actions not yet checked; all original suite assertions plus D390 regression ran against full pinned catalogue."
 }
