@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D390-TRAILHEAD-R3-V-PSYCHIC-BLADE-MISS-BA-PENDING-001",
+  "base_commit": "d142cf35ced55300628f2a4212ff053a59145615",
+  "source_checkpoint": "D390-1701-TRAILHEAD-R3-V-DRUID-SLAIN-ALDREN-VISIBLE-001",
+  "destination_checkpoint": "D390-1701-TRAILHEAD-R3-V-FIRST-BLADE-MISSED-BA-PENDING-001",
+  "source_evidence": "Exact player 'Do exactly that' accepts previous offered ordinary 30ft advance and Psychic Blade attack against visible Aldren, with adjacent Fenar enabling Sneak Attack on hit. V moves 30ft by open road from(50,0) to(80,-5), choosing southern clear line past wagon at(95,5); Aldren(135,10) within60ft, outside 30ft Instinctive Charm range. No cover penalty along chosen clear angle, AC15 Mage Armor. Genuine visible Python secrets receipt a21156b671b10e43fc6a8976f0d16d1d d20face5+9=14 misses AC15, no damage, no Sneak Attack triggered. AS0/1 already, no limited expenditure. V retains unused BA and reaction; movement and Attack action used. Pause before further V choices or NPC turns to preserve opportunity for bonus Psychic Blade after miss, or another legal BA, or end turn. No opponent/companion/civilian moves, spells or time advances beyond current R3 V turn. All other state unchanged.",
+  "pending_action": "D390~17:01+12s Crownsunder NW upland trailhead, R3 V23 turn then Aldren19 C18 F3; green Druid slain0/27 at(100,-5). V(80,-5) HP48/48 AC19, visible on road, movement30 and Attack action used this R3, BA/reaction ready; first Psychic Blade5+9=14 misses Aldren AC15; bonus Psychic Blade eligible under 2014 Soulknife on same turn after Attack action, +9 range60 1d4+4 psychic plus available 2d6 Sneak Attack if hit with F adjacent, outside 30ft Instinctive Charm, no automatic BA or NPC turns, awaiting V decision, AS0/1, HD7 MP7 Sup4 Psi6 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3 sword/Galepierce carried dice delegated. Aldren Enchanter VGM(135,10) visible HP17/40 AC15 Mage Armor; L2 Invisibility ended on failed CON3 save, slots3/1/3/3/2, no concentration, speed30, STR9 DEX14 CON11 INT17 WIS12 CHA11, Int save+6 Wis save+4, DC14 attack+6, PP11, cantrips Friends Mage Hand Mending Message, L1 Charm Person Mage Armor Magic Missile, L2 Hold Person Invisibility Suggestion, L3 Fireball Haste Tongues, L4 Dominate Beast Stoneskin, L5 Hold Monster; Instinctive Charm reaction ready, before hit/miss visible attacker within30ft, WIS DC14, actual eligible alternate target constraints; no auto surrender. F(130,10) adjacent Aldren, HP59/59 THP6 AC16 HD3/6, Rage1/4 active Beast claws, Shift1/3 active Longtooth, MP4/6 CLIMB40, Reckless exposure until next F turn. F adjacent enables V SA against Aldren without disadvantage; Aldren now 55–60ft from V, clear line from V southern road position(80,-5) past wagon; V initial attack missed, Aldren remains17/40. C(75,-15) HP51/51 AC19 HD6 slots4/2/1 CD2 no concentration, has just assisted civilians extinguish outer canvas fire, no casualty, damaged canvas remains. Five civilians unharmed near(85,-10), two escaped coerced laborers PRIVATE, testimony remains evidence not independently authenticated to V. Mara(-5,0) at coach/four healthy horses behind yard. Road east-west y±10, wagons(85,-15),(95,5), northern woods difficult, open east/west. Only Aldren remains active foe, trying to escape, actual choices. Druid slain after corrected surge; prior void Ready shot against Aldren excluded. LR0/6 Tamsin390 accounted Meret1/1. Purse3838gp1sp6cp aggregate unallocated rations9/feed12 D390 allocated, encounter day1/2 cap streak1 skip night occurrence, two road days remaining. Original folio, intact-appearing band, Galepierce, own rope, detached bronze sighting tube V-held (associated object from wayhouse D390~06:30 within preceding6 months); signed Halewood 18000gp4yr2% zero down conditional functioning handover, no debt/helm yet, private provenance unrevealed, no testimony presumption. Station state unchanged, Mara not yet fully briefed. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate link. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D390-TRAILHEAD-R2-CORRECTED-ACTION-SURGE-DRUID-SLAIN-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a21156b671b10e43fc6a8976f0d16d1d",
+        "rolls": [
+          {
+            "id": "D390.trailhead.R3.V.psychic_blade_Aldren",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D390-TRAILHEAD-R3-V-ADVANCE-FIRST-PSYCHIC-BLADE-MISS-001",
+      "accepted": true,
+      "evidence": "Exact player 'Do exactly that' accepts previous offered ordinary 30ft advance and Psychic Blade attack against visible Aldren, with adjacent Fenar enabling Sneak Attack on hit. V moves 30ft by open road from(50,0) to(80,-5), choosing southern clear line past wagon at(95,5); Aldren(135,10) within60ft, outside 30ft Instinctive Charm range. No cover penalty along chosen clear angle, AC15 Mage Armor. Genuine visible Python secrets receipt a21156b671b10e43fc6a8976f0d16d1d d20face5+9=14 misses AC15, no damage, no Sneak Attack triggered. AS0/1 already, no limited expenditure. V retains unused BA and reaction; movement and Attack action used. Pause before further V choices or NPC turns to preserve opportunity for bonus Psychic Blade after miss, or another legal BA, or end turn. No opponent/companion/civilian moves, spells or time advances beyond current R3 V turn. All other state unchanged.",
+      "before": "R3 start V(50,0), action/BA/movement ready, Aldren17/40",
+      "after": "V(80,-5), Attack and movement used, first attack missed, Aldren17/40 unchanged, BA/reaction ready; V decision",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
