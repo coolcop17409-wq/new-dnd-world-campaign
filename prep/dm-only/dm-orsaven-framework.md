@@ -15,7 +15,7 @@ Wychstone now has a substantial independent exploration owner, dm-wychstone-hold
 Orsaven — pacing, connections and reception
 ## On an actual return to Orsaven — ADMIN-QUEST-D388-20261202-01
 
-Cirren’s private visit and Fenar’s West Common hunt concluded Day 370. The separate professional and scholarly companion invitations require their own willing sources on a suitable return. The frontier commission is paid, the conditional bilateral reply awaits onward delivery, and the Coris claim remains unpaid. The northwest Crownsunder trailhead is the current region. See D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001.
+Cirren’s private visit and Fenar’s West Common hunt concluded Day 370. The separate professional and scholarly companion invitations require their own willing sources on a suitable return. The frontier commission is paid, Ossent received the exploratory letter and a substantive reply is pending. The Coris balance was collected D393. Caereth is the current region. See D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-001.
 
 ### Transport inquiry — one decision ahead, not a new travel network
 **Known / played:** the Correspondence is a loose exchange of teachers, schools and libraries, not a central academy. Learned contacts supplied general2014 transport theory; local access inquiry with Mara Help/Guidance yielded11 against12/17/22, none passed. No named qualified caster, permanent circle, sequence, willing operator, available Helm or quoted transport service was found. Keep that failure, not “magic does not exist.” V subsequently declined augmentation/further local inquiry for now (D368-CIRREN-TOBIN-INVITATION-RESPONSE-RELAY-001). Failed11 stands; no fresh d20 or feature spent.
