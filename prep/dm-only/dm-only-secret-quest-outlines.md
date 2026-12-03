@@ -1,6 +1,10 @@
 <!-- Source: Google Doc 12cdmQAxepOHUdMwWK_o4wJMTFBna8A2MYrtoXmSN1cM, tab t.2gercvxhabnl; title: DM ONLY — SECRET QUEST OUTLINES; snapshot revision: AHj4eMQQWUFzX4nqnJE4XD9xIpinX55NSBC93YKWmeqP2puDuVpKRtBC4aPEDUmwBxoHRUaL8bUsJfEYsBeNYHpzMj9KHDsKnqRFdJuvmA -->
 
 DM ONLY — quest index
+## D390 private provenance and strategic-consistency pass — OOC-HALEWOOD-PROVENANCE-D390-001
+
+Player directed a serious logical review of Halewood's origin, former operation, knowledge distribution, national incentives and deal. The fixed answer is now in [the existing Helm owner](dm-helm-teleportation.md), section D390; preserve it without spoiling, adapting it to a player hypothesis, or adding an acquisition obstacle. Historical continuity, 2014 item/spell and NPC-vs-PC recharge, realistic political knowledge and causal exposure, independent evidence, economics, and consequences reviewed. Private G1/G2 PASS for provenance and voluntary return interview; G3 conditional for actual restoration/first use and any future politically informed event. D389 both field objectives recovered and D390 reunion/anchor stand; no new play, roll, debt, transfer, quest requirement, public revelation, or scene advance. Return interview naturally offers the evidence; exact next action remains the live accepted checkpoint. Owner blob d9771c7248a2e46105be39dc893692b5eee99492, verified at commit 7086d814cb868a9890f562beadefece022d1cf0c.
+
 ## Player-directed milestone rebuild — OOC-HELM-EXPEDITION-REDO-D389-001
 
 Player explicitly ordered the expedition redo after the old service entrance allowed immediate discovery of both objectives. Replace the field owner with a developed multi-area progression network, independent objective locations, source-verified finite opposition, keyed hazards/routes and actual signed payoff. Preserve accepted D387 financing and D389 arrival (including Mara's stay, rolls, provisions and rest); supersede only the two subsequent survey/locker discoveries through new immutable correction. G1/G2/G3 scoped review and ordinary shortest-route regression recorded in dm-helm-teleportation.md. No old field map remains active, no new roll or unrelated plot/estate change. This is a design replacement authorized by player, not added difficulty after a valid shortcut. Current live pause will be the corrected exterior; private details unrevealed. Previous D388 review below is provenance only for the superseded site and still-valid journey/companion/finance work.
@@ -11,7 +15,7 @@ Source main 30a61378ccaa7dc3af35834656f8bd199d67aaaa. Saved owner D325; latest a
 
 | Owner | Status | Next actionable opening |
 |---|---|---|
-| dm-helm-teleportation.md / CR-HELM-01 | Recovery ACCEPTED; field design replaced by player-authorized D389 redo, G1/G2 PASS, scoped site G3 PASS subject actual positions/light/gear; working handover conditional. | Resume corrected D389 16:30 wayhouse exterior; preserve Mara and completed travel; new authored progression/encounters only, old locker discovery superseded. |
+| dm-helm-teleportation.md / CR-HELM-01 | Both field objectives recovered in accepted D389 play; D390 private provenance review G1/G2 PASS, repair/handover/first use G3 conditional. | D390 Mara reunion; continue actual pending travel/return, let V investigate provenance voluntarily, honor signed restoration/financing; no mandatory new gate. |
 | dm-cirren-family-mentor.md | First family meeting COMPLETE; guild case UNINTRODUCED. | Only willing correspondence or another actual professional contact can advance these separate threads. |
 | dm-standing-story-directions.md | West Common CLOSED; family refuge UNINTRODUCED. | On an actual conversation about home Fenar may recall the completed hunt; further knowledge needs an actual reply/visit. |
 | dm-covenant-aftercare.md / Mara | Personal research UNINTRODUCED. | Mara’s Orsaven source on a compatible return. Current sketch examination concerns Halewood’s expedition alone. |
