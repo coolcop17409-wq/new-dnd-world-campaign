@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 from automation.recovery_journal import check, digest
 from automation.rng_gate import reject_void, validate_rng
+from automation.npc_scheme_review import verify_for_save as check_npc_review
 
 PREFIX="automation/recovery/chunks/"
 BOUNDARY_DIR="automation/recovery/boundaries/"
@@ -25,10 +26,11 @@ def chunk_path(entry):
     if not matched:raise ValueError("Recovery chunk requires a stable campaign-day request ID")
     return PREFIX+"D"+matched.group("day")+"/"+rid+".json"
 
-def chunk_content(entry):
+def chunk_content(entry, *, npc_pending=()):
     reject_void(entry)
     check({"schema_version":1,"entries":[entry]})
     chunk_path(entry)
+    check_npc_review(entry, npc_pending)
     return json.dumps(entry,indent=2,ensure_ascii=False)+"\n"
 
 # Historical immutable storage-path exception: do not rename original evidence.

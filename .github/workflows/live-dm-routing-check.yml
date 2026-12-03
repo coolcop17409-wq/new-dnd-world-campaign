@@ -8,6 +8,8 @@ on:
       - "runtime/NPC_ACTIVE.md"
       - "automation/build_npc_active.py"
       - "automation/test_npc_active.py"
+      - "automation/npc_scheme_review.py"
+      - "automation/test_npc_scheme_review.py"
       - "runtime/SCENE_CACHE.md"
       - ".github/workflows/live-dm-routing-check.yml"
   pull_request:
@@ -17,6 +19,8 @@ on:
       - "runtime/NPC_ACTIVE.md"
       - "automation/build_npc_active.py"
       - "automation/test_npc_active.py"
+      - "automation/npc_scheme_review.py"
+      - "automation/test_npc_scheme_review.py"
       - "README.md"
       - "AGENTS.md"
       - "campaign/continuity/readme.md"
@@ -53,7 +57,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate actor records and scene visibility
-        run: python3 -m unittest automation.test_npc_active -v
+        run: python3 -m unittest automation.test_npc_active automation.test_npc_scheme_review -v
       - name: Build the scoped NPC packet
         run: python3 automation/build_npc_active.py
       - name: Verify the projection

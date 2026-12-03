@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 from automation.play_handoff import validate
+from automation.npc_scheme_review import check_structure as check_npc_review
 from automation.recovery_journal import check, digest
 
 PATH = 'automation/recovery/active.json'
@@ -143,6 +144,18 @@ def build(journal, request_id, journal_commit, prior_requests, supersessions=Non
         recovery_entries={e['request_id']: digest(e) for e in selected},
         journal_source=dict(commit=journal_commit, path=PATH, digest=digest(journal)),
         prior_request_ids=sorted(prior_ids))
+    reviews = {e['request_id']: copy.deepcopy(e['npc_review']) for e in selected if 'npc_review' in e}
+    if reviews:
+        result['npc_reviews'] = reviews
+    gaps = []
+    for entry in selected:
+        try:
+            check_npc_review(entry)
+        except (TypeError, ValueError, KeyError) as error:
+            gaps.append(dict(request_id=entry["request_id"], source_checkpoint=entry["source_checkpoint"],
+                             destination_checkpoint=entry["destination_checkpoint"], finding=str(error)))
+    if gaps:
+        result["npc_review_gaps"] = gaps
     errors = validate(result)
     if errors:
         raise ValueError(str(errors))

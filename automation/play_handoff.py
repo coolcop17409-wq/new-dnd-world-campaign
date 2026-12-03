@@ -4,7 +4,7 @@ import re
 import sys
 from pathlib import PurePosixPath
 
-PREFIXES = ('campaign/continuity/', 'data/characters/', 'data/estate/',
+PREFIXES = ('campaign/continuity/', 'data/characters/', 'data/estate/', 'data/npcs/',
             'trackers/csv/', 'world/politics/', 'prep/dm-only/')
 
 def validate(batch):

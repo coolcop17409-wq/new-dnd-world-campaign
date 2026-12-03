@@ -11,6 +11,22 @@ This is a storage optimization only, never permission for another player action,
 3. Keep the verified in-conversation tactical packet. On a new chat, read owner checkpoint and `mode.json`, list only the relevant current-day and later `automation/recovery/chunks/D###/` directories since the last verified owner/checkpoint; check exact entries and reconstruct the unverified suffix through checkpoint/dependency links. **If ordering, coverage or an overlapping prior request is ambiguous, do not infer or replay**: consult verified owner receipts/chunk paths narrowly. Avoid bulk retrieval of closed history.
 4. If a GitHub write fails, the action remains accepted in conversation but **not durable** until a verified chunk exists. Report it rather than claiming success or doing an unrelated audit.
 
+### Offscreen scheme receipt on elapsed play
+
+Add `npc_review` to a material time advance or a response with an eligible changed trigger. A new recovery crossing a game day after the D404 cutover requires the field, including a quiet interval with empty checks. A known timed check crossed within a day also requires review. Use the cutoff reached in play, including an early stop for a reachable decision. Use existing `rng_evidence` and event IDs. This private metadata can travel in the same immutable chunk as the scene. Keep it out of player narration.
+
+For example, this **synthetic** receipt belongs to no campaign actor:
+
+```json
+{"through":"D410T16:00","signals":["guild-notice"],"checks":[
+  {"scheme":"example-plan","at":"D410T12:00","previous":"opening","outcome":"acted","basis":"The holder had the original and a willing witness.","event_id":"EXAMPLE-ACTION","next_check":"D412T09:00"}
+]}
+```
+
+Each check names its scheme, actual time, prior receipt (initially `opening`), basis, outcome and next check. For `acted` or `ended`, include an accepted `event_id` in this same original. For `reused`, include `source` in the form `owning/path#ORIGINAL-ID`. For `blocked`, state the missing prerequisite and next check. For `choice`, use the actual pause and specify the reachable decision. Use `closed` for a permanent ending, or `signal` for a real dependency. If the next dependency changes, include its new tag list in the optional `wake_on` field. It takes effect immediately in the pending suffix and posts to the scheme at sync. The effective next date must follow the checked time. A later check in the same chunk uses `REQUEST-ID/1` for its first predecessor, and so on by check position.
+
+Pass any accepted NPC-bearing suffix pending owner posting as `npc_pending` to `chunk_content`. For connector-only play, use the same selection, evidence and verification steps manually and save the original once. A later recovery may resolve a missed wholly offscreen opportunity in a verified elapsed interval. On each backdated check, set `earlier_source` to the original immutable accepted chunk with timed endpoints bracketing the action. Verify it against the corrected active chain and check existing decisions first. A missed reachable choice, ambiguous timing or contradiction holds its dependents for the live DM. Preserve the original and V’s actual pause.
+
 ## A genuine natural sync boundary
 
 Once the user reaches completed combat/significant exploration, qualifying rest, important transaction/NPC or quest milestone, roughly 8–12 substantive changed exchanges, or explicitly pauses/requests sync:

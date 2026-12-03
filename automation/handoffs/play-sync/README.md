@@ -59,3 +59,6 @@ coverage. Superseded requests never apply or prune owners independently.
 ### Recurring NPC effects
 
 For accepted NPC changes, use the original event IDs from the recovery chunk and the field owners in `data/npcs/README.md`. Update indexed profiles, directed relationships, and the affected disclosed or private event/scheme owner once. Preserve the difference between a fact occurring and an individual learning it. Leave concealed notes in `prep/dm-only/npcs/`; use pointers for other domain effects. Keep the existing batch verification and checkpoint-last order.
+
+
+For a time advance, carry the original per-response `npc_review` under its request ID in the batch’s `npc_reviews`. Apply each scheme’s effective next check and last receipt in order, using `automation/npc_scheme_review.py` for replay against the pending suffix. Verify the actual events and knowledge deliveries separately. A missing or malformed clock receipt in an externally saved original also produces `npc_review_gaps` in the assembled request. Check substantive coverage at the original base and accepted suffix. Where coverage is missing, route the exact in-game interval, scheme and outstanding prerequisite to the live DM via the existing private quest handoff. Preserve an already consumed action and any reachable player choice.
