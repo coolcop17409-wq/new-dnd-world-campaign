@@ -245,11 +245,11 @@ Player ruling `ATLAS-SILVERWARD-OFFICIAL-001` adopts the original seven marker c
 | Stone cut on the Silverward cartway | 1113.8 | 234.6 |
 | Silverward Crossing | 1112 | 234 |
 | Vaishnavi ancestral seat | 1106 | 231 |
-| Lady Ysendre Caul’s manor | 1117.8 | 232.6 |
+| Caul’s Mansion | 1117.8 | 232.6 |
 
 The customs branch leaves the coach road at mile 36 from Orsaven. The Silverward cartway begins at mile 48. Beyond the crossing, the foot route to the ancestral seat runs 24 terrain miles west-northwest.
 
-Player ruling `ATLAS-CAUL-VAISHNAVI-001` names the seat **Vaishnavi ancestral seat**, formerly indexed as “Ancestral seat above Silverward”. Its position and foot approach are unchanged. The same ruling authorizes an official pin for **Lady Ysendre Caul’s manor** (Caul’s Mansion). The adopted pin lies north of the Western customs tower, about 10.7 miles in a straight line at the regional scale. The Day 334 coach journey from the tower followed a rough 12-mile approach to the manor’s south gate and took eight hours. The compass placement is an atlas decision. Played journey `D334-TOWER-MANOR-TRAVEL-ARRIVAL-001`.
+Player ruling `ATLAS-CAUL-VAISHNAVI-001` names the seat **Vaishnavi ancestral seat**, formerly indexed as “Ancestral seat above Silverward”. Its position and foot approach are unchanged. The same ruling adopts the official atlas label **Caul’s Mansion** for Lady Ysendre Caul’s walled manor at `[1117.8, 232.6]`, north of the Western customs tower. The played approach from the tower reaches the mansion’s south gate after about 12 rough miles; the coach trip took eight hours. The pin is the official atlas location, not a surveyed coordinate. The mansion was reached again by the same rough road on Day 407.
 
 ### Silverward Mine
 
@@ -271,7 +271,12 @@ Atlas grouping `ATLAS-SILVERWARD-MINE-001` retains both official marker centers 
 
 ## Lost Wayfarer’s Station and Crownsunder access
 
-Player-known approach, site connections and access through Day 404. Atlas review `ATLAS-D404-WAYFARER-001`.
+Player-known approach, site connections and access through Day 407. Atlas review `ATLAS-D404-WAYFARER-001`.
+
+### Official regional pins
+
+Atlas placement `ATLAS-WAYFARER-PINS-001` fixes the regional pins under the player’s atlas-placement instruction. The atlas places the upland trailhead at `[1169, 194]` and Lost Wayfarer’s Station at `[1164, 189]` on the original 1774 × 887 registration. These official atlas positions place them northwest of Caereth along the established 48-road-mile coach approach and the following 12-mile foot approach. They are map locations, not surveyed coordinates. No road or trail alignment is drawn.
+
 
 **Caereth to Lost Wayfarer’s Station.** From Caereth take the trade road northwest for about 48 road miles to the inhabited upland trailhead. This is the last practical point for the coach. The stepped ridge continues about 12 rough miles on foot to the survey wayhouse. The party spent Days 387–388 on the road and a full walking day on the ridge on Day 389. On return, the ridge took Day 390 and the road back to Caereth took Days 391–392. (`D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001`, `D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001`, `D390-392-RETURN-CAERETH-REST-TRAVEL-001`.)
 
@@ -284,6 +289,8 @@ Player-known approach, site connections and access through Day 404. Atlas review
 **Archive tower.** The upper bridge reaches the archive from the west. Carved warnings distinguish the outer records room from the screened instrument alcove. An enclosed stair descends to the dry east landing of the lower waterworks. A separate maintenance shaft provides access to the north ledge of the freight cavern. (`D389-ARCHIVE-ENTRANCE-PICTOGRAMS-INTERPRETED-001`, `D389-LOWER-WATERWORKS-DRY-EAST-LANDING-REACHED-001`, `D389-FREIGHT-SHAFT-NORTH-LEDGE-REACHED-001`.)
 
 **Lower waterworks.** From the western wayhouse apron, a southern service path runs about 180 feet to the waterworks’ west passage. Dry ledges skirt the spring-fed cistern. The east stair connects to the archive, and the lower freight stair reaches the covered mouth of the freight cavern. The party used the west passage to return to the wayhouse on Day 389. (`D389-WATERWORKS-DRAINED-AND-WAYHOUSE-REACHED-001`.)
+
+On Day 407, Huw delivered a signed, bounded work-route clearance to V. It covers the west apron, marked southern path, dry C ledges clear of the sump, the C–D stair, and the accessible archive workroom. The water and sump, broken upper bridge approach, and deeper freight cavern remain outside this clearance. Keep the drain open and recheck conditions; this is not a whole-site safety certification. (Source: `PLAY-REC-D407-WAYFARER-LOWER-ROUTE-BOUNDED-CLEARANCE-HANDOFF-001`.)
 
 **Station freight cavern.** From the archive, descend about 30 feet on fixed iron rungs and follow a roughly 20-foot corridor to the north ledge. The eastern stairs connect the ledge to the freight floor. The lower waterworks also reach the cavern by the freight stair. The party explored these passages on Day 389. (`D389-FREIGHT-SHAFT-NORTH-LEDGE-REACHED-001`, `D389-FREIGHT-GALEPIERCE-AND-FOCUSING-BAND-RECOVERED-001`.)
 
