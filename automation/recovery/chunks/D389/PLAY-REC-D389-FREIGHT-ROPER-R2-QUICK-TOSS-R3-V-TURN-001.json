@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001",
+  "base_commit": "f596a7405f21740bc8c35bc135245cf3098d336e",
+  "source_checkpoint": "D389-1731-FREIGHT-ROPER-R2-V-FENAR-GRAPPLED-001",
+  "destination_checkpoint": "D389-1731-FREIGHT-ROPER-R3-V-FENAR-GRAPPLED-CIRREN-FREED-001",
+  "source_evidence": "Exact player 'Quick Toss, hold action to attack next turn' at R2 V10. Interpret Quick Toss target as physical restraining tendril to rescue Fenar, since prior prompt distinguished it from psychic-immune tendril and body; disclose target choice and actual dart range. V moves20ft from(35,65,15) to open firing angle(55,65,15) between screens, remains elevated, no other spending or movement. BA Quick Toss uses one d8 superiority die4→3, physical dart +9, 20/60 range; target beyond normal20ft, disadvantage, no SA. Genuine ff277775f483ece755bc2f226835c584 d20(10,10)+9=19 misses AC20; tendril remains10HP, no damage. V uses action Ready one main psychic blade against roper body when Fenar next visibly attacks, within60ft and line of effect, authorized D308 Ready exception; no additional AS, no new attack before trigger. Fenar R2 activates Longtooth Shift3→2 (+6THP), remains raging claws; Reckless first STR melee attack cancels restraint disadvantage. BA fangs to tendril8+9=17 misses. V readied psychic blade triggers after Fenar's attack on her turn; 7+9=16 misses AC20, eligible SA had hit, reaction spent. F greataxe against tendril15+8=23 hit d12(11)+7=18 destroys 10HP tendril, frees F, no body damage; F claw1 adv(12,8)+9=21 hit d6(1)+8=9; claw2 adv(10,17)+9=26 hit d6(5)+8=13. R HP64→42, no restraint after F turn, Shift and Rage active. Genuine 385a048c29c9c2cd38857d91a6bc0c7d. R3 R14 replaces severed tendril, attacks F then C: F adv(17,19)+7=26 hit AC16, grapple/restraint; C faces10,5,18 +7=17,12,25, first two miss, third hits AC19. Four total tendril attacks, no V target. Reel: F already within5ft, held in place; pulls C from(60,65,15) toward R(75,35,0) up to25ft along direct line, ending at nearest nonoverlapping floor-adjacent grid space(75,40,0) within5ft; C is supported by tendril during pull, no unsupported fall damage. Bite F adv(10,16)+7=23 hit, 4d8(4,4,3,5)+4=20 piercing, Rage halves10; 6THP lost and 4 actual HP39→35. Genuine 8366a26ed0670a9ee1e37466e5d5f77f. C R3 uses existing SW BA attack own restraining tendril, disadvantage while restrained, (17,17)+8=25 hit, d8(7)+5=12 force destroys tendril, C freed at stable adjacent floor square, no fall or movement/OA, R HP42 unchanged. C action casts radiant Spirit Guardians at level3, slots4/2/2→4/2/1, concentration,15ft aura WIS DC16 3d8 radiant half, allies excluded, no immediate damage from casting. Genuine e8ed3db5977e2478b6d8253a37bd0d0e. R3 V10 pending, full action/BA/move/reaction refreshed. No ceiling creature contact: party not directly below either piercer under current geometry, fixed motionless positions. No new corpse/loot or band recovery. Time approx17:31+18s, no rest/provision changes.",
+  "pending_action": "D389~17:31+18s freight cavern E R3 V10 turn, initiative R14 C13 V10 F5. V(55,65,z15) open upper ledge firing angle, not hidden, full action/BA/movement30/reaction, R about35ft grid/39ft spatial away, dart beyond20 normal range, psychic blade within60. Roper R(75,35,0) HP42/93 AC20, PP16 darkvision60, speed10/climb10, STR18 DEX8 CON17 INT7 WIS16 CHA6, tendril+7 reach50, up to4, grapple/restrain escapeDC15 disadvantage STR checks/saves, Reel25, Bite+7 4d8+4 reach5; one live tendril currently restrains F AC20 HP10 immune psychic/poison; C's tendril severed, regrows next R turn. F(70,40,0) HP35/59 AC16 THP0, grappled/restrained, Rage2/4 active claws, Shift2/3 active Longtooth, MP4 HD6 CLIMB40; Reckless exposure until her R3 turn. C(75,40,0) freed, adjacent R, HP51/51 AC19 HD6 slots4/2/1 CD2, concentrating radiant Spirit Guardians 15ft DC16 3d8 half, R within aura, damage next start R turn or actual entry; SW(75,40,0) active until~17:32, BA+8 1d8+5 force; shield Light bright20 dim20 active until~18:30. Both allies adjacent R, Sneak Attack body legal if V no disadvantage; tendrils immune psychic. V48/48 AC19 HD7 MP7 Sup3/4 Psi6 AS0/1 SW1 PastLife2/3 PsiRecovery1 freeWhispers1 inactive cloak/Luckstone attuned2/3 sword/Galepierce dice delegated. Ledge/shaft/stair/screens/pillars as fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5; PRIVATE piercers(55,20,30)/(80,50,30) HP22 AC15 motionless, no contact. Locker(90,40) band inside unconfirmed visually/unrecovered. LR0/6 Tamsin389 accounted Meret ready1/1. Folio V-held, H destroyed archive instruments intact. P2 phase spider dead, P1 fled Ethereal alive16/32, rope anchored B. Mara with healthy coach/four horses at trailhead12 rough mi, no link. Purse3838gp1sp6cp aggregate rations12/feed16 group6 rations Mara6/16. Halewood signed agreement notes/folio V-held, dormant helm owner-held, conditional18000gp4yr2% zero down on working handover, no debt. Crown paid1800/1800, private Caereth circle known, recognition pending, diplomatic reply outgoing custody last verified, Coris1100 unpaid, Ossent deeds pending, Serpent Dart300 target395, Hessa1000 settled373, BARGE01 Miregate, no Orsaven–Miregate connection. Owner reconciliation pending.",
+  "depends_on": [
+    "PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "ff277775f483ece755bc2f226835c584",
+        "rolls": [
+          {
+            "id": "D389.Freight.R2.V.quick_toss_tendril",
+            "sides": 20,
+            "faces": [
+              10,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "385a048c29c9c2cd38857d91a6bc0c7d",
+        "rolls": [
+          {
+            "id": "D389.Freight.R2.Fenar.shift_fangs",
+            "sides": 20,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.V.readied_psychic_blade",
+            "sides": 20,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.Fenar.greataxe",
+            "sides": 20,
+            "faces": [
+              15
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.Fenar.greataxe_damage",
+            "sides": 12,
+            "faces": [
+              11
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.Fenar.claw1",
+            "sides": 20,
+            "faces": [
+              12,
+              8
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.Fenar.claw1_damage",
+            "sides": 6,
+            "faces": [
+              1
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.Fenar.claw2",
+            "sides": 20,
+            "faces": [
+              10,
+              17
+            ]
+          },
+          {
+            "id": "D389.Freight.R2.Fenar.claw2_damage",
+            "sides": 6,
+            "faces": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8366a26ed0670a9ee1e37466e5d5f77f",
+        "rolls": [
+          {
+            "id": "D389.Freight.R3.R.tendril1.Fenar",
+            "sides": 20,
+            "faces": [
+              17,
+              19
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.R.tendril2.Cirren",
+            "sides": 20,
+            "faces": [
+              10
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.R.tendril3.Cirren",
+            "sides": 20,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.R.tendril4.Cirren",
+            "sides": 20,
+            "faces": [
+              18
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.R.bite.Fenar",
+            "sides": 20,
+            "faces": [
+              10,
+              16
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.R.bite_damage",
+            "sides": 8,
+            "faces": [
+              4,
+              4,
+              3,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "e8ed3db5977e2478b6d8253a37bd0d0e",
+        "rolls": [
+          {
+            "id": "D389.Freight.R3.C.spiritual_weapon_own_tendril",
+            "sides": 20,
+            "faces": [
+              17,
+              17
+            ]
+          },
+          {
+            "id": "D389.Freight.R3.C.spiritual_weapon_tendril_damage",
+            "sides": 8,
+            "faces": [
+              7
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001",
+      "accepted": true,
+      "evidence": "Exact player 'Quick Toss, hold action to attack next turn' at R2 V10. Interpret Quick Toss target as physical restraining tendril to rescue Fenar, since prior prompt distinguished it from psychic-immune tendril and body; disclose target choice and actual dart range. V moves20ft from(35,65,15) to open firing angle(55,65,15) between screens, remains elevated, no other spending or movement. BA Quick Toss uses one d8 superiority die4→3, physical dart +9, 20/60 range; target beyond normal20ft, disadvantage, no SA. Genuine ff277775f483ece755bc2f226835c584 d20(10,10)+9=19 misses AC20; tendril remains10HP, no damage. V uses action Ready one main psychic blade against roper body when Fenar next visibly attacks, within60ft and line of effect, authorized D308 Ready exception; no additional AS, no new attack before trigger. Fenar R2 activates Longtooth Shift3→2 (+6THP), remains raging claws; Reckless first STR melee attack cancels restraint disadvantage. BA fangs to tendril8+9=17 misses. V readied psychic blade triggers after Fenar's attack on her turn; 7+9=16 misses AC20, eligible SA had hit, reaction spent. F greataxe against tendril15+8=23 hit d12(11)+7=18 destroys 10HP tendril, frees F, no body damage; F claw1 adv(12,8)+9=21 hit d6(1)+8=9; claw2 adv(10,17)+9=26 hit d6(5)+8=13. R HP64→42, no restraint after F turn, Shift and Rage active. Genuine 385a048c29c9c2cd38857d91a6bc0c7d. R3 R14 replaces severed tendril, attacks F then C: F adv(17,19)+7=26 hit AC16, grapple/restraint; C faces10,5,18 +7=17,12,25, first two miss, third hits AC19. Four total tendril attacks, no V target. Reel: F already within5ft, held in place; pulls C from(60,65,15) toward R(75,35,0) up to25ft along direct line, ending at nearest nonoverlapping floor-adjacent grid space(75,40,0) within5ft; C is supported by tendril during pull, no unsupported fall damage. Bite F adv(10,16)+7=23 hit, 4d8(4,4,3,5)+4=20 piercing, Rage halves10; 6THP lost and 4 actual HP39→35. Genuine 8366a26ed0670a9ee1e37466e5d5f77f. C R3 uses existing SW BA attack own restraining tendril, disadvantage while restrained, (17,17)+8=25 hit, d8(7)+5=12 force destroys tendril, C freed at stable adjacent floor square, no fall or movement/OA, R HP42 unchanged. C action casts radiant Spirit Guardians at level3, slots4/2/2→4/2/1, concentration,15ft aura WIS DC16 3d8 radiant half, allies excluded, no immediate damage from casting. Genuine e8ed3db5977e2478b6d8253a37bd0d0e. R3 V10 pending, full action/BA/move/reaction refreshed. No ceiling creature contact: party not directly below either piercer under current geometry, fixed motionless positions. No new corpse/loot or band recovery. Time approx17:31+18s, no rest/provision changes.",
+      "before": "R2 V turn R64, F39 restrained, C51 ledge, V48 Sup4.",
+      "after": "R3 V turn R42, F35 restrained shifted/raging, C51 freed adjacent concentrating SG, V48 Sup3 exposed upper ledge.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "trackers/csv/v/v-character.csv",
+        "trackers/csv/fenar/fenar-character.csv",
+        "trackers/csv/cirren/cirren-character.csv",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
