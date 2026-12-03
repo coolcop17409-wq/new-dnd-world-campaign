@@ -33,4 +33,4 @@ Published through Day 386. [Atlas edition and partial Day 404 recovery](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-D404-WAYFARER-20261203080009 | released_UTC=2026-12-03T08:05:44.280Z | result=PARTIAL_GEOGRAPHY_VERIFIED_MASTER_SAVE_FAILED | owner_commit=84aa06704854f3f9f4348f58b47d177f6be15663 | recovery=assets/README.md#wayfarer-publication-recovery
+CAMPAIGN_WRITER | state=ACTIVE | token=ESTATES-D404-20261203 | worker=estates | ops=D388-404 | acquired_UTC=2026-12-03T10:45:07+00:00 | heartbeat_UTC=2026-12-03T10:45:07+00:00 | expires_UTC=2026-12-03T10:55:07+00:00
