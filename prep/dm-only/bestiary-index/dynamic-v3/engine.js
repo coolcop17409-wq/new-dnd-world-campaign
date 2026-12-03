@@ -64,10 +64,70 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
     if(!positive(weight))return {status:"gated",reason:"no_positive_weight",category:target};
     return {status:"eligible",reason:"context_screen_passed; mechanics not yet resolved",category:a?.category??target,weight,situations};
   }
+
+  // D390 player correction: independent motives and recent thematic history,
+  // not just different combatant names. V2 ecology/policy remains pinned.
+  const roleSituationOverlay={
+    independent_armed_company:[
+      ["violent confrontation after a broken independent contract",1,"hostile",[]],
+      ["pursuit of a rival force",1,"conditional",[]],
+      ["retreat from a recent armed attack",1,"conditional",[]],
+      ["taking a defensible crossing by force",1,"hostile",["crossing"]],
+      ["armed raid on a supply wagon with people in danger",2,"hostile",["trade"]],
+      ["seizing a traveler to force another party's compliance",1,"hostile",["trade"]],
+      ["deliberate attack on an occupied roadside camp",1,"hostile",["settled"]],
+      ["armed seizure of an existing defensible position",1,"hostile",["watchpost"]],
+      ["an armed company hunts a specific witness or messenger",1,"hostile",["trade"]],
+      ["an escort fights to extract its wounded from a dangerous approach",1,"conditional",[]],
+      ["armed group searches for a missing member after a failed expedition",1,"conditional",[]],
+      ["a company forcibly recruits people at an inhabited stop",1,"hostile",["settled"]],
+      ["armed rivals fight over possession of an actual recovered object",1,"hostile",["trade"]],
+      ["a company defends its camp from an independently grounded attacker",1,"conditional",[]]
+    ],
+    coercive_escort:[
+      ["armed coercion at a credible location",1,"hostile",[]],
+      ["violent attempt to abduct a specified person",1,"hostile",[]],
+      ["escort attacked by independent rescuers",1,"conditional",[]],
+      ["captives attempt escape during an armed transfer",2,"conditional",["trade"]],
+      ["armed escort threatens witnesses to a serious offense",1,"hostile",["settled"]],
+      ["escorting a prisoner through an independently dangerous area",1,"conditional",[]]
+    ],
+    criminal_robbery:[
+      ["robbery in progress",1,"hostile",[]],
+      ["armed thieves trying to escape a pursuit",1,"conditional",[]],
+      ["armed raiders try to steal a cart carrying vital provisions",1,"hostile",["trade"]],
+      ["attackers attempt to silence a witness after a violent theft",1,"hostile",["settled"]],
+      ["a traveling gang lays an ambush for a particular valuable shipment",1,"hostile",["trade"]],
+      ["a group attempts to rescue an accomplice from a pursuing party",1,"conditional",[]]
+    ]
+  };
+  function situationTheme(s){
+    const label=String(s).replace(/ \[(?:hostile|conditional|nonhostile|material_hazard)\]$/,"").toLowerCase();
+    if(/contract|wage|paymaster|unpaid|sworn obligation|violent dispute/.test(label))return "contract_payment_dispute";
+    if(/raid|robbery|theft|thieves|steal|shipment|valuable shipment/.test(label))return "raid_theft";
+    if(/abduct|captiv|prisoner|recruit|seizing a traveler|coercion|detained/.test(label))return "coercion_captivity";
+    if(/witness|messenger/.test(label))return "targeted_person";
+    if(/crossing by force|defensibl|watch position|existing position|roadside camp|defends its camp/.test(label))return "territorial_assault";
+    if(/wounded|rescu|missing member|failed expedition|liberate/.test(label))return "rescue_recovery";
+    if(/pursu|retreat|desert|fugitive|reconnaissance/.test(label))return "pursuit_escape";
+    if(/recovered object/.test(label))return "contested_discovery";
+    return label;
+  }
+  function variety(situations,c){
+    const rows=arr(situations.rows);
+    const recent=new Set([...arr(c.recentThemes),...arr(c.recentSituations).map(situationTheme)]);
+    const fresh=rows.filter(s=>!recent.has(situationTheme(s.label??s.id)));
+    // Keep a genuinely constrained profile reachable; do not manufacture
+    // a new event, replace a fixed actor, or reroll an already drawn result.
+    const selected=fresh.length?fresh:rows;
+    return table(selected.map(({from,to,...s})=>({...s,theme:situationTheme(s.label??s.id)})));
+  }
+
   function variant(r,weight,situations,c){
+    situations=variety(situations,c);
     return {id:r.ref,ref:r.ref,group:r.group,family:r.family,cr:r.cr,role:r.role,weight,
       type:r.type,species:r.species,habitatConfidence:r.habitatConfidence,origin:admit(c,r)?.origin??r.origin,
-      affiliation:admit(c,r)?.affiliation??null,explicitWeight:!!admit(c,r),situations:situations.rows.map(({id,weight,hostility,requires})=>({id,weight,hostility,requires:requires??[]}))};
+      affiliation:admit(c,r)?.affiliation??null,explicitWeight:!!admit(c,r),situations:situations.rows.map(({id,weight,hostility,requires,theme})=>({id,weight,hostility,requires:requires??[],theme}))};
   }
   const sitKey=s=>s.id+" ["+s.hostility+"]";
   function situationsFor(variants){
@@ -126,7 +186,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
       if(!has(c,t.all)||!any(c,t.any))continue;
       const rolePopulation=arr(c.population).find(x=>x.family==="role:"+t.id);
       if(rolePopulation?.weight===0)continue;
-      const ss=b.scenarioRows(t.situations,c);
+      const ss=b.scenarioRows(roleSituationOverlay[t.id]??t.situations,c);
       if(!ss.sides)continue;
       const allowed=new Set(t.roles);
       if(casterFamilies.has(t.id))allowed.add("caster");
@@ -143,7 +203,7 @@ function createEncounterEngineV3(policy, pinnedV2Code) {
       a.reason=genericReached.has(r.ref)?"positive path via compatible local role family":"no compatible grounded role family";
     }
     if(!["monster","humanoid"].includes(category)){
-      const basePlan=b.plan([],c,category);rows=basePlan.rows.map(r=>({...r,variants:[]}));
+      const basePlan=b.plan([],c,category);rows=basePlan.rows.map(r=>({...r,variants:[],situations:variety(r.situations,c)}));
     }
     const ranges=table(rows.filter(Boolean)),selectedRefs=new Set(ranges.rows.flatMap(f=>arr(f.variants).map(v=>v.ref)));
     for(const a of audit)if(a.status==="eligible")a.status=selectedRefs.has(a.ref)?"eligible_anchor":"eligible_other_category_or_support";
