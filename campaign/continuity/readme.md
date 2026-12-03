@@ -33,4 +33,4 @@ Published through Day 386. [Atlas edition and partial Day 404 recovery](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=NPC-AUDIT-1796318197356 | released_UTC=2026-12-03T17:17:08.983Z | result=VERIFIED | owner_commit=4f9fe83489c3b8222f696aaad547b77ea0742179 | recovery=data/npcs/README.md
+CAMPAIGN_WRITER | state=ACTIVE | token=NPC-UNMET-1796318883921 | worker=owner-directed-admin | operation=NPC-UNMET-01 | acquired_UTC=2026-12-03T17:28:03.921Z | heartbeat_UTC=2026-12-03T17:28:03.921Z | expires_UTC=2026-12-03T17:38:03.921Z | recovery=prep/dm-only/npcs/contact.csv
