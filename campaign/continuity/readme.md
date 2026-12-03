@@ -17,7 +17,7 @@ Mode-specific fallback, prior-request discovery, supersession, retries and verif
 
 ## Owning records
 - `campaign/continuity/campaign-state.md`: sole current pause and V pending action; `session-log.md`: recent accepted history; `archive/`: closed evidence
-- `rules*.md`: mechanics; `quests.md`, `npcs.md`, `inventory.md`: progress, actor knowledge and shared custody
+- `rules*.md`: mechanics; `quests.md`: progress; `inventory.md`: custody. `data/npcs/README.md` routes recurring identities, relationships, plans and events; `npcs.md` and the contact register retain dated evidence and unmigrated fields. `runtime/NPC_ACTIVE.md` is a generated scene lookup.
 - `trackers/csv/{v,cirren,fenar}/` + `data/characters/events.csv`: personal baselines and posted changes
 - `trackers/csv/property/` + `data/estate/`: property/finances; `trackers/csv/magic-shops/`: dealers, stock and turnover
 - `world/politics/`: world canon; `prep/dm-only/`: unplayed secrets and source-eligible scene outlines

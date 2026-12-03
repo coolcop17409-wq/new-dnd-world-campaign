@@ -1,0 +1,20 @@
+# Rusk
+
+**Focus.** At Blackthorn during the week ending D404.
+
+**Identity and motivation.** Values a settled guard post on voluntarily agreed terms.
+
+**Resources and relationships.** Works for Tamsin. Brother of Torren and an old companion of V.
+
+**Knowledge.** Met Elara in person during the visit and knows the stories actually shared.
+
+**Concessions and boundaries.** Can work his ordinary post. Joining another expedition requires his assent.
+
+**History and development.** Accepted the posting and arrived with Torren D261.
+
+**Independent next move, conditional.** Continue his own work and relationships at the Hold.
+
+## Evidence
+
+- `campaign/continuity/npcs-contact-register.md`
+- `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json` · `D397-404-BLACKTHORN-WEEK-TOUR-INTRODUCTIONS-AND-HOUSEHOLD-001`

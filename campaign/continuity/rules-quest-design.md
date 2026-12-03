@@ -227,3 +227,7 @@ Do not rewrite every outline in one run, append the same verdict on an unchanged
 
 ## Failure patterns to reject
 Railroading; illusory choices; endlessly withheld answers; escalation by uncaused threats; contrived universal conspiracies; reactive cheating; redundant scenes; empty endings; unrequested expansion that crowds out imminent work; and preparation that never reaches play. Review is useful only when it improves a playable opportunity or resolves a material defect.
+
+## Recurring characters in quest development
+
+Use `data/npcs/README.md` and the scoped private NPC index at `prep/dm-only/npcs/README.md`. Before a consequential arc is ready, identify which people would act even without V, their own success conditions, reachable knowledge, limited means, rivals and the changes they can survive or suffer. Give companions and allies interests and personal relationships outside the present commission. Carry prior concessions, defeats and spent resources into the next outline. Link new private actor/plan material by stable ID. Keep dates as eligibility checks and alternative outcomes in prep until live adjudication or verified accepted evidence.

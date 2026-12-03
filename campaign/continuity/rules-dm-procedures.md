@@ -138,3 +138,17 @@ V says "Fenar should have climb speed from the last long rest and can stealthily
 I will get some stretchers", then challenges needless second stealth roll "wait why did fenar have to roll stealth again? didn’t she roll a 22 earlier". Established Fenar Bestial Soul CLIMB40 and prior genuine stealth22 vs scout21 are retained. DM retracted unexecuted '1' roll and shout (not real/accepted). V's stretcher fetch and Fenar's rooftop nonlethal attempt authorized but not yet completed; no new rolls, patients transported, injury, funds or feature spent.
 
 These preserve the accepted local outcome and genuine prior rolls; they do not resolve future enemy actions or authorize new V actions. Subsequent accepted roof rescue and laboratory return are in SESSION_LOG.
+
+## Significant recurring NPC encounters
+
+Before speaking or deciding for a consequential NPC in a significant encounter, answer these seven questions privately from the relevant profile, relationships, original events and eligible private dossier. The live DM owns this gate.
+
+1. What does this person want here, and what are they trying to achieve in their own life?
+2. What have they actually done since the last appearance? Distinguish an agreed plan, an attempted action and a completed result.
+3. What do they know about V, how did they learn it, and what do they merely suspect or misunderstand?
+4. What can they willingly concede, on what terms, and with whose authority?
+5. What will they refuse even on an excellent Persuasion roll?
+6. If V never intervenes, what feasible next step could they take with their actual time, people and resources?
+7. Which specific previous interaction with V changed their outlook or conduct? For a first meeting, use their actual prior information. Where a change is unestablished, leave it open.
+
+Use scope and depth from `data/npcs/README.md`. Pull the one missing fact if it affects the interaction. Keep answers and undisclosed motives out of narration. Carry them forward within the same conversation. Give the person their own voice, a concrete action or concern, and room to disagree. An ordinary greeting needs no seven-part audit. At material time skips, check eligible independent actions even when V goes elsewhere. Use the existing RNG, recovery and handoff procedure.

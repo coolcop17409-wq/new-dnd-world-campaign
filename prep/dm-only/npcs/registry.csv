@@ -1,0 +1,5 @@
+npc_id,name,tier,role,profile,evidence_path,lookup
+western-commissioner,Field Commissioner Rhelka Soud,S,Western Program commander,prep/dm-only/npcs/western-commissioner.md,prep/dm-only/veyr-western-program-field-operations-dm-only.md,Field Commissioner Rhelka Soud
+pale-chancellor,Pale Chancellor,S,Deathless peer,prep/dm-only/npcs/pale-chancellor.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,Pale Chancellor
+amber-exarch,Amber Exarch,S,Mortuary peer,prep/dm-only/npcs/amber-exarch.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,Amber Exarch
+program-physician,Director-Physician Corven Nask,S,Western Program research director,prep/dm-only/npcs/program-physician.md,prep/dm-only/long-arc-two-antagonists-dm-only.md,Director-Physician Corven Nask

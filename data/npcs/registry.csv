@@ -1,0 +1,162 @@
+npc_id,name,tier,role,profile,evidence_path,lookup
+a-02,A-02,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,A02
+a-03,A-03,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json,A03
+a-04,A-04,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,A-04
+voss,Aldren Voss,B,Western Customs Tower steward,data/npcs/profiles/voss.md,campaign/continuity/npcs.md,Aldren Voss
+amabel-stroud,Amabel Stroud,C,Artifact conservator,,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json,Amabel Stroud
+ansel-brigg,Ansel Brigg,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Ansel Brigg
+anwen-marlowe,Anwen Marlowe,C,Iven’s sister,,campaign/continuity/npcs.md,Anwen Marlowe
+aven,Aven,B,Former A-01 and voluntary guest,data/npcs/profiles/aven.md,campaign/continuity/npcs.md,Aven
+borrik-flintmantle,Borrik Flintmantle,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Borrik Flintmantle / Nessa Calder
+bracken,Bracken,C,Contact register · Day171 royal mews — revealed contacts,,campaign/continuity/npcs-contact-register.md,Bracken
+bram,Bram,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Bram and Corin
+bram-salvage-worker,Bram (salvage worker),C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Garrick Fen / salvage Bram
+brannic-rell,Brannic Rell,C,Graven captive,,campaign/continuity/npcs.md,Brannic Rell
+brigga-thorne,Brigga Thorne,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Brigga Thorne
+brunna-halvek,Brunna Halvek,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Brunna Halvek
+councillor,Caereth royal security councillor,B,Crownsunder official,data/npcs/profiles/councillor.md,automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json,Caereth royal security councillor
+captain-aldric,Captain Aldric,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Captain Aldric / Tomas
+captain-venn,Captain Venn,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Captain Venn
+cassian-merrow,Cassian Merrow,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Cassian Merrow / Hadrik Vennor
+cirren,Cirren Seventh,A,Concord investigator and Knowledge cleric,data/npcs/profiles/cirren.md,campaign/continuity/npcs.md,Cirren Seventh
+constable-brina-duntry,Constable Brina Duntry,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Constable Brina Duntry
+corin,Corin,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Bram and Corin
+coris,Coris Tallen,B,Scholarly fund agent,data/npcs/profiles/coris.md,automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json,Coris Tallen
+corvin-dast,Corvin Dast,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Corvin Dast
+dagna-muir,Dagna Muir,C,Historical surveyor,,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json,Dagna Muir
+darric,Darric,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Darric
+darya-kess,Darya Kess,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Darya Kess
+davin-ketter,Davin Ketter,C,Contact register · House Vaishnavi / Crownsunder contacts,,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Davin
+derrick-vane,Derrick Vane,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Derrick Vane
+dorr,Dorr,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Hedda Rook / Dorr
+dorrik,Dorrik Raukhar,A,Fenar’s father,data/npcs/profiles/dorrik.md,trackers/csv/fenar/fenar-roleplay.csv,Dorrik Raukhar
+drevik-vexler,Drevik Vexler,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Drevik Vexler
+durn-halvek,Durn Halvek,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Neralis Vey / Durn Halvek / Edric Voss
+e-varrick,E. Varrick,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,E. Varrick
+edda-renn,Edda Renn,C,Contact register · Day171 royal mews — revealed contacts,,campaign/continuity/npcs-contact-register.md,Edda Renn
+edmund-master-halden,Edmund (Master) Halden,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Edmund (Master) Halden
+edric,Edric Vale,B,Nightglass steward,data/npcs/profiles/edric.md,campaign/continuity/npcs-contact-register.md,Edric Vale
+edric-voss,Edric Voss,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Neralis Vey / Durn Halvek / Edric Voss
+elden-moorwick,Elden Moorwick,B,River freight factor,data/npcs/profiles/elden-moorwick.md,campaign/continuity/npcs.md,Elden Moorwick
+elena-tallow,Elena Tallow,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Elena Tallow
+elias-thorne,Elias Thorne,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json,Elias
+elira-sorn,Elira Sorn,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Elira Sorn
+esgar-culp,Esgar Culp,B,Commercial underwriter,data/npcs/profiles/esgar-culp.md,campaign/continuity/npcs.md,Esgar Culp
+fenar,Fenar Raukhar,A,"Companion, hunter and protector",data/npcs/profiles/fenar.md,trackers/csv/fenar/fenar-roleplay.csv,Fenar Raukhar
+finn,Finn,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Finn
+garran-peth,Garran Peth,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Garran Peth
+garrick-fen,Garrick Fen,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Garrick Fen / salvage Bram
+garrick-voss,Garrick Voss,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Garrick Voss
+garron-merrow-expedition,Garron (Merrow expedition),C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Holt / Senn / Garron / Pell
+garron-holt,Garron Holt,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Garron Holt
+gethin-roake,Gethin Roake,C,Structural engineer,,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json,Gethin Roake
+grik,Grik,C,Contact register · House Vaishnavi / Crownsunder contacts,,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Grik
+grummek,Grummek,B,Galeb duhr and local ally,data/npcs/profiles/grummek.md,campaign/continuity/npcs-contact-register.md,Grummek
+hadrik-vennor,Hadrik Vennor,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Cassian Merrow / Hadrik Vennor
+halia-mercer,Halia Mercer,C,Independent mining assayer,,campaign/continuity/npcs-contact-register.md,Halia Mercer
+harl-tern,Harl Tern,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Harl Tern
+harrowgate-manager,Harrowgate manager,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Harrowgate manager / runner
+harrowgate-runner,Harrowgate runner,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Harrowgate manager / runner
+hedda-rook,Hedda Rook,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Hedda Rook / Dorr
+hedra,Hedra Raukhar,A,Raukhar family matriarch,data/npcs/profiles/hedra.md,campaign/continuity/npcs.md,Hedra
+hessa,Hessa Marr,B,Silverward steward,data/npcs/profiles/hessa.md,campaign/continuity/npcs.md,Hessa Marr
+hesta-brindle,Hesta Brindle,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Hesta Brindle
+hobb,Hobb,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Kellan / Hobb
+holt-merrow-expedition,Holt (Merrow expedition),C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Holt / Senn / Garron / Pell
+huw,Huw,B,Independent clearance-team leader,data/npcs/profiles/huw.md,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json,Huw
+idra-fenlock,Idra Fenlock,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Idra Fenlock
+imani-chalk-c-47,Imani Chalk C-47,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Imani
+irena-salk,Irena Salk,C,Watch lieutenant,,campaign/continuity/npcs.md,Irena Salk
+isbet-trench,Isbet Trench,C,Contact register · Day171 royal mews — revealed contacts,,campaign/continuity/npcs-contact-register.md,Isbet Trench [Day171 Miregate inquiry]
+isen-dareth,Isen Dareth,C,Halewood’s former colleague,,automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json,Isen Dareth
+iven-marlowe,Iven Marlowe,C,Deceased Rethwyn steward,,campaign/continuity/npcs.md,Iven Marlowe
+ivenna,Ivenna,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Ivenna / visiting Ilvaran fiddler
+joran-dask,Joran Dask,C,Independent escort captain,,campaign/continuity/npcs.md,Joran Dask
+joren-ashford,Joren Ashford,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Joren Ashford
+joric,Joric,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Marta Dunrick / Joric
+keepers-of-the-last-road-unnamed,Keepers of the Last Road (unnamed),C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Keepers of the Last Road (unnamed)
+kellan,Kellan,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Kellan / Hobb
+kessa,Kessa Raukhar,A,Fenar’s second sister,data/npcs/profiles/kessa.md,trackers/csv/fenar/fenar-roleplay.csv,Kessa Raukhar
+elara,Lady Elara Rethwyn,A,"House head, spouse and political representative",data/npcs/profiles/elara.md,campaign/continuity/npcs.md,Lady Elara Rethwyn
+lady-maelin-carrow,Lady Maelin Carrow,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Lady Maelin Carrow
+caul,Lady Ysendre Caul,S,Regent and conditional political counterpart,data/npcs/profiles/caul.md,campaign/continuity/npcs.md,Lady Ysendre Caul
+lethra-ferrel,Lethra Ferrel,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Lethra Ferrel
+lieutenant-ilyse-marrowick,Lieutenant Ilyse Marrowick,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Lieutenant Ilyse Marrowick
+liora,Liora,A,Tobin’s mother and Cirren’s former wife,data/npcs/profiles/liora.md,campaign/continuity/npcs-contact-register.md,Liora
+lord-edric-belgrave,Lord Edric Belgrave,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Lord Edric Belgrave / Master Pell
+severin,Lord Severin,A,Nightglass house head and association member,data/npcs/profiles/severin.md,campaign/continuity/npcs-contact-register.md,Lord Severin
+lower-works-chief-keeper,Lower Works chief keeper,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Lower Works chief keeper
+lysa-marr,Lysa Marr,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Lysa Marr
+madame-velvet,Madame Velvet,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Madame Velvet
+maera,Maera Raukhar,A,Fenar’s mother,data/npcs/profiles/maera.md,trackers/csv/fenar/fenar-roleplay.csv,Maera Raukhar
+magistrate-elwin,Magistrate Elwin,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Magistrate Elwin
+mara,Mara Venn,A,Antiquarian and expedition director,data/npcs/profiles/mara.md,campaign/continuity/npcs.md,Mara Venn
+marta-dunrick,Marta Dunrick,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Marta Dunrick / Joric
+marta-ell,Marta Ell,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Marta Ell
+master-bell,Master Bell,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Master Bell
+master-fenwick,Master Fenwick,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Master Fenwick
+master-pell,Master Pell,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Lord Edric Belgrave / Master Pell
+master-weller,Master Weller,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Master Weller
+mathis-quenwood,Mathis Quenwood,B,Convicted Orsaven antagonist,data/npcs/profiles/mathis-quenwood.md,campaign/continuity/npcs.md,Mathis Quenwood
+maud-rennick,Maud Rennick,B,Labor forewoman,data/npcs/profiles/maud-rennick.md,campaign/continuity/npcs.md,Maud Rennick
+meret,Meret Halwick,B,River estates’ chief steward,data/npcs/profiles/meret.md,campaign/continuity/npcs.md,Meret Halwick
+mistress-ada-lorne,Mistress Ada Lorne,C,Cedarstep receiving clerk,,campaign/continuity/npcs.md,Mistress Ada Lorne
+mistress-heddle,Mistress Heddle,C,Contact register · Day170–171 Orsaven local people — revealed during played investigation,,campaign/continuity/npcs-contact-register.md,Mistress Heddle
+nalia-sedgewick,Nalia Sedgewick,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Nalia Sedgewick
+navek-strum,Navek Strum,C,Graven captive,,campaign/continuity/npcs.md,Navek Strum
+nellis-ward,Nellis Ward,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Orren Pike / Nellis Ward / Tilda Brunt
+neralis-vey,Neralis Vey,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Neralis Vey / Durn Halvek / Edric Voss
+neris-brantell,Neris Brantell,B,Independent grain factor,data/npcs/profiles/neris-brantell.md,campaign/continuity/npcs.md,Neris Brantell
+nessa-calder,Nessa Calder,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Borrik Flintmantle / Nessa Calder
+nib,Nib,C,Contact register · House Vaishnavi / Crownsunder contacts,,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Nib
+nimble-wickett,Nimble Wickett,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Nimble Wickett
+north-quay-joiners-buyer-unnamed,North Quay Joiners' buyer (unnamed),C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,North Quay Joiners' buyer (unnamed)
+nyla,Nyla Raukhar,A,Fenar’s youngest sister,data/npcs/profiles/nyla.md,trackers/csv/fenar/fenar-roleplay.csv,Nyla Raukhar
+odran-vale,Odran Vale,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json,Odran
+ophira,Ophira Drel,B,Antiquarian and commercial contact,data/npcs/profiles/ophira.md,campaign/continuity/npcs-contact-register.md,Ophira Drel
+oren-vask,Oren Vask,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Oren Vask
+orlo-brenn,Orlo Brenn,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Tavin Kress / Orlo Brenn
+orren-pike,Orren Pike,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Orren Pike / Nellis Ward / Tilda Brunt
+pell-merrow-expedition,Pell (Merrow expedition),C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Holt / Senn / Garron / Pell
+pellam-greave,Pellam Greave,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Pellam Greave
+pellin-arkwright,Pellin Arkwright,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Pellin Arkwright
+perrin-gorse,Perrin Gorse,C,Contact register · Day171 royal mews — revealed contacts,,campaign/continuity/npcs-contact-register.md,Perrin Gorse
+petronel-clove,Petronel Clove,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Petronel Clove
+pevra-solm,Pevra Solm,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Sovra Lint / Esgar Culp / Pevra Solm
+pippa,Pippa,C,Contact register · House Vaishnavi / Crownsunder contacts,,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Pippa
+quillan,Quillan,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Quillan
+recent-scarred-courier-unnamed,Recent scarred courier (unnamed),C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Recent scarred courier (unnamed)
+reeve-anessa-vord,Reeve Anessa Vord,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Reeve Anessa Vord / Superintendent Ilyan Rell
+halewood,Rennic Halewood,B,Instrument scholar and creditor,data/npcs/profiles/halewood.md,automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json,Rennic Halewood
+rook,Rook (nickname),C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Rook (nickname)
+crownsunder-ruler,Ruler of Crownsunder,S,Sovereign of Crownsunder,data/npcs/profiles/crownsunder-ruler.md,world/politics/human-states.md,Ruler of Crownsunder
+ossent-ruler,Ruler of Ossent,S,Sovereign of Ossent,data/npcs/profiles/ossent-ruler.md,world/politics/human-states.md,Ruler of Ossent
+rusk,Rusk,B,Blackthorn guard and former companion,data/npcs/profiles/rusk.md,campaign/continuity/npcs-contact-register.md,Rusk
+sabine,Sabine Okoro,B,Concord associate,data/npcs/profiles/sabine.md,campaign/continuity/npcs-contact-register.md,Sabine Okoro
+saffi,Saffi Calder,B,Independent traveling merchant,data/npcs/profiles/saffi.md,campaign/continuity/npcs-contact-register.md,Saffi Calder
+saint-orlan-s-staff,Saint Orlan's staff,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Saint Orlan's staff
+sela-durn,Sela Durn,C,Rethwyn rural keeper,,campaign/continuity/npcs.md,Sela Durn
+sella,Sella,C,Contact register · House Vaishnavi / Crownsunder contacts,,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Sella
+senn-merrow-expedition,Senn (Merrow expedition),C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Holt / Senn / Garron / Pell
+ser-aldric-voss,Ser Aldric Voss,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Ser Aldric Voss
+desen,Sergeant Rill Desen,B,Orsaven Watch sergeant,data/npcs/profiles/desen.md,campaign/continuity/npcs.md,Sergeant Rill Desen
+silk-market-proprietor,Silk-market proprietor,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Silk-market proprietor / collector
+sister-rowena-dace,Sister Rowena Dace,C,Larchwater records custodian,,campaign/continuity/npcs.md,Sister Rowena Dace
+sovra-lint,Sovra Lint,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Sovra Lint / Esgar Culp / Pevra Solm
+superintendent-ilyan-rell,Superintendent Ilyan Rell,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Reeve Anessa Vord / Superintendent Ilyan Rell
+tamsin,Tamsin Brack,A,Blackthorn steward,data/npcs/profiles/tamsin.md,campaign/continuity/npcs.md,Tamsin Brack
+tavian-brune,Tavian Brune,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Tavian Brune
+tavin-kress,Tavin Kress,C,Contact register · House Vaishnavi / Crownsunder contacts,,campaign/continuity/npcs-contact-register.md,Tavin Kress / Orlo Brenn
+teren-malric,Teren Malric,C,Ossent comptroller,,campaign/continuity/npcs.md,Teren Malric
+tessa-morwyn,Tessa Morwyn,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Tessa
+thornmere-custodians-physician,Thornmere custodians/physician,C,"Contact register · Early campaign, ancestry and Thornmere",,campaign/continuity/npcs-contact-register.md,Thornmere custodians/physician
+three-sedgewick-attackers,Three Sedgewick attackers,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Three Sedgewick attackers
+thyra,Thyra Raukhar,A,Fenar’s eldest sister,data/npcs/profiles/thyra.md,trackers/csv/fenar/fenar-roleplay.csv,Thyra Raukhar
+tilda-brunt,Tilda Brunt,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Orren Pike / Nellis Ward / Tilda Brunt
+tobin,Tobin,A,Cirren’s son,data/npcs/profiles/tobin.md,campaign/continuity/npcs-contact-register.md,Tobin
+tomas,Tomas,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Captain Aldric / Tomas
+torren,Torren,B,Blackthorn ranger and former companion,data/npcs/profiles/torren.md,campaign/continuity/npcs-contact-register.md,Torren
+ulric-pendle-c-48,Ulric Pendle C-48,C,"Contact register · Early campaign, ancestry and Thornmere",,automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json,Ulric
+unnamed-carter,Unnamed carter,C,Contact register · Day171 royal mews — revealed contacts,,campaign/continuity/npcs-contact-register.md,Unnamed carter
+unnamed-priest-mentor,Unnamed priest mentor,C,Contact register · Orsaven family and Saint Orlan's inquiry,,campaign/continuity/npcs-contact-register.md,Unnamed priest mentor
+visiting-ilvaran-fiddler,visiting Ilvaran fiddler,C,"Contact register · Orsaven civic, commercial and leisure contacts",,campaign/continuity/npcs-contact-register.md,Ivenna / visiting Ilvaran fiddler

@@ -1,3 +1,5 @@
+import json
+import re
 import unittest
 from pathlib import Path
 
@@ -27,10 +29,14 @@ class LiveDMContractTests(unittest.TestCase):
         self.assertIn("remain authoritative",index)
     def test_region_brief_still_distinguishes_play_and_prep(self):
         brief=read("runtime/REGION_PREP.md")
-        self.assertIn("Sedgecross",brief)
-        self.assertIn("not accepted",brief.lower())
-        self.assertIn("D282",brief)
-        self.assertIn("immutable",brief.lower())
+        # Regional content rotates. Verify the acceptance boundary against its source.
+        pin = re.search(r"Latest accepted (\S+) · (automation/recovery/chunks/[^\s]+\.json)", brief)
+        self.assertIsNotNone(pin, "The region brief needs its accepted recovery source")
+        chunk = json.loads(read(pin.group(2)))
+        self.assertEqual(chunk["mode"], "accepted_play")
+        self.assertEqual(chunk["destination_checkpoint"], pin.group(1))
+        self.assertRegex(brief.lower(), r"(?:unaccepted|not accepted|unintroduced|unplayed)")
+        self.assertIn("nonauthoritative",brief.lower())
     def test_optional_diagnostics_only_metadata(self):
         code=read("automation/fastplay_diagnostics.py")
         self.assertIn("explicit_user_or_local_tool_trace_only",code)

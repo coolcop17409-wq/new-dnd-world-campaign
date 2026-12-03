@@ -55,3 +55,7 @@ use the verified supersession procedure in `automation/recovery/README.md`.
 Keep both payloads immutable and include the retired request in discovery;
 `--supersessions` requires exact main receipt bindings and identical event
 coverage. Superseded requests never apply or prune owners independently.
+
+### Recurring NPC effects
+
+For accepted NPC changes, use the original event IDs from the recovery chunk and the field owners in `data/npcs/README.md`. Update indexed profiles, directed relationships, and the affected disclosed or private event/scheme owner once. Preserve the difference between a fact occurring and an individual learning it. Leave concealed notes in `prep/dm-only/npcs/`; use pointers for other domain effects. Keep the existing batch verification and checkpoint-last order.

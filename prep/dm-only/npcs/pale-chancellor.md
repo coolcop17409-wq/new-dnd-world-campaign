@@ -1,0 +1,28 @@
+# Pale Chancellor
+
+**Focus.** Separate occult record room and defended phylactery in fixed prep. A present-day report identifying V is unverified.
+
+**Identity and voice.** Old court peer and occult archivist. Civil role and monstrous nature have separate revelation gates.
+
+**Beliefs, desires and vulnerabilities.** Values continuity of memory and exclusive control of admission to immortality. Believes coerced identity can be used to bind others.
+
+**Objectives and ambition.** Secure authenticated dynastic material and retain control over those admitted to the peerage.
+
+**Resources and obligations.** Separate facility, records and limited ritual apparatus. No access to Caul’s estate by default.
+
+**Knowledge and its limits.** Knows archival references. Personal recognition by Caul has not traveled to him. The proposed binding effect is unproved.
+
+**Concessions and boundaries.** May bargain over access or competing privileges. A truce can serve his interests while his coercive ambition persists.
+
+**History and development.** V heard the title and role from Caul. No contemporary encounter, completed rite or new deployment.
+
+**Independent next move, conditional.** Without V pursue existing records and patrons. Any attempt involving this claimant needs credible identification, means and opportunity.
+
+## Opposition
+
+A successful binding or durable control of peers would be a victory on his own terms. Opponents can free the actual captive, deny required material, destroy the prepared apparatus or expose the project. A final personal defeat must address the real phylactery under 2014 rules. A broken project stays broken. His secrecy can leave him acting on obsolete information.
+
+## Evidence
+
+- `prep/dm-only/long-arc-two-antagonists-dm-only.md`
+- `prep/dm-only/ashen-regency-field-operations-dm-only.md`

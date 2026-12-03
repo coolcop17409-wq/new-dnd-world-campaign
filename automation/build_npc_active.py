@@ -1,0 +1,140 @@
+"""Validate the recurring NPC records and build the scene-scoped DM lookup."""
+import argparse
+import csv
+import hashlib
+import json
+import re
+from functools import lru_cache
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PUBLIC = Path("data/npcs")
+PRIVATE = Path("prep/dm-only/npcs")
+CACHE = Path("runtime/SCENE_CACHE.md")
+OUTPUT = Path("runtime/NPC_ACTIVE.md")
+FOCUS = re.compile(r"<!-- npc-focus\s*\n(.*?)\n-->", re.S)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+@lru_cache(maxsize=None)
+def read(path):
+    return (ROOT / path).read_text(encoding="utf-8")
+
+
+def rows(folder, filename):
+    path = folder / filename
+    with (ROOT / path).open(encoding="utf-8", newline="") as source:
+        records = list(csv.DictReader(source))
+    for row in records:
+        require(None not in row and None not in row.values(), f"Malformed row in {path}")
+    return records
+
+
+def unique(seen, key, label):
+    require(key and key not in seen, f"Empty or duplicate {label}: {key!r}")
+    seen.add(key)
+
+
+def evidence(path, private):
+    ref = Path(path)
+    require(ref.parts and not ref.is_absolute() and ".." not in ref.parts, f"Invalid source: {path}")
+    require((ROOT / ref).is_file(), f"Missing source: {path}")
+    require(private or not ref.is_relative_to(PRIVATE.parent), f"Private route in shared data: {path}")
+    return ref
+
+
+def validate():
+    actors = {}
+    for folder in (PUBLIC, PRIVATE):
+        for row in rows(folder, "registry.csv"):
+            actor = row["npc_id"]
+            require(actor not in actors and re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", actor), f"Invalid NPC ID: {actor}")
+            require(row["tier"] in {"S", "A", "B", "C"}, f"Invalid tier: {actor}")
+            evidence(row["evidence_path"], folder == PRIVATE)
+            require(bool(row["lookup"]), f"Missing evidence locator: {actor}")
+            if row["tier"] != "C" or row["profile"]:
+                expected = (PUBLIC / "profiles" if folder == PUBLIC else PRIVATE) / (actor + ".md")
+                require(row["profile"] == str(expected), f"Invalid profile path: {actor}")
+                require("**Focus.** " in read(expected), f"Missing profile focus: {actor}")
+            actors[actor] = row
+    shared = {a for a, r in actors.items() if not r["profile"].startswith(str(PRIVATE) + "/")}
+    seen = {"relationships.csv": set(), "schemes.csv": set(), "events.csv": set()}
+    for folder in (PUBLIC, PRIVATE):
+        allowed = set(actors) if folder == PRIVATE else shared
+        for filename in seen:
+            for row in rows(folder, filename):
+                path = evidence(row["source"], folder == PRIVATE)
+                if filename == "relationships.csv":
+                    pair = (row["from_id"], row["to_id"])
+                    require(pair[0] != pair[1] and set(pair) <= allowed | {"v"}, f"Invalid relationship: {pair}")
+                    key = pair
+                elif filename == "schemes.csv":
+                    key = row["scheme_id"]
+                    require(row["actor_id"] in allowed and all(row.values()), f"Incomplete scheme: {key}")
+                else:
+                    key = row["event_id"]
+                    require(set(row["actor_ids"].split("|")) <= allowed, f"Unknown event actor: {key}")
+                    require(row["campaign_day"].isdigit() and int(row["campaign_day"]) >= 0, f"Invalid day: {key}")
+                    if path.parts[:3] == ("automation", "recovery", "chunks"):
+                        chunk = json.loads(read(path))
+                        require(any(e.get("event_id") == key and e.get("accepted") is True for e in chunk["events"]), f"Missing accepted event: {key}")
+                    else:
+                        require(key in read(path), f"Event absent from owner: {key}")
+                unique(seen[filename], key, filename)
+    return {a: actors[a] for a in shared}
+
+
+def render(cache, actors):
+    lines = ["# Active NPCs · live DM lookup", "",
+             "Generated from the scene focus and disclosed profiles. Verify the accepted pause and newer recovery before use.", ""]
+    matches = FOCUS.findall(cache)
+    require(len(matches) <= 1, "Ambiguous NPC focus in scene cache")
+    if not matches:
+        return "\n".join(lines + ["No scene focus pinned. Select relevant actors from the registry at the verified pause.\n"])
+    focus = json.loads(matches[0])
+    checkpoint = focus["checkpoint"]
+    source = evidence(focus["source"], False)
+    require(source.parts[:3] == ("automation", "recovery", "chunks") or str(source) == "campaign/continuity/campaign-state.md", "Focus requires an accepted source")
+    if source.suffix == ".json":
+        chunk = json.loads(read(source))
+        require(chunk.get("mode") == "accepted_play" and chunk["destination_checkpoint"] == checkpoint, "Focus/recovery checkpoint mismatch")
+    else:
+        require(checkpoint in read(source), "Focus/owner checkpoint mismatch")
+    require(checkpoint in FOCUS.sub("", cache), "Scene cache does not corroborate NPC focus")
+    lines += [f"**Scene pin** · `{checkpoint}`", f"Evidence · `{source}`", ""]
+    selected = set()
+    for group, title in (("present", "Present"), ("reachable", "Reachable after actual contact")):
+        lines += [f"## {title}", ""]
+        for actor in focus[group]:
+            unique(selected, actor, "focused NPC")
+            require(actor in actors and actors[actor]["profile"], f"Focus requires a disclosed profile: {actor}")
+            row = actors[actor]
+            path = row["profile"]
+            content = read(path)
+            summary = next(line.removeprefix("**Focus.** ") for line in content.splitlines() if line.startswith("**Focus.** "))
+            pin = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
+            lines.append(f'- [{row["name"]}](../{path}) · {summary} Profile `{pin}`.')
+        if not focus[group]:
+            lines.append("No actor pinned in this group.")
+        lines.append("")
+    lines += ["Apply the seven-question gate before a significant interaction. A route, expected letter or promised consultation establishes no arrival.", ""]
+    return "\n".join(lines)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Validate and compare the committed projection")
+    args = parser.parse_args()
+    packet = render(read(CACHE), validate())
+    if args.check:
+        require((ROOT / OUTPUT).is_file() and (ROOT / OUTPUT).read_text(encoding="utf-8") == packet, "Stale runtime/NPC_ACTIVE.md")
+    else:
+        (ROOT / OUTPUT).write_text(packet, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

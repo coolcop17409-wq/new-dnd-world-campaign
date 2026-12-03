@@ -1,7 +1,22 @@
 name: Live DM routing and performance metadata validation
 on:
+  push:
+    branches: [main]
+    paths:
+      - "data/npcs/**"
+      - "prep/dm-only/npcs/**"
+      - "runtime/NPC_ACTIVE.md"
+      - "automation/build_npc_active.py"
+      - "automation/test_npc_active.py"
+      - "runtime/SCENE_CACHE.md"
+      - ".github/workflows/live-dm-routing-check.yml"
   pull_request:
     paths:
+      - "data/npcs/**"
+      - "prep/dm-only/npcs/**"
+      - "runtime/NPC_ACTIVE.md"
+      - "automation/build_npc_active.py"
+      - "automation/test_npc_active.py"
       - "README.md"
       - "AGENTS.md"
       - "campaign/continuity/readme.md"
@@ -27,3 +42,22 @@ jobs:
         run: |
           python3 -m py_compile automation/fastplay_diagnostics.py
           python3 -m unittest automation.test_fastplay_diagnostics automation.test_live_dm_fastpath -v
+
+  recurring-npcs:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: campaign-generated-${{ github.ref }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate actor records and scene visibility
+        run: python3 -m unittest automation.test_npc_active -v
+      - name: Build the scoped NPC packet
+        run: python3 automation/build_npc_active.py
+      - name: Verify the projection
+        run: python3 automation/build_npc_active.py --check
+      - name: Publish the derived packet at the verified head
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: python3 automation/publish_generated.py runtime/NPC_ACTIVE.md

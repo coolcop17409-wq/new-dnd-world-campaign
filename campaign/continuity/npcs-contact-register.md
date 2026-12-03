@@ -1,3 +1,7 @@
+# NPC evidence and historical contacts
+
+For current recurring profiles, directed relationships, schemes and dated change indexes, use [the recurring NPC registry](../../data/npcs/README.md). Original testimony, voices and unmigrated material remain here. Check later accepted recovery before relying on a dated location, attitude or obligation.
+
 <!-- Source: Google Doc 1F0NshIRsq70AwPTzRWZ7yULWFt6UUNUReh854-RlAB4, tab t.gp51n8s8na8p; title: NPCS — CONTACT REGISTER; snapshot revision: AHj4eMRdUfJTQfnZ1m2n4LIieGRkpFbgNcCYkmUtJIfxKEbHM9Ax5DE1ByEYxe0AlMh2hFoG-ctlHNuI38Bgj5wpmjdN-OoJcWrIEktV5w -->
 
 D261-262-BLACKTHORN-SUPPER-ELARA-LETTERS-TRAVEL-PREP-001 — Day261 late supper V recounts safe known adventures to old friends Rusk/Torren and writes two separate outgoing letters for fiancée Lady ELARA RETHWYN: practical intended roughly two-month absence to Nightglass by coach, and affectionate privately sealed handwritten note recalling rooftop date and wishing her respite from household duties. Both messages given to Tamsin's outbound estate mail and handed to normal courier Day262 morning for forwarding via Tarnford to Rethwyn household at rural manor or Caereth (present-day actual recipient location not newly confirmed). No delivered/replied letter, spontaneous new legal House recognition, V sending-stone charge, new relationship assumption or postal success roll. Rusk/Torren still at Hold in guard/ranger ordinary employment, no expedition join. Party Nightglass travel has NOT departed by Day262 dawn.

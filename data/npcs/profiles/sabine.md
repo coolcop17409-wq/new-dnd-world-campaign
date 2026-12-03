@@ -1,0 +1,20 @@
+# Sabine Okoro
+
+**Focus.** Last confirmed at her Orsaven office.
+
+**Identity and motivation.** Keeps professional duties and Cirren’s family confidence distinct.
+
+**Resources and relationships.** Discreet forwarding and professional contacts of her own.
+
+**Knowledge.** Knows whom she has reached. Hosting a private meeting does not disclose its contents.
+
+**Concessions and boundaries.** Can offer a channel or a meeting place. Protects the family’s address and right to opt out.
+
+**History and development.** Hosted Tobin and Cirren’s first private meeting.
+
+**Independent next move, conditional.** Consider a professional approach on its merits. New private mail needs an actual sender and recipient.
+
+## Evidence
+
+- `campaign/continuity/npcs-contact-register.md`
+- `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json` · `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001`

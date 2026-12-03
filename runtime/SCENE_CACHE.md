@@ -12,3 +12,18 @@ Latest accepted D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-00
 **Private continuity.** D394 restored helm delivered; installment one paid, D574 next. Conditional station charter distinct from final deed. Huw’s exterior assessment did not establish civilian clearance; D404 return underway, D406 expected. Project funds 865.30 gp separate from V, 120 gp dependent on documented handoff. Thirteen conditional field assignments. Use prep/dm-only/dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8 §Live disposition, ADMIN-QUEST-D404-20261203-01. V has not received a project report merely by returning to town. Crew deployment, survey and field conclusions remain open. Courtiers witnessed arrival; their knowledge does not extend to the helm’s workings. Crown reply and circle sequence are confidential.
 
 **Recovery order.** D388 trailhead → D389 authorized revision and two distinct recoveries → D390 corrected survivors → D392 watch and research delivery → D393 charter, corrected invitations and remittance → D394 handover and payment → D397 project funding, actual companion assignments, attunement correction, Hold visit → D404 week efd63a295aa7db0bc669df890a92ff64b5078130, audience 660d30b9cc1810c756b7b0761b6e9e1e48f627bb, dispatch 9dbf1a9bc41ac7e49a2de7a23ff62be47bb3d273, milestone and latest finalized chunk above. Read the latest delta at the end of its long accumulated pending-action field. Generated views still lag; use accepted recovery for live counters.
+
+<!-- npc-focus
+{
+  "checkpoint": "D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-001",
+  "source": "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json",
+  "present": [
+    "elara"
+  ],
+  "reachable": [
+    "mara",
+    "cirren",
+    "fenar"
+  ]
+}
+-->

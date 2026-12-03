@@ -33,3 +33,5 @@ This is a **cache, not canon**. Keep one current scene packet in conversation; `
 - When conflict changes a decision or combat mechanic, fetch the narrow authority before adjudicating that fact.
 - The DM uses the latest accepted in-conversation tactical packet across ordinary turns. On new chats, reconstruct from owner checkpoint plus immutable recovery suffix and the currently applicable scoped prep; do not assume this persisted cache is current.
 - No extra per-turn GitHub write is created for packet updates. Only the accepted-play recovery chunk is written immediately.
+
+For significant NPC interactions pin the seven answers in conversation. A material scene-cache refresh can include the machine-readable `npc-focus` block documented in `data/npcs/README.md`, with the accepted checkpoint, source and arrays of disclosed `present` and `reachable` actor IDs. The builder derives `runtime/NPC_ACTIVE.md` from this block and the linked profiles. Omit it when valid focus cannot be established. After an actor leaves, a letter arrives, or the scene/time changes, reselect scope before using an old packet.
