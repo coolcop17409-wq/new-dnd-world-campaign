@@ -98,3 +98,7 @@ A new `tax_adjustment_before_event` can name an original same-day tax adjustment
 ## D388 estate reconciliation of the Day368 shared-fund order
 
 Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi ancestral seat. From receipt of V’s instructions on Day373 she may use available capital and realized receipts for either site, after actual obligations. Record site-specific expenses, assets, earnings and balanced internal allocations. Other estates and third-party assets stay separate. The Exchange accepted V’s 1,000 gp on Day368 and paid Hessa on Day373. The D383 steward report confirms receipt and the three submitted Crown field inspections. See data/estate/operational-checkpoint.csv under D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001 and D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001.
+
+## Day 404 estate posting cutoff
+
+Full operating days close through Day 403. Day 404 covers confirmed activity through approximately 11:00. The seven current balances and due commitments are in the D404-COVERAGE rows of `operational-checkpoint.csv`, including the corrected `D404-COVERAGE-Miregate-AR`. Use `D404-SITE-AND-DEVELOPMENT` for the next site work and the dated customer orders for retained slots. The Day 402 North Quay sale is posted once in the Blackthorn physical journal.
