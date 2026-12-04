@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=EST-D430-20261204 | released_UTC=2026-12-04T10:33:53+00:00 | owner_commit=60658113f433b7493b9409d1c61430c19bf0d6c6 | recovery=data/estate/operational-checkpoint.csv#D430-EST-VERIFY
+CAMPAIGN_WRITER | state=ACTIVE | token=EST-D430-CROWN-RECEIPT-20261204 | scope=estates Crown receipt | heartbeat_UTC=2026-12-04T10:38:00+00:00 | expires_UTC=2026-12-04T10:46:00+00:00
