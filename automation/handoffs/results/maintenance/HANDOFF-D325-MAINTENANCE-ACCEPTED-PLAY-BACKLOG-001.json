@@ -1,17 +1,21 @@
 {
   "request_id": "HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001",
   "lane": "maintenance",
+  "operation_id": "ADMIN-MAINT-D435-20261204-EXPLICIT-01",
   "status": "partial",
-  "operation_id": "ADMIN-MAINT-D430-20261204-01",
-  "source_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
-  "source_request_blob": "babc59462126f3487d5fa7486dfcee61bc92430a",
-  "summary": "Verified 92 new immutable originals and their explicitly corrected 91-link accepted chain through Day430 09:20. Verified 47 original NPC checks across14 schemes. Corrected one private factual date reference. Verified market restoration and superseded existing PR50; corroborated Atlas publication. Saved325/full owner synchronization remain partial.",
+  "request_blob": "babc59462126f3487d5fa7486dfcee61bc92430a",
+  "source_commit": "30bbf6d70cde7f3d705cea9db07a1ed9ab26c53f",
+  "tested_commit": "130a35fb5c1820c4826783091c7c7f112b519d6a",
+  "verified_commit": "130a35fb5c1820c4826783091c7c7f112b519d6a",
+  "summary": "Replayed the full corrected recovery chain from saved Day 325 to accepted Day 435. Four private quest evidence supplements restore historical replay. Current quest, scene, region and NPC views verified; historical path repair tested on a review branch. Campaign owner posting remains blocked at the first original.",
   "owner_refs": [
-    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/1013dd72f704c150f624e70363f0d9bf498c76ff/automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
-    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/1013dd72f704c150f624e70363f0d9bf498c76ff/prep/dm-only/dm-only-secret-quest-outlines.md"
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/130a35fb5c1820c4826783091c7c7f112b519d6a/runtime/SCENE_CACHE.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/130a35fb5c1820c4826783091c7c7f112b519d6a/runtime/QUEST_DELIVERY.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/130a35fb5c1820c4826783091c7c7f112b519d6a/prep/dm-only/dm-only-secret-quest-outlines.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/51"
   ],
-  "blocker": "No legitimate validated correction-aware boundary/transport covers saved325 to accepted430. 45 active original-source findings across42 originals; the explicitly excluded Day413 invalid transport is separate audit evidence. Day369 supplement has no approved immutable-reader adapter. Final overlay rejects supported338 posting beyond325. Preserve all accepted recovery and newer owners.",
-  "next_trigger": "Existing source-bound compatibility/repair handling plus a legitimate pinned boundary, then central claimed accepted-play worker applying stable IDs once, dependents verified and CAMPAIGN_STATE last. Existing private Quest handoff owns later estate-signal review; separate Atlas service effects await matching scoped ACKs.",
+  "blocker": "Main rejects the storage path of the first Day 325 to 326 original. No contiguous nonempty prefix from the saved checkpoint passes the live bridge. Additional original schema and dice evidence failures remain. Final character validation also rejects the Day 338 posting against saved Day 325.",
+  "next_trigger": "Separate review of PR 51, then verify the new main against exact originals. Resolve the Day 326 malformed base using reviewed, source-bound provenance handling; reconcile later schema/RNG evidence through existing lanes. Once a corrected boundary and all dependent final validations pass, claim the accepted-play batch, apply missing legs once and commit CAMPAIGN_STATE last.",
   "latest_owner_checkpoint": {
     "id": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
     "day": 325,
@@ -19,33 +23,239 @@
     "verified_checkpoint_commit": "85fe8b5db49834a1251e9604cdd8c55326798743"
   },
   "latest_accepted_checkpoint": {
-    "id": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
-    "day": 430,
-    "path": "automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json",
-    "blob": "5f19b6b5f4c6c7dae2da94b755c26d27dd38db35",
-    "pending_action": "V's next action remains open at Caul's manor with companions and rescued adults; no forced wait or audience. Loose coin accepted into personal custody.",
-    "elapsed_since_owner": "104days14h20m",
-    "elapsed_since_prior_review": "25days22h20m"
+    "id": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+    "day": 435,
+    "local_time": "12:35",
+    "path": "automation/recovery/chunks/D435/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json",
+    "blob": "75605801a02a76d9d54755de17dfa4a96455292e",
+    "last_event": "D435-V-ACCEPTS-RESCUE-CHAPLAIN-GUIDE-FARM-CAMP-OBSERVED-001",
+    "pending_action": "V has accepted helping the chaplains. At the western hedge with Cirren and Fenar, V chooses how to approach the camp holding two farmers. Initiative has not begun."
   },
-  "accepted_suffix_entries": 529,
-  "accepted_suffix_event_ids": 727,
-  "event_count_scope": "529 envelopes/727 event objects after excluding explicitly superseded invalid D413 transport; raw530/728. Includes other preserved superseded history, not727 independent postings.",
-  "latest_delta": {
-    "entries": 92,
-    "event_objects": 163,
-    "distinct_new_event_ids": 162,
-    "chain_length": 91,
-    "excluded_transport": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001.json",
-    "exclusion_authority": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-CORRECTED-001.json",
-    "unlinked_active": [],
-    "explicit_corrections": [
-      "Day407 departure interruption",
-      "Day413 corrected offer transport; retain invalid original as audit-only",
-      "Day416 resource-order correction",
-      "Day429 invisibility and pursuit corrections",
-      "Day430 loose-coin personal custody"
-    ]
+  "history": [
+    {
+      "operation_id": "ADMIN-MAINT-D326-20261125-01",
+      "source_commit": "2120b1d38a2483234e885dc24002b5dd76cb02d7",
+      "verified_commit": "2a532554adcdc446ae44d9336ef1242c8e779113",
+      "generated_commit": "3d97a485a7eae206761f86360dd4c320f913f97b",
+      "receipt_blob": "276174d67d7aa81b2df3fb53b9d1c5e8119801a0",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/031921b38826ba00fda731bdd2e7ecc68cb3bd1c/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json"
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D334-20261126-01",
+      "source_commit": "250f36e6e6718ebdd0f52546eff8de9b320492d4",
+      "receipt_blob": "4242cce56538c178f1ad94fb54883c18943a7093",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/250f36e6e6718ebdd0f52546eff8de9b320492d4/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json"
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D338-20261127-01",
+      "receipt_blob": "fcf11496df4876828d4396e81851e6820ea553b8",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/0a26bbf8b09a4749cc64b0dd6ae1ca16f16347b4/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Prior verified owner sync and all original details preserved at exact historical receipt"
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D367-20261129-01",
+      "source_commit": "0a26bbf8b09a4749cc64b0dd6ae1ca16f16347b4",
+      "verified_commit": "533d53a838396e9b309a46d9b4f459e797a93de6",
+      "receipt_blob": "23eac23c6c8862cb14177f3c2b15d1a510b64bca",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/2a5a92efe1684b3dd005ca1748a821e1526b4a8c/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Complete Nov29 receipt and its verification/reconciliation preserved at immutable blob; superseded statuses are historical."
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D368-20261130-01",
+      "source_commit": "2a5a92efe1684b3dd005ca1748a821e1526b4a8c",
+      "verified_commit": "9462d6ae440b38a3d5a976585cb334e3293d0f88",
+      "receipt_blob": "55934fd74b1c3e75ef051caa6f240d18abec00d4",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/85ee830af1b89fdfd5f92145a5752c8dd0354993/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Complete Nov30 review, prior repair details and exact51 estate findings remain immutable provenance."
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D368-20261201-01",
+      "source_commit": "11a7d53544d0c44397ae2d4786ff993dc2718a88",
+      "verified_commit": "26fe1ced6623b94ed45cda852f24d5834867f4c5",
+      "receipt_blob": "1dba1a4c432302553c2753d3fef13da894b5ad8f",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/958e9e9ff7e3b0c8158dcf38f91c10d7ef7053d9/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Complete prior receipt, exact prior51findings and previous consumer ACKs retained immutably; superseded status is historical."
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D388-20261202-01",
+      "source_commit": "c2fb817db9917ddd664c71f91fe7afc5f2320e25",
+      "verified_commit": "d62b0eb05e9084c32946f95c65cd20543a1950a5",
+      "receipt_blob": "fb1110a99a8e464ebe56923e156dda133b2a2313",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/369df04cc4f52d40c8be119c92de3ff1af4190f5/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Complete December 2 evidence, independent estate replay and compatibility tests preserved; superseded statuses historical."
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D404-20261203-01",
+      "source_commit": "0e770767df5731fce335e6e702ebbfab45b7ef72",
+      "verified_commit": "29fa717a0f5599faac615c427c2ba46ed41a95f0",
+      "receipt_blob": "bc1d012d41de1634dba5530ad34e6c75ddd6e76d",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Complete December3 verification and earlier pending statuses preserved at exact prior blob."
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D430-20261204-01",
+      "source_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
+      "verified_commit": "1013dd72f704c150f624e70363f0d9bf498c76ff",
+      "receipt_blob": "3514a1c35991edef8253a20273341169f5df78b2",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/30bbf6d70cde7f3d705cea9db07a1ed9ab26c53f/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Prior Day 430 review, individual historical findings, specialist acknowledgements and original receipts."
+    }
+  ],
+  "advances_gameplay": false,
+  "owner_verification": {
+    "receipt": "automation/handoffs/play-sync/results/PLAY-D324-325-ORSAVEN-CORIS-FORWARDING-SYNC-001.json",
+    "owner_commit": "5dd8d72af6c0f917f32dc86ff01229866f449dcd",
+    "checkpoint_commit": "85fe8b5db49834a1251e9604cdd8c55326798743",
+    "verified_event_ids": 21,
+    "pr": 47,
+    "compatibility_entries": 0,
+    "new_central_claim": false,
+    "new_boundary": false,
+    "new_transport": false,
+    "new_owner_postings": 0,
+    "pr_history": "Inspected all 50 pre-existing PRs across both states. Historical D314 overlap is contained in the already applied D308–316 replacement. Later existing play-sync transports terminate at D325. No active claim on the unsent suffix."
   },
+  "recovery": {
+    "all_originals": 656,
+    "raw_originals": 541,
+    "raw_event_objects": 749,
+    "chain_envelopes": 538,
+    "chain_event_objects": 744,
+    "chain_distinct_event_ids": 744,
+    "dependency_exceptions": [],
+    "duplicate_event_ids": {},
+    "retired": [
+      "PLAY-REC-D371-ORSAVEN-BOAT-TRAVEL-CORRECTION-MERET-CARRIER-OFFER-001",
+      "PLAY-REC-D371-ORSAVEN-OWN-BARGE-PICKUP-SELECTED-001",
+      "PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001"
+    ],
+    "count_scope": "Raw originals and event objects after the Day 325 owner. The continuous chain excludes two Day 371 boat-only originals superseded by the explicit Day 374 road correction and the invalid Day 413 offer superseded by its corrected transport. The chain still contains later corrected events which cannot automatically be posted as independent new effects.",
+    "delta_event_count": 21,
+    "previously_checked_unchanged": 645,
+    "changed_prior_originals": 0
+  },
+  "delta": [
+    {
+      "path": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json",
+      "blob": "294ced72aa892d84bc4b8d840e745ef9f9558e5a",
+      "digest": "d9ab4c0a1fb66584981081eaa245fa2821c0d313558b23ed3cf86725b2e2d2ed",
+      "source": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
+      "destination": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+      "event_ids": [
+        "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001",
+        "D430-OREN-SEPARATES-OBSERVATION-FROM-RECONSTRUCTION-001",
+        "D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json",
+      "blob": "ff6c961136e4798ffdba75ba2f5ebb6499f04a7b",
+      "digest": "aea0afb8660fb715755ac6efe502217190487bcf9006e5b9f9e1503b1c55b232",
+      "source": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+      "destination": "D430-2030-CAUL-MANOR-CIRREN-WEARS-HELM-ATTUNEMENT-PENDING-V-DECISION-001",
+      "event_ids": [
+        "D430-HELM-OF-TELEPORTATION-V-TO-CIRREN-PARTY-USE-CUSTODY-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D430/PLAY-REC-D430-MARA-CONVERGENCE-INQUIRY-INTRODUCED-001.json",
+      "blob": "a554bc2ba3cf8b07421e0ae9a681e421e66fa172",
+      "digest": "97e758dc47bf980a07fc2cd18fb3a3eb8bc4926e68971b9a22acaa8d1d57c604",
+      "source": "D430-2030-CAUL-MANOR-CIRREN-WEARS-HELM-ATTUNEMENT-PENDING-V-DECISION-001",
+      "destination": "D430-2033-CAUL-MANOR-MARA-CONVERGENCE-RESEARCH-OFFERED-V-DECISION-001",
+      "event_ids": [
+        "D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001.json",
+      "blob": "e65986a09f1954bd29536b1eb914c9c8e9c96b19",
+      "digest": "9e8187dedc5b34c0705e4efc72ab3451f6b5324c57b8e1259f725f87b7e176b9",
+      "source": "D430-2033-CAUL-MANOR-MARA-CONVERGENCE-RESEARCH-OFFERED-V-DECISION-001",
+      "destination": "D431-0700-CAUL-MANOR-MARA-RESEARCH-ACCEPTED-CIRREN-ATTUNED-ORSAVEN-DEPARTURE-CHOICE-001",
+      "event_ids": [
+        "D430-V-ACCEPTS-MARA-CONVERGENCE-RESEARCH-ORSAVEN-NEXT-001",
+        "D430-431-CAUL-SECURE-NIGHT-CIRREN-HELM-ATTUNEMENT-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D431/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
+      "blob": "29416ff16b6d88f237880b7a49b322570c05b78d",
+      "digest": "3669b35f3c5c6606914425a61949c53527e9cd117ea047ba060cced59a1772a5",
+      "source": "D431-0700-CAUL-MANOR-MARA-RESEARCH-ACCEPTED-CIRREN-ATTUNED-ORSAVEN-DEPARTURE-CHOICE-001",
+      "destination": "D431-0850-ORSAVEN-SELLA-MARA-COMMON-RIDGE-HARROWDELVE-LEAD-V-DECISION-001",
+      "event_ids": [
+        "D431-CIRREN-LEARNED-ORSAVEN-CIRCLE-PARTY-TELEPORT-001",
+        "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001.json",
+      "blob": "b6d7b7cdca7f54bc4bd2e1d9c0fb185b82fe8b10",
+      "digest": "b8de2700b3d38c38c8681858d5c068ae91b3a7ee0e935e73c667fd8fd92f0739",
+      "source": "D431-0850-ORSAVEN-SELLA-MARA-COMMON-RIDGE-HARROWDELVE-LEAD-V-DECISION-001",
+      "destination": "D431-0853-ORSAVEN-MARA-THORNMERE-ALTERNATIVE-V-DECISION-001",
+      "event_ids": [
+        "D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json",
+      "blob": "ab85705baf638a9fce102cef1a1c969473203d79",
+      "digest": "dff6b1d072a291764fbbf1ae589dd9361dd3ec0b15d9ba35de544d3c6d343829",
+      "source": "D431-0853-ORSAVEN-MARA-THORNMERE-ALTERNATIVE-V-DECISION-001",
+      "destination": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "event_ids": [
+        "D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
+      "blob": "41cacbaab7036a44aff36b62b06b8542a3eda548",
+      "digest": "4d817ecf4afd4090745043ef5058ecf31823a1582e3a7f0b62df00ef7b43788d",
+      "source": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "destination": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "event_ids": [
+        "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+        "D431-STORMHOLD-NEGOTIATOR-JOINT-INSTRUCTION-DRAFT-001",
+        "D431-434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-001",
+        "D434-FENAR-REQUESTS-FUTURE-RAUKHAR-HOME-VISIT-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
+      "blob": "f5e245b09a4be68a0bdad28752e0d08b8b5362ce",
+      "digest": "8ce4a3b9ff93769534a5f7ac835a6e4fd4ed063488acf8a11455435f2efa5eda",
+      "source": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "destination": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "event_ids": [
+        "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+        "D434-CAUL-VOLUNTARY-DONOR-TERMS-HOLD-001",
+        "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+        "D435-THORNMERE-ROAD-FOUR-FUGITIVE-ACOLYTES-APPROACH-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001.json",
+      "blob": "0ff0b413e12f80fab59427eee78784b0f3631493",
+      "digest": "b3403e37aecffefbfbe951357549bca4ca8a395065b7f6880b4d417bbdef1c52",
+      "source": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "destination": "D435-1032-THORNMERE-ROAD-FUGITIVES-EXPLAIN-COERCION-V-DECISION-001",
+      "event_ids": [
+        "D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001"
+      ]
+    },
+    {
+      "path": "automation/recovery/chunks/D435/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json",
+      "blob": "75605801a02a76d9d54755de17dfa4a96455292e",
+      "digest": "bde1146c9f05b225dd9c8fb2549145a93bc448e84e28baf7fa714d9179aeeaab",
+      "source": "D435-1032-THORNMERE-ROAD-FUGITIVES-EXPLAIN-COERCION-V-DECISION-001",
+      "destination": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+      "event_ids": [
+        "D435-V-ACCEPTS-RESCUE-CHAPLAIN-GUIDE-FARM-CAMP-OBSERVED-001"
+      ]
+    }
+  ],
   "current_validation_blockers": [
     {
       "path": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
@@ -181,25 +391,18 @@
       "digest": "8e6a8bbc62fea20aa7ccb81059ab8122917220f6edca92d857a27d34ae940219"
     },
     {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json",
+      "id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
       "kind": "rng",
       "error": "Invalid RNG generator declaration",
-      "digest": "3c1ed5b11f058c63b8e591179979e4a004ab94a142fa13d061c659007c174867"
+      "digest": "bd1f7f6cf2f4913fc6a62e0e314c72a622cf4c18a312c0669edf3aad41aefd18"
     },
     {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001",
-      "kind": "rng",
-      "error": "Invalid RNG generator declaration",
-      "digest": "e844d378f607ae022b0905dbb6f8a4d44e6e9951b79dd7baeef89ada869d27c0"
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
+      "id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
       "kind": "rng",
       "error": "Missing raw RNG receipt",
-      "digest": "178974898f84a5fedf0a32274c52e581bb0ce6c088d207ebdc37be0b40c09abc"
+      "digest": "62fef21f5681be818445a0c29c80bdc524379bc2d454aff922e9dd99997600d5"
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json",
@@ -216,18 +419,25 @@
       "digest": "8c4c264850e65c975b34f30b23dcef6995ee261ed60f26a82e20adf33cbb498a"
     },
     {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
-      "id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
-      "kind": "rng",
-      "error": "Missing raw RNG receipt",
-      "digest": "62fef21f5681be818445a0c29c80bdc524379bc2d454aff922e9dd99997600d5"
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json",
-      "id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
+      "id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
       "kind": "rng",
       "error": "Invalid RNG generator declaration",
-      "digest": "bd1f7f6cf2f4913fc6a62e0e314c72a622cf4c18a312c0669edf3aad41aefd18"
+      "digest": "3c1ed5b11f058c63b8e591179979e4a004ab94a142fa13d061c659007c174867"
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
+      "id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+      "kind": "rng",
+      "error": "Missing raw RNG receipt",
+      "digest": "178974898f84a5fedf0a32274c52e581bb0ce6c088d207ebdc37be0b40c09abc"
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json",
+      "id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001",
+      "kind": "rng",
+      "error": "Invalid RNG generator declaration",
+      "digest": "e844d378f607ae022b0905dbb6f8a4d44e6e9951b79dd7baeef89ada869d27c0"
     },
     {
       "path": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json",
@@ -258,13 +468,6 @@
       "digest": "2ed6ce11cf6c5acc39e448f35bcbccceab26ff4595b8173f629874c43924d475"
     },
     {
-      "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
-      "id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
-      "kind": "chunk",
-      "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after']",
-      "digest": "5e41e9be99727f2e898e4a9a3c39ab03e58bda44ac147a3f68fccbe23921daf3"
-    },
-    {
       "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
       "id": "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
       "kind": "chunk",
@@ -277,6 +480,13 @@
       "kind": "rng",
       "error": "Missing raw RNG receipt",
       "digest": "f0c4fda144f938c9c12488fb0583bea6c92db30b4015613fca8543cbcc0f5384"
+    },
+    {
+      "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
+      "kind": "chunk",
+      "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after']",
+      "digest": "5e41e9be99727f2e898e4a9a3c39ab03e58bda44ac147a3f68fccbe23921daf3"
     },
     {
       "path": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
@@ -363,397 +573,104 @@
       "digest": "f7155bf08f741c39f69dc5c4b5083b8f8b765659ecefece156d5f044869d4619"
     }
   ],
-  "per_file_verification": {
-    "AGENTS.md": "0149df83b2755f9f98d6c6d70d6402245f59a878",
-    "README.md": "037c35d9a61ef0a9ca58121eecb0346a962ce5d2",
-    "assets/README.md": "fd05161826990b8928723b18495a7b2bfeb1a165",
-    "automation/handoffs/requests/maintenance/HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001.json": "a98eb3478b084fdbd0a330e6ed4657e9c32fd7cd",
-    "automation/recovery/CHUNKS.md": "1055831228d09b0e2c67a0454107f807b7428d29",
-    "automation/recovery/active.json": "df0e369abda4b765533e0af3921c54a5cb164787",
-    "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json": "8ea055e55f25cfa9782180ba65b474f22955b04a",
-    "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json": "616dcc923b5cf2d35e27f359662881b62b03b734",
-    "automation/recovery/mode.json": "2a59932f62b2f38ae20c09a1116b83c692c8bcbe",
-    "automation/recovery/sync-ready.json": "0230f97e33feffe1d7f364f8586257e74f3febc6",
-    "campaign/continuity/campaign-state.md": "7fae4d119b354e2d665b00bf5cd014720303ab48",
-    "campaign/continuity/inventory.md": "8ff2f94ceca77662b4ec20529efd9a91a9240c44",
-    "campaign/continuity/npcs.md": "13b1ae5883925efeccc00c99c12e54d6f78564b1",
-    "campaign/continuity/quests.md": "846732d8db7d0472e9dcaa1a394ed452ccd495bc",
-    "campaign/continuity/readme.md": "ef11b121aa95d067d40e2da9b709487fb9696cdd",
-    "campaign/continuity/rules-combat-recovery.md": "62ceb7e6ffd5d0c396256e23402e9198a113a623",
-    "campaign/continuity/rules-dm-procedures.md": "0f651d76a604ab7f59ce9343c73279679cf74231",
-    "campaign/continuity/rules-travel-communication.md": "2a659c1281438e3c65ebf3cfa27976fe68d6d048",
-    "campaign/continuity/session-log.md": "88bb9a6056a265e8ea563444758c358ea68bdef8",
-    "data/characters/events.csv": "392003ef223654161de588cead5f82cb071a963b",
-    "data/estate/blackthorn-operations-events.csv": "3b5123d4eff1f5cf11547fdab1f91034283e39ff",
-    "data/estate/events.csv": "f00b92fedcc8cebbb49e00cc877381989b29a02f",
-    "data/estate/operational-checkpoint.csv": "4a1810063f7a3592095711a1a616652cfa9b48ba",
-    "data/estate/routine-accrual-meta.json": "6bc55f05d82554e019c2cf78fe501a9d9ae17878",
-    "migration/TEST_REPORT.md": "f63ec52e446c04937d06a65f84e12aae0d84aa6a",
-    "prep/dm-only/dm-helm-teleportation.md": "c60eab636d13db384b0842fd0c5016fe60db4044",
-    "prep/dm-only/dm-only-secret-quest-outlines.md": "db11feb16331ddbf217cf9fb77d3f015d783be3a",
-    "runtime/LIVE_DM_FAST_PATH.md": "7b264981639ed4863ba3a12956034bc5d3269a49",
-    "runtime/PLAY_NOW.md": "d35e43c4f3b3d4f799e50494c5c220c15071629a",
-    "runtime/REGION_PREP.md": "527b07e9662f131af26447926ed929f38253b8ba",
-    "runtime/SCENE_CACHE.md": "c62d15526146f64f8a05a16c6438723cb63778c0",
-    "runtime/SCOPED_RULES_INDEX.md": "85d30418b0caf025e94afc6910d23b5212e7858d",
-    "trackers/csv/magic-shops/dealers.csv": "1894296c60412154de22b32e90701727ff6d41cc",
-    "trackers/csv/magic-shops/events.csv": "a92a69786d1f92aaa2f0d8259eb179a4a4893440",
-    "trackers/csv/magic-shops/stock.csv": "ac03cfee70c8efe0de405e3920e5798ffae74c9c",
-    "data/npcs/schemes.csv": "b397e9d1e8c59f06a00a6ad502f1c3d26f340130",
-    "prep/dm-only/npcs/schemes.csv": "53a49b9d1d0480aca8669c39ae856b7a78f00df2",
-    "runtime/NPC_ACTIVE.md": "790013320ea841aae2d24e49ac0d68c4a713bc53",
-    "automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json": "5f19b6b5f4c6c7dae2da94b755c26d27dd38db35",
-    "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md": "226fa92ec4fcd773482660a14db5d730b8f33205"
+  "historical_evidence": {
+    "source_findings": 45,
+    "distinct_originals": 42,
+    "storage_path": 26,
+    "schema": 5,
+    "rng_shape": 14,
+    "day326": {
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
+      "literal": "a82213fe4bba8d340ae8682e0da1df88b77233",
+      "creation_commit": "a2fbfacc5b673052571968b265b150607a9bd955",
+      "creation_parent": "a82213fe4bba8d340ae8682e0da1df88b8b77233",
+      "disposition": "Creation parent verified. Original base field malformed. No normalization applied."
+    },
+    "dice": "Visible Day 331 narration corroborates faces 20 and 4, total 27 versus DC 16; the stored receipt labels its status executed. Original Python output for that check and the searched Orseld batches was not available. Structural checks do not authenticate dice execution. Never reroll historical results. Existing Day 369 supplied evidence remains bound to its separate partial receipt."
   },
-  "tested_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
+  "quest_delivery": {
+    "supplements": [
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json"
+    ],
+    "watchdog_findings": [],
+    "accepted_pin": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+    "source_reads": "Replayed each post-adoption scene at its accepted catalogue revision. The public Day 431 route-risk event corroborates a continuing exchange and earns no second discovery. The palace guards and the field chaplains have witnessed access in three other scenes.",
+    "current_hooks": "Mara has already compared the two works with conservator Sella Vey; do not reintroduce her or confuse her with House contact sella. Fenar’s visit was accepted after Thornmere. The rescue is the immediate chosen opportunity."
+  },
+  "npc_review": {
+    "latest_delta_receipts": 5,
+    "latest_delta_checks": 6,
+    "latest_delta_schemes": 5,
+    "delta_gaps": [],
+    "next_timed_review": "D436T09:00",
+    "through": "D435T12:35",
+    "method": "Validated each new interval on its original base across both scheme tables and preceding accepted receipts, then folded the complete pending NPC-bearing suffix. No outstanding timed check at the accepted pause.",
+    "historical_structural_gaps": [
+      "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
+      "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001"
+    ],
+    "later_evidence": "Day 413 retrospective receipt refers to those two source intervals in seven and three checks respectively. Keep originals and the private handoff for six later-reported estate signals and the distinct held Wayfarer return encounter.",
+    "pending_contact_effect": "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001 establishes first personal contact with sella-vey. Contact register and event index still await the owning batch; private handoff guards current routing."
+  },
+  "specialist_status": {
+    "estates": "Existing partial Silverward, ancestral-seat and Crown-inspections requests retain responsibility. Verified owner coverage closes Day 429 with partial Day 430; full through-Day-435 coverage is unverified.",
+    "shops": {
+      "validation": "PASS",
+      "due_count": 9,
+      "unbound": 0,
+      "due_days": [
+        433,
+        434,
+        435
+      ],
+      "request": "HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001",
+      "receipt": "Pending; no turnover posted here."
+    },
+    "atlas": "Latest scoped publication Day 429. Farm track described in accepted recovery without verified map coordinate; separate existing service acknowledgements remain open.",
+    "migration": "Existing TEST_REPORT open gates preserved."
+  },
   "tests": [
     {
-      "command": "Exact Git blob/digest/schema/RNG validation and corrected checkpoint-chain discovery",
-      "result": "92new originals;91active links;1new active path-ID failure plus1explicitly excluded invalid envelope;553prior originals unchanged. RNG structure only, no execution attestation."
+      "command": "Full corrected checkpoint/dependency walk; original Git blobs, payload digests, schema, seen RNG batches and event-ID comparison",
+      "result": "538 continuous envelopes, 744 unique event IDs. All 11 new originals and 21 events validated structurally. 45 historical findings on 42 originals."
     },
     {
-      "command": "Original-base NPC scheme review with preceding accepted checks",
-      "result": "9review receipts/47checks/14schemes PASS;0timed checks due43009:20. Later estate signals separately pending in existing private handoff."
+      "command": "python3 -m unittest automation.test_quest_delivery automation.test_npc_scheme_review automation.test_npc_active automation.test_recovery_chunks automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_batch automation.test_rng_gate automation.test_sync_repair automation.handoffs.test_validate automation.test_live_dm_fastpath automation.test_fastplay_diagnostics -q",
+      "result": "132 passed on independently fetched main 130a35fb5c1820c4826783091c7c7f112b519d6a"
     },
     {
-      "command": "python3 automation/build_npc_active.py --check",
-      "exit_code": 0,
-      "result": "PASS"
-    },
-    {
-      "command": "python3 -m unittest automation.test_npc_active automation.test_npc_scheme_review automation.test_live_dm_fastpath -q",
-      "exit_code": 0,
-      "result": "20tests PASS"
-    },
-    {
-      "command": "python3 automation/sync_validate.py --scope shops --phase owners",
-      "exit_code": 0,
-      "result": "PASS"
-    },
-    {
-      "command": "python3 -m unittest automation.test_sync_repair automation.handoffs.test_validate -q",
-      "exit_code": 0,
-      "result": "23tests PASS"
+      "command": "quest_delivery.packet(*evaluate()) byte comparison; build_npc_active.py --check; sync_validate.py --scope handoffs / shops --phase owners; owner state and dashboard SHA256 against PLAY_NOW",
+      "result": "PASS; quest watchdog clear at Day 435, scene and region pins current. PLAY_NOW and dashboard reflect the saved Day 325 scope."
     },
     {
       "command": "python3 automation/sync_validate.py --scope final --phase final",
-      "exit_code": 1,
-      "result": "FAIL character.overlay: supported338capital posting later than saved325; preserved."
-    },
-    {
-      "command": "python3 -m automation.magic_shop_review_queue --campaign-day 430",
-      "exit_code": 0,
-      "result": "PASS:0due/0unbound"
-    },
-    {
-      "command": "Historical/current market stable-ID/full-row comparison",
-      "result": "600current unique12-field rows;520historical IDs retained;517unchanged full rows;3accepted delivery/status changes;80newIDs;no omission marker."
-    },
-    {
-      "command": "Independent current Library master scoped metadata read",
-      "result": "v67 ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001 matches owner. Scoped publication verification only."
-    },
-    {
-      "command": "Startup sizes, mode, original hashes and saved packet/checkpoint comparison",
-      "result": "State4789/readme4999/log12244chars;active43bytes/0entries;chunkedmode;packet325 remains saved owner."
-    },
-    {
-      "command": "Day369 supplement hash/progress reuse",
-      "result": "Unchanged request/result/evidence and prior verified compatibility candidates; no adapter/main application"
-    },
-    {
-      "command": "Independent exact owner readback",
-      "result": "PASS two files at 1013dd72f704c150f624e70363f0d9bf498c76ff; private index differs by one date token only, prior report retained"
-    },
-    {
-      "command": "automation.handoffs.validate.check on isolated two maintenance request/result pairs",
-      "exit_code": 0,
-      "result": "PASS:2requests/2results explicitly counted; nofindings"
-    },
-    {
-      "command": "SHA256 state/dashboard against PLAY_NOW plus exact saved owner text",
-      "result": "PASS both pinned hashes and verbatim owner325; latest accepted430 remains distinct"
+      "result": "FAIL character.overlay: supported D338-SILVERWARD-OWNER-CAPITAL-500GP-001-VALENTHIA-PURSE-CP after saved Day 325. Preserve the posting."
     }
   ],
-  "statuses": {
-    "PLAYABLE_CONTINUITY": "PARTIAL: accepted43009:20 established; saved325/full owner sync blocked; no new gameplay",
-    "SPECIALIST_COVERAGE": "SCOPED: estates429closed/430partial, market430due0, Quest430current, Atlas429published; separate service effects and live signals pending",
-    "HISTORICAL_PROVENANCE": "OPEN: migration holds and45active original-source checks across42originals; invalidD413transport separately preserved"
-  },
-  "recovery_preserved": {
-    "original_chunks": 645,
-    "prior553_blobs_unchanged": true,
-    "compatibility_bytes": 43,
-    "compatibility_entries": 0,
-    "mode": "chunked",
-    "new_boundary": false,
-    "new_transport": false
-  },
-  "queue_status": {
-    "maintenance_requests": 2,
-    "maintenance_reviewed": 2,
-    "maintenance_result_updated": 1,
-    "supplement_result": "Unchanged verified progress reused; no new evidence/adapter",
-    "all_prs_discovered": 50,
-    "play_sync": "No new boundary/transport/claim; prior terminal receipts retained; no duplicate application",
-    "sync_repair": "PR50 superseded on existing branch after current-main verification;48terminal proposal unmerged;49superseded;no orphan",
-    "duplicate_runs": "Same-head repair observers tied to distinct upstream workflows; no duplicate posting identified",
-    "delivery": "Specific prior verified worker receipts retained; subscription alone not proof"
+  "technical_repair": {
+    "pr": 51,
+    "review_branch": "maintenance/d325-recovery-historical-storage-paths",
+    "tested_commit": "2fa055e54ef8c110c3292c84c645786963ee4515",
+    "status": "verified draft proposal; not on main",
+    "result": "94 scoped regressions passed on independent checkout. Validated all 26 exact source paths, IDs, payload digests and Git blobs. Read-only first prefix of 24 originals/25 event objects passes on the proposal up to Day 326 16:57. The next original has a malformed base SHA. No bridge submission, merge, claim or campaign application.",
+    "ci": "Immutable recovery CI passed (47423487004); lightweight final validation fails on the known Day 338/325 overlay (47423486992).",
+    "prior_repairs": "#48 updated to record independent schema fix on main at 8dec8c30ab52ec9a25b7eab12afc4caf5d582908; current handoffs validation PASS. #49 and #50 already superseded. #41 covered an earlier Day 308 path."
   },
   "generated_view_status": {
-    "saved_day": 325,
-    "state_verbatim": true,
-    "state_hash_matches": true,
-    "dashboard_hash_matches": true,
-    "newest_accepted_day": 430,
-    "refresh": "Blocked on causal owner sync; no artificial checkpoint, ineffective dispatch or manual generated edit"
+    "accepted_views": {
+      "runtime/SCENE_CACHE.md": "876ea668c754e8c786da9bb17d2f2b78e92dc581",
+      "runtime/NPC_ACTIVE.md": "d8c0b3071970ac8745d13744d5e98e064fcc137a",
+      "runtime/QUEST_DELIVERY.md": "bb99adf3436a35358ba48ddd8e08034a5a970d58",
+      "runtime/REGION_PREP.md": "e54c725aa1224cbb17e1c06499fdeec9f3da030a"
+    },
+    "saved_owner_views": {
+      "runtime/PLAY_NOW.md": "d35e43c4f3b3d4f799e50494c5c220c15071629a",
+      "dashboard/dashboard.json": "3065b0cd781141228ad1362832e747e4c5c05547"
+    },
+    "ci": "Quest watchdog PASS 47423206613. Earlier routing check 47423206534 identified regional pin syntax; corrected at d1294612498d06e13b73235a7acac5a0b9c71348 and verified by fresh-checkout routing and NPC tests."
   },
-  "specialist_refs": {
-    "estate": "D430-EST-VERIFY @60658113f433b7493b9409d1c61430c19bf0d6c6",
-    "quest": "ADMIN-QUEST-D430-20261204-01; corrected briefs @f4f50856cefb676bea5cc7b84d954fa91e6d9ce4",
-    "market": "ADMIN-MARKET-D430-20261204-01 @38c21e4812ac564671c1a7b04444cd5729f6463b",
-    "atlas": "ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001 @36b33b97d867d535f8dcd7a4326aa2d69b2ad656; independently readmasterv67"
-  },
-  "pending_effects": [
-    {
-      "owner": "Accepted-play worker / source repair",
-      "event": "D325-1900 through D430-0920",
-      "interval": "529 envelopes/727event objects excluding invalid transport, retaining superseded history",
-      "dependency": "45sourcefindings, approved compatibility handling, legitimate boundary and central claim",
-      "next_check": "Existing repair path or legitimate pinned boundary; no invented threshold"
-    },
-    {
-      "owner": "Characters / NPC / custody / history owners",
-      "event": "Accepted corrected325→430 suffix and47original NPCchecks",
-      "interval": "Saved325 versus accepted430",
-      "dependency": "Correction-aware stable-ID batch; preserve posted338/368 and specialist legs",
-      "next_check": "Validated covering accepted-play worker; dependent owners before checkpoint"
-    },
-    {
-      "owner": "Generated publication",
-      "event": "D338capital overlay newer than saved325",
-      "interval": "Saved325 versus accepted430",
-      "dependency": "Verified causal owning batch",
-      "next_check": "Supported fast-play after owner sync"
-    },
-    {
-      "owner": "Quest Development / live DM",
-      "event": "Late D430estate signals against earlier accepted holds; heldD426return encounter",
-      "interval": "D407daylight→D43009:20",
-      "dependency": "Original source dispositions and private handoff; reachable Vchoices preserved",
-      "next_check": "Next relevant live NPCreview; do not reroll or invent arrival"
-    },
-    {
-      "owner": "Estates",
-      "event": "D430-EST-VERIFY and external crossing handoff",
-      "interval": "Closed429/elapsed43009:20; next430afternoon/433+",
-      "dependency": "Actual authorized work/receipts and separate communication",
-      "next_check": "Existing estate run at eligible interval"
-    },
-    {
-      "owner": "Markets",
-      "event": "ADMIN-MARKET-D430-20261204-01",
-      "interval": "No due work430; next433/444/458",
-      "dependency": "Actual elapsed review/contact/delivery; personal legs wait causal batch",
-      "next_check": "Existing market schedule/actual contact"
-    },
-    {
-      "owner": "Atlas",
-      "event": "D404-ATLAS-ESTATE-SERVICES; D430-ESTATE-ATLAS",
-      "interval": "D394loaded hall/D391bounded instrument; D413water/D419shelter/D422deed effects",
-      "dependency": "Matching scoped publication ACK per effect; Wayfarer route ACK is separate",
-      "next_check": "Next eligible Atlas pass"
-    },
-    {
-      "owner": "Sync-repair",
-      "event": "PR48 HANDOFF-SYNC-REPAIR-3F42A025536A1F8CBD9BAFA6",
-      "interval": "Terminal branch-only proposal",
-      "dependency": "Human-approved merge/application and separate main verification",
-      "next_check": "Matching main application evidence"
-    }
-  ],
-  "consumer_acknowledgements": [
-    {
-      "source_event_id": "D430-EST-VERIFY",
-      "consumer": "Maintenance",
-      "effect_key": "scoped-owner-receipt-review",
-      "status": "REVIEWED_NO_CHANGE",
-      "owning_output_locator": "data/estate/operational-checkpoint.csv#D430-EST-VERIFY",
-      "limits": "7410/1516 owner-reported, not new maintenance fullreplay"
-    },
-    {
-      "source_event_id": "ADMIN-MARKET-D430-20261204-01",
-      "consumer": "Maintenance",
-      "effect_key": "market-restoration-verification",
-      "status": "VERIFIED",
-      "owning_output_locator": "trackers/csv/magic-shops/events.csv",
-      "limits": "Scoped validation/history comparison; no personal repost"
-    },
-    {
-      "source_event_id": "ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001",
-      "consumer": "Maintenance",
-      "effect_key": "Wayfarer-publication-review",
-      "status": "VERIFIED_SCOPED",
-      "owning_output_locator": "assets/README.md#atlas-review",
-      "limits": "Currentmastermetadata, notgeneralallassetsvalidation"
-    }
-  ],
-  "history": [
-    {
-      "operation_id": "ADMIN-MAINT-D326-20261125-01",
-      "source_commit": "2120b1d38a2483234e885dc24002b5dd76cb02d7",
-      "verified_commit": "2a532554adcdc446ae44d9336ef1242c8e779113",
-      "generated_commit": "3d97a485a7eae206761f86360dd4c320f913f97b",
-      "receipt_blob": "276174d67d7aa81b2df3fb53b9d1c5e8119801a0",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/031921b38826ba00fda731bdd2e7ecc68cb3bd1c/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json"
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D334-20261126-01",
-      "source_commit": "250f36e6e6718ebdd0f52546eff8de9b320492d4",
-      "receipt_blob": "4242cce56538c178f1ad94fb54883c18943a7093",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/250f36e6e6718ebdd0f52546eff8de9b320492d4/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json"
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D338-20261127-01",
-      "receipt_blob": "fcf11496df4876828d4396e81851e6820ea553b8",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/0a26bbf8b09a4749cc64b0dd6ae1ca16f16347b4/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
-      "scope": "Prior verified owner sync and all original details preserved at exact historical receipt"
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D367-20261129-01",
-      "source_commit": "0a26bbf8b09a4749cc64b0dd6ae1ca16f16347b4",
-      "verified_commit": "533d53a838396e9b309a46d9b4f459e797a93de6",
-      "receipt_blob": "23eac23c6c8862cb14177f3c2b15d1a510b64bca",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/2a5a92efe1684b3dd005ca1748a821e1526b4a8c/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
-      "scope": "Complete Nov29 receipt and its verification/reconciliation preserved at immutable blob; superseded statuses are historical."
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D368-20261130-01",
-      "source_commit": "2a5a92efe1684b3dd005ca1748a821e1526b4a8c",
-      "verified_commit": "9462d6ae440b38a3d5a976585cb334e3293d0f88",
-      "receipt_blob": "55934fd74b1c3e75ef051caa6f240d18abec00d4",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/85ee830af1b89fdfd5f92145a5752c8dd0354993/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
-      "scope": "Complete Nov30 review, prior repair details and exact51 estate findings remain immutable provenance."
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D368-20261201-01",
-      "source_commit": "11a7d53544d0c44397ae2d4786ff993dc2718a88",
-      "verified_commit": "26fe1ced6623b94ed45cda852f24d5834867f4c5",
-      "receipt_blob": "1dba1a4c432302553c2753d3fef13da894b5ad8f",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/958e9e9ff7e3b0c8158dcf38f91c10d7ef7053d9/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
-      "scope": "Complete prior receipt, exact prior51findings and previous consumer ACKs retained immutably; superseded status is historical."
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D388-20261202-01",
-      "source_commit": "c2fb817db9917ddd664c71f91fe7afc5f2320e25",
-      "verified_commit": "d62b0eb05e9084c32946f95c65cd20543a1950a5",
-      "receipt_blob": "fb1110a99a8e464ebe56923e156dda133b2a2313",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/369df04cc4f52d40c8be119c92de3ff1af4190f5/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
-      "scope": "Complete December 2 evidence, independent estate replay and compatibility tests preserved; superseded statuses historical."
-    },
-    {
-      "operation_id": "ADMIN-MAINT-D404-20261203-01",
-      "source_commit": "0e770767df5731fce335e6e702ebbfab45b7ef72",
-      "verified_commit": "29fa717a0f5599faac615c427c2ba46ed41a95f0",
-      "receipt_blob": "bc1d012d41de1634dba5530ad34e6c75ddd6e76d",
-      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
-      "scope": "Complete December3 verification and earlier pending statuses preserved at exact prior blob."
-    }
-  ],
-  "estate_validation": {
-    "source_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
-    "status": "OWNER_RECEIPT_REVIEWED",
-    "owner_commit": "60658113f433b7493b9409d1c61430c19bf0d6c6",
-    "owner_reported_event_count": 7410,
-    "owner_reported_operations_count": 1516,
-    "owner_reported_findings": 0,
-    "maintenance_full_replay_rerun": false,
-    "closed_calendar_day": 429,
-    "partial_day": 430,
-    "limits": "Owner receipt and related dependencies reviewed; migration holds remain."
-  },
-  "closed_pending_effects": [
-    {
-      "owner": "Quest Development",
-      "event": "D368-WT-RECONSTRUCTED-TAX-REGISTER-001",
-      "effect": "tax-caption",
-      "status": "CLOSED_MATCHING_ACK",
-      "source": "prep/dm-only/dm-only-secret-quest-outlines.md#current-scoped-review--admin-quest-d368-20261201-01",
-      "source_blob": "65c0a7add686106bf8e27691cfe53c5fc206b73a",
-      "verified_outputs": {
-        "runtime/SCENE_CACHE.md": "35f3d90aeb493f4bfad4cb81e46a9af8d2f6f51c",
-        "runtime/REGION_PREP.md": "97370601e3d6268072a12e14283ce2089d3a3e90"
-      },
-      "limits": "Closes briefing-caption follow-up only; not collection or financial prerequisite verification"
-    },
-    {
-      "owner": "Estates",
-      "event": "D388-EST-VERIFIED",
-      "effect": "49schedule-reference plus2tax-prerequisite machine findings",
-      "status": "CLOSED_MATCHING_ACK_AND_REPLAY",
-      "source": "data/estate/operational-checkpoint.csv#D388-EST-VERIFIED",
-      "tested_commit": "c2fb817db9917ddd664c71f91fe7afc5f2320e25",
-      "limits": "Current PERFORMED evidence and D360-WT-TAX-FILING-VERIFIED-001 verified; excludes general historical migration coverage"
-    },
-    {
-      "owner": "Atlas",
-      "event": "ATLAS-D404-WAYFARER-001",
-      "effect": "CROWNSUNDER-NW-PATHHEAD publication",
-      "status": "CLOSED_MATCHING_ACK",
-      "source": "assets/README.md#atlas-review",
-      "verified_publication": "ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001",
-      "owner_commit": "36b33b97d867d535f8dcd7a4326aa2d69b2ad656",
-      "limits": "Independently read masterv67 scoped metadata; excludes separateestateeffects and fullbinary/visual audit"
-    },
-    {
-      "owner": "Sync-repair",
-      "event": "HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B",
-      "effect": "truncated-market-journal failure",
-      "status": "SUPERSEDED_BY_VERIFIED_MAIN",
-      "source_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
-      "verification_commit": "325798b1bc861cd204629dbcbe0c6666e0b046c2",
-      "limits": "Independent owner fix verified; no automatic merge or repair-owner repost"
-    }
-  ],
-  "advances_gameplay": false,
-  "excluded_original_findings": [
-    {
-      "path": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001.json",
-      "kind": "chunk",
-      "error": "Invalid original schema_version/mode; explicitly excluded by corrected envelope",
-      "digest": "38546057cc9b0a595825191570c02df32eb297146c448513077063e039264df3",
-      "status": "PRESERVED_AUDIT_ONLY_NOT_ACTIVE_DUPLICATE"
-    }
-  ],
-  "verified_commit": "1013dd72f704c150f624e70363f0d9bf498c76ff",
-  "actual_repairs": [
-    {
-      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
-      "source_event_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/npc_review/checks/7",
-      "expected_before": "D414/422/429",
-      "verified_after": "D414/420/429",
-      "dependency": "Exact accepted original records seat-restoration at D420T09:00; preserves previous and later holds",
-      "verified_commit": "1013dd72f704c150f624e70363f0d9bf498c76ff"
-    }
-  ],
-  "final_source_recheck": {
-    "head": "1013dd72f704c150f624e70363f0d9bf498c76ff",
-    "checkpoint_blob": "7fae4d119b354e2d665b00bf5cd014720303ab48",
-    "latest_accepted_blob": "5f19b6b5f4c6c7dae2da94b755c26d27dd38db35",
-    "original_chunk_count": 645,
-    "all_originals_unchanged": true,
-    "only_scoped_paths_changed": [
-      "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
-      "campaign/continuity/readme.md",
-      "prep/dm-only/dm-only-secret-quest-outlines.md"
-    ],
-    "checked_utc": "2026-12-04T15:12:08Z"
-  },
-  "writer": {
-    "claim_commit": "8b2f08dc442234695216b522e7e456fd60f0fa29",
-    "owner_commit": "1013dd72f704c150f624e70363f0d9bf498c76ff",
-    "token": "MAINT-D430-20261204-REVIEW",
-    "released_utc": "2026-12-04T15:13:00Z",
-    "phase": "Two owning files independently verified; final partial receipt and lease release. No gameplay checkpoint change."
-  }
+  "maintenance_schedule": "Existing Campaign Record Maintenance schedule verified enabled at 07:00 Pacific with the standing recovery and historical quest replay addition. No new automation."
 }

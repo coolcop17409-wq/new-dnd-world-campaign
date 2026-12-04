@@ -1,6 +1,12 @@
 # Background synchronization — implementation and verified boundaries
 
-## Current observed status — scoped maintenance 2026-12-04
+## Current explicit synchronization · Day 435
+
+Accepted Day 435 at 12:35, farm camp on the Thornmere road. Saved Day 325 at 19:00 in the Orsaven map room. The [existing maintenance result](../results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json) gives the full correction-aware chain, original validation findings, tests and pending work. The four current scene and story views pin Day 435. The saved-owner dashboard and play packet pin Day 325. No new batch could pass the first source-path gate on main.
+
+[Draft PR 51](https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/51) binds 26 historical paths to their original blobs and digests. On its tested branch the first 24 originals (25 events) pass the compatibility reader, followed by the independent malformed Day 326 base reference. The independent checkout passed 94 repair-scope cases. Source validation and historical RNG remain required before owner posting. Separate main checks passed 132 scoped cases. The final owner overlay still fails on the recorded Day 338 event against Day 325.
+
+## Earlier scoped maintenance · Day 430
 
 ADMIN-MAINT-D430-20261204-01; tested main 82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37. Scope: 92 newly recorded immutable originals since the December 3 pass, their explicit corrections, original-base recurring-NPC reviews, two maintenance requests, current specialist receipts, sync/repair queues and generated-view health. This is maintenance metadata, not a new campaign checkpoint.
 
