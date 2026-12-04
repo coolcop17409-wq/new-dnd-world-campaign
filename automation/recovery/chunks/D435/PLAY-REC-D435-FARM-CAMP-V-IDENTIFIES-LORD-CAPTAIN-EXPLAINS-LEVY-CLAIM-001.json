@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001",
+  "base_commit": "35ec94bac3ba6c6116b86f5fb0b72924cdf0cfb0",
+  "source_checkpoint": "D435-1236-FARM-CAMP-CAPTAIN-CLAIMS-DEBT-SURETY-V-DECISION-001",
+  "destination_checkpoint": "D435-1236-FARM-CAMP-CAPTAIN-EXPLAINS-LEVY-CLAIM-V-DECISION-001",
+  "source_evidence": "Exact V: 'I am a lord of Crownsunder, what is the issue exactly' openly states his title/affiliation and asks for explanation, not a threat, demand, claim of Ossent jurisdiction, presentation of credentials or disclosure of chaplain witnesses. D435~12:36 continuing open dialogue. Captain responds with guarded courtesy to the claimed foreign title but has not authenticated V's identity: 'Crownsunder? You are rather far from your own lands, my lord.' He says the company was short of provisions, the two farmers were instructed to provide grain and fodder, they failed to deliver, and there was a struggle when his men went to collect. He claims he is holding the men until their households compensate the company. He distinguishes his asserted authority from V's foreign title and asks whether V has business with his employer. These are the captain's self-interested allegations/explanation, not independent verification of a lawful levy, missing property, farmers' culpability, cause of injuries, or employer approval. Prior actual ransom motive and witnessed restraint remain fixed. No name or specific amount established, no new faction, no new witness contact or evidence, no intimidation/persuasion/Insight check, no initiative. The captain has voluntarily explained his justification; does not release captives. V/C/F stay at(-10,40),(-15,45),(-15,35), captain(30,30), G3(0,25), all others original positions, all seven soldiers present and alert to three travelers. Mara/four chaplains/four horses remain in sheltered rear. Two injured farmers alive and bound. V54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7/7 slots4/3/3/1 CD2/2 helm2/3 attuned; F68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive CLIMB40; all LR1/6, purse3581gp9sp1cp, stocks18/24. No spent resources, damage, new signals, material clock advance or due offscreen scheme. Next V response pending. All prior obligations and route unchanged; accepted play durable, owner posting remains blocked.",
+  "pending_action": "D435~12:36. V states Crownsunder lordship and asks exact issue. Captain claims undelivered grain/fodder requisition and struggle during collection, households must compensate before release; asks if V has business with his employer. Claims unverified, no recognized authority or evidence shown. V chooses response; no release or initiative. Positions and all counters unchanged from prior original; use fixed roster/terrain in farm-camp observation chunk. NPC review next D43609; no new signals.",
+  "depends_on": [
+    "PLAY-REC-D435-FARM-CAMP-OPEN-APPROACH-CAPTAIN-CLAIMS-SURETY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary reply to ordinary question; no contested demand or uncertain check."
+  },
+  "quest_delivery": {
+    "ordinary": "Same ongoing rescue encounter; no new hook or scene trigger.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D435-V-IDENTIFIES-CROWNSUNDER-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001",
+      "accepted": true,
+      "evidence": "Exact V: 'I am a lord of Crownsunder, what is the issue exactly' openly states his title/affiliation and asks for explanation, not a threat, demand, claim of Ossent jurisdiction, presentation of credentials or disclosure of chaplain witnesses. D435~12:36 continuing open dialogue. Captain responds with guarded courtesy to the claimed foreign title but has not authenticated V's identity: 'Crownsunder? You are rather far from your own lands, my lord.' He says the company was short of provisions, the two farmers were instructed to provide grain and fodder, they failed to deliver, and there was a struggle when his men went to collect. He claims he is holding the men until their households compensate the company. He distinguishes his asserted authority from V's foreign title and asks whether V has business with his employer. These are the captain's self-interested allegations/explanation, not independent verification of a lawful levy, missing property, farmers' culpability, cause of injuries, or employer approval. Prior actual ransom motive and witnessed restraint remain fixed. No name or specific amount established, no new faction, no new witness contact or evidence, no intimidation/persuasion/Insight check, no initiative. The captain has voluntarily explained his justification; does not release captives. V/C/F stay at(-10,40),(-15,45),(-15,35), captain(30,30), G3(0,25), all others original positions, all seven soldiers present and alert to three travelers. Mara/four chaplains/four horses remain in sheltered rear. Two injured farmers alive and bound. V54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7/7 slots4/3/3/1 CD2/2 helm2/3 attuned; F68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive CLIMB40; all LR1/6, purse3581gp9sp1cp, stocks18/24. No spent resources, damage, new signals, material clock advance or due offscreen scheme. Next V response pending. All prior obligations and route unchanged; accepted play durable, owner posting remains blocked.",
+      "before": "Captain claims debt surety for lost supplies.",
+      "after": "V's claimed title heard; captain gives more detailed asserted justification and asks about employer business; prisoners still held.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
