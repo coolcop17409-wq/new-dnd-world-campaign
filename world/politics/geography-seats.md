@@ -257,6 +257,8 @@ Player ruling `ATLAS-CAUL-VAISHNAVI-001` names the seat **Vaishnavi ancestral se
 
 Atlas grouping `ATLAS-SILVERWARD-MINE-001` retains both official marker centers in the table above. The regional area label uses the stone cut as its map anchor.
 
+On Day 410 V returned to the Vaishnavi ancestral seat with Ysendre Caul. The established unarmed visitor route runs from the receiving cistern through the main gate and forecourt to the accessible household remains, garden and exterior record-chamber view. The gatehouse roofs, unsupported floors, protected guardian work areas and other unsafe interiors remain outside that route. This adds durable local return navigation without changing the official regional pin or declaring the whole seat safe. (`D410-CAUL-UNARMED-SEAT-HISTORICAL-TOUR-001`.)
+
 ## Orsaven to Caereth by way of Miregate
 
 **Orsaven to Miregate Keep.** Orsaven’s commercial waterways are separate from the Miregate River. Travel south by land, about 72 road miles. The party reached the keep by coach on Day 374. Player ruling `D374-PLAYER-CORRECTS-ORSAVEN-MIREGATE-LAND-ROUTE-001` supersedes the proposed Day 371 boat pickup in Orsaven.
@@ -271,7 +273,7 @@ Atlas grouping `ATLAS-SILVERWARD-MINE-001` retains both official marker centers 
 
 ## Lost Wayfarer’s Station and Crownsunder access
 
-Player-known approach, site connections and access through Day 407. Atlas review `ATLAS-D404-WAYFARER-001`.
+Player-known approach, site connections and access through Day 429. Atlas review `ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001`.
 
 ### Official regional pins
 
@@ -284,13 +286,15 @@ Atlas placement `ATLAS-WAYFARER-PINS-001` fixes the regional pins under the play
 
 **Lost Wayfarer’s Station.** A ruined surveying complex in the Crownsunder uplands spans a natural fault. The western wayhouse is the first landmark on the ridge approach. The expedition folio and archive bearings identify the site as a post-Convergence station for comparing inherited charts with the land and sky. On Day 393 the Crown registered V’s recovery charter over the surviving complex and immediate access grounds. Public paths remain open. Final title requires a boundary survey and evidence of safe access or containment. (`D393-WAYFARER-REGISTERED-CONDITIONAL-HEREDITARY-RECOVERY-CHARTER-001`, `D389-PLAYER-AUTHORIZED-LOST-WAYFARER-MILESTONE-EXPEDITION-REDESIGN-001`, `D389-LOST-WAYFARER-FOLIO-HISTORY-STUDIED-001`.)
 
-**Bridge of Horizons.** The upper path from the wayhouse runs about 120 feet to the western platform of the stone arcade. A ten-foot break separates the decks above the fault. On Day 389 the party crossed by anchored rope and continued east to the archive tower. The party retrieved its rope on Day 390. (`D389-BRIDGE-R4-V-PSYCHIC-STRIKE-P2-KILLED-SAFE-ROPE-CROSSING-001`, `D389-UPPER-ARCADES-APPROACH-FENAR-CLIMB-CORRECTION-PHASE-SPIDER-INITIATIVE-001`, `D390-STATION-STUDY-ASSOCIATED-OBJECT-RETURN-MARA-001`.)
+**Bridge of Horizons.** The upper path from the wayhouse runs about 120 feet to the western platform of the stone arcade. A ten-foot break separates the decks above the fault. On Day 389 the party crossed by anchored rope and continued east to the archive tower; the rope was retrieved on Day 390. On Day 416 the party established that the eastern deck can be approached directly from the archive corridor and that the western deck can be reached by the stable southern lower shelf and its two stairs, avoiding the broken span. The field team later accepted one bounded light-load observation position on each deck. The gap, exposed edges, damaged span and any heavy-load use remain excluded. (`D416-WAYFARER-UPPER-COLONNADE-INSPECTION-REPORT-001`, `D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001`.)
 
 **Archive tower.** The upper bridge reaches the archive from the west. Carved warnings distinguish the outer records room from the screened instrument alcove. An enclosed stair descends to the dry east landing of the lower waterworks. A separate maintenance shaft provides access to the north ledge of the freight cavern. (`D389-ARCHIVE-ENTRANCE-PICTOGRAMS-INTERPRETED-001`, `D389-LOWER-WATERWORKS-DRY-EAST-LANDING-REACHED-001`, `D389-FREIGHT-SHAFT-NORTH-LEDGE-REACHED-001`.)
 
 **Lower waterworks.** From the western wayhouse apron, a southern service path runs about 180 feet to the waterworks’ west passage. Dry ledges skirt the spring-fed cistern. The east stair connects to the archive, and the lower freight stair reaches the covered mouth of the freight cavern. The party used the west passage to return to the wayhouse on Day 389. (`D389-WATERWORKS-DRAINED-AND-WAYHOUSE-REACHED-001`.)
 
 On Day 407, Huw delivered a signed, bounded work-route clearance to V. It covers the west apron, marked southern path, dry C ledges clear of the sump, the C–D stair, and the accessible archive workroom. The water and sump, broken upper bridge approach, and deeper freight cavern remain outside this clearance. Keep the drain open and recheck conditions; this is not a whole-site safety certification. (Source: `PLAY-REC-D407-WAYFARER-LOWER-ROUTE-BOUNDED-CLEARANCE-HANDOFF-001`.)
+
+On Days 424–425 the field team completed a measured boundary-and-access dossier for the chartered complex and immediate disused grounds. It records accessible paths, separated observation stations and unresolved limits where the ground remains inaccessible. Gethin countersigned only the bounded light-load and safe-access scope. The damaged span, isolated sump and deeper freight cavern remain excluded; Crown confirmation and final title are still pending. (`D424-425-WAYFARER-BOUNDARY-ACCESS-DOSSIER-COMPLETE-001`.)
 
 **Station freight cavern.** From the archive, descend about 30 feet on fixed iron rungs and follow a roughly 20-foot corridor to the north ledge. The eastern stairs connect the ledge to the freight floor. The lower waterworks also reach the cavern by the freight stair. The party explored these passages on Day 389. (`D389-FREIGHT-SHAFT-NORTH-LEDGE-REACHED-001`, `D389-FREIGHT-GALEPIERCE-AND-FOCUSING-BAND-RECOVERED-001`.)
 
@@ -303,3 +307,20 @@ On Day 407, Huw delivered a signed, bounded work-route clearance to V. It covers
 **Upper eastern residential wing.** V and Elara plan to restore the lord’s chambers and study in the upper eastern residential wing, separate from the unsafe eastern tower. On Day 404 Tamsin took up their restoration as a priority. The rooms still await measured assessment and repairs. (`D404-BLACKTHORN-LORDS-CHAMBERS-RESTORATION-PRIORITY-001`.)
 
 **Crown arrival chamber.** On Day 404 V and Elara arrived here from Blackthorn by teleport. The guards identified them and arranged an escort through reception. Planned arrivals should still be coordinated with palace security. (`D404-CAERETH-ROYAL-CIRCLE-TELEPORT-RETURN-001`.)
+
+
+## Orsaven observatory and Crown circle
+
+Player-known city return points through Day 416. Atlas review `ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001`.
+
+**Astronomers’ Fall observatory.** From Breakwater in Orsaven, the observatory lies about two city miles uphill; the played ride took roughly forty minutes. Its safe public exterior entrance stands at the foot of an intact exterior maintenance stair. That stair reaches the archive floor without passing through the guardian chamber, providing the established rescue and maintenance approach. The observatory remains an unpinned Orsaven locality because no city-plan coordinate or street alignment is established. (`D416-ORSAVEN-ASTRONOMERS-FALL-RESCUE-ARRIVAL-001`, `D416-OBSERVATORY-EXTERIOR-STAIR-ASSISTANTS-RESCUED-001`.)
+
+**Orsaven Crown arrival chamber.** A guarded permanent inbound circle stands in an arrival chamber off the palace’s outer receiving complex. V learned its sequence under supervision on Day 416. The known destination permits eligible arrival under palace security; it does not grant unrestricted palace access or arbitrary passenger permission. It is distinct from the Caereth Crown arrival chamber. (`D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001`.)
+
+## Briar Lodge approach
+
+Player-known route and local relationships through Day 429. Atlas review `ATLAS-D429-ORSAVEN-WAYFARER-BRIAR-001`.
+
+**Caul’s Mansion to Briar Lodge.** Briar Lodge occupies a separate wooded ridge in the western uplands, reached from Caul’s Mansion by about eight rough miles along a broken hill path. This is not the customs-tower road, the Silverward cartway or the ancestral-seat route. On Day 429 the party followed the first six miles in about four hours while leading mounts where needed, then covered the final two rough miles to the lodge clearing. The sources establish mileage and the separate ridge, but no supported regional bearing from the mansion; the atlas therefore records a searchable unpinned destination and draws no route line. (`D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-CORRECTED-001`, `D429-BRIAR-LODGE-RIDGE-WOODCUTTER-CONTACT-001`, `D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001`.)
+
+**Briar Lodge clearing.** The hill path enters the west side of a wooded clearing. The old single-storey hunting lodge stands within it. A detached timber storage shed lies behind and east of the lodge; its barred south door and small shuttered east window are established exterior landmarks. Trees around the clearing provide covered observation and withdrawal positions. These local relationships support return navigation but do not establish a regional pin, wider access right or site safety. (`D429-BRIAR-LODGE-WOODCUTTER-APPROACH-ADVICE-001`, `D429-BRIAR-LODGE-TWO-CAPTIVES-WINDOW-TESTIMONY-001`.)
