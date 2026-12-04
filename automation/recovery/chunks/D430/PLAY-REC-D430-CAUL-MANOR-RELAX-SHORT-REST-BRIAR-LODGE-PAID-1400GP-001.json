@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001",
+  "base_commit": "3cef5730d2fe0b0fbd80c0de782d781dcbcb2da7",
+  "source_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
+  "destination_checkpoint": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+  "source_evidence": "Exact V 'Relax until we get paid' authorizes bounded hosted relaxation while Caul completes her own accounts and honors the negotiated completed commission, not open-ended time skipping or fresh investments. D43009:20 to evening, quiet ordinary manor hospitality with companions, meals/horse care offered and accepted, no personal spending or packed ration/feed deduction. Actual planned protected daytime Short Rest (at least4 hours including V motionless>=2h, ordinary companions quiet>=4h); standing pre-rest Second Wind d10 face2+3=5 restores V35→40/54, SW1→0 then actual SR restores0→1. No V HD spent, Psi full6/6 no Psi Recovery use. C/F already full HP, no HD or spell-slot changes. No qualifying additional overnight or LR unit; all retain LR1/6, helm2/3, sending stones Tamsin0/1 Meret1/1. C59/59 HD5/7 slots4/0/1/1 CD2/2; F68/68 HD5/7 MP7 Rage3 Shift2 inactive; V40/54 HD8/8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, AC19. Rations16/feed12 and four healthy horses unchanged. D43020:30 actual evening meeting. Cast ellan has had the elapsed D413–430 period and today's ordinary account review to distinguish privately owned resources from disputed tribute/Tower money and liabilities. Cirren gives willing firsthand report and shows pertinent original ledger entries without surrendering it; actual two adults already gave direct accounts, no forced repeat testimony. Ysendre acknowledges both completed milestones without extra quest or check. Since exact private means were not previously fixed, this is a newly adjudicated current in-world account count, NOT a reconstructed prior ledger, actual external bank statement, invented historical income/transaction or reassignment of V/Tower funds. Before genuine visible RNG declared bounded 2d6×250gp verified unencumbered portion of the established noble manor's own liquid holdings, plausible scale of several months of aristocratic means, independent of quoted fee and not asserted total estate wealth. Count only demonstrably lawful own holdings separately documented in current examination, exclude disputed coercive proceeds, identified restitution funds and outstanding household/other commitments. Actual receipt58745fdde4f23c8abdf59bcd49799f00 faces5,5 =2500gp current verified free portion. Other account totals and precise prior earnings/restitution implementation not established, no blanket clearance of Caul's past conduct. Actual Caul personally authorizes and castellan counts/transfers 350gp for substantiated inquiry/liberation and1050gp for durable cessation in one 1400gp payment to V as usual party payee; no new split demanded or imposed, prior agreement whole-party fee. Identified free portion2500→1100gp, no tower/estate money, no outstanding fee, no double pay. V purse219031cp→359031cp (3590gp3sp1cp); recovered41gp4sp already in opening purse, not added again. Wayfarer projected65.90gp refund still unreceived. Briar Lodge completed and fully paid, no replacement threat, extra reward, imposed obligation, magical item or forced victims' residence. Caul remains responsible for distinct reforms; voluntary trial/donor conditions and other open commitments unchanged. Payment is newly played event grounded in actual account adjudication, not an assertion that historical owners already held the numbers. V next choice after payment.",
+  "pending_action": "LATEST D429~12:48 Briar Lodge eastern woodland, combat complete. Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.\nRetain prior accepted chain and exact noncombat obligations from automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json; no replay. Next V choice: return to prisoners/Mara, investigate site or other action. All hags dead; captivity exit open but actual safe release/escort and fee unverified.\n\nLATEST D43009:20 Caul manor: three hags dead, lodge searched, two living captives explicitly freed and escorted voluntarily to manor, ordinary temporary hospitality accepted. Ledger corroborates punitive debt extensions; original evidence/keys with Cirren. Recovered unclaimed working cash41gp4sp party-held separate from purse, mundane necklace/pouches recovered, no magic items. Both Briar Lodge objectives achieved, Caul funding/fee settlement still pending, Ysendre unavailable until dusk. Quiet overnight on return avoided forced march; V Second Wind healed8 and qualifying SR refreshes all short-rest pools. V35/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1/1 helm2/3 LR1/6 purse2148gp9sp1cp. C59/59 HD5/7 AC19 slots4/0/1/1 CD2/2 LR1/6 no concentration; F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive LR1/6 CLIMB40. Rations16/feed12, four healthy horses, Mara present. Gorse closed by death, surgeon review nextD43615. D43010 Veyt/Oren upcoming. No advance, refund, additional threat, or owner sync confirmed. Next V decision with manor staff.\n\nLATEST D43009:20: V elects to retain the 41gp4sp unclaimed recovered working coin. Personal purse2190gp3sp1cp; separate coin custody zero. No fee/refund received, no actual competing owner known; other loot/evidence and all resource counters unchanged. Await V action, same manor morning.\n\nLATEST D43020:30 Caul manor: relaxed hosted day, pre-SR Second Wind2+3=5, actual SR refresh, V40/54 HP, all previous SR pools full, no extra LR unit. Current newly adjudicated lawful free manor funds2500gp (2d6 faces5,5×250) verified in actual meeting, full1400gp fee (350+1050) paid to V once, free portion1100 remains. Briar Lodge CLOSED/PAID; V purse3590gp3sp1cp. Wayfarer refund65.90gp still unreceived. V8 HD, MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, helm2/3 LR1; C59/59 HD5 slots4/0/1/1 CD2 LR1; F68/68 HD5 MP7 Rage3 Shift2 inactive LR1, CLIMB40. Rations16/feed12, four horses healthy, Tamsin0 Meret1. No rest overnight, no new quest or spending. Next V decision at manor after settlement. NPC reviews through20:30 recorded; no private knowledge disclosed. Existing owner synchronization backlog remains; do not claim full owner posting.",
+  "depends_on": [
+    "PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "58745fdde4f23c8abdf59bcd49799f00",
+        "rolls": [
+          {
+            "id": "D430.Caul.current_verified_unencumbered_private_cash",
+            "sides": 6,
+            "faces": [
+              5,
+              5
+            ]
+          },
+          {
+            "id": "D430.V.Second_Wind.before_manor_short_rest",
+            "sides": 10,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D430T20:30",
+    "signals": [
+      "manor-accounts"
+    ],
+    "checks": [
+      {
+        "scheme": "archive-reconstruction",
+        "at": "D430T10:00",
+        "previous": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/4",
+        "outcome": "acted",
+        "basis": "Oren uses his actual two gauges and existing comparison invitation to mark observed instrument features separately from his interpretation of the missing crew; he prepares a comparison sheet which visiting researchers may challenge. No visit, external witness, new measurements at the bridge or retraction established. Existing means; next check on actual comparison/contact rather than repeated idle reviews.",
+        "next_check": "signal",
+        "event_id": "D430-OREN-SEPARATES-OBSERVATION-FROM-RECONSTRUCTION-001"
+      },
+      {
+        "scheme": "directorate-screening",
+        "at": "D430T10:00",
+        "previous": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/12",
+        "outcome": "blocked",
+        "basis": "No actual independent counterpart receipt or corroborated discrepancy established after D423 request. Existing internal evidence cannot substantiate broader screening; no arrest or finding. Hold extension pending real field return or competent briefing.",
+        "next_check": "D437T10:00"
+      },
+      {
+        "scheme": "continuance",
+        "at": "D430T14:00",
+        "previous": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/13",
+        "outcome": "blocked",
+        "basis": "No established direct corroborator or usable external patron contact; existing attestation standard and limited instruments remain, no new binding or ritual. Await actual court-attestation/archive-access signal; next timed review D43714:00.",
+        "next_check": "D437T14:00"
+      },
+      {
+        "scheme": "voluntary-trial",
+        "at": "D430T20:30",
+        "previous": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/15",
+        "outcome": "acted",
+        "basis": "Actual manor-accounts signal resolves separately contingent commission via new in-world current count and lawful payment. Does not verify completion of donor or restitution work. Maintain previous D43420:30 review for remaining voluntary trial obligations.",
+        "next_check": "D434T20:30",
+        "event_id": "D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001"
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001",
+      "accepted": true,
+      "evidence": "Exact V 'Relax until we get paid' authorizes bounded hosted relaxation while Caul completes her own accounts and honors the negotiated completed commission, not open-ended time skipping or fresh investments. D43009:20 to evening, quiet ordinary manor hospitality with companions, meals/horse care offered and accepted, no personal spending or packed ration/feed deduction. Actual planned protected daytime Short Rest (at least4 hours including V motionless>=2h, ordinary companions quiet>=4h); standing pre-rest Second Wind d10 face2+3=5 restores V35→40/54, SW1→0 then actual SR restores0→1. No V HD spent, Psi full6/6 no Psi Recovery use. C/F already full HP, no HD or spell-slot changes. No qualifying additional overnight or LR unit; all retain LR1/6, helm2/3, sending stones Tamsin0/1 Meret1/1. C59/59 HD5/7 slots4/0/1/1 CD2/2; F68/68 HD5/7 MP7 Rage3 Shift2 inactive; V40/54 HD8/8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, AC19. Rations16/feed12 and four healthy horses unchanged.",
+      "before": "D43009:20 V35HP and SW ready, no additional day rest.",
+      "after": "V40HP, SR pools full, no new LR.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D430-OREN-SEPARATES-OBSERVATION-FROM-RECONSTRUCTION-001",
+      "accepted": true,
+      "evidence": "Oren uses his actual two gauges and existing comparison invitation to mark observed instrument features separately from his interpretation of the missing crew; he prepares a comparison sheet which visiting researchers may challenge. No visit, external witness, new measurements at the bridge or retraction established. Existing means; next check on actual comparison/contact rather than repeated idle reviews.",
+      "before": "Oren's supervised comparison invitation open.",
+      "after": "Comparison notes prepared, no external result.",
+      "owner_paths": [
+        "prep/dm-only/dm-covenant-aftercare.md",
+        "prep/dm-only/npcs/schemes.csv"
+      ]
+    },
+    {
+      "event_id": "D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001",
+      "accepted": true,
+      "evidence": "D43020:30 actual evening meeting. Cast ellan has had the elapsed D413–430 period and today's ordinary account review to distinguish privately owned resources from disputed tribute/Tower money and liabilities. Cirren gives willing firsthand report and shows pertinent original ledger entries without surrendering it; actual two adults already gave direct accounts, no forced repeat testimony. Ysendre acknowledges both completed milestones without extra quest or check. Since exact private means were not previously fixed, this is a newly adjudicated current in-world account count, NOT a reconstructed prior ledger, actual external bank statement, invented historical income/transaction or reassignment of V/Tower funds. Before genuine visible RNG declared bounded 2d6×250gp verified unencumbered portion of the established noble manor's own liquid holdings, plausible scale of several months of aristocratic means, independent of quoted fee and not asserted total estate wealth. Count only demonstrably lawful own holdings separately documented in current examination, exclude disputed coercive proceeds, identified restitution funds and outstanding household/other commitments. Actual receipt58745fdde4f23c8abdf59bcd49799f00 faces5,5 =2500gp current verified free portion. Other account totals and precise prior earnings/restitution implementation not established, no blanket clearance of Caul's past conduct. Actual Caul personally authorizes and castellan counts/transfers 350gp for substantiated inquiry/liberation and1050gp for durable cessation in one 1400gp payment to V as usual party payee; no new split demanded or imposed, prior agreement whole-party fee. Identified free portion2500→1100gp, no tower/estate money, no outstanding fee, no double pay. V purse219031cp→359031cp (3590gp3sp1cp); recovered41gp4sp already in opening purse, not added again. Wayfarer projected65.90gp refund still unreceived. Briar Lodge completed and fully paid, no replacement threat, extra reward, imposed obligation, magical item or forced victims' residence. Caul remains responsible for distinct reforms; voluntary trial/donor conditions and other open commitments unchanged. Payment is newly played event grounded in actual account adjudication, not an assertion that historical owners already held the numbers. V next choice after payment.",
+      "before": "Both field objectives complete, fee conditional and unpaid, V219031cp.",
+      "after": "Actual 140000cp received, V359031cp, fee zero outstanding.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "data/characters/events.csv",
+        "data/npcs/schemes.csv",
+        "prep/dm-only/dm-orath-regional-arcs.md"
+      ]
+    }
+  ]
+}
