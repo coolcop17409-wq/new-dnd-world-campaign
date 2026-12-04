@@ -8,7 +8,7 @@ This is a **cache, not canon**. Keep one current scene packet in conversation; `
 - `party`: V/Mara/Cirren/Fenar actual location, initiative/turn if in combat, HP/AC/slots/finite resources, equipment custody, timed effects and conditions; never use stale dashboard over newer recovery.
 - `actors`: identity, current location, independently established motives, what each **actually knows** (witness/official/hearsay), relationships, offers and likely self-preserving behavior; no omniscience.
 - `tactics`: threat identity/source and printed 2014 mechanics; exact positions, visibility/cover, surprise/reactions, concentration, conditions, remaining HP, timers, state of retreat/surrender, genuine executed rolls. Only for current combat.
-- `quest_delivery`: 2–4 **eligible** leads with source/status (unintroduced/offered/accepted/declined/resolved), conditions, independent clocks and restrictions. Preparation does not count as played.
+- `quest_delivery`: pin `runtime/QUEST_DELIVERY.md` to the accepted suffix; retain current region, reachable sources, player holds, prior misses and 2–4 **eligible** leads with source/status (unintroduced/offered/accepted/declined/resolved), conditions, independent clocks and restrictions. Preparation does not count as played.
 - `recovery_cursor`: latest verified owner event and ordered unsynced chunk IDs/checkpoints. Do not treat worker-created compatibility `active.json` as current chunk cursor.
 - `unknowns`: contested measurements, supplies/permissions, unspecified NPC knowledge or unplayed facts. Flag, do not silently fill in.
 

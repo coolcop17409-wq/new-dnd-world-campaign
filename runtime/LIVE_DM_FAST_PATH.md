@@ -9,6 +9,22 @@
 4. Consult `runtime/SCOPED_RULES_INDEX.md` **only when a mechanic needs a fresh source**; retrieve its relevant RULES subsection and the current-region quest/NPC/DM preparation sections actually necessary for this scene, preserving unrevealed truth. Capture source path + revision/section once. Keep the verified scene packet **in conversation** until the actual scene changes.
 5. Use `dashboard/dashboard.json` for resource gaps and owning character CSV/event overlays only when disputed, missing or mechanically critical. The full world/estate/market archives are not startup prerequisites.
 
+## Automatic quest delivery at a scene trigger
+
+At startup read `runtime/QUEST_DELIVERY.md` once alongside the exact accepted recovery suffix. Retain 2–4 fitting openings with their source, motive, condition, player status and miss priority. The rest of the regional queue stays available. Verify its checkpoint; merge later quest receipts or select matching rows from `prep/dm-only/quest-delivery/hooks.csv` if stale. Preserve refusals across regions and chats.
+
+| Trigger | Check in the retained scene packet |
+|---|---|
+| NPC contact or a companion's goals come up | What does this person want, what can they know, and which concrete request, obstacle or opportunity would they act on now? |
+| Settlement arrival | Load the locality's openings and accessible sources. |
+| Quest closure | Use consequences and onward chapters. Earned local endings stand. |
+| Return to a known place | Compare the last visit with changes an informed source can show. |
+| Rest, downtime or time passage | Resolve due independent plans. Check what can actually reach V during the interval. |
+| Journey begins | Select the actual corridor, its local interests and credible diversions. |
+| New chat | Recover prior checks and holds. Continue the pending action; loading a queue never constitutes an encounter. |
+
+At the next compatible opening, act through one informed NPC or observable event and leave V the choice. Record the played disposition, a real miss or a specific reason to pass in the existing response chunk (`quest_delivery`, see `automation/recovery/CHUNKS.md`). After one miss prioritize that arc; after two correct the delivery failure at a compatible scene. Keep this backstage. An uninterrupted combat round or ordinary continuation reuses the packet.
+
 ## Each live turn
 - Identify V's exact action/authorized delegation; DM controls NPCs and their independent knowledge, goals and dice. Reason from retained verified tactical/relationship state. Do not manufacture checks, events, rewards, permission, player speech or future results.
 - Fetch **only a genuinely new or material missing/disputed fact**: new creature/statblock/spell, first material NPC contact, consequential newly revealed secret, changed regional politics, meaningful travel/rest/quest clocks or a conflicting rule. Fetch its smallest owning section and pin it for the rest of this relevant scene. No per-action full quest/NPС/world/rules read.

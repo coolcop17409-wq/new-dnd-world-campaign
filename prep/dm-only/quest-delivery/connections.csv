@@ -1,0 +1,31 @@
+arc,node,type,relationship,source
+court,briar-lodge,adventure,Settlement gives Caul and V a reason to speak again; its rescue and payment are final.,automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json#D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001
+court,western-tower,place,Liberated households have interests independent of the manor.,prep/dm-only/ashen-regency-field-operations-dm-only.md
+house,silver-court,faction,The register and allocation tablets let two witnesses test different claims.,automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001.json#D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001
+house,nightglass,adventure,The recovered field documentation supplies household provenance. The scholarly fee was paid.,automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json#D393-CORIS-DOCUMENTARY-FIELD-1100GP-PAID-001
+covenant,mara,person,Her scholarship can distinguish what a docket proves from a survivor’s recollection.,prep/dm-only/dm-covenant-aftercare.md
+covenant,silver-court,faction,Caul heard V’s bounded account of his role; this does not give her access to Covenant records.,automation/recovery/chunks/D410/PLAY-REC-D410-V-DISCLOSES-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001.json#D410-CAUL-LEARNS-V-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001
+western,kestrel,adventure,Rescued people and retained records create independent routes to institutional accountability.,prep/dm-only/veyr-western-program-field-operations-dm-only.md
+western,caereth-crown,faction,Certified copies entered competent custody.,automation/recovery/chunks/D315/PLAY-REC-D315-CAERETH-CROWN-COPIES-COMPLETE-GUILD-RECORDS-001.json#D315-CROWN-KESTREL-CERTIFIED-TRANSCRIPTIONS-COMPLETE-001
+divine,kestrel,adventure,Comparison may test a source reference; no new evidence in a cleared room.,prep/dm-only/dm-only-three-divine-deaths-glass-spear.md
+divine,fenar,person,"Her memory of the death window can test a date, without locating the attack.",prep/dm-only/dm-only-three-divine-deaths-glass-spear.md
+diplomacy,caereth-crown,faction,Limited recognition creates access and sets limits.,automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json#D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001
+diplomacy,silver-court,faction,House standing can matter to another court only if it learns of it through an actual channel.,prep/dm-only/dm-standing-story-directions.md
+mara,wayfarer,adventure,Mara has actually led bounded fieldwork; its methods give her a reason to propose an investigation of her own.,automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json#D428-WAYFARER-LOCAL-FIELD-PHASE-CLOSED-ACCOUNTS-AND-NEXT-DECISION-001
+mara,thornmere,place,Its later survey collection gives a separate material route from the Orsaven art loan.,prep/dm-only/dm-covenant-aftercare.md
+fenar,west-common,adventure,The recovered flock demonstrates the human value of a lookout; the hunt stays closed.,automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json#D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001
+fenar,wayfarer,adventure,Fenar worked out stop and withdrawal signals with volunteers.,automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json#D419-FENAR-SURVEY-ROUTE-SIGNAL-PRACTICE-001
+cirren,orsaven-guild,faction,Professional trust can enable a sitting while remaining independent of the family reunion.,prep/dm-only/dm-cirren-family-mentor.md
+cirren,sabine,person,Her interest in what a witness can attest to gives Cirren a colleague who can disagree.,prep/dm-only/dm-cirren-family-mentor.md
+wychstone,orsaven,place,The first offer was made in person in the city.,automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json#D416-ORSAVEN-WYCHSTONE-HOLD-CONTRACT-OFFER-001
+briar,court,arc,Ysendre honored the private commission once.,automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json#D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001
+ilvaran,outer basins,place,OR-IL-O supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+ilvaran,Ilarath,place,OR-IL-IA supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+drusk,Grey Steps,place,OR-DR-L supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+drusk,Dunrath,place,OR-DR-DU supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+allhaven,incorporated highlands,place,OR-AH-H supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+allhaven,charter city,place,OR-AH-C supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+dunwall,upstream landing,place,OR-DW-U supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+dunwall,occupied crossing,place,OR-DW-C supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+stormhold,supporting islands,place,OR-ST-I supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+stormhold,principal harbor,place,OR-ST-C supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md

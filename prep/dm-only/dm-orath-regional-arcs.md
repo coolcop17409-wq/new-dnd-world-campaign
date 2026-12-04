@@ -1,7 +1,11 @@
 # Orath — regional arcs and independent adventures
 DM ONLY. Owner ID ORATH-REGIONS-01. Player direction OOC-D278-ORATH-REGIONAL-DESIGN-001 (2026-11-21, America/Los_Angeles). Inspired by the player's requested Witcher 3 approach: substantial regional stories, human-scale motives, connected consequences, independent adventures and worthwhile material rewards. These are original campaign situations, not adaptations of that game's plots.
 
-## Briar Lodge · completed fieldwork and pending settlement — ADMIN-QUEST-D430-20261204-01
+## Briar Lodge · final settlement
+
+D430 at 20:30 both milestones were paid once, 350 + 1,050 gp. V received 1,400 gp from the manor after verification of its private means. This closes the commission. automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json.
+
+## Earlier morning evidence · completed fieldwork and pending settlement — ADMIN-QUEST-D430-20261204-01
 
 **Accepted.** D413 corrected offer and conditional acceptance → D429 final defeat → D430 search, safe escort and voluntary hospitality → V personally retains the previously recovered 41 gp 4 sp. Both field objectives are achieved. Three original hags are dead. The two adults recovered their identified possessions. They choose their own shelter, onward route and whether to speak. Cirren holds the original debt ledger and iron keys. He can show how illness and upkeep extended the debt; the entries do not establish every oral term or another person’s liability. automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json @aa5e799c74e51d47b33635dddb4dc083f5998367 and automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json @5f19b6b5f4c6c7dae2da94b755c26d27dd38db35.
 

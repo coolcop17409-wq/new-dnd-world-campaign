@@ -1,7 +1,11 @@
 <!-- Source: Google Doc 12cdmQAxepOHUdMwWK_o4wJMTFBna8A2MYrtoXmSN1cM, tab t.2gercvxhabnl; title: DM ONLY — SECRET QUEST OUTLINES; snapshot revision: AHj4eMQQWUFzX4nqnJE4XD9xIpinX55NSBC93YKWmeqP2puDuVpKRtBC4aPEDUmwBxoHRUaL8bUsJfEYsBeNYHpzMj9KHDsKnqRFdJuvmA -->
 
 DM ONLY — quest index
-## Current quest delivery — ADMIN-QUEST-D430-20261204-01
+## Current quest delivery
+
+Accepted D430-2030-CAUL-MANOR-CIRREN-WEARS-HELM-ATTUNEMENT-PENDING-V-DECISION-001 · automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json @ff6c961136e4798ffdba75ba2f5ebb6499f04a7b. Briar Lodge closed and paid. The central and companion openings are private preparation. The structured [connection network and delivery procedure](quest-delivery/README.md) owns routing and verified delivery diagnostics. Consult [the current regional queue](../../runtime/QUEST_DELIVERY.md) before design or a compatible live scene. The Last Roar owner now has two independently accessible sources at Sedgecross for its first comparison; neither was introduced. Follow the repair order there; continue the established NPC rotation.
+
+## Earlier Day 430 morning design review — ADMIN-QUEST-D430-20261204-01
 
 D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001. automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json @5f19b6b5f4c6c7dae2da94b755c26d27dd38db35. Source main 66fb7c6dd3e46e050f0cb361612206912b221573. From the previous verified D404 11:00 review (owner f64942a79f166c201a4ceba488737f8cc3911e13), 91 source-linked successors span 25 days 22 h 20 min. At the D413 duplicate destination follow the corrected offer named in the 800 gp quote’s dependency; later 1,400 gp terms govern. D429 pursuit corrections and D430 coin allocation stand. Saved D325 owner remains behind. Sole D337 quest request is terminal complete.
 

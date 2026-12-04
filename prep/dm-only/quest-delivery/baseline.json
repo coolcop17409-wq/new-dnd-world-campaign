@@ -1,0 +1,95 @@
+{
+  "anchor": "automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json",
+  "day": 430,
+  "region": "western-ossent",
+  "access": [
+    "caul",
+    "mara",
+    "fenar",
+    "cirren",
+    "tower-household",
+    "hessa"
+  ],
+  "focus": "open",
+  "records": [
+    {
+      "arc": "court",
+      "outcome": "introduced",
+      "day": 407,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-COURT-PEERS-NATURES-MEETING-OFFER-001.json#D407-CAUL-COURT-PEERS-UNDDEAD-NATURES-AND-INTRODUCTION-OFFER-001"
+    },
+    {
+      "arc": "court",
+      "outcome": "accepted",
+      "day": 408,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json#D408-CAUL-PEER-LETTERS-ACTUALLY-DISPATCHED-001"
+    },
+    {
+      "arc": "court",
+      "outcome": "progress",
+      "day": 428,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001.json#D428-CAUL-SILVER-COURT-PERSONAL-RECOLLECTIONS-001"
+    },
+    {
+      "arc": "house",
+      "outcome": "discovered",
+      "day": 334,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001.json#D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001"
+    },
+    {
+      "arc": "house",
+      "outcome": "progress",
+      "day": 410,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001.json#D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001"
+    },
+    {
+      "arc": "covenant",
+      "outcome": "progress",
+      "day": 410,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-V-DISCLOSES-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001.json#D410-CAUL-LEARNS-V-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001"
+    },
+    {
+      "arc": "western",
+      "outcome": "progress",
+      "day": 315,
+      "source": "automation/recovery/chunks/D315/PLAY-REC-D315-CAERETH-CROWN-COPIES-COMPLETE-GUILD-RECORDS-001.json#D315-CROWN-KESTREL-CERTIFIED-TRANSCRIPTIONS-COMPLETE-001"
+    },
+    {
+      "arc": "diplomacy",
+      "outcome": "introduced",
+      "day": 315,
+      "source": "automation/recovery/chunks/D315/PLAY-REC-D315-V-CROWN-COMMISSION-SIGNED-VAISHNAVI-RECOGNITION-REQUEST-001.json#D315-CROWN-DEFENSE-CONSULTATION-INVITATION-V-ELARA-001"
+    },
+    {
+      "arc": "diplomacy",
+      "outcome": "progress",
+      "day": 404,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json#D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001"
+    },
+    {
+      "arc": "briar",
+      "outcome": "introduced",
+      "day": 413,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-CORRECTED-001.json#D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001"
+    },
+    {
+      "arc": "briar",
+      "outcome": "closed",
+      "day": 430,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json#D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001"
+    },
+    {
+      "arc": "wychstone",
+      "outcome": "introduced",
+      "day": 416,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json#D416-ORSAVEN-WYCHSTONE-HOLD-CONTRACT-OFFER-001"
+    },
+    {
+      "arc": "western",
+      "day": 326,
+      "outcome": "progress",
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-AUTHORIZES-OSSENT-KESTREL-CONFIDENTIAL-COPIES-001.json#D326-OSSENT-KESTREL-CONFIDENTIAL-COPY-SET-RECEIVED-001"
+    }
+  ],
+  "cutover_commit": "4fe9d8c3db5e532a915ef166f0949db099f5df91"
+}

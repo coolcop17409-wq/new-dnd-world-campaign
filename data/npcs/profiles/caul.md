@@ -1,6 +1,6 @@
 # Lady Ysendre Caul
 
-**Focus.** Resting at her manor in daylight. Has reported results of one limited voluntary trial. Her private funding for the separate lodge commission remains unconfirmed.
+**Focus.** Received the party at her manor that evening and authorized full settlement for Briar Lodge. The voluntary trial and her court interests remain separate.
 
 **Identity and voice.** Vampire noble of the former court. Listens as an experienced officeholder and weighs succession against what a claimant can sustain.
 

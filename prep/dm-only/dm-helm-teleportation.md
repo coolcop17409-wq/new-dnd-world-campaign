@@ -4,7 +4,7 @@ Replacement authorized by player: “Redo it. Implement the standard quests desi
 
 ## Live disposition and Mara’s completed field phase — ADMIN-QUEST-D430-20261204-01
 
-The recovered band and folio reached Halewood D392. He restored and handed over the working helm D394. V holds it attuned, the first 1,215 gp installment is paid and the 16,875 gp outstanding principal has its next installment D574. The eligible Long Rest recharge ruling stands. Mara holds her authorized annotated copy. Old field packets preserve site geometry and finite opposition.
+The recovered band and folio reached Halewood D392. He restored and handed over the working helm D394. D430 V placed it in Cirren’s party-use custody; Cirren wears it, with attunement pending. V retains ownership and existing attunement (automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json). The first 1,215 gp installment is paid and the 16,875 gp outstanding principal has its next installment D574. The eligible Long Rest recharge ruling stands. Mara holds her authorized annotated copy. Old field packets preserve site geometry and finite opposition.
 
 D407 Huw and Cirren verified the lower approach, exclusions and return path. The 120 gp handoff installment was paid from the project. D416 upper inspection and D417–425 light survey produced measured points, a local bearing comparison, conservation inventory and a bounded boundary/access dossier. The sump, freight area and broken span retain their limits. The results establish neither heavy structural clearance nor the cause of the Convergence. On D428 the local field phase CLOSED. Mara, Cirren and Fenar later left with V and four horses.
 

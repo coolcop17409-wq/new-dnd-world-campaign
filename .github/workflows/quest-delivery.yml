@@ -1,0 +1,33 @@
+name: Quest delivery watchdog
+on:
+  push:
+    branches: [main]
+    paths: &delivery_paths
+      - "automation/recovery/chunks/**"
+      - "prep/dm-only/quest-delivery/**"
+      - "automation/quest_delivery.py"
+      - "automation/test_quest_delivery.py"
+      - ".github/workflows/quest-delivery.yml"
+  pull_request:
+    paths: *delivery_paths
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Exercise synthetic delivery transitions
+        run: python3 -m unittest automation.test_quest_delivery -v
+      - name: Replay accepted evidence and check coverage
+        run: python3 -m automation.quest_delivery --write --actions --report
+      - name: Summarize the current region for the quest worker
+        run: cat runtime/QUEST_DELIVERY.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish the derived queue if the checked main head is still current
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: python3 automation/publish_generated.py runtime/QUEST_DELIVERY.md
