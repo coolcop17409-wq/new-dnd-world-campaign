@@ -1,0 +1,102 @@
+{
+  "request_id": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001",
+  "basis": "Four field chaplains approach and address the party in the last event. They are accessible for the roadside exchange.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+        "day": 434,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "planning"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "accepted",
+            "event": "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+            "reason": "V explicitly agrees to visit Fenar's family in Ilvaran after Thornmere."
+          },
+          {
+            "arc": "mara",
+            "outcome": "other-opening",
+            "reason": "Mara's accepted Thornmere research remains the immediate route; Fenar's family request is now answered."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "This actual exchange answers Fenar's personal request, no guild-case decision."
+          }
+        ]
+      },
+      {
+        "event": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+        "day": 434,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Ordinary continuation of accepted journey and camp, no distinct eligible conversation."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Ordinary continuation of accepted journey and camp, no distinct eligible conversation."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Ordinary continuation of accepted journey and camp, no distinct eligible conversation."
+          }
+        ]
+      },
+      {
+        "event": "D435-THORNMERE-ROAD-FOUR-FUGITIVE-ACOLYTES-APPROACH-001",
+        "day": 435,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D435-road-fugitives"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc"
+        ],
+        "actors": [
+          "D435-road-fugitives"
+        ],
+        "checks": []
+      }
+    ]
+  }
+}

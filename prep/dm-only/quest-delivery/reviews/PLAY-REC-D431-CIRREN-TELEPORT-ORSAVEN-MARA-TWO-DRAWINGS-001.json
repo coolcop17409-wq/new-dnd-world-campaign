@@ -1,0 +1,71 @@
+{
+  "request_id": "PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001",
+  "basis": "The arrival event records the duty guards checking the company at the circle. Include them for that scene only.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D431-CIRREN-LEARNED-ORSAVEN-CIRCLE-PARTY-TELEPORT-001",
+        "day": 431,
+        "region": "orsaven",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "sella",
+          "stores-clerk",
+          "affected-carrier",
+          "ansel",
+          "wychstone-claimant",
+          "palace-duty-guards"
+        ],
+        "focus": "open",
+        "triggers": [
+          "arrival",
+          "return"
+        ],
+        "actors": [
+          "palace-duty-guards"
+        ],
+        "checks": []
+      },
+      {
+        "event": "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001",
+        "day": 431,
+        "region": "orsaven",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "sella",
+          "stores-clerk",
+          "affected-carrier",
+          "ansel",
+          "wychstone-claimant"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "planning"
+        ],
+        "actors": [
+          "sella",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "progress",
+            "event": "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001",
+            "reason": "Actual Sella contact, two independent drawings compared, shared ridge viewpoint established and catalogue Harrowdelve source identified."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "Cirren participates in Mara's actual research advance, not a separate guild-case opening."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "request_id": "PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001",
+  "basis": "The original marks a continuation and names a public quest event. Anchor that event to its witnessed planning exchange without crediting an additional discovery, acceptance or missed introduction.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001",
+        "day": 431,
+        "region": "orsaven",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "sella",
+          "stores-clerk",
+          "affected-carrier",
+          "ansel",
+          "wychstone-claimant"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "planning"
+        ],
+        "actors": [
+          "sella",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "V and Mara are still weighing risks along the same proposed route. Sella suggests seeking an introduction later. V has yet to select the route."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Cirren distinguishes known frontier incursions from a rumored siege while answering V. The discussion stays on the current expedition."
+          }
+        ]
+      }
+    ]
+  }
+}

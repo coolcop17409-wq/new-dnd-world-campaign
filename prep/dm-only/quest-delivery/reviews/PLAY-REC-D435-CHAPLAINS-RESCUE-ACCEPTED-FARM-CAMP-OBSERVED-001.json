@@ -1,0 +1,44 @@
+{
+  "request_id": "PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001",
+  "basis": "One of the four volunteers to guide the party. The original records access to that witness during the investigation and his return to the others before V chooses an approach.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D435-V-ACCEPTS-RESCUE-CHAPLAIN-GUIDE-FARM-CAMP-OBSERVED-001",
+        "day": 435,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D435-road-fugitives"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "planning"
+        ],
+        "actors": [
+          "D435-road-fugitives",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate accepted rescue investigation; not a compatible professional guild opening."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Active local rescue approach, not a family planning opening."
+          }
+        ],
+        "untracked": [
+          "D435-V-ACCEPTS-RESCUE-CHAPLAIN-GUIDE-FARM-CAMP-OBSERVED-001"
+        ]
+      }
+    ]
+  }
+}

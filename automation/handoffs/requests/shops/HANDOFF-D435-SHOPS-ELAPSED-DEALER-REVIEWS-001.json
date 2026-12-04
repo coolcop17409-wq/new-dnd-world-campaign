@@ -1,0 +1,21 @@
+{
+  "request_id": "HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001",
+  "lane": "shops",
+  "source": {
+    "kind": "ooc_request",
+    "checkpoint_id": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+    "campaign_day": 435,
+    "source_commit": "30bbf6d70cde7f3d705cea9db07a1ed9ab26c53f"
+  },
+  "request": "Reconcile elapsed Day 433–435 dealer reviews through the accepted Day 435 12:35 pause under the existing market rules.",
+  "scope": [
+    "Read the accepted farm-camp recovery and rerun the read-only due selector against current market owners. At the verified snapshot nine existing dealers are due, three on each of Days 433, 434 and 435. Honor actual local timing and newest specialist receipts before acting.",
+    "Reuse each existing lot, review, roll and transaction ID if already posted. Follow the standing specialist procedure for elapsed market reviews. This handoff establishes no result, buyer, new lot, sale to V, or transfer. Preserve the immediate rescue scene."
+  ],
+  "output_owner_paths": [
+    "trackers/csv/magic-shops/",
+    "reports/magic-shop-review-queue.json"
+  ],
+  "priority": "normal",
+  "advances_gameplay": false
+}
