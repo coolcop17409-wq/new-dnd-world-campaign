@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001",
+  "base_commit": "c3c7c806aee971822cf2f7259354362a4d98173e",
+  "source_checkpoint": "D435-1236-FARM-CAMP-CAPTAIN-CLAIMS-DEBT-SURETY-V-DECISION-001",
+  "destination_checkpoint": "D435-1237-FARM-CAMP-CAPTAIN-REQUISITION-CLAIM-ASKS-HOUSE-V-DECISION-001",
+  "source_evidence": "Exact V 'I am a lord of Ossent, what is the issue exactly' declares his status and requests explanation, not a threat, formal jurisdiction claim, specific title introduction, order, persuasion attempt or promise. D435~12:37, same western yard positions. Captain responds with more guarded courtesy to asserted status but has not verified identity: claims that the two farmers refused to hand grain and fodder to the company's quartermaster, his men brought them in yesterday, and their families are to furnish the missing provisions and compensation for the trouble of collecting them before release. Says he is enforcing his household's requisition and asks which house V represents. This is new voluntary testimony from the existing captain, consistent with his prior ransom motive; it is not proof of lawful requisition, debt, lord's authorization, actual farmer wrongdoing or amount. No writ or other supporting evidence produced; neither farmer questioned. Captain has not surrendered, freed captives, or made a hostile attack. V/C/F and all soldiers retain last positions, weapons and HP; Mara, four chaplains and horses remain sheltered rear. No dice required for voluntary answer, no initiative, resources, spending or material time advance. No automatic recognition of V or authority over another household. All prior party counters/route/obligations and NPC clock D43609 preserved; no new scheme signal or quest introduction.",
+  "pending_action": "LATEST D435~12:37 farm camp. V declared lord of Ossent and asked exact issue. Captain claims two farmers refused grain/fodder requisition, brought in yesterday, families must supply missing provisions plus compensation before release; asks which house V represents. No supporting evidence offered or actual authority/debt verified. Same V(-10,40), C(-15,45), F(-15,35), guard3(0,25), captain(30,30), other soldiers/captives at original fixed positions; all aware of three visitors, seven soldiers, two wounded living restrained farmers, no initiative. V decides response. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; all LR1/6, purse3581gp9sp1cp stocks18/24, Mara/chaps/horses rear, dice delegated. Prior obligations and next scheme D43609 unchanged. Owner sync backlog remains.",
+  "depends_on": [
+    "PLAY-REC-D435-FARM-CAMP-OPEN-APPROACH-CAPTAIN-CLAIMS-SURETY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary elaboration and identity question in ordinary dialogue, no contested task or attack."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing accepted farm rescue dialogue; no separate opening or new quest disposition.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D435-CAPTAIN-CLAIMS-REFUSED-GRAIN-FODDER-REQUISITION-001",
+      "accepted": true,
+      "evidence": "Exact V 'I am a lord of Ossent, what is the issue exactly' declares his status and requests explanation, not a threat, formal jurisdiction claim, specific title introduction, order, persuasion attempt or promise. D435~12:37, same western yard positions. Captain responds with more guarded courtesy to asserted status but has not verified identity: claims that the two farmers refused to hand grain and fodder to the company's quartermaster, his men brought them in yesterday, and their families are to furnish the missing provisions and compensation for the trouble of collecting them before release. Says he is enforcing his household's requisition and asks which house V represents. This is new voluntary testimony from the existing captain, consistent with his prior ransom motive; it is not proof of lawful requisition, debt, lord's authorization, actual farmer wrongdoing or amount. No writ or other supporting evidence produced; neither farmer questioned. Captain has not surrendered, freed captives, or made a hostile attack. V/C/F and all soldiers retain last positions, weapons and HP; Mara, four chaplains and horses remain sheltered rear. No dice required for voluntary answer, no initiative, resources, spending or material time advance. No automatic recognition of V or authority over another household. All prior party counters/route/obligations and NPC clock D43609 preserved; no new scheme signal or quest introduction.",
+      "before": "Captain claimed debt surety, V response pending.",
+      "after": "Captain states alleged requisition and demands further identification; prisoners remain bound.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
