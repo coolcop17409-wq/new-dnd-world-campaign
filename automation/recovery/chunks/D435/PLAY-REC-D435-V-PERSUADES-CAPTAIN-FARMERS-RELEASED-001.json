@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-V-PERSUADES-CAPTAIN-FARMERS-RELEASED-001",
+  "base_commit": "f44f53ed14f437fab7c05e10bd81f4a60d0c2bdf",
+  "source_checkpoint": "D435-1238-FARM-CAMP-CAPTAIN-NO-WRITTEN-REQUISITION-EXTRA-COMPENSATION-V-DECISION-001",
+  "destination_checkpoint": "D435-1240-FARM-CAMP-TWO-FARMERS-UNTIED-FREE-V-DECISION-001",
+  "source_evidence": "Exact V 'Honestly yes. We dont want to make enemies of our own subjects do we?' challenges captain's claimed discretionary authority by appealing to the harm of alienating the subjects. V dice delegated. Before roll fixed Persuasion DC16 to convince captain to end detention; V CHA+3 proficiency+3 Luckstone+1=+7, advantage from Cirren's meaningful corroborating argument about damaging local cooperation; no Guidance because conspicuous casting risks escalating armed standoff, no limited feature authorized/spent. Genuine user-visible Python secrets batch 43d17cfdda629c6ec593e1ae03cd5275 d20 faces16,17 keep17+7=24 vs16 SUCCESS. Captain values avoiding escalation/reporting and maintaining supplies; independently chooses to relent, orders both farmers untied and free to leave without payment, withdraws his extra compensation demand, but maintains his claimed original provisioning grievance without established debt or adjudication. Guards comply with captain's direct order, untie mundane ropes, return to barn mouth; two conscious farmers independently walk out toward V's party, stop near (10,35) and (10,40), HP2/4 and3/4 unchanged, no new attack, restraint or coercion. Captain still commands seven soldiers; V/C/F positions unchanged, guard3 at(0,25), captain(30,30), other fixed positions unchanged after release. Neither farmer's subsequent care, escort, testimony, destination, confiscated property, legal complaint or lord's liability resolved. No V speech beyond exact quote, no forced assurance of silence, payment or legal disposition. No initiative or combat. D435~12:40, same local rescue scene; Mara/four chaplains/four healthy horses sheltered rear. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR1/6, purse3581gp9sp1cp stocks18/24, route Thornmere then Raukhar's Rest, prior obligations and next scheme D43609 unchanged. Farmer release achieved, safe return/care and fugitive passage still pending. Existing owner backlog blocks a contiguous valid boundary; original remains durable, no overlapping sync or owner posting claimed.",
+  "pending_action": "LATEST D435~12:40 farm camp. V appealed to captain not making enemies of subjects; Persuasion ADV16,17+7=24/DC16 succeeded with Cirren Help. Captain withdraws extra demand and orders both farmers freed without payment; still claims original provisioning grievance, no debt/authority verified. Guards untied farmers; both walked toward V, conscious alive HP2/4,3/4, unrestrained at(10,35),(10,40). V(-10,40), C(-15,45), F(-15,35), guard3(0,25), captain(30,30), other soldiers unchanged. All seven remain; no initiative. V chooses next action regarding farmers, captain and return; no automatic treatment, escort, report, fine or payment. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR1/6, purse3581gp9sp1cp stocks18/24, Mara/chaps/horses rear, dice delegated. Existing quest plans/obligations, next scheme D43609 unchanged. Owner synchronization backlog remains.",
+  "depends_on": [
+    "PLAY-REC-D435-VAISHNAVI-DEMANDS-FORMAL-ORDER-CAPTAIN-ADMITS-NONE-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "43d17cfdda629c6ec593e1ae03cd5275",
+        "rolls": [
+          {
+            "id": "D435 V persuades captain to release farmers",
+            "sides": 20,
+            "faces": [
+              16,
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing local accepted rescue, release achieved but safe departure and aftermath pending; no registered arc closure or new opportunity introduced.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D435-CAPTAIN-RELEASES-TWO-FARMERS-AFTER-V-PERSUASION-001",
+      "accepted": true,
+      "evidence": "Exact V 'Honestly yes. We dont want to make enemies of our own subjects do we?' challenges captain's claimed discretionary authority by appealing to the harm of alienating the subjects. V dice delegated. Before roll fixed Persuasion DC16 to convince captain to end detention; V CHA+3 proficiency+3 Luckstone+1=+7, advantage from Cirren's meaningful corroborating argument about damaging local cooperation; no Guidance because conspicuous casting risks escalating armed standoff, no limited feature authorized/spent. Genuine user-visible Python secrets batch 43d17cfdda629c6ec593e1ae03cd5275 d20 faces16,17 keep17+7=24 vs16 SUCCESS. Captain values avoiding escalation/reporting and maintaining supplies; independently chooses to relent, orders both farmers untied and free to leave without payment, withdraws his extra compensation demand, but maintains his claimed original provisioning grievance without established debt or adjudication. Guards comply with captain's direct order, untie mundane ropes, return to barn mouth; two conscious farmers independently walk out toward V's party, stop near (10,35) and (10,40), HP2/4 and3/4 unchanged, no new attack, restraint or coercion. Captain still commands seven soldiers; V/C/F positions unchanged, guard3 at(0,25), captain(30,30), other fixed positions unchanged after release. Neither farmer's subsequent care, escort, testimony, destination, confiscated property, legal complaint or lord's liability resolved. No V speech beyond exact quote, no forced assurance of silence, payment or legal disposition. No initiative or combat. D435~12:40, same local rescue scene; Mara/four chaplains/four healthy horses sheltered rear. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR1/6, purse3581gp9sp1cp stocks18/24, route Thornmere then Raukhar's Rest, prior obligations and next scheme D43609 unchanged. Farmer release achieved, safe return/care and fugitive passage still pending. Existing owner backlog blocks a contiguous valid boundary; original remains durable, no overlapping sync or owner posting claimed.",
+      "before": "Two farmers restrained; captain challenges V's objection.",
+      "after": "Both farmers voluntarily freed without payment after successful persuasion; no violence or spending; V next choice.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
