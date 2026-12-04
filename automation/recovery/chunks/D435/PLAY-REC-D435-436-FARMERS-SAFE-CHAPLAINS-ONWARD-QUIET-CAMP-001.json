@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001",
+  "base_commit": "dc9acd9af01bce4e6080ad4b22887da3f2289f50",
+  "source_checkpoint": "D435-1240-FARM-CAMP-TWO-FARMERS-UNTIED-FREE-V-DECISION-001",
+  "destination_checkpoint": "D436-0700-THORNMERE-ROAD-RESCUE-CLOSED-MARA-COMPARISON-V-DECISION-001",
+  "source_evidence": "Exact V 'Lets continue' after successful release authorizes finishing this local rescue and continuing the already accepted journey, not a fresh accusation, punishment, legal undertaking, promise to testify, purchase or V speech. V/Cirren/Fenar withdraw openly with the willing two freed farmers to the established sheltered holding point 200ft west of original hedge. Captain honors his stated unconditional release; no pursuit, attack, additional payment, confiscation, verified debt, employer complicity or invented reward. Mara and four chaplains reunited; two chaplains independently cast one first-level Cure Wounds each (2014 Acolyte MM WIS14 +2, previously no spent slots established). Genuine visible Python secrets batch 6c3d05e04a915f14fd4e291b6db9edf5, d8 faces8 and1; healing10 and3, farmer1 HP2→4/4, farmer2 HP3→4/4, respective chaplain L1 slots3→2 each, other two remain3. No party resources used. Farmers thank the group, choose to travel back with them along the known farm track to the cart road, then take their own familiar local homeward path together without soldiers following; at the road junction both are mobile, free, healed and beyond camp control. Actual home arrival not witnessed. Four chaplains willingly remain with the party for safe company to Thornmere; no employment, compulsory service or undertaking to testify imposed. Their voluntary report remains their decision. Local rescue completed, no payment or legal adjudication. Explicit Ossent identification in current accepted chain supersedes the competing Crownsunder-only branch PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001; preserve that original unchanged for audit, no replay or application of its alternate statements.\n\nD435~12:40 onward; return to main road via actual known roughly5-mile detour ~2h, plus brief treatment/reunion and earlier morning travel. Continue west for remaining ordinary travel time within 8-hour walking/travel day, no forced march or extra daily encounter. Detour delays progress by roughly half a road day; retain ten-day original planning cap7 encounter days, actual remaining road time ~5–6 days, not precise surveyed mileage. D435 already had occurrence; skip night encounter check by rule. Quiet ordinary roadside camp, existing four healthy horses and four willing chaplains; chaplains supply their own evening provisions, no V payment or ration debit for them. Consume one completed D435 day three companion rations/four horse feed:18→15,24→20. Qualifying wilderness night D435→436; short-rest pools already full, no V feature/HD use. Long-rest progress1→2/6 all three, no LR or helm recharge. Stones ready. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. Purse3581gp9sp1cp unchanged. NPC review through D43607:00 no eligible timed or changed signal, latest verified folded next D43609:00. No unseen report or other quest outcome fabricated. D436 morning before next occurrence check.\n\nD436~07:00 camp breakfast before resuming normal road travel. Mara independently takes out her existing notes on the two Orsaven depictions, compares the shared ridge and missing pier with their different skies, and asks what feature in the Thornmere quarry-gauge rubbing would establish whether both artists had actually measured the same structure rather than copied a depiction. She proposes comparing actual spacing and relative placement, not merely outline. This is a substantive research-method conversation using already witnessed evidence, not a new recovered rubbing, conclusion, discovery, expedition commitment or guaranteed access. V may answer naturally or continue riding; next travel-day occurrence not yet rolled. No resource/time beyond the morning pause.",
+  "pending_action": "LATEST D436~07:00 western Ossent Thornmere road camp. Both freed farmers voluntarily left camp with party, healed to4/4 by two chaplains (genuine d8 faces8,1 +2 each), safely separated at their local homeward road; actual arrival unwitnessed. Four chaplains continue willingly to Thornmere, no new cost. Rescue closed, no reward or complaint/adjudication. Captain did not pursue. D435 night quiet by one-encounter cap, no extra roll. Ordinary return detour and remaining travel delayed progress ~half day; ~5–6 road days remain. LR2/6 all, V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1, C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3 attuned, F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40, four healthy horses, purse3581gp9sp1cp, supplies15/20. Chaplains own slots2/3,2/3,3/3,3/3 before any separately qualifying recharge; no party cost. Mara asks about measurable features that could distinguish independent depictions versus copying when they examine Thornmere rubbing. V may respond or continue road, D436 daytime occurrence pending. Thornmere then Raukhar's Rest, Arden deferred; prior obligations unchanged. Next scheme D43609:00. Dice delegated. Owner sync remains blocked at historical backlog; no overlapping boundary.",
+  "depends_on": [
+    "PLAY-REC-D435-V-PERSUADES-CAPTAIN-FARMERS-RELEASED-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "6c3d05e04a915f14fd4e291b6db9edf5",
+        "rolls": [
+          {
+            "id": "D435 first chaplain Cure Wounds on farmer HP2/4",
+            "sides": 8,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D435 second chaplain Cure Wounds on farmer HP3/4",
+            "sides": 8,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D436T07:00",
+    "signals": [],
+    "checks": []
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001",
+        "day": 435,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "closure",
+          "npc"
+        ],
+        "actors": [
+          "D435-road-fugitives",
+          "cirren",
+          "fenar",
+          "mara"
+        ],
+        "checks": [
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate safe rescue withdrawal and care, not guild contact."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate rescue closure; family visit already accepted."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Immediate care and withdrawal, no research discussion."
+          }
+        ],
+        "untracked": [
+          "D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001"
+        ]
+      },
+      {
+        "event": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+        "day": 436,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "Mara uses the next quiet morning opportunity for the chosen Thornmere research."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Visit accepted for after Thornmere; no player invitation for family discussion."
+          },
+          {
+            "arc": "mara",
+            "outcome": "progress",
+            "event": "D436-MARA-THORNMERE-COMPARISON-QUESTION-001",
+            "reason": "Mara articulates a concrete comparison method using the existing two depictions; no new physical evidence."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001",
+      "accepted": true,
+      "evidence": "Exact V 'Lets continue' after successful release authorizes finishing this local rescue and continuing the already accepted journey, not a fresh accusation, punishment, legal undertaking, promise to testify, purchase or V speech. V/Cirren/Fenar withdraw openly with the willing two freed farmers to the established sheltered holding point 200ft west of original hedge. Captain honors his stated unconditional release; no pursuit, attack, additional payment, confiscation, verified debt, employer complicity or invented reward. Mara and four chaplains reunited; two chaplains independently cast one first-level Cure Wounds each (2014 Acolyte MM WIS14 +2, previously no spent slots established). Genuine visible Python secrets batch 6c3d05e04a915f14fd4e291b6db9edf5, d8 faces8 and1; healing10 and3, farmer1 HP2→4/4, farmer2 HP3→4/4, respective chaplain L1 slots3→2 each, other two remain3. No party resources used. Farmers thank the group, choose to travel back with them along the known farm track to the cart road, then take their own familiar local homeward path together without soldiers following; at the road junction both are mobile, free, healed and beyond camp control. Actual home arrival not witnessed. Four chaplains willingly remain with the party for safe company to Thornmere; no employment, compulsory service or undertaking to testify imposed. Their voluntary report remains their decision. Local rescue completed, no payment or legal adjudication. Explicit Ossent identification in current accepted chain supersedes the competing Crownsunder-only branch PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001; preserve that original unchanged for audit, no replay or application of its alternate statements.",
+      "before": "Two wounded farmers unbound at farm camp; party departure pending.",
+      "after": "Farmers healed, voluntarily departed safely at junction; four chaplains travel with party.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    },
+    {
+      "event_id": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+      "accepted": true,
+      "evidence": "D435~12:40 onward; return to main road via actual known roughly5-mile detour ~2h, plus brief treatment/reunion and earlier morning travel. Continue west for remaining ordinary travel time within 8-hour walking/travel day, no forced march or extra daily encounter. Detour delays progress by roughly half a road day; retain ten-day original planning cap7 encounter days, actual remaining road time ~5–6 days, not precise surveyed mileage. D435 already had occurrence; skip night encounter check by rule. Quiet ordinary roadside camp, existing four healthy horses and four willing chaplains; chaplains supply their own evening provisions, no V payment or ration debit for them. Consume one completed D435 day three companion rations/four horse feed:18→15,24→20. Qualifying wilderness night D435→436; short-rest pools already full, no V feature/HD use. Long-rest progress1→2/6 all three, no LR or helm recharge. Stones ready. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. Purse3581gp9sp1cp unchanged. NPC review through D43607:00 no eligible timed or changed signal, latest verified folded next D43609:00. No unseen report or other quest outcome fabricated. D436 morning before next occurrence check.",
+      "before": "D435 rescue detour at midday; LR1/6 stocks18/24.",
+      "after": "D436 dawn, quiet rest, LR2/6 stocks15/20, no other party resource changes.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D436-MARA-THORNMERE-COMPARISON-QUESTION-001",
+      "accepted": true,
+      "evidence": "D436~07:00 camp breakfast before resuming normal road travel. Mara independently takes out her existing notes on the two Orsaven depictions, compares the shared ridge and missing pier with their different skies, and asks what feature in the Thornmere quarry-gauge rubbing would establish whether both artists had actually measured the same structure rather than copied a depiction. She proposes comparing actual spacing and relative placement, not merely outline. This is a substantive research-method conversation using already witnessed evidence, not a new recovered rubbing, conclusion, discovery, expedition commitment or guaranteed access. V may answer naturally or continue riding; next travel-day occurrence not yet rolled. No resource/time beyond the morning pause.",
+      "before": "Mara has two depictions and planned Thornmere inquiry.",
+      "after": "Comparison-method question discussed; V response or onward travel pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
