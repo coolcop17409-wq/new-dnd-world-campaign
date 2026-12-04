@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ADMIN-QUEST-D430-20261204-01 | owner=Campaign Quest Development | claimed_UTC=2026-12-04T12:08:57.881Z | expires_UTC=2026-12-04T12:18:57.881Z | scope=D430 quest reconciliation, briefings and recurring NPC design | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=ADMIN-QUEST-D430-20261204-01 | released_UTC=2026-12-04T12:10:22.520Z | result=VERIFIED | owner_commit=f4f50856cefb676bea5cc7b84d954fa91e6d9ce4 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
