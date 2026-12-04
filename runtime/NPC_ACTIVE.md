@@ -2,17 +2,17 @@
 
 Generated from the scene focus and disclosed profiles. Verify the accepted pause and newer recovery before use.
 
-**Scene pin** · `D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-001`
-Evidence · `automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json`
+**Scene pin** · `D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001`
+Evidence · `automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json`
 
 ## Present
 
-- [Lady Elara Rethwyn](../data/npcs/profiles/elara.md) · With V in Caereth after the private audience. The councillor promised to include her in relevant trade and security discussions. Profile `1f25378fafee`.
+- [Cirren Seventh](../data/npcs/profiles/cirren.md) · At Caul’s manor with the party. Holds the lodge’s original ledger and iron keys. He can explain which entries corroborate the freed adults’ accounts and where the written evidence stops. Profile `12d32fec73f7`.
+- [Fenar Raukhar](../data/npcs/profiles/fenar.md) · Returned to Caul’s manor with the party and the two freed adults. Can speak from her own part in the pursuit and escort. Profile `3c706d977dc1`.
+- [Mara Venn](../data/npcs/profiles/mara.md) · At Caul’s manor after completing the Wayfarer field survey. Holds her working records and can distinguish a measured bearing from a reconstruction. Profile `9b5641c38aa5`.
 
 ## Reachable after actual contact
 
-- [Mara Venn](../data/npcs/profiles/mara.md) · At the Rethwyn residence in Caereth. Directs the Wayfarer survey and can work on the records while she waits for field evidence. Profile `4f96b9732608`.
-- [Cirren Seventh](../data/npcs/profiles/cirren.md) · At the Caereth residence. Volunteered for Mara’s field expedition once it can safely proceed. Profile `8a5fca5d7e96`.
-- [Fenar Raukhar](../data/npcs/profiles/fenar.md) · At the Caereth residence. Agreed to protect Mara during the eventual field survey. Profile `c65638d4b713`.
+No actor pinned in this group.
 
 Apply the seven-question gate before a significant interaction. A route, expected letter or promised consultation establishes no arrival.

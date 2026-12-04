@@ -1,6 +1,6 @@
 # Lady Elara Rethwyn
 
-**Focus.** With V in Caereth after the private audience. The councillor promised to include her in relevant trade and security discussions.
+**Focus.** Stayed in Caereth when V joined Mara. Leads her household’s political discussions within the existing limited three-house recognition.
 
 **Identity and voice.** Independent head of House Rethwyn. In public she chooses words carefully. In private she can be direct, affectionate and fond of a fencing challenge.
 
@@ -19,6 +19,8 @@
 **Independent next move, conditional.** Choose one question for the frontier consultation and seek the views of people her household actually deals with. She can form and defend a Rethwyn position before the councillor sets a date. For a shared position she must hear the other affected houses. She also has a personal choice about the hearth and reading space she offered to help furnish at Blackthorn.
 
 ## Evidence
+
+- `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json` · accepted update, ADMIN-QUEST-D430-20261204-01
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json` · `D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001`

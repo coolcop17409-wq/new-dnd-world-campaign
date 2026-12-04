@@ -2,7 +2,7 @@
 
 ## Family chapter — first meeting complete
 
-Day 370’s meeting occurred privately at Sabine’s Concord office. Cirren shared only his limited summary. Tobin and Cirren chose correspondence and a possible future visit, with no date or promise of forgiveness. V gave Tobin 500 gp, received personally, without buying contact. Do not replay the arrival, question or gift. Later letters require an actual writer, route and receipt. Professional work with Sabine remains distinct and unoffered. Sources PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001 and PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001. Earlier design OOC-COMPANIONS-D369-REVIEW-001 is retained at 30a61378ccaa7dc3af35834656f8bd199d67aaaa.
+Day 370’s meeting occurred privately at Sabine’s Concord office. Cirren shared only his limited summary. Tobin and Cirren chose correspondence and a possible future visit, with no date or promise of forgiveness. V gave Tobin 500 gp, received personally, without buying contact. Do not replay the arrival, question or gift. Later letters require an actual writer, route and receipt. Professional work with Sabine remains distinct and unoffered. Sources PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001 and PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001. Earlier design OOC-COMPANIONS-D369-REVIEW-001 is retained at 30a61378ccaa7dc3af35834656f8bd199d67aaaa. D419 Cirren chose what to put in a sealed letter and entrusted it to the returning crew D426. The crew’s arrival, onward delivery and Tobin’s answer are distinct. automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json @f91bb87c91ce8b078b6531891dfa3437c71baa01.
 
 ### The witnesses who withdrew — Cirren and the Concord of Factors • OOC-COMPANION-EPICS-D369-001
 

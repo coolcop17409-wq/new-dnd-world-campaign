@@ -1,6 +1,6 @@
 # Fenar Raukhar
 
-**Focus.** At the Caereth residence. Agreed to protect Mara during the eventual field survey.
+**Focus.** Returned to Caul’s manor with the party and the two freed adults. Can speak from her own part in the pursuit and escort.
 
 **Identity and voice.** Adult dwarf-descended Longtooth shifter, 26, with honey-brown hair. Refers to herself in the third person and calls V Master. Playful defiance can become a spare, exact warning.
 
@@ -16,9 +16,11 @@
 
 **History and development.** Joined voluntarily, brought six ewes home in the West Common hunt and later chose Mara’s field assignment. Her relationship with Mara has an independent history.
 
-**Independent next move, conditional.** Use the West Common hunt in her work with the survey party. Ask a willing partner to stand where a warning cannot be seen and work out a second signal or a stop point. She wants the last person in line to get home even if the best hunter is elsewhere. At home the households decide which signals and shelter arrangements they will use.
+**Independent next move, conditional.** She already practiced stop, help and withdrawal signals with willing surveyors. If asked what protection would help on a journey home, ask the traveler where they want company and where they want to go alone. Home households still choose their own arrangements.
 
 ## Evidence
+
+- `automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json` · accepted update, ADMIN-QUEST-D430-20261204-01
 
 - `trackers/csv/fenar/fenar-roleplay.csv`
 - `campaign/continuity/npcs.md`

@@ -1,6 +1,6 @@
 # Mara Venn
 
-**Focus.** At the Rethwyn residence in Caereth. Directs the Wayfarer survey and can work on the records while she waits for field evidence.
+**Focus.** At Caul’s manor after completing the Wayfarer field survey. Holds her working records and can distinguish a measured bearing from a reconstruction.
 
 **Identity and voice.** Warm antiquarian with short dark hair and brown eyes. Her questions are precise. With trusted company she teases, and when distressed she uses fewer words.
 
@@ -8,17 +8,19 @@
 
 **Objectives and ambition.** Produce a defensible survey of Wayfarer under her own name. Compare the station’s older descriptions with measured bearings, and publish only the conclusions they support. Her wider interest in what survived the Convergence can lead to separate research.
 
-**Resources and obligations.** Holds her annotated copy. Directs a ring-fenced project fund, willing specialists and conditional field assignments. Halewood retains the originals. Her honorary House title carries no general treasury.
+**Resources and obligations.** Holds her annotated copy and completed field notes. Remaining expedition funds are restricted for return obligations. Halewood holds the originals.
 
-**Knowledge and its limits.** She stayed with the coach and trailhead during the initial field visit. She can compare testimony with her annotated copy. The party’s crossing and the loss of the rope are reported events for her. Huw’s direct observations still require a handoff.
+**Knowledge and its limits.** Huw’s D407 signed handoff covered a bounded lower route. Mara’s subsequent field measurements support light work and local historical comparison. She did not witness every approach or every part of the later lodge fight.
 
 **Concessions and boundaries.** Can revise the route or delay fieldwork. Civilian deployment requires a verified safe approach. Scholarly assistance does not transfer authorship or waive consent.
 
 **History and development.** V supported her research and entrusted the project to her. Cirren and Fenar chose to join the eventual field phase. Mara’s own relationship with Fenar and her longstanding partnership with V both stand.
 
-**Independent next move, conditional.** Set the annotated folio beside the route notes and distinguish a bearing the original surveyors measured from one the expedition reconstructed. Ask Dagna which comparison can be checked at a desk. Keep uncertain readings in the working copy. On Huw’s actual return, ask him to draw the last stretch he saw before deciding where civilians can go.
+**Independent next move, conditional.** If a reader challenges one of her bearings, show the original notation, the measured points and the inference as three separate things. An uncertain reading can remain open. Her larger question about the Convergence has its own sources; filing the station dossier depends on its delivery.
 
 ## Evidence
+
+- `automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json` · accepted update, ADMIN-QUEST-D430-20261204-01
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json` · `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001`

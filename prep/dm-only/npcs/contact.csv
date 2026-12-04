@@ -67,5 +67,5 @@ veyr-troupe-impresario,unmet,Prepared individual or world office. S outspoken ac
 voss,met,V appointed the local tower steward in the handover sequence.,data/npcs/profiles/voss.md
 warden-relic-dealer,unmet,Prepared individual or world office. WRT-DEALER. No personal encounter verified in accepted play through the Day 404 review.,prep/dm-only/dm-warden-of-tyr.md
 western-commissioner,unmet,The field dossier explicitly records no contact. Arrests elsewhere and reports about a sponsoring bureau do not identify who personally briefed her.,prep/dm-only/long-arc-two-antagonists-dm-only.md
-wychstone-lease-claimant,unmet,Prepared individual or world office. WYT-PATRON. No personal encounter verified in accepted play through the Day 404 review.,prep/dm-only/dm-wychstone-hold.md
+wychstone-lease-claimant,met,V personally met the claimant and saw the old maintenance lease at the D416 Orsaven inquiry. The offer remains unanswered.,automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json
 ysol-marrat,unmet,Prepared individual or world office. Lieutenant Ysol Marrat. No personal encounter verified in accepted play through the Day 404 review.,prep/dm-only/dm-border-countryside.md

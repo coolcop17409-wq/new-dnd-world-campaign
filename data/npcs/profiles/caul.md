@@ -1,6 +1,6 @@
 # Lady Ysendre Caul
 
-**Focus.** Last evidenced at her manor in western Ossent. The tower changed hands. The proposed voluntary trial still needs implementation evidence.
+**Focus.** Resting at her manor in daylight. Has reported results of one limited voluntary trial. Her private funding for the separate lodge commission remains unconfirmed.
 
 **Identity and voice.** Vampire noble of the former court. Listens as an experienced officeholder and weighs succession against what a claimant can sustain.
 
@@ -23,6 +23,8 @@
 Opposition centers on the regent’s claimed authority over people who may wish to leave. She can secure a political victory through voluntary adherence or retain influence by withholding support. Cooperation has a defined scope. Her regional defeat conditions, finite forces, reactions and private aims are in the private dossier.
 
 ## Evidence
+
+- `automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-VOLUNTARY-REFORM-TRIAL-RESULTS-DONOR-OFFER-001.json` · accepted update, ADMIN-QUEST-D430-20261204-01
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json` · `D334-CAUL-COURT-COLLECTION-REVIEW-RECOGNITION-SETTLEMENT-OFFER-001`

@@ -1,6 +1,10 @@
 <!-- Source: Google Doc 12cdmQAxepOHUdMwWK_o4wJMTFBna8A2MYrtoXmSN1cM, tab t.c7zwiaeumm3n; title: DM — ESTATE & ANCESTRY; snapshot revision: AHj4eMQQWUFzX4nqnJE4XD9xIpinX55NSBC93YKWmeqP2puDuVpKRtBC4aPEDUmwBxoHRUaL8bUsJfEYsBeNYHpzMj9KHDsKnqRFdJuvmA -->
 
-## Revealed update through Day 404
+## Current estate knowledge through Day 430
+
+D410 V personally took Caul on the unarmed seat visit. The bounded instrument was subsequently received locally by Hessa D422, exterior water accepted D413 and day shelter D419; the proposed cart survey was refused. The instrument excludes common path, private land and restricted interiors. A second surface inspection at the Crossing D427 conferred no extraction rights. The separate proposal is in transit at D430 09:20. Keep knowledge local until a real report reaches V. See data/estate/operational-checkpoint.csv, D430-EST-VERIFY, and the scoped D338/D344/D369 estate result receipts.
+
+## Historical revealed update through Day 404
 
 PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001: Elara’s news reached the party at the manor. Silverward, western tower and ancestral-seat inspection reports completed and submitted. Hessa received the 1,000 gp draft D373 and the barge returned safely. Deeds, mineral rights, structural clearance and later local details require their own evidence and actual communication. D388-EST-VERIFIED governs finances; no new report reached the trailhead. D393 Coris’s 1,100 gp balance was physically collected. Total 1,200 gp paid including advance. D404-ESTATE-DM-POINTER holds later local parcel, roof and loaded-hall results for Hessa/Voss at actual contact. Tamsin personally conveyed the North Quay sale during the Hold visit. See PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.
 

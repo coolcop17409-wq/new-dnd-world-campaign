@@ -1,8 +1,8 @@
 # Cirren Seventh
 
-**Focus.** At the Caereth residence. Volunteered for Mara’s field expedition once it can safely proceed.
+**Focus.** At Caul’s manor with the party. Holds the lodge’s original ledger and iron keys. He can explain which entries corroborate the freed adults’ accounts and where the written evidence stops.
 
-**Identity and voice.** Former war medic and Concord investigator. He asks which observation supports a conclusion, then waits. His humor is dry.
+**Identity and voice.** Concord investigator with medical and clerical training. He asks which observation supports a conclusion, then waits. His humor is dry.
 
 **Beliefs, desires and vulnerabilities.** Values accountable testimony, discretion and freely chosen contact. A family or guild obligation can conflict with what the House might find useful.
 
@@ -16,9 +16,11 @@
 
 **History and development.** Met his mentor at Larchwater. After letters via Sabine, he and Tobin held their first private meeting on D370 and allowed further correspondence.
 
-**Independent next move, conditional.** At the residence, work through the inscription notes with Mara and mark which conclusions a witness could actually support. In his own time he can send Tobin a letter about his ordinary life with room for a reply. He can do both while the Orsaven guild case remains unknown to him.
+**Independent next move, conditional.** If asked, offer to show the castellan a relevant entry without disclosing either adult’s private details. His family correspondence has its own route. Check delivery before treating a letter as read or answered.
 
 ## Evidence
+
+- `automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json` · accepted update, ADMIN-QUEST-D430-20261204-01
 
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json` · `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001`
