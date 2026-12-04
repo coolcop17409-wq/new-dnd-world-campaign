@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MARKET-D430-20261204-140450 | worker=shops | operation=ADMIN-MARKET-D430-20261204-01 | acquired_UTC=2026-12-04T14:04:50.000Z | heartbeat_UTC=2026-12-04T14:04:50.000Z | expires_UTC=2026-12-04T14:14:50.000Z | recovery=trackers/csv/magic-shops/events.csv
+CAMPAIGN_WRITER | state=IDLE | previous_token=MARKET-D430-20261204-140450 | released_UTC=2026-12-04T14:08:50Z | result=VERIFIED | owner_commit=38c21e4812ac564671c1a7b04444cd5729f6463b | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D430-20261204-01
