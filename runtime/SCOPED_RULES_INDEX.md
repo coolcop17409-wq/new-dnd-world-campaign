@@ -11,6 +11,7 @@ All detailed RULES remain authoritative in their existing owning files. The head
 | Fenar / Cirren mechanics and spellcasting | `campaign/continuity/rules-combat-recovery.md` → `## Fenar — companion build` and `## Cirren and spellcasting` |
 | Revival and injury | `campaign/continuity/rules-combat-recovery.md` → `## Health and revival` |
 | Travel pace, region route, time, random encounter cap | `campaign/continuity/rules-travel-communication.md` → `## Travel and geography` and `## TRAVEL ENCOUNTER D100 — PLAYER-APPROVED` |
+| Teleportation, ward coverage, circle construction and anchors | `campaign/continuity/rules-travel-communication.md` → OOC-D431-CIRCLE-WARD-001, then standing associated-object anchor rule; `world/politics/languages-magic-trade.md` for infrastructure lore and actual site owner for coverage |
 | Couriers/communication | `campaign/continuity/rules-travel-communication.md` → `## Communication and messenger birds` |
 | Quest openings, consequences, local relevance | `campaign/continuity/rules-quest-design.md` → `## Three readiness gates`, `## Journey design`; `rules-dm-procedures.md` → `## Story delivery contract` |
 | New monster/statblock | `prep/dm-only/bestiary-index/README.md` → exact pinned upstream source's 2014 statblock/dependencies; RULES DM procedures → MONSTER SELECTION AND STAT-BLOCK SOURCE |
