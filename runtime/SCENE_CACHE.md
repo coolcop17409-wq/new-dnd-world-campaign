@@ -10,7 +10,7 @@ Saved checkpoint campaign/continuity/campaign-state.md @7fae4d119b354e2d665b00bf
 
 **Knowledge.** Three original hags dead, two adults safely escorted. The castellan knows the report, not the whole investigation. No new funds, rumor or recipient inferred. Caul has previously discussed limited hereditary and personal matters with V privately. Her peers were not told those confidences by the two letters. Use the seven-question interaction gate and the actual speaker’s profile.
 
-**Provenance.** automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json @f91bb87c91ce8b078b6531891dfa3437c71baa01; automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json @aa5e799c74e51d47b33635dddb4dc083f5998367; final coin chunk above. Zeros, elapsed time and spent resources follow this suffix over the older dashboard. Use dm-orath-regional-arcs.md §Briar Lodge and dm-helm-teleportation.md §Live disposition, edition ADMIN-QUEST-D430-20261204-01.
+**Provenance.** automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json @f91bb87c91ce8b078b6531891dfa3437c71baa01; automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json @aa5e799c74e51d47b33635dddb4dc083f5998367; final coin chunk above. Zeros, elapsed time and spent resources follow this suffix over the older dashboard. Use dm-orath-regional-arcs.md §Briar Lodge and dm-helm-teleportation.md §Live disposition, edition ADMIN-QUEST-D430-20261204-01 (regional owner @811b081c3f1f0d4ecee7e038443c38505286f100, survey owner @c60eab636d13db384b0842fd0c5016fe60db4044).
 
 <!-- npc-focus
 {
