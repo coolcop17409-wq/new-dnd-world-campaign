@@ -34,4 +34,40 @@ class StoragePathTests(unittest.TestCase):
     def test_pending_journal_still_blocks(self):
         with self.assertRaisesRegex(ValueError,'unsynchronized'):
             chunks.compatibility_journal(self.boundary,self.parts.get,{'schema_version':1,'entries':[self.entry]},{'schema_version':2,'mode':'chunked'})
+class HistoricalManifestTests(unittest.TestCase):
+    def test_existing_aliases_are_byte_exact_and_fail_closed(self):
+        self.assertEqual(len(chunks.HISTORICAL_PATHS), len(chunks.HISTORICAL_BY_ID))
+        for pin in chunks.HISTORICAL_PATHS:
+            path = pin["path"]
+            with self.subTest(path=path):
+                raw = (ROOT / path).read_bytes().decode("utf-8")
+                entry = json.loads(raw)
+                checksum = digest(entry)
+                self.assertEqual(pin["digest"], checksum)
+                self.assertNotEqual(chunks.chunk_path(entry), path)
+                self.assertEqual(chunks.manifest_path(entry, checksum), path)
+                self.assertEqual(chunks.validate_chunk(path, raw, checksum), entry)
+                with self.assertRaises(ValueError):
+                    chunks.validate_chunk(path, raw + " ", checksum)
+                with self.assertRaises(ValueError):
+                    chunks.validate_chunk(chunks.chunk_path(entry), raw, checksum)
+                changed = dict(entry, pending_action="altered original")
+                with self.assertRaises(ValueError):
+                    chunks.validate_chunk(path, json.dumps(changed), digest(changed))
+                with self.assertRaises(ValueError):
+                    chunks.validate_chunk(path.replace("/D", "/different-D", 1), raw, checksum)
+
+    def test_first_saved_successor_builds_a_verified_boundary(self):
+        path = next(row["path"] for row in chunks.HISTORICAL_PATHS
+                    if row["path"].endswith("/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json"))
+        raw = (ROOT / path).read_bytes().decode("utf-8")
+        entry = json.loads(raw)
+        boundary = chunks.make_boundary([entry], "PLAY-STORAGE-TEST-001", "explicit_sync")
+        self.assertEqual(boundary["records"], [{"path": path, "digest": digest(entry)}])
+        mode = json.loads((ROOT / "automation/recovery/mode.json").read_text())
+        empty = {"schema_version": 1, "entries": []}
+        journal = chunks.compatibility_journal(boundary, {path: raw}.get, empty, mode)
+        self.assertEqual(journal["entries"], [entry])
+
+
 if __name__=='__main__':unittest.main()
