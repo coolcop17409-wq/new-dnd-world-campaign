@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-FARM-CAMP-OPEN-APPROACH-CAPTAIN-CLAIMS-SURETY-001",
+  "base_commit": "d3cffd6ddae3e31c1cb3d586960c65df904caa8e",
+  "source_checkpoint": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+  "destination_checkpoint": "D435-1236-FARM-CAMP-CAPTAIN-CLAIMS-DEBT-SURETY-V-DECISION-001",
+  "source_evidence": "Exact V: 'Lets all aproach together and get clarification on what they are doing exactly,' authorizes the three active observers V/Cirren/Fenar to approach openly together and inquire about the prisoners. Mara, the four chaplains and four horses remain at the established sheltered holding point; no summons or exposure of witnesses. D435~12:35–12:36. Trio leaves west hedge and openly walks 60ft east, stopping at V(-10,40), C(-15,45), F(-15,35) when western entrance guard challenges; guard3 moves from(10,5) to(0,25), spear held, no attack. Captain rises at existing(30,30), addresses travelers from there, claims 'Those men are being held as surety. They owe this company compensation. When their families pay, we release them.' Cirren asks what compensation is for; captain says 'Lost supplies. This is household business, under my lord's authority.' Captain's asserted debt, loss of supplies and authority are claims, not verified facts or proof of noble employer's complicity. Consistent with established actual ransom intent and desire to prevent reporting; no specific amount or further independent evidence revealed. The nearby veteran watches; remaining opponents and captives retain exact original positions, HP and gear, two farmers still bound alive. No weapon attack, initiative, Stealth, Insight or Persuasion check; ordinary inquiry elicits voluntary statement only. No V verbatim invented speech, threats, promises, expenditure, forced consent or further advance. Await V's response at western yard approach, captain ~40ft grid range, barn guards~70ft, barn entrance~75ft; guards aware of three travelers, no surprise assumed. V54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7/7 slots4/3/3/1 CD2/2 helm2/3 attuned; F68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive CLIMB40; all LR1/6, purse3581gp9sp1cp, rations18/feed24, horses healthy, no spent resources or new supplies. Prior quest plans, obligations, NPC clock next D43609 and original fixed roster persist. No new signals, no offscreen check due within one-minute ordinary continuation, no new hook or quest disposition. Existing owner sync backlog not claimed resolved.",
+  "pending_action": "LATEST D435~12:36 western Ossent farm camp. V/C/F openly approached together; now V(-10,40), C(-15,45), F(-15,35), western entry guard3(0,25), captain standing at(30,30), others and captives at original coordinates. Captain claims prisoners are surety for compensation for lost supplies and invokes lord's authority; says families must pay for release. These are unverified claims, no employer culpability established. All seven soldiers present and aware of party, two farmers still restrained alive, no initiative. V chooses what to say or do next. No checks, no spending, no damage, no spell or resource use. All full HP and resource counters, LR1/6, purse3581gp9sp1cp, stocks18/24, four horses/Mara/chaps sheltered rear, route Thornmere then Raukhar's Rest and earlier obligations unchanged. Dice delegated. Use prior original farm camp evidence for full fixed roster and layout. Next due scheme D43609. Owner synchronization still blocked.",
+  "depends_on": [
+    "PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Open approach and voluntary answer to ordinary inquiry; no uncertain ability check, attack or initiative required."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing already accepted local rescue conversation; no new hook or scene trigger. Companion quest openings held while immediate captive situation is active.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D435-V-OPEN-APPROACH-CAPTAIN-DEMANDS-PAYMENT-001",
+      "accepted": true,
+      "evidence": "Exact V: 'Lets all aproach together and get clarification on what they are doing exactly,' authorizes the three active observers V/Cirren/Fenar to approach openly together and inquire about the prisoners. Mara, the four chaplains and four horses remain at the established sheltered holding point; no summons or exposure of witnesses. D435~12:35–12:36. Trio leaves west hedge and openly walks 60ft east, stopping at V(-10,40), C(-15,45), F(-15,35) when western entrance guard challenges; guard3 moves from(10,5) to(0,25), spear held, no attack. Captain rises at existing(30,30), addresses travelers from there, claims 'Those men are being held as surety. They owe this company compensation. When their families pay, we release them.' Cirren asks what compensation is for; captain says 'Lost supplies. This is household business, under my lord's authority.' Captain's asserted debt, loss of supplies and authority are claims, not verified facts or proof of noble employer's complicity. Consistent with established actual ransom intent and desire to prevent reporting; no specific amount or further independent evidence revealed. The nearby veteran watches; remaining opponents and captives retain exact original positions, HP and gear, two farmers still bound alive. No weapon attack, initiative, Stealth, Insight or Persuasion check; ordinary inquiry elicits voluntary statement only. No V verbatim invented speech, threats, promises, expenditure, forced consent or further advance. Await V's response at western yard approach, captain ~40ft grid range, barn guards~70ft, barn entrance~75ft; guards aware of three travelers, no surprise assumed. V54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7/7 slots4/3/3/1 CD2/2 helm2/3 attuned; F68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive CLIMB40; all LR1/6, purse3581gp9sp1cp, rations18/feed24, horses healthy, no spent resources or new supplies. Prior quest plans, obligations, NPC clock next D43609 and original fixed roster persist. No new signals, no offscreen check due within one-minute ordinary continuation, no new hook or quest disposition. Existing owner sync backlog not claimed resolved.",
+      "before": "Three observers concealed behind western hedge; prisoners visible; approach pending.",
+      "after": "Three travelers openly challenged and addressed by captain, claims heard, next V decision pending; prisoners remain bound.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
