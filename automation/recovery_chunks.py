@@ -5,6 +5,7 @@ record. All gameplay and random rolls must have been accepted BEFORE creation.
 No read/transform in this module advances game time or changes V decisions.
 """
 from __future__ import annotations
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -42,13 +43,36 @@ PINNED_STORAGE_PATHS = {
          "062b59b2c86a06e5af8723f195d91b1e86bfbd9e770ea5a1f2a93079a9a1749f"),
 }
 
+# These originals exist only in their recorded destination-day directory.
+# Use them for historical manifests while leaving the per-turn writer canonical.
+HISTORICAL_PATHS = json.loads(
+    (Path(__file__).resolve().parent / "recovery/historical-storage-paths.json").read_text(encoding="utf-8")
+)
+HISTORICAL_BY_ID = {Path(row["path"]).stem: row for row in HISTORICAL_PATHS}
+
+
+def manifest_path(entry, checksum):
+    row = HISTORICAL_BY_ID.get(entry["request_id"])
+    if row and row["digest"] == checksum:
+        return row["path"]
+    return chunk_path(entry)
+
+
 def validate_chunk(path,content,expected_digest):
     if not isinstance(content,str) or not isinstance(expected_digest,str):
         raise ValueError("Invalid chunk payload/digest")
     entry=json.loads(content)
     reject_void(entry)
-    if (path!=chunk_path(entry) and
-        PINNED_STORAGE_PATHS.get(path)!=(entry.get("request_id"), expected_digest)):
+    pin = HISTORICAL_BY_ID.get(entry.get("request_id"))
+    if pin:
+        if path != pin["path"] or expected_digest != pin["digest"]:
+            raise ValueError("Historical recovery path or digest differs from pinned original")
+        encoded = content.encode("utf-8")
+        git_blob = hashlib.sha1(f"blob {len(encoded)}\0".encode() + encoded).hexdigest()
+        if git_blob != pin["blob"]:
+            raise ValueError("Historical recovery blob differs from pinned original")
+    elif (path != chunk_path(entry) and
+          PINNED_STORAGE_PATHS.get(path) != (entry.get("request_id"), expected_digest)):
         raise ValueError("Chunk filename and accepted entry ID mismatch")
     check({"schema_version":1,"entries":[entry]})
     if digest(entry)!=expected_digest:
@@ -63,7 +87,8 @@ def make_boundary(entries,request_id,reason):
     for i,entry in enumerate(entries):
         if i and entries[i-1]["destination_checkpoint"]!=entry["source_checkpoint"]:
             raise ValueError("Recovery checkpoint chain gap")
-        records.append({"path":chunk_path(entry),"digest":digest(entry)})
+        checksum = digest(entry)
+        records.append({"path": manifest_path(entry, checksum), "digest": checksum})
     return {"schema_version":2,"ready":True,"request_id":request_id,
             "reason":reason,"source_checkpoint":entries[0]["source_checkpoint"],
             "destination_checkpoint":entries[-1]["destination_checkpoint"],
