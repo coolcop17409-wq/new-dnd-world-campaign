@@ -1,0 +1,10 @@
+{
+  "request_id": "HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B",
+  "lane": "sync-repair",
+  "status": "partial",
+  "claim_owner": "opened-pr50-daf570b8",
+  "claim_expires_at": "2026-12-04T14:27:32Z",
+  "summary": "Repair-branch diagnostic claim only; active market owner lock respected.",
+  "blocker": "verification in progress",
+  "next_trigger": "claim completion or expiry"
+}
