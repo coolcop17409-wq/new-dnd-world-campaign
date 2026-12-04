@@ -33,4 +33,4 @@ Published through Day 407. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | released_UTC=2026-12-03 | token=ATLAS-D407-20261203-01
+CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-D429-20261204-01 | claimed_UTC=2026-12-04 | scope=atlas-day416-429-durable-place-reconciliation
