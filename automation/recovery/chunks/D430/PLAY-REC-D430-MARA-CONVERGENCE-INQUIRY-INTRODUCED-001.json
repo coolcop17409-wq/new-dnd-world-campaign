@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D430-MARA-CONVERGENCE-INQUIRY-INTRODUCED-001",
+  "base_commit": "48cffda0547b6f49b24d5964d463d530db86813e",
+  "source_checkpoint": "D430-2030-CAUL-MANOR-CIRREN-WEARS-HELM-ATTUNEMENT-PENDING-V-DECISION-001",
+  "destination_checkpoint": "D430-2033-CAUL-MANOR-MARA-CONVERGENCE-RESEARCH-OFFERED-V-DECISION-001",
+  "source_evidence": "Player 'Ok continue the game' and 'And read the github again' authorizes resuming the unchanged actual manor conversation, not a journey, rest, acceptance or spending. Latest runtime/QUEST_DELIVERY.md @7752cf09e1f4ed0c0ff933137a84acc5537334cd and LIVE_DM_FAST_PATH.md @8ea317dc93c4f6c10056ac5d8191764a295be8fc read, new quest-delivery procedure active. D430~20:30–20:33 after Cirren accepts Helm. In drawing room, Caul acknowledges her still unanswered peer introductions and desire to have her own voice when old court peers eventually speak; she does not claim an answer or demand new allegiance. Mara, drawing on her completed D428 survey work and independent scholarly ambition, opens her own research proposal. She wants to understand how lands from different worlds actually stayed joined in the Convergence, not just collect another old title or measure an estate. She proposes beginning at Orsaven's established Correspondence scholarly contacts, seeking independent drawings/accounts of the same landscape from both sides of a Convergence join and testing their shared landmarks; if the comparison warrants it, pursue the actual place. She asks V to accompany her. She wants to put her own defensible discovery in her future library. This is the playable introduction of mara-question in hooks.csv @be7f9cd4a542288b44547d6d48d79d118cdbbfe9, owner dm-covenant-aftercare.md 'Where the mountains met'. No actual conservator meeting, loan, paired drawings obtained, specific historic finding or undisclosed geographical answer; no commitment to travel, costs, expedition or disclosure. No new magic item use, attunement, payment, rest or roll. Caul/Cirren/Fenar present; their other eligible openings passed for this actual meaningful companion introduction rather than missed; no refusal inferred. Current region western-ossent, access retains Caul, Mara, Fenar, Cirren and the tower/seat potential visit sources (not present). V next decision: respond to Mara's request. All counters unchanged: V40/54 HD8/8 MP8/8 Sup4/4 Psi6/6 AS/SW/PsiRecovery/Whispers1/1 PastLife3/3 LR1/6 purse3590gp3sp1cp; C59/59 HD5/7 slots4/0/1/1 CD2/2 LR1, wears helm2/3 unattuned; V retains legal ownership and present attunement, transfer pending actual rest; F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive LR1; rations16/feed12, four healthy horses; Wayfarer refund pending, no new evidence received. D43020:33 before any next timed scheme review. Keep accepted chronology and owner backlog as previously recorded.",
+  "pending_action": "LATEST D429~12:48 Briar Lodge eastern woodland, combat complete. Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.\nRetain prior accepted chain and exact noncombat obligations from automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json; no replay. Next V choice: return to prisoners/Mara, investigate site or other action. All hags dead; captivity exit open but actual safe release/escort and fee unverified.\n\nLATEST D43009:20 Caul manor: three hags dead, lodge searched, two living captives explicitly freed and escorted voluntarily to manor, ordinary temporary hospitality accepted. Ledger corroborates punitive debt extensions; original evidence/keys with Cirren. Recovered unclaimed working cash41gp4sp party-held separate from purse, mundane necklace/pouches recovered, no magic items. Both Briar Lodge objectives achieved, Caul funding/fee settlement still pending, Ysendre unavailable until dusk. Quiet overnight on return avoided forced march; V Second Wind healed8 and qualifying SR refreshes all short-rest pools. V35/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1/1 helm2/3 LR1/6 purse2148gp9sp1cp. C59/59 HD5/7 AC19 slots4/0/1/1 CD2/2 LR1/6 no concentration; F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive LR1/6 CLIMB40. Rations16/feed12, four healthy horses, Mara present. Gorse closed by death, surgeon review nextD43615. D43010 Veyt/Oren upcoming. No advance, refund, additional threat, or owner sync confirmed. Next V decision with manor staff.\n\nLATEST D43009:20: V elects to retain the 41gp4sp unclaimed recovered working coin. Personal purse2190gp3sp1cp; separate coin custody zero. No fee/refund received, no actual competing owner known; other loot/evidence and all resource counters unchanged. Await V action, same manor morning.\n\nLATEST D43020:30 Caul manor: relaxed hosted day, pre-SR Second Wind2+3=5, actual SR refresh, V40/54 HP, all previous SR pools full, no extra LR unit. Current newly adjudicated lawful free manor funds2500gp (2d6 faces5,5×250) verified in actual meeting, full1400gp fee (350+1050) paid to V once, free portion1100 remains. Briar Lodge CLOSED/PAID; V purse3590gp3sp1cp. Wayfarer refund65.90gp still unreceived. V8 HD, MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, helm2/3 LR1; C59/59 HD5 slots4/0/1/1 CD2 LR1; F68/68 HD5 MP7 Rage3 Shift2 inactive LR1, CLIMB40. Rations16/feed12, four horses healthy, Tamsin0 Meret1. No rest overnight, no new quest or spending. Next V decision at manor after settlement. NPC reviews through20:30 recorded; no private knowledge disclosed. Existing owner synchronization backlog remains; do not claim full owner posting.\n\nLATEST D43020:30: V offers original Helm of Teleportation to Cirren, who willingly accepts party-use custody and wears it; charges2/3, attunement transfer pending actual qualifying rest, V remains attuned but not wearing. V retains legal ownership/financing obligation, no new fee or anchor transfer. All other counters unchanged. Next V action.\n\nLATEST D43020:33 Caul manor drawing room: Mara proactively asks V to accompany her to Orsaven's Correspondence for her own investigation into how lands from different worlds stayed joined in the Convergence, beginning with comparison of independent historical depictions/accounts. No Sella contact, loan, clue, travel or V acceptance yet. Caul has no confirmed peer reply. All counters and helm custody/attunement unchanged. Await V response to Mara.",
+  "depends_on": [
+    "PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary NPC conversation and research proposal, no uncertain check."
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001",
+        "day": 430,
+        "region": "western-ossent",
+        "access": [
+          "caul",
+          "mara",
+          "fenar",
+          "cirren",
+          "tower-household",
+          "hessa"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "planning"
+        ],
+        "actors": [
+          "caul",
+          "mara",
+          "fenar",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "introduced",
+            "event": "D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001",
+            "reason": "Mara initiated her own Convergence research and asked V to accompany her to the Orsaven Correspondence reading to compare independent accounts of a shared landscape."
+          },
+          {
+            "arc": "court",
+            "outcome": "other-opening",
+            "reason": "Mara's actual personal research introduction takes this shared planning moment; retain this independent opening for a compatible later scene, no player hold or refusal."
+          },
+          {
+            "arc": "house",
+            "outcome": "other-opening",
+            "reason": "Mara's actual personal research introduction takes this shared planning moment; retain this independent opening for a compatible later scene, no player hold or refusal."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "other-opening",
+            "reason": "Mara's actual personal research introduction takes this shared planning moment; retain this independent opening for a compatible later scene, no player hold or refusal."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "Mara's actual personal research introduction takes this shared planning moment; retain this independent opening for a compatible later scene, no player hold or refusal."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001",
+      "accepted": true,
+      "evidence": "Player 'Ok continue the game' and 'And read the github again' authorizes resuming the unchanged actual manor conversation, not a journey, rest, acceptance or spending. Latest runtime/QUEST_DELIVERY.md @7752cf09e1f4ed0c0ff933137a84acc5537334cd and LIVE_DM_FAST_PATH.md @8ea317dc93c4f6c10056ac5d8191764a295be8fc read, new quest-delivery procedure active. D430~20:30–20:33 after Cirren accepts Helm. In drawing room, Caul acknowledges her still unanswered peer introductions and desire to have her own voice when old court peers eventually speak; she does not claim an answer or demand new allegiance. Mara, drawing on her completed D428 survey work and independent scholarly ambition, opens her own research proposal. She wants to understand how lands from different worlds actually stayed joined in the Convergence, not just collect another old title or measure an estate. She proposes beginning at Orsaven's established Correspondence scholarly contacts, seeking independent drawings/accounts of the same landscape from both sides of a Convergence join and testing their shared landmarks; if the comparison warrants it, pursue the actual place. She asks V to accompany her. She wants to put her own defensible discovery in her future library. This is the playable introduction of mara-question in hooks.csv @be7f9cd4a542288b44547d6d48d79d118cdbbfe9, owner dm-covenant-aftercare.md 'Where the mountains met'. No actual conservator meeting, loan, paired drawings obtained, specific historic finding or undisclosed geographical answer; no commitment to travel, costs, expedition or disclosure. No new magic item use, attunement, payment, rest or roll. Caul/Cirren/Fenar present; their other eligible openings passed for this actual meaningful companion introduction rather than missed; no refusal inferred. Current region western-ossent, access retains Caul, Mara, Fenar, Cirren and the tower/seat potential visit sources (not present). V next decision: respond to Mara's request. All counters unchanged: V40/54 HD8/8 MP8/8 Sup4/4 Psi6/6 AS/SW/PsiRecovery/Whispers1/1 PastLife3/3 LR1/6 purse3590gp3sp1cp; C59/59 HD5/7 slots4/0/1/1 CD2/2 LR1, wears helm2/3 unattuned; V retains legal ownership and present attunement, transfer pending actual rest; F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive LR1; rations16/feed12, four healthy horses; Wayfarer refund pending, no new evidence received. D43020:33 before any next timed scheme review. Keep accepted chronology and owner backlog as previously recorded.",
+      "before": "Mara's Convergence epic prepared, not introduced.",
+      "after": "Mara's own scholarly proposal introduced; V response pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
