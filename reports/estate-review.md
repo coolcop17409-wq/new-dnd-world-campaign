@@ -16,10 +16,11 @@ Audit/report only: this process does not post wages, income, expenses, transfers
 
 All available-cash, cashbook roll-forward, and cashbook ID checks passed.
 
-## Unfinished tasks due by campaign Day 325
+## Unfinished tasks due by campaign Day 430
 
-Campaign-day source: CAMPAIGN_STATE.
+Campaign-day source: manual workflow input.
 - **Miregate — Day 272: MG-TAX-272** (Pending)
+- **Miregate — Day 362: MG-TAX-362** (Pending)
 - **Miregate — Day 249: MG-WEEK-249** (Pending)
 - **Miregate — Day 256: MG-WEEK-256** (Pending)
 - **Miregate — Day 263: MG-WEEK-263** (Pending)
@@ -33,6 +34,7 @@ Campaign-day source: CAMPAIGN_STATE.
 - **Reedbed — Day 259: RB-WEEK-259** (Scheduled)
 - **Reedbed — Day 266: RB-WEEK-266** (Scheduled)
 - **Reedbed — Day 272: RB-TAX-272** (Scheduled)
+- **Reedbed — Day 362: RB-TAX-362** (Scheduled)
 - **Reedbed — Day 250: RB-PAYROLL-250** (Conditional)
 - **Reedbed — Day 257: RB-PAYROLL-257** (Conditional)
 - **Reedbed — Day 264: RB-PAYROLL-264** (Conditional)
@@ -42,6 +44,7 @@ Campaign-day source: CAMPAIGN_STATE.
 - **Old Distributary Fort — Day 261: OF-WEEK-261** (Scheduled)
 - **Old Distributary Fort — Day 268: OF-WEEK-268** (Scheduled)
 - **Old Distributary Fort — Day 272: OF-TAX-272** (Scheduled)
+- **Old Distributary Fort — Day 362: OF-TAX-362** (Scheduled)
 - **Old Distributary Fort — Day 250: OF-PAYROLL-250** (Conditional)
 - **Old Distributary Fort — Day 257: OF-PAYROLL-257** (Conditional)
 - **Old Distributary Fort — Day 264: OF-PAYROLL-264** (Conditional)
@@ -53,6 +56,8 @@ Campaign-day source: CAMPAIGN_STATE.
 - **Blackthorn — Day 259: REPEAT-TARGET-259** (Scheduled)
 - **Blackthorn — Day 272: TAX-59** (Rolling / future)
 - **Blackthorn — Day 272: CARROW-272** (Scheduled)
+- **Blackthorn — Day 362: TAX-272** (Rolling / future)
+- **Blackthorn — Day 362: CARROW-362** (Scheduled)
 
 ### Verified later settlements
 
