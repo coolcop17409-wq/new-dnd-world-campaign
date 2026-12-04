@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D429-BRIAR-LODGE-R6-V-ATHLETICISM-GORSE-DEAD-COMBAT-COMPLETE-001",
+  "base_commit": "f5cb18e1684c5b83ca492eb605775a6fe2e25c2e",
+  "source_checkpoint": "D429-1248-BRIAR-LODGE-R6-V6-GORSE4-PURSUIT-START-TURN-001",
+  "destination_checkpoint": "D429-1248-BRIAR-LODGE-COVEN-DEFEATED-GORSE-DEAD-V-DECISION-001",
+  "source_evidence": "Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.",
+  "pending_action": "LATEST D429~12:48 Briar Lodge eastern woodland, combat complete. Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.\nRetain prior accepted chain and exact noncombat obligations from automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json; no replay. Next V choice: return to prisoners/Mara, investigate site or other action. All hags dead; captivity exit open but actual safe release/escort and fee unverified.",
+  "depends_on": [
+    "PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "901590c038e1256717fe91d44a60b2b5",
+        "rolls": [
+          {
+            "id": "D429.V.R6.main.Gorse.attack",
+            "sides": 20,
+            "faces": [
+              19,
+              7
+            ]
+          },
+          {
+            "id": "D429.V.R6.bonus.Gorse.attack",
+            "sides": 20,
+            "faces": [
+              18,
+              11
+            ]
+          },
+          {
+            "id": "D429.V.R6.bonus.Gorse.damage",
+            "sides": 4,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D429-V-R6-ATHLETICISM-VEX-BONUS-BLADE-GORSE-KILLED-001",
+      "accepted": true,
+      "evidence": "Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.",
+      "before": "R6 V start, Gorse alive4HP invisible, V6MP, last opponent.",
+      "after": "Gorse dead, combat ended, V3MP, other HP and resources unchanged; captives' safety and site handling pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
