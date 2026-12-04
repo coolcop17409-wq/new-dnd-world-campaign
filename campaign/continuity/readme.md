@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=QUEST-DELIVERY-D430-20261204 | scope=quest delivery system and D430 quest routing | claimed_UTC=2026-12-04T18:28:31.001Z | expires_UTC=2026-12-04T18:43:31.001Z | recovery=runtime/LIVE_DM_FAST_PATH.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=QUEST-DELIVERY-D430-20261204 | released_UTC=2026-12-04T18:30:48.226Z | result=VERIFIED_QUEST_DELIVERY | owner_commit=3657de9dbcae0ff6003dc373e35fa98c53620ba4 | recovery=runtime/QUEST_DELIVERY.md
