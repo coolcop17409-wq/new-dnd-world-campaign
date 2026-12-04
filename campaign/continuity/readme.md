@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=EST-D430-CROWN-RECEIPT-20261204 | released_UTC=2026-12-04T10:38:14+00:00 | owner_commit=8f9cc403fc1f82a37616f5f634a67f17236563cc | recovery=automation/handoffs/results/estates/HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001.json
+CAMPAIGN_WRITER | state=ACTIVE | token=ADMIN-QUEST-D430-20261204-01 | owner=Campaign Quest Development | claimed_UTC=2026-12-04T12:08:57.881Z | expires_UTC=2026-12-04T12:18:57.881Z | scope=D430 quest reconciliation, briefings and recurring NPC design | recovery=prep/dm-only/dm-only-secret-quest-outlines.md
