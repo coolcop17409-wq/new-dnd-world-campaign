@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=QUEST-DELIVERY-D430-20261204 | released_UTC=2026-12-04T18:30:48.226Z | result=VERIFIED_QUEST_DELIVERY | owner_commit=3657de9dbcae0ff6003dc373e35fa98c53620ba4 | recovery=runtime/QUEST_DELIVERY.md
+CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-D435-20261204-SYNC | scope=accepted recovery reconciliation, private delivery supplements and runtime packets | claimed_UTC=2026-12-04T20:50:16Z | expires_UTC=2026-12-04T21:05:16Z | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
