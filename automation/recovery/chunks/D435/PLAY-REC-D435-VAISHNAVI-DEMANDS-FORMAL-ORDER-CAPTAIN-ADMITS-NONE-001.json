@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-VAISHNAVI-DEMANDS-FORMAL-ORDER-CAPTAIN-ADMITS-NONE-001",
+  "base_commit": "c16d9ed48bafc2fb7e86de21c72ffa17bcf62e46",
+  "source_checkpoint": "D435-1237-FARM-CAMP-CAPTAIN-REQUISITION-CLAIM-ASKS-HOUSE-V-DECISION-001",
+  "destination_checkpoint": "D435-1238-FARM-CAMP-CAPTAIN-NO-WRITTEN-REQUISITION-EXTRA-COMPENSATION-V-DECISION-001",
+  "source_evidence": "Exact V 'Vaishnavi. Give me your formal order. And there better not be any additional requisitions above what was ordered.' identifies House Vaishnavi and demands formal requisition authority and no excess; no invented arrest, threat of a particular punishment, speech, seizure, or use of limited resources. D435~12:38 same farm yard positions. Captain independently chooses guarded candor to avoid escalating with a self-identified lord: admits he has no specific written order for these farmers or their grain/fodder; claims his lord instructed him to provision the company as needed and that extra compensation was his own decision to account for delay and trouble, not expressly ordered by his lord. No document produced or transferred, no independent corroboration of oral instructions or lawful authority; actual captives remain ransom victims per original fixed facts, no noble employer complicity established. Captain attempts to justify discretionary measure and asks if V disputes his authority; no acquiescence, surrender, release or attack. Cirren distinguishes the captain's admission from proof of his lord's authorization. V's house name spoken but no personal identity verification or assumed jurisdiction. All seven soldiers remain in established positions, two wounded restrained farmers alive, Mara/four chaplains/four horses rear. No roll for freely given admission, no initiative or spell, no damage/spend, no material elapsed interval or new NPC signal. Preserve all full resource counters, route, quest and NPC review next D43609. Owner posting remains blocked.",
+  "pending_action": "LATEST D435~12:38 farm camp. V identifies House Vaishnavi, demands formal order/no extra requisitions. Captain admits no specific written requisition for farmers; claims broad oral provisioning authority and admits extra compensation was his own decision, not expressly ordered. No document produced, no verified authorization, no release or surrender. Captain asks whether V disputes his authority. V(-10,40), C(-15,45), F(-15,35), guard3(0,25), captain(30,30), all other soldiers/captives original fixed positions; seven soldiers aware, two farmers alive restrained, no initiative. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6 all; purse3581gp9sp1cp stocks18/24; Mara/chaps/horses rear, dice delegated, Thornmere then Raukhar's Rest. Existing obligations and next scheme D43609 unchanged. Await V response; owner sync backlog remains.",
+  "depends_on": [
+    "PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Captain voluntarily gives a defensive explanation and admission; no contested social check or combat."
+  },
+  "quest_delivery": {
+    "ordinary": "Existing rescue conversation; no new quest introduction or closure.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D435-CAPTAIN-ADMITS-NO-SPECIFIC-WRITTEN-REQUISITION-001",
+      "accepted": true,
+      "evidence": "Exact V 'Vaishnavi. Give me your formal order. And there better not be any additional requisitions above what was ordered.' identifies House Vaishnavi and demands formal requisition authority and no excess; no invented arrest, threat of a particular punishment, speech, seizure, or use of limited resources. D435~12:38 same farm yard positions. Captain independently chooses guarded candor to avoid escalating with a self-identified lord: admits he has no specific written order for these farmers or their grain/fodder; claims his lord instructed him to provision the company as needed and that extra compensation was his own decision to account for delay and trouble, not expressly ordered by his lord. No document produced or transferred, no independent corroboration of oral instructions or lawful authority; actual captives remain ransom victims per original fixed facts, no noble employer complicity established. Captain attempts to justify discretionary measure and asks if V disputes his authority; no acquiescence, surrender, release or attack. Cirren distinguishes the captain's admission from proof of his lord's authorization. V's house name spoken but no personal identity verification or assumed jurisdiction. All seven soldiers remain in established positions, two wounded restrained farmers alive, Mara/four chaplains/four horses rear. No roll for freely given admission, no initiative or spell, no damage/spend, no material elapsed interval or new NPC signal. Preserve all full resource counters, route, quest and NPC review next D43609. Owner posting remains blocked.",
+      "before": "Captain alleged requisition and asked V's house.",
+      "after": "Vaishnavi identified; captain admits no specific written order and personally added compensation, continues holding prisoners.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
