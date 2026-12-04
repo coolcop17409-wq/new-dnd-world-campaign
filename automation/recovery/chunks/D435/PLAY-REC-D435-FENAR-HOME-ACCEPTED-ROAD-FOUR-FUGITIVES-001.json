@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001",
+  "base_commit": "5eb62f4bc9a17e5ece388bb9a405da1e32b5fcdc",
+  "source_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+  "destination_checkpoint": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+  "source_evidence": "Exact V: 'That would actually be prefect. While we are waiting on the both courts to come to fruition, we can finally see your family Fenar. Thornmere happens to be on the route there.' V accepts Fenar's visit to Raukhar's Rest after the Thornmere research while existing diplomatic/court threads remain pending. Player confirms Thornmere is on the practical onward route to Ilvaran, not a new surveyed mileage, named border crossing, exact departure date beyond Thornmere, or spending authorization. Fenar excitedly embraces V, recalls Hedra, Dorrik and Kessa, Mara jokes; Cirren concurs. Neither a new family message nor a refuge crisis is established. No promise of Raukhar service or change in ownership. D434 morning continue already authorized Thornmere road.\nTravel resumes D434, fourth of ten planned days, ordinary trade road day01–15, exposed camp night01–07. Genuine receipt d0eb0191136ac8f63d5495bd7bd024b0: D434 day95/night71 quiet; D435 fifth day occurrence8 triggers. One ordinary quiet overnight Short Rest and +1 wilderness LR unit after D434 dawn long rest, all1/6; V already full so no Second Wind or Psi recovery. Consume D434 full day three companion rations/four horse feed, stocks21/28→18/24, no D435 full-day debit before actual midmorning encounter. No added cost, no injuries, all four healthy horses. D435~10:30 actual occurrence, encounter-day 1/7 cap, streak1, skip night roll. No further travel or surprise/attack assumed.\nD435 triggered d100 category43 humanoid (receipt31513cfa72b4ea10c210a5bdd3fc32a3); pinned dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context region 'Ossent western cart road Orsaven to Thornmere day 5', country Ossent continent Orath, worldRefs geography-seats.md @8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e and prior D434 recovery, habitats grassland hill forest, temperate daylight water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population/recentFamilies empty, recentSituations ['routine road patrol','fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow'] and recentThemes ['contract_payment_dispute'] carried from actual D426 scoped reviewed history. Plan accounts3809 profiles, reachable51/51. Family d14 ranges1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent armed company,9–11 rogue soldiers,12–14 sworn household conflict. Face9 receipt624ae83faf0d3b6732fc31923773e310 role:rogue_soldiers. Situation d3 face1 receipt869f509b696d76a776c9fc36d16e6ac1: 1–2 armed fugitives seeking escape through terrain conditional,3 pursuit deserters conditional. Nonhostile opening: small local military-service fugitives seeking passage and avoiding attention rather than initiating combat; no severity roll. Before selection fixed grouping basis 'small local armed military-service fugitives fleeing through mixed farmland and woods; avoid attention and seek passage rather than initiate combat. A few individuals can travel covertly, with different skills from same unit. No confirmed alliance or other species support.', maxIndividuals5,minIndividuals2,sameFamilyMix:true,pairings:[], party V8 participants3. Selection d72 group face2 receipt5a47c3b3b5b69b74f644d735920c65e6 acolyte|mm range2–7; exact Acolyte|MM single source deterministic1. Topology d7 face7 uniform (5–7; mixed1–3, mixed_three4); uniform forms d4 face3, receipt7b15b06b8e7ab64d602a42c5fae99ce9. Form uniform:acolyte|mm*4, exact supporting version deterministic1. Verified 2014 MM342 exact profile data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759: AC10 HP9 each speed30 STR/DEX/CON/INT/CHA10 WIS14 PP12 Common Medicine+4 Religion+2, club+2 1d4, spell DC12 +4, Light Sacred Flame Thaumaturgy, three L1 slots Bless Cure Wounds Sanctuary, no spell cast/slots spent established. Four local human novice military chaplains/field attendants of a local household retinue, generic 2014 acolyte mechanics; no foreign faction or extra pursuer spawned. They have left the employer's service and are avoiding being taken back, prefer a safe passage to Thornmere, independently ask to travel alongside if V permits; no claim of guilt, actual illegal conduct, imminent pursuit, or reliable truth of their account yet. Scene: broad cart-road at wooded farmland verge; V/Mara/C/F mounted, see four dusty adults carrying wooden clubs and worn service insignia emerge ~45ft ahead, not hiding/attacking. One raises empty hand and asks whether party is bound for Thornmere and whether they may ride/walk in company, says they want to keep away from their former company, no promised pay or forced escort. No Insight or initiative roll because no uncertain check attempted yet; preserve visible observable facts and their limited statement, no hidden motive as V knowledge. Stop before V's response at D435~10:30. No extra time, spell, money, encounter conclusion or quest acceptance.",
+  "pending_action": "LATEST D429~12:48 Briar Lodge eastern woodland, combat complete. Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.\nRetain prior accepted chain and exact noncombat obligations from automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json; no replay. Next V choice: return to prisoners/Mara, investigate site or other action. All hags dead; captivity exit open but actual safe release/escort and fee unverified.\n\nLATEST D43009:20 Caul manor: three hags dead, lodge searched, two living captives explicitly freed and escorted voluntarily to manor, ordinary temporary hospitality accepted. Ledger corroborates punitive debt extensions; original evidence/keys with Cirren. Recovered unclaimed working cash41gp4sp party-held separate from purse, mundane necklace/pouches recovered, no magic items. Both Briar Lodge objectives achieved, Caul funding/fee settlement still pending, Ysendre unavailable until dusk. Quiet overnight on return avoided forced march; V Second Wind healed8 and qualifying SR refreshes all short-rest pools. V35/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1/1 helm2/3 LR1/6 purse2148gp9sp1cp. C59/59 HD5/7 AC19 slots4/0/1/1 CD2/2 LR1/6 no concentration; F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive LR1/6 CLIMB40. Rations16/feed12, four healthy horses, Mara present. Gorse closed by death, surgeon review nextD43615. D43010 Veyt/Oren upcoming. No advance, refund, additional threat, or owner sync confirmed. Next V decision with manor staff.\n\nLATEST D43009:20: V elects to retain the 41gp4sp unclaimed recovered working coin. Personal purse2190gp3sp1cp; separate coin custody zero. No fee/refund received, no actual competing owner known; other loot/evidence and all resource counters unchanged. Await V action, same manor morning.\n\nLATEST D43020:30 Caul manor: relaxed hosted day, pre-SR Second Wind2+3=5, actual SR refresh, V40/54 HP, all previous SR pools full, no extra LR unit. Current newly adjudicated lawful free manor funds2500gp (2d6 faces5,5×250) verified in actual meeting, full1400gp fee (350+1050) paid to V once, free portion1100 remains. Briar Lodge CLOSED/PAID; V purse3590gp3sp1cp. Wayfarer refund65.90gp still unreceived. V8 HD, MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, helm2/3 LR1; C59/59 HD5 slots4/0/1/1 CD2 LR1; F68/68 HD5 MP7 Rage3 Shift2 inactive LR1, CLIMB40. Rations16/feed12, four horses healthy, Tamsin0 Meret1. No rest overnight, no new quest or spending. Next V decision at manor after settlement. NPC reviews through20:30 recorded; no private knowledge disclosed. Existing owner synchronization backlog remains; do not claim full owner posting.\n\nLATEST D43020:30: V offers original Helm of Teleportation to Cirren, who willingly accepts party-use custody and wears it; charges2/3, attunement transfer pending actual qualifying rest, V remains attuned but not wearing. V retains legal ownership/financing obligation, no new fee or anchor transfer. All other counters unchanged. Next V action.\n\nLATEST D43020:33 Caul manor drawing room: Mara proactively asks V to accompany her to Orsaven's Correspondence for her own investigation into how lands from different worlds stayed joined in the Convergence, beginning with comparison of independent historical depictions/accounts. No Sella contact, loan, clue, travel or V acceptance yet. Caul has no confirmed peer reply. All counters and helm custody/attunement unchanged. Await V response to Mara.\n\nLATEST D43107:00 Caul manor: V accepts Mara's Convergence inquiry and selects Orsaven next. Quiet secure overnight SR and +2 LR units all1→3/6. V Second Wind9+3=12 healed40→52/54 and refreshed, HD8 MP8 Sup4 Psi6 etc full. C attuned original Helm of Teleportation2/3, V's helm attunement ends, V legal owner/financing unchanged. All other stats/resources unchanged, breakfast/horse care hosted. V knows Orsaven circle sequence, C needs V to share before casting. Await decision spend1 helm charge with party+4 horses or travel overland ~3 days. No travel yet. All previous obligations and NPC clocks retained.\n\nLATEST D43108:50: Cirren learned Orsaven royal circle from V and teleported all four party and four horses from Caul manor on d10015, helm2→1/3. Mara and V/C met Sella at Correspondence reading; two independent images share ridge and missing pier after reversal, differing skies, catalogue provenance points to Harrowdelve Kheldorn Ironspine Arden. Mirror-world theory unproved. Mara wants to investigate there; separate Thornmere survey gauge route remains available; no journey booked or V decision. F with horses outside. V52/54, C59, F68; all LR3/6, resources otherwise unchanged, purse3590gp3sp1cp, supplies16/12. Next scheme D43109:00, preserve prior receipts. Await V response.\n\nLATEST D43108:53 Orsaven Correspondence: V establishes strong southward Greyreach currents and Blackweir reef hazard, normal safe shallow-coastal Arden voyage measured in months. Mara agrees to investigate nearer evidence first if V agrees; Sella refers to the separate Thornmere survey collection's quarry-gauge rubbing. No booked voyage, letter, actual gauge comparison or V travel acceptance. Other stats/obligations unchanged. Await V's response.\n\nLATEST D43108:54: Mara and Cirren acknowledge V's warning about Dominion expansion and exposed Ironspine approaches; Sella suggests obtaining a scholarly introduction and local route information before any future Arden expedition. Mara's Thornmere proposal remains pending V's choice. No actual travel, dispatch or resource changes. Current V52/54, Cirren59, Fenar68, all LR3/6, helm1/3, purse3590gp3sp1cp, supplies16/12. Next due scheme D43109:00.\n\nLATEST D43407:00 Thornmere road after three of ten planned travel days: V accepts Thornmere local research, postpones Arden only. Ordinary food/feed top-up8gp4sp, purse3581gp9sp1cp, stocks21/28 after three travel days, all four horses healthy. All three days/nights quiet (65/65,65/81,16/66), zero encounter days out of cap7. V Second Wind healed to54, full LR completed D434 dawn; V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/freeWhispers1, both stones ready1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2, attuned helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR0 all. D431 private Stormhold draft review acted, next D43809. Remaining prior schemes and obligations unchanged, no new news/refund. Fenar asks about visiting Raukhar's Rest sometime AFTER Thornmere, no current emergency or change of route. Await V response, approximately seven road days remaining. No full owner sync claimed.\n\nLATEST D43510:30 western Ossent Thornmere cart-road day5 of10: Fenar home visit accepted after Thornmere; no Arden yet, both court/diplomatic threads awaiting actual developments. D434 quiet day/night; LR1/6, rations18/feed24, purse3581gp9sp1cp, all four horses healthy. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, both stones1/1; C59/59 HD7 all slots4/3/3/1 CD2 helm2/3 attuned; F68/68 HD7 MP7 Rage4 Shift3 inactive CLIMB40. D435 occurrence8 category43 rogue soldiers family9 situation1, uniform four 2014 Acolytes, nonhostile conditional, at45ft roadside, one asks to travel in company to Thornmere and avoid their former company. No initiative or Insight, await V response. Encounter day1/7; skip night occurrence. Next due D43609 seat, D43612 Korr/Rhelka, D43615 surgeon etc. Caul private review through43420:30, next44120:30, no news. No Wayfarer refund or remote receipt verified. No full owner sync.",
+  "depends_on": [
+    "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "d0eb0191136ac8f63d5495bd7bd024b0",
+        "rolls": [
+          {
+            "id": "D434.Thornmere_road.day_occurrence",
+            "sides": 100,
+            "faces": [
+              95
+            ]
+          },
+          {
+            "id": "D434.Thornmere_road.night_occurrence",
+            "sides": 100,
+            "faces": [
+              71
+            ]
+          },
+          {
+            "id": "D435.Thornmere_road.day_occurrence",
+            "sides": 100,
+            "faces": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "31513cfa72b4ea10c210a5bdd3fc32a3",
+        "rolls": [
+          {
+            "id": "D435.Thornmere_road.category",
+            "sides": 100,
+            "faces": [
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "624ae83faf0d3b6732fc31923773e310",
+        "rolls": [
+          {
+            "id": "D435.Thornmere_road.family",
+            "sides": 14,
+            "faces": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "869f509b696d76a776c9fc36d16e6ac1",
+        "rolls": [
+          {
+            "id": "D435.Thornmere_road.situation",
+            "sides": 3,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "5a47c3b3b5b69b74f644d735920c65e6",
+        "rolls": [
+          {
+            "id": "D435.Thornmere_road.variant_group",
+            "sides": 72,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "7b15b06b8e7ab64d602a42c5fae99ce9",
+        "rolls": [
+          {
+            "id": "D435.Thornmere_road.topology",
+            "sides": 7,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D435.Thornmere_road.composition",
+            "sides": 4,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D435T10:30",
+    "signals": [],
+    "checks": [
+      {
+        "scheme": "voluntary-trial",
+        "at": "D434T20:30",
+        "previous": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/4",
+        "outcome": "acted",
+        "basis": "PRIVATE D43420:30 voluntary-trial review after prior D430 account and commission settlement. Caul has verified 1100gp of the previously counted free portion after payment, not her total assets or evidence of fresh cash. In light of the D420 failed independent healer inquiry and no verified new qualified healer/donor consent or peer reply, she directs the castellan to retain a written draft of the existing voluntary donation terms: healer clearance before any session, one freely revocable choice each time, compensation proposal and no loss of household protection, work or services on refusal. She elects to defer actual recruitment/sessions until the existing independent referral yields a real willing healer. This is her own ordinary household paperwork and decision, no commitment of extra funds, payment, enrollment, forced donation, contact receipt, new success roll or transfer. Next D44120:30 or actual manor-accounts/donor-contact. V receives no news.",
+        "event_id": "D434-CAUL-VOLUNTARY-DONOR-TERMS-HOLD-001",
+        "next_check": "D441T20:30"
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+        "day": 434,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "planning"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "accepted",
+            "event": "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+            "reason": "V explicitly agrees to visit Fenar's family in Ilvaran after Thornmere."
+          },
+          {
+            "arc": "mara",
+            "outcome": "other-opening",
+            "reason": "Mara's accepted Thornmere research remains the immediate route; Fenar's family request is now answered."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "This actual exchange answers Fenar's personal request, no guild-case decision."
+          }
+        ]
+      },
+      {
+        "event": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+        "day": 434,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Ordinary continuation of accepted journey and camp, no distinct eligible conversation."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Ordinary continuation of accepted journey and camp, no distinct eligible conversation."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Ordinary continuation of accepted journey and camp, no distinct eligible conversation."
+          }
+        ]
+      },
+      {
+        "event": "D435-THORNMERE-ROAD-FOUR-FUGITIVE-ACOLYTES-APPROACH-001",
+        "day": 435,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc"
+        ],
+        "actors": [
+          "D435-road-fugitives"
+        ],
+        "checks": []
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+      "accepted": true,
+      "evidence": "Exact V: 'That would actually be prefect. While we are waiting on the both courts to come to fruition, we can finally see your family Fenar. Thornmere happens to be on the route there.' V accepts Fenar's visit to Raukhar's Rest after the Thornmere research while existing diplomatic/court threads remain pending. Player confirms Thornmere is on the practical onward route to Ilvaran, not a new surveyed mileage, named border crossing, exact departure date beyond Thornmere, or spending authorization. Fenar excitedly embraces V, recalls Hedra, Dorrik and Kessa, Mara jokes; Cirren concurs. Neither a new family message nor a refuge crisis is established. No promise of Raukhar service or change in ownership. D434 morning continue already authorized Thornmere road.",
+      "before": "Fenar home proposed only.",
+      "after": "V accepts after Thornmere.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    },
+    {
+      "event_id": "D434-CAUL-VOLUNTARY-DONOR-TERMS-HOLD-001",
+      "accepted": true,
+      "evidence": "PRIVATE D43420:30 voluntary-trial review after prior D430 account and commission settlement. Caul has verified 1100gp of the previously counted free portion after payment, not her total assets or evidence of fresh cash. In light of the D420 failed independent healer inquiry and no verified new qualified healer/donor consent or peer reply, she directs the castellan to retain a written draft of the existing voluntary donation terms: healer clearance before any session, one freely revocable choice each time, compensation proposal and no loss of household protection, work or services on refusal. She elects to defer actual recruitment/sessions until the existing independent referral yields a real willing healer. This is her own ordinary household paperwork and decision, no commitment of extra funds, payment, enrollment, forced donation, contact receipt, new success roll or transfer. Next D44120:30 or actual manor-accounts/donor-contact. V receives no news.",
+      "before": "Voluntary donor review pending.",
+      "after": "Draft terms preserved, recruitment remains on hold.",
+      "owner_paths": [
+        "campaign/continuity/npcs.md",
+        "data/npcs/schemes.csv",
+        "data/npcs/events.csv"
+      ]
+    },
+    {
+      "event_id": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+      "accepted": true,
+      "evidence": "Travel resumes D434, fourth of ten planned days, ordinary trade road day01–15, exposed camp night01–07. Genuine receipt d0eb0191136ac8f63d5495bd7bd024b0: D434 day95/night71 quiet; D435 fifth day occurrence8 triggers. One ordinary quiet overnight Short Rest and +1 wilderness LR unit after D434 dawn long rest, all1/6; V already full so no Second Wind or Psi recovery. Consume D434 full day three companion rations/four horse feed, stocks21/28→18/24, no D435 full-day debit before actual midmorning encounter. No added cost, no injuries, all four healthy horses. D435~10:30 actual occurrence, encounter-day 1/7 cap, streak1, skip night roll. No further travel or surprise/attack assumed.",
+      "before": "D434 dawn full LR, supplies21/28.",
+      "after": "D435 road encounter triggered, supplies18/24 LR1.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D435-THORNMERE-ROAD-FOUR-FUGITIVE-ACOLYTES-APPROACH-001",
+      "accepted": true,
+      "evidence": "D435 triggered d100 category43 humanoid (receipt31513cfa72b4ea10c210a5bdd3fc32a3); pinned dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context region 'Ossent western cart road Orsaven to Thornmere day 5', country Ossent continent Orath, worldRefs geography-seats.md @8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e and prior D434 recovery, habitats grassland hill forest, temperate daylight water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population/recentFamilies empty, recentSituations ['routine road patrol','fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow'] and recentThemes ['contract_payment_dispute'] carried from actual D426 scoped reviewed history. Plan accounts3809 profiles, reachable51/51. Family d14 ranges1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent armed company,9–11 rogue soldiers,12–14 sworn household conflict. Face9 receipt624ae83faf0d3b6732fc31923773e310 role:rogue_soldiers. Situation d3 face1 receipt869f509b696d76a776c9fc36d16e6ac1: 1–2 armed fugitives seeking escape through terrain conditional,3 pursuit deserters conditional. Nonhostile opening: small local military-service fugitives seeking passage and avoiding attention rather than initiating combat; no severity roll. Before selection fixed grouping basis 'small local armed military-service fugitives fleeing through mixed farmland and woods; avoid attention and seek passage rather than initiate combat. A few individuals can travel covertly, with different skills from same unit. No confirmed alliance or other species support.', maxIndividuals5,minIndividuals2,sameFamilyMix:true,pairings:[], party V8 participants3. Selection d72 group face2 receipt5a47c3b3b5b69b74f644d735920c65e6 acolyte|mm range2–7; exact Acolyte|MM single source deterministic1. Topology d7 face7 uniform (5–7; mixed1–3, mixed_three4); uniform forms d4 face3, receipt7b15b06b8e7ab64d602a42c5fae99ce9. Form uniform:acolyte|mm*4, exact supporting version deterministic1. Verified 2014 MM342 exact profile data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759: AC10 HP9 each speed30 STR/DEX/CON/INT/CHA10 WIS14 PP12 Common Medicine+4 Religion+2, club+2 1d4, spell DC12 +4, Light Sacred Flame Thaumaturgy, three L1 slots Bless Cure Wounds Sanctuary, no spell cast/slots spent established. Four local human novice military chaplains/field attendants of a local household retinue, generic 2014 acolyte mechanics; no foreign faction or extra pursuer spawned. They have left the employer's service and are avoiding being taken back, prefer a safe passage to Thornmere, independently ask to travel alongside if V permits; no claim of guilt, actual illegal conduct, imminent pursuit, or reliable truth of their account yet. Scene: broad cart-road at wooded farmland verge; V/Mara/C/F mounted, see four dusty adults carrying wooden clubs and worn service insignia emerge ~45ft ahead, not hiding/attacking. One raises empty hand and asks whether party is bound for Thornmere and whether they may ride/walk in company, says they want to keep away from their former company, no promised pay or forced escort. No Insight or initiative roll because no uncertain check attempted yet; preserve visible observable facts and their limited statement, no hidden motive as V knowledge. Stop before V's response at D435~10:30. No extra time, spell, money, encounter conclusion or quest acceptance.",
+      "before": "Category selected; no roster revealed.",
+      "after": "Four nonhostile fugitives ask company; V choice pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
