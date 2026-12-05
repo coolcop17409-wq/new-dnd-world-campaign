@@ -1,0 +1,85 @@
+{
+  "request_id": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+        "day": 441,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Chosen actual journey to home; no family contact until arrival, no manufactured message."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed, accepted focus on Fenar."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Chosen journey, Orsaven professional visit not reachable."
+          }
+        ],
+        "reason": "V asked Fenar to guide the party safely home. Ordinary travel continues until the witnessed call for help."
+      },
+      {
+        "event": "D444-NORTH-ROAD-MAGE-ESCORT-WOUNDED-COMPANION-CALLS-001",
+        "day": 444,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D444-mage-escort"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D444-mage-escort"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Unexpected roadside call before reaching home, no family contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Immediate roadside interruption, no new research evidence."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate roadside interruption, no guild source."
+          }
+        ]
+      }
+    ]
+  }
+}

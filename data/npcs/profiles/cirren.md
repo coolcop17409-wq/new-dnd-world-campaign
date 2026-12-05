@@ -1,6 +1,6 @@
 # Cirren Seventh
 
-**Focus.** At Caul’s manor with the party. Holds the lodge’s original ledger and iron keys. He can explain which entries corroborate the freed adults’ accounts and where the written evidence stops.
+**Focus.** On the Ilvaran road after safely extracting the injured escort with Fenar. Holds and is attuned to V’s helm for party use. His sealed family letter went with the Wayfarer crew. Receipt is unconfirmed. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json.
 
 **Identity and voice.** Concord investigator with medical and clerical training. He asks which observation supports a conclusion, then waits. His humor is dry.
 

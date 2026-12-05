@@ -12,7 +12,7 @@ divine,fenar,person,"Her memory of the death window can test a date, without loc
 diplomacy,caereth-crown,faction,Limited recognition creates access and sets limits.,automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json#D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001
 diplomacy,silver-court,faction,House standing can matter to another court only if it learns of it through an actual channel.,prep/dm-only/dm-standing-story-directions.md
 mara,wayfarer,adventure,Mara has actually led bounded fieldwork; its methods give her a reason to propose an investigation of her own.,automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json#D428-WAYFARER-LOCAL-FIELD-PHASE-CLOSED-ACCOUNTS-AND-NEXT-DECISION-001
-mara,thornmere,place,Its later survey collection gives a separate material route from the Orsaven art loan.,prep/dm-only/dm-covenant-aftercare.md
+mara,thornmere,place,Mara compared the keeper’s gauge impression with the two drawings. Its paired notches and maker’s mark support a quarry lead.,automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json#D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001
 fenar,west-common,adventure,The recovered flock demonstrates the human value of a lookout; the hunt stays closed.,automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json#D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001
 fenar,wayfarer,adventure,Fenar worked out stop and withdrawal signals with volunteers.,automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json#D419-FENAR-SURVEY-ROUTE-SIGNAL-PRACTICE-001
 cirren,orsaven-guild,faction,Professional trust can enable a sitting while remaining independent of the family reunion.,prep/dm-only/dm-cirren-family-mentor.md
@@ -29,3 +29,4 @@ dunwall,upstream landing,place,OR-DW-U supplies an independently reachable local
 dunwall,occupied crossing,place,OR-DW-C supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
 stormhold,supporting islands,place,OR-ST-I supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
 stormhold,principal harbor,place,OR-ST-C supplies an independently reachable local conflict and source.,prep/dm-only/dm-orath-regional-arcs.md
+fenar,hedra-invitation,person,V entrusted Fenar with a voluntary invitation for Hedra to visit his other homes. Only an actual family exchange can carry it further.,automation/recovery/chunks/D441/PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001.json#D441-V-INVITES-HEDRA-TO-VISIT-OTHER-VAISHNAVI-HOMES-001

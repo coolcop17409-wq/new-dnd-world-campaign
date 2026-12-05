@@ -8,7 +8,7 @@
 
 **Knowledge and limits.** Knows the claimed interest. Safety, the pattern’s condition and the family dead all need independent evidence.
 
-**Independent next move, conditional.** Seek an outside assessment of the machinery before asking workers to return. If the site cannot sustain production, bargain over the pattern or the value of dismantling it.
+**First move • prospective D455 09:00, at the claimant’s own desk.** Mark on a copy of the claim which machinery can be identified from the papers alone. Offer the widow two separable terms: leave the family pattern and the dead in her custody and seek an outside valuation of the remaining fixed machinery, or surrender the restart claim for an agreed disposition of salvage. The claimant can prepare either offer alone. Delivery needs actual local contact. The widow can reject both and can point out which supposed assets the papers cannot identify. Crew members can refuse an entry even if both claimants agree. An unanswered copy stays with its author. Neither claimant can pledge the other’s money. If valuation from the outer stair proves impossible, the claimant can close the restart bid or ask for a limited inspection with the crew’s consent. A later visitor can see a dated offer through a participant willing to show it. Nobody in Ilvaran learns of it by elapsed time alone.
 
 **Concessions and boundaries.** Can yield the restart in exchange for a lawful disposition. Workers may decline unsafe work.
 

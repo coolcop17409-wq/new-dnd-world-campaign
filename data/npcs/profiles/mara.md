@@ -1,6 +1,6 @@
 # Mara Venn
 
-**Focus.** At Caul’s manor after completing the Wayfarer field survey. Holds her working records and can distinguish a measured bearing from a reconstruction.
+**Focus.** Travels with Fenar’s party after the two Orsaven drawings and supervised Thornmere gauge comparison. The maker’s mark points toward Harrowdelve. She has her own notes. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json.
 
 **Identity and voice.** Warm antiquarian with short dark hair and brown eyes. Her questions are precise. With trusted company she teases, and when distressed she uses fewer words.
 

@@ -1,0 +1,79 @@
+{
+  "request_id": "PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D444-FENAR-LIFTS-BRANCH-CIRREN-SAFE-EXTRACTION-001",
+        "day": 444,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D444-mage-escort"
+        ],
+        "focus": "open",
+        "triggers": [
+          "closure",
+          "npc"
+        ],
+        "actors": [
+          "D444-mage-escort",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate local roadside rescue; no family contact."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Medical assistance to travelers, no guild source."
+          }
+        ]
+      },
+      {
+        "event": "D444-445-NORTH-ROAD-RESUMED-QUIET-WILDERNESS-REST-001",
+        "day": 445,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "rest",
+          "journey"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Chosen family journey not yet arrived."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden deferred, family trip focus."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Orsaven professional contact unavailable on current route."
+          }
+        ],
+        "reason": "The injured escort has been freed. The party resumes its chosen road and quiet rest."
+      }
+    ]
+  }
+}

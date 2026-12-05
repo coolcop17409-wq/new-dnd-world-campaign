@@ -1,0 +1,7 @@
+{
+  "PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001": {
+    "replacement": "PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001",
+    "source": "automation/recovery/chunks/D435/PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001.json#D435-CAPTAIN-CLAIMS-REFUSED-GRAIN-FODDER-REQUISITION-001",
+    "basis": "V explicitly names Ossent. The accepted House Vaishnavi demand for the formal order depends on this original and continues from its destination. The conflicting declaration of Crownsunder does not continue into the rescue."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "request_id": "PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001",
+        "day": 435,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D435-road-fugitives"
+        ],
+        "focus": "open",
+        "triggers": [
+          "closure",
+          "npc"
+        ],
+        "actors": [
+          "D435-road-fugitives",
+          "cirren",
+          "fenar",
+          "mara"
+        ],
+        "checks": [
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate safe rescue withdrawal and care, not guild contact."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate rescue closure; family visit already accepted."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Immediate care and withdrawal, no research discussion."
+          }
+        ]
+      },
+      {
+        "event": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+        "day": 436,
+        "region": "western-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "Mara uses the next quiet morning opportunity for the chosen Thornmere research."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Visit accepted for after Thornmere; no player invitation for family discussion."
+          },
+          {
+            "arc": "mara",
+            "outcome": "progress",
+            "event": "D436-MARA-THORNMERE-COMPARISON-QUESTION-001",
+            "reason": "Mara articulates a concrete comparison method using the existing two depictions; no new physical evidence."
+          }
+        ]
+      }
+    ]
+  }
+}

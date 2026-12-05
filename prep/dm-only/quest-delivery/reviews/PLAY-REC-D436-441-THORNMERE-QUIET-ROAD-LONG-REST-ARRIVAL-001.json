@@ -1,0 +1,46 @@
+{
+  "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+        "day": 441,
+        "region": "thornmere",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest",
+          "arrival"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "ineligible",
+            "reason": "Arrival and stated purpose are established, but actual keeper contact/access to separate collection has not yet occurred. No repeated offer or physical discovery."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Arrival for chosen Thornmere research; professional Orsaven visit not presently reachable."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Family visit already accepted after Thornmere, no family discussion sought."
+          }
+        ]
+      }
+    ]
+  }
+}

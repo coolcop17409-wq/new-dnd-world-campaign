@@ -1,0 +1,84 @@
+{
+  "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D445-ESCORT-FAREWELL-NORTH-ROAD-HOUSEHOLD-CUSTOM-001",
+        "day": 445,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Selected homeward journey, shared ordinary cultural moment; family not contacted."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Guild contact not accessible."
+          }
+        ],
+        "reason": "V continues the journey after the escorts part. Fenar describes a household custom in passing."
+      },
+      {
+        "event": "D446-450-NORTH-ROAD-TRAVEL-QUIET-CAMPS-001",
+        "day": 450,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Homeward journey still in progress."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "No guild contact."
+          }
+        ],
+        "reason": "The party stays on Fenar’s chosen route through quiet camps."
+      }
+    ]
+  }
+}

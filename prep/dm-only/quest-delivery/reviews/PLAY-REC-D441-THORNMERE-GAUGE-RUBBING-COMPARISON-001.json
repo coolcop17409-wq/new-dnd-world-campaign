@@ -1,0 +1,42 @@
+{
+  "request_id": "PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+        "day": 441,
+        "region": "thornmere",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "collection-keeper"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "arrival"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "collection-keeper"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "progress",
+            "event": "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+            "reason": "Actual independent gauge rubbing, matched paired notches and accession/maker-mark provenance; Mara makes supervised working notes."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Active chosen Mara scholarly investigation; Orsaven professional contact unavailable."
+          }
+        ]
+      }
+    ]
+  }
+}

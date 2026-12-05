@@ -1,6 +1,6 @@
 # Fenar Raukhar
 
-**Focus.** Returned to Caul’s manor with the party and the two freed adults. Can speak from her own part in the pursuit and escort.
+**Focus.** Leads V, Mara and Cirren along the Ilvaran public valley road toward her home. V entrusted her with an invitation for Hedra. Family contact still lies ahead. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json.
 
 **Identity and voice.** Adult dwarf-descended Longtooth shifter, 26, with honey-brown hair. Refers to herself in the third person and calls V Master. Playful defiance can become a spare, exact warning.
 

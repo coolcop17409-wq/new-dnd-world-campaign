@@ -1,0 +1,7 @@
+# Western Ossent · Thornmere road · DM only, nonauthoritative
+
+Saved owner `D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001` (campaign/continuity/campaign-state.md, blob `7fae4d119b354e2d665b00bf5cd014720303ab48`). Latest accepted D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001 · automation/recovery/chunks/D435/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json @75605801a02a76d9d54755de17dfa4a96455292e.
+
+The party left the main cart road with one of the four chaplains, following the eastward farm track for about five miles on Day 435. The farmers they sought are alive. Mara, the witnesses and the horses wait apart. The active encounter and exact pending choice are in `runtime/SCENE_CACHE.md` and its original source. The party has yet to arrive in Thornmere. The camp has a local description and no verified atlas coordinate.
+
+**Played and unplayed leads.** Mara and Sella compared two drawings in Orsaven. Their shared viewpoint gives Mara a question to take to the separate Thornmere survey collection. The gauge comparison still requires arrival and access. V agreed to visit Fenar's family after Thornmere. Correspondence, the further voyage and the Wayfarer refund retain their separate prerequisites. Only a witnessed event or actual communication gives another actor knowledge. Use `runtime/QUEST_DELIVERY.md` and the private elapsed handoff at the next compatible scene.

@@ -1,0 +1,84 @@
+{
+  "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+  "basis": "Reconstructed from the accepted scenes and event ownership in this original. Access follows witnessed presence. Dispositions use the historical hook actors and the recorded purpose of the scene.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D451-NORTH-ROAD-CARRIERS-EXCHANGE-ROUTE-NEWS-001",
+        "day": 451,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "npc"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Actual chosen homeward travel, no family contact yet."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "V postponed crossing to Arden and chose Fenar’s homeward road."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Orsaven professional source unavailable."
+          }
+        ],
+        "reason": "V continues the homeward road with routine resupply. Carriers share road conditions."
+      },
+      {
+        "event": "D453-ILVARAN-PUBLIC-ROAD-ENTRY-AND-LOCAL-ESCORT-001",
+        "day": 453,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "arrival"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Entered Ilvaran public road, no actual home household or Ina contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "V postponed crossing to Arden and chose Fenar’s homeward road."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "No Orsaven contact."
+          }
+        ],
+        "reason": "The party escorts a wagon to the public entry and stays on the permitted valley road toward Fenar’s family."
+      }
+    ]
+  }
+}
