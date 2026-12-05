@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-D454-20261205-01 | released_UTC=2026-12-05T08:18:00Z | result=VERIFIED_MASTER_V69_DERIVATIVES_BLOCKED | owner_commit=55318f4e86237104c54be38340c62e01d9377463 | recovery=assets/README.md#atlas-review
+CAMPAIGN_WRITER | state=ACTIVE | token=EST-D454-20261205 | scope=estates D430–454 | heartbeat_UTC=2026-12-05T10:52:48+00:00 | expires_UTC=2026-12-05T11:02:48+00:00
