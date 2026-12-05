@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001",
+  "base_commit": "76444a1f3ed479e14e4ce8e3acdfafccff40ba62",
+  "source_checkpoint": "D441-1300-THORNMERE-LUNCH-RESUPPLIED-SURVEY-COLLECTION-PENDING-001",
+  "destination_checkpoint": "D441-1430-THORNMERE-GAUGE-NOTCHES-MATCH-HARROWDELVE-V-DECISION-001",
+  "source_evidence": "Exact V 'Yes lets investigate the town's collection and see what we can find' authorizes the previously chosen scholarly visit, ordinary examination and copying with consent, not payment, ownership transfer, new intercontinental travel or binding commitments. D441~13:00–14:30. V/Mara/Cirren proceed to the separate later commercial survey collection in Thornmere referred to by Sella Vey in D431; Fenar voluntarily tends the party's four horses at the collection's ordinary exterior approach, no paid stable or new custody. The unnamed collection keeper hears Mara's precise catalogue reference and scholarly purpose, willingly permits a supervised reading at the table without a fee, and brings out the existing rubbing of an exported quarry gauge plus its accession entry. The keeper wishes to preserve the fragile impression and its provenance; no authority over the original gauge or access in Arden. By placing the rubbing in raking daylight and aligning Mara's existing two diagram readings in the appropriate orientation, Mara identifies the fixed paired notches matching both readings; the accession date and maker's mark independently trace the gauge to Harrowdelve, Kheldorn, Ironspine on Arden. This is the pre-established evidence in prep/dm-only/dm-covenant-aftercare.md @5b892eb8ce379c5d0b641011b720df975cd5313a, section II. She notes the distinction between carved working marks, wear, and a later commemorative inscription as a method for testing the original's sequence at source; no invented precise measurements or inference of actual anchor sequence, date of original operation, known cause of Convergence, proved mirror-worlds, coordinated crossing, or new magical effect. Keeper consents to Mara transcribing accession details and sketching paired notches and their alignment in her existing notebook; rubbing/entry remain at collection, original gauge not in party custody. No claimed physical duplicate rubbing, loan, commissioned expedition, or automatic agreement from Harrowdelve researchers. Cirren independently points out that shared marks support a stronger documentary link but do not alone prove why or when the underlying sites joined. Mara is delighted and proposes eventually comparing original instruments and source traditions at Harrowdelve when feasible; Arden remains explicitly deferred, Fenar's Raukhar's Rest visit remains next accepted itinerary after Thornmere. Stop with Mara asking what V thinks now that the evidence has an independent instrumental source. No dice for willing ordinary access and fixed visible match, no new skill-check result. D44114:30 before Caul D44120:30 review; no new qualifying offscreen trigger or reported correspondence. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6 all, purse3564gp5sp1cp rations30 feed40, horses healthy, no cost or resource spend. No separate Seventh Seat archive visit, no new rumor or accepted new expedition. Owner sync remains blocked by historical backlog.",
+  "pending_action": "D441~14:30 Thornmere separate survey collection. Keeper permitted supervised viewing; rubbing's paired notches match both Orsaven diagram readings, accession date and maker mark corroborate Harrowdelve provenance. Mara retains working sketch and accession notes; originals at collection, no actual gauge in party custody. Matching instrumental evidence strengthens independent research lead, not proof of mirror-worlds, cause or ancient join mechanics. Mara proposes eventual original-source comparison when Arden journey becomes feasible, asks V's thoughts; no newly accepted expedition. V/M/C at collection, Fenar with healthy four horses exterior. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6 all, purse3564gp5sp1cp rations30/feed40. No new spell, fee, rest or roll. Next Caul D44120:30, Stormhold D44209. Thornmere then Raukhar's Rest, Arden deferred; other obligations unchanged, V dice delegated. Owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Willing supervised access and fixed visible paired-notch match from established source preparation; no uncertain task adjudicated."
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+        "day": 441,
+        "region": "thornmere",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "collection-keeper"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc",
+          "arrival"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "collection-keeper"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "progress",
+            "event": "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+            "reason": "Actual independent gauge rubbing, matched paired notches and accession/maker-mark provenance; Mara makes supervised working notes."
+          },
+          {
+            "arc": "covenant",
+            "outcome": "ineligible",
+            "reason": "Separate survey collection, no contact with Seventh Seat dispatch archive custodian."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Active chosen Mara scholarly investigation; Orsaven professional contact unavailable."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Family visit already agreed after Thornmere; no new family planning scene."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+      "accepted": true,
+      "evidence": "Exact V 'Yes lets investigate the town's collection and see what we can find' authorizes the previously chosen scholarly visit, ordinary examination and copying with consent, not payment, ownership transfer, new intercontinental travel or binding commitments. D441~13:00–14:30. V/Mara/Cirren proceed to the separate later commercial survey collection in Thornmere referred to by Sella Vey in D431; Fenar voluntarily tends the party's four horses at the collection's ordinary exterior approach, no paid stable or new custody. The unnamed collection keeper hears Mara's precise catalogue reference and scholarly purpose, willingly permits a supervised reading at the table without a fee, and brings out the existing rubbing of an exported quarry gauge plus its accession entry. The keeper wishes to preserve the fragile impression and its provenance; no authority over the original gauge or access in Arden. By placing the rubbing in raking daylight and aligning Mara's existing two diagram readings in the appropriate orientation, Mara identifies the fixed paired notches matching both readings; the accession date and maker's mark independently trace the gauge to Harrowdelve, Kheldorn, Ironspine on Arden. This is the pre-established evidence in prep/dm-only/dm-covenant-aftercare.md @5b892eb8ce379c5d0b641011b720df975cd5313a, section II. She notes the distinction between carved working marks, wear, and a later commemorative inscription as a method for testing the original's sequence at source; no invented precise measurements or inference of actual anchor sequence, date of original operation, known cause of Convergence, proved mirror-worlds, coordinated crossing, or new magical effect. Keeper consents to Mara transcribing accession details and sketching paired notches and their alignment in her existing notebook; rubbing/entry remain at collection, original gauge not in party custody. No claimed physical duplicate rubbing, loan, commissioned expedition, or automatic agreement from Harrowdelve researchers. Cirren independently points out that shared marks support a stronger documentary link but do not alone prove why or when the underlying sites joined. Mara is delighted and proposes eventually comparing original instruments and source traditions at Harrowdelve when feasible; Arden remains explicitly deferred, Fenar's Raukhar's Rest visit remains next accepted itinerary after Thornmere. Stop with Mara asking what V thinks now that the evidence has an independent instrumental source. No dice for willing ordinary access and fixed visible match, no new skill-check result. D44114:30 before Caul D44120:30 review; no new qualifying offscreen trigger or reported correspondence. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6 all, purse3564gp5sp1cp rations30 feed40, horses healthy, no cost or resource spend. No separate Seventh Seat archive visit, no new rumor or accepted new expedition. Owner sync remains blocked by historical backlog.",
+      "before": "Resupplied at Thornmere, independent collection visit pending.",
+      "after": "Supervised comparison completed with matching paired notches and Harrowdelve provenance; Mara retains notes; further plans pending V.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
