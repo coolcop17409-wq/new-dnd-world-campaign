@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+  "base_commit": "d4aa9104976c6cd8d4cce063d2d36f2eb8d45f19",
+  "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+  "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+  "source_evidence": "Exact V 'Lets go' authorizes resuming the already chosen Thornmere journey after D436 breakfast. Follow the known reverse Orsaven–Thornmere western trade route, 10-day planning scale plus approximately half-day D435 rescue detour. Four party riders and four willing self-provisioning chaplains, at practical shared pace, ordinary roads, normal traveling day no forced march. D436–440 five full days, no random encounter: executed day/night d100 80/9,42/93,41/12,99/8,50/66 versus ordinary day<=15/night<=7, cap remains 1/7 encounter days from D435, no new creature. D441 remaining partial morning day57 quiet. No invented weather checks or extra night checks; travel time reaches Thornmere approx D441 noon, no exact surveyed distance. Five completed day consumption 3 companion ration-days and 4 horse feed each: 15→0 and20→0. Reborn needs no food; chaplains use own supplies. No sixth full-day debit, starvation penalty or invented purchase. D436–439 four qualifying quiet wilderness nights increase LR2→6/6, complete LR D440 dawn, reset; D440 night adds1/6. Existing HP and all ordinary party slots/features already full. Attuned Cirren Helm2→3/3 at D440 long rest, genuine d3=1; no charge used. Four chaplains' two earlier Cure Wounds expenses preserved; after at least a complete six-unit restful wilderness interval their standard spell slots recover to3/3 each, no new spells or party use. Purse3581gp9sp1cp unchanged; no incoming messages presumed, no Wayfarer refund, estate or diplomatic receipts magically delivered to V. D441~12:00 reach Thornmere; old Sixth Seat is separate from Mara's intended later town survey collection. Four grateful chaplains voluntarily separate to make their own local arrangements; no further escort, hire, fee, formal complaint, report, donation or undertaking imposed. Mara wants to find the separate survey collection referred to by Sella and request supervised access to quarry-gauge rubbing. No keeper contact, permission, physical rubbing, conclusion, new discovery, purchase, room, or archive visit established. Party needs ordinary food/feed resupply before further journey; no unchosen payment. Exact pending decision V whether to go to collection, attend another matter, or resupply; all established route and relationships intact. Offscreen checks folded through D44112:00 per attached private review; no new secret revealed. Next scheduled review Caul D44120:30. Existing owner backlog remains blocked.",
+  "pending_action": "D441~12:00 Thornmere arrival. Five quiet full travel days and final quiet partial morning; all four party and horses healthy, chaplains separate willingly on actual arrival. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; Cirren59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; Fenar68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6 all, purse3581gp9sp1cp, supplies0/0 after five completed days, four healthy horses. No new purchase/charge, actual collection admission, new clue, letter, return refund, news or other owner change assumed. Mara wants to visit independent Thornmere town survey collection, not Sixth Seat; V next decision. Thornmere research then Raukhar's Rest; Arden deferred. D44120:30 next Caul review; newly lodged private Stormhold draft check D44209. Owner synchronization backlog remains. Delegated dice unchanged.",
+  "depends_on": [
+    "PLAY-REC-D436-MARA-MIRROR-WORLDS-RESEARCH-CONVERSATION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "6a2fc57ae5f66273f50895d5b7a3e9fb",
+        "rolls": [
+          {
+            "id": "D436 ordinary Thornmere trade road daytime occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              80
+            ]
+          },
+          {
+            "id": "D436 exposed camp night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "39f2fe0fbb666d6d912ad98d5a1b8cd1",
+        "rolls": [
+          {
+            "id": "D437 ordinary trade road daytime occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              42
+            ]
+          },
+          {
+            "id": "D437 exposed camp night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              93
+            ]
+          },
+          {
+            "id": "D438 ordinary trade road daytime occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              41
+            ]
+          },
+          {
+            "id": "D438 exposed camp night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              12
+            ]
+          },
+          {
+            "id": "D439 ordinary trade road daytime occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              99
+            ]
+          },
+          {
+            "id": "D439 exposed camp night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D440 ordinary trade road daytime occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              50
+            ]
+          },
+          {
+            "id": "D440 exposed camp night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              66
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "5f3dc020603ccc65f5a872c31638dcbf",
+        "rolls": [
+          {
+            "id": "D440 Helm of Teleportation recharge on completed long rest",
+            "sides": 3,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f703211a1c60d98c31d0eca0041771ca",
+        "rolls": [
+          {
+            "id": "D441 remaining Thornmere trade road daytime occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              57
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D441T12:00",
+    "signals": [
+      "seat-work",
+      "land-access",
+      "estate-result"
+    ],
+    "checks": [
+      {
+        "scheme": "seat-restoration",
+        "at": "D436T09:00",
+        "previous": "PLAY-REC-D429-BRIAR-LODGE-RIDGE-WOODCUTTER-CONTACT-001/1",
+        "outcome": "reused",
+        "source": "data/estate/operational-checkpoint.csv#D422-AS-DEED-RECEIVED",
+        "basis": "Actual specialist owner now @4a1810063f7a3592095711a1a616652cfa9b48ba through D430 partial. Original D407-AS-WATER-TEST failed, D407-AS-APPROACH-REPLY cart access declined, D413-AS-WATER-ACCEPT, D417-AS-DEED-EXECUTED (registry only until delivered), D419-AS-SHELTER-ACCEPT, D422-AS-DEED-RECEIVED establish bounded exterior water/day shelter/perimeter deed, Hessa physically received instrument D422. Reuse all six dated consumer pointers; no new physical work, charge, duplicated event, backdated dice, interior entry, cartway access, new spend or report to V. D430 coverage says joint stewards maintain exterior works and need consenting alternate road/qualified structural access. Recheck on actual changed estate result.",
+        "next_check": "signal",
+        "wake_on": [
+          "estate-result",
+          "seat-work",
+          "land-access"
+        ]
+      },
+      {
+        "scheme": "field-officer-review",
+        "at": "D436T12:00",
+        "previous": "PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001/1",
+        "outcome": "acted",
+        "event_id": "D436-KORR-REQUESTS-STAFFING-REVIEW-ACKNOWLEDGMENT-001",
+        "basis": "Uses his established field command channel to send a narrow status request referring to his actual D417 staffing-review memorandum and directs retention of existing duty rosters for review. Continues existing emergency coverage, no additional officer allocation, fresh independent counterpart, recipient receipt, reinstatement, spending, or wider authority assumed.",
+        "next_check": "signal",
+        "wake_on": [
+          "field-return",
+          "army-staffing"
+        ]
+      },
+      {
+        "scheme": "western-program",
+        "at": "D436T12:00",
+        "previous": "PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001/2",
+        "outcome": "acted",
+        "event_id": "D436-SOUD-WESTERN-LINE-ARCHIVED-PENDING-NEW-AUTHORITY-001",
+        "basis": "Soud directs her established reviewing clerk to preserve the closed accounting cycle as suspended, and removes it from regular proposed discretionary issues until documented authorization and a corroborating return actually arrive. Her own existing office action, no destroyed or revived cell, new route, quantified money, independent report, or knowledge of V.",
+        "next_check": "signal",
+        "wake_on": [
+          "western-stores",
+          "field-dispatch"
+        ]
+      },
+      {
+        "scheme": "surgeon-patronage",
+        "at": "D436T15:00",
+        "previous": "PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001/1",
+        "outcome": "acted",
+        "event_id": "D436-SURGEON-RETURNS-APPRENTICES-TO-ROUTINE-PRESERVATION-001",
+        "basis": "No actual available patron. Surgeon elects not to occupy both existing apprentices indefinitely on a demonstration; one returns to ordinary inventory care, other preserves existing apparatus and proposal. No new supply, subject, coercion, experiment, sponsor, money, or result; hold solicitation until real contact.",
+        "next_check": "signal",
+        "wake_on": [
+          "patron-contact",
+          "chapel-supplies"
+        ]
+      },
+      {
+        "scheme": "directorate-screening",
+        "at": "D437T10:00",
+        "previous": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/2",
+        "outcome": "acted",
+        "event_id": "D437-VEYT-RETAINS-NARROW-COUNTERPART-REQUEST-001",
+        "basis": "Veyt chooses to keep the narrow unresolved D423 counterpart request as a standing evidentiary requirement rather than expand screening on uncorroborated files. Existing staff resume ordinary office duties while retaining the file. No receipt of Korr's D436 request, named accused, arrest, broader power, additional budget, or finding established.",
+        "next_check": "signal",
+        "wake_on": [
+          "supply-account",
+          "directorate-brief"
+        ]
+      },
+      {
+        "scheme": "continuance",
+        "at": "D437T14:00",
+        "previous": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/3",
+        "outcome": "acted",
+        "event_id": "D437-CHANCELLOR-SUSPENDS-ACTIVE-ATTESTATION-SEARCH-001",
+        "basis": "With no actual directly accessible corroborator, the Chancellor decides to retain the existing unsent request and archive uncorroborated references separately; suspends repeated internal reviews until new corroboration, still withholding endorsement. No binding, patron contact, oath, subject, admission, discovery, funding, or knowledge of V.",
+        "next_check": "signal",
+        "wake_on": [
+          "court-attestation",
+          "archive-access"
+        ]
+      },
+      {
+        "scheme": "stormhold-concession",
+        "at": "D438T09:00",
+        "previous": "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001/1",
+        "outcome": "acted",
+        "event_id": "D438-STORMHOLD-NEGOTIATOR-LODGES-DISPUTED-DRAFT-001",
+        "basis": "The negotiator chooses the exclusivity risk rather than retreat to own-house mandate. Personally brings the existing D431 draft to the accessible civilian harbor-house receiving room and lodges it for consideration through routine reception; actual draft is now available for comparison, no hearing, official assent, successful forgery finding, custodian intervention, change in dragon custody, expenditure or message to V. Other houses retain independent copies, not yet assumed to know or respond. Next D44209 actual receiving-room comparison/house action opportunity.",
+        "next_check": "D442T09:00",
+        "wake_on": [
+          "house-business",
+          "concession-challenge"
+        ]
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+        "day": 441,
+        "region": "thornmere",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest",
+          "arrival"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "ineligible",
+            "reason": "Arrival and stated purpose are established, but actual keeper contact/access to separate collection has not yet occurred. No repeated offer or physical discovery."
+          },
+          {
+            "arc": "covenant",
+            "outcome": "ineligible",
+            "reason": "No actual visit to independent dispatch archive; party has arrived for Mara's survey collection."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Arrival for chosen Thornmere research; professional Orsaven visit not presently reachable."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Family visit already accepted after Thornmere, no family discussion sought."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D436-KORR-REQUESTS-STAFFING-REVIEW-ACKNOWLEDGMENT-001",
+      "accepted": true,
+      "evidence": "PRIVATE D436T12:00: Uses his established field command channel to send a narrow status request referring to his actual D417 staffing-review memorandum and directs retention of existing duty rosters for review. Continues existing emergency coverage, no additional officer allocation, fresh independent counterpart, recipient receipt, reinstatement, spending, or wider authority assumed.",
+      "before": "Prior accepted PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001/1; independent review due.",
+      "after": "Uses his established field command channel to send a narrow status request referring to his actual D417 staffing-review memorandum and directs retention of existing duty rosters for review. Continues existing emergency coverage, no additional officer allocation, fresh independent counterpart, recipient receipt, reinstatement, spending, or wider authority assumed.",
+      "owner_paths": [
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/npcs/events.csv",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D436-SOUD-WESTERN-LINE-ARCHIVED-PENDING-NEW-AUTHORITY-001",
+      "accepted": true,
+      "evidence": "PRIVATE D436T12:00: Soud directs her established reviewing clerk to preserve the closed accounting cycle as suspended, and removes it from regular proposed discretionary issues until documented authorization and a corroborating return actually arrive. Her own existing office action, no destroyed or revived cell, new route, quantified money, independent report, or knowledge of V.",
+      "before": "Prior accepted PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001/2; independent review due.",
+      "after": "Soud directs her established reviewing clerk to preserve the closed accounting cycle as suspended, and removes it from regular proposed discretionary issues until documented authorization and a corroborating return actually arrive. Her own existing office action, no destroyed or revived cell, new route, quantified money, independent report, or knowledge of V.",
+      "owner_paths": [
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/npcs/events.csv",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D436-SURGEON-RETURNS-APPRENTICES-TO-ROUTINE-PRESERVATION-001",
+      "accepted": true,
+      "evidence": "PRIVATE D436T15:00: No actual available patron. Surgeon elects not to occupy both existing apprentices indefinitely on a demonstration; one returns to ordinary inventory care, other preserves existing apparatus and proposal. No new supply, subject, coercion, experiment, sponsor, money, or result; hold solicitation until real contact.",
+      "before": "Prior accepted PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001/1; independent review due.",
+      "after": "No actual available patron. Surgeon elects not to occupy both existing apprentices indefinitely on a demonstration; one returns to ordinary inventory care, other preserves existing apparatus and proposal. No new supply, subject, coercion, experiment, sponsor, money, or result; hold solicitation until real contact.",
+      "owner_paths": [
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/npcs/events.csv",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D437-VEYT-RETAINS-NARROW-COUNTERPART-REQUEST-001",
+      "accepted": true,
+      "evidence": "PRIVATE D437T10:00: Veyt chooses to keep the narrow unresolved D423 counterpart request as a standing evidentiary requirement rather than expand screening on uncorroborated files. Existing staff resume ordinary office duties while retaining the file. No receipt of Korr's D436 request, named accused, arrest, broader power, additional budget, or finding established.",
+      "before": "Prior accepted PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/2; independent review due.",
+      "after": "Veyt chooses to keep the narrow unresolved D423 counterpart request as a standing evidentiary requirement rather than expand screening on uncorroborated files. Existing staff resume ordinary office duties while retaining the file. No receipt of Korr's D436 request, named accused, arrest, broader power, additional budget, or finding established.",
+      "owner_paths": [
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/npcs/events.csv",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D437-CHANCELLOR-SUSPENDS-ACTIVE-ATTESTATION-SEARCH-001",
+      "accepted": true,
+      "evidence": "PRIVATE D437T14:00: With no actual directly accessible corroborator, the Chancellor decides to retain the existing unsent request and archive uncorroborated references separately; suspends repeated internal reviews until new corroboration, still withholding endorsement. No binding, patron contact, oath, subject, admission, discovery, funding, or knowledge of V.",
+      "before": "Prior accepted PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/3; independent review due.",
+      "after": "With no actual directly accessible corroborator, the Chancellor decides to retain the existing unsent request and archive uncorroborated references separately; suspends repeated internal reviews until new corroboration, still withholding endorsement. No binding, patron contact, oath, subject, admission, discovery, funding, or knowledge of V.",
+      "owner_paths": [
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/npcs/events.csv",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D438-STORMHOLD-NEGOTIATOR-LODGES-DISPUTED-DRAFT-001",
+      "accepted": true,
+      "evidence": "PRIVATE D438T09:00: The negotiator chooses the exclusivity risk rather than retreat to own-house mandate. Personally brings the existing D431 draft to the accessible civilian harbor-house receiving room and lodges it for consideration through routine reception; actual draft is now available for comparison, no hearing, official assent, successful forgery finding, custodian intervention, change in dragon custody, expenditure or message to V. Other houses retain independent copies, not yet assumed to know or respond. Next D44209 actual receiving-room comparison/house action opportunity.",
+      "before": "Prior accepted PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001/1; independent review due.",
+      "after": "The negotiator chooses the exclusivity risk rather than retreat to own-house mandate. Personally brings the existing D431 draft to the accessible civilian harbor-house receiving room and lodges it for consideration through routine reception; actual draft is now available for comparison, no hearing, official assent, successful forgery finding, custodian intervention, change in dragon custody, expenditure or message to V. Other houses retain independent copies, not yet assumed to know or respond. Next D44209 actual receiving-room comparison/house action opportunity.",
+      "owner_paths": [
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/npcs/events.csv",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "accepted": true,
+      "evidence": "Exact V 'Lets go' authorizes resuming the already chosen Thornmere journey after D436 breakfast. Follow the known reverse Orsaven–Thornmere western trade route, 10-day planning scale plus approximately half-day D435 rescue detour. Four party riders and four willing self-provisioning chaplains, at practical shared pace, ordinary roads, normal traveling day no forced march. D436–440 five full days, no random encounter: executed day/night d100 80/9,42/93,41/12,99/8,50/66 versus ordinary day<=15/night<=7, cap remains 1/7 encounter days from D435, no new creature. D441 remaining partial morning day57 quiet. No invented weather checks or extra night checks; travel time reaches Thornmere approx D441 noon, no exact surveyed distance. Five completed day consumption 3 companion ration-days and 4 horse feed each: 15→0 and20→0. Reborn needs no food; chaplains use own supplies. No sixth full-day debit, starvation penalty or invented purchase. D436–439 four qualifying quiet wilderness nights increase LR2→6/6, complete LR D440 dawn, reset; D440 night adds1/6. Existing HP and all ordinary party slots/features already full. Attuned Cirren Helm2→3/3 at D440 long rest, genuine d3=1; no charge used. Four chaplains' two earlier Cure Wounds expenses preserved; after at least a complete six-unit restful wilderness interval their standard spell slots recover to3/3 each, no new spells or party use. Purse3581gp9sp1cp unchanged; no incoming messages presumed, no Wayfarer refund, estate or diplomatic receipts magically delivered to V. D441~12:00 reach Thornmere; old Sixth Seat is separate from Mara's intended later town survey collection. Four grateful chaplains voluntarily separate to make their own local arrangements; no further escort, hire, fee, formal complaint, report, donation or undertaking imposed. Mara wants to find the separate survey collection referred to by Sella and request supervised access to quarry-gauge rubbing. No keeper contact, permission, physical rubbing, conclusion, new discovery, purchase, room, or archive visit established. Party needs ordinary food/feed resupply before further journey; no unchosen payment. Exact pending decision V whether to go to collection, attend another matter, or resupply; all established route and relationships intact. Offscreen checks folded through D44112:00 per attached private review; no new secret revealed. Next scheduled review Caul D44120:30. Existing owner backlog remains blocked.",
+      "before": "D436 departure pending, 15 rations,20 feed, LR2/6, helm2/3.",
+      "after": "Thornmere D441 noon, supplies0/0, LR1/6, helm3/3, all party healthy, four chaplains departed, V choice pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
