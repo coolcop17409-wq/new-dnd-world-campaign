@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-D454-20261205-REVIEW | owner=Campaign Record Maintenance | acquired_UTC=2026-12-05T15:10:44Z | expires_UTC=2026-12-05T15:20:44Z | source_commit=d516b9d8c21c0af0f307b96c4d4c06c5f9133e9f | scope=existing implementation report and maintenance backlog receipt | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D454-20261205-REVIEW | released_UTC=2026-12-05T15:11:35Z | result=VERIFIED_SCOPED_PARTIAL_SYNC | owner_commit=40c8689b97845ef20f1c0d81c25ea5d3f9d878b7 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
