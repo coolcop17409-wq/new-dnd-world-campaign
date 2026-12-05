@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+  "base_commit": "589f620b7888bd09a492a3b762cc292edf24173f",
+  "source_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+  "destination_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+  "source_evidence": "Exact V 'continue' authorizes previously selected Fenar-led homeward journey and ordinary necessary resupply. D450 at a small inhabited northern Ossent market settlement on the established public trade road, Fenar obtains usual portable supplies: 30 companion ration-person-days ×5sp=15gp and40 horse-feed days ×5cp=2gp, ten travel days at earlier adopted rates, total17gp. Purse3564gp5sp1cp→3547gp5sp1cp; packed stocks3/4→33/44 before D450 completed day consumption. No incidental room, extra meal, hire or discretionary purchase, no named geographic pin established. V Reborn requires no ration.\n\nD451 daytime occurrence5 vs ordinary trade road day1–15, category77 nonhostile social. Executed actual manifest-pinned dynamic-v3 engine via connector and validated four exact blobs: v3 54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 helper338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context region Northern Ossent trade road toward Ilvaran, D451, country Ossent, continent Orath, worldRefs geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e and D450 recovery d4342af2e6269e220d5def9fde7371b43171e9fa, grassland/hill/forest, temperate day, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population empty; recentFamilies role:rogue_soldiers,role:independent_armed_company,social:household_travelers,discovery:natural_formation; recentSituations deceptive eblis,road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom,unusual natural formation; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery,travelers share local custom,unusual natural formation. Audit3809 accounted, scenario-only. Frozen d25 ranges household1–6, patrol7–9,pilgrims10–12,scholars13,herd14–16,trade17–22,wildlife23–25. Family face19 trade caravan; d3 1 carriers pause to exchange news,2 craftsperson carrying goods,3 merchant traffic; face1. Fenar exchanges ordinary road news with southbound carriers who have themselves recently traversed the open outer-valley trade road and report it passable when they came through. No privileged political intelligence, distant report, specific family news, fee, reward or mandatory detour. V's onward journey continues; skip random night check.\n\nPRIVATE D45309:00 Stormhold review after D446 actual excluded-house dissent lodged in harbor-house receiving room. Negotiator personally returns to check progress of the already lodged D438 draft, is shown the actual dissent concerning the claimed unanimity through the existing receiving process. Knows forged assent and sees that maintaining the claim risks documentary contradiction and loss of a legitimate place at negotiations. Independently chooses the established alternative: withdraws the particular claimed joint instruction in writing, asks that any future representation be considered solely as a request from the faction's own house rather than purported common assent. Existing accessible process and own draft suffice; withdrawal lodged, no acceptance of narrower mandate, other houses' new assent, clerk testimony or official forgery finding, coercion, custodial change, new dragon bargain, expense, or report to V. Particular monopolizing concession scheme ends by withdrawal; broader harbor politics and any distinct future goal remain open. No mandatory quest or replacement crisis. End next_check closed for this specific scheme.\n\nD453 daytime occurrence14 vs ordinary day1–15, category89 nonhostile social. Same four exact manifest pins executed anew with context Northern Ossent trade road toward Ilvaran, D453, same geography/world refs/habitats/climate/light/water/facts, recentFamilies add social:trade_caravan, recentSituations road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom,unusual natural formation,carriers pause to exchange news; recentThemes pursuit_escape,rescue_recovery,travelers share local custom,unusual natural formation,carriers pause to exchange news. Audit3809, scenario-only. Same d25 family ranges as D451; family7 social:patrol_or_veterans; situation d3 local escort1,returning veterans2,watch patrol3; face1. On final northern Ossent road approaches two ordinary local armed road escorts accompany a merchant wagon toward the public valley crossing; Fenar rides alongside briefly and asks about the established crossing, they share the safe public approach, no combat, pay, hire or special rights. Later D453 afternoon the party reaches an ordinary Ilvaran outer-valley public trade-road entry consistent with known controlled valleys and foreign approaches. Fenar identifies her home and intended destination to local gate attendants and explains their peaceful visit; routine travelers admitted to public road, not to restricted inner sanctuaries or royal circle. No invented V statement, payment, toll, named border town, exceptional pass, route survey or capital visit; this is actual local transition adjudicated for existing chosen itinerary. No contact with separate OR-IL-O market/healer or family. D453 one social occurrence consumes night check.\n\nD450 day90/night34 quiet; D451 day5 social resolved nonhostile, no night check; D452 day42/night77 quiet; D453 day14 social resolved nonhostile, no night check. Four full travel days at ordinary pace, no forced march, no additional occurrence after crossing D453. Four qualifying wilderness roadside nights D450–453, party no injuries or limited expenditures. At D452 dawn long rest completes 4→6/6 then resets0, all HP/slots/charges/HD already full; helm cap3/3, no needless recharge draw. D452/453 nights +2/6. Stocks33/44→21/28 after four days at3/4 daily. D45407:00 roadside camp just inside Ilvaran's outer wooded valley, Fenar intends follow known public valley roads before narrower family ridge trails; estimated6–12 travel days remaining, not surveyed, no home arrival or family contact. Encounter days5/14, streak1 (D453), next D454 occurrence unrolled. No incoming report, Wayfarer refund or estate/diplomatic news. Next timed scheme Caul D45520:30 absent real signals, stormhold-concession closed. No owner sync claimed.",
+  "pending_action": "D454~07:00 Ilvaran outer valley public road camp. Four further travel days completed, routine ten-day resupply17gp and two peaceful social encounters resolved; entered Ilvaran by public valley route, no sanctuary or family contact. Fenar leads onward toward Raukhar's Rest, ~6–12 days estimated, no new route choice required unless consequential event. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR2/6 after full LR D452. Purse3547gp5sp1cp, stocks21/28, four healthy horses. Encounter days5/14 streak1; D454 occurrence pending. Next scheme Caul D45520:30 or actual signal. Hedra invitation not delivered, Arden deferred Harrowdelve first. Dice delegated. Owner synchronization backlog remains.",
+  "depends_on": [
+    "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "1ce40bd020a393bd3c0f449ebe0404db",
+        "rolls": [
+          {
+            "id": "D450 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              90
+            ]
+          },
+          {
+            "id": "D450 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              34
+            ]
+          },
+          {
+            "id": "D451 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "138f63182c3036c2e7509e64b25a0105",
+        "rolls": [
+          {
+            "id": "D451 daytime category (1–42 monster,43–59 humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              77
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "34e0484ff8018eda62272b850c340420",
+        "rolls": [
+          {
+            "id": "D451 social family",
+            "sides": 25,
+            "faces": [
+              19
+            ]
+          },
+          {
+            "id": "D451 trade caravan situation",
+            "sides": 3,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "f35bc091acff1d444240abbddd7254e4",
+        "rolls": [
+          {
+            "id": "D452 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              42
+            ]
+          },
+          {
+            "id": "D452 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              77
+            ]
+          },
+          {
+            "id": "D453 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "672089a3119d717fb083cfc07091de62",
+        "rolls": [
+          {
+            "id": "D453 daytime category (1–42 monster,43–59 humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              89
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "92d9793f90017a1239c4ef24a93bc0c0",
+        "rolls": [
+          {
+            "id": "D453 social family",
+            "sides": 25,
+            "faces": [
+              7
+            ]
+          },
+          {
+            "id": "D453 patrol or veterans situation",
+            "sides": 3,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D454T07:00",
+    "signals": [],
+    "checks": [
+      {
+        "scheme": "stormhold-concession",
+        "at": "D453T09:00",
+        "previous": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001/1",
+        "outcome": "ended",
+        "basis": "PRIVATE D45309:00 Stormhold review after D446 actual excluded-house dissent lodged in harbor-house receiving room. Negotiator personally returns to check progress of the already lodged D438 draft, is shown the actual dissent concerning the claimed unanimity through the existing receiving process. Knows forged assent and sees that maintaining the claim risks documentary contradiction and loss of a legitimate place at negotiations. Independently chooses the established alternative: withdraws the particular claimed joint instruction in writing, asks that any future representation be considered solely as a request from the faction's own house rather than purported common assent. Existing accessible process and own draft suffice; withdrawal lodged, no acceptance of narrower mandate, other houses' new assent, clerk testimony or official forgery finding, coercion, custodial change, new dragon bargain, expense, or report to V. Particular monopolizing concession scheme ends by withdrawal; broader harbor politics and any distinct future goal remain open. No mandatory quest or replacement crisis. End next_check closed for this specific scheme.",
+        "event_id": "D453-STORMHOLD-NEGOTIATOR-WITHDRAWS-CLAIMED-JOINT-INSTRUCTION-001",
+        "next_check": "closed"
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D451-NORTH-ROAD-CARRIERS-EXCHANGE-ROUTE-NEWS-001",
+        "day": 451,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "npc"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Actual chosen homeward travel, no family contact yet."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden deferred."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Orsaven professional source unavailable."
+          }
+        ]
+      },
+      {
+        "event": "D453-ILVARAN-PUBLIC-ROAD-ENTRY-AND-LOCAL-ESCORT-001",
+        "day": 453,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "arrival"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Entered Ilvaran public road, no actual home household or Ina contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden deferred."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "No Orsaven contact."
+          },
+          {
+            "arc": "il-outer",
+            "outcome": "ineligible",
+            "reason": "No actual outer-basin prepared market or healer contact on this transit road."
+          },
+          {
+            "arc": "il-capital",
+            "outcome": "ineligible",
+            "reason": "Not at Ilarath."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001",
+      "accepted": true,
+      "evidence": "Exact V 'continue' authorizes previously selected Fenar-led homeward journey and ordinary necessary resupply. D450 at a small inhabited northern Ossent market settlement on the established public trade road, Fenar obtains usual portable supplies: 30 companion ration-person-days ×5sp=15gp and40 horse-feed days ×5cp=2gp, ten travel days at earlier adopted rates, total17gp. Purse3564gp5sp1cp→3547gp5sp1cp; packed stocks3/4→33/44 before D450 completed day consumption. No incidental room, extra meal, hire or discretionary purchase, no named geographic pin established. V Reborn requires no ration.",
+      "before": "Purse3564gp5sp1cp stocks3/4.",
+      "after": "Purse3547gp5sp1cp stocks33/44 before travel consumption.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D451-NORTH-ROAD-CARRIERS-EXCHANGE-ROUTE-NEWS-001",
+      "accepted": true,
+      "evidence": "D451 daytime occurrence5 vs ordinary trade road day1–15, category77 nonhostile social. Executed actual manifest-pinned dynamic-v3 engine via connector and validated four exact blobs: v3 54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 helper338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context region Northern Ossent trade road toward Ilvaran, D451, country Ossent, continent Orath, worldRefs geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e and D450 recovery d4342af2e6269e220d5def9fde7371b43171e9fa, grassland/hill/forest, temperate day, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population empty; recentFamilies role:rogue_soldiers,role:independent_armed_company,social:household_travelers,discovery:natural_formation; recentSituations deceptive eblis,road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom,unusual natural formation; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery,travelers share local custom,unusual natural formation. Audit3809 accounted, scenario-only. Frozen d25 ranges household1–6, patrol7–9,pilgrims10–12,scholars13,herd14–16,trade17–22,wildlife23–25. Family face19 trade caravan; d3 1 carriers pause to exchange news,2 craftsperson carrying goods,3 merchant traffic; face1. Fenar exchanges ordinary road news with southbound carriers who have themselves recently traversed the open outer-valley trade road and report it passable when they came through. No privileged political intelligence, distant report, specific family news, fee, reward or mandatory detour. V's onward journey continues; skip random night check.",
+      "before": "D451 social occurrence.",
+      "after": "Friendly route news, journey continued.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D453-STORMHOLD-NEGOTIATOR-WITHDRAWS-CLAIMED-JOINT-INSTRUCTION-001",
+      "accepted": true,
+      "evidence": "PRIVATE D45309:00 Stormhold review after D446 actual excluded-house dissent lodged in harbor-house receiving room. Negotiator personally returns to check progress of the already lodged D438 draft, is shown the actual dissent concerning the claimed unanimity through the existing receiving process. Knows forged assent and sees that maintaining the claim risks documentary contradiction and loss of a legitimate place at negotiations. Independently chooses the established alternative: withdraws the particular claimed joint instruction in writing, asks that any future representation be considered solely as a request from the faction's own house rather than purported common assent. Existing accessible process and own draft suffice; withdrawal lodged, no acceptance of narrower mandate, other houses' new assent, clerk testimony or official forgery finding, coercion, custodial change, new dragon bargain, expense, or report to V. Particular monopolizing concession scheme ends by withdrawal; broader harbor politics and any distinct future goal remain open. No mandatory quest or replacement crisis. End next_check closed for this specific scheme.",
+      "before": "PRIVATE dissent lodged, joint claim unresolved.",
+      "after": "PRIVATE joint instruction withdrawn; specific scheme closed.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv",
+        "prep/dm-only/npcs/schemes.csv",
+        "prep/dm-only/dm-orath-regional-arcs.md"
+      ]
+    },
+    {
+      "event_id": "D453-ILVARAN-PUBLIC-ROAD-ENTRY-AND-LOCAL-ESCORT-001",
+      "accepted": true,
+      "evidence": "D453 daytime occurrence14 vs ordinary day1–15, category89 nonhostile social. Same four exact manifest pins executed anew with context Northern Ossent trade road toward Ilvaran, D453, same geography/world refs/habitats/climate/light/water/facts, recentFamilies add social:trade_caravan, recentSituations road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom,unusual natural formation,carriers pause to exchange news; recentThemes pursuit_escape,rescue_recovery,travelers share local custom,unusual natural formation,carriers pause to exchange news. Audit3809, scenario-only. Same d25 family ranges as D451; family7 social:patrol_or_veterans; situation d3 local escort1,returning veterans2,watch patrol3; face1. On final northern Ossent road approaches two ordinary local armed road escorts accompany a merchant wagon toward the public valley crossing; Fenar rides alongside briefly and asks about the established crossing, they share the safe public approach, no combat, pay, hire or special rights. Later D453 afternoon the party reaches an ordinary Ilvaran outer-valley public trade-road entry consistent with known controlled valleys and foreign approaches. Fenar identifies her home and intended destination to local gate attendants and explains their peaceful visit; routine travelers admitted to public road, not to restricted inner sanctuaries or royal circle. No invented V statement, payment, toll, named border town, exceptional pass, route survey or capital visit; this is actual local transition adjudicated for existing chosen itinerary. No contact with separate OR-IL-O market/healer or family. D453 one social occurrence consumes night check.",
+      "before": "Northern Ossent approach.",
+      "after": "Local escort encounter; entered Ilvaran public trade route.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "world/politics/geography-seats.md"
+      ]
+    },
+    {
+      "event_id": "D450-454-RAUKHAR-JOURNEY-FOUR-DAYS-REST-001",
+      "accepted": true,
+      "evidence": "D450 day90/night34 quiet; D451 day5 social resolved nonhostile, no night check; D452 day42/night77 quiet; D453 day14 social resolved nonhostile, no night check. Four full travel days at ordinary pace, no forced march, no additional occurrence after crossing D453. Four qualifying wilderness roadside nights D450–453, party no injuries or limited expenditures. At D452 dawn long rest completes 4→6/6 then resets0, all HP/slots/charges/HD already full; helm cap3/3, no needless recharge draw. D452/453 nights +2/6. Stocks33/44→21/28 after four days at3/4 daily. D45407:00 roadside camp just inside Ilvaran's outer wooded valley, Fenar intends follow known public valley roads before narrower family ridge trails; estimated6–12 travel days remaining, not surveyed, no home arrival or family contact. Encounter days5/14, streak1 (D453), next D454 occurrence unrolled. No incoming report, Wayfarer refund or estate/diplomatic news. Next timed scheme Caul D45520:30 absent real signals, stormhold-concession closed. No owner sync claimed.",
+      "before": "D450 dawn LR4/6 stocks3/4 before resupply.",
+      "after": "D454 dawn LR2/6 stocks21/28 full HP/resources; public road in Ilvaran.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
