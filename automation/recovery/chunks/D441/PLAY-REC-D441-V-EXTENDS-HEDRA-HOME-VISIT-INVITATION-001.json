@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001",
+  "base_commit": "d4332fc68a9a2bf5e2d1f369aed3c647866c6e99",
+  "source_checkpoint": "D441-1440-THORNMERE-FENAR-HOME-ROUTE-FAMILY-QUESTION-DEPARTURE-PENDING-001",
+  "destination_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+  "source_evidence": "Exact V 'tell her she has many other homes she can visit how. In fact we can take here to a few and back if she'd like' understood in context as an invitation for Hedra to visit other Vaishnavi homes now and an offer of accompanied return visits if she wants. D441~14:40–14:41 at Thornmere northern road approach. Fenar gladly agrees to convey the invitation in person on reaching Raukhar's Rest, affectionately jokes that her grandmother will want to inspect everything herself, and looks forward to showing her the places the group has been. No acceptance by Hedra, actual message delivery, transfer of ownership, oath, lodging arrangement, specific destination, teleportation, expenditure or future travel commitment beyond the previously agreed visit to Raukhar's Rest. Hedra remains free to decide. All party counters, purse3564gp5sp1cp, stocks30/40, four healthy horses and LR1/6 unchanged; no actual overland departure or occurrence roll in this brief exchange. Next action is the already chosen Fenar-led journey, provisional18–24 days with resupply. Next due scheme Caul D44120:30, Stormhold D44209. Arden remains deferred with Harrowdelve agreed as first destination when eventual travel is chosen. No roll. Owner posting remains blocked by existing historical backlog; no new boundary.",
+  "pending_action": "D441~14:41 Thornmere northern exit. V extends invitation via Fenar for Hedra to visit other Vaishnavi homes and offers accompanied visits and return if desired. Fenar will convey it in person; Hedra has not received or accepted it. Party ready for already chosen Fenar-led Raukhar's Rest journey, overland travel and occurrence not yet begun; provisional18–24 days with resupply. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR1/6 all, purse3564gp5sp1cp stocks30/40, four healthy horses. Next Caul D44120:30, Stormhold D44209. V dice delegated. Owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary conversation and future conditional hospitality offer; no uncertain check or travel."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing Fenar's already accepted home-visit conversation; invitation to Hedra awaits actual contact, no new delivery or acceptance by Hedra.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D441-V-INVITES-HEDRA-TO-VISIT-OTHER-VAISHNAVI-HOMES-001",
+      "accepted": true,
+      "evidence": "Exact V 'tell her she has many other homes she can visit how. In fact we can take here to a few and back if she'd like' understood in context as an invitation for Hedra to visit other Vaishnavi homes now and an offer of accompanied return visits if she wants. D441~14:40–14:41 at Thornmere northern road approach. Fenar gladly agrees to convey the invitation in person on reaching Raukhar's Rest, affectionately jokes that her grandmother will want to inspect everything herself, and looks forward to showing her the places the group has been. No acceptance by Hedra, actual message delivery, transfer of ownership, oath, lodging arrangement, specific destination, teleportation, expenditure or future travel commitment beyond the previously agreed visit to Raukhar's Rest. Hedra remains free to decide. All party counters, purse3564gp5sp1cp, stocks30/40, four healthy horses and LR1/6 unchanged; no actual overland departure or occurrence roll in this brief exchange. Next action is the already chosen Fenar-led journey, provisional18–24 days with resupply. Next due scheme Caul D44120:30, Stormhold D44209. Arden remains deferred with Harrowdelve agreed as first destination when eventual travel is chosen. No roll. Owner posting remains blocked by existing historical backlog; no new boundary.",
+      "before": "Fenar asks what to tell Hedra about House Vaishnavi.",
+      "after": "Invitation entrusted to Fenar for future personal delivery; departure pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
