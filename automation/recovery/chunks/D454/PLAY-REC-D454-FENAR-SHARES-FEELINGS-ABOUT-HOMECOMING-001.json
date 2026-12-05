@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001",
+  "base_commit": "b5cfb55c644edc55bf8d95a2954278220f6a83d9",
+  "source_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+  "destination_checkpoint": "D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001",
+  "source_evidence": "Exact V 'We are almost home Fenar, how are you feeling' invites a personal conversation at D454~07:00–07:02 outer-valley camp in Ilvaran. Fenar independently expresses excitement about seeing Hedra, her parents and sisters, and a little nervousness about how much she herself has changed since leaving to find V. She remembers the family's support after the mountain injury and Nobanion's death; hopes they will see that she has found a life she chose, not simply fulfilled a duty. She is pleased to bring V and companions home and wants to share a family meal and hear what has happened while she was away. Warm and playful in third person, addressing V as Master. No new claims about family's present circumstances, reaction, safety, letter, illness, obligation, divine secret, relationship escalation, or arrival; no new V words/actions assumed. Fenar remains ready to lead the already selected route. No actual travel departure or occurrence roll yet, no resource/time advance beyond brief conversation. Next due Caul D45520:30, earlier stormhold specific scheme closed. Hedra invitation remains undelivered. All counters retained from verified parent, V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR2/6, purse3547gp5sp1cp, stocks21/28, four horses healthy, encounter days5/14 streak1. ~6–12 travel days remaining. Owner synchronization backlog remains; no new boundary.",
+  "pending_action": "D454~07:02 Ilvaran outer-valley road camp. V asks Fenar how she feels nearing home; she shares joy, nervousness about how she has changed, desire for a family welcome and to be understood as someone with a chosen life. No family contact, news or arrival yet. Fenar is ready to lead onward, D454 occurrence pending, ~6–12 travel days remaining. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR2/6 all, purse3547gp5sp1cp stocks21/28, four healthy horses, event days5/14 streak1. Next Caul D45520:30 or actual signal. Hedra invitation undelivered, Arden deferred Harrowdelve first, dice delegated. Owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Willing personal conversation; no uncertain task or elapsed travel."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing the accepted homeward journey and Fenar's personal conversation; no new household contact or objective progress.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001",
+      "accepted": true,
+      "evidence": "Exact V 'We are almost home Fenar, how are you feeling' invites a personal conversation at D454~07:00–07:02 outer-valley camp in Ilvaran. Fenar independently expresses excitement about seeing Hedra, her parents and sisters, and a little nervousness about how much she herself has changed since leaving to find V. She remembers the family's support after the mountain injury and Nobanion's death; hopes they will see that she has found a life she chose, not simply fulfilled a duty. She is pleased to bring V and companions home and wants to share a family meal and hear what has happened while she was away. Warm and playful in third person, addressing V as Master. No new claims about family's present circumstances, reaction, safety, letter, illness, obligation, divine secret, relationship escalation, or arrival; no new V words/actions assumed. Fenar remains ready to lead the already selected route. No actual travel departure or occurrence roll yet, no resource/time advance beyond brief conversation. Next due Caul D45520:30, earlier stormhold specific scheme closed. Hedra invitation remains undelivered. All counters retained from verified parent, V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR2/6, purse3547gp5sp1cp, stocks21/28, four horses healthy, encounter days5/14 streak1. ~6–12 travel days remaining. Owner synchronization backlog remains; no new boundary.",
+      "before": "Fenar ready to lead onward from Ilvaran camp.",
+      "after": "Fenar shares personal hopes and nerves; route unchanged and departure pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
