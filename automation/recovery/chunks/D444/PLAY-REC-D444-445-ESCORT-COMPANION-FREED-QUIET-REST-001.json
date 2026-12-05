@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001",
+  "base_commit": "4b809b3d86698517a19ba8dc803efbad4862841a",
+  "source_checkpoint": "D444-2201-NORTH-ROAD-ESCORT-REPORTS-PINNED-COMPANION-V-DECISION-001",
+  "destination_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+  "source_evidence": "Exact V 'Yes lets do that' accepts the proposed approach via the safer east slope, Cirren assessing the injury and Fenar lifting the branch with assistance. D444~22:01–22:15. V/Cirren/Fenar walk from camp to roadside lip, take the existing dry sloping path 30ft east to the base rather than traversing the loose 12ft bank. Mara willingly remains with four healthy tethered horses. One uninjured escort brings lantern down and assists Fenar; the other keeps watch from firm road shoulder then helps receive their companion. Cirren examines the conscious trapped escort's leg. Fixed before RNG: Medicine +8 DC12 to determine safe handling, no qualified medical helper engaged in assessment (escort holds lantern and prepares to lift). Actual user-visible Python secrets batch cdd46d55ebd1dcbcfaf543e946066be2 d20 17+8=25 success; Cirren supports the leg and tells Fenar where to lift and stop. With escort's meaningful physical Help, Athletics +8 advantage DC14, Cirren casts known Guidance before the lift (ordinary touch/action, within one minute, no spell slot). Actual d20 faces1,18 keep18 +8 + Guidance d4 face1 =27 vs14 SUCCESS. Fenar and helper lift branch clear while Cirren and V provide routine assistance to slide wounded man free under medical direction, no further injury, movement of unstable bank, extra ability check or finite resource use. Escort helps injured man up the sloping path onto firm roadside shoulder; wounded escort remains conscious HP14/38, no invented HP healing, Cirren offers practical advice and recommends resting rather than continuing at night, no limited spell or medical consumable spent. Guidance ends on check. The three independent mage escorts are grateful, choose to make their own sheltered camp on firm ground and attend their injured companion; no new hire, payment, treasure, quest, oath, additional danger, or V commitment. No new NPC name or exact employer established. V/C/F return to Mara and resume previously chosen ordinary campsite rest. Same D444 random occurrence day1/14, no extra occurrence/night roll. D444 daily food/feed already debited in parent, no double consumption. No party injuries or significant adventuring limited expenditure, no attack or combat; brief ordinary rescue/cantrip not a material resource interruption. Actual sufficient quiet remainder of wilderness night through D445~07:00 allows qualifying short rest (V motionless >=4h) and one long-rest unit; LR4→5/6 all, already full short-rest pools unchanged, not a completed LR, no Helm recharge or slot recovery. No further news; offscreen review through D44507:00, no due timed scheme or changed signal (next D44609). All prior accepted Fenar-led route and invitation, Arden deferral and other obligations retained. D445 dawn ready to continue, daytime occurrence pending. Purse3564gp5sp1cp, rations18/feed24, four healthy horses, party HP/resources unchanged. No owner synchronization claimed; prior historical backlog blocks overlapping boundary.",
+  "pending_action": "D445~07:00 north Ossent camp. Escort companion freed safely, stable and conscious14/38, three mage escorts grateful and attending own rest on safe roadside ground; no reward or unresolved rescue demand. V/C/F returned to Mara and four horses; qualifying remainder of night completed, LR5/6 all. No new expenditure or supply debit beyond D444's already counted daily consumption. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. Purse3564gp5sp1cp stocks18/24 four healthy horses. Fenar-led Raukhar's Rest journey still selected, ~15–21 travel days estimated remaining, event day1/14 streak1, D445 daytime occurrence not yet rolled. Next timed scheme D44609, Caul D44820:30. Hedra invitation not yet delivered, Arden deferred, V dice delegated. Owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D444-ESCORT-EXPLAINS-TRAPPED-COMPANION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "cdd46d55ebd1dcbcfaf543e946066be2",
+        "rolls": [
+          {
+            "id": "D444 Cirren Medicine injury assessment DC12 +8",
+            "sides": 20,
+            "faces": [
+              17
+            ]
+          },
+          {
+            "id": "D444 Fenar assisted Athletics branch lift DC14 +8",
+            "sides": 20,
+            "faces": [
+              1,
+              18
+            ]
+          },
+          {
+            "id": "D444 Fenar Guidance on branch lift",
+            "sides": 4,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D445T07:00",
+    "signals": [],
+    "checks": []
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D444-FENAR-LIFTS-BRANCH-CIRREN-SAFE-EXTRACTION-001",
+        "day": 444,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "closure",
+          "npc"
+        ],
+        "actors": [
+          "D444-mage-escort",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate local roadside rescue; no family contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Rescue closure, no research evidence."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Medical assistance to travelers, no guild source."
+          }
+        ],
+        "untracked": [
+          "D444-FENAR-LIFTS-BRANCH-CIRREN-SAFE-EXTRACTION-001"
+        ]
+      },
+      {
+        "event": "D444-445-NORTH-ROAD-RESUMED-QUIET-WILDERNESS-REST-001",
+        "day": 445,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "rest",
+          "journey"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Chosen family journey not yet arrived."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden deferred, family trip focus."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Orsaven professional contact unavailable on current route."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D444-FENAR-LIFTS-BRANCH-CIRREN-SAFE-EXTRACTION-001",
+      "accepted": true,
+      "evidence": "Exact V 'Yes lets do that' accepts the proposed approach via the safer east slope, Cirren assessing the injury and Fenar lifting the branch with assistance. D444~22:01–22:15. V/Cirren/Fenar walk from camp to roadside lip, take the existing dry sloping path 30ft east to the base rather than traversing the loose 12ft bank. Mara willingly remains with four healthy tethered horses. One uninjured escort brings lantern down and assists Fenar; the other keeps watch from firm road shoulder then helps receive their companion. Cirren examines the conscious trapped escort's leg. Fixed before RNG: Medicine +8 DC12 to determine safe handling, no qualified medical helper engaged in assessment (escort holds lantern and prepares to lift). Actual user-visible Python secrets batch cdd46d55ebd1dcbcfaf543e946066be2 d20 17+8=25 success; Cirren supports the leg and tells Fenar where to lift and stop. With escort's meaningful physical Help, Athletics +8 advantage DC14, Cirren casts known Guidance before the lift (ordinary touch/action, within one minute, no spell slot). Actual d20 faces1,18 keep18 +8 + Guidance d4 face1 =27 vs14 SUCCESS. Fenar and helper lift branch clear while Cirren and V provide routine assistance to slide wounded man free under medical direction, no further injury, movement of unstable bank, extra ability check or finite resource use. Escort helps injured man up the sloping path onto firm roadside shoulder; wounded escort remains conscious HP14/38, no invented HP healing, Cirren offers practical advice and recommends resting rather than continuing at night, no limited spell or medical consumable spent. Guidance ends on check. The three independent mage escorts are grateful, choose to make their own sheltered camp on firm ground and attend their injured companion; no new hire, payment, treasure, quest, oath, additional danger, or V commitment. No new NPC name or exact employer established. ",
+      "before": "Wounded mage escort pinned beneath branch.",
+      "after": "Freed and on firm roadside shoulder, still conscious14/38, other escorts caring for him.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    },
+    {
+      "event_id": "D444-445-NORTH-ROAD-RESUMED-QUIET-WILDERNESS-REST-001",
+      "accepted": true,
+      "evidence": "D444–445 return to camp and actual quiet remaining night; qualifying SR, LR4→5/6; no new supply debit or resources. No other due scheme or new signal; next travel decision D44507:00.",
+      "before": "LR4/6, rest not completed; rescue resolved.",
+      "after": "LR5/6, all HP/resources unchanged; ready at dawn.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
