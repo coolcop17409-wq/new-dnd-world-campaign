@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D444-ESCORT-EXPLAINS-TRAPPED-COMPANION-001",
+  "base_commit": "c5939d0f0cf1d56a9a1dd34f5863dcf9a0b7afbb",
+  "source_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+  "destination_checkpoint": "D444-2201-NORTH-ROAD-ESCORT-REPORTS-PINNED-COMPANION-V-DECISION-001",
+  "source_evidence": "Exact V 'Hello? Are you hurt? How can we help?' calls out to the two visible lantern-bearing figures from the established camp, approximately120ft from road lip; asks what aid is needed, no chosen hazardous movement or limited expenditure. D444~22:01. One of the existing two uninjured escorts answers audibly that the roadside bank gave way, their companion is alive below with a leg trapped under a fallen branch, and they could use help lifting it. Warns against approaching directly over the loose edge; points toward the safer sloping side path to the east, without certifying the bank safe. Other escort remains at lip calling to injured companion; no spell, attack, hidden additional actor or change of fixed injury/site. Fenar offers to help move the branch; Cirren suggests checking the injured man first. No movement by V or companions from camp, no assumed climb, extraction, roll, spell, treatment or completed rest. Exact established finite site and three Illusionist VGM profiles retained from parent; two HP38/38, third HP14/38 conscious 12ft below lip, ordinary pin under branch and loose soil, two escorts not hostile. V now knows the stated accident and aid requested; no independent certainty of claim until actual observation. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR4/6; purse3564gp5sp1cp stocks18/24, four horses tethered camp, Mara present. D444 random encounter already triggered, no repeat. Next timed NPC review D44609. Existing owner synchronization backlog remains; no further elapsed time or new signal.",
+  "pending_action": "D444~22:01 north Ossent roadside camp. V calls to lantern bearers asking how to help. One says bank collapsed and companion alive below with leg pinned beneath branch, requests help lifting; warns of unstable edge and indicates sloping east path. Other calls to wounded companion. Fenar offers lifting assistance; Cirren suggests assessing injury first. Party at camp120ft from lip, horses tethered; no approach, rescue or roll yet. Fixed scene from original D441–444 chunk: three Illusionist VGM escorts, two38/38 at lip, injured14/38 conscious12ft down, side path30ft east, no additional opposition. V chooses actual approach. All party stats and resources unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1, C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3, F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR4/6, purse3564gp5sp1cp stocks18/24, four healthy horses and Mara at camp. Next scheme D44609; current encounter day1/14, no second occurrence roll; D444 rest pending. Dice delegated. Owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary audible answer to ordinary inquiry; no attempted uncertain physical action or check."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing already introduced roadside emergency; no new quest opening or resolution.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D444-ESCORT-REPORTS-COMPANION-PINNED-BELOW-BANK-001",
+      "accepted": true,
+      "evidence": "Exact V 'Hello? Are you hurt? How can we help?' calls out to the two visible lantern-bearing figures from the established camp, approximately120ft from road lip; asks what aid is needed, no chosen hazardous movement or limited expenditure. D444~22:01. One of the existing two uninjured escorts answers audibly that the roadside bank gave way, their companion is alive below with a leg trapped under a fallen branch, and they could use help lifting it. Warns against approaching directly over the loose edge; points toward the safer sloping side path to the east, without certifying the bank safe. Other escort remains at lip calling to injured companion; no spell, attack, hidden additional actor or change of fixed injury/site. Fenar offers to help move the branch; Cirren suggests checking the injured man first. No movement by V or companions from camp, no assumed climb, extraction, roll, spell, treatment or completed rest. Exact established finite site and three Illusionist VGM profiles retained from parent; two HP38/38, third HP14/38 conscious 12ft below lip, ordinary pin under branch and loose soil, two escorts not hostile. V now knows the stated accident and aid requested; no independent certainty of claim until actual observation. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR4/6; purse3564gp5sp1cp stocks18/24, four horses tethered camp, Mara present. D444 random encounter already triggered, no repeat. Next timed NPC review D44609. Existing owner synchronization backlog remains; no further elapsed time or new signal.",
+      "before": "Two figures call from roadside; V chooses response.",
+      "after": "Escort reports trapped companion and requests aid, approach still pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
