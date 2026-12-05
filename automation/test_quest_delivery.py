@@ -124,7 +124,12 @@ class QuestWatchdogTests(unittest.TestCase):
         base = {"cutover_commit": "e" * 40}
         rows = {"A.json": dict(mode="accepted_play", request_id="A", source_checkpoint="start", destination_checkpoint="next"),
                 "B.json": dict(mode="accepted_play", request_id="B", source_checkpoint="next", destination_checkpoint="end")}
-        with patch.object(q, "git", return_value="A\tB.json\nA\tA.json"), patch.object(q, "jsonfile", side_effect=rows.get):
+        with (
+            tempfile.TemporaryDirectory() as td,
+            patch.object(q, "ROOT", Path(td)),
+            patch.object(q, "git", return_value="A\tB.json\nA\tA.json"),
+            patch.object(q, "jsonfile", side_effect=rows.__getitem__),
+        ):
             self.assertEqual([r["request_id"] for r in q.suffix(base, "start")], ["A", "B"])
             rows["B.json"]["source_checkpoint"] = "start"
             with self.assertRaisesRegex(ValueError, "fork"):
