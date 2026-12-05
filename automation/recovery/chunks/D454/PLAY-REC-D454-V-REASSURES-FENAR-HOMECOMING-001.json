@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001",
+  "base_commit": "b0ef2ce2a556b7fb2ce8b10f4e23c10e2fb6af83",
+  "source_checkpoint": "D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001",
+  "destination_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+  "source_evidence": "Exact V 'Me too, wouldn’t be anywhere else' responds affectionately to Fenar's expressed happiness that V will be present for her homecoming. D454~07:02–07:03 Ilvaran outer-valley road camp. Fenar smiles, squeezes V's hand and expresses that she is glad to share home with V; she remains excited to see her family and returns her attention to preparing to lead the chosen journey. No further V speech or action, family contact, new promise, relationship commitment, oath, actual travel or departure adjudicated. No uncertain check, resource expenditure or material elapsed interval. All counters unchanged from parent: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR2/6, purse3547gp5sp1cp stocks21/28 four healthy horses. D454 occurrence pending, encounter days5/14 streak1, estimated6–12 travel days left. Next Caul D45520:30 or signal. Hedra invitation not yet delivered, Arden deferred, V dice delegated. No overlapping owner sync.",
+  "pending_action": "D454~07:03 Ilvaran outer-valley camp. V reassures Fenar he is happy to accompany her home; she receives this warmly. Party ready to resume previously chosen Fenar-led route; D454 occurrence pending. No family arrival or new action yet. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR2/6, purse3547gp5sp1cp stocks21/28 four horses healthy; event days5/14 streak1, estimated6–12 travel days. Next Caul D45520:30 or signal. Hedra invitation undelivered, Arden deferred. Dice delegated. Owner posting backlog unchanged.",
+  "depends_on": [
+    "PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary affectionate conversation; no uncertain action or material time passage."
+  },
+  "quest_delivery": {
+    "ordinary": "Same ongoing homecoming conversation, no new quest offer or family contact.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D454-FENAR-RECEIVES-V-HOMECOMING-REASSURANCE-001",
+      "accepted": true,
+      "evidence": "Exact V 'Me too, wouldn’t be anywhere else' responds affectionately to Fenar's expressed happiness that V will be present for her homecoming. D454~07:02–07:03 Ilvaran outer-valley road camp. Fenar smiles, squeezes V's hand and expresses that she is glad to share home with V; she remains excited to see her family and returns her attention to preparing to lead the chosen journey. No further V speech or action, family contact, new promise, relationship commitment, oath, actual travel or departure adjudicated. No uncertain check, resource expenditure or material elapsed interval. All counters unchanged from parent: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR2/6, purse3547gp5sp1cp stocks21/28 four healthy horses. D454 occurrence pending, encounter days5/14 streak1, estimated6–12 travel days left. Next Caul D45520:30 or signal. Hedra invitation not yet delivered, Arden deferred, V dice delegated. No overlapping owner sync.",
+      "before": "Fenar shared excitement and nervousness about homecoming.",
+      "after": "V reassures Fenar and she responds warmly; departure remains pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
