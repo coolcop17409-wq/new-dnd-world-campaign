@@ -2,21 +2,19 @@
   "request_id": "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
   "lane": "estates",
   "status": "partial",
-  "source_commit": "7bd28ab52a1b3da1641cc2ae049ab1fc6517050e",
-  "verified_commit": "60658113f433b7493b9409d1c61430c19bf0d6c6",
-  "summary": "Hessa fulfilled and collected 47 hall/tether orders for 167.60gp; 18 signed orders remain. The two separately authorized exterior mine inspections, drainage baseline and independent assay cost 30gp. One supervised loose sample indicated silver. The D427 field inspection and sent engineering/rights proposal are documented. Shared cash on hand is 937.80gp, with 20gp accrued obligations.",
+  "source_commit": "5cbb8f1e41cbf315a2cd086bc6840b67ec828d04",
+  "verified_commit": "949d7c85334dd413a9a06b88538cb4b5ccad4e57",
+  "summary": "Hessa collected 145.20gp on 45 hall/tether bookings. Nine remain signed. The holder declined broader engineering, then allowed records comparison and a removable external gauge. The qualified pair installed it for 8gp and completed two witnessed readings. The Day452 report is in transit. The shared fund holds 860gp after actual site work and payroll.",
   "owner_refs": [
-    "data/estate/operational-checkpoint.csv#D404-SW-MINE-REPLY-ARRIVAL",
-    "data/estate/operational-checkpoint.csv#D405-SW-BASELINE",
-    "data/estate/operational-checkpoint.csv#D414-SW-SURFACE-CONSENT",
-    "data/estate/operational-checkpoint.csv#D415-SW-ASSAY-SAMPLE",
-    "data/estate/operational-checkpoint.csv#D420-SW-ASSAY-RESULT",
-    "data/estate/operational-checkpoint.csv#D426-SW-SECOND-SURFACE",
-    "data/estate/operational-checkpoint.csv#D427-SW-SECOND-INSPECTION",
-    "data/estate/operational-checkpoint.csv#D430-COVERAGE-Silverward-Crossing",
-    "data/estate/events.csv#D427-SW-SECOND-INSPECTION-PAID",
-    "data/estate/fixed-assets.csv#D356-EST-SW-HALL"
+    "data/estate/operational-checkpoint.csv#D430-SW-ENGINEERING-DECISION",
+    "data/estate/operational-checkpoint.csv#D437-SW-RECORDS-ASSENT",
+    "data/estate/operational-checkpoint.csv#D440-SW-RECORDS-RECEIPT",
+    "data/estate/operational-checkpoint.csv#D444-SW-MARKER-AUTHORITY",
+    "data/estate/operational-checkpoint.csv#D448-SW-MARKER-INSTALLED",
+    "data/estate/operational-checkpoint.csv#D452-SW-BASELINE-REPORT",
+    "data/estate/operational-checkpoint.csv#D454-COVERAGE-Silverward-Crossing",
+    "data/estate/fixed-assets.csv#D448-SW-EXTERNAL-MARKER"
   ],
-  "blocker": "The holder authorized surface work only. A loose specimen gives no ore tonnage, underground safety, mining right or sustainable mine margin. The D427 wider engineering/rights request is in transit at D430 09:20.",
-  "next_trigger": "D430 afternoon earliest holder delivery, D433 earliest reply to Hessa. Maintain the four-place hall and actual order dates in D430-COVERAGE-Silverward-Crossing."
+  "blocker": "The holder permits only specified exterior observation. The gauge measures the surface baseline. Underground access, mineral rights, high-water history and a mineable quantity remain unverified.",
+  "next_trigger": "Day455 earliest receipt of the report by the holder. Hessa seeks historic high-water readings or separately authorized storm observations. Follow actual reply travel and the nine booked carrier contacts."
 }

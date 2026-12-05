@@ -2,23 +2,19 @@
   "request_id": "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001",
   "lane": "estates",
   "status": "partial",
-  "source_commit": "7bd28ab52a1b3da1641cc2ae049ab1fc6517050e",
-  "verified_commit": "60658113f433b7493b9409d1c61430c19bf0d6c6",
-  "summary": "The first exterior inlet remedy failed its D407 test. A paid diagnosis and revised installation passed D413. The exterior day shelter failed D415, then passed D419 after a warranty refit. The Crown executed the bounded perimeter instrument D417; Hessa received it D422. Total additional Seat work was 92gp, consisting of 32gp inlet work, 12gp diagnosis and 48gp shelter. Balanced allocations were paid exactly once from the authorized shared fund.",
+  "source_commit": "5cbb8f1e41cbf315a2cd086bc6840b67ec828d04",
+  "verified_commit": "949d7c85334dd413a9a06b88538cb4b5ccad4e57",
+  "summary": "Hessa coordinated a qualified exterior survey. The first survey was inconclusive. The custodian consented to temporary instruments, a second crew measurement isolated the archive-eave seam, and the four-day repair passed its Day446 anchorage and wetting test. Actual shared-fund spend was 86gp, comprising 50gp of survey work and 36gp of capital work.",
   "owner_refs": [
-    "data/estate/operational-checkpoint.csv#D407-AS-WATER-TEST",
-    "data/estate/operational-checkpoint.csv#D413-AS-WATER-ACCEPT",
-    "data/estate/operational-checkpoint.csv#D415-AS-SHELTER-FAILED",
-    "data/estate/operational-checkpoint.csv#D419-AS-SHELTER-ACCEPT",
-    "data/estate/operational-checkpoint.csv#D407-AS-APPROACH-REPLY",
-    "data/estate/operational-checkpoint.csv#D422-AS-DEED-RECEIVED",
-    "data/estate/operational-checkpoint.csv#D430-ESTATE-ATLAS",
-    "data/estate/operational-checkpoint.csv#D430-COVERAGE-Silverward-Ancestral-Seat",
-    "data/estate/fixed-assets.csv#D356-EST-SEAT-GRANT",
-    "data/estate/fixed-assets.csv#D413-AS-EXT-WATER",
-    "data/estate/fixed-assets.csv#D419-AS-WEATHER-SHELTER",
-    "data/estate/events.csv#D414-AS-SHELTER-PAID"
+    "data/estate/operational-checkpoint.csv#D430-AS-SPECIALIST-MOBILIZATION",
+    "data/estate/operational-checkpoint.csv#D437-AS-SPECIALIST-REPORT",
+    "data/estate/operational-checkpoint.csv#D438-AS-SIGHTLINE-CONSENT",
+    "data/estate/operational-checkpoint.csv#D441-AS-SEAM-SCOPE",
+    "data/estate/operational-checkpoint.csv#D446-AS-SEAM-ACCEPT",
+    "data/estate/operational-checkpoint.csv#D454-COVERAGE-Silverward-Ancestral-Seat",
+    "data/estate/fixed-assets.csv#D446-AS-EXTERNAL-SEAM",
+    "data/estate/events.csv#D442-AS-SEAM-WORK-PAID"
   ],
-  "blocker": "The cart-approach holder declined survey permission. The exterior day shelter and tested water point do not release the interiors for habitation. Historical material and guardian restrictions continue; public access updates await the matching Atlas ACK.",
-  "next_trigger": "Voss follows a materially changed consenting approach or alternate parcel. Hessa coordinates further lawful structural access before pricing inhabited space. Use the new exterior facilities only in their tested scope."
+  "blocker": "The accepted measurement releases only the repaired exterior seam. The residential interior and remaining roof lack safe structural access. The existing cart-approach refusal still stands.",
+  "next_trigger": "Hessa maintains the accepted exterior work. A new externally measurable defect or lawful safe access for a wider survey reopens the next repair. Voss pursues a materially changed consenting route for the cart survey. Existing public-access handoff awaits its matching Atlas ACK."
 }
