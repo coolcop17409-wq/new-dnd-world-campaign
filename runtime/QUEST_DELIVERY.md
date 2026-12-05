@@ -1,6 +1,6 @@
 # Quest delivery · DM only
 
-Accepted through `D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001` · Day 454 · ilvaran.
+Accepted through `D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001` · Day 454 · ilvaran.
 Prepared openings. Verify speaker, fit and knowledge at the actual scene. Carry outstanding player holds across regions.
 
 - **mara-question** (mara, active; mara; npc closure planning journey rest) — If V asks what the notches prove, Mara can sketch the two sight lines in the dirt and invite V to try a different alignment. Record what both drawings still permit. A willing conversation using her own notes. V deferred the overseas expedition.
