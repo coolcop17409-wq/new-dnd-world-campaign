@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001",
+  "base_commit": "3522d81385d7cc1ba82e57e488c05b074a9344b8",
+  "source_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+  "destination_checkpoint": "D441-1300-THORNMERE-LUNCH-RESUPPLIED-SURVEY-COLLECTION-PENDING-001",
+  "source_evidence": "Exact V 'Eat and resupply' authorizes ordinary meal for the four party members and necessary portable journey supplies. D441~12:00–13:00 in Thornmere market town. DM selects a modest tavern lunch at 1sp per person (2014 modest meals 3sp per day divided across three ordinary meals; this is a declared local ordinary meal adjudication, not an established named inn's historical price), four meals 4sp. Buy ten traveling days of supplies for the established four riders: 30 companion ration-person-days (Mara/Cirren/Fenar ×10, V Reborn needs no rations) at established 5sp each =15gp; 40 horse feed animal-days (four ×10) at established 5cp =2gp. Total17gp4sp=1740cp. Purse3581gp9sp1cp (358191cp)→3564gp5sp1cp (356451cp). Stock0/0→30/40 packed, today's purchased lunch separate; no completed travel day or overnight consumption in this hour. No lodging, hired animal, other equipment, payment for departed chaplains, limited-use feature, spell, HP or rest change. Horses healthy, ordinary watering; no stabling contract. All four enjoy a simple meal; Mara asks about continuing toward the separate survey collection afterwards. No keeper contact, permission, archive entry or physical evidence yet. D44113:00 in market town, V chooses next action. No new roll, no due review before D44120:30, no remote news/receipt or owner posting. Preserve earlier accepted route (Thornmere research then Raukhar's Rest, Arden deferred) and obligations.",
+  "pending_action": "D441~13:00 Thornmere market town. V authorized meal/resupply, four modest lunches4sp, 30 ration-days15gp, 40 horse-feed-days2gp, paid total17gp4sp. Purse3564gp5sp1cp, rations30/feed40 packed; no completed day debit yet. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR1/6, four healthy horses. Chaplains departed independently at arrival. Mara ready to seek separate town survey collection, no keeper contact or permission yet. No new roll, no owner synchronization. Next due Caul D44120:30, Stormhold D44209. Thornmere then Raukhar's Rest, Arden deferred, earlier obligations retained; V dice delegated.",
+  "depends_on": [
+    "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Routine authorized retail purchase and meal at declared standard prices, no contested availability or skill check."
+  },
+  "quest_delivery": {
+    "ordinary": "Ordinary meal and supplies immediately after arrival; separate survey collection remains next chosen research opening; no actual keeper or other eligible new quest contact.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001",
+      "accepted": true,
+      "evidence": "Exact V 'Eat and resupply' authorizes ordinary meal for the four party members and necessary portable journey supplies. D441~12:00–13:00 in Thornmere market town. DM selects a modest tavern lunch at 1sp per person (2014 modest meals 3sp per day divided across three ordinary meals; this is a declared local ordinary meal adjudication, not an established named inn's historical price), four meals 4sp. Buy ten traveling days of supplies for the established four riders: 30 companion ration-person-days (Mara/Cirren/Fenar ×10, V Reborn needs no rations) at established 5sp each =15gp; 40 horse feed animal-days (four ×10) at established 5cp =2gp. Total17gp4sp=1740cp. Purse3581gp9sp1cp (358191cp)→3564gp5sp1cp (356451cp). Stock0/0→30/40 packed, today's purchased lunch separate; no completed travel day or overnight consumption in this hour. No lodging, hired animal, other equipment, payment for departed chaplains, limited-use feature, spell, HP or rest change. Horses healthy, ordinary watering; no stabling contract. All four enjoy a simple meal; Mara asks about continuing toward the separate survey collection afterwards. No keeper contact, permission, archive entry or physical evidence yet. D44113:00 in market town, V chooses next action. No new roll, no due review before D44120:30, no remote news/receipt or owner posting. Preserve earlier accepted route (Thornmere research then Raukhar's Rest, Arden deferred) and obligations.",
+      "before": "Arrived Thornmere, purse3581gp9sp1cp, stocks0/0, meal and supplies pending.",
+      "after": "Four fed, supplies30/40 purchased, purse3564gp5sp1cp, research visit pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    }
+  ]
+}
