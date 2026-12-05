@@ -1,4 +1,4 @@
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-D454-20261205-01 | claimed_UTC=2026-12-05 | scope=atlas-day431-454-thornmere-ilvaran-route-reconciliationntinuity — live GitHub routing
+# Continuity — live GitHub routing
 
 The owner's 2026-11-20 GitHub cutover remains active. This file is a **short index**, not a gameplay journal. Historical Drive Docs/workbooks are read-only references; maps/large images remain in Drive/Library. Public DM-only material still has in-game revelation restrictions. Superseded routing text is preserved verbatim in `archive/continuity/continuity-routing-before-auto-sync-20261121.md`.
 
@@ -33,4 +33,4 @@ Published through Day 429. [Current atlas edition and verified outputs](../../as
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D435-20261204-SYNC | released_UTC=2026-12-04T20:59:28Z | result=VERIFIED_D435_VIEWS_OWNER_SYNC_PARTIAL | verified_scope_commit=130a35fb5c1820c4826783091c7c7f112b519d6a | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-D454-20261205-01 | claimed_UTC=2026-12-05 | scope=atlas-day431-454-thornmere-ilvaran-route-reconciliation
