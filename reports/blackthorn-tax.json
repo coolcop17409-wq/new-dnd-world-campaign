@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "through_day": 429,
+  "through_day": 453,
   "source_checkpoint_day": 230,
   "periods": [
     {
@@ -45,14 +45,17 @@
       "end_day": 451,
       "due_day": 452,
       "liability_id": "BT-TAX-362",
-      "through_day": 429,
-      "actual_income_gp": "1888.50",
-      "actual_expenses_gp": "1003.74",
-      "management_payroll_gp": "476.00",
-      "upkeep_gp": "121.43",
-      "taxable_base_gp": "287.33",
-      "assessment_estimate_gp": "28.73",
-      "period_closed": false
+      "through_day": 451,
+      "actual_income_gp": "2443.50",
+      "actual_expenses_gp": "1287.01",
+      "management_payroll_gp": "630.00",
+      "upkeep_gp": "160.71",
+      "taxable_base_gp": "365.78",
+      "assessment_estimate_gp": "36.58",
+      "period_closed": true,
+      "prior_assessed_gp": "36.58",
+      "assessment_delta_gp": "0.00",
+      "assessment_event": null
     },
     {
       "period_id": "TAX-452",
@@ -60,11 +63,14 @@
       "end_day": 541,
       "due_day": 542,
       "liability_id": "BT-TAX-452",
-      "through_day": null,
-      "taxable_base_gp": null,
-      "assessment_estimate_gp": null,
-      "period_closed": false,
-      "note": "Period has not started."
+      "through_day": 453,
+      "actual_income_gp": "159.50",
+      "actual_expenses_gp": "80.97",
+      "management_payroll_gp": "14.00",
+      "upkeep_gp": "3.57",
+      "taxable_base_gp": "60.96",
+      "assessment_estimate_gp": "6.10",
+      "period_closed": false
     },
     {
       "period_id": "TAX-542",

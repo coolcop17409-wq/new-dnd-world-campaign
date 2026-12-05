@@ -16,7 +16,7 @@ Audit/report only: this process does not post wages, income, expenses, transfers
 
 All available-cash, cashbook roll-forward, and cashbook ID checks passed.
 
-## Unfinished tasks due by campaign Day 430
+## Unfinished tasks due by campaign Day 454
 
 Campaign-day source: manual workflow input.
 - **Miregate — Day 272: MG-TAX-272** (Pending)
@@ -63,6 +63,7 @@ Campaign-day source: manual workflow input.
 
 - **Miregate — MG-INSURANCE** is routed to current `MG-INSURANCE-LIVE-244` (waiting; verified owner successor). This does not complete an open successor.
 - **Miregate — MG-MERET-PAY** is routed to current `MG-PAY-229` (Complete; verified owner successor). This does not complete an open successor.
+- **Miregate — MG-TAX-452** is routed to current `D452-454-REMIT-MG-TAX-452` (Settled; verified owner successor). This does not complete an open successor.
 - **Miregate — MG-WEEK-214** is routed to current `R200-FIN-MG` (Verified; verified owner successor). This does not complete an open successor.
 - **Miregate — MG-WEEK-221** is routed to current `R200-FIN-MG` (Verified; verified owner successor). This does not complete an open successor.
 - **Miregate — MG-WEEK-235** is routed to current `R200-DEVELOPMENT-NEXT` (Continues in D266 owner; verified owner successor). This does not complete an open successor.
@@ -82,6 +83,7 @@ Campaign-day source: manual workflow input.
 - **Miregate — MG-PUNT-REBUILD-D231** is routed to current `MG-PUNT-COST-RECOVERY` (Completed; verified owner successor). This does not complete an open successor.
 - **Reedbed — RB-BOOK** is routed to current `R200-FIN-RB` (Verified; verified owner successor). This does not complete an open successor.
 - **Reedbed — RB-WEEK-238** is routed to current `R200-DEVELOPMENT-NEXT` (Continues in D266 owner; verified owner successor). This does not complete an open successor.
+- **Reedbed — RB-TAX-452** is routed to current `D452-454-REMIT-RB-TAX-452` (Settled; verified owner successor). This does not complete an open successor.
 - **Reedbed — RB-PAYROLL-208** is routed to current `R200-FIN-RB` (Verified; verified owner successor). This does not complete an open successor.
 - **Reedbed — RB-PAYROLL-215** is routed to current `R200-FIN-RB` (Verified; verified owner successor). This does not complete an open successor.
 - **Reedbed — RB-PAYROLL-222** is routed to current `R200-FIN-RB` (Verified; verified owner successor). This does not complete an open successor.
@@ -95,6 +97,7 @@ Campaign-day source: manual workflow input.
 - **Old Distributary Fort — OF-FIRST-PAY** is routed to current `R200-OF-COLLECT` (Continues in D266 owner; verified owner successor). This does not complete an open successor.
 - **Old Distributary Fort — OF-WEEK-233** is routed to current `R200-DEVELOPMENT-NEXT` (Continues in D266 owner; verified owner successor). This does not complete an open successor.
 - **Old Distributary Fort — OF-WEEK-240** is routed to current `R200-DEVELOPMENT-NEXT` (Continues in D266 owner; verified owner successor). This does not complete an open successor.
+- **Old Distributary Fort — OF-TAX-452** is routed to current `D452-454-REMIT-OF-TAX-452` (Settled; verified owner successor). This does not complete an open successor.
 - **Old Distributary Fort — OF-PAYROLL-215** is routed to current `R200-FIN-OF` (Verified; verified owner successor). This does not complete an open successor.
 - **Old Distributary Fort — OF-PAYROLL-222** is routed to current `R200-FIN-OF` (Verified; verified owner successor). This does not complete an open successor.
 - **Old Distributary Fort — OF-PAYROLL-236** is routed to current `R200-FIN-OF` (Verified; verified owner successor). This does not complete an open successor.
@@ -103,6 +106,8 @@ Campaign-day source: manual workflow input.
 - **Blackthorn — WOOD-WEEK-7** is routed to current `BT-WOOD-WEEK-232-239` (Complete; verified owner successor). This does not complete an open successor.
 - **Blackthorn — FREIGHT-F03** is routed to current `R200-BT-REPLAY` (Resolved; verified owner successor). This does not complete an open successor.
 - **Blackthorn — REPEAT-TARGET-231** is routed to current `R200-BT-REPLAY` (Resolved; verified owner successor). This does not complete an open successor.
+- **Blackthorn — TAX-362** is routed to current `D452-454-REMIT-TAX-362` (Settled; verified owner successor). This does not complete an open successor.
+- **Blackthorn — CARROW-452** is routed to current `D452-454-REMIT-CARROW-452` (Settled; verified owner successor). This does not complete an open successor.
 - **Blackthorn — GARRAN-234** is routed to current `R200-BT-REPLAY` (Resolved; verified owner successor). This does not complete an open successor.
 - **Blackthorn — BT-DEV-NEXT** is routed to current `R200-DEVELOPMENT-NEXT` (Continues in D266 owner; verified owner successor). This does not complete an open successor.
 

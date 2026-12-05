@@ -1,8 +1,8 @@
 {
-  "last_confirmed_closed_day": 429,
+  "last_confirmed_closed_day": 453,
   "source_opening_day": 182,
-  "evidence": "D430-COVERAGE-Blackthorn; D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
-  "last_accounted_day": 429,
-  "open_day": 430,
-  "open_day_activity": "Day430 09:20, actual morning desks, overnight releases and earned receipts only. Full shifts and night remain open."
+  "evidence": "D454-COVERAGE-Blackthorn; D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+  "last_accounted_day": 453,
+  "open_day": 454,
+  "open_day_activity": "Day454 07:00; before daytime service, customer release, shifts or close. Future slots stay unearned."
 }
