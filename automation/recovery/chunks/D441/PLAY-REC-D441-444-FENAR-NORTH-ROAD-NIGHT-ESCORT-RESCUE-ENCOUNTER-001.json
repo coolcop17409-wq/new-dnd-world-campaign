@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001",
+  "base_commit": "2b46f24ee4917e6e2f281204d278aba7fc5a8530",
+  "source_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+  "destination_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+  "source_evidence": "Exact V 'Then guide us safely to your home Fenar' authorizes Fenar to lead the agreed overland trip to Raukhar's Rest, using ordinary safe route decisions without guaranteeing no encounters or authorizing new limited-use resources, special costs or compulsory detours. D441~14:41 leave Thornmere northward on familiar ordinary trade roads toward Ilvaran's outer basins; actual border not reached. Planning midpoint 21 travel dates within previously disclosed 18–24 day estimate; cap floor(21×0.70)=14 encounter days across whole leg, adjust only for real changed itinerary. D441 morning occurrence57 already resolved before Thornmere, no repeated daytime check; ~3h further northern travel, no forced march, exposed camp. D441 night23 quiet; D442 day86/night74 quiet; D443 day42/night25 quiet; D444 day61 quiet and night7 triggers, all from genuine visible Python batch13281bd6547bb3d12b9a68d6a674cd6a. Ordinary trade road day1–15 night1–7 fixed; first encounter day of new leg, streak1. No further encounter roll or night completion. Four travel dates, first partly spent on approach to Thornmere and research; ordinary food and feed consumption 4×3 ration-days/4×4 feed-days, stocks30→18 and40→24; all four healthy horses, purse unchanged. Three completed qualifying quiet wilderness nights D441–443 LR1→4/6, D444 rest not completed. No spell, feature, item or HP change; V dice delegated. Fenar chooses familiar public route and sheltered camps, not an automatic monster-free route. No actual border clearance, home arrival, message to Hedra or known response, or exact surveyed distance.\n\nPRIVATE D44120:30 Caul acts within her own household means on the prior failed healer inquiry and D434 voluntary-terms hold. She directs her existing castellan to place a written invitation in the manor's ordinary receiving area for qualified independent healers willing to discuss oversight, rather than recruiting donors without safeguards. A notice within her own premises is feasible with ordinary stationery and existing staff. No external receipt, healer assent, actual payment, donor recruitment, blood collection, changed custody, coercion or message to V. The project remains contingent on a willing independent healer, donor choice and actual costs. Next D44820:30 or actual manor-accounts/donor-contact.\n\nPRIVATE D44209:00 after actual D438 lodgment in public harbor-house receiving room, junior custodian approaches an excluded house through the existing receiving process, requests comparison of its own minutes. A representative brings the house's independent counterpart for supervised comparison with the lodged draft; minutes do not authorize the claimed joint instruction, and a discrepant seal is visible. This is a voluntary comparison of fixed independent records and established discrepancy, no uncertain check required; establishes the representative and custodian know the contradiction, no assumption that other houses or clerk have heard it, no compelled testimony, adjudicated forgery, binding concession, council assent, dragon bargain, custody change, payment or report to V. Custodian requests limited review and keeps the counterpart with its house; next D44609:00 or actual house-business/concession-challenge.\n\nD444~22:00 exposed roadside camp northern Ossent hills/woodland, near an old eroded road embankment, 120ft away audible call for help and lantern light. Occurrence7 night1–7; category d10051 dangerous humanoid from actual receipt83a173285508f08771b9eafd39046840. Exact dynamic v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Actual context region 'Northern Ossent road from Thornmere toward Ilvaran, fourth travel date', country Ossent continent Orath, worldRefs ['world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e','D441 Fenar-led route'], habitats grassland/hill/forest, temperate night, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population [], recentFamilies ['role:rogue_soldiers'], recentSituations ['fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow','armed fugitives seeking escape through terrain'], recentThemes ['contract_payment_dispute','pursuit_escape']. Audit3809 accounted,51/51 reachable. Frozen d12 family ranges1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent armed company,9 rogue soldiers,10–12 sworn household conflict. Genuine batchfeb4afb08f4188b6cead38c7315c0476 face8 independent armed company, d10 situation4 'an escort fights to extract its wounded from a dangerous approach' conditional, theme rescue_recovery (ranges1 camp defense,2 forcible recruitment,3 hunts witness,4 wounded extraction,5 missing member,6–7 supply raid,8 disputed object,9 occupied camp attack,10 traveler seizure). Before profile draw frozen grouping basis 'Small independent road escort; members assisting their own injured companion from a collapsed roadside embankment at night; same employer, credible cooperation, no declared hostility toward travelers, at least one escort and one injured company member.', min2 max5 sameFamilyMix true pairings[]. Conditional nonhostile to party, no severity roll. Engine d85 variant group face43 (43–45 illusionist wizard|mpmm); original visible output {'D444 exact eligible profile group, d85': 43}, separate visible receipt tagging the prior actual face, not reroll, batch15d9c9ce34c1f3480d8a04e4575cee48. Group exact source d2 1 Illusionist Wizard|MPMM 2 Illusionist|VGM, topology d7 1–3 mixed 4 mixed_three 5–7 uniform, uniform form d4 face2 three members. Actual source/topology/form batch8612b2ff26303c8e891978345c528287 faces2,6,2. Final supporting version deterministic1 exact Illusionist|VGM ×3. Verified upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c data/bestiary/bestiary-vgm.json blob096692c78697e6eb42fa2133565afca0a2a40baf, VGM214. Three local traveling mage-escorts, independent small company, no established noble patron or larger faction; two at road lip with lantern, third alive conscious at base of slipped embankment with one leg trapped under a fallen branch and loose soil. The road remains passable on opposite shoulder. They have no hostile intent toward party and are trying to retrieve companion after accidental collapse, not magical trap or additional attacker; approach danger unstable loose footing. Fixed initial HP38/38 each for two, injured mage14/38 conscious (initial scenario condition, not a played damage roll); AC12 without Mage Armor, speed30; STR9 DEX14 CON13 INT16 WIS11 CHA12, Int save+5 Wis+2, PP10, Arcana/History+5, Common and other languages not yet material; spellcasting7th Int DC13 +5, slots4/3/3/1 each no already-established expenditures; cantrips Dancing Lights Mage Hand Minor Illusion Poison Spray; level1 Color Spray Disguise Self Mage Armor Magic Missile; level2 Invisibility Mirror Image Phantasmal Force; level3 Major Image Phantom Steed; level4 Phantasmal Killer. BA Displacement disadvantages attacks against illusionist until damaged, incapacitated or speed0; recharges after illusion spell level1+, currently not active. Quarterstaff +1 hit 1d6−1 or two-handed1d8−1. No spell effects or initiative yet. Finite site: camp120ft south of road lip, party within camp, horses tethered safely; two conscious escorts at lip about 10ft apart, wounded companion 12ft down steep earthen bank, fallen branch pinning leg; dry side path 30ft east slopes to lower ground, no direct access guarantee, no additional enemy. Calls audible from camp, see lantern and two silhouettes from there; full injury/terrain details not yet revealed to V except call for help and visible roadside activity. Fenar alerts party, Cirren notes someone may be hurt; await V decision approach or continue/ignore. No V movement toward hazard, HP change, feature use, assistance check or forced detour. No D444 long rest credited.",
+  "pending_action": "D444~22:00 north Ossent exposed camp on Fenar-led road to Raukhar's Rest. First three quiet nights; fourth night occurrence7 triggered; audible calls and lantern near roadside embankment120ft away; two visible figures calling for help, third wounded below per private fixed scene. V chooses approach or continue; no initiative, no further action or rest. 4 travel dates (first partial), ~15–21 days estimated remaining, original midpoint21/cap14, event days1/14 streak1. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR4/6 all, purse3564gp5sp1cp, stocks18/24, four healthy horses. Mara present camp. Next due Stormhold D44609, Caul D44820:30; prior signal-dependent schemes retained. Hedra invitation not delivered. Arden deferred. Dice delegated. Owner posting blocked by previous historical backlog; no overlapping boundary.",
+  "depends_on": [
+    "PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "13281bd6547bb3d12b9a68d6a674cd6a",
+        "rolls": [
+          {
+            "id": "D441 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              23
+            ]
+          },
+          {
+            "id": "D442 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              86
+            ]
+          },
+          {
+            "id": "D442 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              74
+            ]
+          },
+          {
+            "id": "D443 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              42
+            ]
+          },
+          {
+            "id": "D443 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              25
+            ]
+          },
+          {
+            "id": "D444 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              61
+            ]
+          },
+          {
+            "id": "D444 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "83a173285508f08771b9eafd39046840",
+        "rolls": [
+          {
+            "id": "D444 night encounter category (1–42 monster,43–59 dangerous humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              51
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "feb4afb08f4188b6cead38c7315c0476",
+        "rolls": [
+          {
+            "id": "D444 encounter family",
+            "sides": 12,
+            "faces": [
+              8
+            ]
+          },
+          {
+            "id": "D444 independent armed company situation",
+            "sides": 10,
+            "faces": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "15d9c9ce34c1f3480d8a04e4575cee48",
+        "rolls": [
+          {
+            "id": "D444 exact eligible profile group, d85",
+            "sides": 85,
+            "faces": [
+              43
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8612b2ff26303c8e891978345c528287",
+        "rolls": [
+          {
+            "id": "D444 source",
+            "sides": 2,
+            "faces": [
+              2
+            ]
+          },
+          {
+            "id": "D444 topology",
+            "sides": 7,
+            "faces": [
+              6
+            ]
+          },
+          {
+            "id": "D444 composition",
+            "sides": 4,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D444T22:00",
+    "signals": [],
+    "checks": [
+      {
+        "scheme": "voluntary-trial",
+        "at": "D441T20:30",
+        "previous": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001/1",
+        "outcome": "acted",
+        "basis": "PRIVATE D44120:30 Caul acts within her own household means on the prior failed healer inquiry and D434 voluntary-terms hold. She directs her existing castellan to place a written invitation in the manor's ordinary receiving area for qualified independent healers willing to discuss oversight, rather than recruiting donors without safeguards. A notice within her own premises is feasible with ordinary stationery and existing staff. No external receipt, healer assent, actual payment, donor recruitment, blood collection, changed custody, coercion or message to V. The project remains contingent on a willing independent healer, donor choice and actual costs. Next D44820:30 or actual manor-accounts/donor-contact.",
+        "event_id": "D441-CAUL-INVITES-INDEPENDENT-HEALER-OVERSIGHT-001",
+        "next_check": "D448T20:30",
+        "wake_on": [
+          "manor-accounts",
+          "donor-contact"
+        ]
+      },
+      {
+        "scheme": "stormhold-concession",
+        "at": "D442T09:00",
+        "previous": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/7",
+        "outcome": "acted",
+        "basis": "PRIVATE D44209:00 after actual D438 lodgment in public harbor-house receiving room, junior custodian approaches an excluded house through the existing receiving process, requests comparison of its own minutes. A representative brings the house's independent counterpart for supervised comparison with the lodged draft; minutes do not authorize the claimed joint instruction, and a discrepant seal is visible. This is a voluntary comparison of fixed independent records and established discrepancy, no uncertain check required; establishes the representative and custodian know the contradiction, no assumption that other houses or clerk have heard it, no compelled testimony, adjudicated forgery, binding concession, council assent, dragon bargain, custody change, payment or report to V. Custodian requests limited review and keeps the counterpart with its house; next D44609:00 or actual house-business/concession-challenge.",
+        "event_id": "D442-STORMHOLD-HOUSE-MINUTES-CONTRADICT-LODGED-DRAFT-001",
+        "next_check": "D446T09:00",
+        "wake_on": [
+          "house-business",
+          "concession-challenge"
+        ]
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+        "day": 441,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Chosen actual journey to home; no family contact until arrival, no manufactured message."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed, accepted focus on Fenar."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Chosen journey, Orsaven professional visit not reachable."
+          }
+        ]
+      },
+      {
+        "event": "D444-NORTH-ROAD-MAGE-ESCORT-WOUNDED-COMPANION-CALLS-001",
+        "day": 444,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "rest",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D444-mage-escort"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Unexpected roadside call before reaching home, no family contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Immediate roadside interruption, no new research evidence."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate roadside interruption, no guild source."
+          }
+        ],
+        "untracked": [
+          "D444-NORTH-ROAD-MAGE-ESCORT-WOUNDED-COMPANION-CALLS-001"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+      "accepted": true,
+      "evidence": "Exact V 'Then guide us safely to your home Fenar' authorizes Fenar to lead the agreed overland trip to Raukhar's Rest, using ordinary safe route decisions without guaranteeing no encounters or authorizing new limited-use resources, special costs or compulsory detours. D441~14:41 leave Thornmere northward on familiar ordinary trade roads toward Ilvaran's outer basins; actual border not reached. Planning midpoint 21 travel dates within previously disclosed 18–24 day estimate; cap floor(21×0.70)=14 encounter days across whole leg, adjust only for real changed itinerary. D441 morning occurrence57 already resolved before Thornmere, no repeated daytime check; ~3h further northern travel, no forced march, exposed camp. D441 night23 quiet; D442 day86/night74 quiet; D443 day42/night25 quiet; D444 day61 quiet and night7 triggers, all from genuine visible Python batch13281bd6547bb3d12b9a68d6a674cd6a. Ordinary trade road day1–15 night1–7 fixed; first encounter day of new leg, streak1. No further encounter roll or night completion. Four travel dates, first partly spent on approach to Thornmere and research; ordinary food and feed consumption 4×3 ration-days/4×4 feed-days, stocks30→18 and40→24; all four healthy horses, purse unchanged. Three completed qualifying quiet wilderness nights D441–443 LR1→4/6, D444 rest not completed. No spell, feature, item or HP change; V dice delegated. Fenar chooses familiar public route and sheltered camps, not an automatic monster-free route. No actual border clearance, home arrival, message to Hedra or known response, or exact surveyed distance.",
+      "before": "D441 departure pending; supplies30/40, LR1.",
+      "after": "D444 camp reached, quiet3 nights, LR4, supplies18/24, night encounter occurs.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D441-CAUL-INVITES-INDEPENDENT-HEALER-OVERSIGHT-001",
+      "accepted": true,
+      "evidence": "PRIVATE D44120:30 Caul acts within her own household means on the prior failed healer inquiry and D434 voluntary-terms hold. She directs her existing castellan to place a written invitation in the manor's ordinary receiving area for qualified independent healers willing to discuss oversight, rather than recruiting donors without safeguards. A notice within her own premises is feasible with ordinary stationery and existing staff. No external receipt, healer assent, actual payment, donor recruitment, blood collection, changed custody, coercion or message to V. The project remains contingent on a willing independent healer, donor choice and actual costs. Next D44820:30 or actual manor-accounts/donor-contact.",
+      "before": "Voluntary trial awaits independent healer.",
+      "after": "Household invitation posted; no consent or recruitment.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv",
+        "data/npcs/schemes.csv"
+      ]
+    },
+    {
+      "event_id": "D442-STORMHOLD-HOUSE-MINUTES-CONTRADICT-LODGED-DRAFT-001",
+      "accepted": true,
+      "evidence": "PRIVATE D44209:00 after actual D438 lodgment in public harbor-house receiving room, junior custodian approaches an excluded house through the existing receiving process, requests comparison of its own minutes. A representative brings the house's independent counterpart for supervised comparison with the lodged draft; minutes do not authorize the claimed joint instruction, and a discrepant seal is visible. This is a voluntary comparison of fixed independent records and established discrepancy, no uncertain check required; establishes the representative and custodian know the contradiction, no assumption that other houses or clerk have heard it, no compelled testimony, adjudicated forgery, binding concession, council assent, dragon bargain, custody change, payment or report to V. Custodian requests limited review and keeps the counterpart with its house; next D44609:00 or actual house-business/concession-challenge.",
+      "before": "Draft lodged, counterpart not compared.",
+      "after": "Excluded house and custodian know visible contradiction, limited review requested.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv",
+        "prep/dm-only/npcs/schemes.csv"
+      ]
+    },
+    {
+      "event_id": "D444-NORTH-ROAD-MAGE-ESCORT-WOUNDED-COMPANION-CALLS-001",
+      "accepted": true,
+      "evidence": "D444~22:00 exposed roadside camp northern Ossent hills/woodland, near an old eroded road embankment, 120ft away audible call for help and lantern light. Occurrence7 night1–7; category d10051 dangerous humanoid from actual receipt83a173285508f08771b9eafd39046840. Exact dynamic v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Actual context region 'Northern Ossent road from Thornmere toward Ilvaran, fourth travel date', country Ossent continent Orath, worldRefs ['world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e','D441 Fenar-led route'], habitats grassland/hill/forest, temperate night, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population [], recentFamilies ['role:rogue_soldiers'], recentSituations ['fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow','armed fugitives seeking escape through terrain'], recentThemes ['contract_payment_dispute','pursuit_escape']. Audit3809 accounted,51/51 reachable. Frozen d12 family ranges1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent armed company,9 rogue soldiers,10–12 sworn household conflict. Genuine batchfeb4afb08f4188b6cead38c7315c0476 face8 independent armed company, d10 situation4 'an escort fights to extract its wounded from a dangerous approach' conditional, theme rescue_recovery (ranges1 camp defense,2 forcible recruitment,3 hunts witness,4 wounded extraction,5 missing member,6–7 supply raid,8 disputed object,9 occupied camp attack,10 traveler seizure). Before profile draw frozen grouping basis 'Small independent road escort; members assisting their own injured companion from a collapsed roadside embankment at night; same employer, credible cooperation, no declared hostility toward travelers, at least one escort and one injured company member.', min2 max5 sameFamilyMix true pairings[]. Conditional nonhostile to party, no severity roll. Engine d85 variant group face43 (43–45 illusionist wizard|mpmm); original visible output {'D444 exact eligible profile group, d85': 43}, separate visible receipt tagging the prior actual face, not reroll, batch15d9c9ce34c1f3480d8a04e4575cee48. Group exact source d2 1 Illusionist Wizard|MPMM 2 Illusionist|VGM, topology d7 1–3 mixed 4 mixed_three 5–7 uniform, uniform form d4 face2 three members. Actual source/topology/form batch8612b2ff26303c8e891978345c528287 faces2,6,2. Final supporting version deterministic1 exact Illusionist|VGM ×3. Verified upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c data/bestiary/bestiary-vgm.json blob096692c78697e6eb42fa2133565afca0a2a40baf, VGM214. Three local traveling mage-escorts, independent small company, no established noble patron or larger faction; two at road lip with lantern, third alive conscious at base of slipped embankment with one leg trapped under a fallen branch and loose soil. The road remains passable on opposite shoulder. They have no hostile intent toward party and are trying to retrieve companion after accidental collapse, not magical trap or additional attacker; approach danger unstable loose footing. Fixed initial HP38/38 each for two, injured mage14/38 conscious (initial scenario condition, not a played damage roll); AC12 without Mage Armor, speed30; STR9 DEX14 CON13 INT16 WIS11 CHA12, Int save+5 Wis+2, PP10, Arcana/History+5, Common and other languages not yet material; spellcasting7th Int DC13 +5, slots4/3/3/1 each no already-established expenditures; cantrips Dancing Lights Mage Hand Minor Illusion Poison Spray; level1 Color Spray Disguise Self Mage Armor Magic Missile; level2 Invisibility Mirror Image Phantasmal Force; level3 Major Image Phantom Steed; level4 Phantasmal Killer. BA Displacement disadvantages attacks against illusionist until damaged, incapacitated or speed0; recharges after illusion spell level1+, currently not active. Quarterstaff +1 hit 1d6−1 or two-handed1d8−1. No spell effects or initiative yet. Finite site: camp120ft south of road lip, party within camp, horses tethered safely; two conscious escorts at lip about 10ft apart, wounded companion 12ft down steep earthen bank, fallen branch pinning leg; dry side path 30ft east slopes to lower ground, no direct access guarantee, no additional enemy. Calls audible from camp, see lantern and two silhouettes from there; full injury/terrain details not yet revealed to V except call for help and visible roadside activity. Fenar alerts party, Cirren notes someone may be hurt; await V decision approach or continue/ignore. No V movement toward hazard, HP change, feature use, assistance check or forced detour. No D444 long rest credited.",
+      "before": "Ordinary night camp, occurrence triggered.",
+      "after": "Call for aid revealed, choice pending; fixed private finite roster and geometry.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
