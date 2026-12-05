@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D436-MARA-MIRROR-WORLDS-RESEARCH-CONVERSATION-001",
+  "base_commit": "8805617abe3b29e940968ed336ae655cf5036f98",
+  "source_checkpoint": "D436-0700-THORNMERE-ROAD-RESCUE-CLOSED-MARA-COMPARISON-V-DECISION-001",
+  "destination_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+  "source_evidence": "Exact V 'Yeah, it would really give us an understanding of why the world is the way it is' agrees with the significance of Mara's research, not with a proved theory, new expedition, funding or resource use. At D436~07:01 breakfast camp Mara responds warmly that if the measured structures match, she wants to distinguish whether the worlds were originally alike or had an older relationship; neither hypothesis is proven, and a single match would be a starting point not explanation of the Convergence. She folds her existing drawings/notes and prepares for the already agreed Thornmere journey, expresses gratitude for V taking her question seriously. No actual departure or additional travel occurrence yet, no new discovery, document, promise, fee or roll. Existing chaplains, horses, companions and counters remain unchanged, including supplies15/20, purse3581gp9sp1cp, LR2/6, all full party HP/resources except helm2/3. Next timed NPC review D43609, no new signal. Retain current Thornmere and later family visit plan, Arden deferred. Prior rescue closed; current recovery parent verified; no new owner boundary because historical backlog remains blocked.",
+  "pending_action": "D436~07:01 Thornmere road camp. V agrees with significance of Mara's research. Mara distinguishes hypotheses and evidence, packs her notes; morning travel ready, D436 daytime occurrence not yet rolled. No new revelation or resource spend. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR2/6 all, purse3581gp9sp1cp stocks15/20, four healthy horses, four willing chaplains self-provisioned, Thornmere then Raukhar's Rest, Arden deferred. Next NPC review D43609. Dice delegated. Owner posting remains blocked.",
+  "depends_on": [
+    "PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Ordinary conversation and preparations, no uncertain check or traveled interval."
+  },
+  "quest_delivery": {
+    "ordinary": "Same ongoing morning research conversation; no new research evidence or second introduction, prior Mara progress retained.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D436-MARA-DISCUSSES-TESTING-MIRRORED-WORLDS-HYPOTHESIS-001",
+      "accepted": true,
+      "evidence": "Exact V 'Yeah, it would really give us an understanding of why the world is the way it is' agrees with the significance of Mara's research, not with a proved theory, new expedition, funding or resource use. At D436~07:01 breakfast camp Mara responds warmly that if the measured structures match, she wants to distinguish whether the worlds were originally alike or had an older relationship; neither hypothesis is proven, and a single match would be a starting point not explanation of the Convergence. She folds her existing drawings/notes and prepares for the already agreed Thornmere journey, expresses gratitude for V taking her question seriously. No actual departure or additional travel occurrence yet, no new discovery, document, promise, fee or roll. Existing chaplains, horses, companions and counters remain unchanged, including supplies15/20, purse3581gp9sp1cp, LR2/6, all full party HP/resources except helm2/3. Next timed NPC review D43609, no new signal. Retain current Thornmere and later family visit plan, Arden deferred. Prior rescue closed; current recovery parent verified; no new owner boundary because historical backlog remains blocked.",
+      "before": "Mara asked about what measurable comparison could establish.",
+      "after": "V acknowledges significance; Mara articulates limits and prepares to depart; next travel pending.",
+      "owner_paths": [
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/campaign-state.md"
+      ]
+    }
+  ]
+}
