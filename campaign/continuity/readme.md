@@ -27,10 +27,10 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Published through Day 429. [Current atlas edition and verified outputs](../../assets/README.md#atlas-review).
+Published master through Day 454; derivative publication is blocked on missing Library records. [Current atlas edition and partial recovery](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-D454-20261205-01 | claimed_UTC=2026-12-05 | scope=atlas-day431-454-thornmere-ilvaran-route-reconciliation
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-D454-20261205-01 | released_UTC=2026-12-05T08:18:00Z | result=VERIFIED_MASTER_V69_DERIVATIVES_BLOCKED | owner_commit=55318f4e86237104c54be38340c62e01d9377463 | recovery=assets/README.md#atlas-review
