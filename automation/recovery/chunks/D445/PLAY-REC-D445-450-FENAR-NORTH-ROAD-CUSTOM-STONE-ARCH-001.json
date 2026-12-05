@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+  "base_commit": "fd509578373f48da027caa5e29f9a091370e740e",
+  "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+  "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+  "source_evidence": "Exact V 'Great, hopefully you get to where ever you are going saely. And we continue' wishes the three rescued escorts safe onward travel and authorizes ordinary continuation of Fenar's previously selected route. At D445 dawn the escorts thank V and remain with their wounded companion, stable14/38; no actual onward arrival or recovery assumed. D445 ordinary trade road day13 triggers, category82 social; executed actual dynamic v3 engine with all four matching manifest pins, audit3809 profiles, no exact combat profiles required for this nonhostile scenario family. Context northern Ossent day5, country Ossent continent Orath, grassland/hill/forest temperate day, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population empty, recentFamilies role:rogue_soldiers and role:independent_armed_company, recentSituations contract payment dispute, mercenary confrontation, deceptive eblis, road overflow, armed fugitives seeking escape through terrain, an escort fights to extract its wounded from a dangerous approach; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery. Frozen d25 ranges household travelers1–6, patrol/veterans7–9, pilgrims10–12, scholars13, seasonal herd14–16, trade caravan17–22,wildlife observation23–25. Face4 household travelers; d3 family visits relatives1, procession2, travelers share local custom3; face3. At roadside encounter with ordinary Ossent household traveling by cart (one older woman and two adult relatives, no combat or new institutional claim), a woman shows Fenar her family's woven band and explains the personal practice of tying it to a traveling relative's luggage as a reminder of home. Fenar shows her existing silver oath pendant and volunteers that her family has its own reminders of home; no oath, transfer, new magical item, binding commitment, or claimed universal custom. Friendly goodbye and onward travel under V's authorization, no assumed V speech/food acceptance/cost. No additional random night draw on D445. Second consecutive encounter day (D444–445), D446 mandatory quiet.\n\nD445 ordinary full day completed: stock18/24→15/20. Quiet wilderness night, sufficient normal rest, LR5→6/6 at D446 dawn, genuine full LR resets0. All V/C/F HP, HD and resource pools already full, Cirren's attuned Helm already3/3 so no recharge roll required or charge gained beyond cap. Sending stones ready.\n\nPRIVATE D44609 after D442 actual comparison, excluded house representative elects to lodge its own written dissent and request that the existing harbor-house receiving room withhold treatment of the disputed draft as a joint mandate until competent review, referencing own independently held minutes. Junior custodian supports the request through actual accessible receiving process. The representation of this one house's own position is within its authority; no assumed receipt by other houses/negotiator, official adjudication, suspension, new meeting, clerk coercion, forgery confession, approval, dragon bargain or message to V. Next review D45309 or actual house-business/concession-challenge signal.\n\nPRIVATE D44820:30 Caul reviews existing D441 invitation, no established willing independent healer or response. Rather than begin donor recruitment, she directs her existing castellan to make a renewed ordinary outward inquiry through the previously used independent healer referral route, explicitly seeking an initial consultation at the practitioner's chosen location and independent terms. Feasible ordinary household communication within own means; no newly established named healer, receipt, positive reply, actual consultation or payment, donor registration, collection, binding agreement, new cost or report to V. Next D45520:30 or actual manor-accounts/donor-contact.\n\nD449 daytime occurrence10, category97 discovery. Actual dynamic v3 engine rerun against identical pinned inputs and grounded northern Ossent route context day9, same physical and social facts as D445, recentFamilies adds social:household_travelers, recentSituations mercenary confrontation,deceptive eblis,road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery,travelers share local custom. Frozen d12 ranges local custom1–3, natural formation4–6, old route trace7–9,wildlife trace10–12. Face4 natural formation, d2 geological exposure1/unusual natural formation2, face2. Audit3809 profiles, nonhostile scenario-only. On a high wooded stretch in northern Ossent a naturally weathered stone arch stands above a forested valley, visible safely from road. Fenar recognizes the landmark from her earlier journeys and enjoys the view; Mara notes interesting shape, no proof of Convergence or magic, no new archaeological clue, no climbing or hazardous detour. Brief observation and onward normal travel; no roll or new action beyond accepted journey. No additional night roll D449.\n\nD446 forced quiet random-encounter day after consecutive D444/445, D447 day64/night13 quiet, D448 day59/night69 quiet, D449 day10 discovery resolved peacefully, skip night draw. D446–449 four complete travel days and qualifying exposed wilderness nights without damage, limited feature use, or forced march. Stocks15/20→3/4; LR0→4/6 all. By D45007 ordinary morning roadside camp in northern Ossent approaching Ilvaran, actual border clearance or home arrival not established. One traveling day's packed supplies remain; route still approximately10–16 traveling days, Fenar will lead toward next inhabited resupply point, no purchase yet. All four horses healthy, party resources unchanged/full, purse3564gp5sp1cp. Three encounter days D444/445/449 of14 cap, latest streak1. No message to Hedra, Arden deferred. Next scheme D45309, then D45520:30 absent signals. Existing historical synchronization backlog blocks overlapping owner sync.",
+  "pending_action": "D450~07:00 northern Ossent, five further full travel days. Fenar-led route toward Raukhar's Rest remains selected, ~10–16 days estimated, no border or home arrival. Ordinary road resupply ahead: rations3/feed4 one travel day, purse3564gp5sp1cp. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1, C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned, F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; all LR4/6 after D446 full LR, four healthy horses. Encounter days3/14 streak1; D450 rolls pending. Hedra invitation not delivered; Arden deferred. Next timed NPC review D45309, Caul D45520:30. V dice delegated. No owner sync claimed.",
+  "depends_on": [
+    "PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "77486d2ffe33323af59f9bbaa16b9991",
+        "rolls": [
+          {
+            "id": "D445 northern road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "4d523c6134578273a28507c0df63120e",
+        "rolls": [
+          {
+            "id": "D445 encounter category: 1–42 monster, 43–59 humanoid, 60–76 hazard, 77–92 social, 93–100 discovery",
+            "sides": 100,
+            "faces": [
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "d679fce579b366d3dfc01a842022235d",
+        "rolls": [
+          {
+            "id": "D445 dynamic v3 social family",
+            "sides": 25,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D445 household travelers situation",
+            "sides": 3,
+            "faces": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "ae278c200ee09874d78cd6329a93734b",
+        "rolls": [
+          {
+            "id": "D447 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              64
+            ]
+          },
+          {
+            "id": "D447 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              13
+            ]
+          },
+          {
+            "id": "D448 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              59
+            ]
+          },
+          {
+            "id": "D448 north road night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              69
+            ]
+          },
+          {
+            "id": "D449 north road day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "19618c47d4dbd7e62cb2eed685ee1bea",
+        "rolls": [
+          {
+            "id": "D449 day category (1–42 monster,43–59 humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              97
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "30d34fdfefe2e283f140233b01676a86",
+        "rolls": [
+          {
+            "id": "D449 dynamic v3 discovery family",
+            "sides": 12,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D449 natural formation situation",
+            "sides": 2,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D450T07:00",
+    "signals": [],
+    "checks": [
+      {
+        "scheme": "stormhold-concession",
+        "at": "D446T09:00",
+        "previous": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001/2",
+        "outcome": "acted",
+        "basis": "PRIVATE D44609 after D442 actual comparison, excluded house representative elects to lodge its own written dissent and request that the existing harbor-house receiving room withhold treatment of the disputed draft as a joint mandate until competent review, referencing own independently held minutes. Junior custodian supports the request through actual accessible receiving process. The representation of this one house's own position is within its authority; no assumed receipt by other houses/negotiator, official adjudication, suspension, new meeting, clerk coercion, forgery confession, approval, dragon bargain or message to V. Next review D45309 or actual house-business/concession-challenge signal.",
+        "event_id": "D446-STORMHOLD-EXCLUDED-HOUSE-LODGES-DISSENT-001",
+        "next_check": "D453T09:00",
+        "wake_on": [
+          "house-business",
+          "concession-challenge"
+        ]
+      },
+      {
+        "scheme": "voluntary-trial",
+        "at": "D448T20:30",
+        "previous": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001/1",
+        "outcome": "acted",
+        "basis": "PRIVATE D44820:30 Caul reviews existing D441 invitation, no established willing independent healer or response. Rather than begin donor recruitment, she directs her existing castellan to make a renewed ordinary outward inquiry through the previously used independent healer referral route, explicitly seeking an initial consultation at the practitioner's chosen location and independent terms. Feasible ordinary household communication within own means; no newly established named healer, receipt, positive reply, actual consultation or payment, donor registration, collection, binding agreement, new cost or report to V. Next D45520:30 or actual manor-accounts/donor-contact.",
+        "event_id": "D448-CAUL-REQUESTS-INDEPENDENT-HEALER-REFERRAL-001",
+        "next_check": "D455T20:30",
+        "wake_on": [
+          "manor-accounts",
+          "donor-contact"
+        ]
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D445-ESCORT-FAREWELL-NORTH-ROAD-HOUSEHOLD-CUSTOM-001",
+        "day": 445,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Selected homeward journey, shared ordinary cultural moment; family not contacted."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Guild contact not accessible."
+          }
+        ]
+      },
+      {
+        "event": "D446-450-NORTH-ROAD-TRAVEL-QUIET-CAMPS-001",
+        "day": 450,
+        "region": "northern-ossent",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Homeward journey still in progress."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "No guild contact."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D445-ESCORT-FAREWELL-NORTH-ROAD-HOUSEHOLD-CUSTOM-001",
+      "accepted": true,
+      "evidence": "Exact V 'Great, hopefully you get to where ever you are going saely. And we continue' wishes the three rescued escorts safe onward travel and authorizes ordinary continuation of Fenar's previously selected route. At D445 dawn the escorts thank V and remain with their wounded companion, stable14/38; no actual onward arrival or recovery assumed. D445 ordinary trade road day13 triggers, category82 social; executed actual dynamic v3 engine with all four matching manifest pins, audit3809 profiles, no exact combat profiles required for this nonhostile scenario family. Context northern Ossent day5, country Ossent continent Orath, grassland/hill/forest temperate day, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population empty, recentFamilies role:rogue_soldiers and role:independent_armed_company, recentSituations contract payment dispute, mercenary confrontation, deceptive eblis, road overflow, armed fugitives seeking escape through terrain, an escort fights to extract its wounded from a dangerous approach; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery. Frozen d25 ranges household travelers1–6, patrol/veterans7–9, pilgrims10–12, scholars13, seasonal herd14–16, trade caravan17–22,wildlife observation23–25. Face4 household travelers; d3 family visits relatives1, procession2, travelers share local custom3; face3. At roadside encounter with ordinary Ossent household traveling by cart (one older woman and two adult relatives, no combat or new institutional claim), a woman shows Fenar her family's woven band and explains the personal practice of tying it to a traveling relative's luggage as a reminder of home. Fenar shows her existing silver oath pendant and volunteers that her family has its own reminders of home; no oath, transfer, new magical item, binding commitment, or claimed universal custom. Friendly goodbye and onward travel under V's authorization, no assumed V speech/food acceptance/cost. No additional random night draw on D445. Second consecutive encounter day (D444–445), D446 mandatory quiet.",
+      "before": "Escorts resting, V next travel.",
+      "after": "Farewell and friendly household encounter resolved.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D445-446-NORTH-ROAD-FULL-LONG-REST-001",
+      "accepted": true,
+      "evidence": "D445 ordinary full day completed: stock18/24→15/20. Quiet wilderness night, sufficient normal rest, LR5→6/6 at D446 dawn, genuine full LR resets0. All V/C/F HP, HD and resource pools already full, Cirren's attuned Helm already3/3 so no recharge roll required or charge gained beyond cap. Sending stones ready.",
+      "before": "LR5/6 stocks18/24",
+      "after": "Full LR, stocks15/20.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D446-STORMHOLD-EXCLUDED-HOUSE-LODGES-DISSENT-001",
+      "accepted": true,
+      "evidence": "PRIVATE D44609 after D442 actual comparison, excluded house representative elects to lodge its own written dissent and request that the existing harbor-house receiving room withhold treatment of the disputed draft as a joint mandate until competent review, referencing own independently held minutes. Junior custodian supports the request through actual accessible receiving process. The representation of this one house's own position is within its authority; no assumed receipt by other houses/negotiator, official adjudication, suspension, new meeting, clerk coercion, forgery confession, approval, dragon bargain or message to V. Next review D45309 or actual house-business/concession-challenge signal.",
+      "before": "D442 minutes contradict lodged draft.",
+      "after": "Written dissent lodged, review pending.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv"
+      ]
+    },
+    {
+      "event_id": "D448-CAUL-REQUESTS-INDEPENDENT-HEALER-REFERRAL-001",
+      "accepted": true,
+      "evidence": "PRIVATE D44820:30 Caul reviews existing D441 invitation, no established willing independent healer or response. Rather than begin donor recruitment, she directs her existing castellan to make a renewed ordinary outward inquiry through the previously used independent healer referral route, explicitly seeking an initial consultation at the practitioner's chosen location and independent terms. Feasible ordinary household communication within own means; no newly established named healer, receipt, positive reply, actual consultation or payment, donor registration, collection, binding agreement, new cost or report to V. Next D45520:30 or actual manor-accounts/donor-contact.",
+      "before": "Independent healer invitation pending.",
+      "after": "Renewed referral inquiry, no response.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv"
+      ]
+    },
+    {
+      "event_id": "D449-NORTH-ROAD-NATURAL-STONE-ARCH-OBSERVED-001",
+      "accepted": true,
+      "evidence": "D449 daytime occurrence10, category97 discovery. Actual dynamic v3 engine rerun against identical pinned inputs and grounded northern Ossent route context day9, same physical and social facts as D445, recentFamilies adds social:household_travelers, recentSituations mercenary confrontation,deceptive eblis,road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery,travelers share local custom. Frozen d12 ranges local custom1–3, natural formation4–6, old route trace7–9,wildlife trace10–12. Face4 natural formation, d2 geological exposure1/unusual natural formation2, face2. Audit3809 profiles, nonhostile scenario-only. On a high wooded stretch in northern Ossent a naturally weathered stone arch stands above a forested valley, visible safely from road. Fenar recognizes the landmark from her earlier journeys and enjoys the view; Mara notes interesting shape, no proof of Convergence or magic, no new archaeological clue, no climbing or hazardous detour. Brief observation and onward normal travel; no roll or new action beyond accepted journey. No additional night roll D449.",
+      "before": "D449 encounter triggered.",
+      "after": "Natural arch observed, no detour.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md"
+      ]
+    },
+    {
+      "event_id": "D446-450-NORTH-ROAD-TRAVEL-QUIET-CAMPS-001",
+      "accepted": true,
+      "evidence": "D446 forced quiet random-encounter day after consecutive D444/445, D447 day64/night13 quiet, D448 day59/night69 quiet, D449 day10 discovery resolved peacefully, skip night draw. D446–449 four complete travel days and qualifying exposed wilderness nights without damage, limited feature use, or forced march. Stocks15/20→3/4; LR0→4/6 all. By D45007 ordinary morning roadside camp in northern Ossent approaching Ilvaran, actual border clearance or home arrival not established. One traveling day's packed supplies remain; route still approximately10–16 traveling days, Fenar will lead toward next inhabited resupply point, no purchase yet. All four horses healthy, party resources unchanged/full, purse3564gp5sp1cp. Three encounter days D444/445/449 of14 cap, latest streak1. No message to Hedra, Arden deferred. Next scheme D45309, then D45520:30 absent signals. Existing historical synchronization backlog blocks overlapping owner sync.",
+      "before": "D446 dawn departure, stocks15/20.",
+      "after": "D450 dawn LR4/6 stocks3/4.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "data/characters/events.csv",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ]
+}
