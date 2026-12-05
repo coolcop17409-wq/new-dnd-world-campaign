@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001",
+  "base_commit": "56c586017123fd77880dadc4b2c5f41356b7cd7a",
+  "source_checkpoint": "D441-1430-THORNMERE-GAUGE-NOTCHES-MATCH-HARROWDELVE-V-DECISION-001",
+  "destination_checkpoint": "D441-1440-THORNMERE-FENAR-HOME-ROUTE-FAMILY-QUESTION-DEPARTURE-PENDING-001",
+  "source_evidence": "Exact V 'I agree. Now if we are done in this town, Fenar? Do you want to lead the way?' agrees Harrowdelve should be the first destination on a later Arden visit, not an immediate intercontinental commitment, and invites Fenar to lead the already agreed next visit to her home. D441~14:30–14:40, Mara happily finishes the present collection inquiry, thanks keeper and retains her working notes; original rubbing/entry remain in collection. V/Mara/Cirren reunite with Fenar and four healthy horses outside. Fenar accepts leadership excitedly; familiar with her own route from earlier independent travel, describes taking northern roads toward Ilvaran's outer basins and then familiar wooded ridge paths to Raukhar's Rest rather than assuming capital or restricted inner-sanctuary access. Based on atlas approximate regional locations Thornmere(1089,227), Raukhar's Rest(1139,173), Orsaven(1129,241), and established Thornmere–Orsaven ten-day ordinary road leg, DM estimates roughly 18–24 traveling days with winding mountain paths and ordinary permissions; this is provisional planning, not surveyed distance or promised arrival. Ten days of current stocks require routine replenishment along the inhabited road before shortage; no fixed toll, secured accommodation or passage permission invented, no purchases or resource expenditure. Fenar volunteers to introduce her family and asks what V would like her to tell Hedra about the House they are building, with affection and pride, not an oath or binding promise. She leads party toward northern road exit within town; stop before actual overland travel occurrence draw, no mileage or travel day consumed. V may answer naturally, then continue the chosen journey without requiring repeated acceptance. No new family news, hazard, advance contact or compulsory service. Existing source basis Fenar roleplay family canon, world/politics/geography-seats.md, elves-underdark.md, atlas approximate regional pins, prep/dm-only/dm-standing-story-directions.md 'The people who answer' and hook fenar-signals. All full party counters unchanged, purse3564gp5sp1cp, rations30/feed40, LR1/6, helm3/3, four horses healthy. Next timed scheme Caul D44120:30; no eligible new signal or elapsed review before 14:40. Owner sync backlog remains; no overlapping boundary.",
+  "pending_action": "D441~14:40 Thornmere northern road approach. Collection inquiry complete, notes with Mara; V agrees Harrowdelve first when later Arden visit undertaken. Fenar accepts leading already agreed Raukhar's Rest visit, describes northern roads into Ilvaran then ridge paths, provisional18–24 travel days, resupply en route, no asserted exact passage or toll. Party reunited with four horses. Fenar asks V what she should tell Hedra about House Vaishnavi they are building. No actual overland departure/occurrence roll yet, next V response or travel. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6, purse3564gp5sp1cp stocks30/40; four horses healthy. Next Caul D44120:30, Stormhold D44209. Arden deferred. V dice delegated. Owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Willing companion dialogue, route planning and ordinary movement within town only, no overland day or uncertain check."
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001",
+        "day": 441,
+        "region": "thornmere",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "closure",
+          "planning",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Current successful comparison completed; V confirms later Harrowdelve priority, existing Arden postponement remains."
+          },
+          {
+            "arc": "fenar",
+            "outcome": "progress",
+            "event": "D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001",
+            "reason": "Accepted home visit moves to concrete Fenar-led route planning and willing personal conversation about her grandmother and the House."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "other-opening",
+            "reason": "Fenar's already accepted family visit is the present focus; no actual Orsaven guild access."
+          },
+          {
+            "arc": "covenant",
+            "outcome": "ineligible",
+            "reason": "No separate dispatch archive visit or custodian contact."
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001",
+      "accepted": true,
+      "evidence": "Exact V 'I agree. Now if we are done in this town, Fenar? Do you want to lead the way?' agrees Harrowdelve should be the first destination on a later Arden visit, not an immediate intercontinental commitment, and invites Fenar to lead the already agreed next visit to her home. D441~14:30–14:40, Mara happily finishes the present collection inquiry, thanks keeper and retains her working notes; original rubbing/entry remain in collection. V/Mara/Cirren reunite with Fenar and four healthy horses outside. Fenar accepts leadership excitedly; familiar with her own route from earlier independent travel, describes taking northern roads toward Ilvaran's outer basins and then familiar wooded ridge paths to Raukhar's Rest rather than assuming capital or restricted inner-sanctuary access. Based on atlas approximate regional locations Thornmere(1089,227), Raukhar's Rest(1139,173), Orsaven(1129,241), and established Thornmere–Orsaven ten-day ordinary road leg, DM estimates roughly 18–24 traveling days with winding mountain paths and ordinary permissions; this is provisional planning, not surveyed distance or promised arrival. Ten days of current stocks require routine replenishment along the inhabited road before shortage; no fixed toll, secured accommodation or passage permission invented, no purchases or resource expenditure. Fenar volunteers to introduce her family and asks what V would like her to tell Hedra about the House they are building, with affection and pride, not an oath or binding promise. She leads party toward northern road exit within town; stop before actual overland travel occurrence draw, no mileage or travel day consumed. V may answer naturally, then continue the chosen journey without requiring repeated acceptance. No new family news, hazard, advance contact or compulsory service. Existing source basis Fenar roleplay family canon, world/politics/geography-seats.md, elves-underdark.md, atlas approximate regional pins, prep/dm-only/dm-standing-story-directions.md 'The people who answer' and hook fenar-signals. All full party counters unchanged, purse3564gp5sp1cp, rations30/feed40, LR1/6, helm3/3, four horses healthy. Next timed scheme Caul D44120:30; no eligible new signal or elapsed review before 14:40. Owner sync backlog remains; no overlapping boundary.",
+      "before": "Thornmere collection match, V next choice.",
+      "after": "Harrowdelve later priority confirmed, Fenar takes lead in onward route planning, family conversation and departure pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/quests.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
