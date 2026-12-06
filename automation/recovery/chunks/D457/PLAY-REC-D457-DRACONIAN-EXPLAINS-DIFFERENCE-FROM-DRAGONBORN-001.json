@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001",
+  "base_commit": "12d83bc3ae3ecc5dc6c0c9c36dc768435a341c53",
+  "source_checkpoint": "D457-1101-SILARETH-RIDGE-DRACONIANS-SELF-IDENTIFY-V-DECISION-001",
+  "destination_checkpoint": "D457-1102-SILARETH-RIDGE-DRACONIAN-DIFFERENCE-EXPLAINED-V-DECISION-001",
+  "source_evidence": "Exact V 'Oo what is the difference?' asks the two visible foragers to explain their distinction from dragonborn. D457~11:02 Silareth ridge trail. The speaking draconian explains in Common that they are a distinct kind, not simply dragonborn with an unusual pair of wings; while their scales and draconic features are similar, wings are ordinary among their own kind and used to glide, not for sustained flight. He distinguishes his own people from the dragonborn clans without asserting ancestry or faction affiliation, and says he cannot answer whether their distant origins are connected. Second forager remains relaxed. This is voluntary self-description consistent with prior identification and fixed FTD Draconian Mage glide mechanics; no assertion of imported Dragonlance creation history, no universal claims about other draconians or dragonborn mutations, no new origin, named settlement, political allegiance, or secret discovered. Cirren listens with interest. No further V speech/action, no uncertain task, roll, spell, resource use, movement, or material elapsed time. Two peaceful draconian mages remain ~70ft ahead, road passable. All counters unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36, four healthy horses. D457 encounter day6/14 streak1, full day debit/rest pending; no second occurrence. Approx3–9 travel days remaining. Next timed scheme D46209 or signal, no changed trigger. Hedra invitation undelivered, Arden deferred, dice delegated, owner posting backlog remains.",
+  "pending_action": "D457~11:02 Silareth Ridges. V asks difference from dragonborn; forager explains distinct kind with ordinary gliding wings and similar draconic features, cannot establish distant ancestry. Two peaceful foragers ~70ft ahead, path clear, party mounted. Await V's next speech/action. No initiative or roll. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6, purse3539gp0sp1cp stocks27/36 four healthy horses; event days6/14 streak1, D457 debit/rest pending. Approx3–9 days remaining. Next foundry D46209 or signal; Hedra invitation undelivered; Arden deferred. Dice delegated; owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary explanation in an ongoing peaceful conversation."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing the same forager encounter; no new quest opening or progress.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D457-DRACONIAN-FORAGER-DESCRIBES-KIND-AND-GLIDING-001",
+      "accepted": true,
+      "evidence": "Exact V 'Oo what is the difference?' asks the two visible foragers to explain their distinction from dragonborn. D457~11:02 Silareth ridge trail. The speaking draconian explains in Common that they are a distinct kind, not simply dragonborn with an unusual pair of wings; while their scales and draconic features are similar, wings are ordinary among their own kind and used to glide, not for sustained flight. He distinguishes his own people from the dragonborn clans without asserting ancestry or faction affiliation, and says he cannot answer whether their distant origins are connected. Second forager remains relaxed. This is voluntary self-description consistent with prior identification and fixed FTD Draconian Mage glide mechanics; no assertion of imported Dragonlance creation history, no universal claims about other draconians or dragonborn mutations, no new origin, named settlement, political allegiance, or secret discovered. Cirren listens with interest. No further V speech/action, no uncertain task, roll, spell, resource use, movement, or material elapsed time. Two peaceful draconian mages remain ~70ft ahead, road passable. All counters unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36, four healthy horses. D457 encounter day6/14 streak1, full day debit/rest pending; no second occurrence. Approx3–9 travel days remaining. Next timed scheme D46209 or signal, no changed trigger. Hedra invitation undelivered, Arden deferred, dice delegated, owner posting backlog remains.",
+      "before": "Forager identified as draconian; V asks distinction.",
+      "after": "Forager explains distinction and knowledge limits; next V action pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
