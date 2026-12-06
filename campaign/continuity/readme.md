@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MARKET-D462-20261206 | worker=shops | operation_ids=ADMIN-MARKET-D462-20261206-01;PREP-RAUKHARS-REST-D462-RURAL-FIRST-001 | acquired_UTC=2026-12-06T14:01:50Z | heartbeat_UTC=2026-12-06T14:01:50Z | expires_UTC=2026-12-06T14:11:50.000Z | recovery=trackers/csv/magic-shops/events.csv
+CAMPAIGN_WRITER | state=IDLE | previous_token=MARKET-D462-20261206 | released_UTC=2026-12-06T14:05:26Z | owner_commit=975ffe397960ae81b13ee6f9550bedee0c6b557d | recovery=trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261206-01
