@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "through_day": 453,
+  "through_day": 461,
   "source_checkpoint_day": 230,
   "periods": [
     {
@@ -63,13 +63,13 @@
       "end_day": 541,
       "due_day": 542,
       "liability_id": "BT-TAX-452",
-      "through_day": 453,
-      "actual_income_gp": "159.50",
-      "actual_expenses_gp": "80.97",
-      "management_payroll_gp": "14.00",
-      "upkeep_gp": "3.57",
-      "taxable_base_gp": "60.96",
-      "assessment_estimate_gp": "6.10",
+      "through_day": 461,
+      "actual_income_gp": "308.50",
+      "actual_expenses_gp": "173.19",
+      "management_payroll_gp": "70.00",
+      "upkeep_gp": "17.86",
+      "taxable_base_gp": "47.45",
+      "assessment_estimate_gp": "4.75",
       "period_closed": false
     },
     {

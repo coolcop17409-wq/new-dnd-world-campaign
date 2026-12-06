@@ -99,6 +99,6 @@ A new `tax_adjustment_before_event` can name an original same-day tax adjustment
 
 Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi ancestral seat. From receipt of V’s instructions on Day373 she may use available capital and realized receipts for either site, after actual obligations. Record site-specific expenses, assets, earnings and balanced internal allocations. Other estates and third-party assets stay separate. The Exchange accepted V’s 1,000 gp on Day368 and paid Hessa on Day373. The D383 steward report confirms receipt and the three submitted Crown field inspections. See data/estate/operational-checkpoint.csv under D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001 and D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001.
 
-## Day 454 estate posting cutoff
+## Day 462 estate posting cutoff
 
-Days through 453 are closed. The Day 454 cutoff is 07:00. The seven `D454-COVERAGE-` entries in `operational-checkpoint.csv` give account balances and open order IDs. Add `-454` to an order ID to find its dates, terms and next action. `D454-EST-PORTFOLIO` tracks operating lines and development. `D451-WT-RECEIPTS` owns actual Tower tenders and Day 458 installments. `D454-BT-DUPLICATE-FREIGHT-AUTH` identifies the seven corrected Garran charges and the two corresponding tax adjustments.
+All seven estate accounts close through Day 461. Day 462 includes activity through 11:00. The `D462-COVERAGE-` rows in `operational-checkpoint.csv` index open orders and retention already resolved at intake. Append `-462` to an order ID for its dates and terms. `D462-EST-PORTFOLIO` and the seven `D462-LINES-` rows index continuing work. `D458-WT-INSTALLMENT-RETURNS` lists the actual Tower tenders.

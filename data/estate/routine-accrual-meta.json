@@ -1,8 +1,8 @@
 {
-  "last_confirmed_closed_day": 453,
+  "last_confirmed_closed_day": 461,
   "source_opening_day": 182,
-  "evidence": "D454-COVERAGE-Blackthorn; D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
-  "last_accounted_day": 453,
-  "open_day": 454,
-  "open_day_activity": "Day454 07:00; before daytime service, customer release, shifts or close. Future slots stay unearned."
+  "evidence": "D462-COVERAGE-Blackthorn; D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "last_accounted_day": 461,
+  "open_day": 462,
+  "open_day_activity": "Morning through 11:00: North Quay inspection, custody and customer desks, short collections and warranty work. No full Day462 shift, production close or overnight fee."
 }
