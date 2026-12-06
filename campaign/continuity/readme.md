@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=EST-D462-20261206 | released_UTC=2026-12-06T11:04:57+00:00 | owner_commit=e3f7a170e54cd67fb802e54436aa6aee8aead7e5 | recovery=data/estate/operational-checkpoint.csv#D462-EST-VERIFY
+CAMPAIGN_WRITER | state=ACTIVE | token=QUEST-D462-20261206 | scope=quests D454–462 delivery and preparation | heartbeat_UTC=2026-12-06T12:10:31.000Z | expires_UTC=2026-12-06T12:20:31.000Z
