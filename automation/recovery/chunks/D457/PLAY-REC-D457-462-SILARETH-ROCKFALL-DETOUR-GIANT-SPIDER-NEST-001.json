@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+  "base_commit": "3869b2ac5bcc9ffaa4310a0423de45964d46468d",
+  "source_checkpoint": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
+  "destination_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "source_evidence": "Exact V 'Continue' authorizes continuing the already agreed Fenar-led safe homeward route, after peaceful draconian farewell. D45711:04 onward: ride past the two peaceful foragers without further engagement; full D457 day and quiet qualifying wilderness night, skip additional occurrence because D457 already had one. LR5→6 at D458 dawn, completed LR resets0, all full HP/HD/features/slots/helm3/3 and stones ready, no excess recharge. D458 day79/night55 quiet under remote ridge thresholds day1–40/night1–30. D459 day37 triggers, category67 environment. Engine actually executed against verified pins dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319; catalogue f64380b3d286138358a22557f8cebd8d064677d0; policy e8fa2e59aeddb548d02b28434ca6f47766693f30; initial generic context lacked any environment fact and returned zero eligible families, no family die drawn. Grounded the actual steep wooded mountain trail's loose scree and unstable slopes before drawing any identity; same category and occurrence retained, no reroll. Frozen D459 context country Ilvaran continent Orath region 'Ilvaran Silareth Ridges homeward trail D459', worldRefs geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e, D450–454 entry, Fenar-led path; forest/hill/mountain, temperate day, water none, facts open_flight/unstable_slope, admissions/population empty, recentFamilies role:independent_armed_company/social:household_travelers/discovery:natural_formation/social:trade_caravan/social:patrol_veterans/draconian mage|ftd; recentSituations escort fights to extract wounded, travelers share local custom, unusual natural formation, traveling merchants exchange route information, routine patrol, foraging; recentThemes rescue_recovery,travelers share local custom,natural_formation,trade information,routine patrol,foraging. Re-executed engine, audit3809 profiles accounted, zero exact profiles appropriate for scenario-only environment, single family slope_or_rock range1–3 deterministic; d3 situation failed slope1/rockfall2/unstable earthwork3, genuine face2. D459 late morning a short section of exposed ridge track ahead is struck and blocked by natural loose rock falling from uphill; party sees/hears it from safe firm ground before approaching, no attack or damage roll. Fenar recognizes an older wooded lower trail around the affected stretch, accessible with horses led where needed. Uses already delegated safe ordinary navigation to take this alternative rather than risk an active rockfall; approximately half a day's extra route time, no forced march, fee, damage, uncertain task or additional roll. This is a different locality from the prepared family refuge, no frost or known Raukhar household emergency signal. D459 quiet camp, skip night occurrence. D460 day93/night100, D461 day46/night82 all quiet. Five full days D457–461 consume 15 rations/20 feed (27→12,36→16). Four completed wilderness rest nights after D458 full LR, LR4/6 D462 dawn; all ordinary full resource counters unchanged. Purse3539gp0sp1cp, four healthy horses; no further purchases or expenses. Encounter day7/14 after D459; D460/461 quiet reset streak. Original route estimate remains bounded, D462 final familiar approach within 18–24 travel-date planning range plus detour; no exact surveyed mileage.\n\nPRIVATE D46209:00, after D455 prepared narrow valuation offer, claimant independently elects to deliver it rather than leave it indefinitely at desk. Uses ordinary local professional contact in the established northern Veyran remount-market locality, approaches widowed founder and actually shows the existing written terms: family pattern and remains reserved to her, independent valuation of identifiable fixed machinery. Founder willingly reads the proposed terms, retains her own decisions, says she wants caretaker's advice on safe exterior inspection before agreeing to a valuation or access; no accepted contract, valuator hire, price, expenditure, inspection, entrance, warder action, restart or disposition of remains/pattern. Claimant leaves a copy with her by consent, holds own counterpart. This is a bounded new private contact between established local actors, no contested check, no report reaches V, no magical knowledge. Next check D46909 or actual foundry-access/claimant-contact.\n\nD462 day13 triggers remote day1–40, category19 monster. Actual pinned engine execution dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319; catalogue f64380b3d286138358a22557f8cebd8d064677d0; policy e8fa2e59aeddb548d02b28434ca6f47766693f30, context {\"region\":\"Ilvaran Silareth Ridges final homeward approach D462\",\"country\":\"Ilvaran\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e\",\"D450–454 accepted Ilvaran entry\",\"Fenar-led familiar mountain path to Raukhar's Rest\"],\"habitats\":[\"forest\",\"hill\",\"mountain\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"open_flight\",\"unstable_slope\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"social:household_travelers\",\"discovery:natural_formation\",\"social:trade_caravan\",\"social:patrol_veterans\",\"draconian mage|ftd\",\"environment:slope_or_rock\"],\"recentSituations\":[\"travelers share local custom\",\"unusual natural formation\",\"traveling merchants exchange route information\",\"routine patrol\",\"foraging for suitable food\",\"rockfall\"],\"recentThemes\":[\"travelers share local custom\",\"natural_formation\",\"trade information\",\"routine patrol\",\"foraging\",\"rockfall\"]}, audit3809 accounted,196/196 exact eligible reachable. Frozen d281 family face132 range132–134 Giant Spider|MM; situation d12 1–3 stalking/feeding conditional,4–5 hostile attack,6–7 contest feeding territory conditional,8–9 crossing conditional,10–11 defending resting place/young conditional,12 moving away conditional. Actual face10. Fix conditional defensive behavior (not yet hostile), no severity. Grouping fixed before topology: solitary or small cluster of adult giant spiders defending adjacent webs and an egg sac in sheltered wooded mountain ravine; room for at most3 adults, min1/max3 sameFamilyMix=true pairings=[], no other species or colony. Exact variant and source singleton deterministic, topology d6 solo1–3/uniform4–6 face5, uniform form d2 two=1/three=2 face2, support version singleton Giant Spider|MM ×3. Verified exact 2014 MM328 profile upstream ref59e39dfbedd660ddaa044eed05972fe52c1b1f0c blob ea2a16def25116746411fa1de80c346444228759. All Large beasts AC14 HP26 each speed30 climb30 STR14 DEX16 CON12 INT2 WIS11 CHA4 Stealth+7 PP10 blindsight10 darkvision60, spider climb, web sense, web walker; Bite +5 reach5 1d8+3 piercing plus DC11 Con save 2d8 poison (half success; poison reducing to0 stable poisoned1h and paralyzed while so poisoned). Web ranged+5 30/60 restraint, action DC12 Strength check or destroy AC10 HP5 vulnerable fire immune bludgeoning/poison/psychic, recharge5–6. All webs ready, no spent reaction/conditions or surprise. Site fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event. Offscreen review through D46211 includes actual foundry review; residual historical seat/Wayfarer handoff holds remain, no new estate signal assumed. All resources V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; all LR4/6; purse3539gp0sp1cp, stocks12/16. Four horses. Arden deferred Harrowdelve first; V dice delegated. Owner synchronization backlog prevents overlapping boundary.",
+  "pending_action": "D462~11:00 Silareth Ridges, roughly half-day direct trail from Raukhar's Rest. Completed five days D457–461; full LR D458 dawn; rockfall D459 bypassed using Fenar's delegated safe route; no injuries. Three visible giant spiders guarding webs/nest across final trail, nearest~50ft, party stopped before web. Fixed roster/layout in source_evidence. No initiative, no attack, no further chosen movement. Fenar knows possible longer bypass but clearance unverified; await V approach decision. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR4/6 all, purse3539gp0sp1cp stocks12/16 four healthy horses. Event days8/14 streak1, D462 debit/rest pending, no night encounter roll. Hedra invitation undelivered, no home arrival yet, Arden deferred. Next foundry D46909 or actual signal. Dice delegated; owner sync backlog remains.",
+  "depends_on": [
+    "PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "8bc635075a28885a87c86df872a7d2c4",
+        "rolls": [
+          {
+            "id": "D458 Silareth ridge day occurrence (1-40)",
+            "sides": 100,
+            "faces": [
+              79
+            ]
+          },
+          {
+            "id": "D458 Silareth ridge night occurrence (1-30)",
+            "sides": 100,
+            "faces": [
+              55
+            ]
+          },
+          {
+            "id": "D459 Silareth ridge day occurrence (1-40)",
+            "sides": 100,
+            "faces": [
+              37
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "62928a70e132f680dbb2e4b7cb0f4c6b",
+        "rolls": [
+          {
+            "id": "D459 ridge daytime category (1–42 monster,43–59 humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              67
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "ab3c1b0af7c78c8913a9d028f8bf6ab9",
+        "rolls": [
+          {
+            "id": "D459 slope or rock situation",
+            "sides": 3,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "995e2efa37cc66575d7cdbe6a9cac505",
+        "rolls": [
+          {
+            "id": "D460 Silareth ridge day occurrence (1-40)",
+            "sides": 100,
+            "faces": [
+              93
+            ]
+          },
+          {
+            "id": "D460 Silareth ridge night occurrence (1-30)",
+            "sides": 100,
+            "faces": [
+              100
+            ]
+          },
+          {
+            "id": "D461 Silareth ridge day occurrence (1-40)",
+            "sides": 100,
+            "faces": [
+              46
+            ]
+          },
+          {
+            "id": "D461 Silareth ridge night occurrence (1-30)",
+            "sides": 100,
+            "faces": [
+              82
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a776f87be7d438fe48475ebebc99603d",
+        "rolls": [
+          {
+            "id": "D462 final Silareth ridge approach day occurrence (1-40)",
+            "sides": 100,
+            "faces": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "a898d2784a1b162692bc6ad28c034cb5",
+        "rolls": [
+          {
+            "id": "D462 ridge daytime category (1–42 monster,43–59 humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "01d04d267729ab1d75c9911d7c0b0034",
+        "rolls": [
+          {
+            "id": "D462 final ridge monster family",
+            "sides": 281,
+            "faces": [
+              132
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "c92f4d73c420d97d2d83edb91f57e627",
+        "rolls": [
+          {
+            "id": "D462 giant spider situation",
+            "sides": 12,
+            "faces": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "c79da3035051506698d633b1077d7cb2",
+        "rolls": [
+          {
+            "id": "D462 giant spider topology (1–3 solo,4–6 uniform)",
+            "sides": 6,
+            "faces": [
+              5
+            ]
+          },
+          {
+            "id": "D462 giant spider uniform count (1 two,2 three)",
+            "sides": 2,
+            "faces": [
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D462T11:00",
+    "signals": [
+      "claimant-contact"
+    ],
+    "checks": [
+      {
+        "scheme": "foundry-restart",
+        "at": "D462T09:00",
+        "previous": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001/1",
+        "outcome": "acted",
+        "basis": "PRIVATE D46209:00, after D455 prepared narrow valuation offer, claimant independently elects to deliver it rather than leave it indefinitely at desk. Uses ordinary local professional contact in the established northern Veyran remount-market locality, approaches widowed founder and actually shows the existing written terms: family pattern and remains reserved to her, independent valuation of identifiable fixed machinery. Founder willingly reads the proposed terms, retains her own decisions, says she wants caretaker's advice on safe exterior inspection before agreeing to a valuation or access; no accepted contract, valuator hire, price, expenditure, inspection, entrance, warder action, restart or disposition of remains/pattern. Claimant leaves a copy with her by consent, holds own counterpart. This is a bounded new private contact between established local actors, no contested check, no report reaches V, no magical knowledge. Next check D46909 or actual foundry-access/claimant-contact.",
+        "event_id": "D462-FOUNDRY-CLAIMANT-PRESENTS-NARROW-VALUATION-OFFER-001",
+        "next_check": "D469T09:00",
+        "wake_on": [
+          "foundry-access",
+          "claimant-contact"
+        ]
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+        "day": 462,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Chosen homeward travel, family not yet contacted."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden deferred."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Orsaven contact unavailable."
+          },
+          {
+            "arc": "il-outer",
+            "outcome": "ineligible",
+            "reason": "No actual prepared market/healer contact."
+          },
+          {
+            "arc": "il-capital",
+            "outcome": "ineligible",
+            "reason": "Not at Ilarath."
+          }
+        ]
+      },
+      {
+        "event": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+        "day": 462,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate defensive nest encounter on homeward path, no family or Ina contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Immediate travel obstacle and Arden deferred."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate travel obstacle, no guild access."
+          }
+        ],
+        "untracked": [
+          "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+      "accepted": true,
+      "evidence": "Exact V 'Continue' authorizes continuing the already agreed Fenar-led safe homeward route, after peaceful draconian farewell. D45711:04 onward: ride past the two peaceful foragers without further engagement; full D457 day and quiet qualifying wilderness night, skip additional occurrence because D457 already had one. LR5→6 at D458 dawn, completed LR resets0, all full HP/HD/features/slots/helm3/3 and stones ready, no excess recharge. D458 day79/night55 quiet under remote ridge thresholds day1–40/night1–30. D459 day37 triggers, category67 environment. Engine actually executed against verified pins dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319; catalogue f64380b3d286138358a22557f8cebd8d064677d0; policy e8fa2e59aeddb548d02b28434ca6f47766693f30; initial generic context lacked any environment fact and returned zero eligible families, no family die drawn. Grounded the actual steep wooded mountain trail's loose scree and unstable slopes before drawing any identity; same category and occurrence retained, no reroll. Frozen D459 context country Ilvaran continent Orath region 'Ilvaran Silareth Ridges homeward trail D459', worldRefs geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e, D450–454 entry, Fenar-led path; forest/hill/mountain, temperate day, water none, facts open_flight/unstable_slope, admissions/population empty, recentFamilies role:independent_armed_company/social:household_travelers/discovery:natural_formation/social:trade_caravan/social:patrol_veterans/draconian mage|ftd; recentSituations escort fights to extract wounded, travelers share local custom, unusual natural formation, traveling merchants exchange route information, routine patrol, foraging; recentThemes rescue_recovery,travelers share local custom,natural_formation,trade information,routine patrol,foraging. Re-executed engine, audit3809 profiles accounted, zero exact profiles appropriate for scenario-only environment, single family slope_or_rock range1–3 deterministic; d3 situation failed slope1/rockfall2/unstable earthwork3, genuine face2. D459 late morning a short section of exposed ridge track ahead is struck and blocked by natural loose rock falling from uphill; party sees/hears it from safe firm ground before approaching, no attack or damage roll. Fenar recognizes an older wooded lower trail around the affected stretch, accessible with horses led where needed. Uses already delegated safe ordinary navigation to take this alternative rather than risk an active rockfall; approximately half a day's extra route time, no forced march, fee, damage, uncertain task or additional roll. This is a different locality from the prepared family refuge, no frost or known Raukhar household emergency signal. D459 quiet camp, skip night occurrence. D460 day93/night100, D461 day46/night82 all quiet. Five full days D457–461 consume 15 rations/20 feed (27→12,36→16). Four completed wilderness rest nights after D458 full LR, LR4/6 D462 dawn; all ordinary full resource counters unchanged. Purse3539gp0sp1cp, four healthy horses; no further purchases or expenses. Encounter day7/14 after D459; D460/461 quiet reset streak. Original route estimate remains bounded, D462 final familiar approach within 18–24 travel-date planning range plus detour; no exact surveyed mileage.",
+      "before": "D457 farewell, LR5/6 stocks27/36.",
+      "after": "D462 dawn after safe detour, LR4/6 stocks12/16, full resources.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D462-FOUNDRY-CLAIMANT-PRESENTS-NARROW-VALUATION-OFFER-001",
+      "accepted": true,
+      "evidence": "PRIVATE D46209:00, after D455 prepared narrow valuation offer, claimant independently elects to deliver it rather than leave it indefinitely at desk. Uses ordinary local professional contact in the established northern Veyran remount-market locality, approaches widowed founder and actually shows the existing written terms: family pattern and remains reserved to her, independent valuation of identifiable fixed machinery. Founder willingly reads the proposed terms, retains her own decisions, says she wants caretaker's advice on safe exterior inspection before agreeing to a valuation or access; no accepted contract, valuator hire, price, expenditure, inspection, entrance, warder action, restart or disposition of remains/pattern. Claimant leaves a copy with her by consent, holds own counterpart. This is a bounded new private contact between established local actors, no contested check, no report reaches V, no magical knowledge. Next check D46909 or actual foundry-access/claimant-contact.",
+      "before": "D455 narrow offer prepared, undelivered.",
+      "after": "Offer delivered to widow, no agreement or inspection; next review.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv",
+        "prep/dm-only/npcs/schemes.csv"
+      ]
+    },
+    {
+      "event_id": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+      "accepted": true,
+      "evidence": "D462 day13 triggers remote day1–40, category19 monster. Actual pinned engine execution dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319; catalogue f64380b3d286138358a22557f8cebd8d064677d0; policy e8fa2e59aeddb548d02b28434ca6f47766693f30, context {\"region\":\"Ilvaran Silareth Ridges final homeward approach D462\",\"country\":\"Ilvaran\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e\",\"D450–454 accepted Ilvaran entry\",\"Fenar-led familiar mountain path to Raukhar's Rest\"],\"habitats\":[\"forest\",\"hill\",\"mountain\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"open_flight\",\"unstable_slope\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"social:household_travelers\",\"discovery:natural_formation\",\"social:trade_caravan\",\"social:patrol_veterans\",\"draconian mage|ftd\",\"environment:slope_or_rock\"],\"recentSituations\":[\"travelers share local custom\",\"unusual natural formation\",\"traveling merchants exchange route information\",\"routine patrol\",\"foraging for suitable food\",\"rockfall\"],\"recentThemes\":[\"travelers share local custom\",\"natural_formation\",\"trade information\",\"routine patrol\",\"foraging\",\"rockfall\"]}, audit3809 accounted,196/196 exact eligible reachable. Frozen d281 family face132 range132–134 Giant Spider|MM; situation d12 1–3 stalking/feeding conditional,4–5 hostile attack,6–7 contest feeding territory conditional,8–9 crossing conditional,10–11 defending resting place/young conditional,12 moving away conditional. Actual face10. Fix conditional defensive behavior (not yet hostile), no severity. Grouping fixed before topology: solitary or small cluster of adult giant spiders defending adjacent webs and an egg sac in sheltered wooded mountain ravine; room for at most3 adults, min1/max3 sameFamilyMix=true pairings=[], no other species or colony. Exact variant and source singleton deterministic, topology d6 solo1–3/uniform4–6 face5, uniform form d2 two=1/three=2 face2, support version singleton Giant Spider|MM ×3. Verified exact 2014 MM328 profile upstream ref59e39dfbedd660ddaa044eed05972fe52c1b1f0c blob ea2a16def25116746411fa1de80c346444228759. All Large beasts AC14 HP26 each speed30 climb30 STR14 DEX16 CON12 INT2 WIS11 CHA4 Stealth+7 PP10 blindsight10 darkvision60, spider climb, web sense, web walker; Bite +5 reach5 1d8+3 piercing plus DC11 Con save 2d8 poison (half success; poison reducing to0 stable poisoned1h and paralyzed while so poisoned). Web ranged+5 30/60 restraint, action DC12 Strength check or destroy AC10 HP5 vulnerable fire immune bludgeoning/poison/psychic, recharge5–6. All webs ready, no spent reaction/conditions or surprise. Site fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event. Offscreen review through D46211 includes actual foundry review; residual historical seat/Wayfarer handoff holds remain, no new estate signal assumed. All resources V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; all LR4/6; purse3539gp0sp1cp, stocks12/16. Four horses. Arden deferred Harrowdelve first; V dice delegated. Owner synchronization backlog prevents overlapping boundary.",
+      "before": "Final approach, daytime encounter pending.",
+      "after": "Three spiders and defensive nest visible, approach decision pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md"
+      ]
+    }
+  ]
+}
