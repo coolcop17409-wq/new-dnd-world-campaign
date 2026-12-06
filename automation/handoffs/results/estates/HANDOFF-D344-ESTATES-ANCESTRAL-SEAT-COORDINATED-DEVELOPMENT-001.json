@@ -2,19 +2,19 @@
   "request_id": "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001",
   "lane": "estates",
   "status": "partial",
-  "source_commit": "5cbb8f1e41cbf315a2cd086bc6840b67ec828d04",
-  "verified_commit": "949d7c85334dd413a9a06b88538cb4b5ccad4e57",
-  "summary": "Hessa coordinated a qualified exterior survey. The first survey was inconclusive. The custodian consented to temporary instruments, a second crew measurement isolated the archive-eave seam, and the four-day repair passed its Day446 anchorage and wetting test. Actual shared-fund spend was 86gp, comprising 50gp of survey work and 36gp of capital work.",
+  "source_commit": "b0906fe0326cdf36d6778d04f70402e34d748713",
+  "verified_commit": "e3f7a170e54cd67fb802e54436aa6aee8aead7e5",
+  "summary": "The alternate cart-alignment search found no instrument permitting a survey. Hessa’s pedestrian inspection found a loose tread at the external shelter. The qualified pair undertook the 10gp repair D460. The tread rocked during wet-load acceptance D461. The pair re-seated it under warranty by D462 11:00; one edge is still marked off. The rest of the tested facilities remain within their prior scope.",
   "owner_refs": [
-    "data/estate/operational-checkpoint.csv#D430-AS-SPECIALIST-MOBILIZATION",
-    "data/estate/operational-checkpoint.csv#D437-AS-SPECIALIST-REPORT",
-    "data/estate/operational-checkpoint.csv#D438-AS-SIGHTLINE-CONSENT",
-    "data/estate/operational-checkpoint.csv#D441-AS-SEAM-SCOPE",
     "data/estate/operational-checkpoint.csv#D446-AS-SEAM-ACCEPT",
-    "data/estate/operational-checkpoint.csv#D454-COVERAGE-Silverward-Ancestral-Seat",
-    "data/estate/fixed-assets.csv#D446-AS-EXTERNAL-SEAM",
-    "data/estate/events.csv#D442-AS-SEAM-WORK-PAID"
+    "data/estate/operational-checkpoint.csv#D455-AS-ALTERNATE-RECORDS",
+    "data/estate/operational-checkpoint.csv#D458-AS-REGISTRY-RETURN",
+    "data/estate/operational-checkpoint.csv#D459-AS-THRESHOLD-QUOTE",
+    "data/estate/operational-checkpoint.csv#D461-AS-THRESHOLD-TEST",
+    "data/estate/operational-checkpoint.csv#D462-AS-THRESHOLD-WARRANTY",
+    "data/estate/events.csv#D460-AS-THRESHOLD-REPAIR",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Silverward-Ancestral-Seat"
   ],
-  "blocker": "The accepted measurement releases only the repaired exterior seam. The residential interior and remaining roof lack safe structural access. The existing cart-approach refusal still stands.",
-  "next_trigger": "Hessa maintains the accepted exterior work. A new externally measurable defect or lawful safe access for a wider survey reopens the next repair. Voss pursues a materially changed consenting route for the cart survey. Existing public-access handoff awaits its matching Atlas ACK."
+  "blocker": "Affected edge needs a witnessed dry and wet load test after bedding settles. The separate cart route still lacks permission; no larger interior or archive habitation release.",
+  "next_trigger": "Hessa and the qualified works pair can retest the repaired edge D462 afternoon. Remove the local barrier only after loaded passage stays stable and the common way stays clear. Voss needs an alternate parcel instrument or new holder permission for a cart survey."
 }

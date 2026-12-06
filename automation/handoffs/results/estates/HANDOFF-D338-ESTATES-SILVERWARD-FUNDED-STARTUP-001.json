@@ -2,19 +2,18 @@
   "request_id": "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
   "lane": "estates",
   "status": "partial",
-  "source_commit": "5cbb8f1e41cbf315a2cd086bc6840b67ec828d04",
-  "verified_commit": "949d7c85334dd413a9a06b88538cb4b5ccad4e57",
-  "summary": "Hessa collected 145.20gp on 45 hall/tether bookings. Nine remain signed. The holder declined broader engineering, then allowed records comparison and a removable external gauge. The qualified pair installed it for 8gp and completed two witnessed readings. The Day452 report is in transit. The shared fund holds 860gp after actual site work and payroll.",
+  "source_commit": "b0906fe0326cdf36d6778d04f70402e34d748713",
+  "verified_commit": "e3f7a170e54cd67fb802e54436aa6aee8aead7e5",
+  "summary": "Hessa collected 36.40gp on 13 fulfilled hall/tether bookings. Eleven remain signed. The D452 gauge report reached the holder D455. On D458 Hessa received the reply that no shareable historic high-water series was identified and sent a narrower storm-observation proposal. Shared fund: 853.80gp cash, 5gp accrued obligations, 848.80gp available.",
   "owner_refs": [
-    "data/estate/operational-checkpoint.csv#D430-SW-ENGINEERING-DECISION",
-    "data/estate/operational-checkpoint.csv#D437-SW-RECORDS-ASSENT",
-    "data/estate/operational-checkpoint.csv#D440-SW-RECORDS-RECEIPT",
-    "data/estate/operational-checkpoint.csv#D444-SW-MARKER-AUTHORITY",
-    "data/estate/operational-checkpoint.csv#D448-SW-MARKER-INSTALLED",
     "data/estate/operational-checkpoint.csv#D452-SW-BASELINE-REPORT",
-    "data/estate/operational-checkpoint.csv#D454-COVERAGE-Silverward-Crossing",
+    "data/estate/operational-checkpoint.csv#D455-SW-REPORT-DELIVERED",
+    "data/estate/operational-checkpoint.csv#D458-SW-RECORD-REPLY",
+    "data/estate/operational-checkpoint.csv#D461-SW-STORM-DECISION",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Silverward-Crossing",
+    "data/estate/operational-checkpoint.csv#D462-LINES-Silverward-Crossing",
     "data/estate/fixed-assets.csv#D448-SW-EXTERNAL-MARKER"
   ],
-  "blocker": "The holder permits only specified exterior observation. The gauge measures the surface baseline. Underground access, mineral rights, high-water history and a mineable quantity remain unverified.",
-  "next_trigger": "Day455 earliest receipt of the report by the holder. Hessa seeks historic high-water readings or separately authorized storm observations. Follow actual reply travel and the nine booked carrier contacts."
+  "blocker": "Existing perimeter observation is the only authorized field scope. The holder decided the separate D458 request on D461; at the D462 11:00 cutoff the reply has not reached Hessa. Underground access, mineral rights and recoverable tonnage remain unestablished.",
+  "next_trigger": "D464 earliest actual receipt of the D461 reply. Hessa continues the 11 booked carrier orders and the original gauge mandate. Any broader site work requires a changed field condition or new holder permission."
 }
