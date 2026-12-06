@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001",
+  "base_commit": "7b0361e1297a2dd2d4a75492c8785c87d2a07740",
+  "source_checkpoint": "D457-1102-SILARETH-RIDGE-DRACONIAN-DIFFERENCE-EXPLAINED-V-DECISION-001",
+  "destination_checkpoint": "D457-1103-SILARETH-RIDGE-DRACONIAN-TRAVEL-PURPOSE-EXPLAINED-V-DECISION-001",
+  "source_evidence": "Exact V 'I see, what are you doing around these parts?' asks the two existing peaceful draconian foragers about their purpose in the Silareth Ridges. D457~11:03. The speaking draconian voluntarily explains they are traveling independently through the hills toward the inhabited lower valleys, hoping to find paid work, and supplementing their provisions with edible roots and plants rather than exhausting their packed food. His companion jokes about the advantages of descending steep terrain with wings and the inconvenience of climbing back up. They have no current employer, do not request aid or work from V, and have not identified a particular destination, homeland, clan, wider settlement, ancestry or affiliation. These are ordinary DM-established personal intentions consistent with the already fixed nonhostile foraging scene, not new evidence of wider draconian population or politics. No unchosen V action, movement, payment, spell, check, attack or meaningful time advance. Both remain ~70ft ahead, road clear. Fixed roster, HP, gear and conditions unchanged. Party counters: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36 four healthy horses; D457 encounter day6/14 streak1, daily consumption/rest pending, no additional occurrence. Next timed review foundry D46209 or actual signal; Hedra invitation undelivered, Arden deferred, dice delegated. Existing owner synchronization backlog remains.",
+  "pending_action": "D457~11:03 Silareth Ridges. V asks what the draconians are doing here. They state they are independent travelers hoping for work in inhabited lower valleys, foraging to conserve provisions. No employer or specific destination established, no request to V. Two nonhostile foragers ~70ft ahead, road passable, party mounted unchanged. Await V dialogue or continuation. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6, purse3539gp0sp1cp stocks27/36, four healthy horses; encounter days6/14 streak1, D457 debit/rest pending. Approx3–9 travel days remaining. Next foundry D46209 or signal. Hedra invitation undelivered, Arden deferred. Dice delegated; owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary answer in continuing peaceful conversation; no uncertain action."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing existing forager encounter; no new quest introduction or progress.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D457-DRACONIANS-SHARE-FORAGING-AND-TRAVEL-PURPOSE-001",
+      "accepted": true,
+      "evidence": "Exact V 'I see, what are you doing around these parts?' asks the two existing peaceful draconian foragers about their purpose in the Silareth Ridges. D457~11:03. The speaking draconian voluntarily explains they are traveling independently through the hills toward the inhabited lower valleys, hoping to find paid work, and supplementing their provisions with edible roots and plants rather than exhausting their packed food. His companion jokes about the advantages of descending steep terrain with wings and the inconvenience of climbing back up. They have no current employer, do not request aid or work from V, and have not identified a particular destination, homeland, clan, wider settlement, ancestry or affiliation. These are ordinary DM-established personal intentions consistent with the already fixed nonhostile foraging scene, not new evidence of wider draconian population or politics. No unchosen V action, movement, payment, spell, check, attack or meaningful time advance. Both remain ~70ft ahead, road clear. Fixed roster, HP, gear and conditions unchanged. Party counters: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36 four healthy horses; D457 encounter day6/14 streak1, daily consumption/rest pending, no additional occurrence. Next timed review foundry D46209 or actual signal; Hedra invitation undelivered, Arden deferred, dice delegated. Existing owner synchronization backlog remains.",
+      "before": "V has heard distinction between draconians and dragonborn.",
+      "after": "Foragers describe independent travel and food gathering; V's response pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
