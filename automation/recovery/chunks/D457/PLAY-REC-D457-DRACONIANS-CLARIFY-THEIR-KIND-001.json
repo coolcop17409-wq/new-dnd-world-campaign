@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001",
+  "base_commit": "521f72953f9b55b2abdb4be017d0f7c3c2af118f",
+  "source_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+  "destination_checkpoint": "D457-1101-SILARETH-RIDGE-DRACONIANS-SELF-IDENTIFY-V-DECISION-001",
+  "source_evidence": "Exact V 'A dragonborn all the out here? and winged ones at that... rare mutation' is treated as an in-character observation directed toward the visible peaceful foragers, not a canon correction establishing winged dragonborn. D457~11:01, same ridge trail. The previously speaking forager voluntarily clarifies that they call themselves draconians, not dragonborn, and that wings are ordinary for their kind, useful for gliding downhill rather than sustained powered flight (consistent with fixed Draconian Mage FTD Glide). No claim of particular creation myth, origin world, clan, settlement, political affiliation, bloodline or additional population established. Second forager remains peacefully watchful. Neither approaches or attacks. No movement by V/party or new introduction of person/object, no check or spell, no new quest, expense or meaningful time passage. V controls next dialogue or departure. Exact fixed site and roster from D454–457 parent retained: two nonhostile Draconian Mage FTD each AC15 HP40, ~70ft away spaced15ft, road passable. All party counters unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR5/6 all, purse3539gp0sp1cp, stocks27/36, four healthy horses; encounter day6/14 streak1, D457 debit/rest pending, no repeat occurrence. Next timed review D46209 foundry or signal; no changed trigger. Hedra invitation undelivered, Arden deferred, V dice delegated. Existing owner posting backlog remains.",
+  "pending_action": "D457~11:01 Silareth Ridges. V remarks on apparent winged dragonborn. Speaking forager clarifies they are draconians, wings usual for their kind and suited to gliding, no further origin disclosed. Two peaceful foragers ~70ft away, road passable, party mounted unchanged, await V speech/action. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36, four healthy horses; D457 encounter day6/14 streak1, full day debit/rest pending. Approx3–9 travel days remaining. Next foundry D46209 or signal, Hedra invitation undelivered, Arden deferred. Dice delegated; owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary identity clarification during existing peaceful conversation; no uncertain task."
+  },
+  "quest_delivery": {
+    "ordinary": "Continuing the existing nonhostile forager encounter; no new quest opening.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D457-V-REMARKS-ON-WINGS-DRACONIAN-SELF-IDENTIFICATION-001",
+      "accepted": true,
+      "evidence": "Exact V 'A dragonborn all the out here? and winged ones at that... rare mutation' is treated as an in-character observation directed toward the visible peaceful foragers, not a canon correction establishing winged dragonborn. D457~11:01, same ridge trail. The previously speaking forager voluntarily clarifies that they call themselves draconians, not dragonborn, and that wings are ordinary for their kind, useful for gliding downhill rather than sustained powered flight (consistent with fixed Draconian Mage FTD Glide). No claim of particular creation myth, origin world, clan, settlement, political affiliation, bloodline or additional population established. Second forager remains peacefully watchful. Neither approaches or attacks. No movement by V/party or new introduction of person/object, no check or spell, no new quest, expense or meaningful time passage. V controls next dialogue or departure. Exact fixed site and roster from D454–457 parent retained: two nonhostile Draconian Mage FTD each AC15 HP40, ~70ft away spaced15ft, road passable. All party counters unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR5/6 all, purse3539gp0sp1cp, stocks27/36, four healthy horses; encounter day6/14 streak1, D457 debit/rest pending, no repeat occurrence. Next timed review D46209 foundry or signal; no changed trigger. Hedra invitation undelivered, Arden deferred, V dice delegated. Existing owner posting backlog remains.",
+      "before": "Foragers greet approaching party; V decision.",
+      "after": "V comments on wings; forager states draconian identity and ordinary gliding ability; further response pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
