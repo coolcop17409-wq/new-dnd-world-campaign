@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001",
+  "base_commit": "1b877700b4e75008aafdea253b4ea6ec6d260599",
+  "source_checkpoint": "D457-1103-SILARETH-RIDGE-DRACONIAN-TRAVEL-PURPOSE-EXPLAINED-V-DECISION-001",
+  "destination_checkpoint": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
+  "source_evidence": "Exact V 'He are going to see some family' understood in dialogue as 'We are going to see some family.' D457~11:04 Silareth ridge path. V discloses general purpose of family visit, not family identity, location, House or private history. Fenar warmly adds that it has been a long time since she saw her family. The speaking draconian smiles, wishes the party safe travels and a happy reunion; his companion returns to gathering food. The road remains unobstructed and the peaceful conversation reaches a natural farewell; no actual V departure, travel distance, new promise, invitation, employment, money, information about the family, or knowledge of a particular destination assumed. No uncertain check or dice, no spells, damage, resources or material time advance. Both peaceful foragers remain about70ft ahead beside road, fixed roster and conditions unchanged. Party mounted; V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36 four healthy horses. D457 encounter day6/14 streak1, full day debit/rest pending, no further random occurrence. Approx3–9 traveling days remaining to Raukhar's Rest. Next due foundry D46209 or actual signal; Hedra invitation undelivered, Arden deferred; V dice delegated. Owner synchronization backlog remains.",
+  "pending_action": "D457~11:04 Silareth Ridges. V says party is visiting family; Fenar confirms long absence, foragers wish them well and resume gathering. Conversation naturally ends, road clear; actual onward movement and day completion pending V continuation. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36, four healthy horses. Encounter day6/14 streak1, no second occurrence D457; daily debit and rest pending, approx3–9 days remaining. Next foundry D46209 or signal. Hedra invitation undelivered, Arden deferred. Dice delegated; owner posting blocked.",
+  "depends_on": [
+    "PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Voluntary ordinary conversation and farewell; no uncertain task."
+  },
+  "quest_delivery": {
+    "ordinary": "Ordinary conclusion of the existing peaceful forager conversation; no new quest source or family contact.",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D457-V-MENTIONS-FAMILY-VISIT-FORAGERS-OFFER-FAREWELL-001",
+      "accepted": true,
+      "evidence": "Exact V 'He are going to see some family' understood in dialogue as 'We are going to see some family.' D457~11:04 Silareth ridge path. V discloses general purpose of family visit, not family identity, location, House or private history. Fenar warmly adds that it has been a long time since she saw her family. The speaking draconian smiles, wishes the party safe travels and a happy reunion; his companion returns to gathering food. The road remains unobstructed and the peaceful conversation reaches a natural farewell; no actual V departure, travel distance, new promise, invitation, employment, money, information about the family, or knowledge of a particular destination assumed. No uncertain check or dice, no spells, damage, resources or material time advance. Both peaceful foragers remain about70ft ahead beside road, fixed roster and conditions unchanged. Party mounted; V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36 four healthy horses. D457 encounter day6/14 streak1, full day debit/rest pending, no further random occurrence. Approx3–9 traveling days remaining to Raukhar's Rest. Next due foundry D46209 or actual signal; Hedra invitation undelivered, Arden deferred; V dice delegated. Owner synchronization backlog remains.",
+      "before": "Foragers ask party's destination.",
+      "after": "V shares general family visit purpose, friendly farewell; onward movement pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
