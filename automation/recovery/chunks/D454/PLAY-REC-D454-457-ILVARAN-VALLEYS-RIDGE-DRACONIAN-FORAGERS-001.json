@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001",
+  "base_commit": "f5ef6538c7235c376fcb9b1d212bb6432652a1e6",
+  "source_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+  "destination_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+  "source_evidence": "Exact V 'Lets go' authorizes continuation of established Fenar-led homeward route. D454–456 three completed normal days through Ilvaran's inhabited public outer valleys, ordinary road daytime01–15/exposed night01–07. Genuine Python receipts day49/night89, day40/night58, day53/night32, all quiet. No further occurrence or forced march. Three companion ration-days/four horse-feed-days per full day:21/28→12/16. At ordinary inhabited valley supply point on D456 before leaving public trade road, routine necessary replenishment of five travel days, 15 rations at5sp=7gp5sp and20 feed at5cp=1gp, total8gp5sp, purse3547gp5sp1cp→3539gp0sp1cp, supplies12/16→27/36. This is a DM-selected ordinary logistical purchase incidental to authorized journey, not a special fee, named settlement, contract, new equipment, toll or privileged admission. Three qualifying wilderness nights LR2→5/6; no LR or other recovery beyond already-full short-rest pools; all HP/features remain full. D457 morning follow familiar secluded ridge paths, risk remote wilderness day01–40/night01–30 predeclared. Daytime occurrence26 triggered, category11 monster. Leg 21-day midpoint/cap14; now 6 encounter days of14, previous streak reset by three quiet days. No night roll D457; stop around11:00 before completed-day consumption or rest. Estimated approximately3–9 traveling days remaining from start D457; no guaranteed arrival.\n\nPRIVATE D45509:00 first working morning per newly active scheme. Northern Veyran claimant marks identifiable fixed machinery on the existing claim papers and prepares the narrower offer: reserve widow's family pattern and dead to her custody, seek an independent valuation of remaining fixed machinery. Chooses preserving lawful salvage value and avoiding unsafe restart before inspection. Own papers and time suffice; no delivery, widow assent, valuator, crew agreement, entry, payment, sale or actual restart. Next local contact/eligible review D46209:00 or foundry-access/claimant-contact signal.\n\nPRIVATE D45520:30 following actual D448 outward request for independent healer referral. No accepted evidence of willing independent healer or delivered reply available. Caul chooses to keep the existing invitation open but suspend repetitive active solicitation and any donor recruitment until actual independent healer contact or a material account/consent change. Ordinary internal instruction to castellan, no rejection assumed, no coercion, payment, trial, blood collection or message to V. Next check signal-dependent manor-accounts/donor-contact.\n\nExecuted pinned dynamic v3 engine against verified blobs v3 54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context {\"region\":\"Ilvaran Silareth Ridges homeward trail D457\",\"country\":\"Ilvaran\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e\",\"D450–454 accepted Ilvaran entry\",\"Fenar-led familiar mountain path to Raukhar's Rest\"],\"habitats\":[\"forest\",\"hill\",\"mountain\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"role:independent_armed_company\",\"social:household_travelers\",\"discovery:natural_formation\",\"social:trade_caravan\",\"social:patrol_veterans\"],\"recentSituations\":[\"armed fugitives seeking escape through terrain\",\"an escort fights to extract its wounded from a dangerous approach\",\"travelers share local custom\",\"unusual natural formation\",\"traveling merchants exchange route information\",\"routine patrol\"],\"recentThemes\":[\"pursuit_escape\",\"rescue_recovery\",\"travelers share local custom\",\"natural_formation\",\"trade information\",\"routine patrol\"]}. Audit3809 accounted,196/196 eligible exact reachable; family d281 face80 range80 draconian mage|ftd; frozen situation d11 crossing1–2, defending3–4, feeding5–6, foraging7–10, moving away11; face7 nonhostile foraging. No severity roll. Before further draws frozen grouping min1 max3 sameFamilyMix true pairings[] basis 'A small independently traveling same-kind group foraging for wild food in a wooded mountain valley; ordinary local cooperation, no established other-species alliance, army, patron, or larger colony. Solitary or up to three individuals supported by a small dispersed foraging group.' Group/source singleton exact Draconian Mage|FTD, topology d6 solo1–3/uniform4–6 face4, uniform forms d2 count2=1/count3=2 face1, version singleton exact FTD×2. Exact 2014-era FTD179 statblock verified upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c bestiary-ftd.json blob1fb07fc0be62c676ce9ca3bfc962c2bfa8a39155. Both Medium monstrosities AC15 HP40 each speed30 STR14 DEX10 CON11 INT11 WIS10 CHA14 saves Int+2 Wis+2 Cha+4 PP10 darkvision60 Common/Draconic CR2; Multiattack two Trident or Necrotic Ray attacks; Trident+4 reach5/range20/60 1d6+2 or 1d8+2 two-hand melee; Ray+4 range60 3d6 necrotic; Enlarge/Reduce, Invisibility, Stinking Cloud 1/day each DC12 no M; Death Throes DexDC10 2d8 force within10ft on failed save, Glide reduces fall by up to100ft and horizontal2:1, not flight. No spent spell or effect. Finite site two winged scaled humanoid-shaped draconian foragers about70ft ahead at side of wooded ridge track, spaced15ft, gathering wild plants/roots with mundane sacks, tridents carried or within reach. No additional foes, faction, army, origin, connection to dragonborn state or bloodline established. One notices ordinary audible approach of mounted party, raises empty hand and calls in Common 'Easy, travelers. We're only gathering food.' Other remains near their sack watching. Road passable; no attack, hidden ambush, initiative, surprise, forced interaction, or detection check. Fenar slows her own horse and notes they are unusual, not asserting identity/origin or hostility. V chooses whether to pass or speak; no further V movement or response assumed.",
+  "pending_action": "D457~11:00 Ilvaran wooded Silareth ridge path toward Raukhar's Rest. Three further quiet completed days D454–456, ordinary five-day resupply8gp5sp. Two visible nonhostile winged draconian mages foraging ~70ft ahead by track, one calls peaceful greeting, road passable. Exact fixed profiles/site in event evidence. No initiative, surprise, damage, spells, or further travel. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; all LR5/6; purse3539gp0sp1cp stocks27/36, four healthy horses. D457 daily debit/rest pending; encounter days6/14 streak1, ~3–9 days remaining. Hedra invitation undelivered, Arden deferred. Next foundry D46209 or signal; Caul signal only; existing historical seat/Wayfarer holds not treated as resolved. Owner sync backlog remains, dice delegated.",
+  "depends_on": [
+    "PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001"
+  ],
+  "rng_evidence": {
+    "status": "rolled",
+    "receipts": [
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "3fdce7b63b596e847865e7682c6aa600",
+        "rolls": [
+          {
+            "id": "D454 Ilvaran outer-valley day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              49
+            ]
+          },
+          {
+            "id": "D454 Ilvaran outer-valley night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              89
+            ]
+          },
+          {
+            "id": "D455 Ilvaran outer-valley day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              40
+            ]
+          },
+          {
+            "id": "D455 Ilvaran outer-valley night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              58
+            ]
+          },
+          {
+            "id": "D456 Ilvaran outer-valley day occurrence (1-15)",
+            "sides": 100,
+            "faces": [
+              53
+            ]
+          },
+          {
+            "id": "D456 Ilvaran outer-valley night occurrence (1-7)",
+            "sides": 100,
+            "faces": [
+              32
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "14f243882bc2ec9ac5bfbdd000558a5c",
+        "rolls": [
+          {
+            "id": "D457 Ilvaran remote ridge day occurrence (1-40)",
+            "sides": 100,
+            "faces": [
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "9adb4b1ab9a40f636f802b26d1ee3db5",
+        "rolls": [
+          {
+            "id": "D457 ridge daytime category (1–42 monster,43–59 humanoid,60–76 hazard,77–92 social,93–100 discovery)",
+            "sides": 100,
+            "faces": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "0cefb9db44c5b72994931203cb554eb0",
+        "rolls": [
+          {
+            "id": "D457 Silareth Ridges monster family",
+            "sides": 281,
+            "faces": [
+              80
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "362fe3d0c3f80f3981ae2d416bea5a98",
+        "rolls": [
+          {
+            "id": "D457 Draconian Mage situation (frozen d11)",
+            "sides": 11,
+            "faces": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "schema_version": 1,
+        "generator": "python.secrets.randbelow",
+        "batch_id": "0b3ad9312386b330ab0579f6a21cd75e",
+        "rolls": [
+          {
+            "id": "D457 Draconian Mage topology (1–3 solo,4–6 uniform)",
+            "sides": 6,
+            "faces": [
+              4
+            ]
+          },
+          {
+            "id": "D457 uniform group count (1 two,2 three)",
+            "sides": 2,
+            "faces": [
+              1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+        "day": 454,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Already accepted family visit; ordinary actual travel toward home, no family source yet."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "No actual guild source."
+          },
+          {
+            "arc": "il-outer",
+            "outcome": "ineligible",
+            "reason": "Ordinary resupply point not the prepared healer's market; no actual healer contact."
+          },
+          {
+            "arc": "il-capital",
+            "outcome": "ineligible",
+            "reason": "No capital contact."
+          }
+        ]
+      },
+      {
+        "event": "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001",
+        "day": 457,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D457-draconian-foragers"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate roadside encounter; no actual family contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "No new historical evidence."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Guild source unavailable."
+          }
+        ],
+        "untracked": [
+          "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001"
+        ]
+      }
+    ]
+  },
+  "npc_review": {
+    "through": "D457T11:00",
+    "signals": [],
+    "checks": [
+      {
+        "scheme": "foundry-restart",
+        "at": "D455T09:00",
+        "previous": "opening",
+        "outcome": "acted",
+        "basis": "PRIVATE D45509:00 first working morning per newly active scheme. Northern Veyran claimant marks identifiable fixed machinery on the existing claim papers and prepares the narrower offer: reserve widow's family pattern and dead to her custody, seek an independent valuation of remaining fixed machinery. Chooses preserving lawful salvage value and avoiding unsafe restart before inspection. Own papers and time suffice; no delivery, widow assent, valuator, crew agreement, entry, payment, sale or actual restart. Next local contact/eligible review D46209:00 or foundry-access/claimant-contact signal.",
+        "event_id": "D455-FOUNDRY-CLAIMANT-PREPARES-NARROW-VALUATION-OFFER-001",
+        "next_check": "D462T09:00",
+        "wake_on": [
+          "foundry-access",
+          "claimant-contact"
+        ]
+      },
+      {
+        "scheme": "voluntary-trial",
+        "at": "D455T20:30",
+        "previous": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001/2",
+        "outcome": "acted",
+        "basis": "PRIVATE D45520:30 following actual D448 outward request for independent healer referral. No accepted evidence of willing independent healer or delivered reply available. Caul chooses to keep the existing invitation open but suspend repetitive active solicitation and any donor recruitment until actual independent healer contact or a material account/consent change. Ordinary internal instruction to castellan, no rejection assumed, no coercion, payment, trial, blood collection or message to V. Next check signal-dependent manor-accounts/donor-contact.",
+        "event_id": "D455-CAUL-HOLDS-ACTIVE-RECRUITMENT-FOR-ACTUAL-HEALER-001",
+        "next_check": "signal",
+        "wake_on": [
+          "manor-accounts",
+          "donor-contact"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "event_id": "D455-FOUNDRY-CLAIMANT-PREPARES-NARROW-VALUATION-OFFER-001",
+      "accepted": true,
+      "evidence": "PRIVATE D45509:00 first working morning per newly active scheme. Northern Veyran claimant marks identifiable fixed machinery on the existing claim papers and prepares the narrower offer: reserve widow's family pattern and dead to her custody, seek an independent valuation of remaining fixed machinery. Chooses preserving lawful salvage value and avoiding unsafe restart before inspection. Own papers and time suffice; no delivery, widow assent, valuator, crew agreement, entry, payment, sale or actual restart. Next local contact/eligible review D46209:00 or foundry-access/claimant-contact signal.",
+      "before": "Claimant has lawful claim, unsafe foundry, no prepared offer.",
+      "after": "Narrow written offer prepared, undelivered; no third-party commitment.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv",
+        "prep/dm-only/npcs/schemes.csv"
+      ]
+    },
+    {
+      "event_id": "D455-CAUL-HOLDS-ACTIVE-RECRUITMENT-FOR-ACTUAL-HEALER-001",
+      "accepted": true,
+      "evidence": "PRIVATE D45520:30 following actual D448 outward request for independent healer referral. No accepted evidence of willing independent healer or delivered reply available. Caul chooses to keep the existing invitation open but suspend repetitive active solicitation and any donor recruitment until actual independent healer contact or a material account/consent change. Ordinary internal instruction to castellan, no rejection assumed, no coercion, payment, trial, blood collection or message to V. Next check signal-dependent manor-accounts/donor-contact.",
+      "before": "Independent referral requested D448; no verified willing healer.",
+      "after": "Active solicitation suspended pending real contact, existing safeguards retained.",
+      "owner_paths": [
+        "prep/dm-only/npcs/events.csv",
+        "data/npcs/schemes.csv"
+      ]
+    },
+    {
+      "event_id": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+      "accepted": true,
+      "evidence": "Exact V 'Lets go' authorizes continuation of established Fenar-led homeward route. D454–456 three completed normal days through Ilvaran's inhabited public outer valleys, ordinary road daytime01–15/exposed night01–07. Genuine Python receipts day49/night89, day40/night58, day53/night32, all quiet. No further occurrence or forced march. Three companion ration-days/four horse-feed-days per full day:21/28→12/16. At ordinary inhabited valley supply point on D456 before leaving public trade road, routine necessary replenishment of five travel days, 15 rations at5sp=7gp5sp and20 feed at5cp=1gp, total8gp5sp, purse3547gp5sp1cp→3539gp0sp1cp, supplies12/16→27/36. This is a DM-selected ordinary logistical purchase incidental to authorized journey, not a special fee, named settlement, contract, new equipment, toll or privileged admission. Three qualifying wilderness nights LR2→5/6; no LR or other recovery beyond already-full short-rest pools; all HP/features remain full. D457 morning follow familiar secluded ridge paths, risk remote wilderness day01–40/night01–30 predeclared. Daytime occurrence26 triggered, category11 monster. Leg 21-day midpoint/cap14; now 6 encounter days of14, previous streak reset by three quiet days. No night roll D457; stop around11:00 before completed-day consumption or rest. Estimated approximately3–9 traveling days remaining from start D457; no guaranteed arrival.",
+      "before": "D45407:03 camp, LR2/6, purse3547gp5sp1cp stocks21/28.",
+      "after": "D457 morning ridge approach, LR5/6, purse3539gp1cp stocks27/36; current day encounter pending.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md",
+        "data/characters/events.csv"
+      ]
+    },
+    {
+      "event_id": "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001",
+      "accepted": true,
+      "evidence": "Executed pinned dynamic v3 engine against verified blobs v3 54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context {\"region\":\"Ilvaran Silareth Ridges homeward trail D457\",\"country\":\"Ilvaran\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e\",\"D450–454 accepted Ilvaran entry\",\"Fenar-led familiar mountain path to Raukhar's Rest\"],\"habitats\":[\"forest\",\"hill\",\"mountain\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"role:independent_armed_company\",\"social:household_travelers\",\"discovery:natural_formation\",\"social:trade_caravan\",\"social:patrol_veterans\"],\"recentSituations\":[\"armed fugitives seeking escape through terrain\",\"an escort fights to extract its wounded from a dangerous approach\",\"travelers share local custom\",\"unusual natural formation\",\"traveling merchants exchange route information\",\"routine patrol\"],\"recentThemes\":[\"pursuit_escape\",\"rescue_recovery\",\"travelers share local custom\",\"natural_formation\",\"trade information\",\"routine patrol\"]}. Audit3809 accounted,196/196 eligible exact reachable; family d281 face80 range80 draconian mage|ftd; frozen situation d11 crossing1–2, defending3–4, feeding5–6, foraging7–10, moving away11; face7 nonhostile foraging. No severity roll. Before further draws frozen grouping min1 max3 sameFamilyMix true pairings[] basis 'A small independently traveling same-kind group foraging for wild food in a wooded mountain valley; ordinary local cooperation, no established other-species alliance, army, patron, or larger colony. Solitary or up to three individuals supported by a small dispersed foraging group.' Group/source singleton exact Draconian Mage|FTD, topology d6 solo1–3/uniform4–6 face4, uniform forms d2 count2=1/count3=2 face1, version singleton exact FTD×2. Exact 2014-era FTD179 statblock verified upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c bestiary-ftd.json blob1fb07fc0be62c676ce9ca3bfc962c2bfa8a39155. Both Medium monstrosities AC15 HP40 each speed30 STR14 DEX10 CON11 INT11 WIS10 CHA14 saves Int+2 Wis+2 Cha+4 PP10 darkvision60 Common/Draconic CR2; Multiattack two Trident or Necrotic Ray attacks; Trident+4 reach5/range20/60 1d6+2 or 1d8+2 two-hand melee; Ray+4 range60 3d6 necrotic; Enlarge/Reduce, Invisibility, Stinking Cloud 1/day each DC12 no M; Death Throes DexDC10 2d8 force within10ft on failed save, Glide reduces fall by up to100ft and horizontal2:1, not flight. No spent spell or effect. Finite site two winged scaled humanoid-shaped draconian foragers about70ft ahead at side of wooded ridge track, spaced15ft, gathering wild plants/roots with mundane sacks, tridents carried or within reach. No additional foes, faction, army, origin, connection to dragonborn state or bloodline established. One notices ordinary audible approach of mounted party, raises empty hand and calls in Common 'Easy, travelers. We're only gathering food.' Other remains near their sack watching. Road passable; no attack, hidden ambush, initiative, surprise, forced interaction, or detection check. Fenar slows her own horse and notes they are unusual, not asserting identity/origin or hostility. V chooses whether to pass or speak; no further V movement or response assumed.",
+      "before": "D457 ridge occurrence pending.",
+      "after": "D457~11 two nonhostile foragers visible, V decision pending, no initiative.",
+      "owner_paths": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/npcs.md"
+      ]
+    }
+  ]
+}
