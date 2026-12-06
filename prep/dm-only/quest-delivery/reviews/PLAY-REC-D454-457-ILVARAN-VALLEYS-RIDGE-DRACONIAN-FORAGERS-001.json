@@ -1,0 +1,85 @@
+{
+  "request_id": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001",
+  "basis": "The original’s player instruction and dated route evidence establish the beginning of chosen travel. The separate actual scene is anchored to its accepted observation. Neither the markethouse nor the capital actor was present. The encounter anchor belongs to travel and continuity; it creates no public quest.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+        "day": 454,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Already accepted family visit; ordinary actual travel toward home, no family source yet."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden postponed."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "No actual guild source."
+          }
+        ],
+        "reason": "V says to continue after the personal conversation. Fenar leads the agreed journey home."
+      },
+      {
+        "event": "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001",
+        "day": 457,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D457-draconian-foragers"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey",
+          "npc"
+        ],
+        "actors": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D457-draconian-foragers"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate roadside encounter; no actual family contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "No new historical evidence."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Guild source unavailable."
+          }
+        ]
+      }
+    ]
+  }
+}

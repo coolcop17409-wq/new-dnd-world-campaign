@@ -16,7 +16,11 @@
 
 **History and development.** Caul described the office. Its present secret operations and their details have separate discovery gates.
 
-**Independent next move, conditional.** Use an available mortal intermediary to sound out a family about burial patronage on terms it could freely refuse. Decide whether the mortuary privilege and expense are worth pursuing. A rival patron, a refusal or a family insisting on keeping its own rites can cost the office standing without involving V.
+**First move • next local working interval D463 09:00, still unplayed.** At his own sanctum the Exarch can take a blank patronage instrument and strike the clause giving his office exclusive custody. He can instead retain that clause and set the offer aside. Giving up exclusivity might buy public credit for officiating while allowing a household to appoint its own keeper. Leaving the form unsigned costs an opening but preserves the office’s claim. No intermediary, death, new client or expenditure is needed to frame the terms.
+
+**Who can resist.** If a mortal intermediary is already available for ordinary work, they can ask who keeps the family copy and whether witnesses may accompany the body. The intermediary can decline to carry a form that evades the answer. A household considering rites on its own initiative might want the ceremony and insist on keeping watch itself. It can choose another officiant or decline quietly. No substitute messenger pursues a refusal. If both sides accept limited terms, the office can gain credit for that ceremony while an independent keeper denies it custody. Consent to a ceremony confers no consent to other uses. No funds are promised by this draft. When no one wants the terms, the particular bid can end at the desk.
+
+**Discovery and closure.** A visitor who later meets a willing participant could ask to compare their copy with the office copy, or attend a ceremony by invitation and observe who keeps the keys. A disagreement over a form is evidence about its terms alone. The old hillside case and the sanctum’s existing physical evidence have separate discovery routes. An unsigned draft is known only to its author. A visitor can settle a family’s custody question without pursuing the larger project.
 
 ## Opposition
 

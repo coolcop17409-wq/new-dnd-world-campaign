@@ -1,6 +1,6 @@
-# Current quest status — ADMIN-QUEST-D454-20261205-01
+# Current quest status — ADMIN-QUEST-D462-20261206-01
 
-Through D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001 · automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json @7dd4326cdecb81e57951bb0783a1342860e2492f. Accepted recovery supplies the live pause.
+Through D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json @5f53f74d71971cdbe6afa64948a016187ced554d. Accepted recovery supplies the live pause.
 
 | Quest / stable accepted event | Actual status and next step |
 |---|---|
@@ -13,7 +13,7 @@ Through D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001 · automat
 | Court introductions — D408-CAUL-PEER-LETTERS-ACTUALLY-DISPATCHED-001 | V requested two separate introductions and Caul sent both invitations. No confirmed peer receipt, reply or appointment communicated. |
 | Timber camp — PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001 | Two living prisoners and original evidence delivered to city watch. Four adults retained possession at the camp pending adjudication. Cirren holds the custody receipt. Verdict and final title pending. |
 | Fenar / West Common — PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001 | Local hunt CLOSED. Six ewes returned unharmed to Nell. All three predators dead. No bounty or loot claimed. Fenar’s later invitation to visit her family was separately accepted. See the homeward journey below. |
-| Fenar’s family visit — D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001 / D453-ILVARAN-PUBLIC-ROAD-ENTRY-AND-LOCAL-ESCORT-001 | ACCEPTED and underway. Fenar leads on the public road. V asked her to invite Hedra to visit his other homes with company. The invitation has yet to reach Hedra. |
+| Fenar’s family visit — D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001 / D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001 | ACCEPTED and underway. V and Fenar spoke about what returning means to her. The group reached the final Silareth approach and stopped before the webbed trail. Fenar still holds the invitation for Hedra. Family contact awaits arrival. |
 | Mara’s inquiry — D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001 | ACCEPTED. The Orsaven drawings and supervised Thornmere comparison are complete. Harrowdelve is the preferred first destination if the deferred Arden journey resumes. The originals remain with their custodians. |
 | Thornmere road rescue — D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001 | CLOSED. Both farmers left safely after receiving care. The chaplains continued onward. |
 | Defense of Caereth — D315-CAERETH-DEFENSE-PUBLIC-PROTOCOL-SIGNED-001 / D315-CAERETH-DEFENSE-REWARD-2500-PAID-001 | CLOSED / PAID. Public lawful equipment-release agreement completed, unilateral key demand withdrawn, all2500gp earned and received once. Endorsement/introductions earned; no permanent seat or new emergency powers. |

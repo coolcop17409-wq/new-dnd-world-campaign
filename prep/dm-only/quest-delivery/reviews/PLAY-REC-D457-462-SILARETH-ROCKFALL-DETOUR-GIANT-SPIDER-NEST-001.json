@@ -1,0 +1,84 @@
+{
+  "request_id": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+  "basis": "The original’s player instruction and dated route evidence establish the beginning of chosen travel. The separate actual scene is anchored to its accepted observation. Neither the markethouse nor the capital actor was present. The encounter anchor belongs to travel and continuity; it creates no public quest.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+        "day": 457,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "player-focus",
+        "triggers": [
+          "journey",
+          "rest"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Chosen homeward travel, family not yet contacted."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Arden deferred."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Orsaven contact unavailable."
+          }
+        ],
+        "reason": "V says to continue after bidding the foragers farewell. Fenar leads the ordinary route under the existing safe-navigation delegation."
+      },
+      {
+        "event": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+        "day": 462,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar",
+          "D462-giant-spiders"
+        ],
+        "focus": "open",
+        "triggers": [
+          "journey"
+        ],
+        "actors": [
+          "fenar",
+          "mara",
+          "cirren",
+          "D462-giant-spiders"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "protected",
+            "reason": "Immediate defensive nest encounter on homeward path, no family or Ina contact."
+          },
+          {
+            "arc": "mara",
+            "outcome": "protected",
+            "reason": "Immediate travel obstacle and Arden deferred."
+          },
+          {
+            "arc": "cirren",
+            "outcome": "protected",
+            "reason": "Immediate travel obstacle, no guild access."
+          }
+        ]
+      }
+    ]
+  }
+}

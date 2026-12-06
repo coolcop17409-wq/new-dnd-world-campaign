@@ -1,0 +1,33 @@
+{
+  "request_id": "PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001",
+  "basis": "V directly asked how Fenar felt about home. Her accepted answer tells V for the first time what she wants her family to understand about the life she chose. This was one substantive personal development within the already accepted visit. The immediate reassurance was part of the same conversation.",
+  "quest_delivery": {
+    "scenes": [
+      {
+        "event": "D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001",
+        "day": 454,
+        "region": "ilvaran",
+        "access": [
+          "mara",
+          "cirren",
+          "fenar"
+        ],
+        "focus": "open",
+        "triggers": [
+          "npc"
+        ],
+        "actors": [
+          "fenar"
+        ],
+        "checks": [
+          {
+            "arc": "fenar",
+            "outcome": "progress",
+            "event": "D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001",
+            "reason": "Fenar entrusted V with her nervousness about how she has changed and her wish to return as someone who chose her own life."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Fenar Raukhar
 
-**Focus.** Leads V, Mara and Cirren along the Ilvaran public valley road toward her home. V entrusted her with an invitation for Hedra. Family contact still lies ahead. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json.
+**Focus.** On the final ridge approach Fenar knows a possible lower way around the webs. She can see the descent; the rest needs checking. V knows she wants her family to see the life she chose and that she hopes for a meal together. She retains the invitation for Hedra. Source automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json.
 
 **Identity and voice.** Adult dwarf-descended Longtooth shifter, 26, with honey-brown hair. Refers to herself in the third person and calls V Master. Playful defiance can become a spare, exact warning.
 
