@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=QUEST-D462-20261206 | released_UTC=2026-12-06T12:11:18Z | owner_commit=6c3a33e833bf3c516e2d30d70eb0655a6bd88b14 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md#current-quest-delivery-and-design-review--admin-quest-d462-20261206-01
+CAMPAIGN_WRITER | state=ACTIVE | token=MARKET-D462-20261206 | worker=shops | operation_ids=ADMIN-MARKET-D462-20261206-01;PREP-RAUKHARS-REST-D462-RURAL-FIRST-001 | acquired_UTC=2026-12-06T14:01:50Z | heartbeat_UTC=2026-12-06T14:01:50Z | expires_UTC=2026-12-06T14:11:50.000Z | recovery=trackers/csv/magic-shops/events.csv
