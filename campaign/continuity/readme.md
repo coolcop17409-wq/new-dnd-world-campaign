@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-D462-20261206-REVIEW | released_UTC=2026-12-06T15:06:41Z | owner_commit=c6d61d85f97b7d03d15cf5fa13c000c66010ef97 | recovery=automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json
+CAMPAIGN_WRITER | state=ACTIVE | token=EST-D462-20261207-INSPECTIONS | scope=estates D369 inspection receipt | heartbeat_UTC=2026-12-07T10:56:38+00:00 | expires_UTC=2026-12-07T11:06:38+00:00
