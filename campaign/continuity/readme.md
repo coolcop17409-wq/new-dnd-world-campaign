@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=QUEST-D462-20261207 | scope=quests D462 field and NPC preparation | heartbeat_UTC=2026-12-07T12:05:10.000Z | expires_UTC=2026-12-07T12:15:10.000Z
+CAMPAIGN_WRITER | state=IDLE | previous_token=QUEST-D462-20261207 | released_UTC=2026-12-07T12:05:48Z | owner_commit=7aadd4c1bf0b13b8b4359a3b828e4792fade7cf4 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md#current-quest-delivery-and-design-review--admin-quest-d462-20261207-01
