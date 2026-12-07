@@ -1,10 +1,10 @@
 {
   "request_id": "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001",
   "lane": "estates",
-  "source_commit": "d4298b2f4b909324df4e0b1d3b13611dc155eb04",
-  "verified_commit": "8f9cc403fc1f82a37616f5f634a67f17236563cc",
+  "source_commit": "15dd8c65a950634b75bbd444a236848019e89e95",
+  "verified_commit": "e3f7a170e54cd67fb802e54436aa6aee8aead7e5",
   "status": "partial",
-  "summary": "All three field inspections are recorded. Voss received the executed Tower footprint instrument on Day 394. Hessa received the executed Seat perimeter instrument on Day 422. The common path, private land and guardian exclusions remain. At Silverward the holder permitted two specific exterior inspections. The second was performed on Day 427. No broader mine title has been issued.",
+  "summary": "All three priority field reports were submitted. Voss received the bounded Tower instrument on Day 394 and Hessa received the bounded Seat instrument on Day 422. At Silverward, the holder declined broader engineering work, allowed a records comparison and an external gauge, and received the two-reading report on Day 455. On Day 458 Hessa received the records response and requested a separately supervised storm observation. The Day 462 11:00 cutoff preserves the return journey.",
   "owner_refs": [
     "data/estate/operational-checkpoint.csv#D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001",
     "data/estate/operational-checkpoint.csv#D391-WT-BOUNDED-INSTRUMENT",
@@ -16,8 +16,16 @@
     "data/estate/operational-checkpoint.csv#D427-SW-SECOND-INSPECTION",
     "data/estate/fixed-assets.csv#D356-EST-WT-GRANT",
     "data/estate/fixed-assets.csv#D356-EST-SEAT-GRANT",
-    "data/estate/fixed-assets.csv#D356-EST-SW-HALL"
+    "data/estate/fixed-assets.csv#D356-EST-SW-HALL",
+    "data/estate/operational-checkpoint.csv#D388-SW-MINERAL",
+    "data/estate/operational-checkpoint.csv#D430-SW-ENGINEERING-DECISION",
+    "data/estate/operational-checkpoint.csv#D444-SW-MARKER-AUTHORITY",
+    "data/estate/operational-checkpoint.csv#D452-SW-BASELINE-REPORT",
+    "data/estate/operational-checkpoint.csv#D455-SW-REPORT-DELIVERED",
+    "data/estate/operational-checkpoint.csv#D458-SW-RECORD-REPLY",
+    "data/estate/operational-checkpoint.csv#D458-AS-REGISTRY-RETURN",
+    "data/estate/operational-checkpoint.csv#D461-SW-STORM-DECISION"
   ],
-  "blocker": "Only Silverward’s separate engineering and mineral-rights request is awaiting a holder response. The proposal was in transit at Day 430 09:20. Surface consent covers only the two recorded inspections.",
-  "next_trigger": "Earliest holder delivery is Day 430 afternoon. Earliest return to Hessa is Day 433, contingent on a reply. Use HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001 for field follow-through. Reuse the original Tower and Seat instruments once."
+  "blocker": "Silverward has a bounded surface deed. The documented instruments do not grant an underground survey or mineral extraction. The separate storm-observation decision is still in transit to Hessa. At the Seat the alternate search found no cart-survey instrument.",
+  "next_trigger": "Day 464 is the earliest physical return to Hessa of the Day 461 decision. Apply that original result once under HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001. A broader mineral survey or deed requires new authority from the holder. The completed inspections and existing Tower and Seat instruments need no further posting."
 }
