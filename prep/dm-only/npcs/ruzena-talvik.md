@@ -8,7 +8,7 @@
 
 **Knowledge and limits.** Knows the old partner’s inscription and ordinary history firsthand. Information about a seller or local crime must reach her through a credible route.
 
-**Independent next move, conditional.** On duty, offer a willing witness practical protection and distinguish observation from inference. If an appraiser’s description reaches her, compare the inscription with her own recollection before seeking the dealer or buyer.
+**Independent next move, unplayed.** At her next break with time for a private note, Ruzena can prepare a description in the terms fixed in the relic owner, withhold the identifying repair from anyone she asks to describe the object, or decide to keep the leaf as a memorial. She knows the Hand from working alongside her partner. She does not know the location or dealer. If a firsthand description reaches her, an independent comparison can support identification. If the seller withholds the object, the death record can still rebut a living delegation. She can put the search down without settling the separate question of ownership.
 
 **Concessions and boundaries.** Can help, disagree, leave for other work or seek a lawful surrender. She decides what remembrance to make of the relic.
 
