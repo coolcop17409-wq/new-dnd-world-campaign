@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=EST-D462-20261207-INSPECTIONS | released_UTC=2026-12-07T10:57:14+00:00 | owner_commit=e3f7a170e54cd67fb802e54436aa6aee8aead7e5 | recovery=automation/handoffs/results/estates/HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001.json
+CAMPAIGN_WRITER | state=ACTIVE | token=QUEST-D462-20261207 | scope=quests D462 field and NPC preparation | heartbeat_UTC=2026-12-07T12:05:10.000Z | expires_UTC=2026-12-07T12:15:10.000Z
