@@ -1,0 +1,132 @@
+[
+  {
+    "path": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
+    "digest": "88470d5c06511e9aa0e18d6c54da66999621307cc24463c02986afae8d9296cb",
+    "blob": "19acaf6d3013ebbac47a3ff7db9dee28d3028482"
+  },
+  {
+    "path": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json",
+    "digest": "ac4594658c55c30c86b4982779422a119a26d8a240511207fc08bd067bbb9e22",
+    "blob": "7868b94f5eb620705e2897a4c7f0574ac3e0fb88"
+  },
+  {
+    "path": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
+    "digest": "47d4e8e8f56bc303fb80a75b2e97b5dffd77538db388e8408f7a988d04baceeb",
+    "blob": "67ea35c880e34291661cde4f7a12cced5136e2cf"
+  },
+  {
+    "path": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json",
+    "digest": "5e595dfa57f7da30eb6c781f17ab1035b1d0058c6664ad2d0525c0a1272a5e0c",
+    "blob": "ed0348e3922f27329343124f13ce6a9e790a38d4"
+  },
+  {
+    "path": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
+    "digest": "f072f13a05d598f43adcc3878e0ebf35dfdc82863e200564227f4b378b2bd228",
+    "blob": "d49cc6229b56551cdb08e52450166cae01047e19"
+  },
+  {
+    "path": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
+    "digest": "3dd3ba67a1048aa015a841c47a7506764b35e525c5ce13f49110b4a57fc888ca",
+    "blob": "75e7ced96702c8b49a19366873d0dd35fcd59034"
+  },
+  {
+    "path": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
+    "digest": "cc152d20d34baa582394459534274976026b2bd8188abfccaa68506e30f39636",
+    "blob": "6707dfa3fe212956de6e77f16634e89a8f90f4d6"
+  },
+  {
+    "path": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
+    "digest": "c0a85ee74d14bb1c7a28988d59889c4e95d7c3231a2bd6d2e9110a5138df1040",
+    "blob": "08f4369c3d06b5dd06eaa08bff8a9cd1b030e5a0"
+  },
+  {
+    "path": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+    "digest": "86b2f05656b711bb8e0f2aebee29117af810e123b920f5e37dccead573c0f0b2",
+    "blob": "a6711d83deec1fa347f4304bcda6eb26712a1f3d"
+  },
+  {
+    "path": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+    "digest": "d710dc767251ceb05da6831d4b330b731f5c0470995df9fa4071acded7592d6f",
+    "blob": "a86a68db55d7bb149459f5e84258fbb0c81caf2b"
+  },
+  {
+    "path": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json",
+    "digest": "836e6fdf4534f56793afcb4336405468b16cd4086ebf75603446b1edaa256969",
+    "blob": "0b7f93d7b1dd629624d7bcb6d84c6d59e7d109dc"
+  },
+  {
+    "path": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json",
+    "digest": "8e6a8bbc62fea20aa7ccb81059ab8122917220f6edca92d857a27d34ae940219",
+    "blob": "4dbec5271975fcf902f8721cf892a5b084533314"
+  },
+  {
+    "path": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json",
+    "digest": "2eecf1a1b6782a717927b69e1ae28425f9ca4834d15cfeeada26c6d072fc868a",
+    "blob": "15ed3bc8eb35dfac7cd38e23bba29ce40ef8025a"
+  },
+  {
+    "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
+    "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6",
+    "blob": "0dc371f0ca6e2c2b4074860bdc92845e3fb543c6"
+  },
+  {
+    "path": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
+    "digest": "c5dba91048de25bb406762ca4c7ebfd51bac50d7f489a90b7de3829d5e07b10b",
+    "blob": "8da894d485e34458ab94d1e50d56a273088a0e0f"
+  },
+  {
+    "path": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json",
+    "digest": "e727c6e64c60cf93e9fbba1e1bf8be347caf0da0a3dd077281b3e7b3d2a15590",
+    "blob": "1b74cddc8c4b5b865c6748276fc0a1d9b74a66f3"
+  },
+  {
+    "path": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
+    "digest": "c3e5f7125bc7b936f3ccb9c2e8492922c914347b67ab897bfbf5b90f9db6bbdb",
+    "blob": "0c08f7b4ff5ed5ae9be00eecc1b1edfeca98bee9"
+  },
+  {
+    "path": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json",
+    "digest": "da85d3ec106c9347cfa824ca3b7c41ca787bbd498b6317333b9c469ebd724659",
+    "blob": "96127cfb5a8c6b81268967815dbbefa710c4859d"
+  },
+  {
+    "path": "automation/recovery/chunks/D386/PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001.json",
+    "digest": "de06f19e2e698ea1f31feff24323a66f1e950da013ced81891b01e9fdebe5084",
+    "blob": "916f9f1882ac0fd574bedecc07739c5b5f4df237"
+  },
+  {
+    "path": "automation/recovery/chunks/D387/PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001.json",
+    "digest": "2c97cc00736902124704726d202676ec63e13a44cab7c35f4798fc966912d571",
+    "blob": "e23e068fc9bccd9c14970b305eb9d965200f4bc6"
+  },
+  {
+    "path": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json",
+    "digest": "1eb20da6222b1130d9ab8a7ce48c82b184cc3e1e498a3585e16bf9c9c12e9b2d",
+    "blob": "8ea055e55f25cfa9782180ba65b474f22955b04a"
+  },
+  {
+    "path": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json",
+    "digest": "408cbd20e7da101ea9b3cd47df8d6e3e4044eb0cb984e42e09b34e4422d460ef",
+    "blob": "70a6cdd5506837f443800cfbadd11064bc341850"
+  },
+  {
+    "path": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json",
+    "digest": "bbf564f61877a18373f6a977b93c3e786cc2737cd582923d3d32856b3ad6d39d",
+    "blob": "134f2328d900b3553ccd7ee4d3ab8caf0782c2c2"
+  },
+  {
+    "path": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
+    "digest": "965b4574dfc1a64d1c87796f85d89ede81ae98f31012b9e131856c511edeb7e0",
+    "blob": "94bdc3a11db388f24f30259fb159047437590bce"
+  },
+  {
+    "path": "automation/recovery/chunks/D393/PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001.json",
+    "digest": "bd6a876895e78c2db947a3fa897e68c4417c129b48c8a3d153b2faa4e6fba8af",
+    "blob": "2ce69b3a51eb630474a6997b0752d4167082814d"
+  },
+  {
+    "path": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
+    "digest": "f7155bf08f741c39f69dc5c4b5083b8f8b765659ecefece156d5f044869d4619",
+    "blob": "128786a5597bc41664dfaeb553ff21715dd824eb"
+  }
+]
