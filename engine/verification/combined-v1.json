@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "mode": "synthetic",
+  "tests": {
+    "results": [
+      {
+        "name": "combined commit contains event, head and domain",
+        "status": "PASS"
+      },
+      {
+        "name": "combined duplicate retry idempotent",
+        "status": "PASS"
+      },
+      {
+        "name": "main remains blocked",
+        "status": "PASS"
+      },
+      {
+        "name": "unaccounted raw receipt rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "check derives exact face from raw receipt",
+        "status": "PASS"
+      },
+      {
+        "name": "same receipt cannot resolve two checks",
+        "status": "PASS"
+      },
+      {
+        "name": "unknown rolls can be explicitly DM-adjudicated",
+        "status": "PASS"
+      },
+      {
+        "name": "supply mirror mismatch rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "supply mirror agrees after atomic changes",
+        "status": "PASS"
+      },
+      {
+        "name": "time advance fails closed until legacy review bridge",
+        "status": "PASS"
+      },
+      {
+        "name": "combined state permits exact zero HP with explicit combat state",
+        "status": "PASS"
+      }
+    ],
+    "passed": 11,
+    "failed": 0
+  },
+  "notes": "Actual roll references and domain linkage; same-minute shadow transactions only. Legacy elapsed-time validator and full rule parity remain required.",
+  "gameplay_events": 0
+}
