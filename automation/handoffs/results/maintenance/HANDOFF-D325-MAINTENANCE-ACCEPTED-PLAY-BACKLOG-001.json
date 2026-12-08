@@ -1,23 +1,28 @@
 {
+  "schema_version": 1,
   "request_id": "HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001",
   "lane": "maintenance",
   "operation_id": "JOB-MANUAL-INTEGRATED-P0-D462-20261208-01",
-  "status": "partial",
+  "status": "complete",
+  "summary": "Repaired and synchronized accepted play through Day462 11:00. All 794 unique events from 562 immutable original records are preserved in causal order and linked to owning records. Owners, final checkpoint and generated views verified; no new gameplay or rolls.",
   "request_blob": "babc59462126f3487d5fa7486dfcee61bc92430a",
   "source_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
-  "tested_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
-  "summary": "Owner-approved PR54 merged and verified on main: eleven serialization findings resolved; eight incomplete raw RNG evidence records still block the remaining accepted-play synchronization.",
+  "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+  "verified_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+  "completed_at": "2026-12-08T23:02:09.148407+00:00",
   "owner_refs": [
-    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c6d61d85f97b7d03d15cf5fa13c000c66010ef97/automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
-    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/51"
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/e9ae19ff5b76855e9dcc87e10b751a5f59288fb1/campaign/continuity/campaign-state.md",
+    "automation/handoffs/play-sync/results/PLAY-D325-462-ACCEPTED-RECONCILIATION-001.json",
+    "archive/continuity/accepted-d325-d462/verification.json"
   ],
-  "blocker": "Eight originals have incomplete raw RNG receipt schema (Day356 x2, Day359 x5, Day362–367 x1). Exact missing batches are listed in PR54 verification. Final owner validation still rejects Day338 capital newer than savedDay325; Day368 posting is also preserved. No manufactured receipts, rerolls, or checkpoint shortcut.",
-  "next_trigger": "Recover complete original execution receipts for the eight listed immutable records, bind any supplements to exact source blobs, then revalidate and integrate the causal owner sequence with checkpoint last. PR54 is applied, not awaiting approval.",
+  "blocker": null,
+  "next_trigger": null,
   "latest_owner_checkpoint": {
-    "id": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
-    "day": 325,
-    "blob": "7fae4d119b354e2d665b00bf5cd014720303ab48",
-    "verified_checkpoint_commit": "85fe8b5db49834a1251e9604cdd8c55326798743"
+    "id": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "day": 462,
+    "local_time": "11:00",
+    "blob": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "verified_checkpoint_commit": "b2070687dbe48e8db5b2e241c8adbb6780fcf695"
   },
   "latest_accepted_checkpoint": {
     "id": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
@@ -27,8 +32,20 @@
     "blob": "5f53f74d71971cdbe6afa64948a016187ced554d",
     "pending_action": "Silareth final approach: V and companions stopped before three visible nest-defending spiders, with four horses. V chooses the approach; lower bypass clearance unverified. No initiative, attack, further movement or arrival. D462 daily consumption/rest pending.",
     "elapsed_since_prior_accepted": "8days4h",
-    "elapsed_since_saved_owner": "136days16h"
+    "elapsed_since_saved_owner": "0; checkpoints match"
   },
+  "owner_verification": {
+    "receipt": "automation/handoffs/play-sync/results/PLAY-D325-462-ACCEPTED-RECONCILIATION-001.json",
+    "owner_commit": "e14c3ec4a461fa5a2c54bbb75de1406195c780ad",
+    "owner_followup_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+    "checkpoint_commit": "b2070687dbe48e8db5b2e241c8adbb6780fcf695",
+    "verified_event_ids": 794,
+    "originals": 562,
+    "new_character_rows": 398,
+    "prior_character_rows_preserved": 381
+  },
+  "current_validation_blockers": [],
+  "historical_evidence_limit": "Eight exact blob-bound accepted historical dice transcripts are importable under PR55. Original external tool output was unavailable and has not been reconstructed, replaced, or falsely authenticated. Strict new-roll receipt requirements remain intact.",
   "history": [
     {
       "operation_id": "ADMIN-MAINT-D326-20261125-01",
@@ -120,769 +137,14 @@
       "receipt_blob": "e3bb8eb377fdaee184eea8be849d9fc24e7cbfb1",
       "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/8af44e7d3f3b7fca9b04af7106f66be618429c58/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
       "scope": "Exact pre-P0 receipt retained, including all prior validation and specialist evidence."
+    },
+    {
+      "operation_id": "JOB-MANUAL-INTEGRATED-P0-D462-20261208-01",
+      "receipt_blob": "55082148b7584e003618c8158a40137204d6107f",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/e9ae19ff5b76855e9dcc87e10b751a5f59288fb1/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Complete prior receipt retained as historical evidence, including superseded partial statuses and unresolved specialist scope."
     }
   ],
-  "advances_gameplay": false,
-  "owner_verification": {
-    "receipt": "automation/handoffs/play-sync/results/PLAY-D324-325-ORSAVEN-CORIS-FORWARDING-SYNC-001.json",
-    "owner_commit": "5dd8d72af6c0f917f32dc86ff01229866f449dcd",
-    "checkpoint_commit": "85fe8b5db49834a1251e9604cdd8c55326798743",
-    "verified_event_ids": 21,
-    "pr": 47,
-    "compatibility_entries": 0,
-    "new_central_claim": false,
-    "new_boundary": false,
-    "new_transport": false,
-    "new_owner_postings": 0,
-    "pr_history": "All51 historical PRs discovered; no new transport, boundary or central claim. Existing terminal and unchanged blocked receipts reused. PR48complete proposal,49/50superseded; PR51 unchanged unmerged."
-  },
-  "recovery": {
-    "all_originals": 681,
-    "raw_originals": 566,
-    "raw_event_objects": 800,
-    "chain_envelopes": 562,
-    "chain_event_objects": 794,
-    "chain_distinct_event_ids": 794,
-    "dependency_exceptions": [],
-    "duplicate_event_ids": {},
-    "retired": [
-      "PLAY-REC-D371-ORSAVEN-BOAT-TRAVEL-CORRECTION-MERET-CARRIER-OFFER-001",
-      "PLAY-REC-D371-ORSAVEN-OWN-BARGE-PICKUP-SELECTED-001",
-      "PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001",
-      "PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001"
-    ],
-    "count_scope": "Incremental continuation of verified554/781 corrected Day454 chain with8/13 continuing successors. No new retirement or changed old original. Raw retained566/800 includes the same four retired originals; cumulative coverage is not new owner posting.",
-    "delta_event_count": 13,
-    "previously_checked_unchanged": 673,
-    "changed_prior_originals": 0
-  },
-  "delta": [
-    {
-      "path": "automation/recovery/chunks/D454/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json",
-      "digest": "8ab62ec166fbb366c8c99d6a2090b2e4bb244e2e8657b029dff83a8290958ecc",
-      "source": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
-      "destination": "D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001",
-      "event_ids": [
-        "D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001"
-      ],
-      "blob": "464c596feff5a36809d06d9c83a16829f40ef6e2"
-    },
-    {
-      "path": "automation/recovery/chunks/D454/PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001.json",
-      "digest": "b4a777c647419b817d8f9c97f57b5d2aa034036c24403ea3fb14b19025641d26",
-      "source": "D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001",
-      "destination": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
-      "event_ids": [
-        "D454-FENAR-RECEIVES-V-HOMECOMING-REASSURANCE-001"
-      ],
-      "blob": "7250cd14f0213c7929fd9fcabde356e4451ee0ad"
-    },
-    {
-      "path": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
-      "digest": "4d1b01d58fc4a123f7d7271c9ddfdd7f85f70f8c7412b7854543514506811c52",
-      "source": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
-      "destination": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
-      "event_ids": [
-        "D455-FOUNDRY-CLAIMANT-PREPARES-NARROW-VALUATION-OFFER-001",
-        "D455-CAUL-HOLDS-ACTIVE-RECRUITMENT-FOR-ACTUAL-HEALER-001",
-        "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
-        "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001"
-      ],
-      "blob": "9410ab05775982dab191439b8e6f65a25dffd074"
-    },
-    {
-      "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001.json",
-      "digest": "053b054145f959bba1a8bb77670f2c89f1b2ba48a14606161c775ce58b9925f7",
-      "source": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
-      "destination": "D457-1101-SILARETH-RIDGE-DRACONIANS-SELF-IDENTIFY-V-DECISION-001",
-      "event_ids": [
-        "D457-V-REMARKS-ON-WINGS-DRACONIAN-SELF-IDENTIFICATION-001"
-      ],
-      "blob": "cb83be35ac8be30ad5cc4a88f17390e19e5e8bf2"
-    },
-    {
-      "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001.json",
-      "digest": "f6e9bd2e86045b449139089c4ef753785a95ea56e6d3d9dc910d2ac980bac449",
-      "source": "D457-1101-SILARETH-RIDGE-DRACONIANS-SELF-IDENTIFY-V-DECISION-001",
-      "destination": "D457-1102-SILARETH-RIDGE-DRACONIAN-DIFFERENCE-EXPLAINED-V-DECISION-001",
-      "event_ids": [
-        "D457-DRACONIAN-FORAGER-DESCRIBES-KIND-AND-GLIDING-001"
-      ],
-      "blob": "e174d8eab5adb9f706ddd5569780f24be7fc671b"
-    },
-    {
-      "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001.json",
-      "digest": "3729a18c893bbb7be38c5310324304319d9033d2eb35f79c429c8b6c0150c98b",
-      "source": "D457-1102-SILARETH-RIDGE-DRACONIAN-DIFFERENCE-EXPLAINED-V-DECISION-001",
-      "destination": "D457-1103-SILARETH-RIDGE-DRACONIAN-TRAVEL-PURPOSE-EXPLAINED-V-DECISION-001",
-      "event_ids": [
-        "D457-DRACONIANS-SHARE-FORAGING-AND-TRAVEL-PURPOSE-001"
-      ],
-      "blob": "33812d88c3616425a6ba1da5662cf1c4728a9572"
-    },
-    {
-      "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001.json",
-      "digest": "18282a9f774b4a2ff3c0b5ffe3aea91586c178a988303ff202a8f0fa6a0950ab",
-      "source": "D457-1103-SILARETH-RIDGE-DRACONIAN-TRAVEL-PURPOSE-EXPLAINED-V-DECISION-001",
-      "destination": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
-      "event_ids": [
-        "D457-V-MENTIONS-FAMILY-VISIT-FORAGERS-OFFER-FAREWELL-001"
-      ],
-      "blob": "8f870efc97543d847c00e2b8ec879e68bd951601"
-    },
-    {
-      "path": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
-      "digest": "30e380b63eed84ae50f6316c1ea5e90c32344ea4f507eecf8daa16b76de5b5ba",
-      "source": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
-      "destination": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
-      "event_ids": [
-        "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
-        "D462-FOUNDRY-CLAIMANT-PRESENTS-NARROW-VALUATION-OFFER-001",
-        "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
-      ],
-      "blob": "5f53f74d71971cdbe6afa64948a016187ced554d"
-    }
-  ],
-  "current_validation_blockers": [
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json",
-      "blob": "3d711dca62b05ab92fb4061db54a010a3d29a5f3",
-      "digest": "871277100b805e04bf139cc7ff361954d4061059f9522e75927248604c5c61fe",
-      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
-      "source_checkpoint": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
-      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-ACTIVE-CAPTAIN-DOWN-GATE-SURRENDER-001",
-      "event_ids": [
-        "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001"
-      ],
-      "error": "Invalid RNG generator declaration",
-      "batch_ids": [
-        "893098c0fa81bba19cc9fd1781918f30",
-        "91afcfe2dd306dd2ce61ceeea11180a6",
-        "4c27722cabcb752f6b89695e8a77fe65",
-        "6f25ca9e64484cdc1759a531f050d59d"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
-      "blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
-      "digest": "51479a53366192ea6052de053bd5606feececbfbfbfc20a738116c32119018ca",
-      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
-      "source_checkpoint": "D356-1513-ORSELD-CAMP-R4-V-COVER-THREE-SCOUTS-RETREAT-TWO-SURRENDERED-001",
-      "destination_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
-      "event_ids": [
-        "D356-ORSELD-CAMP-NPC-DEATH-SAVES-CORRECTION-001",
-        "D356-ORSELD-CAMP-R4-R5-PURSUIT-001"
-      ],
-      "error": "Invalid RNG generator declaration",
-      "batch_ids": [
-        "299456d162592be9122cd7dbb2633a7c",
-        "6bd9ab19c4806126ed4874380acf6e90",
-        "f12cd82d5b63a8923bbd28bc44eb8165",
-        "7155c2561a82334e60330228afc3aeb1",
-        "e75219db48ac9501cd5be375f3bf2f34"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
-      "blob": "aa7b00e5de5a3171e03991a8cba8747532fac136",
-      "digest": "62fef21f5681be818445a0c29c80bdc524379bc2d454aff922e9dd99997600d5",
-      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
-      "source_checkpoint": "D359-1027-ORSELD-DEPOT-OFFICE-RECORDS-AND-KNACK-OPERATIONS-REVEALED-001",
-      "destination_checkpoint": "D359-1040-ORSELD-DEPOT-EVIDENCE-WITHDRAWAL-LOCAL-SUSPICION-001",
-      "event_ids": [
-        "D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001"
-      ],
-      "error": "Missing raw RNG receipt",
-      "batch_ids": [
-        "a1475e9a1d0a892daa4431cd884b6b74",
-        "7deac1b7f2c5fc26145310c84ec82242"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json",
-      "blob": "a723d8aeb90f67628106f7521920bbc403e49333",
-      "digest": "c552a71a5aeffad5e9643b8efacbb97bed1a405aaccaed51588e744f432872c4",
-      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
-      "source_checkpoint": "D359-1405-ORSELD-COMMAND-TRAIL-APPROACHING-SCOUT-OBSERVED-001",
-      "destination_checkpoint": "D359-1410-ORSELD-COMMAND-MESSENGER-BOUND-SEARCHED-001",
-      "event_ids": [
-        "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001"
-      ],
-      "error": "Invalid RNG generator declaration",
-      "batch_ids": [
-        "559ab05a47e77ad0e0b4cf6f27d20685",
-        "ff13162ab6fd7edf856727f62f14c255",
-        "d44d397135ead8971e627c73dd411d15",
-        "da902f3beff1bbfd052fb25f79af2daa"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001.json",
-      "blob": "5e591e8bf126964b43b5fd163880884b656026ec",
-      "digest": "8c4c264850e65c975b34f30b23dcef6995ee261ed60f26a82e20adf33cbb498a",
-      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
-      "source_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
-      "destination_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
-      "event_ids": [
-        "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001"
-      ],
-      "error": "Invalid RNG generator declaration",
-      "batch_ids": [
-        "f4877617262ac9128ea5d42693f2cf27",
-        "1eb6e4d13e01d0bf1712c1308737fc6e",
-        "b8b2f7555963196924e78260f2d64cf6"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
-      "blob": "c5ea8730ef3f8629632498064eaf13d3fac1e6d6",
-      "digest": "3c1ed5b11f058c63b8e591179979e4a004ab94a142fa13d061c659007c174867",
-      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
-      "source_checkpoint": "D359-1651-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
-      "destination_checkpoint": "D359-1703-ORSELD-COMMAND-BARRACKS-TWO-GUARDS-SECURED-001",
-      "event_ids": [
-        "D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001"
-      ],
-      "error": "Invalid RNG generator declaration",
-      "batch_ids": [
-        "563fb8b748742691dc6d1eebdfdfa314",
-        "359ed9a8db6826b858e2d439f00556f8",
-        "932034a07505025af9da0edb18a52023"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
-      "blob": "aca87d7c18bd5872f65db2316435a1ea480aff9c",
-      "digest": "178974898f84a5fedf0a32274c52e581bb0ce6c088d207ebdc37be0b40c09abc",
-      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
-      "source_checkpoint": "D359-1705-ORSELD-COMMAND-THREE-CAPTIVES-CONSOLIDATED-001",
-      "destination_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-ACTIVE-THREE-ENEMIES-001",
-      "event_ids": [
-        "D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001"
-      ],
-      "error": "Missing raw RNG receipt",
-      "batch_ids": [
-        "2b2fc8d6da6823689f1c1382a8e7a477",
-        "d044805dfcafc61de2efbabe4d997349",
-        "588bb31a703576ced3d7511341b78d06",
-        "ed4addb64b7fd4cdd1283db9c18a7891",
-        "78b4349ac3d1ad430a93af19dd249aa0",
-        "3444960b10c7a7c474c2c112368f2da0",
-        "37b9167934a7c5aeece6e601d5c38950"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    },
-    {
-      "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
-      "blob": "0dc371f0ca6e2c2b4074860bdc92845e3fb543c6",
-      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6",
-      "request_id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
-      "source_checkpoint": "D362-1150-ORSELD-COMMAND-ESCORT-ARRIVED-EIGHT-PRISONERS-HANDED-OVER-001",
-      "destination_checkpoint": "D367-0940-ORSAVEN-RETURN-ARRIVAL-001",
-      "event_ids": [
-        "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001"
-      ],
-      "error": "Invalid RNG generator declaration",
-      "batch_ids": [
-        "10f5a5303cdbb1fdab92e680b290a078",
-        "6c9e38cbdd7d2e61321876c6cc1e480f",
-        "efafdef2b61da26083ad1bfcec4d5152",
-        "5220fe13614bf27f65745a35b0338086"
-      ],
-      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
-    }
-  ],
-  "historical_evidence": {
-    "source_findings": 45,
-    "distinct_originals": 42,
-    "storage_path": 26,
-    "schema": 5,
-    "rng_shape": 14,
-    "day326": {
-      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
-      "literal": "a82213fe4bba8d340ae8682e0da1df88b77233",
-      "creation_commit": "a2fbfacc5b673052571968b265b150607a9bd955",
-      "creation_parent": "a82213fe4bba8d340ae8682e0da1df88b8b77233",
-      "disposition": "Creation parent verified. Original base field malformed. No normalization applied."
-    },
-    "dice": "Visible Day 331 narration corroborates faces 20 and 4, total 27 versus DC 16; the stored receipt labels its status executed. Original Python output for that check and the searched Orseld batches was not available. Structural checks do not authenticate dice execution. Never reroll historical results. Existing Day 369 supplied evidence remains bound to its separate partial receipt."
-  },
-  "quest_delivery": {
-    "supplements": [
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
-      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json"
-    ],
-    "watchdog_findings": [],
-    "accepted_pin": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
-    "source_reads": "33 post-adoption originals replayed with trusted semantic functions against exact historical hook blobs. Prior25 mappings reused from verified receipt; eight new original-base catalogues independently fetched, blob facd7f79d5bed1cfec4187b8345119092d2bfb6a. Current packet byte-identical.",
-    "current_hooks": "Three regionally reachable companion channels; current obstacle and V choice take priority. Family arrival and invitation delivery remain unplayed. Existing three new supplements source-check the personal conversation and two journeys; no maintenance supplement needed.",
-    "historical_replay": [
-      {
-        "path": "automation/recovery/chunks/D430/PLAY-REC-D430-MARA-CONVERGENCE-INQUIRY-INTRODUCED-001.json",
-        "base": "48cffda0547b6f49b24d5964d463d530db86813e",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001.json",
-        "base": "baffdc3edd7cbea8c156cacfb71d47cd585d8467",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D431/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
-        "base": "6fdf89f1610b364e9cf13e06a7373165c0d45efd",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001.json",
-        "base": "d5f2781730790a8946b1a198b8f2096137ffe10f",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json",
-        "base": "1b45a9c27d136338525ba4f04b0defd72acf87eb",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
-        "base": "9dacc7663e1d1b76f143d2d0b4e0d6ab94ef3c1d",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
-        "base": "5eb62f4bc9a17e5ece388bb9a405da1e32b5fcdc",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001.json",
-        "base": "f6bf9f1a62886d1f17a47a01ff89e9c00d6c6e0e",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json",
-        "base": "62dd5a6c874336df724e2761e118c7eefd5ad990",
-        "hooks_blob": "be7f9cd4a542288b44547d6d48d79d118cdbbfe9",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FARM-CAMP-OPEN-APPROACH-CAPTAIN-CLAIMS-SURETY-001.json",
-        "base": "d3cffd6ddae3e31c1cb3d586960c65df904caa8e",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001.json",
-        "base": "c3c7c806aee971822cf2f7259354362a4d98173e",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-VAISHNAVI-DEMANDS-FORMAL-ORDER-CAPTAIN-ADMITS-NONE-001.json",
-        "base": "c16d9ed48bafc2fb7e86de21c72ffa17bcf62e46",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-V-PERSUADES-CAPTAIN-FARMERS-RELEASED-001.json",
-        "base": "f44f53ed14f437fab7c05e10bd81f4a60d0c2bdf",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json",
-        "base": "dc9acd9af01bce4e6080ad4b22887da3f2289f50",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D436/PLAY-REC-D436-MARA-MIRROR-WORLDS-RESEARCH-CONVERSATION-001.json",
-        "base": "8805617abe3b29e940968ed336ae655cf5036f98",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
-        "base": "d4aa9104976c6cd8d4cce063d2d36f2eb8d45f19",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001.json",
-        "base": "3522d81385d7cc1ba82e57e488c05b074a9344b8",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json",
-        "base": "76444a1f3ed479e14e4ce8e3acdfafccff40ba62",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D441/PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001.json",
-        "base": "56c586017123fd77880dadc4b2c5f41356b7cd7a",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D441/PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001.json",
-        "base": "d4332fc68a9a2bf5e2d1f369aed3c647866c6e99",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
-        "base": "2b46f24ee4917e6e2f281204d278aba7fc5a8530",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D444/PLAY-REC-D444-ESCORT-EXPLAINS-TRAPPED-COMPANION-001.json",
-        "base": "c5939d0f0cf1d56a9a1dd34f5863dcf9a0b7afbb",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D444/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json",
-        "base": "4b809b3d86698517a19ba8dc803efbad4862841a",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
-        "base": "fd509578373f48da027caa5e29f9a091370e740e",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
-        "base": "589f620b7888bd09a492a3b762cc292edf24173f",
-        "hooks_blob": "d1c7a4c91ee851d1354ee4a538ef58778fd845e0",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D454/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json",
-        "base": "b5cfb55c644edc55bf8d95a2954278220f6a83d9",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D454/PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001.json",
-        "base": "b0ef2ce2a556b7fb2ce8b10f4e23c10e2fb6af83",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
-        "base": "f5ef6538c7235c376fcb9b1d212bb6432652a1e6",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json"
-      },
-      {
-        "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001.json",
-        "base": "521f72953f9b55b2abdb4be017d0f7c3c2af118f",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001.json",
-        "base": "12d83bc3ae3ecc5dc6c0c9c36dc768435a341c53",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001.json",
-        "base": "7b0361e1297a2dd2d4a75492c8785c87d2a07740",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001.json",
-        "base": "1b877700b4e75008aafdea253b4ea6ec6d260599",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": null
-      },
-      {
-        "path": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
-        "base": "3869b2ac5bcc9ffaa4310a0423de45964d46468d",
-        "hooks_blob": "facd7f79d5bed1cfec4187b8345119092d2bfb6a",
-        "supplement": "prep/dm-only/quest-delivery/reviews/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json"
-      }
-    ],
-    "packet_verified": true
-  },
-  "npc_review": {
-    "latest_delta_receipts": 2,
-    "latest_delta_checks": 3,
-    "latest_delta_schemes": 2,
-    "delta_gaps": [],
-    "next_timed_review": "D463T09:00 prospective embalmed-compact; D469T09:00 accepted foundry-restart unless actual earlier signal",
-    "through": "D462T11:00",
-    "method": "13 original reviews/21 checks since Day430 verified against original-base shared/private tables plus preceding pending receipts; two new reviews/three checks since454. No timed due at46211:00. Historical signal gaps remain separately open.",
-    "historical_structural_gaps": [
-      "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
-      "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001"
-    ],
-    "later_evidence": "Existing private handoff covers residual seat interval43609:00 through46211:00, including D438/D441/D446 and laterD458registry/D461threshold/D462warranty signals. CrossingD455report received locally, D458reply to Hessa, D461newproposal reply earliest464. HeldD426Wayfarerreturn remains unresolved; no retroactive simulation.",
-    "pending_contact_effect": "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001 establishes first personal contact with sella-vey. Contact register and event index still await the owning batch; private handoff guards current routing.",
-    "verified_receipts": [
-      {
-        "path": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json",
-        "base": "3cef5730d2fe0b0fbd80c0de782d781dcbcb2da7",
-        "checks": 4
-      },
-      {
-        "path": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001.json",
-        "base": "baffdc3edd7cbea8c156cacfb71d47cd585d8467",
-        "checks": 0
-      },
-      {
-        "path": "automation/recovery/chunks/D431/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
-        "base": "6fdf89f1610b364e9cf13e06a7373165c0d45efd",
-        "checks": 0
-      },
-      {
-        "path": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
-        "base": "9dacc7663e1d1b76f143d2d0b4e0d6ab94ef3c1d",
-        "checks": 1
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
-        "base": "5eb62f4bc9a17e5ece388bb9a405da1e32b5fcdc",
-        "checks": 1
-      },
-      {
-        "path": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json",
-        "base": "dc9acd9af01bce4e6080ad4b22887da3f2289f50",
-        "checks": 0
-      },
-      {
-        "path": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
-        "base": "d4aa9104976c6cd8d4cce063d2d36f2eb8d45f19",
-        "checks": 7
-      },
-      {
-        "path": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
-        "base": "2b46f24ee4917e6e2f281204d278aba7fc5a8530",
-        "checks": 2
-      },
-      {
-        "path": "automation/recovery/chunks/D444/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json",
-        "base": "4b809b3d86698517a19ba8dc803efbad4862841a",
-        "checks": 0
-      },
-      {
-        "path": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
-        "base": "fd509578373f48da027caa5e29f9a091370e740e",
-        "checks": 2
-      },
-      {
-        "path": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
-        "base": "589f620b7888bd09a492a3b762cc292edf24173f",
-        "checks": 1
-      },
-      {
-        "path": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
-        "base": "f5ef6538c7235c376fcb9b1d212bb6432652a1e6",
-        "checks": 2
-      },
-      {
-        "path": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
-        "base": "3869b2ac5bcc9ffaa4310a0423de45964d46468d",
-        "checks": 1
-      }
-    ],
-    "effective": [
-      {
-        "scheme": "association-voice",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001/6",
-        "wake_on": "association-consultation frontier-trade"
-      },
-      {
-        "scheme": "family-contact",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/5",
-        "wake_on": "family-letter"
-      },
-      {
-        "scheme": "voluntary-trial",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001/2",
-        "wake_on": "manor-accounts donor-contact"
-      },
-      {
-        "scheme": "advance-assessment",
-        "next_check": "closed",
-        "last_review": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001/8",
-        "wake_on": "route-change field-report"
-      },
-      {
-        "scheme": "western-program",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/3",
-        "wake_on": "western-stores field-dispatch"
-      },
-      {
-        "scheme": "continuance",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/6",
-        "wake_on": "court-attestation archive-access"
-      },
-      {
-        "scheme": "embalmed-compact",
-        "next_check": "D463T09:00",
-        "last_review": "opening",
-        "wake_on": "burial-patron intermediary-contact"
-      },
-      {
-        "scheme": "program-research",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "physician-located"
-      },
-      {
-        "scheme": "open-refuge",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/6",
-        "wake_on": "upper-path-weather shelter-request survey-practice"
-      },
-      {
-        "scheme": "concord-witnesses",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "guild-notice witness-contact"
-      },
-      {
-        "scheme": "seat-restoration",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/1",
-        "wake_on": "estate-result seat-work land-access"
-      },
-      {
-        "scheme": "wayfarer-survey",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/16",
-        "wake_on": "field-report transport-return title-response survey-desk"
-      },
-      {
-        "scheme": "directorate-screening",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/5",
-        "wake_on": "supply-account directorate-brief"
-      },
-      {
-        "scheme": "field-officer-review",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/2",
-        "wake_on": "field-return army-staffing"
-      },
-      {
-        "scheme": "commonwealth-priorities",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "directorate-brief army-staffing court-allocation"
-      },
-      {
-        "scheme": "imperial-settlement",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "settlement-petition imperial-return"
-      },
-      {
-        "scheme": "division-of-spoils",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "imperial-submission"
-      },
-      {
-        "scheme": "sanctuary-intelligence",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "house-intelligence"
-      },
-      {
-        "scheme": "surgeon-patronage",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/4",
-        "wake_on": "patron-contact chapel-supplies"
-      },
-      {
-        "scheme": "panel-franchise",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001/14",
-        "wake_on": "guild-notice franchise-hearing"
-      },
-      {
-        "scheme": "skiff-publication",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "relief-sketch press-contact"
-      },
-      {
-        "scheme": "arsenal-pensions",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "arsenal-negotiation guarantor-offer"
-      },
-      {
-        "scheme": "warden-remembrance",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "relic-description"
-      },
-      {
-        "scheme": "archive-reconstruction",
-        "next_check": "signal",
-        "last_review": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/1",
-        "wake_on": "quarry-gauges bridge-access"
-      },
-      {
-        "scheme": "stormhold-concession",
-        "next_check": "closed",
-        "last_review": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001/1",
-        "wake_on": "distinct-new-mandate"
-      },
-      {
-        "scheme": "troupe-censorship",
-        "next_check": "signal",
-        "last_review": "opening",
-        "wake_on": "troupe-contact company-decision"
-      },
-      {
-        "scheme": "foundry-restart",
-        "next_check": "D469T09:00",
-        "last_review": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001/1",
-        "wake_on": "foundry-access claimant-contact"
-      }
-    ]
-  },
   "specialist_status": {
     "estates": "D462-EST-VERIFY @e3f7a170e54cd67fb802e54436aa6aee8aead7e5: closed461/partial46211:00, seven accounts. Maintenance checked receipt and affected pointers; full financial/physical replay specialist-reported, not rerun here.",
     "shops": {
@@ -897,115 +159,7 @@
     "atlas": "Unchanged verifiedv69/Day454 master and derivative blocker reused by exact repo fingerprints. Later457–462 public route sequence queued in existing private index as SILARETH-FINAL-APPROACH for next Atlas pass; not a failed run or exact-coordinate claim.",
     "migration": "Existing TEST_REPORT gates preserved open."
   },
-  "tests": [
-    {
-      "command": "Incremental tree comparison and checkpoint/dependency walk",
-      "result": "673 previous originals unchanged;8 new /13 events;35-link/71-event Day430 crosscheck schema,digest,RNG-structure PASS. No unseen RNG execution attested."
-    },
-    {
-      "command": "Historical quest semantic replay; original-base NPC apply_checks/verify_draft",
-      "result": "33 post-adoption originals, existing15 supplements, exact packet PASS;13 NPC reviews/21 checks PASS, latest2/3; no timed due46211:00."
-    },
-    {
-      "command": "python3 -m unittest automation.test_quest_delivery automation.test_npc_scheme_review automation.test_npc_active automation.test_live_dm_fastpath automation.test_sync_repair automation.handoffs.test_validate -q",
-      "exit_code": 0,
-      "result": "54 tests passed"
-    },
-    {
-      "command": "python3 automation/build_npc_active.py --check",
-      "exit_code": 0,
-      "result": "PASS"
-    },
-    {
-      "command": "python3 automation/sync_validate.py --scope shops --phase owners; python3 -m automation.magic_shop_review_queue --campaign-day 462",
-      "exit_code": 0,
-      "result": "PASS;0due/0unbound;692 unique twelve-column market rows"
-    },
-    {
-      "command": "python3 automation/sync_validate.py --scope final --phase final",
-      "exit_code": 1,
-      "result": "FAIL unchanged character.overlay D338 capital newer than saved325; preserve newer owner values"
-    },
-    {
-      "command": "Main validate_chunk first Day325→326 original",
-      "result": "FAIL unchanged filename/accepted-ID storage-path gate; no nonempty causally ready prefix on main"
-    },
-    {
-      "command": "Local Gitblob checks and packet owner text/state/dashboard hashes",
-      "result": "638 existing relevant inputs match pinnedmain; PLAY_NOW exactly saved325; accepted packets separately462"
-    },
-    {
-      "command": "Independent exact report readback",
-      "result": "PASS at c6d61d85f97b7d03d15cf5fa13c000c66010ef97 blob d67f2208b5342eef767dccca6c88ddf25983b3be"
-    },
-    {
-      "command": "automation.handoffs.validate.check on isolated maintenance pairs",
-      "exit_code": 0,
-      "result": "PASS:2 requests and2 results, no findings"
-    }
-  ],
-  "technical_repair": {
-    "pr": 51,
-    "review_branch": "maintenance/d325-recovery-historical-storage-paths",
-    "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
-    "status": "Exact three-file storage patch applied to main and freshly tested",
-    "result": "104 current-main recovery/storage/bridge/journal/batch/RNG/submission tests PASS;26 exact historical aliases verified by tests;24-original25-event prefix now passes on main. No PR merge by this worker.",
-    "ci": "Immutable recovery CI passed (47423487004); lightweight final validation fails on the known Day 338/325 overlay (47423486992).",
-    "prior_repairs": "#48 updated to record independent schema fix on main at 8dec8c30ab52ec9a25b7eab12afc4caf5d582908; current handoffs validation PASS. #49 and #50 already superseded. #41 covered an earlier Day 308 path.",
-    "applied_commit": "d9d73431c2fad5f487458b600097c5b16b4836d7",
-    "format_pr54": {
-      "merge_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
-      "pr": 54,
-      "verified_at": "2026-12-08T22:39:53.191452+00:00",
-      "tests_passed": 153,
-      "original_findings_before": 19,
-      "resolved": 11,
-      "remaining": 8,
-      "contiguous_originals": 260,
-      "contiguous_events": 319,
-      "report": "automation/handoffs/sync-repair/verifications/REPAIR-ACCEPTED-PLAY-20261208.json",
-      "main_applied": true,
-      "gameplay_owner_postings": 0,
-      "all_681_originals_unchanged": true
-    }
-  },
-  "generated_view_status": {
-    "accepted_views": {
-      "runtime/SCENE_CACHE.md": "d6b30b75a624431995385755a74d341a4eef6126",
-      "runtime/REGION_PREP.md": "275f0953d87f6cbfb1090b0f53caeb1cdf062078",
-      "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d",
-      "runtime/NPC_ACTIVE.md": "ce2dde8ee9fa373629898b405f20f2c724bddafb"
-    },
-    "saved_owner_views": {
-      "runtime/PLAY_NOW.md": "d35e43c4f3b3d4f799e50494c5c220c15071629a",
-      "dashboard/dashboard.json": "3065b0cd781141228ad1362832e747e4c5c05547"
-    },
-    "accepted_day": 462,
-    "saved_day": 325,
-    "state_and_dashboard_hashes_verified": true,
-    "refresh": "Blockedoncausalowner integration;noineffectivedispatch/manualgeneratededit"
-  },
-  "excluded_delta": [
-    {
-      "path": "automation/recovery/chunks/D435/PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001.json",
-      "blob": "cae1855ea65f638015c36a87444c9b5b07edf810",
-      "authority": "prep/dm-only/quest-delivery/supersessions.json",
-      "disposition": "Retained immutable original; explicit Ossent replacement and following dependency govern."
-    }
-  ],
   "pending_effects": [
-    {
-      "owner": "Accepted-play / existing source repair",
-      "event": "SavedD3251900→acceptedD4621100",
-      "dependency": "PR54 merged:260-original/319-event prefix structurally validates. Eight raw RNG receipt gaps remain before full causal owner integration.",
-      "next_check": "Existing technical proposal/source evidence; never infer boundary or reroll"
-    },
-    {
-      "owner": "Characters/NPC/quests/custody/log",
-      "event": "Corrected562-envelope/794-event chain",
-      "dependency": "Source-validated causal owner batch; skip alreadyposted338/368 and specialistlegs",
-      "next_check": "Coveringaccepted-play worker afterprerequisites; checkpointlast"
-    },
     {
       "owner": "Quest Development/live DM",
       "event": "ResidualSeatD438/D441/D446 plusD458-AS-REGISTRY-RETURN-NPC,D461-AS-THRESHOLD-NPC,D462-AS-THRESHOLD-WARRANTY; separate Crossing received/reply signals in privatehandoff",
@@ -1034,12 +188,6 @@
       "next_check": "ExistingeligibleAtlaspass"
     },
     {
-      "owner": "Generated publication",
-      "event": "D338capitaloverlay newerthan325",
-      "dependency": "Verified owner synchronization",
-      "next_check": "Fast-playaftercausalowners; nofakecheckpoint"
-    },
-    {
       "owner": "Estates/Markets",
       "event": "Eligible462afternoon estatework / ordinarymarket463",
       "dependency": "Actualelapsedinterval and ownerprerequisites;notfull462day",
@@ -1053,370 +201,62 @@
       "next_check": "Next ordinary Atlas pass; preserve separate derivative blocker"
     }
   ],
-  "closed_pending_effects": [
-    {
-      "owner": "Markets",
-      "event": "HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001",
-      "status": "CLOSED_MATCHING_COMPLETE_RECEIPT",
-      "verified_commit": "81628f7a6e41ee9b76512de52678667fdf57aecf",
-      "limits": "Nine requested reviews only;noVdiscovery/personalposting inferred."
-    }
-  ],
-  "statuses": {
-    "PLAYABLE_CONTINUITY": "PARTIAL: acceptedDay462 scene preserved; ownerDay325/fullsync blocked by eight incomplete raw RNG evidence records and subsequent owner integration.",
-    "SPECIALIST_COVERAGE": "SCOPED: estates461closed/462partial; markets462due0; quest462current; Atlas454master/derivativesblocked and laterrouteawaitingnextpass",
-    "HISTORICAL_PROVENANCE": "PARTIAL:26 storage path findings plus11 format findings resolved on main;8 raw RNG evidence failures remain; no new original tool execution attestation."
-  },
-  "queue_health": {
-    "maintenance_requests": 2,
-    "reviewed": 2,
-    "result_updated": 1,
-    "supplement": "Unchangedverifiedpartialprogress retained",
-    "historical_prs": 51,
-    "play_sync": "No newtransport/boundary/claim; terminalreceipts untouched",
-    "repair": "PR51 patch independently applied to main by owner and verified; no transport merged by this worker.",
-    "active_bytes": 43,
-    "active_entries": 0,
-    "storage_mode": "chunked",
-    "new_schedule": false,
-    "workflow_runs": "Latest market validations47658768762/47658690810 PASS on distinct owner/release SHAs; observer runs skipped. Quest47647788885 PASS. No duplicate play posting or failed new pinned boundary."
-  },
-  "per_file_verification": {
-    "campaign/continuity/campaign-state.md": "7fae4d119b354e2d665b00bf5cd014720303ab48",
-    "campaign/continuity/readme.md": "4ef67b054cee33e6ea1a4ff1b9d1e7d4f1cefd97",
-    "campaign/continuity/session-log.md": "88bb9a6056a265e8ea563444758c358ea68bdef8",
-    "data/characters/events.csv": "392003ef223654161de588cead5f82cb071a963b",
-    "runtime/PLAY_NOW.md": "d35e43c4f3b3d4f799e50494c5c220c15071629a",
-    "dashboard/dashboard.json": "3065b0cd781141228ad1362832e747e4c5c05547",
-    "runtime/SCENE_CACHE.md": "d6b30b75a624431995385755a74d341a4eef6126",
-    "runtime/REGION_PREP.md": "275f0953d87f6cbfb1090b0f53caeb1cdf062078",
-    "runtime/NPC_ACTIVE.md": "ce2dde8ee9fa373629898b405f20f2c724bddafb",
-    "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d",
-    "prep/dm-only/dm-only-secret-quest-outlines.md": "95793863e1b6ea5c4906917beb66224297ea98b5",
-    "prep/dm-only/quest-delivery/hooks.csv": "19768142a339e009089b1f7ba58bf568a5cdd0de",
-    "data/npcs/schemes.csv": "b397e9d1e8c59f06a00a6ad502f1c3d26f340130",
-    "prep/dm-only/npcs/schemes.csv": "5d7778719a4cf120e8a5a54de6f75f1ef87d2024",
-    "trackers/csv/magic-shops/events.csv": "e0408a4502c1d80fec4e2b25795e8ccc91be41be",
-    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
-    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
-    "data/estate/operational-checkpoint.csv": "2c49afc85168354e6138eaac287e0f5f5db5cd5f",
-    "assets/README.md": "33f5b9c9477a40e193c2b6a89fef98ccfb631fd5"
-  },
-  "validation_input_count": 638,
-  "verified_commit": "c6d61d85f97b7d03d15cf5fa13c000c66010ef97",
-  "final_source_recheck": {
-    "head": "c6d61d85f97b7d03d15cf5fa13c000c66010ef97",
-    "checked_utc": "2026-12-06 15:06:41 UTC",
-    "original_chunks": 681,
-    "all_originals_unchanged": true,
-    "checkpoint_blob": "7fae4d119b354e2d665b00bf5cd014720303ab48",
-    "latest_accepted_blob": "5f53f74d71971cdbe6afa64948a016187ced554d",
-    "changed_paths": [
-      "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
-      "campaign/continuity/readme.md"
-    ]
-  },
-  "writer": {
-    "token": "MAINT-D462-20261206-REVIEW",
-    "claim_commit": "53323bcce7e1b5475c85d4e6299ecaf7f2ac6532",
-    "owner_commit": "c6d61d85f97b7d03d15cf5fa13c000c66010ef97",
-    "released_utc": "2026-12-06 15:06:41 UTC",
-    "scope": "Report and receipt only; no gameplay owners or checkpoint changed"
-  },
-  "resolved_validation_findings_20261208": [
-    {
-      "path": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
-      "id": "PLAY-REC-D325-326-COPPER-HART-LONG-REST-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "88470d5c06511e9aa0e18d6c54da66999621307cc24463c02986afae8d9296cb"
-    },
-    {
-      "path": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json",
-      "id": "PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "ac4594658c55c30c86b4982779422a119a26d8a240511207fc08bd067bbb9e22"
-    },
-    {
-      "path": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
-      "id": "PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "47d4e8e8f56bc303fb80a75b2e97b5dffd77538db388e8408f7a988d04baceeb"
-    },
-    {
-      "path": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json",
-      "id": "PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "5e595dfa57f7da30eb6c781f17ab1035b1d0058c6664ad2d0525c0a1272a5e0c"
-    },
-    {
-      "path": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
-      "id": "PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "f072f13a05d598f43adcc3878e0ebf35dfdc82863e200564227f4b378b2bd228"
-    },
-    {
-      "path": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
-      "id": "PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "3dd3ba67a1048aa015a841c47a7506764b35e525c5ce13f49110b4a57fc888ca"
-    },
-    {
-      "path": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
-      "id": "PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "cc152d20d34baa582394459534274976026b2bd8188abfccaa68506e30f39636"
-    },
-    {
-      "path": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
-      "id": "PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "c0a85ee74d14bb1c7a28988d59889c4e95d7c3231a2bd6d2e9110a5138df1040"
-    },
-    {
-      "path": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
-      "id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "86b2f05656b711bb8e0f2aebee29117af810e123b920f5e37dccead573c0f0b2"
-    },
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
-      "id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "d710dc767251ceb05da6831d4b330b731f5c0470995df9fa4071acded7592d6f"
-    },
-    {
-      "path": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json",
-      "id": "PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "836e6fdf4534f56793afcb4336405468b16cd4086ebf75603446b1edaa256969"
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json",
-      "id": "PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "8e6a8bbc62fea20aa7ccb81059ab8122917220f6edca92d857a27d34ae940219"
-    },
-    {
-      "path": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json",
-      "id": "PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "2eecf1a1b6782a717927b69e1ae28425f9ca4834d15cfeeada26c6d072fc868a"
-    },
-    {
-      "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
-      "id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6"
-    },
-    {
-      "path": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
-      "id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "c5dba91048de25bb406762ca4c7ebfd51bac50d7f489a90b7de3829d5e07b10b"
-    },
-    {
-      "path": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json",
-      "id": "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "e727c6e64c60cf93e9fbba1e1bf8be347caf0da0a3dd077281b3e7b3d2a15590"
-    },
-    {
-      "path": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
-      "id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "c3e5f7125bc7b936f3ccb9c2e8492922c914347b67ab897bfbf5b90f9db6bbdb"
-    },
-    {
-      "path": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json",
-      "id": "PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "da85d3ec106c9347cfa824ca3b7c41ca787bbd498b6317333b9c469ebd724659"
-    },
-    {
-      "path": "automation/recovery/chunks/D386/PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001.json",
-      "id": "PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "de06f19e2e698ea1f31feff24323a66f1e950da013ced81891b01e9fdebe5084"
-    },
-    {
-      "path": "automation/recovery/chunks/D387/PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001.json",
-      "id": "PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "2c97cc00736902124704726d202676ec63e13a44cab7c35f4798fc966912d571"
-    },
-    {
-      "path": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json",
-      "id": "PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "1eb20da6222b1130d9ab8a7ce48c82b184cc3e1e498a3585e16bf9c9c12e9b2d"
-    },
-    {
-      "path": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json",
-      "id": "PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "408cbd20e7da101ea9b3cd47df8d6e3e4044eb0cb984e42e09b34e4422d460ef"
-    },
-    {
-      "path": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json",
-      "id": "PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "bbf564f61877a18373f6a977b93c3e786cc2737cd582923d3d32856b3ad6d39d"
-    },
-    {
-      "path": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
-      "id": "PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "965b4574dfc1a64d1c87796f85d89ede81ae98f31012b9e131856c511edeb7e0"
-    },
-    {
-      "path": "automation/recovery/chunks/D393/PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001.json",
-      "id": "PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "bd6a876895e78c2db947a3fa897e68c4417c129b48c8a3d153b2faa4e6fba8af"
-    },
-    {
-      "path": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
-      "id": "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "f7155bf08f741c39f69dc5c4b5083b8f8b765659ecefece156d5f044869d4619"
-    }
-  ],
-  "p0_verification": {
-    "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
-    "prefix": {
-      "source_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
-      "paths": [
-        "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-TITLE-INQUIRY-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-ACQUISITION-OPTIONS-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-RECOVERY-GRANT-TERMS-OFFERED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-VAISHNAVI-CROSSING-CONDITIONAL-GRANT-ACCEPTED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-ROYAL-COUNCILLOR-EXPLORATORY-AUDIENCE-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-V-PRESENTS-KESTREL-COOPERATION-PROPOSAL-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-OSSENT-COUNCILLOR-RECIPROCAL-SAFEGUARDS-DISCUSSION-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-V-AUTHORIZES-OSSENT-KESTREL-CONFIDENTIAL-COPIES-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-V-COUNCILLOR-HANDSHAKE-AUDIENCE-CLOSED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRYMENS-SHARE-BOATYARD-GUARANTEE-REVEALED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-SKIFF-HELP-OCHRE-JELLY-APPROACH-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-CIRREN-OCHRE-JELLY-NATURE-IDENTIFICATION-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-OCHRE-JELLY-ROUND1-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-JELLY-DEFEATED-SKIFF-FREED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-MIREGATE-PROSPECTIVE-WORK-DISCUSSION-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-MERET-WORK-REFERRAL-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-PAYMASTER-RETAINED-SHARE-REVEALED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-COXSWAIN-PRIVATE-FREIGHT-DISCLOSURE-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-COXSWAIN-PUBLIC-OBSERVATION-OPENING-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-QUIET-TAIL-STOREHOUSE1-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-CARGO-STOREHOUSE2-SALE-OBSERVED-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-SLEIGHT-PENDING-KNACK-001.json",
-        "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-PAST-LIFE-SUCCESS-001.json"
-      ],
-      "destination": "D326-1657-ORSAVEN-FERRY-INVOICE-ACQUIRED-NEXT-DECISION-001",
-      "count": 24,
-      "event_count": 25,
-      "blocked_path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json"
-    },
-    "remaining_checks": 19,
-    "resolved_checks": 26,
-    "malformed_base": {
-      "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
-      "literal": "a82213fe4bba8d340ae8682e0da1df88b77233",
-      "original_blob": "37b21a742dbf5dccdfa519054c6805617002f359",
-      "creation_commit": "a2fbfacc5b673052571968b265b150607a9bd955",
-      "verified_creation_parent": "a82213fe4bba8d340ae8682e0da1df88b8b77233"
-    },
-    "rng_first_blocker": {
-      "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001.json",
-      "creation_commit": "4d52ea090aa2ab9771a543568dbf9801a7814f93",
-      "observation": "Original status is executed; gate requires rolled. Isolated status-only candidate passes existing structural RNG gate with unchanged32hex batch and faces. This is not authentication of historic execution or an applied compatibility fix; original preserved."
-    },
-    "hygiene_chars": {
-      "state": 4789,
-      "readme": 5039,
-      "session_log": 12244
-    },
-    "active_journal_bytes": 43,
-    "new_owner_postings": 0,
-    "originals_modified": false,
-    "previous_details_scope": "Older fields not refreshed by this bounded P0 pass remain dated historical evidence, not new verification.",
-    "isolated_candidates": {
-      "D326": "Using exact verified creation parent passes schema in memory only",
-      "D331": "status executed→rolled passes structural RNG in memory only",
-      "limitations": "Current bridge requires byte-exact originals; no transformation or supplement adapter applied. These candidates do not bypass remaining predecessors or other RNG/schema failures."
-    },
-    "previous_scope": "Earlier bounded P0 evidence retained; subsequent format repair application supersedes its remaining-count and prefix conclusions."
-  },
-  "tests_current_p0": [
-    {
-      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit -q",
-      "exit_code": 0,
-      "result": "104 passed"
-    },
-    {
-      "command": "python3 -m unittest automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -q",
-      "exit_code": 0,
-      "result": "42 passed"
-    },
+  "tests": [
     {
       "command": "python3 automation/sync_validate.py --scope final --phase final",
-      "exit_code": 1,
-      "result": "character.overlay: Day338 capital event newer than saved325"
+      "exit_code": 0,
+      "result": "PASS; no findings",
+      "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1"
     },
     {
       "command": "python3 automation/build_npc_active.py --check",
       "exit_code": 0,
-      "result": "PASS"
+      "result": "PASS, including exact Sella contact and preserved private knowledge",
+      "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1"
     },
     {
-      "command": "python3 automation/sync_validate.py --scope shops --phase owners",
+      "command": "python3 -m unittest automation.test_historical_dice automation.test_recovery_format automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.test_npc_active automation.test_npc_scheme_review automation.test_quest_delivery automation.handoffs.test_validate -q",
       "exit_code": 0,
-      "result": "PASS"
+      "result": "183 passed",
+      "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1"
     },
     {
-      "command": "python3 automation/sync_validate.py --scope handoffs --phase owners",
+      "command": "python3 automation/sync_validate.py --scope shops --phase final",
       "exit_code": 0,
-      "result": "PASS"
+      "result": "PASS",
+      "tested_commit": "b2070687dbe48e8db5b2e241c8adbb6780fcf695"
+    },
+    {
+      "command": "python3 automation/tracker_validate.py",
+      "exit_code": 0,
+      "result": "PASS; 779 character events and 188 shop lots",
+      "tested_commit": "b2070687dbe48e8db5b2e241c8adbb6780fcf695"
+    },
+    {
+      "command": "Exact original-to-archive comparison, original chunk immutability, prior journal preservation, final-counter comparison, NPC-clock idempotency and published blob readback",
+      "exit_code": 0,
+      "result": "562 originals / 794 unique exact events; all 681 original files unchanged; all 381 prior character rows unchanged; all current owner blobs and generated party values verified",
+      "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1"
     }
   ],
-  "format_repair_application": {
-    "merge_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
-    "pr": 54,
-    "verified_at": "2026-12-08T22:39:53.191452+00:00",
-    "tests_passed": 153,
-    "original_findings_before": 19,
-    "resolved": 11,
-    "remaining": 8,
-    "contiguous_originals": 260,
-    "contiguous_events": 319,
-    "report": "automation/handoffs/sync-repair/verifications/REPAIR-ACCEPTED-PLAY-20261208.json",
-    "main_applied": true,
-    "gameplay_owner_postings": 0,
-    "all_681_originals_unchanged": true
-  }
+  "generated_view_status": {
+    "status": "verified",
+    "campaign_day": 462,
+    "generated_commit": "ceb32276784bc39654b9e9cdc1b1ccdd984a852e",
+    "scene_cache_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+    "paths": [
+      "dashboard/dashboard.json",
+      "runtime/PLAY_NOW.md",
+      "runtime/NPC_ACTIVE.md",
+      "runtime/SCENE_CACHE.md"
+    ]
+  },
+  "statuses": {
+    "PLAYABLE_CONTINUITY": "COMPLETE: owner and accepted checkpoint both Day462 11:00; pending V choice unchanged.",
+    "HISTORICAL_PROVENANCE": "Exact accepted originals retained; missing original raw tool output is explicitly not authenticated.",
+    "SPECIALIST_COVERAGE": "SCOPED: estates461closed/462partial; markets462due0; quest462current; Atlas454master/derivativesblocked and laterrouteawaitingnextpass"
+  },
+  "advances_gameplay": false,
+  "new_rolls": 0,
+  "scope": "Accepted-play repair and synchronization completed. Existing atlas/migration gates and unresolved in-world outcomes retain their prior owning scope; they do not permit fabricated events."
 }

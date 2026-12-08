@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "request_id": "HANDOFF-SYNC-REPAIR-C69B85201996DBFE5676596D",
+  "lane": "sync-repair",
+  "status": "superseded",
+  "summary": "Expected intermediate owner-before-checkpoint mismatch cleared by verified checkpoint b2070687. Current final validation and published live-play CI pass; no repair patch required.",
+  "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+  "verified_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+  "owner_refs": [
+    "automation/handoffs/play-sync/results/PLAY-D325-462-ACCEPTED-RECONCILIATION-001.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/b2070687dbe48e8db5b2e241c8adbb6780fcf695/campaign/continuity/campaign-state.md"
+  ],
+  "tests": [
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "result": "PASS; no findings",
+      "tested_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1"
+    }
+  ],
+  "advances_gameplay": false,
+  "source_failure_commit": "e14c3ec4a461fa5a2c54bbb75de1406195c780ad",
+  "source_failure_run": 48181864152,
+  "resolved_by": "b2070687dbe48e8db5b2e241c8adbb6780fcf695"
+}
