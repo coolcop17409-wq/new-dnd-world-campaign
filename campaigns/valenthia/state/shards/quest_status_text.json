@@ -1,5 +1,4 @@
 {
-  "field": "quest_status_text",
   "bucket": null,
   "data": [
     "| Quest / stable accepted event | Actual status and next step |",
@@ -30,5 +29,6 @@
     "| Ancestral-seat expedition — PLAY-REC-D342-SEAT-DETAILED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001; PLAY-REC-D342-SEAT-VAULTED-CHAMBER-SENTRY-MAGICAL-INVESTIGATION-001 | First expedition/outer survey/return COMPLETE344.24terrain-mile WNW approach actually traversed; peaceful unarmed passage, copied household records and measured outer remains. Two guardians intact, no control interface or treasure vault found; weapons recovered, tablets left. V and Caul completed the later D410 unarmed historical visit and returned. Restoration and bounded instruments have separate estate owners; no universal title, structural certification, hidden dungeon or forced sequel. |",
     "| Roadside excavation — PLAY-REC-D338-DERRO-CAVERN-VEIN-AND-DRY-BANK-EXAMINATION-001; PLAY-REC-D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001 | Exploration/return COMPLETE338. Likely galena/possible silver mineralization, no proved assay/reserve/value/title. Found coins/ore/equipment left unclaimed; Hessa funded to seek lawful specialist assessment under bounded mandate. Current party is elsewhere; no deeper-water route or ancestry connection established. |",
     "| Orsaven maker orders — D367 deposit / PLAY-REC-D416-V-SERPENT-DART-COLLECTED-BALANCE-300GP-001 | The quill and needles were previously settled. V collected the original Serpent Dart and paid its 300 gp balance after the 150 gp deposit. No second order or posting. |"
-  ]
+  ],
+  "field": "quest_status_text"
 }

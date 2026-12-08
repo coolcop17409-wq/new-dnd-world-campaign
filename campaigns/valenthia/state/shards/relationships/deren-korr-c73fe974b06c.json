@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "deren-korr",
   "data": {
     "[\"prep/dm-only/npcs/relationships.csv\",\"deren-korr\",\"sera-veyt\"]": {
+      "affection": "",
+      "basis": "Korr contests the effects on his army and need not share her suspicions.",
+      "fear": "",
       "from_id": "deren-korr",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"deren-korr\",\"sera-veyt\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Review of arrests and restoration of supply competence.",
+      "source": "world/politics/veyr-regional-security.md",
       "to_id": "sera-veyt",
       "trust": "",
-      "respect": "",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "",
-      "shared_interests": "Review of arrests and restoration of supply competence.",
-      "basis": "Korr contests the effects on his army and need not share her suspicions.",
-      "source": "world/politics/veyr-regional-security.md",
-      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"deren-korr\",\"sera-veyt\"]",
-      "visibility": "dm",
-      "owner_path": "prep/dm-only/npcs/relationships.csv"
+      "visibility": "dm"
     }
-  }
+  },
+  "field": "relationships"
 }

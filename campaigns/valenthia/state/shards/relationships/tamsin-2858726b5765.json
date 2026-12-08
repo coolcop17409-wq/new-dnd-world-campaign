@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "tamsin",
   "data": {
     "[\"data/npcs/relationships.csv\",\"tamsin\",\"v\"]": {
+      "affection": "",
+      "basis": "Gave a firsthand tour of the occupied Hold and works.",
+      "fear": "",
       "from_id": "tamsin",
+      "id": "[\"data/npcs/relationships.csv\",\"tamsin\",\"v\"]",
+      "loyalty": "Delegated stewardship with independent judgment",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Viable works and a safe community",
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
       "to_id": "v",
       "trust": "",
-      "respect": "",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "Delegated stewardship with independent judgment",
-      "shared_interests": "Viable works and a safe community",
-      "basis": "Gave a firsthand tour of the occupied Hold and works.",
-      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
-      "id": "[\"data/npcs/relationships.csv\",\"tamsin\",\"v\"]",
-      "visibility": "mixed",
-      "owner_path": "data/npcs/relationships.csv"
+      "visibility": "mixed"
     }
-  }
+  },
+  "field": "relationships"
 }

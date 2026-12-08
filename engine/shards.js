@@ -20,10 +20,10 @@
       if(own(group,field)){
         const buckets=Object.create(null);
         for(const [k,row] of Object.entries(value)){const bucket=group[field](row,k);req(typeof bucket==="string"&&bucket.length,"Missing shard identity");if(!own(buckets,bucket))buckets[bucket]=Object.create(null);buckets[bucket][k]=row}
-        for(const [bucket,data] of Object.entries(buckets)){const path=root+"/state/shards/"+field+"/"+key(bucket)+".json",content=R.json({field,bucket,data});files[path]=content;records.push({field,bucket,path,sha256:sha256(content),count:Object.keys(data).length})}
-        if(!Object.keys(buckets).length){const path=root+"/state/shards/"+field+"/empty.json",content=R.json({field,bucket:null,data:{}});files[path]=content;records.push({field,bucket:null,path,sha256:sha256(content),count:0})}
+        for(const [bucket,data] of Object.entries(buckets)){const path=root+"/state/shards/"+field+"/"+key(bucket)+".json",content=R.json(R.clone({field,bucket,data}));files[path]=content;records.push({field,bucket,path,sha256:sha256(content),count:Object.keys(data).length})}
+        if(!Object.keys(buckets).length){const path=root+"/state/shards/"+field+"/empty.json",content=R.json(R.clone({field,bucket:null,data:{}}));files[path]=content;records.push({field,bucket:null,path,sha256:sha256(content),count:0})}
       }else{
-        const path=root+"/state/shards/"+field+".json",content=R.json({field,bucket:null,data:value});files[path]=content;records.push({field,bucket:null,path,sha256:sha256(content),count:Array.isArray(value)?value.length:typeof value==="object"&&value!==null?Object.keys(value).length:1})
+        const path=root+"/state/shards/"+field+".json",content=R.json(R.clone({field,bucket:null,data:value}));files[path]=content;records.push({field,bucket:null,path,sha256:sha256(content),count:Array.isArray(value)?value.length:typeof value==="object"&&value!==null?Object.keys(value).length:1})
       }
     }
     records.sort((a,b)=>a.path.localeCompare(b.path));

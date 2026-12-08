@@ -1,5 +1,4 @@
 {
-  "field": "estate_coverage",
   "bucket": null,
   "data": {
     "All registered estates": {
@@ -344,5 +343,6 @@
         "D462-1100-FIELD-DESK"
       ]
     }
-  }
+  },
+  "field": "estate_coverage"
 }

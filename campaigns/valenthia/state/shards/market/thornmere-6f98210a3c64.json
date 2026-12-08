@@ -1,81 +1,81 @@
 {
-  "field": "market",
   "bucket": "Thornmere",
   "data": {
-    "[\"Thornmere\",\"Thornmere Scholarly Valuer\",\"Headband of Intellect\"]": {
-      "id": "[\"Thornmere\",\"Thornmere Scholarly Valuer\",\"Headband of Intellect\"]",
-      "settlement": "Thornmere",
-      "dealer": "Thornmere Scholarly Valuer",
-      "lot": "Headband of Intellect",
-      "quantity": 1,
-      "price_gp": "425",
-      "status": "Open owner-authorized sale · privately prepared, undiscovered",
-      "reference": "Dungeon Master’s Guide (2014) p. 173 · DMG",
-      "source_path": "trackers/csv/magic-shops/stock.csv",
-      "raw": {
-        "Settlement": "Thornmere",
-        "Dealer": "Thornmere Scholarly Valuer",
-        "Lot": "Headband of Intellect",
-        "Units on hand": "1",
-        "GP per unit": "425",
-        "Item reference": "Dungeon Master’s Guide (2014) p. 173 · DMG",
-        "Status": "Open owner-authorized sale · privately prepared, undiscovered",
-        "Why the dealer carries it": "A retired local survey-copyist personally owns this long-used headband and authorizes its sale through the valuer after ending field commissions. The valuer holds the sole piece on consignment; retiring copyist retains title until payment.",
-        "Party use or purchase tradeoff": "Attuned wearer's Intelligence becomes19 unless already19 or higher. Attunement: Yes. Rarity: uncommon.",
-        "Supply type": "Distinct local secondhand piece; R94 reusable model",
-        "Primary effect": "Attuned wearer's Intelligence becomes19 unless already19 or higher.",
-        "How ownership can change · DM preparation": "THORNMERE-D441-R94-01; distinct physical piece prepared as of actual441 market date. A retired local survey-copyist personally owns this long-used headband and authorizes its sale through the valuer after ending field commissions. The valuer holds the sole piece on consignment; retiring copyist retains title until payment. At the appraisal desk in the market-facing copying and survey-work shops, during ordinary daylight business hours; ask the commercial collection keeper or neighboring copyists for the scholarly valuer. Private preparation only: no V inquiry, discovery, firm quote, hold, order, deposit, payment, delivery or known opening guarantee. One original piece, serviceable; no consumable/charge counter. Ask425gp subject to actual owner negotiation; inspect fit/condition before payment, then same-counter handover, no deposit or remote shipping assumed. All source mechanics and limits retained; no automatic transfer of enchantment. First review462; no turnover before then. Source verification: Verified 2026-11-23: 5etools-mirror-3/5etools-src data/items.json blob 6307a1f3a604c4ef3b2a368c3add099494627864; exact name/source Headband of Intellect|DMG p.173; 2014-compatible entry, no XDMG substitution. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale."
-      }
-    },
     "[\"Thornmere\",\"Thornmere Pattern Weaver\",\"Common Glamerweave\"]": {
-      "id": "[\"Thornmere\",\"Thornmere Pattern Weaver\",\"Common Glamerweave\"]",
-      "settlement": "Thornmere",
       "dealer": "Thornmere Pattern Weaver",
+      "id": "[\"Thornmere\",\"Thornmere Pattern Weaver\",\"Common Glamerweave\"]",
       "lot": "Common Glamerweave",
-      "quantity": 1,
       "price_gp": "35",
-      "status": "Open owner-authorized sale · privately prepared, undiscovered",
-      "reference": "Eberron: Rising from the Last War p. 277 · ERLW",
-      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "quantity": 1,
       "raw": {
-        "Settlement": "Thornmere",
         "Dealer": "Thornmere Pattern Weaver",
-        "Lot": "Common Glamerweave",
-        "Units on hand": "1",
         "GP per unit": "35",
+        "How ownership can change · DM preparation": "THORNMERE-D441-R39-01; distinct physical piece prepared as of actual441 market date. The resident weaver owns one previously acquired display outfit and offers it to clear the old sample rail; distinct local secondhand common garment, not a new enchantment or a remote consignment. Weaver keeps title/custody at the cloth workroom. At the cloth workroom and sample table off the ordinary market approach, during daylight trade hours; ask clothes menders for the pattern weaver. Private preparation only: no V inquiry, discovery, firm quote, hold, order, deposit, payment, delivery or known opening guarantee. One original piece, serviceable; no consumable/charge counter. Ask35gp subject to actual owner negotiation; inspect fit/condition before payment, then same-counter handover, no deposit or remote shipping assumed. All source mechanics and limits retained; no automatic transfer of enchantment. First review464; no turnover before then. Source verification: Verified 2026-11-23: 5etools-mirror-3/5etools-src data/items.json blob 6307a1f3a604c4ef3b2a368c3add099494627864; exact name/source Common Glamerweave|ERLW p.277; 2014-compatible entry, no XDMG substitution. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale.",
         "Item reference": "Eberron: Rising from the Last War p. 277 · ERLW",
-        "Status": "Open owner-authorized sale · privately prepared, undiscovered",
-        "Why the dealer carries it": "The resident weaver owns one previously acquired display outfit and offers it to clear the old sample rail; distinct local secondhand common garment, not a new enchantment or a remote consignment. Weaver keeps title/custody at the cloth workroom.",
+        "Lot": "Common Glamerweave",
         "Party use or purchase tradeoff": "Bonus action animates a harmless illusory pattern in the cloth; no disguise or AC benefit. Attunement: No. Rarity: common.",
-        "Supply type": "Distinct local secondhand piece; R39 reusable model",
         "Primary effect": "Bonus action animates a harmless illusory pattern in the cloth; no disguise or AC benefit.",
-        "How ownership can change · DM preparation": "THORNMERE-D441-R39-01; distinct physical piece prepared as of actual441 market date. The resident weaver owns one previously acquired display outfit and offers it to clear the old sample rail; distinct local secondhand common garment, not a new enchantment or a remote consignment. Weaver keeps title/custody at the cloth workroom. At the cloth workroom and sample table off the ordinary market approach, during daylight trade hours; ask clothes menders for the pattern weaver. Private preparation only: no V inquiry, discovery, firm quote, hold, order, deposit, payment, delivery or known opening guarantee. One original piece, serviceable; no consumable/charge counter. Ask35gp subject to actual owner negotiation; inspect fit/condition before payment, then same-counter handover, no deposit or remote shipping assumed. All source mechanics and limits retained; no automatic transfer of enchantment. First review464; no turnover before then. Source verification: Verified 2026-11-23: 5etools-mirror-3/5etools-src data/items.json blob 6307a1f3a604c4ef3b2a368c3add099494627864; exact name/source Common Glamerweave|ERLW p.277; 2014-compatible entry, no XDMG substitution. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale."
-      }
+        "Settlement": "Thornmere",
+        "Status": "Open owner-authorized sale · privately prepared, undiscovered",
+        "Supply type": "Distinct local secondhand piece; R39 reusable model",
+        "Units on hand": "1",
+        "Why the dealer carries it": "The resident weaver owns one previously acquired display outfit and offers it to clear the old sample rail; distinct local secondhand common garment, not a new enchantment or a remote consignment. Weaver keeps title/custody at the cloth workroom."
+      },
+      "reference": "Eberron: Rising from the Last War p. 277 · ERLW",
+      "settlement": "Thornmere",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "Open owner-authorized sale · privately prepared, undiscovered"
+    },
+    "[\"Thornmere\",\"Thornmere Scholarly Valuer\",\"Headband of Intellect\"]": {
+      "dealer": "Thornmere Scholarly Valuer",
+      "id": "[\"Thornmere\",\"Thornmere Scholarly Valuer\",\"Headband of Intellect\"]",
+      "lot": "Headband of Intellect",
+      "price_gp": "425",
+      "quantity": 1,
+      "raw": {
+        "Dealer": "Thornmere Scholarly Valuer",
+        "GP per unit": "425",
+        "How ownership can change · DM preparation": "THORNMERE-D441-R94-01; distinct physical piece prepared as of actual441 market date. A retired local survey-copyist personally owns this long-used headband and authorizes its sale through the valuer after ending field commissions. The valuer holds the sole piece on consignment; retiring copyist retains title until payment. At the appraisal desk in the market-facing copying and survey-work shops, during ordinary daylight business hours; ask the commercial collection keeper or neighboring copyists for the scholarly valuer. Private preparation only: no V inquiry, discovery, firm quote, hold, order, deposit, payment, delivery or known opening guarantee. One original piece, serviceable; no consumable/charge counter. Ask425gp subject to actual owner negotiation; inspect fit/condition before payment, then same-counter handover, no deposit or remote shipping assumed. All source mechanics and limits retained; no automatic transfer of enchantment. First review462; no turnover before then. Source verification: Verified 2026-11-23: 5etools-mirror-3/5etools-src data/items.json blob 6307a1f3a604c4ef3b2a368c3add099494627864; exact name/source Headband of Intellect|DMG p.173; 2014-compatible entry, no XDMG substitution. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale.",
+        "Item reference": "Dungeon Master’s Guide (2014) p. 173 · DMG",
+        "Lot": "Headband of Intellect",
+        "Party use or purchase tradeoff": "Attuned wearer's Intelligence becomes19 unless already19 or higher. Attunement: Yes. Rarity: uncommon.",
+        "Primary effect": "Attuned wearer's Intelligence becomes19 unless already19 or higher.",
+        "Settlement": "Thornmere",
+        "Status": "Open owner-authorized sale · privately prepared, undiscovered",
+        "Supply type": "Distinct local secondhand piece; R94 reusable model",
+        "Units on hand": "1",
+        "Why the dealer carries it": "A retired local survey-copyist personally owns this long-used headband and authorizes its sale through the valuer after ending field commissions. The valuer holds the sole piece on consignment; retiring copyist retains title until payment."
+      },
+      "reference": "Dungeon Master’s Guide (2014) p. 173 · DMG",
+      "settlement": "Thornmere",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "Open owner-authorized sale · privately prepared, undiscovered"
     },
     "[\"Thornmere\",\"Thornmere Signwriter\",\"Doodle Ring\"]": {
-      "id": "[\"Thornmere\",\"Thornmere Signwriter\",\"Doodle Ring\"]",
-      "settlement": "Thornmere",
       "dealer": "Thornmere Signwriter",
+      "id": "[\"Thornmere\",\"Thornmere Signwriter\",\"Doodle Ring\"]",
       "lot": "Doodle Ring",
-      "quantity": 1,
       "price_gp": "30",
-      "status": "Open owner-authorized sale · privately prepared, undiscovered",
-      "reference": "The Griffon’s Saddlebag, Book One p. 52",
-      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "quantity": 1,
       "raw": {
-        "Settlement": "Thornmere",
         "Dealer": "Thornmere Signwriter",
-        "Lot": "Doodle Ring",
-        "Units on hand": "1",
         "GP per unit": "30",
+        "How ownership can change · DM preparation": "THORNMERE-D441-R131-01; distinct physical piece prepared as of actual441 market date. The resident signwriter owns one practice ring from earlier lettering work and offers it to fund ordinary brushes and pigments. This distinct local teaching tool stays at the sign shop until actual payment. At the sign shop drawing counter beside the market-facing craft workshops during daylight work hours; neighboring traders can direct an ordinary inquiry. Private preparation only: no V inquiry, discovery, firm quote, hold, order, deposit, payment, delivery or known opening guarantee. One original piece, serviceable; no consumable/charge counter. Ask30gp subject to actual owner negotiation; inspect fit/condition before payment, then same-counter handover, no deposit or remote shipping assumed. All source mechanics and limits retained; no automatic transfer of enchantment. First review466; no turnover before then. Source verification: Verified 2026-11-23 against designated Book One PDF, Drive 1mrYLP0lz0eRmNqDFQL4ijHsgeoc4H-io, printed p.52, exact entry Doodle Ring; continuation read where applicable. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale.",
         "Item reference": "The Griffon’s Saddlebag, Book One p. 52",
-        "Status": "Open owner-authorized sale · privately prepared, undiscovered",
-        "Why the dealer carries it": "The resident signwriter owns one practice ring from earlier lettering work and offers it to fund ordinary brushes and pigments. This distinct local teaching tool stays at the sign shop until actual payment.",
+        "Lot": "Doodle Ring",
         "Party use or purchase tradeoff": "Finger draws colored charcoal/ink/paint-like marks on solid surface; at most5sqft, older marks erase if exceeded. Washable marks vanish after24h. Attunement: No. Rarity: common.",
-        "Supply type": "Distinct local secondhand piece; R131 reusable model",
         "Primary effect": "Finger draws colored charcoal/ink/paint-like marks on solid surface; at most5sqft, older marks erase if exceeded. Washable marks vanish after24h.",
-        "How ownership can change · DM preparation": "THORNMERE-D441-R131-01; distinct physical piece prepared as of actual441 market date. The resident signwriter owns one practice ring from earlier lettering work and offers it to fund ordinary brushes and pigments. This distinct local teaching tool stays at the sign shop until actual payment. At the sign shop drawing counter beside the market-facing craft workshops during daylight work hours; neighboring traders can direct an ordinary inquiry. Private preparation only: no V inquiry, discovery, firm quote, hold, order, deposit, payment, delivery or known opening guarantee. One original piece, serviceable; no consumable/charge counter. Ask30gp subject to actual owner negotiation; inspect fit/condition before payment, then same-counter handover, no deposit or remote shipping assumed. All source mechanics and limits retained; no automatic transfer of enchantment. First review466; no turnover before then. Source verification: Verified 2026-11-23 against designated Book One PDF, Drive 1mrYLP0lz0eRmNqDFQL4ijHsgeoc4H-io, printed p.52, exact entry Doodle Ring; continuation read where applicable. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale."
-      }
+        "Settlement": "Thornmere",
+        "Status": "Open owner-authorized sale · privately prepared, undiscovered",
+        "Supply type": "Distinct local secondhand piece; R131 reusable model",
+        "Units on hand": "1",
+        "Why the dealer carries it": "The resident signwriter owns one practice ring from earlier lettering work and offers it to fund ordinary brushes and pigments. This distinct local teaching tool stays at the sign shop until actual payment."
+      },
+      "reference": "The Griffon’s Saddlebag, Book One p. 52",
+      "settlement": "Thornmere",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "Open owner-authorized sale · privately prepared, undiscovered"
     }
-  }
+  },
+  "field": "market"
 }

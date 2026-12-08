@@ -1,5 +1,4 @@
 {
-  "field": "estates",
   "bucket": "Reedbed",
   "data": {
     "Reedbed": {
@@ -29,5 +28,6 @@
       "snapshot_liabilities_gp": "8.60",
       "snapshot_receivables_gp": "0.00"
     }
-  }
+  },
+  "field": "estates"
 }

@@ -1,627 +1,627 @@
 {
-  "field": "inventory",
   "bucket": "cirren",
   "data": {
-    "[\"cirren\",\"Shield\"]": {
-      "id": "[\"cirren\",\"Shield\"]",
-      "owner": "cirren",
-      "item": "Shield",
-      "quantity": 0,
-      "raw": {
-        "item": "Shield",
-        "qty": "0.0",
-        "quantity_display": "0.0",
-        "holder": "",
-        "detail": "D324-V-PURCHASES-CIRREN-PLUS-ONE-SHIELD-385-001: original mundane shield retained UNEQUIPPED; new Shield +1 custody in data/characters/events.csv. No sale/trade."
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Breastplate\"]": {
-      "id": "[\"cirren\",\"Breastplate\"]",
-      "owner": "cirren",
-      "item": "Breastplate",
-      "quantity": 1,
-      "raw": {
-        "item": "Breastplate",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Medium armor"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Dagger\"]": {
-      "id": "[\"cirren\",\"Dagger\"]",
-      "owner": "cirren",
-      "item": "Dagger",
-      "quantity": 1,
-      "raw": {
-        "item": "Dagger",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Current +5 to hit;1d4+2 piercing. Uses Dexterity2 and proficiency3."
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Briefcase (Backpack)\"]": {
-      "id": "[\"cirren\",\"Briefcase (Backpack)\"]",
-      "owner": "cirren",
-      "item": "Briefcase (Backpack)",
-      "quantity": 1,
-      "raw": {
-        "item": "Briefcase (Backpack)",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Container"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Emblem\"]": {
-      "id": "[\"cirren\",\"Emblem\"]",
-      "owner": "cirren",
-      "item": "Emblem",
-      "quantity": 1,
-      "raw": {
-        "item": "Emblem",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Holy symbol"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Mess Kit\"]": {
-      "id": "[\"cirren\",\"Mess Kit\"]",
-      "owner": "cirren",
-      "item": "Mess Kit",
-      "quantity": 1,
-      "raw": {
-        "item": "Mess Kit",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Supply"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Match Box (Tinderbox)\"]": {
-      "id": "[\"cirren\",\"Match Box (Tinderbox)\"]",
-      "owner": "cirren",
-      "item": "Match Box (Tinderbox)",
-      "quantity": 1,
-      "raw": {
-        "item": "Match Box (Tinderbox)",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Supply"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Disguise Kit\"]": {
-      "id": "[\"cirren\",\"Disguise Kit\"]",
-      "owner": "cirren",
-      "item": "Disguise Kit",
-      "quantity": 1,
-      "raw": {
-        "item": "Disguise Kit",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Equipment (PDF tool proficiency list differs)"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Forgery Kit\"]": {
-      "id": "[\"cirren\",\"Forgery Kit\"]",
-      "owner": "cirren",
-      "item": "Forgery Kit",
-      "quantity": 1,
-      "raw": {
-        "item": "Forgery Kit",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Tool proficiency confirmed"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Thieves' Tools\"]": {
-      "id": "[\"cirren\",\"Thieves' Tools\"]",
-      "owner": "cirren",
-      "item": "Thieves' Tools",
-      "quantity": 1,
-      "raw": {
-        "item": "Thieves' Tools",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "Carried, but no proficiency shown"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Pearl\"]": {
-      "id": "[\"cirren\",\"Pearl\"]",
-      "owner": "cirren",
-      "item": "Pearl",
-      "quantity": 1,
-      "raw": {
-        "item": "Pearl",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Reusable≥100 gp pearl confirmed144; not consumed by Identify. Prior acquisition established; no new charge."
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
     "[\"cirren\",\"Augury divination bones and marked tokens\"]": {
       "id": "[\"cirren\",\"Augury divination bones and marked tokens\"]",
-      "owner": "cirren",
       "item": "Augury divination bones and marked tokens",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
       "quantity": 1,
       "raw": {
+        "detail": "Reusable Augury focus worth at least 25 gp; past payment source VERIFY, not double-charged",
+        "holder": "Cirren",
         "item": "Augury divination bones and marked tokens",
         "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Reusable Augury focus worth at least 25 gp; past payment source VERIFY, not double-charged"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"PDF personal coins\"]": {
-      "id": "[\"cirren\",\"PDF personal coins\"]",
-      "owner": "cirren",
-      "item": "PDF personal coins",
-      "quantity": 10,
-      "raw": {
-        "item": "PDF personal coins",
-        "qty": "10",
-        "quantity_display": "10",
-        "holder": "Character PDF snapshot; current spending unconfirmed",
-        "detail": "0"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Investigation witness statements\"]": {
-      "id": "[\"cirren\",\"Investigation witness statements\"]",
-      "owner": "cirren",
-      "item": "Investigation witness statements",
-      "quantity": 1,
-      "raw": {
-        "item": "Investigation witness statements",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren's notebook",
-        "detail": "Signed witness statements from Kellan (Southbank joiner) and Garrick Fen (adjacent dockworker). Hobb gave corroborating interview; signed statement not expressly established."
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Saint Orlan's receipts and priest-letter extracts\"]": {
-      "id": "[\"cirren\",\"Saint Orlan's receipts and priest-letter extracts\"]",
-      "owner": "cirren",
-      "item": "Saint Orlan's receipts and priest-letter extracts",
-      "quantity": 1,
-      "raw": {
-        "item": "Saint Orlan's receipts and priest-letter extracts",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren's investigative papers",
-        "detail": "Copies of two supplier receipts and passages from the missing priest’s letter. Sabine retains the letter and her receipt copies. See the separate packet from Master Bell below."
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Mentor’s original Saint Orlan’s packet\"]": {
-      "id": "[\"cirren\",\"Mentor’s original Saint Orlan’s packet\"]",
-      "owner": "cirren",
-      "item": "Mentor’s original Saint Orlan’s packet",
-      "quantity": 1,
-      "raw": {
-        "item": "Mentor’s original Saint Orlan’s packet",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren’s document case",
-        "detail": "Master Bell surrendered original priest notebook, three supply receipts and witness interview sheets to Cirren Day163; these remain Cirren-owned/held. Day176~11:10 at Larchwater Ro"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Watch evidence-transfer receipt\"]": {
-      "id": "[\"cirren\",\"Watch evidence-transfer receipt\"]",
-      "owner": "cirren",
-      "item": "Watch evidence-transfer receipt",
-      "quantity": 1,
-      "raw": {
-        "item": "Watch evidence-transfer receipt",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Day165 district Watch evidence-transfer receipt signed for four ORIGINAL Crownward financial records taken by Watch, originals NOT held by Cirren. Day176~11:10 Cirren displayed thi"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Lowland Contracts Reception invitation — Cirren\"]": {
-      "id": "[\"cirren\",\"Lowland Contracts Reception invitation — Cirren\"]",
-      "owner": "cirren",
-      "item": "Lowland Contracts Reception invitation — Cirren",
-      "quantity": 1,
-      "raw": {
-        "item": "Lowland Contracts Reception invitation — Cirren",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Free named entry pass for Day172 4 PM Orsaven Exchange reception. Cirren attends in a primarily ceremonial House Vaishnavi Spymaster / Head of Intelligence capacity; practical Hous"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Fine formal clothes — matching white/silver/gold\"]": {
-      "id": "[\"cirren\",\"Fine formal clothes — matching white/silver/gold\"]",
-      "owner": "cirren",
-      "item": "Fine formal clothes — matching white/silver/gold",
-      "quantity": 1,
-      "raw": {
-        "item": "Fine formal clothes — matching white/silver/gold",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — worn at Day172 reception",
-        "detail": "Fine matching white/silver/gold formal clothing gifted by V, collected Day171 and worn Day172 to Lowland Contracts Reception. Reception concluded late evening172; garment remains C"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Miregate historic sluice working-model notes\"]": {
-      "id": "[\"cirren\",\"Miregate historic sluice working-model notes\"]",
-      "owner": "cirren",
-      "item": "Miregate historic sluice working-model notes",
-      "quantity": 1,
-      "raw": {
-        "item": "Miregate historic sluice working-model notes",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — personal notebook",
-        "detail": "Cirren wrote personal notes on upstream gate, wheel feed, relief bypass and downstream outlet after studying Isbet's historic model; Investigation 16 vs DC14 succeeded. Information"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Orsaven Watch receipt — Rowena-certified Lethra extract\"]": {
-      "id": "[\"cirren\",\"Orsaven Watch receipt — Rowena-certified Lethra extract\"]",
-      "owner": "cirren",
-      "item": "Orsaven Watch receipt — Rowena-certified Lethra extract",
-      "quantity": 1,
-      "raw": {
-        "item": "Orsaven Watch receipt — Rowena-certified Lethra extract",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — personal document case",
-        "detail": "Actual signed Watch evidence-transfer receipt issued to Cirren upon voluntary deposit of Rowena Dace's Day176-certified EXTRACT of seven private-gift routing entries and her source"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Reedbed — original foreman's payroll, routing and inspection-order packet\"]": {
-      "id": "[\"cirren\",\"Reedbed — original foreman's payroll, routing and inspection-order packet\"]",
-      "owner": "cirren",
-      "item": "Reedbed — original foreman's payroll, routing and inspection-order packet",
-      "quantity": 1,
-      "raw": {
-        "item": "Reedbed — original foreman's payroll, routing and inspection-order packet",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — document case",
-        "detail": "Cirren removed original shore-office pay/crew ledger, supply and routing/check-boat instructions, preserved original page order/markings and documented physical discovery location."
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Reedbed — marked original river chart to distributary fort\"]": {
-      "id": "[\"cirren\",\"Reedbed — marked original river chart to distributary fort\"]",
-      "owner": "cirren",
-      "item": "Reedbed — marked original river chart to distributary fort",
-      "quantity": 1,
-      "raw": {
-        "item": "Reedbed — marked original river chart to distributary fort",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — document case",
-        "detail": "Original annotated river chart shows downstream distributary fort and a secondary north-bank reed-screened landing; present safety unknown. Kept separate in Cirren's case as potent"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Sedgeford reeve — acknowledgment of Crown complaint\"]": {
-      "id": "[\"cirren\",\"Sedgeford reeve — acknowledgment of Crown complaint\"]",
-      "owner": "cirren",
-      "item": "Sedgeford reeve — acknowledgment of Crown complaint",
-      "quantity": 1,
-      "raw": {
-        "item": "Sedgeford reeve — acknowledgment of Crown complaint",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — document case",
-        "detail": "Reeve received Cirren's report of eight bound Reedbed prisoners incl living merrow and unlawful flooding equipment, provided acknowledgment and agreed to dispatch notice to Marshwi"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Reedbed expedition — fresh drinking water\"]": {
-      "id": "[\"cirren\",\"Reedbed expedition — fresh drinking water\"]",
-      "owner": "cirren",
-      "item": "Reedbed expedition — fresh drinking water",
-      "quantity": 4,
-      "raw": {
-        "item": "Reedbed expedition — fresh drinking water",
-        "qty": "4",
-        "quantity_display": "4",
-        "holder": "Cirren and Fenar — Miregate stores / skiff containers",
-        "detail": "D186-195-THREE-SITES-RETURN-001: Four original Reedbed potable gallons were consumed in ordinary overnight travel/rest for Cirren and Fenar; water containers periodically refilled "
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Miregate-repaired 14-foot shallow work skiff — expedition custody\"]": {
-      "id": "[\"cirren\",\"Miregate-repaired 14-foot shallow work skiff — expedition custody\"]",
-      "owner": "cirren",
-      "item": "Miregate-repaired 14-foot shallow work skiff — expedition custody",
-      "quantity": 1,
-      "raw": {
-        "item": "Miregate-repaired 14-foot shallow work skiff — expedition custody",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "V/Cirren/Fenar expedition custody — moored at Miregate Day192–195",
-        "detail": "D186-195-THREE-SITES-RETURN-001: Borrowed/repair-completed14ft shallow skiff with two oars, original ownership unresolved: returned upstream after 24-hour fort rest, V/Cirren/Fenar"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Sedgeford temporary Crown custody receipt — eight Reedbed captives\"]": {
-      "id": "[\"cirren\",\"Sedgeford temporary Crown custody receipt — eight Reedbed captives\"]",
-      "owner": "cirren",
-      "item": "Sedgeford temporary Crown custody receipt — eight Reedbed captives",
-      "quantity": 1,
-      "raw": {
-        "item": "Sedgeford temporary Crown custody receipt — eight Reedbed captives",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — document case",
-        "detail": "Senior of two Sedgeford watch officers and two auxiliaries signed acknowledgment of temporary Crown watch responsibility for keeping seven human prisoners plus one surviving merrow"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Old Distributary Fort — original Kest operations ledger and signed orders\"]": {
-      "id": "[\"cirren\",\"Old Distributary Fort — original Kest operations ledger and signed orders\"]",
-      "owner": "cirren",
-      "item": "Old Distributary Fort — original Kest operations ledger and signed orders",
-      "quantity": 1,
-      "raw": {
-        "item": "Old Distributary Fort — original Kest operations ledger and signed orders",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Marshwick Crown Watch — temporary sealed on-site Crown evidence custody at Old Distributary Fort (D186-MARSHWICK-DETACHMENT-001)",
-        "detail": "ORIGINAL pay/operations ledger and signed orders documenting proposed redirection of distributary river flow toward Harrowmere lowlands, displacement of residents and grain-route s"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes\"]": {
-      "id": "[\"cirren\",\"Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes\"]",
-      "owner": "cirren",
-      "item": "Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes",
-      "quantity": 1,
-      "raw": {
-        "item": "Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Marshwick Crown Watch — temporary sealed on-site Crown evidence custody at Old Distributary Fort (D186-MARSHWICK-DETACHMENT-001)",
-        "detail": "ORIGINAL chart of Miregate–Reedbed–distributary river routes, stamped gate-breach specifications and marginal directions coordinating independent merrow warleader Rhaask and planne"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note\"]": {
-      "id": "[\"cirren\",\"Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note\"]",
-      "owner": "cirren",
-      "item": "Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note",
-      "quantity": 1,
-      "raw": {
-        "item": "Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Marshwick Crown Watch — temporary sealed on-site Crown evidence custody at Old Distributary Fort (D186-MARSHWICK-DETACHMENT-001)",
-        "detail": "Small bronze watergate-service key with stamped mark, exact lock or whether it works not verified; handwritten watch rotation describes upper guard patrol timing but does not detai"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt\"]": {
-      "id": "[\"cirren\",\"Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt\"]",
-      "owner": "cirren",
-      "item": "Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt",
-      "quantity": 1,
-      "raw": {
-        "item": "Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — document case (signed receipt, not underlying originals)",
-        "detail": "D186-MARSHWICK-DETACHMENT-001: Watch senior officer counted eight awake bound/disarmed human defenders incl Captain Maelor Kest and one awake Large amphibious merrow Rhaask, all al"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Tobin's first written reply to Cirren's Day165 sealed letter\"]": {
-      "id": "[\"cirren\",\"Tobin's first written reply to Cirren's Day165 sealed letter\"]",
-      "owner": "cirren",
-      "item": "Tobin's first written reply to Cirren's Day165 sealed letter",
-      "quantity": 1,
-      "raw": {
-        "item": "Tobin's first written reply to Cirren's Day165 sealed letter",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — personal document case, sealed/folded private correspondence",
-        "detail": "D204-ORSAVEN-INQUIRIES-001: Sabine independently received a sealed written response through the established confidential family contact (genuine correspondence d20 FACE15 +0 vsDC15"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Diamond, certified 300 gp — Revivify material component\"]": {
-      "id": "[\"cirren\",\"Diamond, certified 300 gp — Revivify material component\"]",
-      "owner": "cirren",
-      "item": "Diamond, certified 300 gp — Revivify material component",
-      "quantity": 1,
-      "raw": {
-        "item": "Diamond, certified 300 gp — Revivify material component",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — personal spell-component case",
-        "detail": "V purchased a single cut diamond appraised at 300gp from Orsaven Exchange registered gem broker. Independent genuine stock check d20(12)+3=15/DC12 success. Cost exactly300gp PAID O"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Crown Watch kiln prisoner and evidence custody acknowledgment — original\"]": {
-      "id": "[\"cirren\",\"Crown Watch kiln prisoner and evidence custody acknowledgment — original\"]",
-      "owner": "cirren",
-      "item": "Crown Watch kiln prisoner and evidence custody acknowledgment — original",
-      "quantity": 1,
-      "raw": {
-        "item": "Crown Watch kiln prisoner and evidence custody acknowledgment — original",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — personal document case",
-        "detail": "Lieutenant Irena Salk accepted five living kiln captives Pell, lower ritualist, Rell, G2 and G5 at 1HP, bound/disarmed. Spellcasters gagged, hands/fingers immobilized and kept apar"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"Marlowe last wishes — Cirren's handwritten record\"]": {
-      "id": "[\"cirren\",\"Marlowe last wishes — Cirren's handwritten record\"]",
-      "owner": "cirren",
-      "item": "Marlowe last wishes — Cirren's handwritten record",
-      "quantity": 1,
-      "raw": {
-        "item": "Marlowe last wishes — Cirren's handwritten record",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "",
-        "detail": "To Lady Elara Rethwyn: \"Thank you for trusting me with your home. I tried to keep your people safe. I am sorry I left the work unfinished. The tenants need her more than the fields"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
-    },
-    "[\"cirren\",\"The Compact of Houses Rethwyn and Vaishnavi — signed original\"]": {
-      "id": "[\"cirren\",\"The Compact of Houses Rethwyn and Vaishnavi — signed original\"]",
-      "owner": "cirren",
-      "item": "The Compact of Houses Rethwyn and Vaishnavi — signed original",
-      "quantity": 1,
-      "raw": {
-        "item": "The Compact of Houses Rethwyn and Vaishnavi — signed original",
-        "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren — personal document case; original held for the signatories",
-        "detail": "Single original Compact of Houses Rethwyn and Vaishnavi; signed Day233 midday by Elara Rethwyn and Valenthia Vaishnavi, witnessed by Mara Venn and Fenar Raukhar. Eight clauses; exact full text not recovered. No certified copy, Crown marriage registration or ownership merger. Evidence: archive/continuity/campaign-state-full-snapshot-pre-fastplay.md, COMPACT CUSTODY AND CORRESPONDENCE; confirmed retained in D243-244-WOLVES-REST-AND-BLACKTHORN-RETURN-001. Administrative recovery of the omitted personal custody leg, not a new acquisition.",
-        "source_event": "D233-RETHWYN-VAISHNAVI-COMPACT-ALL-SIGNED-001"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
+        "quantity_display": "1"
+      }
     },
     "[\"cirren\",\"Boots of Elvenkind\"]": {
       "id": "[\"cirren\",\"Boots of Elvenkind\"]",
-      "owner": "cirren",
       "item": "Boots of Elvenkind",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
       "quantity": 1,
       "raw": {
+        "detail": "Player exact 'Give the boots to Cirren'. V transfers the exact single original Boots of Elvenkind purchased earlier D314 for245gp from his own possession to willing Cirren, who accepts gift and wears them. No attunement, no extra funds, no stat changes other than item custody/effect. No roll necessary. Prior merchant sale not replayed; boots are not duplicated. D314~21:35 at Elara's Caereth city residence, after celebratory dinner. V voluntarily gives his single original Boots of Elvenkind bought earlier today for245gp to Cirren, who gratefully accepts and wears them. V no longer possesses or benefits from boots; Cirren has silent footsteps and advantage on Dexterity (Stealth) checks relying on moving silently, no attunement, no universal concealment or armor Stealth penalty cancellation beyond ordinary advantage/disadvantage rules. No new purchase, sale, fee, or duplicate item; market lot remains sold. V purse138gp4sp6cp, food21/feed28, rest3/6, no overnight yet; V48/48 AC19 HD7/7 all pools full attuned cloak+Luckstone2/3, Fenar59/59 HD6/6 Rage4/4 Shift3/3 MP6/6 inactive, Cirren51/51 AC18 HD6/6 slots4/3/3 CD2/2 full, Mara/Elara/4 horses healthy. Defense of Caereth accepted,2500gp conditional milestones and negotiated benefits unearned, tomorrow late afternoon meeting with records access; palace audience requested appointment not confirmed, original Kestrel evidence unchanged, marriage recognized Crownsunder, Severin memorandum reply pending. PixieDust1, peryton specimens and all other custody unchanged. V dice delegated until stop. Await next action/overnight.",
+        "holder": "Cirren",
         "item": "Boots of Elvenkind",
         "qty": "1",
         "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Player exact 'Give the boots to Cirren'. V transfers the exact single original Boots of Elvenkind purchased earlier D314 for245gp from his own possession to willing Cirren, who accepts gift and wears them. No attunement, no extra funds, no stat changes other than item custody/effect. No roll necessary. Prior merchant sale not replayed; boots are not duplicated. D314~21:35 at Elara's Caereth city residence, after celebratory dinner. V voluntarily gives his single original Boots of Elvenkind bought earlier today for245gp to Cirren, who gratefully accepts and wears them. V no longer possesses or benefits from boots; Cirren has silent footsteps and advantage on Dexterity (Stealth) checks relying on moving silently, no attunement, no universal concealment or armor Stealth penalty cancellation beyond ordinary advantage/disadvantage rules. No new purchase, sale, fee, or duplicate item; market lot remains sold. V purse138gp4sp6cp, food21/feed28, rest3/6, no overnight yet; V48/48 AC19 HD7/7 all pools full attuned cloak+Luckstone2/3, Fenar59/59 HD6/6 Rage4/4 Shift3/3 MP6/6 inactive, Cirren51/51 AC18 HD6/6 slots4/3/3 CD2/2 full, Mara/Elara/4 horses healthy. Defense of Caereth accepted,2500gp conditional milestones and negotiated benefits unearned, tomorrow late afternoon meeting with records access; palace audience requested appointment not confirmed, original Kestrel evidence unchanged, marriage recognized Crownsunder, Severin memorandum reply pending. PixieDust1, peryton specimens and all other custody unchanged. V dice delegated until stop. Await next action/overnight.",
         "source_event": "D314-V-TO-CIRREN-BOOTS-OF-ELVENKIND-GIFT-001"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
+      }
     },
-    "[\"cirren\",\"Shield +1\"]": {
-      "id": "[\"cirren\",\"Shield +1\"]",
+    "[\"cirren\",\"Breastplate\"]": {
+      "id": "[\"cirren\",\"Breastplate\"]",
+      "item": "Breastplate",
       "owner": "cirren",
-      "item": "Shield +1",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
       "quantity": 1,
       "raw": {
-        "item": "Shield +1",
+        "detail": "Medium armor",
+        "holder": "",
+        "item": "Breastplate",
         "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Same original consignment purchased by V and gifted to willing Cirren; equipped, AC18→19, no attunement. Old ordinary shield retained unequipped.",
-        "source_event": "D324-V-PURCHASES-CIRREN-PLUS-ONE-SHIELD-385-001"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
+        "quantity_display": "1"
+      }
     },
-    "[\"cirren\",\"Tobin's second private written reply\"]": {
-      "id": "[\"cirren\",\"Tobin's second private written reply\"]",
+    "[\"cirren\",\"Briefcase (Backpack)\"]": {
+      "id": "[\"cirren\",\"Briefcase (Backpack)\"]",
+      "item": "Briefcase (Backpack)",
       "owner": "cirren",
-      "item": "Tobin's second private written reply",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
       "quantity": 1,
       "raw": {
-        "item": "Tobin's second private written reply",
+        "detail": "Container",
+        "holder": "",
+        "item": "Briefcase (Backpack)",
         "qty": "1",
-        "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Actually collected from Sabine D324; private correspondence. Tobin willing to continue letters, no meeting agreed or contents disclosed.",
-        "source_event": "D324-ORSAVEN-CORRESPONDENCE-CIRREN-TOBIN-SECOND-REPLY-001"
-      },
-      "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
+        "quantity_display": "1"
+      }
     },
-    "[\"cirren\",\"Mundane shield sale proceeds (cp)\"]": {
-      "id": "[\"cirren\",\"Mundane shield sale proceeds (cp)\"]",
+    "[\"cirren\",\"Crown Watch kiln prisoner and evidence custody acknowledgment — original\"]": {
+      "id": "[\"cirren\",\"Crown Watch kiln prisoner and evidence custody acknowledgment — original\"]",
+      "item": "Crown Watch kiln prisoner and evidence custody acknowledgment — original",
       "owner": "cirren",
-      "item": "Mundane shield sale proceeds (cp)",
-      "quantity": 500,
-      "raw": {
-        "item": "Mundane shield sale proceeds (cp)",
-        "qty": "500",
-        "quantity_display": "500",
-        "holder": "Cirren",
-        "detail": "Actual5gp personal proceeds, separate from V purse; other Cirren coin balance not reconstructed. Source automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001.json",
-        "source_event": "D368-CIRREN-MUNDANE-SHIELD-SALE-001"
-      },
+      "physical_ownership": "not_inferred",
       "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
+      "quantity": 1,
+      "raw": {
+        "detail": "Lieutenant Irena Salk accepted five living kiln captives Pell, lower ritualist, Rell, G2 and G5 at 1HP, bound/disarmed. Spellcasters gagged, hands/fingers immobilized and kept apar",
+        "holder": "Cirren — personal document case",
+        "item": "Crown Watch kiln prisoner and evidence custody acknowledgment — original",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Dagger\"]": {
+      "id": "[\"cirren\",\"Dagger\"]",
+      "item": "Dagger",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Current +5 to hit;1d4+2 piercing. Uses Dexterity2 and proficiency3.",
+        "holder": "",
+        "item": "Dagger",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Diamond, certified 300 gp — Revivify material component\"]": {
+      "id": "[\"cirren\",\"Diamond, certified 300 gp — Revivify material component\"]",
+      "item": "Diamond, certified 300 gp — Revivify material component",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "V purchased a single cut diamond appraised at 300gp from Orsaven Exchange registered gem broker. Independent genuine stock check d20(12)+3=15/DC12 success. Cost exactly300gp PAID O",
+        "holder": "Cirren — personal spell-component case",
+        "item": "Diamond, certified 300 gp — Revivify material component",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Disguise Kit\"]": {
+      "id": "[\"cirren\",\"Disguise Kit\"]",
+      "item": "Disguise Kit",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Equipment (PDF tool proficiency list differs)",
+        "holder": "",
+        "item": "Disguise Kit",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Emblem\"]": {
+      "id": "[\"cirren\",\"Emblem\"]",
+      "item": "Emblem",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Holy symbol",
+        "holder": "",
+        "item": "Emblem",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Fine formal clothes — matching white/silver/gold\"]": {
+      "id": "[\"cirren\",\"Fine formal clothes — matching white/silver/gold\"]",
+      "item": "Fine formal clothes — matching white/silver/gold",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Fine matching white/silver/gold formal clothing gifted by V, collected Day171 and worn Day172 to Lowland Contracts Reception. Reception concluded late evening172; garment remains C",
+        "holder": "Cirren — worn at Day172 reception",
+        "item": "Fine formal clothes — matching white/silver/gold",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Forgery Kit\"]": {
+      "id": "[\"cirren\",\"Forgery Kit\"]",
+      "item": "Forgery Kit",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Tool proficiency confirmed",
+        "holder": "",
+        "item": "Forgery Kit",
+        "qty": "1",
+        "quantity_display": "1"
+      }
     },
     "[\"cirren\",\"Helm of Teleportation\"]": {
       "id": "[\"cirren\",\"Helm of Teleportation\"]",
-      "owner": "cirren",
       "item": "Helm of Teleportation",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
       "quantity": 1,
       "raw": {
+        "detail": "Party-use custody accepted D430; attuned D431; V retains legal title and finance obligation. Latest accepted D462 charge3/3. Source automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json",
+        "holder": "Cirren",
         "item": "Helm of Teleportation",
         "qty": "1",
         "quantity_display": "1",
-        "holder": "Cirren",
-        "detail": "Party-use custody accepted D430; attuned D431; V retains legal title and finance obligation. Latest accepted D462 charge3/3. Source automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json",
         "source_event": "D430-HELM-OF-TELEPORTATION-V-TO-CIRREN-PARTY-USE-CUSTODY-001"
-      },
+      }
+    },
+    "[\"cirren\",\"Investigation witness statements\"]": {
+      "id": "[\"cirren\",\"Investigation witness statements\"]",
+      "item": "Investigation witness statements",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
       "policy": "source_adjudication_required",
-      "physical_ownership": "not_inferred"
+      "quantity": 1,
+      "raw": {
+        "detail": "Signed witness statements from Kellan (Southbank joiner) and Garrick Fen (adjacent dockworker). Hobb gave corroborating interview; signed statement not expressly established.",
+        "holder": "Cirren's notebook",
+        "item": "Investigation witness statements",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Lowland Contracts Reception invitation — Cirren\"]": {
+      "id": "[\"cirren\",\"Lowland Contracts Reception invitation — Cirren\"]",
+      "item": "Lowland Contracts Reception invitation — Cirren",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Free named entry pass for Day172 4 PM Orsaven Exchange reception. Cirren attends in a primarily ceremonial House Vaishnavi Spymaster / Head of Intelligence capacity; practical Hous",
+        "holder": "Cirren",
+        "item": "Lowland Contracts Reception invitation — Cirren",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Marlowe last wishes — Cirren's handwritten record\"]": {
+      "id": "[\"cirren\",\"Marlowe last wishes — Cirren's handwritten record\"]",
+      "item": "Marlowe last wishes — Cirren's handwritten record",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "To Lady Elara Rethwyn: \"Thank you for trusting me with your home. I tried to keep your people safe. I am sorry I left the work unfinished. The tenants need her more than the fields",
+        "holder": "",
+        "item": "Marlowe last wishes — Cirren's handwritten record",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt\"]": {
+      "id": "[\"cirren\",\"Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt\"]",
+      "item": "Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "D186-MARSHWICK-DETACHMENT-001: Watch senior officer counted eight awake bound/disarmed human defenders incl Captain Maelor Kest and one awake Large amphibious merrow Rhaask, all al",
+        "holder": "Cirren — document case (signed receipt, not underlying originals)",
+        "item": "Marshwick Crown Watch — signed nine-prisoner and fort-originals temporary custody receipt",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Match Box (Tinderbox)\"]": {
+      "id": "[\"cirren\",\"Match Box (Tinderbox)\"]",
+      "item": "Match Box (Tinderbox)",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Supply",
+        "holder": "",
+        "item": "Match Box (Tinderbox)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Mentor’s original Saint Orlan’s packet\"]": {
+      "id": "[\"cirren\",\"Mentor’s original Saint Orlan’s packet\"]",
+      "item": "Mentor’s original Saint Orlan’s packet",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Master Bell surrendered original priest notebook, three supply receipts and witness interview sheets to Cirren Day163; these remain Cirren-owned/held. Day176~11:10 at Larchwater Ro",
+        "holder": "Cirren’s document case",
+        "item": "Mentor’s original Saint Orlan’s packet",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Mess Kit\"]": {
+      "id": "[\"cirren\",\"Mess Kit\"]",
+      "item": "Mess Kit",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Supply",
+        "holder": "",
+        "item": "Mess Kit",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Miregate historic sluice working-model notes\"]": {
+      "id": "[\"cirren\",\"Miregate historic sluice working-model notes\"]",
+      "item": "Miregate historic sluice working-model notes",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Cirren wrote personal notes on upstream gate, wheel feed, relief bypass and downstream outlet after studying Isbet's historic model; Investigation 16 vs DC14 succeeded. Information",
+        "holder": "Cirren — personal notebook",
+        "item": "Miregate historic sluice working-model notes",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Miregate-repaired 14-foot shallow work skiff — expedition custody\"]": {
+      "id": "[\"cirren\",\"Miregate-repaired 14-foot shallow work skiff — expedition custody\"]",
+      "item": "Miregate-repaired 14-foot shallow work skiff — expedition custody",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "D186-195-THREE-SITES-RETURN-001: Borrowed/repair-completed14ft shallow skiff with two oars, original ownership unresolved: returned upstream after 24-hour fort rest, V/Cirren/Fenar",
+        "holder": "V/Cirren/Fenar expedition custody — moored at Miregate Day192–195",
+        "item": "Miregate-repaired 14-foot shallow work skiff — expedition custody",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Mundane shield sale proceeds (cp)\"]": {
+      "id": "[\"cirren\",\"Mundane shield sale proceeds (cp)\"]",
+      "item": "Mundane shield sale proceeds (cp)",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 500,
+      "raw": {
+        "detail": "Actual5gp personal proceeds, separate from V purse; other Cirren coin balance not reconstructed. Source automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001.json",
+        "holder": "Cirren",
+        "item": "Mundane shield sale proceeds (cp)",
+        "qty": "500",
+        "quantity_display": "500",
+        "source_event": "D368-CIRREN-MUNDANE-SHIELD-SALE-001"
+      }
+    },
+    "[\"cirren\",\"Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note\"]": {
+      "id": "[\"cirren\",\"Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note\"]",
+      "item": "Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Small bronze watergate-service key with stamped mark, exact lock or whether it works not verified; handwritten watch rotation describes upper guard patrol timing but does not detai",
+        "holder": "Marshwick Crown Watch — temporary sealed on-site Crown evidence custody at Old Distributary Fort (D186-MARSHWICK-DETACHMENT-001)",
+        "item": "Old Distributary Fort — bronze water-gate service key and barracks watch-rotation note",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Old Distributary Fort — original Kest operations ledger and signed orders\"]": {
+      "id": "[\"cirren\",\"Old Distributary Fort — original Kest operations ledger and signed orders\"]",
+      "item": "Old Distributary Fort — original Kest operations ledger and signed orders",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "ORIGINAL pay/operations ledger and signed orders documenting proposed redirection of distributary river flow toward Harrowmere lowlands, displacement of residents and grain-route s",
+        "holder": "Marshwick Crown Watch — temporary sealed on-site Crown evidence custody at Old Distributary Fort (D186-MARSHWICK-DETACHMENT-001)",
+        "item": "Old Distributary Fort — original Kest operations ledger and signed orders",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes\"]": {
+      "id": "[\"cirren\",\"Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes\"]",
+      "item": "Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "ORIGINAL chart of Miregate–Reedbed–distributary river routes, stamped gate-breach specifications and marginal directions coordinating independent merrow warleader Rhaask and planne",
+        "holder": "Marshwick Crown Watch — temporary sealed on-site Crown evidence custody at Old Distributary Fort (D186-MARSHWICK-DETACHMENT-001)",
+        "item": "Old Distributary Fort — original marked river chart, gate/breach plan and marginal notes",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Orsaven Watch receipt — Rowena-certified Lethra extract\"]": {
+      "id": "[\"cirren\",\"Orsaven Watch receipt — Rowena-certified Lethra extract\"]",
+      "item": "Orsaven Watch receipt — Rowena-certified Lethra extract",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Actual signed Watch evidence-transfer receipt issued to Cirren upon voluntary deposit of Rowena Dace's Day176-certified EXTRACT of seven private-gift routing entries and her source",
+        "holder": "Cirren — personal document case",
+        "item": "Orsaven Watch receipt — Rowena-certified Lethra extract",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"PDF personal coins\"]": {
+      "id": "[\"cirren\",\"PDF personal coins\"]",
+      "item": "PDF personal coins",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 10,
+      "raw": {
+        "detail": "0",
+        "holder": "Character PDF snapshot; current spending unconfirmed",
+        "item": "PDF personal coins",
+        "qty": "10",
+        "quantity_display": "10"
+      }
+    },
+    "[\"cirren\",\"Pearl\"]": {
+      "id": "[\"cirren\",\"Pearl\"]",
+      "item": "Pearl",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Reusable≥100 gp pearl confirmed144; not consumed by Identify. Prior acquisition established; no new charge.",
+        "holder": "Cirren",
+        "item": "Pearl",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Reedbed expedition — fresh drinking water\"]": {
+      "id": "[\"cirren\",\"Reedbed expedition — fresh drinking water\"]",
+      "item": "Reedbed expedition — fresh drinking water",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 4,
+      "raw": {
+        "detail": "D186-195-THREE-SITES-RETURN-001: Four original Reedbed potable gallons were consumed in ordinary overnight travel/rest for Cirren and Fenar; water containers periodically refilled ",
+        "holder": "Cirren and Fenar — Miregate stores / skiff containers",
+        "item": "Reedbed expedition — fresh drinking water",
+        "qty": "4",
+        "quantity_display": "4"
+      }
+    },
+    "[\"cirren\",\"Reedbed — marked original river chart to distributary fort\"]": {
+      "id": "[\"cirren\",\"Reedbed — marked original river chart to distributary fort\"]",
+      "item": "Reedbed — marked original river chart to distributary fort",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original annotated river chart shows downstream distributary fort and a secondary north-bank reed-screened landing; present safety unknown. Kept separate in Cirren's case as potent",
+        "holder": "Cirren — document case",
+        "item": "Reedbed — marked original river chart to distributary fort",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Reedbed — original foreman's payroll, routing and inspection-order packet\"]": {
+      "id": "[\"cirren\",\"Reedbed — original foreman's payroll, routing and inspection-order packet\"]",
+      "item": "Reedbed — original foreman's payroll, routing and inspection-order packet",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Cirren removed original shore-office pay/crew ledger, supply and routing/check-boat instructions, preserved original page order/markings and documented physical discovery location.",
+        "holder": "Cirren — document case",
+        "item": "Reedbed — original foreman's payroll, routing and inspection-order packet",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Saint Orlan's receipts and priest-letter extracts\"]": {
+      "id": "[\"cirren\",\"Saint Orlan's receipts and priest-letter extracts\"]",
+      "item": "Saint Orlan's receipts and priest-letter extracts",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Copies of two supplier receipts and passages from the missing priest’s letter. Sabine retains the letter and her receipt copies. See the separate packet from Master Bell below.",
+        "holder": "Cirren's investigative papers",
+        "item": "Saint Orlan's receipts and priest-letter extracts",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Sedgeford reeve — acknowledgment of Crown complaint\"]": {
+      "id": "[\"cirren\",\"Sedgeford reeve — acknowledgment of Crown complaint\"]",
+      "item": "Sedgeford reeve — acknowledgment of Crown complaint",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Reeve received Cirren's report of eight bound Reedbed prisoners incl living merrow and unlawful flooding equipment, provided acknowledgment and agreed to dispatch notice to Marshwi",
+        "holder": "Cirren — document case",
+        "item": "Sedgeford reeve — acknowledgment of Crown complaint",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Sedgeford temporary Crown custody receipt — eight Reedbed captives\"]": {
+      "id": "[\"cirren\",\"Sedgeford temporary Crown custody receipt — eight Reedbed captives\"]",
+      "item": "Sedgeford temporary Crown custody receipt — eight Reedbed captives",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Senior of two Sedgeford watch officers and two auxiliaries signed acknowledgment of temporary Crown watch responsibility for keeping seven human prisoners plus one surviving merrow",
+        "holder": "Cirren — document case",
+        "item": "Sedgeford temporary Crown custody receipt — eight Reedbed captives",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Shield +1\"]": {
+      "id": "[\"cirren\",\"Shield +1\"]",
+      "item": "Shield +1",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Same original consignment purchased by V and gifted to willing Cirren; equipped, AC18→19, no attunement. Old ordinary shield retained unequipped.",
+        "holder": "Cirren",
+        "item": "Shield +1",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D324-V-PURCHASES-CIRREN-PLUS-ONE-SHIELD-385-001"
+      }
+    },
+    "[\"cirren\",\"Shield\"]": {
+      "id": "[\"cirren\",\"Shield\"]",
+      "item": "Shield",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "D324-V-PURCHASES-CIRREN-PLUS-ONE-SHIELD-385-001: original mundane shield retained UNEQUIPPED; new Shield +1 custody in data/characters/events.csv. No sale/trade.",
+        "holder": "",
+        "item": "Shield",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"cirren\",\"The Compact of Houses Rethwyn and Vaishnavi — signed original\"]": {
+      "id": "[\"cirren\",\"The Compact of Houses Rethwyn and Vaishnavi — signed original\"]",
+      "item": "The Compact of Houses Rethwyn and Vaishnavi — signed original",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Single original Compact of Houses Rethwyn and Vaishnavi; signed Day233 midday by Elara Rethwyn and Valenthia Vaishnavi, witnessed by Mara Venn and Fenar Raukhar. Eight clauses; exact full text not recovered. No certified copy, Crown marriage registration or ownership merger. Evidence: archive/continuity/campaign-state-full-snapshot-pre-fastplay.md, COMPACT CUSTODY AND CORRESPONDENCE; confirmed retained in D243-244-WOLVES-REST-AND-BLACKTHORN-RETURN-001. Administrative recovery of the omitted personal custody leg, not a new acquisition.",
+        "holder": "Cirren — personal document case; original held for the signatories",
+        "item": "The Compact of Houses Rethwyn and Vaishnavi — signed original",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D233-RETHWYN-VAISHNAVI-COMPACT-ALL-SIGNED-001"
+      }
+    },
+    "[\"cirren\",\"Thieves' Tools\"]": {
+      "id": "[\"cirren\",\"Thieves' Tools\"]",
+      "item": "Thieves' Tools",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Carried, but no proficiency shown",
+        "holder": "",
+        "item": "Thieves' Tools",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Tobin's first written reply to Cirren's Day165 sealed letter\"]": {
+      "id": "[\"cirren\",\"Tobin's first written reply to Cirren's Day165 sealed letter\"]",
+      "item": "Tobin's first written reply to Cirren's Day165 sealed letter",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "D204-ORSAVEN-INQUIRIES-001: Sabine independently received a sealed written response through the established confidential family contact (genuine correspondence d20 FACE15 +0 vsDC15",
+        "holder": "Cirren — personal document case, sealed/folded private correspondence",
+        "item": "Tobin's first written reply to Cirren's Day165 sealed letter",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"cirren\",\"Tobin's second private written reply\"]": {
+      "id": "[\"cirren\",\"Tobin's second private written reply\"]",
+      "item": "Tobin's second private written reply",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Actually collected from Sabine D324; private correspondence. Tobin willing to continue letters, no meeting agreed or contents disclosed.",
+        "holder": "Cirren",
+        "item": "Tobin's second private written reply",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D324-ORSAVEN-CORRESPONDENCE-CIRREN-TOBIN-SECOND-REPLY-001"
+      }
+    },
+    "[\"cirren\",\"Watch evidence-transfer receipt\"]": {
+      "id": "[\"cirren\",\"Watch evidence-transfer receipt\"]",
+      "item": "Watch evidence-transfer receipt",
+      "owner": "cirren",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Day165 district Watch evidence-transfer receipt signed for four ORIGINAL Crownward financial records taken by Watch, originals NOT held by Cirren. Day176~11:10 Cirren displayed thi",
+        "holder": "Cirren",
+        "item": "Watch evidence-transfer receipt",
+        "qty": "1",
+        "quantity_display": "1"
+      }
     }
-  }
+  },
+  "field": "inventory"
 }

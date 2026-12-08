@@ -1,38 +1,38 @@
 {
-  "field": "relationships",
   "bucket": "fenar",
   "data": {
-    "[\"data/npcs/relationships.csv\",\"fenar\",\"v\"]": {
-      "from_id": "fenar",
-      "to_id": "v",
-      "trust": "",
-      "respect": "",
-      "affection": "Selective, reciprocated",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "Voluntary protective companion",
-      "shared_interests": "",
-      "basis": "Her service and affection are separately chosen.",
-      "source": "campaign/continuity/npcs.md",
-      "id": "[\"data/npcs/relationships.csv\",\"fenar\",\"v\"]",
-      "visibility": "mixed",
-      "owner_path": "data/npcs/relationships.csv"
-    },
     "[\"data/npcs/relationships.csv\",\"fenar\",\"mara\"]": {
+      "affection": "Established affection",
+      "basis": "Willingly agreed to protect the actual expedition.",
+      "fear": "",
       "from_id": "fenar",
+      "id": "[\"data/npcs/relationships.csv\",\"fenar\",\"mara\"]",
+      "loyalty": "",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Safe fieldwork",
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
       "to_id": "mara",
       "trust": "",
-      "respect": "",
-      "affection": "Established affection",
+      "visibility": "mixed"
+    },
+    "[\"data/npcs/relationships.csv\",\"fenar\",\"v\"]": {
+      "affection": "Selective, reciprocated",
+      "basis": "Her service and affection are separately chosen.",
       "fear": "",
+      "from_id": "fenar",
+      "id": "[\"data/npcs/relationships.csv\",\"fenar\",\"v\"]",
+      "loyalty": "Voluntary protective companion",
+      "owner_path": "data/npcs/relationships.csv",
       "resentment": "",
-      "loyalty": "",
-      "shared_interests": "Safe fieldwork",
-      "basis": "Willingly agreed to protect the actual expedition.",
-      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
-      "id": "[\"data/npcs/relationships.csv\",\"fenar\",\"mara\"]",
-      "visibility": "mixed",
-      "owner_path": "data/npcs/relationships.csv"
+      "respect": "",
+      "shared_interests": "",
+      "source": "campaign/continuity/npcs.md",
+      "to_id": "v",
+      "trust": "",
+      "visibility": "mixed"
     }
-  }
+  },
+  "field": "relationships"
 }

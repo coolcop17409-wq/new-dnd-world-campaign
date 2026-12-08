@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "veyr-troupe-impresario",
   "data": {
     "[\"prep/dm-only/npcs/relationships.csv\",\"veyr-troupe-impresario\",\"veyr-theatre-patron\"]": {
+      "affection": "",
+      "basis": "The company owns its decision to perform or cancel. Knowledge of the sponsor requires evidence.",
+      "fear": "",
       "from_id": "veyr-troupe-impresario",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"veyr-troupe-impresario\",\"veyr-theatre-patron\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Conflicting interests over a staged ending and audience safety.",
+      "source": "prep/dm-only/dm-orath-regional-arcs.md",
       "to_id": "veyr-theatre-patron",
       "trust": "",
-      "respect": "",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "",
-      "shared_interests": "Conflicting interests over a staged ending and audience safety.",
-      "basis": "The company owns its decision to perform or cancel. Knowledge of the sponsor requires evidence.",
-      "source": "prep/dm-only/dm-orath-regional-arcs.md",
-      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"veyr-troupe-impresario\",\"veyr-theatre-patron\"]",
-      "visibility": "dm",
-      "owner_path": "prep/dm-only/npcs/relationships.csv"
+      "visibility": "dm"
     }
-  }
+  },
+  "field": "relationships"
 }

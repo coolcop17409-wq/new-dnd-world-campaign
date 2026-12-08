@@ -1,5 +1,4 @@
 {
-  "field": "estates",
   "bucket": "Old Distributary Fort",
   "data": {
     "Old Distributary Fort": {
@@ -29,5 +28,6 @@
       "snapshot_liabilities_gp": "5.00",
       "snapshot_receivables_gp": "0.00"
     }
-  }
+  },
+  "field": "estates"
 }

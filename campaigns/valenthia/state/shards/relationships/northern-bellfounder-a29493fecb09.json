@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "northern-bellfounder",
   "data": {
     "[\"prep/dm-only/npcs/relationships.csv\",\"northern-bellfounder\",\"foundry-claimant\"]": {
+      "affection": "",
+      "basis": "Burial, recovery of the family pattern and restoring machinery are separate aims.",
+      "fear": "",
       "from_id": "northern-bellfounder",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"northern-bellfounder\",\"foundry-claimant\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Competing rights to the abandoned casting hall.",
+      "source": "prep/dm-only/dm-orath-regional-arcs.md",
       "to_id": "foundry-claimant",
       "trust": "",
-      "respect": "",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "",
-      "shared_interests": "Competing rights to the abandoned casting hall.",
-      "basis": "Burial, recovery of the family pattern and restoring machinery are separate aims.",
-      "source": "prep/dm-only/dm-orath-regional-arcs.md",
-      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"northern-bellfounder\",\"foundry-claimant\"]",
-      "visibility": "dm",
-      "owner_path": "prep/dm-only/npcs/relationships.csv"
+      "visibility": "dm"
     }
-  }
+  },
+  "field": "relationships"
 }

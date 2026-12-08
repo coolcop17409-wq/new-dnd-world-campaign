@@ -1,56 +1,56 @@
 {
-  "field": "market",
   "bucket": "Eastwatch",
   "data": {
-    "[\"Eastwatch\",\"Retired quarry surveyor\",\"Stone of Good Luck (Luckstone)\"]": {
-      "id": "[\"Eastwatch\",\"Retired quarry surveyor\",\"Stone of Good Luck (Luckstone)\"]",
-      "settlement": "Eastwatch",
-      "dealer": "Retired quarry surveyor",
-      "lot": "Stone of Good Luck (Luckstone)",
-      "quantity": 0,
-      "price_gp": "375",
-      "status": "SOLD to Valenthia",
-      "reference": "2014 DMG p205",
-      "source_path": "trackers/csv/magic-shops/stock.csv",
-      "raw": {
-        "Settlement": "Eastwatch",
-        "Dealer": "Retired quarry surveyor",
-        "Lot": "Stone of Good Luck (Luckstone)",
-        "Units on hand": "0",
-        "GP per unit": "375",
-        "Item reference": "2014 DMG p205",
-        "Status": "SOLD to Valenthia",
-        "Why the dealer carries it": "Retired surveyor original consigned agate; household relocation",
-        "Party use or purchase tradeoff": "Requires attunement; V has not attuned",
-        "Supply type": "Consignment",
-        "Primary effect": "+1 ability checks and saves only when attuned and on person",
-        "How ownership can change · DM preparation": "Original ask450gp; Persuasion25/DC23 reduced to375gp; actual accepted sale D288-V-ACCEPTS-375GP-LUCKSTONE-PURCHASE-001; no replacement."
-      }
-    },
     "[\"Eastwatch\",\"Probate estate broker\",\"Ring of Mind Shielding\"]": {
-      "id": "[\"Eastwatch\",\"Probate estate broker\",\"Ring of Mind Shielding\"]",
-      "settlement": "Eastwatch",
       "dealer": "Probate estate broker",
+      "id": "[\"Eastwatch\",\"Probate estate broker\",\"Ring of Mind Shielding\"]",
       "lot": "Ring of Mind Shielding",
-      "quantity": 0,
       "price_gp": "250",
-      "status": "Withdrawn Day316 · original custodian retains lot",
-      "reference": "2014 DMG p191",
-      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "quantity": 0,
       "raw": {
-        "Settlement": "Eastwatch",
         "Dealer": "Probate estate broker",
-        "Lot": "Ring of Mind Shielding",
-        "Units on hand": "0",
         "GP per unit": "250",
+        "How ownership can change · DM preparation": "Unbought/unheld; no forced sale or attunement; original duplicated Eastwatch offers revoked. D316-EASTWATCH-PROBATE-ESTATE-BROKER-REVIEW: owner withdraws all1 remaining units from offer, retaining title and the same original custodian at original counter/working location; former ask250gp is historical only. No sale, move, replacement or V knowledge.",
         "Item reference": "2014 DMG p191",
-        "Status": "Withdrawn Day316 · original custodian retains lot",
-        "Why the dealer carries it": "Older estate ring in witnessed consignment",
+        "Lot": "Ring of Mind Shielding",
         "Party use or purchase tradeoff": "Attunement; soul occupancy uninspected, not guaranteed empty",
-        "Supply type": "Consignment",
         "Primary effect": "Magical thought/lie/alignment/type protection; optional telepathy; invisibility and soul rules per2014 source",
-        "How ownership can change · DM preparation": "Unbought/unheld; no forced sale or attunement; original duplicated Eastwatch offers revoked. D316-EASTWATCH-PROBATE-ESTATE-BROKER-REVIEW: owner withdraws all1 remaining units from offer, retaining title and the same original custodian at original counter/working location; former ask250gp is historical only. No sale, move, replacement or V knowledge."
-      }
+        "Settlement": "Eastwatch",
+        "Status": "Withdrawn Day316 · original custodian retains lot",
+        "Supply type": "Consignment",
+        "Units on hand": "0",
+        "Why the dealer carries it": "Older estate ring in witnessed consignment"
+      },
+      "reference": "2014 DMG p191",
+      "settlement": "Eastwatch",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "Withdrawn Day316 · original custodian retains lot"
+    },
+    "[\"Eastwatch\",\"Retired quarry surveyor\",\"Stone of Good Luck (Luckstone)\"]": {
+      "dealer": "Retired quarry surveyor",
+      "id": "[\"Eastwatch\",\"Retired quarry surveyor\",\"Stone of Good Luck (Luckstone)\"]",
+      "lot": "Stone of Good Luck (Luckstone)",
+      "price_gp": "375",
+      "quantity": 0,
+      "raw": {
+        "Dealer": "Retired quarry surveyor",
+        "GP per unit": "375",
+        "How ownership can change · DM preparation": "Original ask450gp; Persuasion25/DC23 reduced to375gp; actual accepted sale D288-V-ACCEPTS-375GP-LUCKSTONE-PURCHASE-001; no replacement.",
+        "Item reference": "2014 DMG p205",
+        "Lot": "Stone of Good Luck (Luckstone)",
+        "Party use or purchase tradeoff": "Requires attunement; V has not attuned",
+        "Primary effect": "+1 ability checks and saves only when attuned and on person",
+        "Settlement": "Eastwatch",
+        "Status": "SOLD to Valenthia",
+        "Supply type": "Consignment",
+        "Units on hand": "0",
+        "Why the dealer carries it": "Retired surveyor original consigned agate; household relocation"
+      },
+      "reference": "2014 DMG p205",
+      "settlement": "Eastwatch",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "SOLD to Valenthia"
     }
-  }
+  },
+  "field": "market"
 }

@@ -1,5 +1,4 @@
 {
-  "field": "estates",
   "bucket": "Blackthorn",
   "data": {
     "Blackthorn": {
@@ -90,5 +89,6 @@
       "snapshot_liabilities_gp": "171.01",
       "snapshot_receivables_gp": "0.00"
     }
-  }
+  },
+  "field": "estates"
 }

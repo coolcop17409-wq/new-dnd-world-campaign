@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "halewood",
   "data": {
     "[\"data/npcs/relationships.csv\",\"halewood\",\"mara\"]": {
+      "affection": "",
+      "basis": "Originals and authorized copies have distinct custody.",
+      "fear": "",
       "from_id": "halewood",
+      "id": "[\"data/npcs/relationships.csv\",\"halewood\",\"mara\"]",
+      "loyalty": "",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "Recognizes scholarly contribution",
+      "shared_interests": "Study of station records",
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
       "to_id": "mara",
       "trust": "",
-      "respect": "Recognizes scholarly contribution",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "",
-      "shared_interests": "Study of station records",
-      "basis": "Originals and authorized copies have distinct custody.",
-      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
-      "id": "[\"data/npcs/relationships.csv\",\"halewood\",\"mara\"]",
-      "visibility": "mixed",
-      "owner_path": "data/npcs/relationships.csv"
+      "visibility": "mixed"
     }
-  }
+  },
+  "field": "relationships"
 }

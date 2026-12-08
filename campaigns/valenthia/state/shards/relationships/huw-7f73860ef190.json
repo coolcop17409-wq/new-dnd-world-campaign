@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "huw",
   "data": {
     "[\"data/npcs/relationships.csv\",\"huw\",\"mara\"]": {
+      "affection": "",
+      "basis": "Accepted mobilization under finite terms.",
+      "fear": "",
       "from_id": "huw",
+      "id": "[\"data/npcs/relationships.csv\",\"huw\",\"mara\"]",
+      "loyalty": "Scoped professional commitment",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Documented safe route if feasible",
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
       "to_id": "mara",
       "trust": "",
-      "respect": "",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "Scoped professional commitment",
-      "shared_interests": "Documented safe route if feasible",
-      "basis": "Accepted mobilization under finite terms.",
-      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
-      "id": "[\"data/npcs/relationships.csv\",\"huw\",\"mara\"]",
-      "visibility": "mixed",
-      "owner_path": "data/npcs/relationships.csv"
+      "visibility": "mixed"
     }
-  }
+  },
+  "field": "relationships"
 }

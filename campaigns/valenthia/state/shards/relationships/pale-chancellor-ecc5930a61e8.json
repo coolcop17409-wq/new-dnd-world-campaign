@@ -1,22 +1,22 @@
 {
-  "field": "relationships",
   "bucket": "pale-chancellor",
   "data": {
     "[\"prep/dm-only/npcs/relationships.csv\",\"pale-chancellor\",\"amber-exarch\"]": {
+      "affection": "",
+      "basis": "Distinct aims and separate facilities. No joint deployment or shared present knowledge.",
+      "fear": "",
       "from_id": "pale-chancellor",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"pale-chancellor\",\"amber-exarch\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Contested dynastic endorsement",
+      "source": "prep/dm-only/long-arc-two-antagonists-dm-only.md",
       "to_id": "amber-exarch",
       "trust": "",
-      "respect": "",
-      "affection": "",
-      "fear": "",
-      "resentment": "",
-      "loyalty": "",
-      "shared_interests": "Contested dynastic endorsement",
-      "basis": "Distinct aims and separate facilities. No joint deployment or shared present knowledge.",
-      "source": "prep/dm-only/long-arc-two-antagonists-dm-only.md",
-      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"pale-chancellor\",\"amber-exarch\"]",
-      "visibility": "dm",
-      "owner_path": "prep/dm-only/npcs/relationships.csv"
+      "visibility": "dm"
     }
-  }
+  },
+  "field": "relationships"
 }

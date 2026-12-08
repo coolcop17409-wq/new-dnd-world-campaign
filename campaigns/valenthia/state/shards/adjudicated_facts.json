@@ -1,5 +1,5 @@
 {
-  "field": "adjudicated_facts",
   "bucket": null,
-  "data": {}
+  "data": {},
+  "field": "adjudicated_facts"
 }

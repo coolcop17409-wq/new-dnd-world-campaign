@@ -1,5 +1,5 @@
 {
-  "field": "journal_legs",
   "bucket": null,
-  "data": []
+  "data": [],
+  "field": "journal_legs"
 }

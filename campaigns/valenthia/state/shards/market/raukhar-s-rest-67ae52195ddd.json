@@ -1,31 +1,31 @@
 {
-  "field": "market",
   "bucket": "Raukhar’s Rest",
   "data": {
     "[\"Raukhar’s Rest\",\"Household shield-painting bench\",\"Shield of Expression\"]": {
-      "id": "[\"Raukhar’s Rest\",\"Household shield-painting bench\",\"Shield of Expression\"]",
-      "settlement": "Raukhar’s Rest",
       "dealer": "Household shield-painting bench",
+      "id": "[\"Raukhar’s Rest\",\"Household shield-painting bench\",\"Shield of Expression\"]",
       "lot": "Shield of Expression",
-      "quantity": 1,
       "price_gp": "30",
-      "status": "Open owner-authorized sale · private preparation, undiscovered",
-      "reference": "Xanathar’s Guide to Everything p. 139 · XGE",
-      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "quantity": 1,
       "raw": {
-        "Settlement": "Raukhar’s Rest",
         "Dealer": "Household shield-painting bench",
-        "Lot": "Shield of Expression",
-        "Units on hand": "1",
         "GP per unit": "30",
+        "How ownership can change · DM preparation": "RAUKHAR-D462-R64-01; private preparation as of confirmed final approach Day46211:00, not arrival. One resident shield painter owns a surplus personal practice shield kept in the domestic repair shed. It is the painter’s own older Shield of Expression, not family regalia or a commissioned shield; the painter privately offers the unused piece to clear the rack. Independent personal title and same local custody until an actual sale. Ask a willing household host for the shield painter only after actual lawful arrival and admission. The ordinary repair shed and shield rack are in the working yard, inspect during daylight when the owner is present; verify presence on approach. No open public shop, appointment, family consent or guaranteed travel time inferred. Ask30gp; inspect straps/fit, owner accepts payment and hands over same shield only upon actual agreement. No deposit, hold, order, delivery, merchant restock or V purchase. Ordinary shield proficiency/use requirements remain; no bonus beyond ordinary shield AC, so replacing Cirren’s +1 shield loses that additional bonus. No attunement or charges. Bonus action changes the visible face’s expression while borne; no fear, speech or sentience. Next review483=462+21, or earlier actual cause. Do not treat preparation as Fenar’s/family’s knowledge of V plans or force an introduction. Source Verified 2026-11-23: 5etools-mirror-3/5etools-src data/items.json blob 6307a1f3a604c4ef3b2a368c3add099494627864; exact name/source Shield of Expression|XGE p.139; 2014-compatible entry, no XDMG substitution. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale.",
         "Item reference": "Xanathar’s Guide to Everything p. 139 · XGE",
-        "Status": "Open owner-authorized sale · private preparation, undiscovered",
-        "Why the dealer carries it": "One resident shield painter owns a surplus personal practice shield kept in the domestic repair shed. It is the painter’s own older Shield of Expression, not family regalia or a commissioned shield; the painter privately offers the unused piece to clear the rack. Independent personal title and same local custody until an actual sale.",
+        "Lot": "Shield of Expression",
         "Party use or purchase tradeoff": "Common, no attunement. Decorative face changes only; ordinary shield benefit, no extra AC. Voluntary actual fit/purchase required.",
-        "Supply type": "Distinct local personal secondhand piece; reusable R64 model",
         "Primary effect": "Bonus action changes face design's expression while shield is borne; no bonus beyond ordinary shield.",
-        "How ownership can change · DM preparation": "RAUKHAR-D462-R64-01; private preparation as of confirmed final approach Day46211:00, not arrival. One resident shield painter owns a surplus personal practice shield kept in the domestic repair shed. It is the painter’s own older Shield of Expression, not family regalia or a commissioned shield; the painter privately offers the unused piece to clear the rack. Independent personal title and same local custody until an actual sale. Ask a willing household host for the shield painter only after actual lawful arrival and admission. The ordinary repair shed and shield rack are in the working yard, inspect during daylight when the owner is present; verify presence on approach. No open public shop, appointment, family consent or guaranteed travel time inferred. Ask30gp; inspect straps/fit, owner accepts payment and hands over same shield only upon actual agreement. No deposit, hold, order, delivery, merchant restock or V purchase. Ordinary shield proficiency/use requirements remain; no bonus beyond ordinary shield AC, so replacing Cirren’s +1 shield loses that additional bonus. No attunement or charges. Bonus action changes the visible face’s expression while borne; no fear, speech or sentience. Next review483=462+21, or earlier actual cause. Do not treat preparation as Fenar’s/family’s knowledge of V plans or force an introduction. Source Verified 2026-11-23: 5etools-mirror-3/5etools-src data/items.json blob 6307a1f3a604c4ef3b2a368c3add099494627864; exact name/source Shield of Expression|XGE p.139; 2014-compatible entry, no XDMG substitution. Candidate only; no piece, owner, discovery or availability instantiated. Hold uses village scale."
-      }
+        "Settlement": "Raukhar’s Rest",
+        "Status": "Open owner-authorized sale · private preparation, undiscovered",
+        "Supply type": "Distinct local personal secondhand piece; reusable R64 model",
+        "Units on hand": "1",
+        "Why the dealer carries it": "One resident shield painter owns a surplus personal practice shield kept in the domestic repair shed. It is the painter’s own older Shield of Expression, not family regalia or a commissioned shield; the painter privately offers the unused piece to clear the rack. Independent personal title and same local custody until an actual sale."
+      },
+      "reference": "Xanathar’s Guide to Everything p. 139 · XGE",
+      "settlement": "Raukhar’s Rest",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "Open owner-authorized sale · private preparation, undiscovered"
     }
-  }
+  },
+  "field": "market"
 }

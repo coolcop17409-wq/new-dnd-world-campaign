@@ -1,5 +1,4 @@
 {
-  "field": "schemes",
   "bucket": null,
   "data": {
     "advance-assessment": {
@@ -434,5 +433,6 @@
       "state": "constrained",
       "wake_on": "western-stores field-dispatch"
     }
-  }
+  },
+  "field": "schemes"
 }

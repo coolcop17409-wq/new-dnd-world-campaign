@@ -1,5 +1,4 @@
 {
-  "field": "estates",
   "bucket": "Western Customs Tower",
   "data": {
     "Western Customs Tower": {
@@ -29,5 +28,6 @@
       "snapshot_liabilities_gp": "0.00",
       "snapshot_receivables_gp": "0.00"
     }
-  }
+  },
+  "field": "estates"
 }

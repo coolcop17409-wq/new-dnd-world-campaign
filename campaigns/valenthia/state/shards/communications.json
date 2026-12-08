@@ -1,5 +1,5 @@
 {
-  "field": "communications",
   "bucket": null,
-  "data": {}
+  "data": {},
+  "field": "communications"
 }
