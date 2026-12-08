@@ -1,0 +1,17 @@
+name: Runtime v2 shadow regression
+on:
+  push:
+    branches: [main, 'runtime-v2/**']
+    paths: ['engine/**', 'campaigns/**', 'content/index.json', '.github/workflows/runtime-v2.yml']
+  pull_request:
+    paths: ['engine/**', 'campaigns/**', 'content/index.json', '.github/workflows/runtime-v2.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shadow-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute runtime unit tests (no campaign mutation)
+        run: node engine/test-runtime.mjs

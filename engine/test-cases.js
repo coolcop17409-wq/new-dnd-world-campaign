@@ -1,0 +1,46 @@
+(function runTests(R){
+  const results=[];
+  function test(name,f){try{f();results.push({name,status:"PASS"})}catch(e){results.push({name,status:"FAIL",error:String(e)})}}
+  const ok=(x,m="assertion")=>{if(!x)throw Error(m)};
+  const rejects=(f,pattern)=>{let found=false;try{f()}catch(e){found=String(e).includes(pattern)}ok(found,"Expected rejection "+pattern)};
+  const make=()=>({schema_version:1,mode:"synthetic",campaign_id:"_runtime-smoke".replace(/^_/,""),revision:0,last_event_id:"SYNTHETIC-BASE",checkpoint:"SYNTHETIC-BASE",applied_ids:[],rng_batch_ids:[],state:{clock:{day:1,minute:0},scene:{id:"synthetic",location:"fixture",description:"Not campaign play",pending:"Test only",present:["v","npc"]},actors:{v:{name:"Test PC",controller:"player",hp:{current:10,max:10},purse_cp:100,resources:{charge:{current:2,max:2},retired:{current:0,max:0}}},npc:{name:"Test NPC",controller:"dm",hp:{current:8,max:8},purse_cp:null,resources:{}}},supplies:{food:3},positions:{v:{x:0,y:0},npc:{x:5,y:0}},queue:[]}});
+  const e=()=>({schema_version:1,mode:"synthetic",campaign_id:"runtime-smoke",event_id:"EVT-V2-TEST-001",expected_revision:0,predecessor:"SYNTHETIC-BASE",source_checkpoint:"SYNTHETIC-BASE",destination_checkpoint:"SYNTHETIC-NEXT",clock:{day:1,minute:0},scene:{id:"synthetic",location:"fixture",description:"Test only",pending:"Test only",present:["v","npc"]},evidence:"Synthetic fixture, no game action",operations:[],rng_evidence:{status:"no_rolls",reason:"Synthetic arithmetic only"},player_rolls:[]});
+  const hp={type:"hp",actor:"npc",before:8,after:5,amount:3,kind:"damage",evidence:"Fixture"};
+  const auth={kind:"player",evidence:"Synthetic explicit authorization"};
+  const res={type:"resource",actor:"v",resource:"charge",before:2,after:1,amount:1,kind:"spend",evidence:"Fixture",authorization:auth};
+  const q=()=>[{id:"a",at:1442,wake_on:[],requires:[],status:"pending",source:"fixture"},{id:"b",at:null,wake_on:["news"],requires:["a"],status:"pending",source:"fixture"}];
+  test("atomic multi-operation transition and no mutation of input",()=>{const h=make(),a=e();a.operations=[hp,res];const n=R.applyTurn(h,a);ok(n.state.actors.npc.hp.current===5&&n.state.actors.v.resources.charge.current===1&&n.revision===1&&h.state.actors.npc.hp.current===8)});
+  test("failed operation leaves input unchanged",()=>{const h=make(),a=e();a.operations=[hp,{...res,after:-1}];rejects(()=>R.applyTurn(h,a),"Resource range");ok(h.state.actors.npc.hp.current===8)});
+  test("stale revision",()=>{const a=e();a.expected_revision=2;rejects(()=>R.applyTurn(make(),a),"Stale")});
+  test("stale predecessor",()=>{const a=e();a.predecessor="other";rejects(()=>R.applyTurn(make(),a),"Stale")});
+  test("wrong before value",()=>{const a=e();a.operations=[{...hp,before:7}];rejects(()=>R.applyTurn(make(),a),"HP before")});
+  test("incorrect HP arithmetic",()=>{const a=e();a.operations=[{...hp,after:4}];rejects(()=>R.applyTurn(make(),a),"HP arithmetic")});
+  test("zero HP fails closed",()=>{const a=e();a.operations=[{...hp,amount:8,after:0}];rejects(()=>R.applyTurn(make(),a),"Zero-HP")});
+  test("healing cap",()=>{const h=make();h.state.actors.npc.hp.current=7;const a=e();a.operations=[{...hp,kind:"healing",before:7,after:8,amount:4}];ok(R.applyTurn(h,a).state.actors.npc.hp.current===8)});
+  test("player resource consent",()=>{const a=e();a.operations=[{...res,authorization:null}];rejects(()=>R.applyTurn(make(),a),"Missing player")});
+  test("no recovery without qualifying evidence",()=>{const h=make();h.state.actors.v.resources.charge.current=1;const a=e();a.operations=[{...res,kind:"recover",before:1,after:2}];rejects(()=>R.applyTurn(h,a),"qualifying")});
+  test("retired feature cannot be spent",()=>{const a=e();a.operations=[{...res,resource:"retired",before:0}];rejects(()=>R.applyTurn(make(),a),"retired")});
+  test("currency exact integer arithmetic",()=>{const a=e();a.operations=[{type:"currency",actor:"v",before:100,after:90,delta:-10,evidence:"Fixture",authorization:auth}];ok(R.applyTurn(make(),a).state.actors.v.purse_cp===90)});
+  test("cannot overdraw currency",()=>{const a=e();a.operations=[{type:"currency",actor:"v",before:100,after:-1,delta:-101,evidence:"Fixture",authorization:auth}];rejects(()=>R.applyTurn(make(),a),"Currency arithmetic")});
+  test("supply operation checks authority",()=>{const a=e();a.operations=[{type:"supply",supply:"food",before:3,after:2,delta:-1,evidence:"Fixture"}];rejects(()=>R.applyTurn(make(),a),"supply authorization")});
+  test("position before and consent",()=>{const a=e();a.operations=[{type:"position",actor:"v",before:{x:0,y:0},after:{x:5,y:0},evidence:"Fixture",authorization:auth}];ok(R.applyTurn(make(),a).state.positions.v.x===5)});
+  test("unsupported mechanics reject",()=>{const a=e();a.operations=[{type:"arbitrary_edit",evidence:"Fixture"}];rejects(()=>R.applyTurn(make(),a),"Unsupported")});
+  test("no automatic time without review",()=>{const a=e();a.clock.minute=5;rejects(()=>R.applyTurn(make(),a),"Missing world review")});
+  test("unmigrated queue fails closed",()=>{const h=make();h.state.queue=null;const a=e();a.clock.minute=5;rejects(()=>R.applyTurn(h,a),"not migrated")});
+  test("backward time rejects",()=>{const h=make();h.state.clock.minute=2;rejects(()=>R.applyTurn(h,e()),"reverse time")});
+  test("due queue and prerequisites",()=>{const d=R.selectDue(q(),1445,["news"]);ok(d.length===2&&d[1].blocked_by[0]==="a")});
+  test("cannot skip due entry",()=>{const h=make();h.state.queue=q();const a=e();a.clock.minute=5;a.world_review={through:1445,signals:["news"],checks:[]};rejects(()=>R.applyTurn(h,a),"Missing/out-of-order")});
+  test("due dispositions ordered, prerequisite held",()=>{const h=make();h.state.queue=q();const a=e();a.clock.minute=5;a.world_review={through:1445,signals:["news"],checks:[{id:"a",outcome:"resolved",evidence:"Fixture"},{id:"b",outcome:"held",evidence:"Fixture",next_at:1450,wake_on:[]}]};const n=R.applyTurn(h,a);ok(n.state.queue[0].status==="closed"&&n.state.queue[1].at===1450)});
+  test("cannot move beyond player choice",()=>{const h=make();h.state.queue=q();const a=e();a.clock.minute=5;a.world_review={through:1445,signals:[],checks:[{id:"a",outcome:"choice",evidence:"Fixture",at:1442,next_at:1450,wake_on:[]}]};rejects(()=>R.applyTurn(h,a),"reachable decision")});
+  test("queue cycle rejects",()=>{const a=q();a[0].requires=["b"];rejects(()=>R.validateQueue(a),"cycle")});
+  test("RNG shape rejects out of range",()=>{const a=e();a.rng_evidence={status:"rolled",receipts:[{schema_version:1,generator:"python.secrets.randbelow",batch_id:"a".repeat(32),rolls:[{id:"synthetic",sides:20,faces:[21]}]}]};rejects(()=>R.applyTurn(make(),a),"Invalid or duplicated roll")});
+  test("RNG reuse rejects",()=>{const h=make();h.rng_batch_ids=["a".repeat(32)];const a=e();a.rng_evidence={status:"rolled",receipts:[{schema_version:1,generator:"python.secrets.randbelow",batch_id:"a".repeat(32),rolls:[{id:"synthetic",sides:20,faces:[2]}]}]};rejects(()=>R.applyTurn(h,a),"reused RNG")});
+  test("one commit plan contains event and state",()=>{const p=R.planCommit(make(),e(),null,"runtime-v2/smoke");ok(p.tree_elements.length===2&&p.tree_elements[0].path.endsWith("EVT-V2-TEST-001.json")&&JSON.parse(p.tree_elements[1].content).revision===1)});
+  test("duplicate retry is idempotent",()=>{const a=e(),p=R.planCommit(make(),a,null,"runtime-v2/smoke"),r=R.planCommit(p.head,a,a,"runtime-v2/smoke");ok(r.status==="idempotent"&&r.tree_elements.length===0)});
+  test("same ID different content rejects",()=>{const a=e(),p=R.planCommit(make(),a,null,"runtime-v2/smoke");rejects(()=>R.planCommit(p.head,{...a,evidence:"different"},a,"runtime-v2/smoke"),"Conflicting")});
+  test("main blocked in shadow mode",()=>rejects(()=>R.planCommit(make(),e(),null,"main"),"cannot target"));
+  test("live mode blocked until cutover",()=>{const h=make();h.mode="live";rejects(()=>R.validateHead(h),"Unactivated")});
+  test("private and mixed retrieval blocked for player",()=>{const idx={entities:{"npc.test":{visibility:"dm",path:"x"}}};rejects(()=>R.resolveEntity(idx,"npc.test","player"),"Unrevealed");ok(R.resolveEntity(idx,"npc.test").path==="x")});
+  test("pin mismatch reported",()=>ok(!R.checkPins({x:"a"},{x:"b"}).ok&&R.checkPins({x:"a"},{x:"a"}).ok));
+  return {results,passed:results.filter(x=>x.status==="PASS").length,failed:results.filter(x=>x.status==="FAIL").length};
+})
