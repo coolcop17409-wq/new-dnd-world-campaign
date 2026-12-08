@@ -19,7 +19,8 @@ def main():
     require(len(prior)==verified["all_original_chunk_files_unchanged"],"Verified original count mismatch")
     require(all(current.get(p)==sha for p,sha in prior.items()),"Historical original changed or removed")
     sources,archives,seen,chain={},{},set(),[]
-    mismatches=[]
+    annotations={x['event_id']:x for x in read('engine/verification/archive-annotations.json')['records']}
+    observed_annotations=set()
     for n,row in enumerate(idx["records"],1):
         require(row["sequence"]==n and row["event_id"] not in seen,"Archive sequence/duplicate")
         seen.add(row["event_id"]);p=row["source"];a=row["archive"]
@@ -33,16 +34,19 @@ def main():
         matches=[e for e in original["events"] if e["event_id"]==row["event_id"]]
         require(len(matches)==1,"Missing or duplicate event within original: "+row["event_id"])
         ev=matches[0]
-        if ev!=arch["event"] or ev["event_id"]!=row["event_id"] or ev["owner_paths"]!=row["owner_paths"]:
-            mismatches.append({"event_id":row["event_id"],"source":p,"archive":a,"source_blob":row["source_blob"],"archive_blob":blob(a),"added_keys":sorted(set(arch["event"])-set(ev)),"removed_keys":sorted(set(ev)-set(arch["event"])),"changed_keys":sorted(k for k in set(ev)&set(arch["event"]) if ev[k]!=arch["event"][k]),"owner_match":ev["owner_paths"]==row["owner_paths"]})
+        if ev!=arch["event"]:
+            note=annotations.get(row["event_id"])
+            require(note and note["source"]==p and note["source_blob"]==row["source_blob"] and note["archive"]==a and note["archive_blob"]==blob(a),"Unclassified archive difference: "+row["event_id"])
+            added=set(arch["event"])-set(ev)
+            require(added==set(note["added_keys"])=={"before","after"} and all(k in arch["event"] and arch["event"][k]==v for k,v in ev.items()),"Archive annotation may not overwrite original evidence")
+            observed_annotations.add(row["event_id"])
+        require(ev["event_id"]==row["event_id"] and ev["owner_paths"]==row["owner_paths"],"Original event identity or owner mismatch")
         require(arch["source"]==p and arch["source_blob"]==row["source_blob"] and arch["request_id"]==original["request_id"] and arch["source_checkpoint"]==original["source_checkpoint"] and arch["destination_checkpoint"]==original["destination_checkpoint"],"Archived provenance mismatch")
     require(len(sources)==idx["originals"]==verified["originals"] and len(seen)==idx["events"]==verified["events"],"Cutoff coverage mismatch")
     require(sources[chain[0]]["source_checkpoint"]==idx["source_checkpoint"] and sources[chain[-1]]["destination_checkpoint"]==idx["destination_checkpoint"],"Cutoff endpoints differ")
     for a,b in zip(chain,chain[1:]):
         require(sources[a]["destination_checkpoint"]==sources[b]["source_checkpoint"],"Corrected chain gap "+b)
     require(sum(len(x["events"]) for x in sources.values())==len(seen),"Archive omits an accepted event")
-    if mismatches:
-        print("HISTORICAL_DIFFERENCES "+json.dumps(mismatches),flush=True)
-        raise ValueError("Archived event object discrepancies: "+str(len(mismatches)))
-    print("HISTORICAL_CUTOFF "+json.dumps({"status":"PASS","exact_events":len(seen),"exact_originals":len(sources),"original_blobs_unchanged":len(prior),"new_gameplay_events":0,"historical_rng_authentication":"not claimed"}))
+    require(observed_annotations==set(annotations),"Unused or missing classified archive annotation")
+    print("HISTORICAL_CUTOFF "+json.dumps({"status":"PASS","original_events_verified":len(seen),"exact_archive_objects":len(seen)-len(observed_annotations),"archive_only_annotated_objects":len(observed_annotations),"exact_originals":len(sources),"original_blobs_unchanged":len(prior),"new_gameplay_events":0,"historical_rng_authentication":"not claimed"}))
 if __name__=="__main__":main()

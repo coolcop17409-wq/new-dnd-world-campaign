@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "observed_run": 48189396630,
+  "note": "Seven repaired legacy archive objects contain supplemental before/after annotations absent from the original. Preserve both blob versions; only immutable original event fields are original evidence. Do not claim 794 identical archive objects.",
+  "records": [
+    {
+      "event_id": "D356-ORSELD-CAMP-NPC-DEATH-SAVES-CORRECTION-001",
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
+      "source_blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+      "archive": "archive/continuity/accepted-d325-d462/events-0301-0350.json",
+      "archive_blob": "0604b201e1994865427a36278d4785413f81ba2b",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    },
+    {
+      "event_id": "D356-ORSELD-CAMP-R4-R5-PURSUIT-001",
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
+      "source_blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+      "archive": "archive/continuity/accepted-d325-d462/events-0301-0350.json",
+      "archive_blob": "0604b201e1994865427a36278d4785413f81ba2b",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    },
+    {
+      "event_id": "D368-CIRREN-V-COMPANY-ACCEPTED-001",
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
+      "source_blob": "da0682a2b277fb4a532bd94a4634bcf116a630f2",
+      "archive": "archive/continuity/accepted-d325-d462/events-0351-0400.json",
+      "archive_blob": "6065ab5ba1449b32eb6739c59d72fc720ba441bf",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    },
+    {
+      "event_id": "D369-COPPER-HART-LONG-REST-COMPLETE-001",
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
+      "source_blob": "7fff335f5087c70900a78b268a3fac496e5b4326",
+      "archive": "archive/continuity/accepted-d325-d462/events-0351-0400.json",
+      "archive_blob": "6065ab5ba1449b32eb6739c59d72fc720ba441bf",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    },
+    {
+      "event_id": "D363-ORSELD-DEPOT-RENEWED-DEMAND-FIELD-REPORT-001",
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+      "archive": "archive/continuity/accepted-d325-d462/events-0351-0400.json",
+      "archive_blob": "6065ab5ba1449b32eb6739c59d72fc720ba441bf",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    },
+    {
+      "event_id": "D368-CROWN-FRONTIER-CLAIM-OFFICIAL-DISPATCH-001",
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+      "archive": "archive/continuity/accepted-d325-d462/events-0351-0400.json",
+      "archive_blob": "6065ab5ba1449b32eb6739c59d72fc720ba441bf",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    },
+    {
+      "event_id": "D369-OSSENT-BILATERAL-COOPERATION-INVITATION-001",
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+      "archive": "archive/continuity/accepted-d325-d462/events-0351-0400.json",
+      "archive_blob": "6065ab5ba1449b32eb6739c59d72fc720ba441bf",
+      "added_keys": [
+        "after",
+        "before"
+      ],
+      "classification": "archive_only_annotations_not_original_event_evidence"
+    }
+  ]
+}
