@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=OOC-D462-PLAY-QUALITY-20261208-001 | worker=live-dm | operations=OOC-D462-PLAY-QUALITY-20261208-001 | acquired_UTC=2026-12-08T21:17:03.504Z | heartbeat_UTC=2026-12-08T21:17:03.504Z | expires_UTC=2026-12-08T21:27:03.504Z | recovery=runtime/LIVE_DM_FAST_PATH.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=OOC-D462-PLAY-QUALITY-20261208-001 | released_UTC=2026-12-08T21:19:31.874Z | owner_commit=210cd0cdb03bef89386ada1c41e6698afd00ee58 | recovery=prep/dm-only/dm-only-secret-quest-outlines.md#current-quest-delivery-and-design-review--admin-quest-d462-20261207-01
