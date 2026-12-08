@@ -27,8 +27,12 @@ def main():
             sources[p]=read(p);chain.append(p)
         if a not in archives:
             archives[a]={x["sequence"]:x for x in read(a)["events"]}
-        original=sources[p];arch=archives[a][n];ev=original["events"][arch["chunk_index"]]
-        require(ev==arch["event"] and ev["event_id"]==row["event_id"] and ev["owner_paths"]==row["owner_paths"],"Exact archived event mismatch")
+        original=sources[p];arch=archives[a][n]
+        require(arch["chunk_index"]==len(chain)-1,"Archive chunk sequence mismatch: "+str(n))
+        matches=[e for e in original["events"] if e["event_id"]==row["event_id"]]
+        require(len(matches)==1,"Missing or duplicate event within original: "+row["event_id"])
+        ev=matches[0]
+        require(ev==arch["event"] and ev["event_id"]==row["event_id"] and ev["owner_paths"]==row["owner_paths"],"Exact archived event mismatch: "+row["event_id"])
         require(arch["source"]==p and arch["source_blob"]==row["source_blob"] and arch["request_id"]==original["request_id"] and arch["source_checkpoint"]==original["source_checkpoint"] and arch["destination_checkpoint"]==original["destination_checkpoint"],"Archived provenance mismatch")
     require(len(sources)==idx["originals"]==verified["originals"] and len(seen)==idx["events"]==verified["events"],"Cutoff coverage mismatch")
     require(sources[chain[0]]["source_checkpoint"]==idx["source_checkpoint"] and sources[chain[-1]]["destination_checkpoint"]==idx["destination_checkpoint"],"Cutoff endpoints differ")
