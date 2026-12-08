@@ -1,0 +1,171 @@
+{
+  "status": "pass",
+  "mode": "synthetic",
+  "runtime": {
+    "results": [
+      {
+        "name": "atomic multi-operation transition and no mutation of input",
+        "status": "PASS"
+      },
+      {
+        "name": "failed operation leaves input unchanged",
+        "status": "PASS"
+      },
+      {
+        "name": "stale revision",
+        "status": "PASS"
+      },
+      {
+        "name": "stale predecessor",
+        "status": "PASS"
+      },
+      {
+        "name": "wrong before value",
+        "status": "PASS"
+      },
+      {
+        "name": "incorrect HP arithmetic",
+        "status": "PASS"
+      },
+      {
+        "name": "zero HP fails closed",
+        "status": "PASS"
+      },
+      {
+        "name": "healing cap",
+        "status": "PASS"
+      },
+      {
+        "name": "player resource consent",
+        "status": "PASS"
+      },
+      {
+        "name": "no recovery without qualifying evidence",
+        "status": "PASS"
+      },
+      {
+        "name": "retired feature cannot be spent",
+        "status": "PASS"
+      },
+      {
+        "name": "currency exact integer arithmetic",
+        "status": "PASS"
+      },
+      {
+        "name": "cannot overdraw currency",
+        "status": "PASS"
+      },
+      {
+        "name": "supply operation checks authority",
+        "status": "PASS"
+      },
+      {
+        "name": "position before and consent",
+        "status": "PASS"
+      },
+      {
+        "name": "unsupported mechanics reject",
+        "status": "PASS"
+      },
+      {
+        "name": "no automatic time without review",
+        "status": "PASS"
+      },
+      {
+        "name": "unmigrated queue fails closed",
+        "status": "PASS"
+      },
+      {
+        "name": "backward time rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "due queue and prerequisites",
+        "status": "PASS"
+      },
+      {
+        "name": "cannot skip due entry",
+        "status": "PASS"
+      },
+      {
+        "name": "due dispositions ordered, prerequisite held",
+        "status": "PASS"
+      },
+      {
+        "name": "cannot move beyond player choice",
+        "status": "PASS"
+      },
+      {
+        "name": "queue cycle rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "RNG shape rejects out of range",
+        "status": "PASS"
+      },
+      {
+        "name": "RNG reuse rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "one commit plan contains event and state",
+        "status": "PASS"
+      },
+      {
+        "name": "duplicate retry is idempotent",
+        "status": "PASS"
+      },
+      {
+        "name": "same ID different content rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "main blocked in shadow mode",
+        "status": "PASS"
+      },
+      {
+        "name": "live mode blocked until cutover",
+        "status": "PASS"
+      },
+      {
+        "name": "private and mixed retrieval blocked for player",
+        "status": "PASS"
+      },
+      {
+        "name": "pin mismatch reported",
+        "status": "PASS"
+      },
+      {
+        "name": "a changed signal wakes a future-dated check at current cutoff",
+        "status": "PASS"
+      }
+    ],
+    "passed": 34,
+    "failed": 0
+  },
+  "adapter": {
+    "results": [
+      {
+        "name": "CSV quoted comma newline and quote",
+        "status": "PASS"
+      },
+      {
+        "name": "malformed CSV rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "timed and signaled checks",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid scheme time rejects",
+        "status": "PASS"
+      }
+    ],
+    "passed": 4,
+    "failed": 0
+  },
+  "executed_in": "V8 Code Mode",
+  "gameplay_events": 0,
+  "notes": "Added signal-order regression and executable adapter tests to CI; previous atomic branch smoke used v1."
+}

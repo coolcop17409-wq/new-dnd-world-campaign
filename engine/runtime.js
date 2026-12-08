@@ -61,7 +61,7 @@
   function selectDue(queue,through,signals=[]){
     validateQueue(queue);require(nonneg(through)&&Array.isArray(signals)&&signals.every(id),"Invalid queue cutoff/signals");
     const closed=new Set(queue.filter(e=>e.status==="closed").map(e=>e.id));
-    return queue.filter(e=>e.status==="pending"&&((e.at!==null&&e.at<=through)||e.wake_on.some(k=>signals.includes(k)))).map(e=>({id:e.id,at:e.at,source:e.source,blocked_by:e.requires.filter(k=>!closed.has(k))})).sort((a,b)=>(a.at??through)-(b.at??through)||a.id.localeCompare(b.id));
+    return queue.filter(e=>e.status==="pending"&&((e.at!==null&&e.at<=through)||e.wake_on.some(k=>signals.includes(k)))).map(e=>({id:e.id,at:e.at,effective_at:e.at!==null&&e.at<=through?e.at:through,source:e.source,blocked_by:e.requires.filter(k=>!closed.has(k))})).sort((a,b)=>a.effective_at-b.effective_at||(a.id<b.id?-1:a.id>b.id?1:0));
   }
   function reviewTime(s,event,to){
     const changed=to>time(s.clock);

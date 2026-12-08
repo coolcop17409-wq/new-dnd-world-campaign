@@ -42,5 +42,6 @@
   test("live mode blocked until cutover",()=>{const h=make();h.mode="live";rejects(()=>R.validateHead(h),"Unactivated")});
   test("private and mixed retrieval blocked for player",()=>{const idx={entities:{"npc.test":{visibility:"dm",path:"x"}}};rejects(()=>R.resolveEntity(idx,"npc.test","player"),"Unrevealed");ok(R.resolveEntity(idx,"npc.test").path==="x")});
   test("pin mismatch reported",()=>ok(!R.checkPins({x:"a"},{x:"b"}).ok&&R.checkPins({x:"a"},{x:"a"}).ok));
+  test("a changed signal wakes a future-dated check at current cutoff",()=>{const rows=[{id:"z",at:2000,wake_on:["news"],requires:[],status:"pending",source:"fixture"},{id:"a",at:1450,wake_on:["news"],requires:[],status:"pending",source:"fixture"}];const due=R.selectDue(rows,1445,["news"]);ok(due.map(x=>x.id).join(",")==="a,z"&&due.every(x=>x.effective_at===1445))});
   return {results,passed:results.filter(x=>x.status==="PASS").length,failed:results.filter(x=>x.status==="FAIL").length};
 })
