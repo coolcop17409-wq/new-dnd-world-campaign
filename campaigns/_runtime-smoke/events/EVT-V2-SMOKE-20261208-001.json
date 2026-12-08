@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "campaign_id": "runtime-smoke",
+  "event_id": "EVT-V2-SMOKE-20261208-001",
+  "expected_revision": 0,
+  "predecessor": "SYNTHETIC-BASE",
+  "source_checkpoint": "SYNTHETIC-BASE",
+  "destination_checkpoint": "SYNTHETIC-AFTER",
+  "clock": {
+    "day": 1,
+    "minute": 0
+  },
+  "scene": {
+    "id": "synthetic",
+    "location": "test only",
+    "description": "No campaign entity or event",
+    "pending": "Synthetic test only",
+    "present": [
+      "fixture"
+    ]
+  },
+  "evidence": "Synthetic numerical test only; never campaign canon or merged into main.",
+  "operations": [
+    {
+      "type": "hp",
+      "actor": "fixture",
+      "before": 10,
+      "after": 7,
+      "amount": 3,
+      "kind": "damage",
+      "evidence": "Synthetic arithmetic fixture; no die roll"
+    }
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Synthetic arithmetic test, not an adjudicated attack."
+  },
+  "player_rolls": []
+}

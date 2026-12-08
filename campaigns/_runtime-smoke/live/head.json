@@ -1,31 +1,30 @@
 {
-  "schema_version": 1,
-  "mode": "synthetic",
+  "applied_ids": [
+    "EVT-V2-SMOKE-20261208-001"
+  ],
   "campaign_id": "runtime-smoke",
-  "revision": 0,
-  "last_event_id": "SYNTHETIC-BASE",
-  "checkpoint": "SYNTHETIC-BASE",
-  "applied_ids": [],
+  "checkpoint": "SYNTHETIC-AFTER",
+  "last_event_id": "EVT-V2-SMOKE-20261208-001",
+  "mode": "synthetic",
+  "revision": 1,
   "rng_batch_ids": [],
+  "schema_version": 1,
   "state": {
-    "clock": {
-      "day": 1,
-      "minute": 0
-    },
     "actors": {
       "fixture": {
-        "name": "Test fixture (not campaign)",
         "controller": "dm",
         "hp": {
-          "current": 10,
+          "current": 7,
           "max": 10
         },
+        "name": "Test fixture (not campaign)",
         "purse_cp": null,
         "resources": {}
       }
     },
-    "supplies": {
-      "food": 2
+    "clock": {
+      "day": 1,
+      "minute": 0
     },
     "positions": {
       "fixture": {
@@ -33,15 +32,18 @@
         "y": 0
       }
     },
+    "queue": [],
     "scene": {
+      "description": "No campaign entity or event",
       "id": "synthetic",
       "location": "test only",
-      "description": "No campaign entity or event",
       "pending": "Synthetic test only",
       "present": [
         "fixture"
       ]
     },
-    "queue": []
+    "supplies": {
+      "food": 2
+    }
   }
 }
