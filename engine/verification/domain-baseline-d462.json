@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "mode": "read_only_projection",
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "source_commit": "b435776ea49232ed64f402662dea2035a22953fe",
+  "counts": {
+    "inventory": 211,
+    "relationships": 27,
+    "schemes": 27,
+    "market_lots": 188,
+    "estates": 7,
+    "quest_arcs": 16,
+    "quest_hooks": 33
+  },
+  "pins": {
+    "dashboard/dashboard.json": "a12706c10ff01070c9b6736c008f33eb5881d597",
+    "data/npcs/relationships.csv": "67ed8bf241a9c0ada91aef567b525176675b7ae9",
+    "prep/dm-only/npcs/relationships.csv": "2f64756da64375a432f34aab2bd9a8854802bcb5",
+    "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
+    "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
+    "prep/dm-only/quest-delivery/hooks.csv": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+    "campaign/continuity/quests.md": "f9b16d7e6143408552355c88eaaf9c51d75ac685",
+    "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d"
+  },
+  "inventory_supply_mirrors": true,
+  "source_adjudication_required": 208,
+  "untracked_markers": 1,
+  "actual_owner_writes": 0,
+  "notes": "Not full normalization of historical NPC knowledge, assets or quests. Exact raw rows and owner references retained."
+}
