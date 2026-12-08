@@ -1,0 +1,55 @@
+{
+  "request_id": "HANDOFF-SYNC-REPAIR-C69B85201996DBFE5676596D",
+  "lane": "sync-repair",
+  "source": {
+    "kind": "validation_failure",
+    "checkpoint_id": "UNCHANGED-ADMIN-ONLY",
+    "commit_sha": "e14c3ec4a461fa5a2c54bbb75de1406195c780ad",
+    "workflow_run_id": 48181864152,
+    "workflow_url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/48181864152"
+  },
+  "request": "Investigate this exact validation failure; propose only evidence-supported corrections on the existing repair branch.",
+  "scope": [
+    "campaign/continuity/campaign-state.md",
+    "data/characters/events.csv"
+  ],
+  "output_owner_paths": [
+    "campaign/continuity/campaign-state.md",
+    "data/characters/events.csv"
+  ],
+  "priority": "high",
+  "advances_gameplay": false,
+  "failure_signature": "C69B85201996DBFE5676596D",
+  "diagnostic": {
+    "schema_version": 1,
+    "status": "FAIL",
+    "scope": "final",
+    "phase": "final",
+    "findings": [
+      {
+        "code": "character.overlay",
+        "path": "data/characters/events.csv",
+        "event_id": "",
+        "message": "Character event D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001-END-CIRREN-SPELL-SLOTS-2ND dated Day 326 is later than the confirmed checkpoint Day 325"
+      },
+      {
+        "code": "checkpoint.latest",
+        "path": "campaign/continuity/campaign-state.md",
+        "event_id": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+        "message": "Newest accepted event D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001 absent from final checkpoint"
+      }
+    ],
+    "notes": [],
+    "affected_files": [
+      "campaign/continuity/campaign-state.md",
+      "data/characters/events.csv"
+    ],
+    "source_hashes": {
+      "campaign/continuity/campaign-state.md": "1f315ea345c1fafe2a30254662af49eda8df5fe58924e667a4e9dac92ac424e8",
+      "data/characters/events.csv": "68009df40ba97bcfa2a76b25732069ef39c78867f60b2da8a7a5fd7ddcaeeb81"
+    }
+  },
+  "repair_branch": "campaign-repair/c69b85201996dbfe5676596d",
+  "base_branch": "main",
+  "synthetic": false
+}
