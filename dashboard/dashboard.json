@@ -1,135 +1,349 @@
 {
   "generated_from": "GitHub baseline snapshots and posted campaign event journals",
-  "campaign_day": 325,
+  "campaign_day": 462,
   "estate_status": "PASS",
   "estate_accounting_coverage": {
     "Blackthorn": {
-      "source": "D337-ESTATE-RESULT",
-      "previous_elapsed_cutoff": "Day334 ~18:33; previous full close333",
-      "new_full_close": 336,
-      "current_day": "337 ~11:30",
-      "last_accounted_day": 337,
-      "daily_work_posted_through": 336,
-      "current_day_full_close": false,
-      "accounted_time": "Day337 ~11:30",
-      "open_current_interval": "Day337 after ~11:30, including work already in progress. No whole-day wage, storage, Crown duty or output on 337.",
-      "verified_balances": {
-        "cash_gp": "1135.91",
-        "liabilities_gp": "124.50",
-        "available_gp": "1011.41",
-        "receivables_gp": "0.00",
-        "stock_cost_gp": "426.15",
-        "stock_eligible_t": "54.3860"
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "1113.36",
+      "liabilities_gp": "37.23",
+      "available_gp": "1076.14",
+      "receivable_gp": "0.00",
+      "owner_next": "Tamsin and Hedda: D462 five-ton stack passed; keep reserved at 42gp/t until D463 actual buyer pickup, then seek next finite lot. Next Garran four-grade acceptance D466. Shipwright carrier declined D459; only new carrier/manifest opens that channel. Caereth requires actual onward carrier rate/slot; Sovra waits for a compatible consignment.",
+      "interval": {
+        "earned": "149.00",
+        "direct": "68.62",
+        "contribution": "80.38",
+        "operating": "-13.51",
+        "other_operating_cost": "93.89",
+        "collected": "149.00",
+        "contacts": 3,
+        "intake_retention": 0,
+        "new_finite_orders": 2,
+        "carried": 3,
+        "fulfilled": 2,
+        "outstanding": 3
       },
-      "verified_owner_commit": "bf77ac1f9cd8c091e5a8754b1de160c01b99cff2",
-      "independent_replay": "cf99daf38ab5ca8a468ee944835db3afcb0597cb",
-      "next_regular_payday": 341,
-      "settlement_exception": null
+      "open_order_ids": [
+        "D410-Blackthorn-catalog-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT",
+        "D431-E454-BT-DRESSED-LOT-R-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D431-E454-BT-ROUGH-LOT-R-LOT-E462-RET-LOT"
+      ],
+      "intake_retention_already_resolved": {},
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
     },
     "Miregate": {
-      "source": "D337-ESTATE-RESULT",
-      "previous_elapsed_cutoff": "Day334 ~18:33; previous full close333",
-      "new_full_close": 336,
-      "current_day": "337 ~11:30",
-      "last_accounted_day": 337,
-      "daily_work_posted_through": 336,
-      "current_day_full_close": false,
-      "accounted_time": "Day337 ~11:30",
-      "open_current_interval": "Day337 after ~11:30, including work already in progress. No whole-day wage, storage, Crown duty or output on 337.",
-      "verified_balances": {
-        "cash_gp": "387.26",
-        "liabilities_gp": "28.06",
-        "available_gp": "359.20",
-        "receivables_gp": "0.58"
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "400.45",
+      "liabilities_gp": "14.03",
+      "available_gp": "386.42",
+      "receivable_gp": "2.01",
+      "owner_next": "Meret and Isbet: complete D462 first market shift and storage night, then D463 second market shift. Intake contacts already addressed as indexed; D466 later bin and D473 collection are finite. Interested relief customer’s original short window could not be staffed. Grower found no alternate seed on D458; inspect next distinct available lot or measured soil change. No additional owner funding.",
+      "interval": {
+        "earned": "125.36",
+        "direct": "55.60",
+        "contribution": "69.76",
+        "operating": "-7.07",
+        "other_operating_cost": "76.83",
+        "collected": "128.20",
+        "contacts": 13,
+        "intake_retention": 5,
+        "new_finite_orders": 15,
+        "carried": 18,
+        "fulfilled": 13,
+        "outstanding": 20
       },
-      "verified_owner_commit": "bf77ac1f9cd8c091e5a8754b1de160c01b99cff2",
-      "independent_replay": "cf99daf38ab5ca8a468ee944835db3afcb0597cb",
-      "next_regular_payday": 341,
-      "settlement_exception": null
+      "open_order_ids": [
+        "D367-EST-RET-MG-MILL-334-001-RETURN-RET-JOB-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D384-Miregate-OUT-storage-JOB-RET-JOB-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D388-Miregate-OUT-storage-REPEAT-RET-JOB-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D401-Miregate-PROSPECT-storage-JOB-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT",
+        "D409-Miregate-prospect-market-LOT-NEXT-LOT-R-LOT-R-LOT",
+        "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT",
+        "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT-INTAKE-RETURN-LOT",
+        "D424-Miregate-prospect-storage-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D425-Miregate-grower-referral-LOT-R-LOT-E462-RET-LOT",
+        "D427-Miregate-prospect-mill-LOT-R-LOT-E462-RET-LOT",
+        "D432-E454-MG-berth-LOT-R-LOT-E462-RET-LOT",
+        "D435-E454-MG-market-LOT-R-LOT",
+        "D445-E454-MG-storage-LOT-E462-RET-LOT",
+        "D445-E454-MG-storage-LOT-E462-RET-LOT-INTAKE-RETURN-LOT",
+        "D447-MG-DEFERRED-STORAGE-LOT",
+        "D449-E454-MG-market-LOT",
+        "D449-E454-MG-market-LOT-INTAKE-RETURN-LOT",
+        "D450-E454-MG-mill-LOT",
+        "D458-E462-MG-mill-LOT",
+        "D461-MG-DEFERRED-BIN-LOT"
+      ],
+      "intake_retention_already_resolved": {
+        "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT": "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT-INTAKE-RETURN",
+        "D447-MG-DEFERRED-STORAGE-LOT": "D447-MG-DEFERRED-STORAGE-LOT-INTAKE-RETURN",
+        "D401-Miregate-PROSPECT-storage-JOB-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT": "D401-Miregate-PROSPECT-storage-JOB-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT-INTAKE-RETURN",
+        "D445-E454-MG-storage-LOT-E462-RET-LOT": "D445-E454-MG-storage-LOT-E462-RET-LOT-INTAKE-RETURN",
+        "D449-E454-MG-market-LOT": "D449-E454-MG-market-LOT-INTAKE-RETURN"
+      },
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
     },
     "Reedbed": {
-      "source": "D337-ESTATE-RESULT",
-      "previous_elapsed_cutoff": "Day334 ~18:33; previous full close333",
-      "new_full_close": 336,
-      "current_day": "337 ~11:30",
-      "last_accounted_day": 337,
-      "daily_work_posted_through": 336,
-      "current_day_full_close": false,
-      "accounted_time": "Day337 ~11:30",
-      "open_current_interval": "Day337 after ~11:30, including work already in progress. No whole-day wage, storage, Crown duty or output on 337.",
-      "verified_balances": {
-        "cash_gp": "367.50",
-        "liabilities_gp": "20.12",
-        "available_gp": "347.38",
-        "receivables_gp": "1.43"
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "538.63",
+      "liabilities_gp": "10.06",
+      "available_gp": "528.57",
+      "receivable_gp": "0.43",
+      "owner_next": "Yard lead: rest-day desk on D462; protect signed D463 four-ton handling/match, bench slots, storage and later collections. Seek the next lot with actual willing customer and carrier. Yard handling and bench have separate capacities. Continue active prospective contacts until sustained profitable periods.",
+      "interval": {
+        "earned": "101.14",
+        "direct": "16.00",
+        "contribution": "85.14",
+        "operating": "21.54",
+        "other_operating_cost": "63.60",
+        "collected": "101.00",
+        "contacts": 15,
+        "intake_retention": 1,
+        "new_finite_orders": 27,
+        "carried": 15,
+        "fulfilled": 23,
+        "outstanding": 19
       },
-      "verified_owner_commit": "bf77ac1f9cd8c091e5a8754b1de160c01b99cff2",
-      "independent_replay": "cf99daf38ab5ca8a468ee944835db3afcb0597cb",
-      "next_regular_payday": 341,
-      "settlement_exception": null
+      "open_order_ids": [
+        "D397-Reedbed-PROSPECT-bench-JOB-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT-E462-RET-LOT",
+        "D427-Reedbed-prospect-bench-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT-E462-RET-LOT",
+        "D435-E454-RB-bench-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D435-E454-WALK-1-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D445-E454-RB-bay-LOT",
+        "D445-E454-RB-bay-LOT-INTAKE-RETURN-LOT",
+        "D449-E454-RB-bench-LOT-E462-RET-LOT",
+        "D449-RB-MATCH-AND-HANDLE-RETURN-LOT-E462-RET-LOT",
+        "D450-E454-RB-dock-LOT-R-LOT-E462-RET-LOT",
+        "D452-E454-RB-bay-LOT",
+        "D452-E454-WALK-1-LOT-E462-RET-LOT",
+        "D454-E462-WALK-1-LOT-E462-RET-LOT",
+        "D456-E462-RB-bench-LOT-E462-RET-LOT",
+        "D456-E462-WALK-1-LOT-E462-RET-LOT",
+        "D457-E462-RB-dock-LOT-E462-RET-LOT",
+        "D458-E462-RB-full-LOT",
+        "D460-E462-WALK-1-LOT",
+        "D461-E462-WALK-1-LOT",
+        "D462-E462-RB-dock-LOT"
+      ],
+      "intake_retention_already_resolved": {
+        "D445-E454-RB-bay-LOT": "D445-E454-RB-bay-LOT-INTAKE-RETURN"
+      },
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
     },
     "Old Distributary Fort": {
-      "source": "D337-ESTATE-RESULT",
-      "previous_elapsed_cutoff": "Day334 ~18:33; previous full close333",
-      "new_full_close": 336,
-      "current_day": "337 ~11:30",
-      "last_accounted_day": 337,
-      "daily_work_posted_through": 336,
-      "current_day_full_close": false,
-      "accounted_time": "Day337 ~11:30",
-      "open_current_interval": "Day337 after ~11:30, including work already in progress. No whole-day wage, storage, Crown duty or output on 337.",
-      "verified_balances": {
-        "cash_gp": "130.71",
-        "liabilities_gp": "20.35",
-        "available_gp": "110.36",
-        "receivables_gp": "120.00"
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "249.25",
+      "liabilities_gp": "9.57",
+      "available_gp": "239.68",
+      "receivable_gp": "111.43",
+      "owner_next": "Duty officer: submit completed fortnightly ordinary return after D462 shift and perform the separately accepted additional D462 paperwork. D469 earliest ordinary remittance against the accepted submission. Isolated-control qualified duty operates only within approved charter.",
+      "interval": {
+        "earned": "78.57",
+        "direct": "0.00",
+        "contribution": "78.57",
+        "operating": "15.72",
+        "other_operating_cost": "62.85",
+        "collected": "130.00",
+        "contacts": 2,
+        "intake_retention": 0,
+        "new_finite_orders": 3,
+        "carried": 3,
+        "fulfilled": 5,
+        "outstanding": 1
       },
-      "verified_owner_commit": "bf77ac1f9cd8c091e5a8754b1de160c01b99cff2",
-      "independent_replay": "cf99daf38ab5ca8a468ee944835db3afcb0597cb",
-      "next_regular_payday": 341,
-      "settlement_exception": null
+      "open_order_ids": [
+        "D447-E454-OF-CROWN-LOT-R-LOT-E462-RET-LOT"
+      ],
+      "intake_retention_already_resolved": {},
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
     },
     "Silverward Crossing": {
-      "source": "D337-ESTATE-RESULT",
-      "previous_elapsed_cutoff": "Appointed late Day331; paid duty begins332",
-      "new_full_close": 336,
-      "current_day": "337 ~11:30",
-      "last_accounted_day": 337,
-      "daily_work_posted_through": 336,
-      "current_day_full_close": false,
-      "accounted_time": "Day337 ~11:30",
-      "open_current_interval": "Day337 after ~11:30, including work already in progress. No whole-day wage, storage, Crown duty or output on 337.",
-      "verified_balances": {
-        "cash_gp": "0.00",
-        "liabilities_gp": "25.00",
-        "available_gp": "-25.00",
-        "receivables_gp": "0.00"
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "853.80",
+      "liabilities_gp": "5.00",
+      "available_gp": "848.80",
+      "receivable_gp": "0.00",
+      "owner_next": "Hessa: maintain staffed hall and tether bookings. D458 actually received the no-records reply. Await physical return of the changed storm-observation request, D464 earliest. Keep gauge terms and existing rights; no underground extraction.",
+      "interval": {
+        "earned": "36.40",
+        "direct": "2.60",
+        "contribution": "33.80",
+        "operating": "-1.20",
+        "other_operating_cost": "35.00",
+        "collected": "36.40",
+        "contacts": 9,
+        "intake_retention": 0,
+        "new_finite_orders": 15,
+        "carried": 9,
+        "fulfilled": 13,
+        "outstanding": 11
       },
-      "verified_owner_commit": "bf77ac1f9cd8c091e5a8754b1de160c01b99cff2",
-      "independent_replay": "cf99daf38ab5ca8a468ee944835db3afcb0597cb",
-      "next_regular_payday": 341,
-      "settlement_exception": "15gp Day334 wages unpaid, restricted to actual funds in separate Silverward account. Another 10gp accrued due341."
+      "open_order_ids": [
+        "D399-SW-TETHER-RET-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D406-Silverward-carrier-tether-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D408-Silverward-carrier-tether-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D415-Silverward-carrier-hall-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D441-E454-SW-CARRIER-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D448-E454-SW-CARRIER-LOT-R-LOT-E462-RET-LOT",
+        "D449-E454-SW-CARRIER-LOT-R-LOT-E462-RET-LOT",
+        "D451-E454-SW-CARRIER-LOT-R-LOT-E462-RET-LOT",
+        "D454-E462-SW-CARRIER-LOT-E462-RET-LOT-E462-RET-LOT",
+        "D455-E462-SW-CARRIER-LOT-E462-RET-LOT",
+        "D456-E462-SW-CARRIER-LOT-E462-RET-LOT"
+      ],
+      "intake_retention_already_resolved": {},
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
     },
     "Western Customs Tower": {
-      "source": "D337-ESTATE-RESULT",
-      "previous_elapsed_cutoff": "Appointed Day335; paid duty begins336",
-      "new_full_close": 336,
-      "current_day": "337 ~11:30",
-      "last_accounted_day": 337,
-      "daily_work_posted_through": 336,
-      "current_day_full_close": false,
-      "accounted_time": "Day337 ~11:30",
-      "open_current_interval": "Day337 after ~11:30, including work already in progress. No whole-day wage, storage, Crown duty or output on 337.",
-      "verified_balances": {
-        "cash_gp": "0.00",
-        "liabilities_gp": "5.00",
-        "available_gp": "-5.00",
-        "receivables_gp": "0.00"
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "2329.94",
+      "liabilities_gp": "29.20",
+      "available_gp": "2300.74",
+      "receivable_gp": "0.00",
+      "owner_next": "Voss: D458 installment paid in full; actual next local harvest, estate transfer, or D540 regular quarter filing as appropriate. Continue voluntary service desk and signed wagon/storage customers. D461 optional brokerage declined.",
+      "interval": {
+        "earned": "14.50",
+        "direct": "0.00",
+        "contribution": "14.50",
+        "operating": "-118.30",
+        "other_operating_cost": "132.80",
+        "collected": "14.50",
+        "contacts": 10,
+        "intake_retention": 3,
+        "new_finite_orders": 21,
+        "carried": 14,
+        "fulfilled": 20,
+        "outstanding": 15
       },
-      "verified_owner_commit": "bf77ac1f9cd8c091e5a8754b1de160c01b99cff2",
-      "independent_replay": "cf99daf38ab5ca8a468ee944835db3afcb0597cb",
-      "next_regular_payday": 341,
-      "settlement_exception": null
+      "open_order_ids": [
+        "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT",
+        "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT-INTAKE-RETURN-LOT",
+        "D407-WT-DAILY-WT-STORAGE-ORDER-NEXT-ORDER-NEXT-ORDER-R-LOT-E462-RET-LOT",
+        "D426-Western-WT-STORAGE-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D437-E454-WT-WT-STORAGE-LOT-R-LOT-E462-RET-LOT",
+        "D438-E454-WT-WT-STALL-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D441-E454-WT-WT-WAGON-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D442-E454-WT-WT-STORAGE-LOT-R-LOT",
+        "D443-E454-WT-WT-STALL-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D446-E454-WT-WT-WAGON-LOT-R-LOT-E462-RET-LOT",
+        "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT",
+        "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT-INTAKE-RETURN-LOT",
+        "D451-E454-WT-WT-WAGON-LOT-R-LOT-E462-RET-LOT",
+        "D459-E462-WT-WT-MANIFEST-LOT-E462-RET-LOT",
+        "D460-E462-WT-broker-LOT-E462-RET-LOT"
+      ],
+      "intake_retention_already_resolved": {
+        "D442-E454-WT-WT-STORAGE-LOT-R-LOT": "D442-E454-WT-WT-STORAGE-LOT-R-LOT-INTAKE-RETURN",
+        "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT": "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT-INTAKE-RETURN",
+        "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT": "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT-INTAKE-RETURN"
+      },
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Silverward Ancestral Seat": {
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "calendar_through": 461,
+      "partial_day": 462,
+      "cash_gp": "0.00",
+      "liabilities_gp": "0.00",
+      "available_gp": "0.00",
+      "receivable_gp": "0.00",
+      "owner_next": "Hessa: D462 morning warranty re-seat performed. Witness wet/dry loaded footing and common-way clearance after bedding settles, D462 afternoon. Other accepted exterior works stay usable. Voss: alternate land instrument or changed holder terms required for survey of a cart approach.",
+      "interval": {
+        "earned": "0.00",
+        "direct": "0.00",
+        "contribution": "0.00",
+        "operating": "-10.00",
+        "other_operating_cost": "10.00",
+        "collected": "0.00",
+        "contacts": 0,
+        "intake_retention": 0,
+        "new_finite_orders": 0,
+        "carried": 0,
+        "fulfilled": 0,
+        "outstanding": 0
+      },
+      "open_order_ids": [],
+      "intake_retention_already_resolved": {},
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "All registered estates": {
+      "cutoff": "Day368 about11:00 from latest accepted recovery",
+      "full_close_through": 367,
+      "current_day": 368,
+      "current_day_full_close": false,
+      "posted": [
+        "Miregate rest/watch payroll2gp and upkeep3.23gp",
+        "Reedbed payroll6.20gp and upkeep2.40gp",
+        "Fort payroll5gp and upkeep2.86gp; no unearned duty income",
+        "Blackthorn management7gp, production payroll7.60gp, brothers2gp, upkeep1.79gp, nonlabor8.968gp and one established six-grade production shift",
+        "Tower staff9.60gp and Voss5gp added to Day369 liabilities",
+        "Silverward Day367 Hessa5gp already posted"
+      ],
+      "limits": [
+        "Ancestral Seat remains conditional/unactivated; no invented workforce, cash or operations.",
+        "Day368 wages/upkeep and end-of-day services remain open.",
+        "No campaign time or V action advanced."
+      ],
+      "source": [
+        "D367-EST-BOOKED-RESULT-001",
+        "D367-SW-WAGE-367",
+        "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001"
+      ]
     }
   },
   "tracker_status": "PASS",
@@ -138,19 +352,19 @@
       "snapshot_cash_gp": "501.40",
       "snapshot_liabilities_gp": "14.03",
       "snapshot_available_gp": "487.37",
-      "projected_cash_gp": "387.26",
-      "projected_liabilities_gp": "28.06",
-      "projected_available_gp": "359.20",
-      "cash_gp": "387.26",
-      "liabilities_gp": "28.06",
-      "available_gp": "359.20",
-      "cash_after_snapshot_events_gp": "-114.14",
+      "projected_cash_gp": "400.45",
+      "projected_liabilities_gp": "14.03",
+      "projected_available_gp": "386.42",
+      "cash_gp": "400.45",
+      "liabilities_gp": "14.03",
+      "available_gp": "386.42",
+      "cash_after_snapshot_events_gp": "-100.95",
       "snapshot_receivables_gp": "0.00",
-      "projected_receivables_gp": "0.58",
-      "receivables_gp": "0.58",
-      "receivable_events_after_snapshot_gp": "0.58",
-      "actual_income_after_snapshot_gp": "2086.24",
-      "actual_expense_after_snapshot_gp": "2213.83",
+      "projected_receivables_gp": "2.01",
+      "receivables_gp": "2.01",
+      "receivable_events_after_snapshot_gp": "2.01",
+      "actual_income_after_snapshot_gp": "4320.48",
+      "actual_expense_after_snapshot_gp": "4417.20",
       "inventory_quantity_delta_after_snapshot": "0.0000",
       "inventory_reserved_delta_after_snapshot": "0.0000",
       "inventory_transit_quantity_delta_after_snapshot": "0.0000",
@@ -165,19 +379,19 @@
       "snapshot_cash_gp": "63.80",
       "snapshot_liabilities_gp": "8.60",
       "snapshot_available_gp": "55.20",
-      "projected_cash_gp": "367.50",
-      "projected_liabilities_gp": "20.12",
-      "projected_available_gp": "347.38",
-      "cash_gp": "367.50",
-      "liabilities_gp": "20.12",
-      "available_gp": "347.38",
-      "cash_after_snapshot_events_gp": "303.70",
+      "projected_cash_gp": "538.63",
+      "projected_liabilities_gp": "10.06",
+      "projected_available_gp": "528.57",
+      "cash_gp": "538.63",
+      "liabilities_gp": "10.06",
+      "available_gp": "528.57",
+      "cash_after_snapshot_events_gp": "474.83",
       "snapshot_receivables_gp": "0.00",
-      "projected_receivables_gp": "1.43",
-      "receivables_gp": "1.43",
-      "receivable_events_after_snapshot_gp": "1.43",
-      "actual_income_after_snapshot_gp": "1494.43",
-      "actual_expense_after_snapshot_gp": "1170.40",
+      "projected_receivables_gp": "0.43",
+      "receivables_gp": "0.43",
+      "receivable_events_after_snapshot_gp": "0.43",
+      "actual_income_after_snapshot_gp": "2868.43",
+      "actual_expense_after_snapshot_gp": "2344.20",
       "inventory_quantity_delta_after_snapshot": "0.0000",
       "inventory_reserved_delta_after_snapshot": "0.0000",
       "inventory_transit_quantity_delta_after_snapshot": "0.0000",
@@ -192,19 +406,19 @@
       "snapshot_cash_gp": "130.00",
       "snapshot_liabilities_gp": "5.00",
       "snapshot_available_gp": "125.00",
-      "projected_cash_gp": "130.71",
-      "projected_liabilities_gp": "20.35",
-      "projected_available_gp": "110.36",
-      "cash_gp": "130.71",
-      "liabilities_gp": "20.35",
-      "available_gp": "110.36",
-      "cash_after_snapshot_events_gp": "0.71",
+      "projected_cash_gp": "249.25",
+      "projected_liabilities_gp": "9.57",
+      "projected_available_gp": "239.68",
+      "cash_gp": "249.25",
+      "liabilities_gp": "9.57",
+      "available_gp": "239.68",
+      "cash_after_snapshot_events_gp": "119.25",
       "snapshot_receivables_gp": "0.00",
-      "projected_receivables_gp": "120.00",
-      "receivables_gp": "120.00",
-      "receivable_events_after_snapshot_gp": "120.00",
-      "actual_income_after_snapshot_gp": "960.00",
-      "actual_expense_after_snapshot_gp": "850.00",
+      "projected_receivables_gp": "111.43",
+      "receivables_gp": "111.43",
+      "receivable_events_after_snapshot_gp": "111.43",
+      "actual_income_after_snapshot_gp": "2077.43",
+      "actual_expense_after_snapshot_gp": "1832.14",
       "inventory_quantity_delta_after_snapshot": "0.0000",
       "inventory_reserved_delta_after_snapshot": "0.0000",
       "inventory_transit_quantity_delta_after_snapshot": "0.0000",
@@ -219,87 +433,87 @@
       "snapshot_cash_gp": "453.33",
       "snapshot_liabilities_gp": "171.01",
       "snapshot_available_gp": "282.32",
-      "projected_cash_gp": "1135.91",
-      "projected_liabilities_gp": "124.50",
-      "projected_available_gp": "1011.41",
-      "cash_gp": "1135.91",
-      "liabilities_gp": "124.50",
-      "available_gp": "1011.41",
-      "cash_after_snapshot_events_gp": "682.58",
+      "projected_cash_gp": "1113.36",
+      "projected_liabilities_gp": "37.23",
+      "projected_available_gp": "1076.14",
+      "cash_gp": "1113.36",
+      "liabilities_gp": "37.23",
+      "available_gp": "1076.14",
+      "cash_after_snapshot_events_gp": "660.03",
       "snapshot_receivables_gp": "0.00",
       "projected_receivables_gp": "0.00",
       "receivables_gp": "0.00",
       "receivable_events_after_snapshot_gp": "0.00",
-      "actual_income_after_snapshot_gp": "3986.81",
-      "actual_expense_after_snapshot_gp": "2863.51",
-      "inventory_quantity_delta_after_snapshot": "16.2660",
-      "inventory_reserved_delta_after_snapshot": "-10.0000",
+      "actual_income_after_snapshot_gp": "7670.81",
+      "actual_expense_after_snapshot_gp": "5914.97",
+      "inventory_quantity_delta_after_snapshot": "76.1100",
+      "inventory_reserved_delta_after_snapshot": "-5.0000",
       "inventory_transit_quantity_delta_after_snapshot": "0.0000",
-      "inventory_book_quantity": "57.3860",
-      "inventory_eligible_to_ship_quantity": "54.3860",
-      "inventory_on_site_cost_basis_gp": "426.15",
+      "inventory_book_quantity": "117.2300",
+      "inventory_eligible_to_ship_quantity": "109.2300",
+      "inventory_on_site_cost_basis_gp": "795.76",
       "inventory_in_transit_quantity": "0.0000",
       "inventory_in_transit_cost_basis_gp": "0.00",
       "inventory_items": {
         "BT-STOCK-ROUGH-STONE": {
-          "book_quantity": "0.4560",
-          "reserved_quantity": "0.0000",
-          "unreserved_book_quantity": "0.4560",
-          "in_transit_quantity": "0.0000",
-          "on_site_cost_basis_gp": "1.98",
-          "in_transit_cost_basis_gp": "0.00",
-          "verification_status": "verified",
-          "eligible_to_ship_quantity": "0.4560"
-        },
-        "BT-STOCK-DRESSED-STONE": {
-          "book_quantity": "41.0020",
-          "reserved_quantity": "2.0000",
-          "unreserved_book_quantity": "39.0020",
-          "in_transit_quantity": "0.0000",
-          "on_site_cost_basis_gp": "239.45",
-          "in_transit_cost_basis_gp": "0.00",
-          "verification_status": "verified",
-          "eligible_to_ship_quantity": "39.0020"
-        },
-        "BT-STOCK-PREMIUM-ARCH-STONE": {
           "book_quantity": "0.2280",
           "reserved_quantity": "0.0000",
           "unreserved_book_quantity": "0.2280",
           "in_transit_quantity": "0.0000",
-          "on_site_cost_basis_gp": "1.90",
+          "on_site_cost_basis_gp": "0.99",
           "in_transit_cost_basis_gp": "0.00",
           "verification_status": "verified",
           "eligible_to_ship_quantity": "0.2280"
         },
-        "BT-STOCK-RAW-LOGS": {
-          "book_quantity": "0.3000",
-          "reserved_quantity": "0.0000",
-          "unreserved_book_quantity": "0.3000",
+        "BT-STOCK-DRESSED-STONE": {
+          "book_quantity": "97.3880",
+          "reserved_quantity": "2.0000",
+          "unreserved_book_quantity": "95.3880",
           "in_transit_quantity": "0.0000",
-          "on_site_cost_basis_gp": "1.74",
+          "on_site_cost_basis_gp": "568.72",
           "in_transit_cost_basis_gp": "0.00",
           "verification_status": "verified",
-          "eligible_to_ship_quantity": "0.3000"
+          "eligible_to_ship_quantity": "95.3880"
+        },
+        "BT-STOCK-PREMIUM-ARCH-STONE": {
+          "book_quantity": "0.1140",
+          "reserved_quantity": "0.0000",
+          "unreserved_book_quantity": "0.1140",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "0.95",
+          "in_transit_cost_basis_gp": "0.00",
+          "verification_status": "verified",
+          "eligible_to_ship_quantity": "0.1140"
+        },
+        "BT-STOCK-RAW-LOGS": {
+          "book_quantity": "0.1500",
+          "reserved_quantity": "0.0000",
+          "unreserved_book_quantity": "0.1500",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "0.87",
+          "in_transit_cost_basis_gp": "0.00",
+          "verification_status": "verified",
+          "eligible_to_ship_quantity": "0.1500"
         },
         "BT-STOCK-SAWN-LUMBER": {
-          "book_quantity": "9.0000",
-          "reserved_quantity": "0.0000",
-          "unreserved_book_quantity": "9.0000",
+          "book_quantity": "12.2500",
+          "reserved_quantity": "5.0000",
+          "unreserved_book_quantity": "7.2500",
           "in_transit_quantity": "0.0000",
-          "on_site_cost_basis_gp": "92.76",
+          "on_site_cost_basis_gp": "126.26",
           "in_transit_cost_basis_gp": "0.00",
           "verification_status": "verified",
-          "eligible_to_ship_quantity": "9.0000"
+          "eligible_to_ship_quantity": "7.2500"
         },
         "BT-STOCK-FINISHED-HARDWOOD": {
-          "book_quantity": "6.4000",
+          "book_quantity": "7.1000",
           "reserved_quantity": "1.0000",
-          "unreserved_book_quantity": "5.4000",
+          "unreserved_book_quantity": "6.1000",
           "in_transit_quantity": "0.0000",
-          "on_site_cost_basis_gp": "88.32",
+          "on_site_cost_basis_gp": "97.98",
           "in_transit_cost_basis_gp": "0.00",
           "verification_status": "verified",
-          "eligible_to_ship_quantity": "5.4000"
+          "eligible_to_ship_quantity": "6.1000"
         }
       }
     },
@@ -307,19 +521,19 @@
       "snapshot_cash_gp": "0.00",
       "snapshot_liabilities_gp": "0.00",
       "snapshot_available_gp": "0.00",
-      "projected_cash_gp": "0.00",
-      "projected_liabilities_gp": "25.00",
-      "projected_available_gp": "-25.00",
-      "cash_gp": "0.00",
-      "liabilities_gp": "25.00",
-      "available_gp": "-25.00",
-      "cash_after_snapshot_events_gp": "0.00",
+      "projected_cash_gp": "853.80",
+      "projected_liabilities_gp": "5.00",
+      "projected_available_gp": "848.80",
+      "cash_gp": "853.80",
+      "liabilities_gp": "5.00",
+      "available_gp": "848.80",
+      "cash_after_snapshot_events_gp": "853.80",
       "snapshot_receivables_gp": "0.00",
       "projected_receivables_gp": "0.00",
       "receivables_gp": "0.00",
       "receivable_events_after_snapshot_gp": "0.00",
-      "actual_income_after_snapshot_gp": "0.00",
-      "actual_expense_after_snapshot_gp": "25.00",
+      "actual_income_after_snapshot_gp": "414.40",
+      "actual_expense_after_snapshot_gp": "675.60",
       "inventory_quantity_delta_after_snapshot": "0.0000",
       "inventory_reserved_delta_after_snapshot": "0.0000",
       "inventory_transit_quantity_delta_after_snapshot": "0.0000",
@@ -334,19 +548,46 @@
       "snapshot_cash_gp": "0.00",
       "snapshot_liabilities_gp": "0.00",
       "snapshot_available_gp": "0.00",
+      "projected_cash_gp": "2329.94",
+      "projected_liabilities_gp": "29.20",
+      "projected_available_gp": "2300.74",
+      "cash_gp": "2329.94",
+      "liabilities_gp": "29.20",
+      "available_gp": "2300.74",
+      "cash_after_snapshot_events_gp": "2329.94",
+      "snapshot_receivables_gp": "0.00",
+      "projected_receivables_gp": "0.00",
+      "receivables_gp": "0.00",
+      "receivable_events_after_snapshot_gp": "0.00",
+      "actual_income_after_snapshot_gp": "903.94",
+      "actual_expense_after_snapshot_gp": "1926.40",
+      "inventory_quantity_delta_after_snapshot": "0.0000",
+      "inventory_reserved_delta_after_snapshot": "0.0000",
+      "inventory_transit_quantity_delta_after_snapshot": "0.0000",
+      "inventory_book_quantity": "0.0000",
+      "inventory_eligible_to_ship_quantity": "0.0000",
+      "inventory_on_site_cost_basis_gp": "0.00",
+      "inventory_in_transit_quantity": "0.0000",
+      "inventory_in_transit_cost_basis_gp": "0.00",
+      "inventory_items": {}
+    },
+    "Silverward Ancestral Seat": {
+      "snapshot_cash_gp": "0.00",
+      "snapshot_liabilities_gp": "0.00",
+      "snapshot_available_gp": "0.00",
       "projected_cash_gp": "0.00",
-      "projected_liabilities_gp": "5.00",
-      "projected_available_gp": "-5.00",
+      "projected_liabilities_gp": "0.00",
+      "projected_available_gp": "0.00",
       "cash_gp": "0.00",
-      "liabilities_gp": "5.00",
-      "available_gp": "-5.00",
+      "liabilities_gp": "0.00",
+      "available_gp": "0.00",
       "cash_after_snapshot_events_gp": "0.00",
       "snapshot_receivables_gp": "0.00",
       "projected_receivables_gp": "0.00",
       "receivables_gp": "0.00",
       "receivable_events_after_snapshot_gp": "0.00",
       "actual_income_after_snapshot_gp": "0.00",
-      "actual_expense_after_snapshot_gp": "5.00",
+      "actual_expense_after_snapshot_gp": "156.00",
       "inventory_quantity_delta_after_snapshot": "0.0000",
       "inventory_reserved_delta_after_snapshot": "0.0000",
       "inventory_transit_quantity_delta_after_snapshot": "0.0000",
@@ -361,17 +602,17 @@
   "party": [
     {
       "name": "Valenthia",
-      "level": "7",
-      "hp": "48.0",
-      "max_hp": "48",
+      "level": "8",
+      "hp": "54.0",
+      "max_hp": "54.0",
       "ac": "19",
       "initiative": "4",
       "speed": "30",
       "resources": [
         {
           "name": "Martial Points",
-          "current": "7.0",
-          "max": "7",
+          "current": "8.0",
+          "max": "8",
           "recovery": "Short Rest"
         },
         {
@@ -400,8 +641,8 @@
         },
         {
           "name": "Hit Dice",
-          "current": "7.0",
-          "max": "7",
+          "current": "8.0",
+          "max": "8",
           "recovery": "Long Rest"
         },
         {
@@ -423,25 +664,25 @@
           "recovery": "Short Rest / Long Rest"
         }
       ],
-      "purse_cp": 205186,
+      "purse_cp": 353901,
       "purse": {
-        "gp": 2051,
-        "sp": 8,
-        "cp": 6
+        "gp": 3539,
+        "sp": 0,
+        "cp": 1
       }
     },
     {
       "name": "Cirren",
-      "level": "6",
-      "hp": "51.0",
-      "max_hp": "51",
+      "level": "7",
+      "hp": "59.0",
+      "max_hp": "59.0",
       "ac": "19",
       "initiative": "2",
       "speed": "30",
       "resources": [
         {
           "name": "Channel Divinity",
-          "current": "2",
+          "current": "2.0",
           "max": "2",
           "recovery": "Short Rest"
         },
@@ -453,14 +694,14 @@
         },
         {
           "name": "Spell Slots (2nd)",
-          "current": "2.0",
+          "current": "3.0",
           "max": "3",
           "recovery": "Long Rest"
         },
         {
           "name": "Hit Dice",
-          "current": "6.0",
-          "max": "6",
+          "current": "7.0",
+          "max": "7",
           "recovery": "Long Rest"
         },
         {
@@ -480,22 +721,28 @@
           "current": "3.0",
           "max": "3",
           "recovery": "Long Rest"
+        },
+        {
+          "name": "Spell Slots (4th)",
+          "current": "1.0",
+          "max": "1",
+          "recovery": "Long Rest"
         }
       ],
       "purse_cp": null
     },
     {
       "name": "Fenar",
-      "level": "6",
-      "hp": "59.0",
-      "max_hp": "59",
+      "level": "7",
+      "hp": "68.0",
+      "max_hp": "68.0",
       "ac": "16",
       "initiative": "2",
       "speed": null,
       "resources": [
         {
           "name": "Rage",
-          "current": "3.0",
+          "current": "4.0",
           "max": "4",
           "recovery": "Long Rest only"
         },
@@ -507,8 +754,8 @@
         },
         {
           "name": "Hit Dice",
-          "current": "6.0",
-          "max": "6",
+          "current": "7.0",
+          "max": "7",
           "recovery": "Long Rest"
         },
         {
@@ -531,8 +778,8 @@
         },
         {
           "name": "Martial Points",
-          "current": "6.0",
-          "max": "6",
+          "current": "7.0",
+          "max": "7",
           "recovery": "Short / Long Rest"
         },
         {
@@ -675,15 +922,15 @@
       },
       {
         "item": "Rations (1 day)",
-        "qty": "21.0",
-        "quantity_display": "21.0",
+        "qty": "12.0",
+        "quantity_display": "12.0",
         "holder": "Party/coach supply: recorded15 ration person-days after Day225 travel (B25). No new deduction. Days208–212 exact site/forage/Mara meal provenance unresolved; D-column history preserved. D224-225-TEMP-HARNESS-MANOR-CELLAR-001.",
         "detail": "D196–198: 7 ordinary rations purchased personally at5sp each, combined with 2 Cirren-held forage person-days for 9 person-days consumed by Mara/Cirren/Fenar; stock0, travel cost in"
       },
       {
         "item": "Feed (1 day)",
-        "qty": "28.0",
-        "quantity_display": "28.0",
+        "qty": "16.0",
+        "quantity_display": "16.0",
         "holder": "Party coach: recorded20 horse-feed animal-days after Day225 travel (B26), four healthy horses at Rethwyn rural yard. Days208–212 exact feed reconciliation unresolved; no assumed consumption or restock. D-column history preserved.",
         "detail": "D196–198: 12 horse feed-days purchased personally at5cp each, all12 consumed by four horses over 3-day carriage journey; no feed remains. Purchase6sp included once in V purse row29"
       },
@@ -1542,13 +1789,69 @@
         "holder": "Valenthia",
         "detail": "Dated receipt for sealed Crownsunder preliminary invitation handed into royal dispatch custody. Credentials retained; no royal assent, fee or treaty.",
         "source_event": "D325-ORSAVEN-CROWN-INVITATION-SEALED-DELIVERY-001"
+      },
+      {
+        "item": "Hadiya’s Handy Quill",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Valenthia",
+        "detail": "Original commissioned item collected D353; fully paid; unattuned; no automatic use. Source automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+        "source_event": "D353-ORSAVEN-HADIYA-QUILL-COMPLETED-DELIVERED-001"
+      },
+      {
+        "item": "Weaving Wasp Needles (one pair)",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Valenthia",
+        "detail": "Original commissioned pair collected D353; fully paid; no automatic use. Source automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+        "source_event": "D353-ORSAVEN-WASP-NEEDLES-COMPLETED-DELIVERED-001"
+      },
+      {
+        "item": "Helm of Teleportation",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "holder": "Valenthia",
+        "detail": "Original financed helm acquired D394; legal ownership/financing V; subsequent party-use custody transfer D430. Charges, attunement and loan recorded separately. Source automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
+        "source_event": "D394-HELM-OF-TELEPORTATION-FINANCED-HANDOVER-18000GP-001"
+      },
+      {
+        "item": "Bag of Holding",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Valenthia",
+        "detail": "Original secondhand consigned bag399gp: coach120gp trade credit plus279gp actual cash, not a second cash receipt. Source automation/recovery/chunks/D404/PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-OF-HOLDING-COACH-TRADE-COMPLETE-001.json",
+        "source_event": "D404-CAERETH-COACH-BAG-OF-HOLDING-EXCHANGE-001"
+      },
+      {
+        "item": "Draft-horse riding saddles (Day404 pair)",
+        "qty": "2",
+        "quantity_display": "2",
+        "holder": "Valenthia",
+        "detail": "Two ordinary properly fitted riding saddles20gp total; four original horses retained. Source automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-TWO-DRAFT-HORSE-RIDING-SADDLES-PURCHASE-001.json",
+        "source_event": "D404-V-PURCHASE-TWO-RIDING-SADDLES-001"
+      },
+      {
+        "item": "Draft-horse bits and bridles (Day404 pair)",
+        "qty": "2",
+        "quantity_display": "2",
+        "holder": "Valenthia",
+        "detail": "Two ordinary bits/bridles bought under explicit resupply authority, fitted to retained draft horses. Source automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json",
+        "source_event": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001"
+      },
+      {
+        "item": "Serpent Dart",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Valenthia",
+        "detail": "Original ORS-D367-SERPENT-DART-COMMISSION-01 collected D416; total450gp paid150deposit+300balance; no charge activation or attunement change. Source automation/recovery/chunks/D416/PLAY-REC-D416-V-SERPENT-DART-COLLECTED-BALANCE-300GP-001.json",
+        "source_event": "D416-ORSAVEN-SERPENT-DART-COMPLETED-DELIVERED-001"
       }
     ],
     "Cirren": [
       {
         "item": "Shield",
-        "qty": "1",
-        "quantity_display": "1",
+        "qty": "0.0",
+        "quantity_display": "0.0",
         "holder": "",
         "detail": "D324-V-PURCHASES-CIRREN-PLUS-ONE-SHIELD-385-001: original mundane shield retained UNEQUIPPED; new Shield +1 custody in data/characters/events.csv. No sale/trade."
       },
@@ -1821,6 +2124,22 @@
         "holder": "Cirren",
         "detail": "Actually collected from Sabine D324; private correspondence. Tobin willing to continue letters, no meeting agreed or contents disclosed.",
         "source_event": "D324-ORSAVEN-CORRESPONDENCE-CIRREN-TOBIN-SECOND-REPLY-001"
+      },
+      {
+        "item": "Mundane shield sale proceeds (cp)",
+        "qty": "500",
+        "quantity_display": "500",
+        "holder": "Cirren",
+        "detail": "Actual5gp personal proceeds, separate from V purse; other Cirren coin balance not reconstructed. Source automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001.json",
+        "source_event": "D368-CIRREN-MUNDANE-SHIELD-SALE-001"
+      },
+      {
+        "item": "Helm of Teleportation",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Cirren",
+        "detail": "Party-use custody accepted D430; attuned D431; V retains legal title and finance obligation. Latest accepted D462 charge3/3. Source automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json",
+        "source_event": "D430-HELM-OF-TELEPORTATION-V-TO-CIRREN-PARTY-USE-CUSTODY-001"
       }
     ],
     "Fenar": [
@@ -2025,18 +2344,9 @@
       "dealer": "Surveyor’s Rule",
       "lot": "Clockwork Inkbeetle",
       "qty": "1",
-      "price_gp": "",
+      "price_gp": "285",
       "status": "Working tool",
-      "terms": "Conditional sale. The surveyor will sell for 300 gp after finishing the current survey if V provides a reliable mapping arrangement for the next job. Ask about the job and agree a handover date before"
-    },
-    {
-      "settlement": "Orsaven",
-      "dealer": "Two Spindles Clothiers",
-      "lot": "Forecaster’s Cloak",
-      "qty": "1",
-      "price_gp": "36",
-      "status": "Offered on consignment · discovered Day324",
-      "terms": "Buy at 36 gp. The tailor may pass a counteroffer to the drover, who also needs a good plain winter coat. Current owner-authorized ask Day237: 36 gp (formerly 40 gp). Original lot and custodian retaine"
+      "terms": "D451-ORSAVEN-SURVEYOR-S-RULE-REVIEW: CURRENT indicative cash component 285gp (formerly300gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Hi"
     },
     {
       "settlement": "Orsaven",
@@ -2049,39 +2359,12 @@
     },
     {
       "settlement": "Orsaven",
-      "dealer": "Copper Nose Kennels",
-      "lot": "Bloodhound Amulet",
-      "qty": "1",
-      "price_gp": "240",
-      "status": "Offered for sale · discovered Day324",
-      "terms": "Buy at 240 gp. Useful yard materials or work the partners actually need can count toward a counteroffer. D324-ORSAVEN-EQUIPMENT-CONSIGNMENT-AND-RESIDENCE-INQUIRIES-001: shown to V at unchanged price, "
-    },
-    {
-      "settlement": "Orsaven",
       "dealer": "Old Arch Scaffold Yard",
       "lot": "Immovable Rod",
       "qty": "1",
       "price_gp": "",
-      "status": "Working tool · conditional sale",
-      "terms": "Conditional sale. Offer 300 gp and a tested brace that fits the yard’s narrow-span jobs. The forewoman can inspect a proposed substitute before agreeing."
-    },
-    {
-      "settlement": "Caereth",
-      "dealer": "King's Road Carters",
-      "lot": "Bag of Holding",
-      "qty": "1",
-      "price_gp": "420",
-      "status": "Offered secondhand / consignment",
-      "terms": "Firm 420 gp cash offer; no sale or hold unless V accepts. Current owner-authorized ask Day244: 420 gp (formerly 440 gp). Original lot and custodian retained."
-    },
-    {
-      "settlement": "Caereth",
-      "dealer": "Lantern & Lens",
-      "lot": "Driftglobe",
-      "qty": "1",
-      "price_gp": "310",
-      "status": "Open sale · discovered Day314",
-      "terms": "Firm 310gp asking; intact unit inspected, no sale or hold yet. D314-CAERETH-SCOPED-MAGIC-REVIEWS-AND-BROWSE-001: actual inquiry, unchanged asking price; no hold or purchase."
+      "status": "Working tool · conditional sale, discovered Day416",
+      "terms": "Conditional sale. Offer 300 gp and a tested brace that fits the yard’s narrow-span jobs. The forewoman can inspect a proposed substitute before agreeing. D416-ORSAVEN-OLD-ARCH-IMMOVABLE-ROD-CONDITIONA"
     },
     {
       "settlement": "Caereth",
@@ -2090,7 +2373,7 @@
       "qty": "1",
       "price_gp": "",
       "status": "Working tool · conditional sale",
-      "terms": "Owner considers sale only for 350gp AND reliable tested replacement bracing; no firm sale/hold."
+      "terms": "Owner considers sale only for 350gp AND reliable tested replacement bracing; no firm sale/hold. Actual Day385 browse: current offer/conditions learned by V; no purchase, hold or deposit."
     },
     {
       "settlement": "Caereth",
@@ -2120,40 +2403,13 @@
       "terms": "D315-CAERETH-STAIRWRIGHT-S-LAST-REVIEW: CURRENT indicative cash component 399gp (formerly420gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered."
     },
     {
-      "settlement": "Caereth",
-      "dealer": "Thistlepoint Cutlery",
-      "lot": "Serpent's Fang",
-      "qty": "1.",
-      "price_gp": "2400.",
-      "status": "Prepared open sale · undiscovered",
-      "terms": "M7-CAE-06. Prepared, undiscovered. Ask at Thistlepoint Cutlery during trade hours. Owner authorizes 2400 gp for this lot. Counteroffers go to the owner. No hold or deposit."
-    },
-    {
-      "settlement": "Veyrhold",
-      "dealer": "Measured Spark Instrument Repair",
-      "lot": "Blasted Goggles",
-      "qty": "1.",
-      "price_gp": "330.",
-      "status": "Prepared open sale · undiscovered",
-      "terms": "M7-VEY-01. Prepared, undiscovered. Ask at Measured Spark Instrument Repair during trade hours. Owner authorizes 330 gp for this lot. Counteroffers go to the owner. No hold or deposit."
-    },
-    {
       "settlement": "Veyrhold",
       "dealer": "Two Tongues Copyhouse",
       "lot": "Helm of Comprehending Languages",
       "qty": "1.",
-      "price_gp": "380.",
+      "price_gp": "361",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-VEY-02. Translator completes the existing translation job and releases the helm through the copyhouse. Asking price 380 gp. Completed Day260. Owner retains title; counter can arrange inspection and"
-    },
-    {
-      "settlement": "Veyrhold",
-      "dealer": "Rivet and Buckle",
-      "lot": "Boomerang Shield",
-      "qty": "1.",
-      "price_gp": "366",
-      "status": "Prepared open sale · undiscovered",
-      "terms": "D332-VEYRHOLD-RIVET-AND-BUCKLE-REVIEW: CURRENT asking price 366gp (formerly385gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historical pr"
+      "terms": "D365-VEYRHOLD-TWO-TONGUES-COPYHOUSE-REVIEW: CURRENT asking price 361gp (formerly380gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historic"
     },
     {
       "settlement": "Veyrhold",
@@ -2178,36 +2434,27 @@
       "dealer": "Watchglass Lens Fitter",
       "lot": "Goggles of Object Reading",
       "qty": "1.",
-      "price_gp": "380.",
+      "price_gp": "361",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-VEY-07. Prepared, undiscovered. Ask at Watchglass Lens Fitter during trade hours. Owner authorizes 380 gp for this lot. Counteroffers go to the owner. No hold or deposit."
+      "terms": "D385-VEYRHOLD-WATCHGLASS-LENS-FITTER-REVIEW: CURRENT asking price 361gp replaces380gp; same quantity/title/custody and nonprice conditions. Earlier cash captions historical, no held/agreed price alter"
     },
     {
       "settlement": "Veyrhold",
       "dealer": "Stonecut Ledger Bindery",
       "lot": "Spellshard",
       "qty": "1.",
-      "price_gp": "43",
+      "price_gp": "41",
       "status": "Prepared open sale · undiscovered",
-      "terms": "D310-VEYRHOLD-STONECUT-LEDGER-BINDERY-REVIEW: CURRENT asking price 43gp (formerly45gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historic"
-    },
-    {
-      "settlement": "Ilarath",
-      "dealer": "Answering String",
-      "lot": "Siren Song Lyre",
-      "qty": "1.",
-      "price_gp": "2750.",
-      "status": "Prepared open sale · undiscovered",
-      "terms": "M7-ILA-04. Prepared, undiscovered. Ask at Answering String during trade hours. Owner authorizes 2750 gp for this lot. Counteroffers go to the owner. No hold or deposit."
+      "terms": "D366-VEYRHOLD-STONECUT-LEDGER-BINDERY-REVIEW: CURRENT asking price 41gp (formerly43gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historic"
     },
     {
       "settlement": "Ilarath",
       "dealer": "Quiet Mortise Restoration",
       "lot": "Dust of Corrosion",
       "qty": "1.",
-      "price_gp": "350.",
+      "price_gp": "316",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-ILA-06. Prepared, undiscovered. Ask at Quiet Mortise Restoration during trade hours. Owner authorizes 350 gp for this lot. Counteroffers go to the owner. No hold or deposit."
+      "terms": "D435-ILARATH-QUIET-MORTISE-RESTORATION-REVIEW: CURRENT asking price 316gp (formerly333gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Histo"
     },
     {
       "settlement": "Ilarath",
@@ -2224,7 +2471,7 @@
       "lot": "Slippers of Spider Climbing",
       "qty": "1.",
       "price_gp": "500.",
-      "status": "Prepared working tool · conditional",
+      "status": "Open sale · private owner release, not yet discovered",
       "terms": "M7-ILA-09. Prepared as of Day228; no V discovery, quote acceptance, hold or purchase. Indicative 500gp with the stated condition; not an unconditional sale. 500gp after replacement rig passes the arbo"
     },
     {
@@ -2241,18 +2488,18 @@
       "dealer": "Riverstep Jeweler",
       "lot": "Medal of the Conch",
       "qty": "1.",
-      "price_gp": "40.",
+      "price_gp": "38",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-ALL-01. Prepared, undiscovered. Ask at Riverstep Jeweler during trade hours. Owner authorizes 40 gp for this lot. Counteroffers go to the owner. No hold or deposit."
+      "terms": "D456-ALLHAVEN-RIVERSTEP-JEWELER-REVIEW: CURRENT asking price 38gp (formerly40gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historical pri"
     },
     {
       "settlement": "Allhaven",
       "dealer": "Deep Line Salvage Fitter",
       "lot": "Helm of Underwater Action",
       "qty": "1.",
-      "price_gp": "380.",
+      "price_gp": "361",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-ALL-02. Prepared, undiscovered. Ask at Deep Line Salvage Fitter during trade hours. Owner authorizes 380 gp for this lot. Counteroffers go to the owner. No hold or deposit."
+      "terms": "D441-ALLHAVEN-DEEP-LINE-SALVAGE-FITTER-REVIEW: CURRENT asking price 361gp (formerly380gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Histo"
     },
     {
       "settlement": "Allhaven",
@@ -2265,39 +2512,30 @@
     },
     {
       "settlement": "Allhaven",
-      "dealer": "Splice and Shuttle",
-      "lot": "Bands of the Found and Lost (pair)",
-      "qty": "1.",
-      "price_gp": "62",
-      "status": "Prepared open sale · undiscovered",
-      "terms": "D335-ALLHAVEN-SPLICE-AND-SHUTTLE-REVIEW: CURRENT asking price 62gp (formerly65gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historical pr"
-    },
-    {
-      "settlement": "Allhaven",
       "dealer": "Crosscurrent Outfitter",
       "lot": "Gloves of Swimming and Climbing",
       "qty": "1.",
-      "price_gp": "361",
+      "price_gp": "343",
       "status": "Available for sale · undiscovered",
-      "terms": "D335-ALLHAVEN-CROSSCURRENT-OUTFITTER-REVIEW: CURRENT asking price 361gp (formerly380gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Histori"
+      "terms": "D363-ALLHAVEN-CROSSCURRENT-OUTFITTER-REVIEW: CURRENT asking price 343gp (formerly361gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Histori"
     },
     {
       "settlement": "Allhaven",
       "dealer": "Summer Draught Fanmaker",
       "lot": "Bottled Breath",
       "qty": "1.",
-      "price_gp": "80",
+      "price_gp": "76",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-ALL-06. Prepared, undiscovered. Ask at Summer Draught Fanmaker during trade hours. Owner authorizes 80 gp for this lot. Counteroffers go to the owner. No hold or deposit. Current owner-authorized a"
+      "terms": "D373-ALLHAVEN-SUMMER-DRAUGHT-FANMAKER-REVIEW: CURRENT asking price 76gp replaces80gp; same quantity/title/custody and nonprice conditions. Earlier cash captions historical, no held/agreed price altere"
     },
     {
       "settlement": "Allhaven",
       "dealer": "Clear Head Cooperage",
       "lot": "Heward's Handy Spice Pouch",
       "qty": "1.",
-      "price_gp": "45.",
+      "price_gp": "41",
       "status": "Prepared open sale · undiscovered",
-      "terms": "M7-ALL-09. Prepared, undiscovered. Ask at Clear Head Cooperage during trade hours. Owner authorizes 45 gp for this lot. Counteroffers go to the owner. No hold or deposit."
+      "terms": "D447-ALLHAVEN-CLEAR-HEAD-COOPERAGE-REVIEW: CURRENT asking price 41gp (formerly43gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historical "
     },
     {
       "settlement": "Allhaven",
@@ -2307,33 +2545,6 @@
       "price_gp": "480.",
       "status": "Prepared working tool · conditional",
       "terms": "M7-ALL-10. Prepared as of Day228; no V discovery, quote acceptance, hold or purchase. Indicative 480gp with the stated condition; not an unconditional sale. 480gp after successor obtains/test-fits her"
-    },
-    {
-      "settlement": "Caer Veylan",
-      "dealer": "Long Cast Rodmaker",
-      "lot": "Wand of Entangle",
-      "qty": "1",
-      "price_gp": "345.",
-      "status": "Available · owner-authorized sale",
-      "terms": "M7-UC-02-01. One original lot activated Day276; no clone. Ask at Long Cast Rodmaker during trade hours. Owner authorizes 345 gp for this lot. Counteroffers go to the owner. No hold or deposit."
-    },
-    {
-      "settlement": "Caer Veylan",
-      "dealer": "Evening Cup Pewterer",
-      "lot": "Potion of Watchful Rest",
-      "qty": "1",
-      "price_gp": "29",
-      "status": "Available · owner-authorized sale",
-      "terms": "D335-CAER-VEYLAN-EVENING-CUP-PEWTERER-REVIEW: CURRENT asking price 29gp (formerly31gp); all actual release conditions, quantity, title and custody unchanged. No accepted V quote/hold altered. Historic"
-    },
-    {
-      "settlement": "Caer Veylan",
-      "dealer": "Leaping Hart Jeweler",
-      "lot": "Amulet of Buoyancy",
-      "qty": "1",
-      "price_gp": "290.",
-      "status": "Available · owner-authorized sale",
-      "terms": "M7-UC-02-03. One original lot activated Day276; no clone. Ask at Leaping Hart Jeweler during trade hours. Owner authorizes 290 gp for this lot. Counteroffers go to the owner. No hold or deposit."
     },
     {
       "settlement": "Caer Veylan",
@@ -2352,15 +2563,6 @@
       "price_gp": "260.",
       "status": "Working property · conditional, not unconditional sale",
       "terms": "M7-UC-02-07. One working-property lot activated Day276; stated conditions remain. Indicative 260gp with the stated condition; not an unconditional sale. 260gp after a two-day inspection from agreement"
-    },
-    {
-      "settlement": "Caer Veylan",
-      "dealer": "Quickstep Goldsmith",
-      "lot": "Card Sharp's Deck",
-      "qty": "1",
-      "price_gp": "380.",
-      "status": "Available · owner-authorized sale",
-      "terms": "M7-UC-02-09. One original lot activated Day276; no clone. Ask at Quickstep Goldsmith during trade hours. Owner authorizes 380 gp for this lot. Counteroffers go to the owner. No hold or deposit."
     },
     {
       "settlement": "Caer Veylan",
@@ -2388,6 +2590,42 @@
       "price_gp": "",
       "status": "Working property · NOT offered for sale",
       "terms": "2sp per dictated page service, no item purchase. Ask for next binder's visit/referral; no quoted maker price or guaranteed date. Never treat this piece as available to buy."
+    },
+    {
+      "settlement": "Thornmere",
+      "dealer": "Thornmere Scholarly Valuer",
+      "lot": "Headband of Intellect",
+      "qty": "1",
+      "price_gp": "425",
+      "status": "Open owner-authorized sale · privately prepared, undiscovered",
+      "terms": "THORNMERE-D441-R94-01; distinct physical piece prepared as of actual441 market date. A retired local survey-copyist personally owns this long-used headband and authorizes its sale through the valuer a"
+    },
+    {
+      "settlement": "Thornmere",
+      "dealer": "Thornmere Pattern Weaver",
+      "lot": "Common Glamerweave",
+      "qty": "1",
+      "price_gp": "35",
+      "status": "Open owner-authorized sale · privately prepared, undiscovered",
+      "terms": "THORNMERE-D441-R39-01; distinct physical piece prepared as of actual441 market date. The resident weaver owns one previously acquired display outfit and offers it to clear the old sample rail; distinc"
+    },
+    {
+      "settlement": "Thornmere",
+      "dealer": "Thornmere Signwriter",
+      "lot": "Doodle Ring",
+      "qty": "1",
+      "price_gp": "30",
+      "status": "Open owner-authorized sale · privately prepared, undiscovered",
+      "terms": "THORNMERE-D441-R131-01; distinct physical piece prepared as of actual441 market date. The resident signwriter owns one practice ring from earlier lettering work and offers it to fund ordinary brushes "
+    },
+    {
+      "settlement": "Raukhar’s Rest",
+      "dealer": "Household shield-painting bench",
+      "lot": "Shield of Expression",
+      "qty": "1",
+      "price_gp": "30",
+      "status": "Open owner-authorized sale · private preparation, undiscovered",
+      "terms": "RAUKHAR-D462-R64-01; private preparation as of confirmed final approach Day46211:00, not arrival. One resident shield painter owns a surplus personal practice shield kept in the domestic repair shed. "
     }
   ]
 }
