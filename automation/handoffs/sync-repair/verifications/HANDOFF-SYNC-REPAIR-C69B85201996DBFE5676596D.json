@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "request_id": "HANDOFF-SYNC-REPAIR-C69B85201996DBFE5676596D",
+  "status": "verified",
+  "verified": true,
+  "tested_commit": "ceb32276784bc39654b9e9cdc1b1ccdd984a852e",
+  "current_base_commit": "ceb32276784bc39654b9e9cdc1b1ccdd984a852e",
+  "failure_commit": "e14c3ec4a461fa5a2c54bbb75de1406195c780ad",
+  "fix_commit": "b2070687dbe48e8db5b2e241c8adbb6780fcf695",
+  "verified_at": "2026-12-08T23:00:06Z",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "result": "PASS; no findings"
+    },
+    {
+      "command": "python3 -m unittest automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -v",
+      "exit_code": 0,
+      "result": "36 tests passed"
+    }
+  ],
+  "changed_paths": [],
+  "source_evidence": {
+    "request_blob": "77a9da9ec9e55aaf049479503fd194187c3a45ff",
+    "original_diagnostic_sha256_matches": true,
+    "owner_blobs": {
+      "campaign/continuity/campaign-state.md": "bddb93c886db96d708dceddb158ad719598b07c7",
+      "data/characters/events.csv": "111a2e7628026545205ce4db38334b824c8467f0",
+      "campaign/continuity/session-log.md": "8ac90b706b183f8e11534511c743e763695e7bf9"
+    }
+  },
+  "summary": "Original failure occurred between accepted owner publication and the separate final checkpoint publication. Newer main reconciles both diagnostics. Character journal is unchanged from failure SHA; no events need removal or replay. Tests ran from trusted current-main checkout, not repair-branch code.",
+  "main_application": "Already fixed independently on main; this worker changed no campaign owners.",
+  "branch_verification": "No correction proposed; verification targets newer main, not the stale repair branch."
+}
