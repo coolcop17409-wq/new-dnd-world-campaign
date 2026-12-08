@@ -1,0 +1,55 @@
+name: Campaign job scheduler
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+    inputs:
+      lane:
+        description: 'Repository-owned job (smoke is the rollout verification only)'
+        required: true
+        type: choice
+        options: [atlas, estates, quests, shops, maintenance, smoke]
+      retry_of:
+        description: 'Optional original partial/blocked request ID'
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - 'automation/jobs/commands/*.json'
+      - 'automation/jobs/config.json'
+      - 'automation/campaign_jobs.py'
+      - 'automation/test_campaign_jobs.py'
+      - '.github/workflows/campaign-job-scheduler.yml'
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: campaign-job-dispatch-main
+  cancel-in-progress: false
+jobs:
+  dispatch:
+    if: github.repository == 'coolcop17409-wq/new-dnd-world-campaign' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Test scheduler and activation safeguards
+        run: |
+          python3 -m py_compile automation/campaign_jobs.py
+          python3 -m unittest automation.test_campaign_jobs -v
+      - name: Dispatch at most one trusted request
+        env:
+          GITHUB_TOKEN: ${{ secrets.CAMPAIGN_SYNC_TOKEN || secrets.CAMPAIGN_REPAIR_TOKEN || github.token }}
+        run: python3 -m automation.campaign_jobs
+      - name: Preserve dispatch diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: campaign-job-dispatch
+          path: reports/campaign-job-dispatch.json
+          if-no-files-found: ignore
+          retention-days: 90
