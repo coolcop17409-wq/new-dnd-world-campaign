@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SMOKE-20261208-01",
+  "lane": "smoke",
+  "mode": "smoke",
+  "pr_number": 52,
+  "request_sha": "f3d4a0961377953f7425732f6a24f4e8e5ac21ad",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr52-20762086",
+  "claim_expires_at": "2026-12-08T22:00:00Z",
+  "started_at": "2026-12-08T21:35:19Z",
+  "summary": "Smoke verification only; no specialist execution or gameplay changes.",
+  "phase_commits": {}
+}
