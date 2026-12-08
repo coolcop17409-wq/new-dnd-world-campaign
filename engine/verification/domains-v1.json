@@ -1,0 +1,100 @@
+{
+  "status": "pass",
+  "mode": "synthetic",
+  "tests": {
+    "results": [
+      {
+        "name": "exact inventory delta",
+        "status": "PASS"
+      },
+      {
+        "name": "inventory requires player authorization",
+        "status": "PASS"
+      },
+      {
+        "name": "inventory source event required",
+        "status": "PASS"
+      },
+      {
+        "name": "unlimited marker not consumed",
+        "status": "PASS"
+      },
+      {
+        "name": "atomic transfer conserves quantity",
+        "status": "PASS"
+      },
+      {
+        "name": "failed cross-domain transaction leaves old state",
+        "status": "PASS"
+      },
+      {
+        "name": "knowledge sender and delivery evidence required",
+        "status": "PASS"
+      },
+      {
+        "name": "knowledge actual delivery",
+        "status": "PASS"
+      },
+      {
+        "name": "private disclosure cannot silently become player known",
+        "status": "PASS"
+      },
+      {
+        "name": "message requires first actual dispatch",
+        "status": "PASS"
+      },
+      {
+        "name": "quest choice player-owned",
+        "status": "PASS"
+      },
+      {
+        "name": "deferral requires trigger",
+        "status": "PASS"
+      },
+      {
+        "name": "declined quest cannot automatically progress",
+        "status": "PASS"
+      },
+      {
+        "name": "scheme predecessor and next-time guard",
+        "status": "PASS"
+      },
+      {
+        "name": "valid scheme review is not a second world event",
+        "status": "PASS"
+      },
+      {
+        "name": "journal candidate cannot silently use wrong owner",
+        "status": "PASS"
+      },
+      {
+        "name": "journal candidate explicitly unposted",
+        "status": "PASS"
+      },
+      {
+        "name": "standing pre-rest priorities exact before recovery",
+        "status": "PASS"
+      },
+      {
+        "name": "no invented Second Wind roll",
+        "status": "PASS"
+      },
+      {
+        "name": "short rest leaves psi and past life spent",
+        "status": "PASS"
+      },
+      {
+        "name": "long rest half Hit Dice cap",
+        "status": "PASS"
+      },
+      {
+        "name": "Fenar retired rage recovery never returns",
+        "status": "PASS"
+      }
+    ],
+    "passed": 22,
+    "failed": 0
+  },
+  "notes": "Derived domain projection plus typed candidate operations. No live posting; original owner validators and authorization remain mandatory.",
+  "gameplay_events": 0
+}
