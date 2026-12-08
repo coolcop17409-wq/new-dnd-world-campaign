@@ -171,3 +171,16 @@ The magical research wing may use these resources in a physical escort, site def
 M. DIVINE LOSS — THREE FIXED WESTERN PROGRAM VICTIMS (LATEST PLAYER CANON, DM ONLY)
 The Western Program is directly responsible for THREE specific Godslayings linked to current protagonists: (1) V's direct divine parent's murder (NOT V's vampire father); (2) Cirren's direct divine parent's murder; and (3) Nobanion's murder approximately six months before Day171, the death of Fenar's DISTANT divine ancestor whose exceptional bloodline caused her Severing. Those are deliberate coordinated but DIFFERENT operations under Field Commissioner Rhelka Soud, with experimental analysis by Director-Physician Corven Nask. Three targets and deaths are fixed regardless of whether the player seeks revenge. They are NOT one universal Godslaying movement, not the old First Mortal Godslaying against Bane, not Lathander's death, not automatically connected to other divine deaths, and not caused by the Ashen Regency. Historical killing conditions were unique and costly, do NOT give current Veyrans limitless high-tier troops, and do not make the Program omniscient about surviving descendants. Their identities, precise sites, tactical methods and sealed proof trail must emerge through earned clues.
 Source of truth: DM ONLY — THREE DIVINE DEATHS / GLASS SPEAR (t.8h1yw9ru8tmc). The Program's present Hollow Pennant and Kestrel operations remain separate, stoppable objectives; neither is a mandatory prerequisite to all other quests. Keep actual character resources, Fenar's earned knowledge and the source-ordered current scene intact; Cedarstep is historical, not a resume point. Never reveal these god-parent killers to V/Cirren/Fenar until play establishes it.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D429-SURGEON-NON-SUBJECT-DEMONSTRATION-PREPARATION-001
+
+Ordinary setup completed, no subject/patron/efficacy, next review.
+
+PRIVATE D42915:00 Surgeon reviews the existing apprentices' workroom preparation ordered D422 and has them complete a bounded ordinary non-subject demonstration setup of the existing apparatus; no new materials, new subject, funding, technical breakthrough or successful longevity rite. He elects to hold the prepared proposal until a credible patron can actually be approached, rather than promise unsupported efficacy. No new available patron or correspondence established, no knowledge of V. Next D43615:00 or actual patron-contact/chapel-supplies.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0701-0750.json).

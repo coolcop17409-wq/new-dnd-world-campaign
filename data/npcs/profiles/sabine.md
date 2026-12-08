@@ -18,3 +18,8 @@
 
 - `campaign/continuity/npcs-contact-register.md`
 - `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json` · `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001` — Tobin and Cirren chose continued correspondence after meeting. Knowledge: Private conversation. Only their limited account can travel. Source: `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json`.

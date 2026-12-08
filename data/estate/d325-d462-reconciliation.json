@@ -1,0 +1,96 @@
+{
+  "scope": "Accepted live-play financial legs only. Existing specialist operations and accounting coverage remain as posted; no fabricated extension through Day462.",
+  "reused": [
+    {
+      "source_event": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D337-ESTATE-SW-WAGE-332",
+      "amount_gp": 5
+    },
+    {
+      "source_event": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D337-ESTATE-SW-WAGE-333",
+      "amount_gp": 5
+    },
+    {
+      "source_event": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D337-ESTATE-SW-WAGE-334",
+      "amount_gp": 5
+    },
+    {
+      "source_event": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D337-ESTATE-SW-WAGE-335",
+      "amount_gp": 5
+    },
+    {
+      "source_event": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D337-ESTATE-SW-WAGE-336",
+      "amount_gp": 5
+    },
+    {
+      "source_event": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D356-EST-SW-WAGE-337",
+      "amount_gp": 5
+    },
+    {
+      "source_event": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D388-BARGE01-CREW-373",
+      "amount_gp": 4
+    },
+    {
+      "source_event": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D388-BARGE01-CREW-374",
+      "amount_gp": 4
+    },
+    {
+      "source_event": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D388-BARGE01-CREW-375",
+      "amount_gp": 4
+    },
+    {
+      "source_event": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D388-BARGE01-CREW-376",
+      "amount_gp": 4
+    },
+    {
+      "source_event": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D388-BARGE01-CREW-377",
+      "amount_gp": 4
+    },
+    {
+      "source_event": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D388-BARGE01-CREW-378",
+      "amount_gp": 4
+    },
+    {
+      "source_event": "D338-SILVERWARD-OWNER-CAPITAL-500GP-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D356-EST-SW-CAPITAL",
+      "amount_gp": 500
+    },
+    {
+      "source_event": "D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001",
+      "owner": "data/estate/events.csv",
+      "posted_id": "D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001-CAPITAL",
+      "amount_gp": 1000
+    },
+    {
+      "source_event": "D402-BT-NQ-FIVE-TON-SEASONED-GATE-SALE-001",
+      "owner": "data/estate/blackthorn-operations-events.csv",
+      "posted_id": "D402-BT-NQ-FIVE-TON-SEASONED-GATE-SALE-001",
+      "amount_gp": 210,
+      "quantity_t": 5
+    }
+  ]
+}

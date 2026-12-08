@@ -108,3 +108,16 @@ Owner-directed OOC correction at current Day251 dawn: established, documented co
 
 ### Adventure opportunities along a journey
 For substantive route preparation apply [Journey design](rules-quest-design.md#journey-design-the-route-is-playable-space). Long travel supports substantial optional local adventures, regional culture, existing plot contacts with a causal basis, and consequences visible on return. Prepare an actionable opening at a credible actual road contact; a scheduled review does not deliver it. Preserve all d100 probabilities, regional-table requirements, quiet-day protections and caps above. Never relabel random filler as a quest to evade them or close an established road merely to force an adventure. Quiet travel and independent local stories remain valid. The Nightglass corridor's unplayed opportunities are owned by [the route outline](../../prep/dm-only/dm-nightglass-route.md); the approved 3–4-week outward estimate also supports a provisional similar return, before optional detours/stays, without guaranteeing symmetry or advancing time.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D393-STANDING-DELEGATED-INVITATION-FOLLOWTHROUGH-7-14-DAY-001
+
+Standing 7–14 elapsed-day follow-up and documented closure/next review.
+
+Standing player-directed procedure: Tamsin and other competent delegated stewards/authorized contacts track all open accepted hospitality/work/visit invitations and pending prerequisite/reply/transport arrangements. Follow suitable ordinary transport opportunities approximately every 7–14 elapsed campaign days (10-day default in this correction), arrange voluntary suitable escorts and follow booked departures to actual arrival; no duplicate bookings or new travel checks once arrived. Medical/legal reviews at actual jurisdiction/care intervals (14-day default here), only as relevant and elapsed. Stop/reclassify on voluntary decline, independent alternative, completed reply, actual arrival or genuine blocker; respect privacy, consent, ongoing supervision. Routine delegated arrangements within actual means require no repeated V authorization; material extraordinary costs and actual employment/medical approvals remain separate. Record unresolved prerequisite, responsible person, next review date, actual communication and arrival. Do not advance future game time or force travel simply to meet a schedule. No new V speech, stone use, cash, employment, treatment, or game-time passage.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0501-0550.json).

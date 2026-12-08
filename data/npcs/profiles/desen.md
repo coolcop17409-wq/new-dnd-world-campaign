@@ -19,3 +19,8 @@
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D325/PLAY-REC-D325-ORSAVEN-DESEN-QUENWOOD-DISPOSITION-001.json` · `D325-ORSAVEN-QUENWOOD-PUBLIC-DISPOSITION-001`
 - `automation/recovery/chunks/D347/PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001.json` · `D347-DESEN-FERRY-RECORDS-SECURED-PROSECUTION-REFERRAL-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D347-DESEN-FERRY-RECORDS-SECURED-PROSECUTION-REFERRAL-001` — Secured the original joint freight-fee book and Lot 27 evidence. Sornell signed and Desen made a targeted referral. Knowledge: Protected witnesses and addresses stay protected. Referral establishes no prosecution outcome. Source: `automation/recovery/chunks/D347/PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001.json`.

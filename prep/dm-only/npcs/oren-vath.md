@@ -17,3 +17,8 @@
 ## Evidence
 
 - `prep/dm-only/dm-covenant-aftercare.md` · Oren Vath
+
+
+## Reconciled accepted developments through Day462
+
+- `D412-OREN-DRY-GAUGE-REVIEW-001` — PRIVATE independent scholarly action: at Harrowdelve Oren reviews the paired gauges in his custody against the already accessible dry local sightlines and notes that the gauges alone do not establish the intent of the missing crew. He marks the assertion in his own working notes as requiring independent corroboration and elects to seek another supervised dry comparison instead of attempting a live powered demonstration. No published retraction, Dena meeting, new physical measurement result, expedition, breach of insulated bays, new discovery or knowledge conveyed to Mara/V. Knowledge: PRIVATE: not learned by V unless a separate actual delivery event says so. Source: `automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json`.

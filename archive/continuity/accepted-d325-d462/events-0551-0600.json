@@ -1,0 +1,1120 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 551,
+      "chunk_index": 428,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-MASTER-CHAMBERS-RESTORATION-PRIORITY-001.json",
+      "source_blob": "789c94c1e737be4f7c5dd4eb6b545d217d4195cf",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-MASTER-CHAMBERS-RESTORATION-PRIORITY-001",
+      "source_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D404-0835-BLACKTHORN-MASTER-CHAMBERS-PRIORITIZED-V-DECISION-001",
+      "event": {
+        "event_id": "D404-BLACKTHORN-LORDS-CHAMBERS-RESTORATION-PRIORITY-001",
+        "accepted": true,
+        "evidence": "D404 morning at Blackthorn, exact V dialogue directed to Elara: 'Next on the list then. No reason to hold off now.' In immediate context the original Lord's Chambers and study are not yet fully restored; V wants this to become their permanent private residence during future visits. Elara warmly agrees, says she would like a proper fireplace, a comfortable place to read and space for them to shut the door on business; she offers to help Tamsin settle furnishings. Elara independently relays the agreed residential priority to Tamsin when they meet at the main hall a few minutes later; Tamsin accepts and adds master chambers/study as next residential development priority, to commission the competent existing mason/carpenter network for measured condition, safety, roof/windows/hearth/access needs, cost, labor and phased schedule, and implement useful affordable work under her existing delegated authority without waiting for arbitrary repeat approvals. Preserve established commercial duties, occupied rooms, unsafe area restrictions, genuine cash and obligations. Earlier D404 DM layout clarification places proposed master suite in upper eastern residential wing rather than unsafe eastern tower; exact dimensions, access, structural integrity and room count still require measurement, not previously established or completed renovation. Do not assume eastern tower historic function beyond reliable source. No new personal funding, unlimited construction mandate, specific contract/quote/expense, completed survey or finished residence from this dialogue; any material scope beyond standing authority requires V decision. Elara remains separate head of House Rethwyn; no joint title or financial merger. D404~08:35 V and Elara at main hall entrance with Tamsin; next action open. No new rest, teleport, roll, charge, or resource changes. Existing owner ledger backlog remains.",
+        "before": "Original Lord's rooms/study incomplete, no specific new residential priority.",
+        "after": "Tamsin informed of next residential priority and begins authorized scope/quote arrangements; Elara offers voluntary furnishing input; no contract, new payment, completed restoration, or further action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 552,
+      "chunk_index": 429,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-RESIDENT-RENT-FREE-LAND-AND-EARNINGS-001.json",
+      "source_blob": "75397dbba5344a06652b90658f99eaafbfdd2889",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-RESIDENT-RENT-FREE-LAND-AND-EARNINGS-001",
+      "source_checkpoint": "D404-0835-BLACKTHORN-MASTER-CHAMBERS-PRIORITIZED-V-DECISION-001",
+      "destination_checkpoint": "D404-0840-BLACKTHORN-RESIDENT-LAND-FREE-EARNINGS-POLICY-V-DECISION-001",
+      "event": {
+        "event_id": "D404-BT-RESIDENT-LAND-AND-EARNINGS-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Tell Tamsin that the people here can live off our land no charge, and they can keep whatever they earn from growing food or providing services to the hold.' D404~08:35–08:40 Blackthorn main hall with Elara and Tamsin. V conveys the requested policy. Tamsin is visibly moved and accepts: 'Then I'll make sure everyone understands that what they grow is theirs, and their work is paid fairly. We'll find suitable ground for the families who want it.' Elara responds warmly: 'People will have a reason to build a life here, not just make a living.' New standing Blackthorn-specific rule D404-BT-RESIDENT-LAND-AND-EARNINGS-001 saved to rules-estate-economy.md. Interpret as rent-free suitable residential/food-growing use, no House share or levy on residents' own produce or earnings, full retention of wages/service proceeds, optional fair paid purchases by Hold, no compulsory work. Maintain actual estate title, existing wages, House commercial assets/contracts, safe land boundaries, Crown legal taxes and Carrow obligation; no extension to other holdings. Tamsin authorized to communicate and administer prospectively within ordinary existing authority. No assumption that all residents have already received suitable plots, no invented acreage, job, invoice, transfer, tax calculation or new purchase. No V resource/coin/charge change, no new rest or journey; next V decision at Blackthorn D404~08:40. Earlier full owner reconciliation remains pending.",
+        "before": "Blackthorn resident free-use and retained earnings policy not expressly recorded.",
+        "after": "Effective D404 Blackthorn residents may use suitable estate land rent-free and retain all independently grown produce/service earnings and wages; Tamsin to implement prospectively within existing scope, external tax and Carrow unchanged, no new quantified costs/receipts.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv",
+          "trackers/csv/property/blackthorn-agreements.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 553,
+      "chunk_index": 430,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-INVITED-HOUSEHOLDS-AND-WORKERS-ELIGIBILITY-001.json",
+      "source_blob": "3169ae22827f4ee3118d2f524faf04aab5b9a136",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-INVITED-HOUSEHOLDS-AND-WORKERS-ELIGIBILITY-001",
+      "source_checkpoint": "D404-0840-BLACKTHORN-RESIDENT-LAND-FREE-EARNINGS-POLICY-V-DECISION-001",
+      "destination_checkpoint": "D404-0840-BLACKTHORN-INVITED-WORKFORCE-LAND-POLICY-CLARIFIED-V-DECISION-001",
+      "event": {
+        "event_id": "D404-BT-RESIDENT-ELIGIBILITY-CLARIFICATION-001",
+        "accepted": true,
+        "evidence": "Exact player clarification 'Well i meant for the people i’ve invited and currently work here' at unchanged Day404~08:40. Tamsin understands the offer applies to V's personally invited people/households and those currently employed at Blackthorn, not a public invitation for new settlers or automatic entitlement for future hires. Existing invited guests retain the welcome without compulsory work. Earlier broad language and suggestion of new settlement outreach are narrowed before any allocation, expense or public announcement. Suitable free land use and retention of personal produce/service earnings remain unchanged for the eligible group. Other provisions, finances, title, NPC status, time, resources and pending action unchanged. Governing rule D404-BT-RESIDENT-ELIGIBILITY-CLARIFICATION-001.",
+        "before": "Broad resident land policy interpreted as open to residents generally.",
+        "after": "Eligibility restricted from inception to V's personally invited households and existing workforce; no public recruitment or general entitlement; all other terms unchanged.",
+        "owner_paths": [
+          "campaign/continuity/rules-estate-economy.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/estate/operational-checkpoint.csv",
+          "trackers/csv/property/blackthorn-agreements.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 554,
+      "chunk_index": 431,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json",
+      "source_blob": "660d30b9cc1810c756b7b0761b6e9e1e48f627bb",
+      "request_id": "PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001",
+      "source_checkpoint": "D404-0840-BLACKTHORN-INVITED-WORKFORCE-LAND-POLICY-CLARIFIED-V-DECISION-001",
+      "destination_checkpoint": "D404-1000-CAERETH-ASSOCIATION-RECOGNIZED-STATE-BRIEFING-V-DECISION-001",
+      "event": {
+        "event_id": "D404-CAERETH-ROYAL-CIRCLE-TELEPORT-RETURN-001",
+        "accepted": true,
+        "evidence": "Exact V request 'Ok, shall we head back to Caereth and see what the update is with the state’s affairs?' authorizes return with Elara by available helm charge to previously learned royal circle and ordinary court inquiry about outstanding state affairs, not any new binding commission, concession, spending, or undisclosed political commitment. D404~08:40–08:50 Blackthorn ordinary farewell; Tamsin remains with existing delegated restoration, invited-household/worker land policy and estate authority. V carries replacement BLACKTHORN-ANCHOR-KEY-B away from Hold D404; final associated-object removal date404, expiry584 (180 days); no further key swap. Elara willing within10ft; V attuned Helm charges2/3→1/3; action casts legacy2014 Teleport to known permanent CIRCLE-CAERETH-CROWN-ARRIVAL-001 actually learned D386, all d100 faces on target; actual visible secrets receipt a655f78fec1640c103d40af656e88467 face67. Arrive together D404~08:50 in guarded arrival chamber off outer royal receiving courtyard. No prior notice was actually sent, no assumed blanket permission: guards respond with ordinary surprise, identify Elara and V as established known allies with prior circle access, receive Elara's ordinary explanation of their visit, notify councillor, escort through authorized public/reception route after identity confirmation. No roll for ordinary admission with known credentials, no gratuitous arrest, combat or extra access to private royal quarters, guards witness teleport arrival but V has not disclosed helm workings or offered it to Crown. No horses, coach or companions transported. All other resources and purse unchanged. Apply existing wilderness interruption rule conservatively to significant charge expenditure departing rural Hold, V new LR progress1/6→0/6; no new overnight or recharge. Caereth safe-town nights later count2 normally. D404~09:30–10:00 actual private audience with existing security councillor and Elara under prior authorized roles. Prior D386 recognition recommendation and certified association text accepted for Crown/Assembly review (source D386 association submitted @11be1ac7dc0047cf3e8653c6053a96bbcfcbbc91; terms @bb396dd1cff48e71b45c19ceec9ba07bd8235b5e), private three-house assent actual D383; existing limited case-by-case diplomacy reply D386 @33d7e3727f451a12336871f8ac072d1fcd270368; Ossent exploratory proposal @d2521c0e63b38916dedbf3c19026a5cbf70999ec and conditional field-lead @e43103757a59bb171b7babd9ab2d450fd05754da; Veyr regional canon @87b7d264e464ae27dfb32dd3e73a59e3da2c1d49. Newly adjudicated elapsed NPC decisions, not recovered historical events: predeclared independent institutional progress +4 DC12 advanced competent review/DC18 agreed recognition, actual d20=20+4=24; by D404 competent Crown/Assembly authorities have agreed limited formal recognition of the private three-House association under House Vaishnavi's senior coordinating banner on previously submitted terms. Councillor communicates actual recognition decision at audience, provides official written acknowledgment/copy for V and Elara (ordinary no fee), original court record retained. Common political voice for expressly agreed positions, V senior coordinating chair, Elara recognized local representative within actual mandate, regular invitations for V or Elara to pertinent high-level security/trade/foreign-relations consultations. Each House remains independent in titles, finances, staff, lands and binding decisions; no automatic Assembly vote/seat, new hereditary rank, sovereign status, taxes, merged property, blanket authority to bind partners, military or fiscal commitment. No invented Crown endorsement by unrelated nation, no automatic secret intelligence access. Confidential D386 outgoing reply actually forwarded D387 through normal official diplomatic courier, reaches competent Ossent office around D394–395 in ordinary eight-day travel; no reply substance/assent known here. Predeclared timing check for return by D404 +3/DC12, actual d20=1+3=4 fail. Actual councillor reports Crown dispatch and outbound delivery acknowledged in courier records, no substantive reply received yet; expected follow-up window D405–410 given existing journey and ordinary deliberation, not guaranteed meeting, agreement or rejection; Crown can follow up within its own authority. No new Veyr attack, named mission or casualty claimed; existing Hollow Pennant evidence and ongoing concern remain, no invented fresh front-line intelligence; councillor confirms proposed exploratory negotiations retain V's case-by-case acceptance, negotiated compensation, no automatic V command or obligation. Offers to send word to Elara when counterpart reply actually arrives; V may decide what to ask/do next. Mara/C/F remain Caereth, Huw returning expected406; no report receipt, no clearance/field progress revealed without direct contact. All estate accounting and other notices still pending verified follow-through. Earlier owner synchronization backlog remains, current recovery chunk verified.",
+        "before": "Blackthorn D404~08:40 V+Elara, helm2/3, LR1/6, key B collected397 removal pending.",
+        "after": "Caereth royal arrival chamber D404~08:50 V+Elara, d10067 on target, helm1/3, LR0/6, Blackthorn key B removal404 expiration584, no cost.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 555,
+      "chunk_index": 431,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json",
+      "source_blob": "660d30b9cc1810c756b7b0761b6e9e1e48f627bb",
+      "request_id": "PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001",
+      "source_checkpoint": "D404-0840-BLACKTHORN-INVITED-WORKFORCE-LAND-POLICY-CLARIFIED-V-DECISION-001",
+      "destination_checkpoint": "D404-1000-CAERETH-ASSOCIATION-RECOGNIZED-STATE-BRIEFING-V-DECISION-001",
+      "event": {
+        "event_id": "D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001",
+        "accepted": true,
+        "evidence": "Exact V request 'Ok, shall we head back to Caereth and see what the update is with the state’s affairs?' authorizes return with Elara by available helm charge to previously learned royal circle and ordinary court inquiry about outstanding state affairs, not any new binding commission, concession, spending, or undisclosed political commitment. D404~08:40–08:50 Blackthorn ordinary farewell; Tamsin remains with existing delegated restoration, invited-household/worker land policy and estate authority. V carries replacement BLACKTHORN-ANCHOR-KEY-B away from Hold D404; final associated-object removal date404, expiry584 (180 days); no further key swap. Elara willing within10ft; V attuned Helm charges2/3→1/3; action casts legacy2014 Teleport to known permanent CIRCLE-CAERETH-CROWN-ARRIVAL-001 actually learned D386, all d100 faces on target; actual visible secrets receipt a655f78fec1640c103d40af656e88467 face67. Arrive together D404~08:50 in guarded arrival chamber off outer royal receiving courtyard. No prior notice was actually sent, no assumed blanket permission: guards respond with ordinary surprise, identify Elara and V as established known allies with prior circle access, receive Elara's ordinary explanation of their visit, notify councillor, escort through authorized public/reception route after identity confirmation. No roll for ordinary admission with known credentials, no gratuitous arrest, combat or extra access to private royal quarters, guards witness teleport arrival but V has not disclosed helm workings or offered it to Crown. No horses, coach or companions transported. All other resources and purse unchanged. Apply existing wilderness interruption rule conservatively to significant charge expenditure departing rural Hold, V new LR progress1/6→0/6; no new overnight or recharge. Caereth safe-town nights later count2 normally. D404~09:30–10:00 actual private audience with existing security councillor and Elara under prior authorized roles. Prior D386 recognition recommendation and certified association text accepted for Crown/Assembly review (source D386 association submitted @11be1ac7dc0047cf3e8653c6053a96bbcfcbbc91; terms @bb396dd1cff48e71b45c19ceec9ba07bd8235b5e), private three-house assent actual D383; existing limited case-by-case diplomacy reply D386 @33d7e3727f451a12336871f8ac072d1fcd270368; Ossent exploratory proposal @d2521c0e63b38916dedbf3c19026a5cbf70999ec and conditional field-lead @e43103757a59bb171b7babd9ab2d450fd05754da; Veyr regional canon @87b7d264e464ae27dfb32dd3e73a59e3da2c1d49. Newly adjudicated elapsed NPC decisions, not recovered historical events: predeclared independent institutional progress +4 DC12 advanced competent review/DC18 agreed recognition, actual d20=20+4=24; by D404 competent Crown/Assembly authorities have agreed limited formal recognition of the private three-House association under House Vaishnavi's senior coordinating banner on previously submitted terms. Councillor communicates actual recognition decision at audience, provides official written acknowledgment/copy for V and Elara (ordinary no fee), original court record retained. Common political voice for expressly agreed positions, V senior coordinating chair, Elara recognized local representative within actual mandate, regular invitations for V or Elara to pertinent high-level security/trade/foreign-relations consultations. Each House remains independent in titles, finances, staff, lands and binding decisions; no automatic Assembly vote/seat, new hereditary rank, sovereign status, taxes, merged property, blanket authority to bind partners, military or fiscal commitment. No invented Crown endorsement by unrelated nation, no automatic secret intelligence access. Confidential D386 outgoing reply actually forwarded D387 through normal official diplomatic courier, reaches competent Ossent office around D394–395 in ordinary eight-day travel; no reply substance/assent known here. Predeclared timing check for return by D404 +3/DC12, actual d20=1+3=4 fail. Actual councillor reports Crown dispatch and outbound delivery acknowledged in courier records, no substantive reply received yet; expected follow-up window D405–410 given existing journey and ordinary deliberation, not guaranteed meeting, agreement or rejection; Crown can follow up within its own authority. No new Veyr attack, named mission or casualty claimed; existing Hollow Pennant evidence and ongoing concern remain, no invented fresh front-line intelligence; councillor confirms proposed exploratory negotiations retain V's case-by-case acceptance, negotiated compensation, no automatic V command or obligation. Offers to send word to Elara when counterpart reply actually arrives; V may decide what to ask/do next. Mara/C/F remain Caereth, Huw returning expected406; no report receipt, no clearance/field progress revealed without direct contact. All estate accounting and other notices still pending verified follow-through. Earlier owner synchronization backlog remains, current recovery chunk verified.",
+        "before": "D386 competent review recommendation pending, D386 confidential reply in outgoing custody; no recognition.",
+        "after": "D404 audience actual agreed limited recognition and written acknowledgment, 20+4=24 vs DC18. Confidential reply return timing 1+3=4/DC12 not received; no formal bilateral agreement, mission, or commitment; next V choice.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "world/politics/human-states.md"
+        ]
+      }
+    },
+    {
+      "sequence": 556,
+      "chunk_index": 432,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json",
+      "source_blob": "853bef8c77f0d2eb141c28d7a641b4bf3aa0f263",
+      "request_id": "PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001",
+      "source_checkpoint": "D404-1000-CAERETH-ASSOCIATION-RECOGNIZED-STATE-BRIEFING-V-DECISION-001",
+      "destination_checkpoint": "D404-1005-CAERETH-HOUSE-ASPIRATIONS-ELARA-POLITICAL-LEAD-V-DECISION-001",
+      "event": {
+        "event_id": "D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001",
+        "accepted": true,
+        "evidence": "Exact V speech in answer to councillor's question about ambitions: 'To grow, and protect, and to take care of our people, and to make sure we have a say in how our government works. But thats more Elara’s forte. I am more of the sword.' D404~10:00–10:05 Caereth private audience. Councillor recognizes V's expressed objectives as household welfare, protection, growth and a political voice, not a claim to throne or standing military obligation. Elara independently accepts taking the lead in political discussion within existing agreed three-House representative mandate; 'And I rather enjoy making sure the people wielding the swords are properly heard.' Councillor confirms he will include her in the next relevant trade and security consultations as already promised under actual recognition, asks her counsel on frontier communities, lawful trade and shared security when these issues come before the consultation, and will notify both when Ossent's confidential reply arrives. No exact meeting date, new law, Assembly voting seat, additional political authority, unilateral power to bind other Houses, new mission, military oath, funding or commitments. Elara retains separate Rethwyn authority and personal agency. V retains independent case-by-case acceptance and compensation for commissions; no compulsory role. No roll or resource change. D404~10:05 still with councillor, audience available for further questions or departure at V discretion.",
+        "before": "Councillor asks V's ambitions following formal association recognition.",
+        "after": "V states goals and political preference; Elara willingly leads political discussions within existing mandate, councillor confirms ordinary consultation and notice arrangements. No new legal powers or obligations.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 557,
+      "chunk_index": 433,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-SEVERIN-MANSION-ANCHOR-KEY-PIGEON-LETTER-DISPATCHED-001.json",
+      "source_blob": "9dbf1a9bc41ac7e49a2de7a23ff62be47bb3d273",
+      "request_id": "PLAY-REC-D404-SEVERIN-MANSION-ANCHOR-KEY-PIGEON-LETTER-DISPATCHED-001",
+      "source_checkpoint": "D404-1005-CAERETH-HOUSE-ASPIRATIONS-ELARA-POLITICAL-LEAD-V-DECISION-001",
+      "destination_checkpoint": "D404-1100-CAERETH-SEVERIN-KEY-LETTER-PIGEON-SENT-V-DECISION-001",
+      "event": {
+        "event_id": "D404-SEVERIN-MANSION-KEY-REQUEST-PIGEON-DISPATCH-001",
+        "accepted": true,
+        "evidence": "Exact player direction 'Send a letter pigeon to Lord Severin. Ask for a key to his mansion, for teleportation purposes.' Authorizes one private written request and ordinary delivery cost, not promising unlimited visits, public revelation, title, actual key transfer or teleport. D404~10:05–11:00, after ordinary farewell from councillor with Elara, V arranges a short private sealed letter addressed to Lord Severin through his established Eastwatch household/Edric correspondence channel. Convey requested purpose plainly: ask Severin whether he would be willing to send an ordinary spare key physically taken from his own mansion now, so V can use it as a fresh associated object for safe Teleport visits when welcome, with agreed arrival arrangements and no unrestricted right of entry. Ask for the key to be sent by secure ordinary courier to V care of Rethwyn city residence in Caereth; key need not be magic or newly made; no need for the bird to carry the key or for Severin to disclose sensitive information. No exact additional V dialogue or promises assumed; Elara helps identify existing private priority mail contact, no extra disclosure to Crown or public beyond sealed addressee contents. At known Caereth commercial pigeon dispatch desk, source world/politics/languages-magic-trade.md @084883c06830bcf597655f526841bbfd88baa794 and rules-travel-communication.md @2a659c1281438e3c65ebf3cfa27976fe68d6d048; direct Tarnford-homed stock genuinely checked predeclared broker+3/DC11, fallback Orsaven+3/DC14 only on failure. Visible actual Python secrets receipt batch2dfa3aa63c93df742e1360fd83254460 d20FACE13+3=16/DC11 success, direct Tarnford-home bird available this morning; no fallback roll. Broker quotes 2gp all-in registered single-letter bird flight and priority commercial onward road forwarding to Eastwatch household; ordinary new in-world quote supported by prior D228 1gp4sp bundle with shorter forwarding, not fixed tariff or exact mileage. V pays 2gp from personal purse265686cp→265486cp=2654gp8sp6cp under express send instruction; compact sealed letter placed in trained Tarnford-homed bird pouch and actual release D404~11:00; ordinary onward courier arranged through existing Tarnford–Caer Veylan–Eastwatch trade route, no invented direct Eastwatch pigeon flight or new permanent loft. Estimated letter delivery roughly two to three weeks depending border, forwarding and weather, review around D418–425; actual Tarnford arrival, letter receipt, response, Severin's consent and secure key dispatch/return cost remain pending; no key anchor established or expiration date yet. Track future transport follow-through and actual removal date once known, not receipt date; ordinary key can serve associated object if removed from specified destination within six campaign months and legal safe access agreed. No actual onward flight result, new charge, rest, horses or expedition outcome. D404~11:00 V and Elara in Caereth commercial district, next V choice. Earlier owner synchronization remains pending.",
+        "before": "D404~10:05 V in councillor chamber, personal purse265686cp, no Severin mansion anchor request.",
+        "after": "D404~11:00 private request actually released via Tarnford-home pigeon and arranged onward priority road post, paid200cp once, personal purse265486cp, response/key consent and transfer pending, no anchor or other resources changed.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/npcs-contact-register.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 558,
+      "chunk_index": 434,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json",
+      "source_blob": "3910c95d1d59df86ddb57ad4eee49a9b7ffa38df",
+      "request_id": "PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001",
+      "source_checkpoint": "D404-1100-CAERETH-SEVERIN-KEY-LETTER-PIGEON-SENT-V-DECISION-001",
+      "destination_checkpoint": "D404-1100-CAERETH-LEVEL8-MILESTONE-EARNED-V-CLASS-CHOICE-PENDING-001",
+      "event": {
+        "event_id": "D404-V-LEVEL8-MILESTONE-EARNED-CLASS-ALLOCATION-PENDING-001",
+        "accepted": true,
+        "evidence": "Exact player 'Also DM i think a level up is due'. DM milestone review at unchanged Day404~11:00 Caereth commercial district. Award V total character level8 advancement now, earned by cumulative completed major developments since previous D225 level7 (not mere time elapsed): Nightglass documented heart/provenance investigation D289 @7e92ed1a7da5dba48d1c4df14b4d1363fd1cb743; ancestral household records and specific allocation D342 @58849fac130e67fb2039b97d41016819b4b8bb39; Orseld command capture/custody D362 @15ed3bc8eb35dfac7cd38e23bba29ce40ef8025a and actual frontier evidence D367 @735fd8899da25221d3ea6d37ad60266a5b38d856; Wayfarer expedition and restored helm handover D394 @b97d39e75ba0612e8171c8bf37065f8874632142; actual limited three-House political recognition D404 @660d30b9cc1810c756b7b0761b6e9e1e48f627bb. No assertion all quests or regional operations complete. Existing rules-dm-procedures.md @cac0d7910e93b2f4586c0b62478ea927023f722f require milestone only, PC-built companions one level below V, fixed HP average+CON, no level-up rest or replenishment. V earns level8, mechanical class allocation explicitly pending player choice; current instantiated Rogue4/Fighter3, HP48/48, HD7/7, MP7/7, PB3 remain until finalized so no unchosen class, feat, ASI, multiclass or derived stats. Rogue5/Fighter3 would gain fixed+6 HP to54, d8 HD, Sneak Attack3d6, Uncanny Dodge; Fighter4/Rogue4 would gain fixed+7 HP to55 before possible CON ASI adjustment, d10 HD, ASI or eligible feat, Second Wind 1d10+4; either martial class increases MP to8. No Extra Attack on either of those paths. Other valid multiclass choices not precluded. Current helm1/3, both stones1/1, LR0/6, purse265486cp unchanged. Cirren and Fenar remain active independent PC-built companions temporarily in Caereth and advance to character level7 now under standing one-level-below rule. Cirren Knowledge Cleric7: fixed5+CON3=8 HP51→59 current/max, d8 HD6→7 current/max, new fourth-level slot1/1, existing slots4/3/3 and CD2/2 unchanged, WIS20 DC16 attack+8 PB3 unchanged; domain spells Arcane Eye and Confusion always prepared, eleven prior chosen preparations retained, max chosen12 at next eligible Long Rest according to existing D225 preparation convention. No new spell cast or other recovery. Fenar Beast Barbarian7: fixed7+CON2=9 HP59→68 current/max, d12 HD6→7 current/max, MP6→7 current/max; Feral Instinct (advantage initiative; if surprised and not incapacitated can act normally first turn only if entering Rage before anything else), no unapproved optional Instinctive Pounce imported; Rage4/4, Shift3/3, AC16, STR20, PB3, existing CLIMB40, THP0 unchanged. No new ASI, features requiring later level, or rest. For future new encounter design, target V total level8 thresholds per actual participant (450/900/1400/2100 easy/medium/hard/deadly), preserve already fixed enemy rosters. Party stats source v-character @f864bd30126a4de93833db078b9f0591646a7d57, cirren-character @108dcb33fcea6c533976d497fc375bffd9472bc1, fenar-character @2687f86ccd17a273f8dc9e25000c864036e48e7b. No gameplay time advance, no new coin or spell expenditure. Current owner reconciliation backlog prevents full owner posting; immutable milestone and companion advances recorded and verified; V class selection must be completed in next actual choice before using level8 mechanics.",
+        "before": "V7 Rogue4/Fighter3, HP48/48 HD7/7 MP7/7, previous milestone D225.",
+        "after": "V earns level8 entitlement; class allocation, HP/HD/MP and class features await player choice, no new rest or spent resource refresh.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 559,
+      "chunk_index": 434,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json",
+      "source_blob": "3910c95d1d59df86ddb57ad4eee49a9b7ffa38df",
+      "request_id": "PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001",
+      "source_checkpoint": "D404-1100-CAERETH-SEVERIN-KEY-LETTER-PIGEON-SENT-V-DECISION-001",
+      "destination_checkpoint": "D404-1100-CAERETH-LEVEL8-MILESTONE-EARNED-V-CLASS-CHOICE-PENDING-001",
+      "event": {
+        "event_id": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001",
+        "accepted": true,
+        "evidence": "Exact player 'Also DM i think a level up is due'. DM milestone review at unchanged Day404~11:00 Caereth commercial district. Award V total character level8 advancement now, earned by cumulative completed major developments since previous D225 level7 (not mere time elapsed): Nightglass documented heart/provenance investigation D289 @7e92ed1a7da5dba48d1c4df14b4d1363fd1cb743; ancestral household records and specific allocation D342 @58849fac130e67fb2039b97d41016819b4b8bb39; Orseld command capture/custody D362 @15ed3bc8eb35dfac7cd38e23bba29ce40ef8025a and actual frontier evidence D367 @735fd8899da25221d3ea6d37ad60266a5b38d856; Wayfarer expedition and restored helm handover D394 @b97d39e75ba0612e8171c8bf37065f8874632142; actual limited three-House political recognition D404 @660d30b9cc1810c756b7b0761b6e9e1e48f627bb. No assertion all quests or regional operations complete. Existing rules-dm-procedures.md @cac0d7910e93b2f4586c0b62478ea927023f722f require milestone only, PC-built companions one level below V, fixed HP average+CON, no level-up rest or replenishment. V earns level8, mechanical class allocation explicitly pending player choice; current instantiated Rogue4/Fighter3, HP48/48, HD7/7, MP7/7, PB3 remain until finalized so no unchosen class, feat, ASI, multiclass or derived stats. Rogue5/Fighter3 would gain fixed+6 HP to54, d8 HD, Sneak Attack3d6, Uncanny Dodge; Fighter4/Rogue4 would gain fixed+7 HP to55 before possible CON ASI adjustment, d10 HD, ASI or eligible feat, Second Wind 1d10+4; either martial class increases MP to8. No Extra Attack on either of those paths. Other valid multiclass choices not precluded. Current helm1/3, both stones1/1, LR0/6, purse265486cp unchanged. Cirren and Fenar remain active independent PC-built companions temporarily in Caereth and advance to character level7 now under standing one-level-below rule. Cirren Knowledge Cleric7: fixed5+CON3=8 HP51→59 current/max, d8 HD6→7 current/max, new fourth-level slot1/1, existing slots4/3/3 and CD2/2 unchanged, WIS20 DC16 attack+8 PB3 unchanged; domain spells Arcane Eye and Confusion always prepared, eleven prior chosen preparations retained, max chosen12 at next eligible Long Rest according to existing D225 preparation convention. No new spell cast or other recovery. Fenar Beast Barbarian7: fixed7+CON2=9 HP59→68 current/max, d12 HD6→7 current/max, MP6→7 current/max; Feral Instinct (advantage initiative; if surprised and not incapacitated can act normally first turn only if entering Rage before anything else), no unapproved optional Instinctive Pounce imported; Rage4/4, Shift3/3, AC16, STR20, PB3, existing CLIMB40, THP0 unchanged. No new ASI, features requiring later level, or rest. For future new encounter design, target V total level8 thresholds per actual participant (450/900/1400/2100 easy/medium/hard/deadly), preserve already fixed enemy rosters. Party stats source v-character @f864bd30126a4de93833db078b9f0591646a7d57, cirren-character @108dcb33fcea6c533976d497fc375bffd9472bc1, fenar-character @2687f86ccd17a273f8dc9e25000c864036e48e7b. No gameplay time advance, no new coin or spell expenditure. Current owner reconciliation backlog prevents full owner posting; immutable milestone and companion advances recorded and verified; V class selection must be completed in next actual choice before using level8 mechanics.",
+        "before": "Cleric6 HP51/51 HD6/6 slots4/3/3 CD2/2.",
+        "after": "Cleric7 HP59/59 HD7/7 slots4/3/3/1 CD2/2; Arcane Eye and Confusion always prepared, chosen prep current11 cap12 at next LR.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "trackers/csv/cirren/cirren-character.csv",
+          "trackers/csv/cirren/cirren-spells.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 560,
+      "chunk_index": 434,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json",
+      "source_blob": "3910c95d1d59df86ddb57ad4eee49a9b7ffa38df",
+      "request_id": "PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001",
+      "source_checkpoint": "D404-1100-CAERETH-SEVERIN-KEY-LETTER-PIGEON-SENT-V-DECISION-001",
+      "destination_checkpoint": "D404-1100-CAERETH-LEVEL8-MILESTONE-EARNED-V-CLASS-CHOICE-PENDING-001",
+      "event": {
+        "event_id": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001",
+        "accepted": true,
+        "evidence": "Exact player 'Also DM i think a level up is due'. DM milestone review at unchanged Day404~11:00 Caereth commercial district. Award V total character level8 advancement now, earned by cumulative completed major developments since previous D225 level7 (not mere time elapsed): Nightglass documented heart/provenance investigation D289 @7e92ed1a7da5dba48d1c4df14b4d1363fd1cb743; ancestral household records and specific allocation D342 @58849fac130e67fb2039b97d41016819b4b8bb39; Orseld command capture/custody D362 @15ed3bc8eb35dfac7cd38e23bba29ce40ef8025a and actual frontier evidence D367 @735fd8899da25221d3ea6d37ad60266a5b38d856; Wayfarer expedition and restored helm handover D394 @b97d39e75ba0612e8171c8bf37065f8874632142; actual limited three-House political recognition D404 @660d30b9cc1810c756b7b0761b6e9e1e48f627bb. No assertion all quests or regional operations complete. Existing rules-dm-procedures.md @cac0d7910e93b2f4586c0b62478ea927023f722f require milestone only, PC-built companions one level below V, fixed HP average+CON, no level-up rest or replenishment. V earns level8, mechanical class allocation explicitly pending player choice; current instantiated Rogue4/Fighter3, HP48/48, HD7/7, MP7/7, PB3 remain until finalized so no unchosen class, feat, ASI, multiclass or derived stats. Rogue5/Fighter3 would gain fixed+6 HP to54, d8 HD, Sneak Attack3d6, Uncanny Dodge; Fighter4/Rogue4 would gain fixed+7 HP to55 before possible CON ASI adjustment, d10 HD, ASI or eligible feat, Second Wind 1d10+4; either martial class increases MP to8. No Extra Attack on either of those paths. Other valid multiclass choices not precluded. Current helm1/3, both stones1/1, LR0/6, purse265486cp unchanged. Cirren and Fenar remain active independent PC-built companions temporarily in Caereth and advance to character level7 now under standing one-level-below rule. Cirren Knowledge Cleric7: fixed5+CON3=8 HP51→59 current/max, d8 HD6→7 current/max, new fourth-level slot1/1, existing slots4/3/3 and CD2/2 unchanged, WIS20 DC16 attack+8 PB3 unchanged; domain spells Arcane Eye and Confusion always prepared, eleven prior chosen preparations retained, max chosen12 at next eligible Long Rest according to existing D225 preparation convention. No new spell cast or other recovery. Fenar Beast Barbarian7: fixed7+CON2=9 HP59→68 current/max, d12 HD6→7 current/max, MP6→7 current/max; Feral Instinct (advantage initiative; if surprised and not incapacitated can act normally first turn only if entering Rage before anything else), no unapproved optional Instinctive Pounce imported; Rage4/4, Shift3/3, AC16, STR20, PB3, existing CLIMB40, THP0 unchanged. No new ASI, features requiring later level, or rest. For future new encounter design, target V total level8 thresholds per actual participant (450/900/1400/2100 easy/medium/hard/deadly), preserve already fixed enemy rosters. Party stats source v-character @f864bd30126a4de93833db078b9f0591646a7d57, cirren-character @108dcb33fcea6c533976d497fc375bffd9472bc1, fenar-character @2687f86ccd17a273f8dc9e25000c864036e48e7b. No gameplay time advance, no new coin or spell expenditure. Current owner reconciliation backlog prevents full owner posting; immutable milestone and companion advances recorded and verified; V class selection must be completed in next actual choice before using level8 mechanics.",
+        "before": "Barbarian6 HP59/59 HD6/6 MP6/6 Rage4/4 Shift3/3.",
+        "after": "Barbarian7 HP68/68 HD7/7 MP7/7 Feral Instinct; Rage4/4 Shift3/3 unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "trackers/csv/fenar/fenar-character.csv",
+          "trackers/csv/fenar/fenar-features.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 561,
+      "chunk_index": 435,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json",
+      "source_blob": "616dcc923b5cf2d35e27f359662881b62b03b734",
+      "request_id": "PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001",
+      "source_checkpoint": "D404-1100-CAERETH-LEVEL8-MILESTONE-EARNED-V-CLASS-CHOICE-PENDING-001",
+      "destination_checkpoint": "D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-001",
+      "event": {
+        "event_id": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001",
+        "accepted": true,
+        "evidence": "Exact player choice 'Level up V to Rogue 5 / Fighter 3.' Finalizes the already earned D404 level8 milestone, not a second level award. Valenthia Reborn Soulknife Rogue4/Battle Master Fighter3 -> Soulknife Rogue5/Battle Master Fighter3, total level8. Fixed Rogue d8 average5 + CON modifier1 = +6 max and current HP48/48->54/54. Adds one d8 Hit Die: existing four d8 Rogue and three d10 Fighter -> five d8 and three d10, total HD7/7->8/8. Martial Points max/current7/7->8/8 under combined martial class level rule. 2014 Rogue5 Sneak Attack2d6->3d6 once per turn on an eligible hit; Uncanny Dodge gained: when an attacker V can see hits V with an attack, V can use reaction to halve attack damage against V; does not halve unrelated saving throw damage, consumes same reaction as opportunity attacks and other reaction features. No ASI, Extra Attack, new Soulknife subclass feature or 2024 mechanics; proficiency bonus3 unchanged, all six ability scores, saves, skill bonuses, AC19, initiative+4, walking speed30, four d8 superiority dice, Second Wind1d10+3, Action Surge1/1, Psionic Energy6d6/6, Psi Recovery1/1, Past Life3/3, free Psychic Whispers1/1, three existing attunements unchanged. Native psychic sword primary1d6+4 psychic and bonus1d4+4 psychic, eligible Sneak Attack3d6 once per turn, established ranged attack+9 and melee+7 before situational modifiers, no resource expenditure or spell cast. Companion advancement already accepted in previous chunk remains exactly once, Cirren Knowledge Cleric7 HP59/59 HD7/7 slots4/3/3/1 CD2/2, Fenar Beast Barbarian7 HP68/68 HD7/7 MP7/7 Rage4/4 Shift3/3 Feral Instinct. No additional rest, recovery, class level, feat, gold or elapsed time. Current Day404~11:00 V/Elara in Caereth commercial district following Severin letter release; purse2654gp8sp6cp, helm1/3, both Sending Stones1/1, LR0/6, all prior pending affairs unchanged. Rules-dm-procedures.md @cac0d7910e93b2f4586c0b62478ea927023f722f fixed HP and companion rule preserved. Full owner synchronization remains pending earlier causal backlog. This verified immutable event finalizes the level choice for live mechanics.",
+        "before": "Earned V level8 pending allocation; Rogue4/Fighter3 HP48/48 HD7/7 MP7/7 Sneak Attack2d6.",
+        "after": "V Rogue5/Fighter3 level8 HP54/54 HD8/8 MP8/8 Sneak Attack3d6 Uncanny Dodge; no other resource or time changes.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/v/v-martial.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 562,
+      "chunk_index": 436,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-COACH-TRADE-OFFER-001.json",
+      "source_blob": "b69f546e11f9e0cb0e7f16d2efdf58b988dc244d",
+      "request_id": "PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-COACH-TRADE-OFFER-001",
+      "source_checkpoint": "D404-1100-CAERETH-LEVEL8-ROGUE5-FIGHTER3-FINALIZED-V-DECISION-001",
+      "destination_checkpoint": "D404-LATE-MORNING-CAERETH-BAG-OF-HOLDING-COACH-EXCHANGE-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D404-CAE-KINGS-ROAD-CARTERS-COACH-BAG-TRADE-QUOTE-001",
+        "accepted": true,
+        "evidence": "Exact player 'With teleportation we cant exactly take the carriage anymore, but can take the horses. Lets trade in the carriage for a bag of holding' authorizes seeking a carriage-only trade for a Bag of Holding, preserving all four horses. Day404~11:00 onward Caereth with Elara. Visit established King's Road Carters (dealers.csv @beef3dd4df33230110e5e4a7718fc0a9f32508c2; stock.csv @c3e6c21f6d194fa8e8977df75ec333a8c2e64564), original retired factor's single consigned Bag of Holding remains offered at owner-authorized firm399gp per D379 and actual D385 inquiry, next scheduled review407; no new availability reroll or restock. V-owned comfortable enclosed road coach bought180 for140gp including matched draft harness, reinforced wheels, padded seating/luggage compartment, repaired draft-leather fastening228, two draft and two riding horses separate (v-inventory.csv @b7ac8f24412e9860a9e3b770dffdafdeb4034ce1). Carters inspect coach in existing household care; sound used condition; ordinary brokerage can purchase coach and pay seller their full cash consignment asking price. Elara voluntarily assists commercial negotiation without new commitments. Genuine visible Python secrets receipt batch7bcafc71447287becf22e763e94d7933 d20 faces19,10 advantage +7 Persuasion=26; predeclared tiers <12=70gp,12–16=90gp,17–21=105gp,>=22=120gp allowance. Offer: original bag399gp minus coach-only trade allowance120gp, cash top-up279gp; carriage-specific installed fittings included, no horses, tack needed for riding, portable contents, or unrelated property included. No money paid, no sale, no custody transfer or hold: 279gp additional expenditure not explicitly authorized by carriage trade request. Await V acceptance. 2014 bag holds up to500lb and64 cubic ft, opening2ft diameter and depth4ft, weighs15lb regardless contents, no attunement, cannot fit whole carriage, preserve nesting/overload/creature breathing restrictions. Teleport caster plus up to8 willing creatures within10ft, horses count individually, destination suitable for actual group; no carriage as additional object on creature teleport. Four existing horses include two draft horses, not assumed to have riding tack or be proven trained for riding; actual conversion/tack purchase needs evidence and consent, no new cost now. All existing characters' resources, level8 choice, helm1/3, LR0/6, purse2654gp8sp6cp unchanged. D404 late morning at carter's trade discussion with Elara, pending approve cash difference. No unrelated commercial turnover or estate posting.",
+        "before": "Carters original consigned Bag of Holding qty1 offered399gp; V owns coach and4 horses; no trade agreed.",
+        "after": "Negotiated conditional exchange offer coach allowance120gp plus279gp cash; no transfer or hold; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 563,
+      "chunk_index": 437,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-OF-HOLDING-COACH-TRADE-COMPLETE-001.json",
+      "source_blob": "6b68baafd1520200ee54761f869bcd7a0dc4eb38",
+      "request_id": "PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-OF-HOLDING-COACH-TRADE-COMPLETE-001",
+      "source_checkpoint": "D404-LATE-MORNING-CAERETH-BAG-OF-HOLDING-COACH-EXCHANGE-OFFER-PENDING-001",
+      "destination_checkpoint": "D404-1215-CAERETH-BAG-OF-HOLDING-ACQUIRED-COACH-SOLD-V-DECISION-001",
+      "event": {
+        "event_id": "D404-CAERETH-COACH-BAG-OF-HOLDING-EXCHANGE-001",
+        "accepted": true,
+        "evidence": "Exact V acceptance 'deal' completes the immediately preceding negotiated offer, no fresh negotiation or roll. D404 late morning to ~12:15 Caereth King's Road Carters. Original secondhand consigned Bag of Holding (owner-authorized 399gp, stock source @c3e6c21f6d194fa8e8977df75ec333a8c2e64564) physically inspected, confirmed ordinary working item and handed over by authorized broker, no extra spell/fee. Broker buys V-owned comfortable enclosed reinforced road coach with installed carriage-specific fittings/its matched draft harness and reins for agreed 120gp credit (not an additional cash receipt); V pays exactly 279gp from personal purse 265486cp→237586cp =2375gp8sp6cp; total exchange value399gp, seller cash settlement arranged by broker, not V's concern. Coach original purchase D180 140gp; no duplication of earlier acquisition or sale. Actual ordinary unloading/handover completed: personal and party portable supplies, both existing riding horses and both existing draft horses, riding tack and other unrelated property retained; no horses sold, harmed or moved beyond ordinary local handling, no new saddles or training assumed. All four V-owned horses remain in Rethwyn household care. Portable carriage contents safely removed and held with party/household until selected for packing; no loss, new equipment, precise inventory rearrangement, assumed bag load or capacity assertion. V now owns/carries ONE Bag of Holding, 2014 DMG uncommon wondrous item no attunement; 500lb and64cuft maximum, 2ft mouth/4ft depth, constant15lb; overload, puncture, inside-out and extradimensional nesting risks and finite breathable air remain. Market original lot 1→0, sold, no repeat hold/restock. Four horses can be teleported as willing creatures under legacy spell within count/range; two draft horses still not established as suitable equipped riding mounts. All HP, features, slots, LR0/6, helm1/3, sending stones and companions unchanged. D404~12:15, V+Elara at carter's shop, next action open. Earlier full owner reconciliation remains pending; market stock/event can be posted separately with stable event ID, no duplicate personal debit.",
+        "before": "V owns coach and four horses, no Bag of Holding; purse265486cp; market one bag399gp offered.",
+        "after": "V owns one Bag of Holding, coach sold (120gp in-kind credit), personal purse237586cp, four horses and other belongings retained; market original lot0.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 564,
+      "chunk_index": 438,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-TWO-DRAFT-HORSE-RIDING-SADDLES-PURCHASE-001.json",
+      "source_blob": "b7e8215b29ce8ac93b814162e4702333c21bdae5",
+      "request_id": "PLAY-REC-D404-CAERETH-TWO-DRAFT-HORSE-RIDING-SADDLES-PURCHASE-001",
+      "source_checkpoint": "D404-1215-CAERETH-BAG-OF-HOLDING-ACQUIRED-COACH-SOLD-V-DECISION-001",
+      "destination_checkpoint": "D404-1300-CAERETH-TWO-RIDING-SADDLES-FITTED-V-DECISION-001",
+      "event": {
+        "event_id": "D404-V-PURCHASE-TWO-RIDING-SADDLES-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'buy the sattles' authorizes purchasing two ordinary properly sized riding saddles for the two retained former coach draft horses. D404~12:15–13:00 Caereth King's Road Carters and ordinary adjoining saddler service. Standard PHB2014 riding saddle price10gp each, two saddles20gp total; dealer fits suitable broad-backed saddles as ordinary included purchase fitting, no additional charge. Both saddles physically delivered to V's household-held horses, V-owned. Personal purse237586cp→235586cp =2355gp8sp6cp. All four horses and existing riding tack retained, no extra bridle, bit, training, replacement mount, fee, unchosen mount assignment, or successful ridden trial assumed. Ordinary fitting establishes equipment suitability, not full riding training; assess/control horses when actually riding. No new roll required for routine sale/fitting. Bag of Holding and unloaded portable belongings remain retained; no new rest, resources, unrelated market transactions, or journey. D404~13:00 V and Elara at Rethwyn city stables after fitting, next action open. Owner synchronization remains pending; immutable event records actual expense and custody once.",
+        "before": "Two draft horses retained, no new riding saddles; purse237586cp.",
+        "after": "Two riding saddles acquired and fitted; purse235586cp; all horses retained; training untested.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 565,
+      "chunk_index": 439,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json",
+      "source_blob": "0b57eb4d2d94e83fb17aeb62204fce65574bf4fa",
+      "request_id": "PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001",
+      "source_checkpoint": "D404-1300-CAERETH-TWO-RIDING-SADDLES-FITTED-V-DECISION-001",
+      "destination_checkpoint": "D404-1415-CAERETH-MARA-REUNION-RESUPPLIED-V-DECISION-001",
+      "event": {
+        "event_id": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Great, then I will leave Elara here to take care of business. Resupply if needed, then teleport with the horses to Mara'. D404~13:00–14:15 Caereth. Elara willingly remains at Rethwyn city residence to attend her own household and previously recognized association political duties, within existing mandate; agrees to relay actual Ossent reply when received, no new appointment, power, or message delivered. V's intended reunion with Mara does not require teleport: Mara/Cirren/Fenar are still in Caereth preparing the Wayfarer project (D404 verified week outcome @efd63a295aa7db0bc669df890a92ff64b5078130), no departed party or unplayed site arrival assumed. Save available helm charge1/3; no cast, no random teleport roll. Under explicit resupply-if-needed authority, V replenishes independently held travel reserve from actual 1 ration-person-day and4 horse-feed animal-days to one ordinary week's stock for three mortal party members and four horses: buy20 rations at established5sp=10gp, buy24 feed animal-days at5cp=1gp2sp (same prices D216/D228 v-inventory.csv @b7ac8f24412e9860a9e3b770dffdafdeb4034ce1), buy two standard bits and bridles at established2gp each=4gp for two recently fitted former draft horses (coach-specific harness/reins sold with coach; existing two riding mounts' tack retained). Total15gp2sp=1520cp; V personal purse235586cp→234066cp=2340gp6sp6cp. Actual standard goods bought/received, no double payment from separate Mara project account; 21 personal ration-days and28 feed-days reserved, not automatic daily consumption. Stable staff fit new ordinary bridles and retain existing four saddles; two former draft animals remain healthy and manageable in ordinary leading, no unverified mounted or combat training inferred. All goods and portable equipment with party/household staging, no assumed precise Bag of Holding load or extra saddlebag purchase. V bids Elara farewell for business while remaining in city, leads four horses with routine household stable assistance to rendezvous at known protected Halden-network staging yard and reunites in person with Mara, Cirren and Fenar ~14:15. No horse loss, new fee, combat or travel encounter for ordinary city movement. Mara welcomes V, reports actual 13 conditional field hires confirmed and equipment purchase161gp, Huw team outbound and report not received; expects Huw to return around406 based on agreed schedule, no secret D401 assessment disclosed before actual report. Offers to show staged equipment and coordinate with V/C/F once clearance report arrives. Separate expedition fund865.30gp, clearance balance120 conditional, field baseline665.30, contingency80 unchanged; no new mobilization, clearance, hazard result, contract or wages. V may choose whether to await report, accompany advance clearance, ask further questions, or pursue other affairs; no site teleport or extra time skip assumed. V8 HP54/54 HD8/8 MP8/8 Sup4/4 Psi6/6, C7/F7 existing full resources, LR0/6, both Sending Stones1/1, helm1/3 unchanged. All prior pending correspondence and other affairs remain. Earlier full owner synchronization pending.",
+        "before": "V purse235586cp, ration1/feed4, two newly fitted draft saddles.",
+        "after": "V purse234066cp, ration21/feed28, two new bridles and bits fitted, all four horses retained; no project fund debit.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 566,
+      "chunk_index": 439,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json",
+      "source_blob": "0b57eb4d2d94e83fb17aeb62204fce65574bf4fa",
+      "request_id": "PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001",
+      "source_checkpoint": "D404-1300-CAERETH-TWO-RIDING-SADDLES-FITTED-V-DECISION-001",
+      "destination_checkpoint": "D404-1415-CAERETH-MARA-REUNION-RESUPPLIED-V-DECISION-001",
+      "event": {
+        "event_id": "D404-CAERETH-ELARA-BUSINESS-MARA-PARTY-REUNION-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Great, then I will leave Elara here to take care of business. Resupply if needed, then teleport with the horses to Mara'. D404~13:00–14:15 Caereth. Elara willingly remains at Rethwyn city residence to attend her own household and previously recognized association political duties, within existing mandate; agrees to relay actual Ossent reply when received, no new appointment, power, or message delivered. V's intended reunion with Mara does not require teleport: Mara/Cirren/Fenar are still in Caereth preparing the Wayfarer project (D404 verified week outcome @efd63a295aa7db0bc669df890a92ff64b5078130), no departed party or unplayed site arrival assumed. Save available helm charge1/3; no cast, no random teleport roll. Under explicit resupply-if-needed authority, V replenishes independently held travel reserve from actual 1 ration-person-day and4 horse-feed animal-days to one ordinary week's stock for three mortal party members and four horses: buy20 rations at established5sp=10gp, buy24 feed animal-days at5cp=1gp2sp (same prices D216/D228 v-inventory.csv @b7ac8f24412e9860a9e3b770dffdafdeb4034ce1), buy two standard bits and bridles at established2gp each=4gp for two recently fitted former draft horses (coach-specific harness/reins sold with coach; existing two riding mounts' tack retained). Total15gp2sp=1520cp; V personal purse235586cp→234066cp=2340gp6sp6cp. Actual standard goods bought/received, no double payment from separate Mara project account; 21 personal ration-days and28 feed-days reserved, not automatic daily consumption. Stable staff fit new ordinary bridles and retain existing four saddles; two former draft animals remain healthy and manageable in ordinary leading, no unverified mounted or combat training inferred. All goods and portable equipment with party/household staging, no assumed precise Bag of Holding load or extra saddlebag purchase. V bids Elara farewell for business while remaining in city, leads four horses with routine household stable assistance to rendezvous at known protected Halden-network staging yard and reunites in person with Mara, Cirren and Fenar ~14:15. No horse loss, new fee, combat or travel encounter for ordinary city movement. Mara welcomes V, reports actual 13 conditional field hires confirmed and equipment purchase161gp, Huw team outbound and report not received; expects Huw to return around406 based on agreed schedule, no secret D401 assessment disclosed before actual report. Offers to show staged equipment and coordinate with V/C/F once clearance report arrives. Separate expedition fund865.30gp, clearance balance120 conditional, field baseline665.30, contingency80 unchanged; no new mobilization, clearance, hazard result, contract or wages. V may choose whether to await report, accompany advance clearance, ask further questions, or pursue other affairs; no site teleport or extra time skip assumed. V8 HP54/54 HD8/8 MP8/8 Sup4/4 Psi6/6, C7/F7 existing full resources, LR0/6, both Sending Stones1/1, helm1/3 unchanged. All prior pending correspondence and other affairs remain. Earlier full owner synchronization pending.",
+        "before": "V and Elara at city stables; Mara/C/F preparing Wayfarer expedition elsewhere in Caereth.",
+        "after": "Elara remains on business; V and four horses reunite with Mara/C/F at staging yard, no teleport spent; Huw report pending around406; next V action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 567,
+      "chunk_index": 440,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-MARA-EXPEDITION-INDEPENDENT-V-ANCESTRAL-SEAT-INTENT-001.json",
+      "source_blob": "e937b197c5151ed2662e0ffd41e465bb1440c90f",
+      "request_id": "PLAY-REC-D404-MARA-EXPEDITION-INDEPENDENT-V-ANCESTRAL-SEAT-INTENT-001",
+      "source_checkpoint": "D404-1415-CAERETH-MARA-REUNION-RESUPPLIED-V-DECISION-001",
+      "destination_checkpoint": "D404-1415-CAERETH-ANCESTRAL-SEAT-VISIT-INTENT-V-TRAVEL-DECISION-001",
+      "event": {
+        "event_id": "D404-V-ANCESTRAL-SEAT-VISIT-INTENT-MARA-INDEPENDENT-PROGRESS-001",
+        "accepted": true,
+        "evidence": "V tells companions 'With teleportation we cant exactly take the carriage anymore, but can take the horses. So I traded in the carriage for a bag of holding', then 'I can join a little later, I though you would already be there by now. I can take care of some business at my ancestorial seat before'. D404~14:15 Caereth expedition staging yard. Mara and companions learn of actual coach sale and bag, not new equipment or transfer; Mara appreciates utility and explains Huw outbound six days ago and main 13-person conditional field crew awaiting his expected D406 report, not knowledge of failed remote safety assessment. Mara agrees to continue independent expedition preparation/follow-through and send ordinary word through Elara when ready to depart, subject real dispatch/delivery; Fenar offers to help look after horses, no transfer/assignment or extra feed expense assumed. V expresses intention to visit Vaishnavi ancestral seat before joining later, NOT yet a cast or definitive transport group choice. V's seat key actual conservative expiry D523 valid, helm1/3, LR0/6, return teleport requires actual recharge or another transport. No assumed safe habitation or new information delivered to V about remote work. DM-side actual latest estate records fixed-assets.csv @5615053ab81ee63962ee6ae1b92a4376b7263849 and operational-checkpoint.csv @5f3b9b9a5d7c3d98a7891b6534d4b654b0dd8793: accessible perimeter/route signed, external archive eave protection tested D395, D396–401 pedestrian survey complete, final16mi broken cart route not rebuilt, Crown common path annotation dispatched D401 earliest receipt406, D403 cistern acceptance failed10/DC14, D404 Hessa accepts 16gp corrective inlet/runoff scope delivery405 installation405–406 test407 earliest, not completed. Seat ledger cash0/liabilities0 at D404 partial through11:00; no claim of newly funded or paid work, no automatic authority to spend V cash. Those records are independent owner developments, not yet reported to V. V has option to teleport to accessible exterior approach using one charge with chosen willing creatures within spell limits, no requirement to visit unsafe interior. No new time skip, roll, resource or custody change; same scene awaiting actual V departure decision.",
+        "before": "Reunited party, Mara asks V whether to join now or later.",
+        "after": "V intends later expedition reunion after own ancestral seat business; Mara accepts and offers notice to Elara, no travel/resources/custody changed.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 568,
+      "chunk_index": 441,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001.json",
+      "source_blob": "d13d7e4ab040c4495bfebce97409ea9fac64eacf",
+      "request_id": "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
+      "source_checkpoint": "D404-1415-CAERETH-ANCESTRAL-SEAT-VISIT-INTENT-V-TRAVEL-DECISION-001",
+      "destination_checkpoint": "D407-0810-VAISHNAVI-SEAT-EXTERIOR-V-HORSE-ARRIVAL-001",
+      "event": {
+        "event_id": "D406-WAYFARER-HUW-PARTIAL-REPORT-DELIVERED-001",
+        "accepted": true,
+        "evidence": "Actual timely return13/DC10 and in-person delivery of earlier D401 partial assessment; C/F offer and Mara agrees bounded follow-up, no civilian clearance.",
+        "before": "Huw return and report pending.",
+        "after": "Huw report delivered, limited follow-up planned under existing authority.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 569,
+      "chunk_index": 441,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001.json",
+      "source_blob": "d13d7e4ab040c4495bfebce97409ea9fac64eacf",
+      "request_id": "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
+      "source_checkpoint": "D404-1415-CAERETH-ANCESTRAL-SEAT-VISIT-INTENT-V-TRAVEL-DECISION-001",
+      "destination_checkpoint": "D407-0810-VAISHNAVI-SEAT-EXTERIOR-V-HORSE-ARRIVAL-001",
+      "event": {
+        "event_id": "D407-CAERETH-THREE-NIGHT-LONG-REST-HELM-RECHARGE-001",
+        "accepted": true,
+        "evidence": "D404–407 three safe-city nights, genuine d3=2.",
+        "before": "LR0/6, helm1/3.",
+        "after": "LR completed/reset0, helm3/3, other pools full unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 570,
+      "chunk_index": 441,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001.json",
+      "source_blob": "d13d7e4ab040c4495bfebce97409ea9fac64eacf",
+      "request_id": "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
+      "source_checkpoint": "D404-1415-CAERETH-ANCESTRAL-SEAT-VISIT-INTENT-V-TRAVEL-DECISION-001",
+      "destination_checkpoint": "D407-0810-VAISHNAVI-SEAT-EXTERIOR-V-HORSE-ARRIVAL-001",
+      "event": {
+        "event_id": "D407-MARA-BOUNDED-FOLLOWUP-ADVANCE-DEPARTURE-001",
+        "accepted": true,
+        "evidence": "Actual departure of Mara/C/F/Huw4; three V horses,21 rations and21 feed in companion custody; hires remain, no main phase.",
+        "before": "Party and horses in Caereth, report pending.",
+        "after": "Advance group departed, V retains one horse/7 feed, project funds unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 571,
+      "chunk_index": 441,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001.json",
+      "source_blob": "d13d7e4ab040c4495bfebce97409ea9fac64eacf",
+      "request_id": "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
+      "source_checkpoint": "D404-1415-CAERETH-ANCESTRAL-SEAT-VISIT-INTENT-V-TRAVEL-DECISION-001",
+      "destination_checkpoint": "D407-0810-VAISHNAVI-SEAT-EXTERIOR-V-HORSE-ARRIVAL-001",
+      "event": {
+        "event_id": "D407-OSSENT-REPLY-NOT-YET-DELIVERED-001",
+        "accepted": true,
+        "evidence": "New D405–407 arrival window actual10/DC12 fail.",
+        "before": "Reply outstanding.",
+        "after": "No reply by departure, not rejection.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 572,
+      "chunk_index": 441,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001.json",
+      "source_blob": "d13d7e4ab040c4495bfebce97409ea9fac64eacf",
+      "request_id": "PLAY-REC-D407-MARA-ADVANCE-PARTY-DEPARTS-V-ANCESTRAL-SEAT-TELEPORT-001",
+      "source_checkpoint": "D404-1415-CAERETH-ANCESTRAL-SEAT-VISIT-INTENT-V-TRAVEL-DECISION-001",
+      "destination_checkpoint": "D407-0810-VAISHNAVI-SEAT-EXTERIOR-V-HORSE-ARRIVAL-001",
+      "event": {
+        "event_id": "D407-V-ANCESTRAL-SEAT-TELEPORT-ONE-HORSE-001",
+        "accepted": true,
+        "evidence": "Prior explicit travel plan and actual one-charge associated-object teleport d10093.",
+        "before": "V Caereth, helm3/3.",
+        "after": "V with one horse at accessible ancestral-seat exterior; helm2/3, key rotation pending physical opportunity.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 573,
+      "chunk_index": 442,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-PLAYER-INTERRUPTS-DEPARTURE-TELEPORT-OPTION-001.json",
+      "source_blob": "80a229813a43307eeaaecaee1fc8970ab65ba572",
+      "request_id": "PLAY-REC-D407-PLAYER-INTERRUPTS-DEPARTURE-TELEPORT-OPTION-001",
+      "source_checkpoint": "D407-0810-VAISHNAVI-SEAT-EXTERIOR-V-HORSE-ARRIVAL-001",
+      "destination_checkpoint": "D407-0800-CAERETH-PREDEPARTURE-TELEPORT-LOGISTICS-V-DECISION-001",
+      "event": {
+        "event_id": "D407-PLAYER-INTERRUPTS-ADVANCE-DEPARTURE-AND-VOID-PREMATURE-SEAT-CAST-001",
+        "accepted": true,
+        "evidence": "Exact player interruption 'wait if we need to go ahead, I can teleport out group to be faster' received before the final departure/seat-arrival narration. Honor player agency by stopping immediately before D407~08:00 departures. Supersede D407-MARA-BOUNDED-FOLLOWUP-ADVANCE-DEPARTURE-001 only as to completed departure, and D407-V-ANCESTRAL-SEAT-TELEPORT-ONE-HORSE-001 in full as to cast/charge/location; the premature seat teleport d10093 remains in audit as a void unexecuted-in-fiction result, not a new cast or a roll to reuse for a different destination. Preserve D406 Huw report, actual decisions to attempt bounded follow-up, actual three nights and dawn407 recharge d3=2 to3/3, failed Ossent delivery timing, all prior supplies and coin. D407~08:00 V, Mara, Cirren, Fenar and Huw's four-person group at Caereth staging yard preparing to depart. Three companions have 21 ration-person-days/21 feed-days allocated; V has 7 feed with intended riding horse, all four horses physically still here in V ownership. No actual road travel, horse transfer outside city, new purchase, consumption or Teleport. Existing known Wayfarer associated bronze sighting tube collected D390 valid until570, destination previously visited exterior wayhouse approach, safe physical landing area to be selected, not clearance of interior. Legacy 2014 Teleport caster plus up to eight willing creatures within10ft. Advance group has seven people excluding caster, so V can take all seven and one horse on one cast. Mara independently welcomes offer to save three road/trail days; Huw's team needs no mounts for the bounded exterior inspection and may carry own provisions and portable equipment. Practical proposed arrangement only: V takes own one horse along, drops off all seven at station exterior then teleports with that horse to ancestral seat using valid associated key; the other three horses would remain in Caereth under Elara's established household care until ordinary future transport arrangements, requiring V assent to changed earlier horse plan. Two charges total, leaves one; if insists all four horses and all seven people travel by helm, cannot fit in one cast, requires alternate logistics and extra casts/charge. No new consent from V to extra charge or altered horse custody yet; ask one direct consequential choice. No civilian field team or large tools are included, no main phase start or hazard resolution. Current V resources54/54 HP, HD8/8, MP8/8, Sup4/4, Psi6/6, helm3/3, LR0/6, both stones1/1, purse2340gp6sp6cp. All other pending affairs unchanged; earlier owner reconciliation pending.",
+        "before": "Previous recovery prematurely recorded departure and seat cast, helm2/3.",
+        "after": "V and advance group remain at Caereth departure point, helm3/3; completed report/rest unchanged, extra teleport and modified horse logistics await V.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 574,
+      "chunk_index": 443,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-WAYFARER-ADVANCE-GROUP-TELEPORT-V-JOINS-001.json",
+      "source_blob": "09e2e68f507555c635818b92dfe1f490c1a3c8d4",
+      "request_id": "PLAY-REC-D407-WAYFARER-ADVANCE-GROUP-TELEPORT-V-JOINS-001",
+      "source_checkpoint": "D407-0800-CAERETH-PREDEPARTURE-TELEPORT-LOGISTICS-V-DECISION-001",
+      "destination_checkpoint": "D407-0815-WAYFARER-WAYHOUSE-ADVANCE-GROUP-V-APPROACH-DECISION-001",
+      "event": {
+        "event_id": "D407-V-WAYFARER-ADVANCE-GROUP-TELEPORT-001",
+        "accepted": true,
+        "evidence": "Exact player 'no just go with the party for now until they are ready for the full expedition' in response to proposed group teleport and onward ancestral-seat trip. Interpreted as accepting group teleport with V staying to help, canceling separate seat trip; retain proposed one-horse inclusion and leave remaining three horses with Elara's established household care until actual later arrangements. D407~08:00–08:15 Caereth to known Wayfarer exterior. Mara/Cirren/Fenar and Huw's four experienced clearance personnel willingly participate, one familiar V riding horse led with willing group within10ft, exactly eight creatures besides caster. No civilians or large cargo included. Three other V horses (one riding, two draft) remain healthy under Rethwyn household care, not sold or deployed; associated 21 feed-days held there with horses, seven feed-days with arriving mount; 21 ration-person-days with Mara/C/F for advance party, Huw team own contracted supplies. No invented consumption yet, no new payment. Actual visible genuine receipt bf2e981cadba0da49189e01705c72d8b d10084, associated-object 100% on target from bronze sighting tube taken D390 (valid through570), arrival on previously visited intact west apron near exterior wayhouse A, no interior/guardian teleport, no cast to ancestral seat, void prior d10093 not reused. Helm3/3→2/3, LR0/6 after already completed dawn407 LR; V all other resources unchanged; purse2340gp6sp6cp. Group arrives ~08:15, saves normal three-day road/trail transit. Huw brings actual D406 partial report/sketch, Mara annotated folio copy, ordinary small equipment and supplies; thirteen conditional field hires, heavy project equipment and transport staging remain Caereth. Mara marvels at exterior and voluntarily takes documentation and horse-care position with protective shelter on west apron while assessing route with others; mount held safely there, no riding/combat training claim, no new camp night. Huw proposes working approach to archive, avoiding freight cavern and unverified water unless necessary. Site source prep/dm-only/dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8. Visible original west shelter, upper terrace path120ft, upper bridge gap10ft and surviving lower stairs, southern lower waterworks path180ft. No new enemy contact, initiative, concealed knowledge, movement, hazard test, combat, structural certification or paid120gp clearance handoff; prior surviving threat facts unchanged. V can choose bounded approach; main 21-day survey not begun, fund865.30gp intact. Existing anchor tube retained, refresh only on physical departure after actual suitable exchange; no new object presumed. Elara remains Caereth, no substantive Ossent reply yet; D407 state supersedes D404 and canceled prior seat trip. Full owner synchronization remains pending.",
+        "before": "D407 predeparture Caereth helm3/3, all four horses there, Huw report delivered.",
+        "after": "V and seven willing people plus one horse teleported to Wayfarer exterior, helm2/3; three horses and21 feed remain Caereth, V stays with advance party, no clearance or second cast.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 575,
+      "chunk_index": 444,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-WAYFARER-LOWER-ROUTE-BOUNDED-CLEARANCE-HANDOFF-001.json",
+      "source_blob": "192b5fa121485793512799eef2d088bc63843625",
+      "request_id": "PLAY-REC-D407-WAYFARER-LOWER-ROUTE-BOUNDED-CLEARANCE-HANDOFF-001",
+      "source_checkpoint": "D407-0815-WAYFARER-WAYHOUSE-ADVANCE-GROUP-V-APPROACH-DECISION-001",
+      "destination_checkpoint": "D407-0915-WAYFARER-BOUNDED-SAFE-ACCESS-MAIN-MOBILIZATION-READY-V-DECISION-001",
+      "event": {
+        "event_id": "D407-WAYFARER-LOWER-ROUTE-BOUNDED-ACCESS-HANDOFF-001",
+        "accepted": true,
+        "evidence": "Exact V acceptance 'ok sound good to me Cirren' authorizes following Cirren's proposed reverse lower route, checking waterworks before proceeding, consistent with V's explicit stay until ready for full expedition. D407~08:15–09:15 Wayfarer's Station. Mara remains at safe west apron A with V's horse and one of Huw's four personnel for exterior watch; V, Cirren, Fenar, Huw and two of his personnel follow known 180ft southern service path to C west entrance, no creature attack or uncertain footing while moving carefully. Actual visible verification of persistent D389 outlet left open (prior accepted PLAY-REC-D389-WATERWORKS-DRAINED-WAYHOUSE-SURVEY-001) and dry accessible stone ledges, no newly invented refill or interference; lower sump remains isolated, W1 alive in sump below walkway reach, not killed, no entry into water or new positive identification by V. Use north/west dry ledges via east staircase C(85,45), ascend 30ft through enclosed60ft stair to D(10,0). Existing guardian destroyed on D389 remains inactive, no new occupant, no new treasure or research disclosure. Huw and Cirren conduct actual bounded route assessment with meaningful firsthand route/diagram assistance, inspect dry route, retreat path, stair and accessible archive workroom, identify crossings and exclusions. Genuine visible Python secrets receipt f95ef3f167d848ee3779c2d4413ce1c7, Huw +3 advantage d20 faces19,12 keep19+3=22 vs predeclared DC12, successful documented limited hazard-access handoff. Safe work access limited to A west apron, marked southern path, dry C ledges clear of sump, C-D stair and accessible archive workroom; maintain open drain, keep crew away from water/sump, broken upper B bridge/approach and deeper E freight cavern; existing freight grate/threshold and upper entrance marked as excluded, no new structural barrier or seal invented. Actual walkthrough confirms withdrawal route; no claim protection against all future incursions/phase movement, no arbitrary extra enemies, no guarantee entire ruin or entire route permanently safe. Use already budgeted watch lead and guards during field work to monitor access/exclusions and changing conditions; engineer Gethin assesses structural work limits on arrival before heavy works, ordinary task within existing plan not new quest gate. Huw returns with V/C/F and two personnel to A, prepares and delivers signed bounded route sketch/hazard handoff to Mara, who accepts under previously contracted clearance/containment terms and actual work plan. Mara pays remaining120gp to Huw once from separate project fund865.30->745.30gp (665.30 field baseline +80 contingency), not V personal purse; total Huw 160gp fully paid, own team travel/provisions covered, no ongoing new hired guard obligation. Huw offers to carry signed route report back to Caereth to release conditional main survey crew and notify staging contacts; actual departure/delivery not yet made, no new fee. Mara wants to begin nonintrusive exterior documentation while awaiting main crew, retain director authority; formal 21-day survey/stabilization field phase with 13 hired workers and hired transport remains not yet mobilized, no new wages, food purchase, new charter/final deed or expenditure. Three other V horses and21 feed-days remain Caereth, arriving horse7 feed-days and21 ration-person-days with advance companions unchanged, no daily allocation yet. V and companions all return together to A west apron ~09:15, no damage, spell/feature expenditure, rest, cast or new supplies; V8 HP54/54 HD8/8 MP8/8 Sup4/4 Psi6/6 AC19, C7 HP59/59 slots4/3/3/1 CD2/2, F7 HP68/68 Rage4/4 Shift3/3 MP7/7, helm2/3 LR0/6 stones1/1, V purse2340gp6sp6cp. Main expedition ready for actual mobilization on report arrival with bounded working scope; V chooses next action. Exact prep dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8, no surviving creature death/movement assumed, no whole-site certification. Earlier owner synchronization pending.",
+        "before": "Huw partial report, no confirmed civilian work access, fund865.30gp, 120gp contract balance conditional.",
+        "after": "Actual marked dry lower approach to archive traversed and signed bounded handoff accepted by Mara, excluded hazard areas remain, Huw120gp balance paid from project fund745.30gp; main expedition can mobilize on actual notice, not yet deployed.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 576,
+      "chunk_index": 445,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAERETH-RETURN-DELIVER-CLEARANCE-MOBILIZATION-ORDER-001.json",
+      "source_blob": "2f8279fb9de78a17aef6d321edaf2cb28bd50660",
+      "request_id": "PLAY-REC-D407-CAERETH-RETURN-DELIVER-CLEARANCE-MOBILIZATION-ORDER-001",
+      "source_checkpoint": "D407-0915-WAYFARER-BOUNDED-SAFE-ACCESS-MAIN-MOBILIZATION-READY-V-DECISION-001",
+      "destination_checkpoint": "D407-1045-CAERETH-CLEARANCE-REPORT-DELIVERED-MAIN-CREW-MOBILIZING-V-DECISION-001",
+      "event": {
+        "event_id": "D407-V-HUW-TEAM-HORSE-CAERETH-RETURN-001",
+        "accepted": true,
+        "evidence": "Exact V offer 'Great, I could return to Caereth and tell the other to start the expedition if you want. Save you the trip.' Mara voluntarily accepts the conditional offer, which V fulfills via one ordinary helm cast back to Caereth, not a further trip to ancestral seat. D407~09:15–10:45. Mara remains on Wayfarer A/approved bounded safe working route with Cirren and Fenar, their 21 ration-days retained, no new field research result or day consumed yet. She hands V Huw's signed clearance/sketch and her written direction to Gethin and previously confirmed hires to activate main 21-day field plan within existing cap and exact safety exclusions; V conveys her instructions, not usurping director role. Huw and all three fellow specialists willingly accept V's offer of return with him, contract already fully paid160gp, no new fee or forced hire; their own equipment/provisions remain theirs. V takes his one riding horse and7 feed with him (other three horses and21 feed already at Rethwyn city residence); all five willing creatures besides caster within10ft, no extra cargo as independent object. Before departure routine standing anchor exchange checked; no verified suitable second detached bronze tube available at hand, retain original D390 tube valid through570 and Mara may set aside a genuine spare if found without dismantling protected historic instruments, no false exchange/refresh. Actual visible secrets receipt d2fa3cc24be062bf0c52261d061b7587 d10075, known permanent royal Caereth arrival circle all results on target, helm2→1/3. Arrive safely with all five; ordinary identity/credentials check by familiar royal arrival guards, V explains authorized visitor group and horse, no new fee, incident or special general access. Huw/team depart freely to their own affairs after thanks. V delivers actual signed report and mobilization instruction to Gethin at protected staging yard ~10:45; Gethin accepts in-person actual notice and begins ordinary loading, supplier/hire confirmations, crew assembly and route/exclusion briefing under Mara's prior authorization. Thirteen previously conditional field hires receive mobilization direction through their lead; no unplanned hire. Gethin plans to depart with crew/contracted wagon and pack animals D408 morning subject actual readiness, estimated site D410 by existing three-day journey, not actual departure/arrival yet. Mara's existing budget745.30gp remains unchanged as total project cash; written authorization for previously quoted food and transport payments and wages, no new actual payment, cash transfer, signed new terms or duplicated provisions claimed. Huw's 120gp already settled at prior checkpoint. No guarantee additional horse conveyance, actual new deed, structural acceptance or restored station; Mara/C/F may document within safe scope while awaiting crew. V now in Caereth staging yard with own horse, all four horses now in Caereth; V personal purse2340gp6sp6cp, 28 feed animal-days here (7 V horse,21 household), personal/shared 21 ration-days remain with three companions at station; LR0/6, V HP54/54 HD8/8 MP8/8 Sup4/4 Psi6/6, helm1/3, stones1/1. No new rest or offscreen Crown reply; D407 morning prior failed diplomatic timing stands. Await V next choice; no automatic ancestral-seat teleport or date advancement. Earlier full owner synchronization remains pending.",
+        "before": "V, Mara/C/F, Huw team and one horse at Wayfarer; helm2/3.",
+        "after": "V/Huw team/horse returned Caereth via known circle, helm1/3; Mara/C/F remain station; all horses Caereth; no other resource change.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 577,
+      "chunk_index": 445,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAERETH-RETURN-DELIVER-CLEARANCE-MOBILIZATION-ORDER-001.json",
+      "source_blob": "2f8279fb9de78a17aef6d321edaf2cb28bd50660",
+      "request_id": "PLAY-REC-D407-CAERETH-RETURN-DELIVER-CLEARANCE-MOBILIZATION-ORDER-001",
+      "source_checkpoint": "D407-0915-WAYFARER-BOUNDED-SAFE-ACCESS-MAIN-MOBILIZATION-READY-V-DECISION-001",
+      "destination_checkpoint": "D407-1045-CAERETH-CLEARANCE-REPORT-DELIVERED-MAIN-CREW-MOBILIZING-V-DECISION-001",
+      "event": {
+        "event_id": "D407-WAYFARER-MAIN-CREW-CLEARANCE-MOBILIZATION-NOTICE-001",
+        "accepted": true,
+        "evidence": "Exact V offer 'Great, I could return to Caereth and tell the other to start the expedition if you want. Save you the trip.' Mara voluntarily accepts the conditional offer, which V fulfills via one ordinary helm cast back to Caereth, not a further trip to ancestral seat. D407~09:15–10:45. Mara remains on Wayfarer A/approved bounded safe working route with Cirren and Fenar, their 21 ration-days retained, no new field research result or day consumed yet. She hands V Huw's signed clearance/sketch and her written direction to Gethin and previously confirmed hires to activate main 21-day field plan within existing cap and exact safety exclusions; V conveys her instructions, not usurping director role. Huw and all three fellow specialists willingly accept V's offer of return with him, contract already fully paid160gp, no new fee or forced hire; their own equipment/provisions remain theirs. V takes his one riding horse and7 feed with him (other three horses and21 feed already at Rethwyn city residence); all five willing creatures besides caster within10ft, no extra cargo as independent object. Before departure routine standing anchor exchange checked; no verified suitable second detached bronze tube available at hand, retain original D390 tube valid through570 and Mara may set aside a genuine spare if found without dismantling protected historic instruments, no false exchange/refresh. Actual visible secrets receipt d2fa3cc24be062bf0c52261d061b7587 d10075, known permanent royal Caereth arrival circle all results on target, helm2→1/3. Arrive safely with all five; ordinary identity/credentials check by familiar royal arrival guards, V explains authorized visitor group and horse, no new fee, incident or special general access. Huw/team depart freely to their own affairs after thanks. V delivers actual signed report and mobilization instruction to Gethin at protected staging yard ~10:45; Gethin accepts in-person actual notice and begins ordinary loading, supplier/hire confirmations, crew assembly and route/exclusion briefing under Mara's prior authorization. Thirteen previously conditional field hires receive mobilization direction through their lead; no unplanned hire. Gethin plans to depart with crew/contracted wagon and pack animals D408 morning subject actual readiness, estimated site D410 by existing three-day journey, not actual departure/arrival yet. Mara's existing budget745.30gp remains unchanged as total project cash; written authorization for previously quoted food and transport payments and wages, no new actual payment, cash transfer, signed new terms or duplicated provisions claimed. Huw's 120gp already settled at prior checkpoint. No guarantee additional horse conveyance, actual new deed, structural acceptance or restored station; Mara/C/F may document within safe scope while awaiting crew. V now in Caereth staging yard with own horse, all four horses now in Caereth; V personal purse2340gp6sp6cp, 28 feed animal-days here (7 V horse,21 household), personal/shared 21 ration-days remain with three companions at station; LR0/6, V HP54/54 HD8/8 MP8/8 Sup4/4 Psi6/6, helm1/3, stones1/1. No new rest or offscreen Crown reply; D407 morning prior failed diplomatic timing stands. Await V next choice; no automatic ancestral-seat teleport or date advancement. Earlier full owner synchronization remains pending.",
+        "before": "Bounded clearance delivered Mara, main crew waiting in Caereth.",
+        "after": "Gethin actually receives report and director's instruction, main crew starts preparation for intended D408 departure; no actual departure, wages, expenses or field clock yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 578,
+      "chunk_index": 446,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-MAIN-EXPEDITION-THREE-PARTY-HORSES-DELIVERY-ORDER-001.json",
+      "source_blob": "e844de25b85f1850c17dcbe348b91c8285483891",
+      "request_id": "PLAY-REC-D407-MAIN-EXPEDITION-THREE-PARTY-HORSES-DELIVERY-ORDER-001",
+      "source_checkpoint": "D407-1045-CAERETH-CLEARANCE-REPORT-DELIVERED-MAIN-CREW-MOBILIZING-V-DECISION-001",
+      "destination_checkpoint": "D407-1100-CAERETH-EXPEDITION-THREE-HORSE-TRANSPORT-ORDER-V-DECISION-001",
+      "event": {
+        "event_id": "D407-V-THREE-COMPANION-HORSES-EXPEDITION-TRANSPORT-ORDER-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'tell the expedition to take our three horses to Mara Fenar and Cirren' D407~10:45–11:00 Caereth protected expedition staging yard. V directs Gethin to bring the three V-owned horses reserved for Mara, Fenar and Cirren (one established riding horse, two former coach draft horses with fitted riding saddles/bits/bridles, riding training not yet tested) with the previously authorized main expedition. Gethin accepts ordinary transport and animal-care responsibility, arranges their collection from the Rethwyn household before planned D408 departure, with their existing tack and allocated21 feed animal-days. The existing two pack handlers will coordinate leading the horses as needed and keep them safe at the roadhead if the final trail is unsuitable; no extra hired staff, payment, new transport or riding proficiency guaranteed. They are additional party mounts, not substitutions for contracted wagon team or pack mules. On actual arrival, deliver to Mara/C/F in agreed safe camp or protected trailhead custody as appropriate. No permanent transfer of ownership, compulsory mounted use or premature delivery. V retains his original riding horse and7 feed animal-days. All four horses and28 feed animal-days remain physically Caereth as of this instruction; three horses and21 feed-days reserved for expedition, no consumption or new expenditure yet. Main expedition intended departure D408 morning and arrival D410 remain conditional on actual mobilization/travel. Project fund745.30gp, V purse2340gp6sp6cp, helm1/3, LR0/6, both stones1/1, all character resources unchanged. Mara/C/F at Wayfarer approved safe work scope with21 ration-days. No new departure, cast, rest, survey outcome or other news. V next action in Caereth ~11:00. Earlier full owner sync remains pending.",
+        "before": "Main expedition mobilizing, all four horses in Caereth, no agreed companion-horse conveyance.",
+        "after": "Gethin accepts three-horse delivery order, existing tack and21 feed-days allocated, V retains one horse and7 feed-days; no physical departure, arrival or expense yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 579,
+      "chunk_index": 447,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-TOWER-TELEPORT-KEY-ROTATION-CAUL-ROAD-FALLEN-TREE-001.json",
+      "source_blob": "ab86eef2674ff62cd874a0096c61ad6eda2fdc07",
+      "request_id": "PLAY-REC-D407-TOWER-TELEPORT-KEY-ROTATION-CAUL-ROAD-FALLEN-TREE-001",
+      "source_checkpoint": "D407-1100-CAERETH-EXPEDITION-THREE-HORSE-TRANSPORT-ORDER-V-DECISION-001",
+      "destination_checkpoint": "D407-1410-WESTERN-TOWER-CAUL-ROAD-FALLEN-TREE-V-DECISION-001",
+      "event": {
+        "event_id": "D407-V-TELEPORT-WESTERN-CUSTOMS-TOWER-KEY-ROTATION-001",
+        "accepted": true,
+        "evidence": "Exact V direction 'I will actually teleport to to the Tower, then ride to Lady Caul' D407~11:00. Cancels intended immediate ancestral seat visit, authorizes V plus one familiar riding horse to Western Customs Tower and onward normal mounted journey to Lady Ysendre Caul's mansion, no new fee, speech, business commitment or unchosen encounter approach. Three other horses and allocated21 feed-days remain in Caereth for Gethin's expedition collection/departure D408. Valid Western Tower key originally physically removed D336, conservative expiry516 (D397 key correction @1c9c0e422be5e203b422e5dec9e3872565767123); both within10ft willing, genuine visible receipt37d611f481a9de560e6b5786b479edb7 d10084 associated-object on target, helm1/3→0/3. Arrive ~11:15 at previously visited safe Tower courtyard; Voss welcomes V. Ordinary staffed station key custody from D335 keys/handover @3692d8cd2c027c245dcb153e1dc78f632cb0606f: Voss has an alternate ordinary key kept in the functioning station's duty key set, confirms it belongs to this Tower; actual no-fee physical exchange under standing D397 rule, previously carried key WESTERN-TOWER-ANCHOR-KEY-A returned locally, different local key B taken and physically removed on departure D407~11:30, new expiry D587, no new title, manufactured key, cash or remote refresh. No material estate update or meeting beyond greeting/key exchange, no new V spending. Latest owner Tower ledger D404 partial not presented as D407 actual. Ride familiar Tower–Caul 12 rough miles/8h normal difficult-terrain pace per actual D334/D335 route @83df8ec52b07fd988ce4a1e8843e8396b475ffb7/@3692d8cd2c027c245dcb153e1dc78f632cb0606f and rules-travel-communication.md @2a659c1281438e3c65ebf3cfa27976fe68d6d048; normal riding mount does not automatically increase sustained rough terrain travel speed. Single-day leg cap1, remote wilderness day1–40; genuine same receipt d10029 triggers, separate receipt76b20a57a2445beb54c2d35ce2f35f4b category72 environmental. Non-creature situation table from random-encounter-catalogue.md @e69e19826525cb51eb4df005204aee027ab63220. Reviewed six actual prior situations D390 occupied coerced labor camp (not contract dispute redo; @6a3bfaeabd0cb5f426db40477daaec14d909520b), D384 mercenary contract confrontation @10f953fb9d3c8e54510980513fdf65e831af5dd2, D375 deceptive Eblis @72de051973b1a30e85d5167a4b3fc3d091dd49a4, D372 road overflow @8da894d485e34458ab94d1e50d56a273088a0e0f, D366 elk herd crossing pasture and D364 goblin hunters following game @0dc371f0ca6e2c2b4074860bdc92845e3fb543c6. Context western Ossent upland hill/woodland, rocky established rough road. Predeclared local hazard range01–25 fresh rockfall,26–45 fallen tree,46–65 subsided outer edge,66–85 damaged dry-gully crossing,86–100 loose scree; d6 position times2mi. Genuine receipt93bd4da7db49b1f55df09f066626bd9e hazard32 fallen tree, distance d6=2 =>4 miles into12mi journey; approx D40714:10, V on horse stopped safely short of fresh fallen mature tree across narrow rough track. Tree spans route, trunk approximately3ft high at road center, tangled branches extend downslope; upslope rough wooded shoulder visibly provides a potential bypass if V dismounts and leads horse carefully, modest delay estimate20–30min, no arbitrary combat, no unverified person or deliberate sabotage, no new creature roster. Narrow direct over-trunk crossing may risk horse footing; no automatic Athletics/Animal Handling check or failure before V chooses approach. Present actionable choice, no forced V dismount, jump, detour or damage. Actual road consumed/allocated one horse-feed animal-day from V's7→6 for D407, no ration V Reborn, companions'21 ration/21 feed Caereth allocations unchanged until separate actual day-use evidence. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 all other resources unchanged, helm0/3, LR0/6, stones1/1, purse2340gp6sp6cp. No completed Caul arrival, audience, new rest, new news or further offscreen project result; remaining8 rough miles after obstacle, ~5h20 plus actual delay. Day encounter cap used. All prior pending estate, diplomatic and expedition affairs intact. Full owner sync remains pending.",
+        "before": "V Caereth, helm1/3, original Tower key expiry516.",
+        "after": "V and riding horse at Tower, helm0/3, exchanged physical key, departed D407 with alternate B expiry587.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 580,
+      "chunk_index": 447,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-TOWER-TELEPORT-KEY-ROTATION-CAUL-ROAD-FALLEN-TREE-001.json",
+      "source_blob": "ab86eef2674ff62cd874a0096c61ad6eda2fdc07",
+      "request_id": "PLAY-REC-D407-TOWER-TELEPORT-KEY-ROTATION-CAUL-ROAD-FALLEN-TREE-001",
+      "source_checkpoint": "D407-1100-CAERETH-EXPEDITION-THREE-HORSE-TRANSPORT-ORDER-V-DECISION-001",
+      "destination_checkpoint": "D407-1410-WESTERN-TOWER-CAUL-ROAD-FALLEN-TREE-V-DECISION-001",
+      "event": {
+        "event_id": "D407-TOWER-CAUL-ROAD-FALLEN-TREE-ENCOUNTER-001",
+        "accepted": true,
+        "evidence": "Exact V direction 'I will actually teleport to to the Tower, then ride to Lady Caul' D407~11:00. Cancels intended immediate ancestral seat visit, authorizes V plus one familiar riding horse to Western Customs Tower and onward normal mounted journey to Lady Ysendre Caul's mansion, no new fee, speech, business commitment or unchosen encounter approach. Three other horses and allocated21 feed-days remain in Caereth for Gethin's expedition collection/departure D408. Valid Western Tower key originally physically removed D336, conservative expiry516 (D397 key correction @1c9c0e422be5e203b422e5dec9e3872565767123); both within10ft willing, genuine visible receipt37d611f481a9de560e6b5786b479edb7 d10084 associated-object on target, helm1/3→0/3. Arrive ~11:15 at previously visited safe Tower courtyard; Voss welcomes V. Ordinary staffed station key custody from D335 keys/handover @3692d8cd2c027c245dcb153e1dc78f632cb0606f: Voss has an alternate ordinary key kept in the functioning station's duty key set, confirms it belongs to this Tower; actual no-fee physical exchange under standing D397 rule, previously carried key WESTERN-TOWER-ANCHOR-KEY-A returned locally, different local key B taken and physically removed on departure D407~11:30, new expiry D587, no new title, manufactured key, cash or remote refresh. No material estate update or meeting beyond greeting/key exchange, no new V spending. Latest owner Tower ledger D404 partial not presented as D407 actual. Ride familiar Tower–Caul 12 rough miles/8h normal difficult-terrain pace per actual D334/D335 route @83df8ec52b07fd988ce4a1e8843e8396b475ffb7/@3692d8cd2c027c245dcb153e1dc78f632cb0606f and rules-travel-communication.md @2a659c1281438e3c65ebf3cfa27976fe68d6d048; normal riding mount does not automatically increase sustained rough terrain travel speed. Single-day leg cap1, remote wilderness day1–40; genuine same receipt d10029 triggers, separate receipt76b20a57a2445beb54c2d35ce2f35f4b category72 environmental. Non-creature situation table from random-encounter-catalogue.md @e69e19826525cb51eb4df005204aee027ab63220. Reviewed six actual prior situations D390 occupied coerced labor camp (not contract dispute redo; @6a3bfaeabd0cb5f426db40477daaec14d909520b), D384 mercenary contract confrontation @10f953fb9d3c8e54510980513fdf65e831af5dd2, D375 deceptive Eblis @72de051973b1a30e85d5167a4b3fc3d091dd49a4, D372 road overflow @8da894d485e34458ab94d1e50d56a273088a0e0f, D366 elk herd crossing pasture and D364 goblin hunters following game @0dc371f0ca6e2c2b4074860bdc92845e3fb543c6. Context western Ossent upland hill/woodland, rocky established rough road. Predeclared local hazard range01–25 fresh rockfall,26–45 fallen tree,46–65 subsided outer edge,66–85 damaged dry-gully crossing,86–100 loose scree; d6 position times2mi. Genuine receipt93bd4da7db49b1f55df09f066626bd9e hazard32 fallen tree, distance d6=2 =>4 miles into12mi journey; approx D40714:10, V on horse stopped safely short of fresh fallen mature tree across narrow rough track. Tree spans route, trunk approximately3ft high at road center, tangled branches extend downslope; upslope rough wooded shoulder visibly provides a potential bypass if V dismounts and leads horse carefully, modest delay estimate20–30min, no arbitrary combat, no unverified person or deliberate sabotage, no new creature roster. Narrow direct over-trunk crossing may risk horse footing; no automatic Athletics/Animal Handling check or failure before V chooses approach. Present actionable choice, no forced V dismount, jump, detour or damage. Actual road consumed/allocated one horse-feed animal-day from V's7→6 for D407, no ration V Reborn, companions'21 ration/21 feed Caereth allocations unchanged until separate actual day-use evidence. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 all other resources unchanged, helm0/3, LR0/6, stones1/1, purse2340gp6sp6cp. No completed Caul arrival, audience, new rest, new news or further offscreen project result; remaining8 rough miles after obstacle, ~5h20 plus actual delay. Day encounter cap used. All prior pending estate, diplomatic and expedition affairs intact. Full owner sync remains pending.",
+        "before": "V at Tower ready to ride toward Caul, seven feed-days.",
+        "after": "V traveled four of twelve rough miles, feed6 after one day allocation, stopped safely before fallen tree; next obstacle approach decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 581,
+      "chunk_index": 448,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-ROAD-TREE-LEVER-CLEARANCE-FAILED-001.json",
+      "source_blob": "abe124038945798d0022cb16846360934038aa1e",
+      "request_id": "PLAY-REC-D407-CAUL-ROAD-TREE-LEVER-CLEARANCE-FAILED-001",
+      "source_checkpoint": "D407-1410-WESTERN-TOWER-CAUL-ROAD-FALLEN-TREE-V-DECISION-001",
+      "destination_checkpoint": "D407-1430-CAUL-ROAD-FALLEN-TREE-CLEARANCE-FAILED-V-DECISION-001",
+      "event": {
+        "event_id": "D407-V-FALLEN-TREE-LEVER-CLEARANCE-FAILED-001",
+        "accepted": true,
+        "evidence": "Exact V choice 'Clear the obstruction.' D407~14:10–14:30 at the fallen mature tree four rough miles from Tower on the Caul road. Ordinary no-resource attempt: dismount, secure horse away from obstruction, use stout fallen branch as improvised lever and existing V 50ft rope for positioning, attempt to pivot loose end downslope enough for single-lane passage instead of lifting entire trunk. Predeclared Athletics STR−2+PB3+attuned Luckstone1=+2 vs DC15 for feasible lever clearance, 20 minutes; failure leaves obstruction, no forced crossing or damage. Actual Python secrets receipt4b6abfb74cd1af07a98c73b57e1579df d20 face3+2=5 fail. Trunk barely budges; lower branches wedged in surrounding trees. Rope remains intact, recoverable with ordinary handling; no horse injury, loss or new equipment, no MP/Psi/other resource use, no automatic Psi-Bolstered Knack or new roll. V still stopped at obstruction, horse safely secured, uphill bypass remains visible 20–30min option, can select materially different method or resource use. Eight rough miles remain, ordinary pace about5h20 beyond actual clearing/bypass time. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 and all other counters unchanged, helm0/3 LR0/6 stones1/1 feed6 (D407 already allocated), purse2340gp6sp6cp. No new road encounter, Caul arrival, message or offscreen time skip. Earlier owner sync backlog pending.",
+        "before": "D40714:10 mounted before fallen tree, V chooses clearance.",
+        "after": "D40714:30 ordinary lever/rope attempt failed, road still blocked; horse safe, no damage or resource change; V chooses next method.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 582,
+      "chunk_index": 449,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-ROAD-BYPASS-MANSION-ARRIVAL-AUDIENCE-001.json",
+      "source_blob": "8db62837ec588508c59bcfb5f1ce9ea0a66bc046",
+      "request_id": "PLAY-REC-D407-CAUL-ROAD-BYPASS-MANSION-ARRIVAL-AUDIENCE-001",
+      "source_checkpoint": "D407-1430-CAUL-ROAD-FALLEN-TREE-CLEARANCE-FAILED-V-DECISION-001",
+      "destination_checkpoint": "D407-2015-CAUL-MANSION-RECEIVING-ROOM-V-DECISION-001",
+      "event": {
+        "event_id": "D407-V-CAUL-ROAD-BYPASS-MANSION-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact V choice 'Ok go around' accepts previously observed uphill bypass after failed tree lever attempt. D407~14:30–14:55 recover original intact50ft rope and safely lead familiar riding horse at walking pace around fallen tree through visibly passable upslope woodland; choose ordinary stable footing without attempt to move trunk, jump horse, cross exposed downslope edge or expend limited abilities. No uncertain gate or damage from carefully using already established reasonable bypass, no additional dice. Tree remains obstructing narrow main track; not repaired, no message or road crew dispatched yet. Remount beyond obstruction and complete remaining8 rough miles at previously established normal difficult-terrain rate (~5h20), arrive Lady Ysendre Caul's mansion ~20:15 D407. Actual whole journey nominal8h plus25min bypass and20min nontravel lever effort; no completed additional forced-march hour, no exhaustion check; day's single random environmental encounter already resolved, no second occurrence. D407 feed allocated earlier7→6, no duplicate food/feed debit. Gatekeeper of established manor (prior actual visit D334–335 and fixed manor layout prep/dm-only/ashen-regency-field-operations-dm-only.md @409bf7637ccdfeeccf211edb5f3bc9231554a212) recognizes V as prior welcomed visitor, calls for ordinary horse care, admits V as welcomed guest and escorts to receiving room after dark. Ysendre independently receives V warmly in crimson dress, offers seating by fireplace and asks what brings him here. Preserve her independent interests and established former court service, previous cooperative aspirations and proposed regional remit; no automatic accepted oversight, new allegiance, program report, peer correspondence, formal appointment, ownership/title, new access to private archive, coercion, Charm, expense or rest. No V speech/actions beyond chosen travel and ordinary meeting. Horse safely at manor stabling under routine offered hospitality, no additional fee or overnight completed. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 etc, helm0/3 LR0/6, both stones1/1, feed6, purse2340gp6sp6cp. Mara/C/F remain at Wayfarer, main crew planned D408 mobilization with three horses, project745.30gp unchanged; no new distant outcome or received diplomatic response claimed during this afternoon. D407~20:15 V at Caul receiving room with Lady Ysendre, next V speech/action. Earlier full owner sync backlog pending.",
+        "before": "D407~14:30 stopped safely at tree;8 rough miles remain.",
+        "after": "D407~20:15 V arrives with horse at Caul manor, safe bypass completed, rope retained; Ysendre receives him and awaits speech; no damage, charge, payment, rest or additional feed debit.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 583,
+      "chunk_index": 450,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-ANCESTRAL-SEAT-INVITATION-ACCEPTED-001.json",
+      "source_blob": "145b4b02ab74507b0e90817920ebd6292654f2f2",
+      "request_id": "PLAY-REC-D407-CAUL-ANCESTRAL-SEAT-INVITATION-ACCEPTED-001",
+      "source_checkpoint": "D407-2015-CAUL-MANSION-RECEIVING-ROOM-V-DECISION-001",
+      "destination_checkpoint": "D407-2020-CAUL-ANCESTRAL-SEAT-VISIT-INVITATION-ACCEPTED-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-VOLUNTARY-ANCESTRAL-SEAT-VISIT-INVITATION-ACCEPTED-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'We found my ancestral seat a few weeks ago and are in the process of restoring it. If you wish, I would love to have you look through the remains and tell me its hidden history. I would have to remain here for three days and then we would be able to go there immediately. I've been able to acquire a rather powerful relic of teleportation to do so'. D407~20:15–20:20 Caul receiving room. Ysendre learns actual recovery/restoration effort and existence of a powerful teleportation relic from V directly, not item precise mechanics, financing, charge count, other anchors, site access details or proof of final deed. Prior actual firsthand historical approach sketch D334 @6d2eadf0daefa739c19db08c43f5958fc8475280 and voluntary expressed wish to see recovered seat @a5f557ffc96902bdfcd10ea1b8b8b90fcb798b39 inform her genuine emotional response. She is visibly moved, recalls attending the old court and agrees to a voluntary brief visit to the seat to help interpret surviving features/records, distinguishing personal memories from uncertainty; no promised revelation, invented historical event, automatic access to unsafe guardian area, confiscation, title, permanent departure, fealty or new job. She offers V three nights of complimentary guest hospitality and horse care, instructs her established household/castellan to reserve protected occupied guest quarters with ordinary guard coverage, no demand or intrusive feeding, voluntary agreed privacy. Specific prospective DM rest ruling for this stay: given prior peaceful departure, ongoing accepted guest relationship, and newly explicit guarded guest arrangements, count genuinely undisturbed nights here as secure staffed household 2 weighted LR units/night, comparable to D238–241 Rethwyn secure-estate rule in rules-combat-recovery.md @62ceb7e6ffd5d0c396256e23402e9198a113a623. This is a current conditional secure-hospitality assessment, not a blanket rule for all Caul stays or retroactive reclassification of actual D334→335 wilderness-weight1 night. If three qualifying nights D407→408→409→410 actually pass, LR completes D410 dawn and attuned helm recharges actual d3 capped3, no recharge now. Caul independently asks that any exterior arrival occur after nightfall because of her actual established vampiric sunlight limitation; proposed visit D410 after dusk conditional on rest/recharge and V's eventual actual cast to valid seat anchor, no forced daylight exposure, no new charge or trip. V retains choice of one horse, actual travel group and any further conversations. No downtime completed yet, no dice, spending, new knowledge of latest estate results, offscreen deployment or received correspondence assumed. D407~20:20 V and Ysendre in manor receiving room, current HP54/54 helm0/3 LR0/6, feed6, purse2340gp6sp6cp, other stats and pending affairs unchanged. Await further conversation or V's explicit stay/time advance; full owner sync pending.",
+        "before": "Ysendre welcomes V and asks reason for visit.",
+        "after": "Ysendre learns seat found/relic acquired and accepts temporary historical visit after safe overnight rest/recharge and dark arrival; offers guarded guest hospitality, current specific conditional two-unit rest classification; no completed rest or travel.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 584,
+      "chunk_index": 451,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-COURT-PEERS-NATURES-MEETING-OFFER-001.json",
+      "source_blob": "aabfb78141362c40c5c20a476df418dfd09e253f",
+      "request_id": "PLAY-REC-D407-CAUL-COURT-PEERS-NATURES-MEETING-OFFER-001",
+      "source_checkpoint": "D407-2020-CAUL-ANCESTRAL-SEAT-VISIT-INVITATION-ACCEPTED-V-DECISION-001",
+      "destination_checkpoint": "D407-2035-CAUL-COURT-PEER-NATURES-MEETING-OPTIONS-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-COURT-PEERS-UNDDEAD-NATURES-AND-INTRODUCTION-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact V question 'While I'm here, I wanted to ask about the what has become of the Silver Court, the other two figures that Caul as mentioned that I should be meeting with? How to arrange a meeting and what should I expect from it?' D407~20:20–20:35 in Caul receiving room. Caul recounts dissolution/scattering of the original Court and surviving custodians' differing aspirations and independence. Builds on D334 actual court testimony @8aa20007d96f8e020cb4b58d61724400f804f656, peer disclosure @a5f557ffc96902bdfcd10ea1b8b8b90fcb798b39 and demeanor account @2cc5ce19b8fd3ddd4843ed64a09da0b4fae9a898. Because V specifically asks how to meet peers and what to expect, Ysendre voluntarily discloses their actual undead natures to V as practical informed precautions and a trust-building gesture before introductions: Pale Chancellor is a lich, learned jurist/occult archivist, courteous, transactional, may have genuine dynastic records; Amber Exarch is a mummy lord, preserved ancient priest-ruler, proud, interested in sacred rights/treaties, may know relevant religious relations. Source fixed truth prep/dm-only/long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223, lines138–145. Testimony, not direct observation or proof of records' exact contents. Both joined remnants after collapse, not former sworn servants by default; no hereditary command. Her account warns they will seek advantage and recognition on their own terms, no assurances of safety, obedience or secrets. She offers to arrange discreet separate invitations via her established private correspondence relationships, recommends Chancellor first for inheritance evidence, propose neutral agreed meeting place with mutually accepted guest protections, no need to approach private strongholds or disclose restored seat or helm without V consent. Existing exact sanctuary locations, real travel times, willingness, venues and terms remain unestablished; no message dispatched, appointment, meeting, fee, oath, collective announcement or report of V's return until V authorizes. No disclosure of secret faction titles, society controlling role, specific hidden crimes/projects, phylactery, heart, sites, rosters or statblocks; keep DM secrets distinct. No roll required for voluntary truthful known information. No new overnight, rest, cast, spending or distant action. D407~20:35 Ysendre and V at manor; proposed D410 night visit still conditional. All resources, commitments and pending affairs unchanged. Earlier owner sync backlog pending.",
+        "before": "V knew two immortal peer titles and general roles, but not their actual undead natures or meeting arrangements.",
+        "after": "Caul reveals both natures and offers discreet separate invitations; player knows attributed expectations, no letters dispatched or other new commitments.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 585,
+      "chunk_index": 452,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-PEERS-IMMORTALITY-MORAL-CAUTION-001.json",
+      "source_blob": "c1eb08d49c880445c7d377b6138fa649414a0a4b",
+      "request_id": "PLAY-REC-D407-CAUL-PEERS-IMMORTALITY-MORAL-CAUTION-001",
+      "source_checkpoint": "D407-2035-CAUL-COURT-PEER-NATURES-MEETING-OPTIONS-V-DECISION-001",
+      "destination_checkpoint": "D407-2038-CAUL-PEER-IMMORTALITY-MORAL-CAUTION-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-PEERS-IMMORTALITY-MORAL-CAUTION-001",
+        "accepted": true,
+        "evidence": "Exact V observation: 'I lich and mummy lord. From my understanding, becoming either of those require a powerful ritual, one often including many, many souls'. D407~20:35–20:38 Caul receiving room. Ysendre acknowledges moral substance of his concern; distinguishes lichdom's soul-binding and consumption of souls to sustain existence from mummy-lord preservation through funerary magic, which does not universally require the same soul consumption. She admits these particular peers did not achieve immortality innocently and that their practices have involved deliberate harm to others, consistent with privately fixed long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223 lines138–145. As informed long-standing associate she gives bounded testimony, not a claim that she witnessed their original rites, knows precise victim numbers, or is innocent herself. She acknowledges her own former coercive levies and warns that the peers' view of mortal lives and authority may be irreconcilable with V's stated free-market/voluntary principles. She distinguishes introduction from endorsement or alliance. No new specific secret project, victim identity, ritual procedure, phylactery location, mummy heart, sanctuary, evidence source, confession to specific unrevealed acts, or faction name disclosed. No guarantee they will accept V's terms or repent. No letter or invitation dispatched; V may choose response. No roll, overnight, travel, expenditure or resource change. D407~20:38. Prior pending affairs and proposed D410 seat visit unchanged.",
+        "before": "V knows peers' undead natures and offered introductions.",
+        "after": "V learns Caul's bounded admission of their harmful pursuit of immortality and warning about incompatible values; no specific secret project or dispatch.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 586,
+      "chunk_index": 453,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-VOLUNTARY-REFORM-TRIAL-RESULTS-DONOR-OFFER-001.json",
+      "source_blob": "bee0517928441cefbe9b18079553f8934835233b",
+      "request_id": "PLAY-REC-D407-CAUL-VOLUNTARY-REFORM-TRIAL-RESULTS-DONOR-OFFER-001",
+      "source_checkpoint": "D407-2038-CAUL-PEER-IMMORTALITY-MORAL-CAUTION-V-DECISION-001",
+      "destination_checkpoint": "D407-2050-CAUL-VOLUNTARY-REFORM-REPORT-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-ONE-COMMUNITY-VOLUNTARY-REFORM-PILOT-REPORT-001",
+        "accepted": true,
+        "evidence": "Exact V question 'And what about you, ysendre? How has our new arrangement been going for you? Have you seen that providing a service that one can't simply walk away from because it's too enticing is the better motivator for work and tribute?' D407 evening actual audience. Interpret as freely compelling value, not inability to leave. Resolve previously unadjudicated independent elapsed one-community trial under D334 voluntary-reform authorization @7833551c43c484b8211aaa966f0151572a0d80b0, receipt of D335 regional draft as recorded in ashen-regency-field-operations-dm-only.md @409bf7637ccdfeeccf211edb5f3bc9231554a212 lines7–8, not historical receipts newly discovered. DM newly adjudicates actual limited pilot rather than assume no effort or complete success: after actual D335 courier receipt, D336 Caul chooses one existing unnamed dependent community of her two established communities for the authorized experiment, suspends compulsory labor/blood demands there and maintains ordinary protection independently of employment/donation; free exit, no confiscation, threat, retaliation or penalty for refusal. During D336–350 she sets up paid optional local maintenance/estate work from own private means, first offers six independent consenting adult prospects (stable private trial IDs CAUL-VOL-01..06, not community population census, names/other jobs not established) four weekly ordinary work shifts at 1gp per actual workday (Modest campaign rate). Predeclared genuine D350 d20+2/DC12 acceptance once per adult, receipt ae31aef544cb5c61dac33b53085bcd87 faces20,2,5,10,3,10 -> adults1,4,6 accept freely, others decline; all three complete actual four weekly paid shifts within D351–378, total12 days/12gp privately paid, no forced attendance. New distinct voluntary renewal offer D379, +3 from demonstrated wage payment DC12, faces18,13,5 for adults1,4,6 ->1 and4 renew,6 declines without penalty; actual four weekly shifts each D380–406 total8 days/8gp privately paid. Total20 paid workdays,20gp from Caul own manor funds, no House Vaishnavi cash, Tower payroll/levy/income or civic expenditure. No precise Caul starting cash, surplus, historic tax quota, town census, daily production or added employment claimed. No report to V before current contact. Caul personally tells V limited mixed result, accepts that real services and dependable wages encourage voluntary retention/reduce supervision, acknowledges distrust and lost former compulsory receipts, does not claim moral conversion, complete regional reform, unconditional loyalty, or proof of viability at scale. D356 proposed voluntary blood-donor honorarium 1sp plus basic meal is still not accepted/implemented in earlier history (operational-checkpoint.csv @5f3b9b9a5d7c3d98a7891b6534d4b654b0dd8793 D356-WT-CAUL-VOLUNTARY-DONOR-PROPOSAL-001 and rules-estate-economy.md @8342dfffa5c2443df5a93fb186d37a667ce2d3e7 line204). During this current contact Caul independently expresses willingness to fund an optional compensated donor arrangement on those indicative terms only after qualified independent healer oversight, freely informed revocable consent each time, no dependency penalty, no captive/dependent persons coerced, no blood as required tax/tribute, no risk to donor, meal and payment only from her own funds. No actual healer secured, donor assent, session, payment, blood quantity, new law or benefit linked to participation; no asserted cessation of all abuses outside trial or established proof of her feeding arrangements. Regional Voss/Hessa remain autonomous and separate, no new binding oversight title or acceptance imposed. D404 actual Tower accounting latest verified cash2426.54gp, liabilities0 at cutoff404~11:00, services below target; not claimed Ysendre knows exact balance or evidence of current full profitability. User asks for progress and economic judgment, no new V order, spending, policy, peer dispatch or rest. D407~20:50 still in manor receiving room; prior D410 proposed visit conditional. Full owner sync backlog pending; this private NPC trial is newly accepted play, not new estate financial posting.",
+        "before": "Prior pilot authorized in principle; no actual results or donor arrangement established.",
+        "after": "New elapsed pilot adjudicated:3/6 initial accept,2/3 renew,20 paid days and20gp privately funded; Caul reports limited success, donor proposal remains contingent on independent healer/consent, no new V or Tower expenditure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 587,
+      "chunk_index": 454,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-VOLUNTARY-REFORM-CONTINUATION-EXPANSION-INTENT-001.json",
+      "source_blob": "bfac8e373c85fbdeadc79ebbe7cc91379613946e",
+      "request_id": "PLAY-REC-D407-CAUL-VOLUNTARY-REFORM-CONTINUATION-EXPANSION-INTENT-001",
+      "source_checkpoint": "D407-2050-CAUL-VOLUNTARY-REFORM-REPORT-V-DECISION-001",
+      "destination_checkpoint": "D407-2053-CAUL-VOLUNTARY-REFORM-EXPANSION-INTENT-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-VOLUNTARY-REFORM-SUSTAIN-EXPAND-INTENT-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'Good, and I suspect the longer and more expanded this trial becomes, you'll see that this method is a lot more scalable and less prone to people wanting to burn you down and put a stake into your heart.' D407~20:50–20:53, Caul receiving room. Ysendre laughs at the pointed reference to her vampiric vulnerability and recognizes the pragmatic security benefit of freely earned goodwill. She independently resolves to continue the existing limited voluntary experiment and gradually extend the same approach toward her second existing dependent community, maintaining protection regardless of work/donation participation, removing coercive demands wherever she applies the reform, offering attractive fairly paid useful employment and commercial services, seeking actual freely willing participants, tracking real costs and repeat uptake, using her own manor means rather than V or Tower funds. She will seek an independent qualified healer to determine whether a compensated voluntary donation system can operate safely and freely, not create dependency or penalize refusal. She intends to have her castellan continue ordinary follow-through while she visits the seat. No instant expansion implemented, no new community identity, donor, contract, wage, program outcome, expense, pledge, fealty, regional title or proven abandonment of all prior abuses. Existing actual trial20 paid workdays/20gp unchanged. Her willingness is a pragmatic voluntary decision, not guaranteed moral transformation. Any implementation follows actual elapsed time, lawful safe voluntary consent and available private means, no automatic completion or arbitrary delays. No peer correspondence sent, no new rest/travel/spending/resource change. Proposed protected stay and D410 after-dusk seat visit remain pending. All unrelated campaign affairs unchanged. Earlier owner reconciliation pending.",
+        "before": "Limited paid voluntary pilot completed; expansion and safe donor program not established.",
+        "after": "Caul voluntarily intends continued and gradual wider reform under own resources, castellan follow-through and independent healer inquiry; no additional expenditure or completion yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 588,
+      "chunk_index": 455,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-V-CAUL-COURT-VISION-ESTATES-AND-RESEARCH-001.json",
+      "source_blob": "b3a3bab89042c338dd5b31963e3cc9abf7957642",
+      "request_id": "PLAY-REC-D407-V-CAUL-COURT-VISION-ESTATES-AND-RESEARCH-001",
+      "source_checkpoint": "D407-2053-CAUL-VOLUNTARY-REFORM-EXPANSION-INTENT-V-DECISION-001",
+      "destination_checkpoint": "D407-2056-CAUL-COURT-VISION-DISCUSSION-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-HEARS-V-COURT-VISION-ESTATES-RESEARCH-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'In a short time that I've awakened, I've already claimed eight estates six of which are actively producing profits. My ancestral seat is one of them. And then a ruin that could potentially unlock the mysteries of the convergence itself. I think my actions have spoken for themselves on what sort of court I intend to build'. D407~20:53–20:56 manor conversation. Ysendre learns V's self-reported estate portfolio, financial characterization and research ambition, expresses admiration for tangible rebuilding, knowledge investment and capability rather than merely asserted bloodline, compares V's stated outlook to her memories of his father's court. Treat counts/profitability as V's speech, NOT independently verified current balances, title confirmation, financial audit or owner correction; Wayfarer's research potential remains a hypothesis, no evidence establishing cause of Convergence, no guaranteed outcome. Do not infer disclosure of Wayfarer site location, precise research details, money or titles to Caul. She regards these actions as evidence worth considering and remains independently interested in the prospective Court, without unconditional allegiance or proof of complete reform. She asks whether V would want her to evaluate the old Court's useful institutions and obligations while examining the seat, not assume authority over estates or new office. No new obligations, introductions, travel, expenditure, rolls or completed rest. Protected guest stay and prospective D410 after-dusk visit unchanged. V next decision.",
+        "before": "Ysendre curious about V's intended court.",
+        "after": "Ysendre hears V's stated achievements and vision and offers historical perspective; no financial or historical claim independently verified, no new authority or action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 589,
+      "chunk_index": 456,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-V-COMPLIMENT-DIVINE-MORTALITY-DISCUSSION-001.json",
+      "source_blob": "5527a5e9d9ef9232a4959c61c4808c1558ca0b87",
+      "request_id": "PLAY-REC-D407-CAUL-V-COMPLIMENT-DIVINE-MORTALITY-DISCUSSION-001",
+      "source_checkpoint": "D407-2056-CAUL-COURT-VISION-DISCUSSION-V-DECISION-001",
+      "destination_checkpoint": "D407-2059-CAUL-DIVINE-MORTALITY-QUESTION-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-HEARS-V-DIVINE-MORTALITY-WARNING-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'I like you, yesandre. Not only because you're outrageously attractive. But also because you understand that times change and we need to change to meet it There are people or nations that can kill gods now We are not as immune to death as we'd like to think'. D407~20:56–20:59 Caul receiving room. Ysendre independently enjoys his flirtatious compliment, responds with playful reciprocal warmth and agrees that long life does not guarantee survival or justify inflexible rule. As an ancient courtier she recalls the disruption of the Convergence and recognizes divine mortality as a general historical fact; no private specific firsthand divine-death witness account, new mechanism, or identification of responsible nation/people. V's statement is the first actual disclosure to her here of his assertion that people or states now can kill gods; not a disclosure of classified GLASS SPEAR/Western Program attribution, specific divine victims, evidence, personal parentage, location, capabilities, or an invitation to share secrets. She notices his distinction between agents and catastrophe and asks whether he has concrete knowledge of such a power. No presumption of truth beyond what V actually said, no lie detection, Charm, romantic commitment, sexual action, automatic allegiance, peer dispatch, or new political commitment. No roll needed, time only brief conversation, no rest, travel, spending or resource change. Proposed D410 seat visit and other prior affairs unchanged. Await V's decision to answer or withhold.",
+        "before": "Caul and V discussing the court's future.",
+        "after": "Caul receives compliment warmly and hears general warning of deliberate god-killing capability; asks for clarification without learning unrevealed specifics.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 590,
+      "chunk_index": 457,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-BOUNDED-HERITAGE-KNOWLEDGE-001.json",
+      "source_blob": "ba535bb950bbef24113f7992ff4fc9550dceb1db",
+      "request_id": "PLAY-REC-D407-CAUL-BOUNDED-HERITAGE-KNOWLEDGE-001",
+      "source_checkpoint": "D407-2059-CAUL-DIVINE-MORTALITY-QUESTION-V-DECISION-001",
+      "destination_checkpoint": "D407-2101-CAUL-BOUNDED-HERITAGE-KNOWLEDGE-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-BOUNDED-HERITAGE-KNOWLEDGE-001",
+        "accepted": true,
+        "evidence": "Exact V question 'How much do you know of my heritage, Ysendre?' D407~20:59–21:01 manor receiving room. Ysendre candidly states bounded existing knowledge: she personally served Sanguine Sovereign's pre-Convergence Silver Court, knew his recognized child's name/standing from authentic preserved household register, recognized inherited silver sword as genuine from former court experience and accepted current V identity after D334 examination/corroboration. Source PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001 @86e860da26ea4044ddb2b161de40c3d8f0b8f9ba, prior actual court account @8aa20007d96f8e020cb4b58d61724400f804f656, memory discussion/seat sketch @6d2eadf0daefa739c19db08c43f5958fc8475280. Her recognition is not automatic legal succession/title, firsthand knowledge of every aspect of ancestry or magic. She does not know maternal identity/divine nature, why/how V was sealed, his Reborn mechanics, precise fate of father, or where V spent intervening centuries; no claim of having personally known mother, childhood events or witnessing sealing. She has heard V's general warning about nations or people capable of killing gods but not learned identity of any divine victims, GLASS SPEAR or Veyran attribution. Asks if other side of his heritage is connected to warning, invites voluntary disclosure, no inference presented as fact. No new secret revelation, roll, rest, travel, cost, commitment or relationship status. V next response; earlier owner reconciliation pending.",
+        "before": "Caul asks about V's warning of divine mortality.",
+        "after": "Caul confirms paternal recognition and limits to maternal/sealing knowledge; asks if V's other heritage connects to warning. No actual additional disclosure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 591,
+      "chunk_index": 458,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-V-DISCLOSES-DIVINE-MATERNAL-HERITAGE-TO-CAUL-001.json",
+      "source_blob": "c46e9ab2fa846167dc19caf461ed5f27cc436063",
+      "request_id": "PLAY-REC-D407-V-DISCLOSES-DIVINE-MATERNAL-HERITAGE-TO-CAUL-001",
+      "source_checkpoint": "D407-2101-CAUL-BOUNDED-HERITAGE-KNOWLEDGE-V-DECISION-001",
+      "destination_checkpoint": "D407-2104-CAUL-LEARNS-V-DIVINE-MATERNAL-HERITAGE-V-DECISION-001",
+      "event": {
+        "event_id": "D407-V-DISCLOSES-DIVINE-MATERNAL-HERITAGE-TO-CAUL-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'Well, if I was just a vampire, I would not be able to walk out into the sunlight. And I would also need to partake in blood as much as you. But I don't have those weaknesses. I only remember flashes of my childhood and fading distant echoes of what my mother and father were. But I do know that at some point my father the vampire lord either was loved or loved a god. And that is my maternal side'. D407~21:01–21:04 receiving room at Caul manor. V voluntarily tells Ysendre he lacks ordinary vampiric sunlight and blood dependence, has fragmentary childhood memories, and knows his mother was divine and his vampire father shared some form of love with her. Caul reacts with genuine astonishment, curiosity and sympathy, acknowledges she cannot independently recall or verify his mother's identity or the relationship and does not invent firsthand history. She recognizes potential significance of his maternal inheritance without establishing the mechanical cause of his Reborn traits, divine powers, immortality or ability to kill gods. She treats this personal confidence discreetly and asks whether his mother was among the gods lost in the Convergence era, leaving V to choose what to disclose. She has NOT learned mother's name, domain, fate, killer, GLASS SPEAR or Veyran responsibility, actual sealing mechanism, specific childhood events, or father's fate. No automatic transmission to other peers, new faction action, binding oath, romantic relationship status, spell or resource change. No roll, travel, rest, expense, or new quest discovery. Earlier conditional D410 visit and prior intentions unchanged. Full owner reconciliation pending.",
+        "before": "Caul knew paternal recognition and V's warning but lacked maternal heritage knowledge.",
+        "after": "Caul learns divine maternity and V's stated absence of ordinary vampiric weaknesses; asks about mother, no further disclosure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 592,
+      "chunk_index": 459,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-DIVINE-DEATH-COUNT-KNOWLEDGE-CORRECTION-001.json",
+      "source_blob": "29ee9e415139e10ee148af66932cefeb7ab003f3",
+      "request_id": "PLAY-REC-D407-CAUL-DIVINE-DEATH-COUNT-KNOWLEDGE-CORRECTION-001",
+      "source_checkpoint": "D407-2104-CAUL-LEARNS-V-DIVINE-MATERNAL-HERITAGE-V-DECISION-001",
+      "destination_checkpoint": "D407-2104-CAUL-DIVINE-DEATH-KNOWLEDGE-CORRECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-DIVINE-DEATH-COUNT-KNOWLEDGE-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Exact player OOC correction: 'First of all, she will not know that three gods were killed. She should just know that some gods were killed, not how many'. Binding NPC knowledge correction at existing D407~21:04 Caul manor receiving room. Void ONLY the unauthorized exact count in assistant's prior spoken question 'was your mother one of the three who perished around the Convergence?' Replace with 'Your mother... was she among the gods who perished around the Convergence?' Ysendre knows some gods were killed around the Convergence; she does not know the exact count, identities or specific circumstances/responsible agents. Private campaign historical facts remain unchanged; do not convert secret number to public knowledge or assume any NPC knows it without actual evidence. All previously accepted paternal/maternal disclosure, ordinary vampiric weakness distinction, discretion and emotional reaction remain intact. V has not answered her question yet. No time advancement, speech by V, roll, spending, recovery, new information transmission or world-state change. This correction supersedes only the erroneous numbered dialogue and any interpretation that she knew the count, not the entire prior recovery record.",
+        "before": "Prior spoken question erroneously named exact number of gods killed.",
+        "after": "Exact count removed from Caul's knowledge and dialogue; corrected question awaits V answer. Private world facts unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 593,
+      "chunk_index": 460,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-LEARNS-RECENT-DIVINE-DEATHS-SUSPICION-001.json",
+      "source_blob": "a82c04e66f08502bfa6f52495d99d508fdb993f9",
+      "request_id": "PLAY-REC-D407-CAUL-LEARNS-RECENT-DIVINE-DEATHS-SUSPICION-001",
+      "source_checkpoint": "D407-2104-CAUL-DIVINE-DEATH-KNOWLEDGE-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D407-2107-CAUL-RECENT-DIVINE-DEATHS-DISCUSSION-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-LEARNS-V-RECENT-DIVINE-DEATHS-SUSPICION-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'During the convergence, no, much, much later. I suspect that she has been killed within the last year or so, likely around or at the same time that I awoken. This means that some one or something or someones or some things have found some reliable way of taking out a god. I know from other sources that other gods have fallen as well in recent times. One of the mysteries that I am trying to figure out'. D407~21:04–21:07 in Ysendre's receiving room. Caul learns V's stated suspicion of his mother's recent death approximately around his awakening and his report of other recent divine deaths, and his inference of a repeatable means or actors capable of killing gods. She is visibly disturbed by the recency, distinguishes this from the old Convergence catastrophe, considers plausible altered vulnerabilities or deliberate agents as hypotheses, and notes the possible correlation with V's awakening without proving causation. Maintains latest explicit player NPC knowledge correction @29ee9e415139e10ee148af66932cefeb7ab003f3: she knows some gods were killed around the Convergence, not exact count, identities or particular circumstances. She now knows V reports multiple recent deaths, no exact number, names, dates, sources, culpable state, GLASS SPEAR, mechanism, evidence particulars or mother's identity; his suspicion is not confirmation of actual cause/timing. She independently offers discretion and historical comparison of old divine/court records on their planned seat visit, no guaranteed answer, no automatic link to Wayfarer or Regency, no peer disclosure or investigation launched. She asks whether V has any idea who or what is responsible or whether he wishes to keep that private. No dice, new commitments, travel, expenses, rest or resource changes. Earlier protected stay and D410 night seat visit remain prospective. Await V response, owner reconciliation pending.",
+        "before": "Caul knows divine maternal heritage and generalized warning; corrected question pending.",
+        "after": "Caul learns V's stated recent-death suspicion and report of multiple deaths, not specific count or attribution; asks about suspects, no further action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 594,
+      "chunk_index": 461,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-PEER-INTRODUCTIONS-AUTHORIZED-LETTERS-PREPARED-001.json",
+      "source_blob": "1c8448bfd4a0d372441616b67a03bb4696ea320a",
+      "request_id": "PLAY-REC-D407-CAUL-PEER-INTRODUCTIONS-AUTHORIZED-LETTERS-PREPARED-001",
+      "source_checkpoint": "D407-2107-CAUL-RECENT-DIVINE-DEATHS-DISCUSSION-V-DECISION-001",
+      "destination_checkpoint": "D407-2120-CAUL-PEER-INTRODUCTION-LETTERS-PREPARED-V-DECISION-001",
+      "event": {
+        "event_id": "D407-CAUL-PEER-INTRODUCTIONS-AUTHORIZED-LETTERS-PREPARED-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'Not a clue yet. Still trying to pick up the threads to see if what I can pick up. And yes, let's arrange the meeting with the chancellor and the exarch.' D407~21:07–21:20 Caul manor receiving room. V tells Ysendre he has no identified responsible party to share and is investigating, without superseding underlying fixed private history, previously acquired V evidence, or actual quest status. He explicitly accepts her offer to arrange both separate introductions. Ysendre accepts, voluntarily undertakes discreet contact and writes two actual individually sealed private invitations tonight, one addressed to Pale Chancellor, one to Amber Exarch, attesting her personal recognition and examination of evidence of the Sanguine Sovereign's returned heir and inviting a discussion of surviving Court records, inheritance and their own interests. She proposes separately agreed neutral private meeting venues and mutually honored guest protection, Chancellor first if workable; no imposed oath, alliance, claim of command, promise of attendance, unilateral sanctuary entry, or binding commitment by V beyond seeking introductions. She withholds V's maternal divinity, recent divine-death suspicions, specific relic, estate anchor, exact seat location, personal vulnerabilities and other confidences. She gives the sealed letters into her established castellan's custody for ordinary discreet dispatch beginning D408 morning through her existing private contact relationships, at her expense. The letters are actually written and entrusted; neither has physically departed tonight, no new fee paid, recipient receipt, reply or assent, meeting date/venue, remote knowledge transfer or guarantee of acceptance. Exact downstream locations and travel times remain unestablished, consistent with long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223 lines138–141; subsequent independent dispatch, transit and responses require actual elapsed time and lawful communication, not instant or predetermined results. No V money or spell spent. Ysendre will retain coordination responsibility and arrange to relay actual responses through ordinary available means. D407~21:20 V remains with Caul, no overnight yet, proposed D410 night seat visit conditional. Await V next speech/action or stay. Other resources and affairs unchanged; prior owner reconciliation pending.",
+        "before": "Caul offered introductions; no correspondence authorized or prepared.",
+        "after": "Both sealed invitations prepared and entrusted to castellan for ordinary dispatch D408; no recipient knowledge or meeting acceptance yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 595,
+      "chunk_index": 462,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
+      "source_blob": "128786a5597bc41664dfaeb553ff21715dd824eb",
+      "request_id": "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001",
+      "source_checkpoint": "D407-2120-CAUL-PEER-INTRODUCTION-LETTERS-PREPARED-V-DECISION-001",
+      "destination_checkpoint": "D410-0800-CAUL-MANOR-LONG-REST-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D410-V-CAUL-MANOR-THREE-NIGHT-LONG-REST-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes rest for 3 days here' accepts actual protected guest stay D407 evening through D410 dawn. Ysendre honors established hospitality with protected quarters, ordinary conversation, privacy and horse care, no fee, danger, significant feature use or interruption. Three qualifying uninterrupted nights D407→408,408→409,409→410 each2 weighted units under previously established specific secure-manor classification, 0→2→4→6, completed LR D410 morning, reset progress0/6 thereafter. V HP54/54, HD8/8 (5d8+3d10), AC19, MP8/8, Sup4/4, Psi6/6 d6, AS1/1, SW1/1, PastLife3/3, PsiRecovery1/1, freeWhispers1/1 unchanged full. No unnecessary pre-rest PsiRecovery or SW. Actual d3=2 from visible receipt087d8677a03467434ee9820fa30f00b7 recharges attuned helm0→2/3 once only. Standing routine V/Tamsin administrative stone contact on D408 uses previous available charge (ordinary status contact, no invented material remote report or exact V speech); no use D409; completed LR refreshes both separate stones1/1, routine D410 contact spends Tamsin again0/1, Meret1/1 remains. Rest exception applies; no significant resource expenditure. V's riding horse receives ordinary offered manor fodder/stabling throughout three nights, V's own packed6 feed-days retained, no new fee. V purse2340gp6sp6cp unchanged. No extra secret disclosures or romantic commitments from routine conversation. At D410 dawn, V and Ysendre at manor; she remains willing to visit ancestral seat after nightfall, no further teleport, cast, departure or evening passage yet. Exact next V decision at morning. No reported Ossent reply to V here; actual distant reply status not newly adjudicated.",
+        "before": "D40721:20 helm0/3 LR0/6; stay offered not completed.",
+        "after": "D410 dawn completed LR, helm2/3, V otherwise full, no additional expenditure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 596,
+      "chunk_index": 462,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
+      "source_blob": "128786a5597bc41664dfaeb553ff21715dd824eb",
+      "request_id": "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001",
+      "source_checkpoint": "D407-2120-CAUL-PEER-INTRODUCTION-LETTERS-PREPARED-V-DECISION-001",
+      "destination_checkpoint": "D410-0800-CAUL-MANOR-LONG-REST-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D408-CAUL-PEER-LETTERS-ACTUALLY-DISPATCHED-001",
+        "accepted": true,
+        "evidence": "D408 morning castellan actually dispatches the two prepared separate sealed letters through Ysendre's established private contacts at her expense; first outgoing leg leaves manor, ordinary physical travel, no exact downstream sanctuary address or travel duration invented, no receipt, reply or appointment yet by D410 dawn. No V purse debit or specific unverified fee. Contents remain as approved: paternal recognition and proposed separate neutral introductions, no divine maternal heritage, recent death suspicions, relic, anchors or seat location. Ysendre's intent to continue and gradually expand voluntary reforms remains active; no newly completed donor session, expansion result or expense asserted.",
+        "before": "Sealed letters held by castellan.",
+        "after": "Both dispatched, responses pending; no additional secrets shared.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 597,
+      "chunk_index": 462,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
+      "source_blob": "128786a5597bc41664dfaeb553ff21715dd824eb",
+      "request_id": "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001",
+      "source_checkpoint": "D407-2120-CAUL-PEER-INTRODUCTION-LETTERS-PREPARED-V-DECISION-001",
+      "destination_checkpoint": "D410-0800-CAUL-MANOR-LONG-REST-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D408-410-WAYFARER-MAIN-EXPEDITION-DEPARTS-REACHES-ROADHEAD-001",
+        "accepted": true,
+        "evidence": "Independent expedition status, NOT yet knowledge communicated to V: D408 predeclared Gethin mobilization readiness d20+3 vs DC10, actual19+3=22 success receipt087d8677a03467434ee9820fa30f00b7. All 13 existing hired personnel actually mobilize D408 morning with agreed Halden wagon/two draft animals/four pack mules, previously purchased equipment, provisions and route/hazard instructions under Mara's prior authority. Three V-owned companion horses collected from Rethwyn household with fitted tack and21 feed-days, no new hire or V spending; all three accompany main expedition led as needed, not wagon replacements. D407 household care before departure supplied by Elara under ordinary hospitality; D408–409 two days feed consumed for 3 horses =6, remaining15 on roadhead at D410 dawn. Ordinary authorized food order 147gp for original14 person/21day scope and hired transport68.30gp total confirmed within budget; suppliers release planned provisions and hired team against existing written project authorization, ordinary settlement against actual delivery/performance, no fabricated cash prepayment or unverified separate fee. Account for D408 actual delivered original294 ration-days as147gp project supply payable, D408 actual hired-animal feed6.30gp for126 feed-days as delivered supply payable, hire54gp and protected roadhead care8gp remain contractual amounts payable per actual performance, no full performance assumed. D408–409 two full duty days for13 hires at25gp/day accrue50gp unpaid wages; no double counting against450gp planned phase. Project gross held cash745.30gp remains pending actual vendor/wage settlements; baseline665.30gp committed incl450 wages,147 food,68.30 hired transport,80 contingency before additional needs. No new personal purse debit. Two full days ordinary road travel D408/D409 total48 road miles, predeclared road15% day, exposed camp7%, one-way three-day leg cap2, night checks as exposed camp. D408 day71 quiet; night2 triggers, type86 social; predeclared d4 social table1 returning farmhands seeking directions,2 small independent caravan requests adjacent camp,3 routine road patrol,4 itinerant artisan shares campfire. Actual3 routine road patrol sees normal guarded expedition camp, checks ordinary legitimate movement, passes peacefully; no delay, charge, attack, injury, political privilege or new material knowledge. D409 day38/night66 quiet. At D410 dawn main crew safely at established roadhead, no completed final12 rough miles, arrival estimate remains D410 evening conditional on actual trail travel; wagon remains roadhead for mule shuttle and staging. No extra crew arrival, survey result or permanent safe-site finding yet. D408/D409 main food use26 ration-days by13 hires, 268 original project ration-days remaining in transported stock at dawn410; hired6 animals consume12 feed-days,114 hired feed-days remaining. Mara/Cirren/Fenar at approved Wayfarer scope consume3 rations/day D407–409,21→12 ration-days at dawn410, no new field discovery, no additional resource use or injury, 3 quiet wilderness nights1 each = LR3/6 since actual D407 completed LR, already full HP/pools, no new LR. No day410 consumption yet. No donor program, estate title, distant diplomatic receipt, survey or other unverified advancement inferred. Hired project accounts remain distinct from V personal cash and estate ledgers. Future C/F supply coverage must count existing12 rations before actual additional procurement from authorized contingency.",
+        "before": "Thirteen hires mobilizing, three horses Caereth; main field phase not started.",
+        "after": "Two transit days complete, roadhead D410 dawn, actual horses and supplies transported, 50gp wages and153.30gp delivered supply obligations recorded, arrival pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 598,
+      "chunk_index": 463,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-EVENING-TELEPORT-ARRIVAL-001.json",
+      "source_blob": "34358fe4be2bff9cb07c9ba2de045cff37c3a9c3",
+      "request_id": "PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-EVENING-TELEPORT-ARRIVAL-001",
+      "source_checkpoint": "D410-0800-CAUL-MANOR-LONG-REST-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D410-2015-VAISHNAVI-SEAT-EXTERIOR-CAUL-RETURN-V-DECISION-001",
+      "event": {
+        "event_id": "D410-WAYFARER-MAIN-EXPEDITION-ARRIVAL-THREE-HORSES-DELIVERED-001",
+        "accepted": true,
+        "evidence": "Independent expedition elapsed D410, not automatically V knowledge: previous D410 dawn roadhead checkpoint, D408 social encounter day1 of cap2. Final 12 rough miles at normal difficult-terrain pace8h, declared remote-wilderness 01–40; actual same receipt occurrence81 quiet. Hired wagon remains protected roadhead under existing staging arrangement, contracted pack mules shuttle initial usable loads along track, 13 hired field personnel complete final travel and meet Mara/Cirren/Fenar at Wayfarer's exterior wayhouse late afternoon/evening D410; three House-owned horses with tack actually conveyed/handed to their intended companions safely, two former drafts led as needed with no assumed riding training. No new hire, incident, injuries, survey finding, heavy structural clearance, new opened area or combat. Actual third duty day accrues25gp, unpaid wages cumulative75; delivered supplies147+6.30=153.30gp remain payable, combined known incurred unpaid supply/wages228.30gp before actual hire/staging settlements, not additional to665.30 planned budget. Gross project cash745.30gp, no new confirmed cash payment or V debit; 54gp hire/8gp staging follow actual contract settlement, avoid claiming full 21-day service already performed. D410 food13 hires uses13 original project ration-days268→255; hired6 animals feed114→108; three party horses feed15→12. Advance companions D410 use3 personal ration-days12→9, no duplicate Mara meal; main baseline provision and extra C/F contingency account separately. LR3/6 for C/F after D407–409 quiet nights unchanged pending D410 night. Main formal21day phase D408–428 inclusive, transit first3 days now completed; from D411 initial site work under Mara's existing bounded safety instructions and engineer's structural assessment. No arrival knowledge passed to V, no D410 night rest/check yet. Do not repeat actual departure/arrival or assume extra resources. Earlier full owner posting pending.",
+        "before": "D410 dawn roadhead; final12 miles pending, wages50, horses feed15.",
+        "after": "Main crew and three horses reach station safely, third duty day earned; supplies and actual consumption tracked; no research results.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 599,
+      "chunk_index": 463,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-EVENING-TELEPORT-ARRIVAL-001.json",
+      "source_blob": "34358fe4be2bff9cb07c9ba2de045cff37c3a9c3",
+      "request_id": "PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-EVENING-TELEPORT-ARRIVAL-001",
+      "source_checkpoint": "D410-0800-CAUL-MANOR-LONG-REST-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D410-2015-VAISHNAVI-SEAT-EXTERIOR-CAUL-RETURN-V-DECISION-001",
+      "event": {
+        "event_id": "D410-V-CAUL-ANCESTRAL-SEAT-TELEPORT-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Then I teleport with myself Yesendri and whoever Yesendri wants to teleport with and my horse To my ancestral seat.' D410 morning→after nightfall ~20:15. Honor actual prior D410 completed LR, helm2/3, Caul's daylight restriction and previous accepted night visit. Ordinary quiet daylight at manor, no extra rest/recharge, no new expenses or special disclosures. Ysendre chooses one willing existing mortal household veteran as trusted escort, with ordinary existing arms/lantern and personal provisions; castellan remains in charge of manor and authorized correspondence/reform follow-through. No new hire, extra V payment, spawn, carriage, secret follower or additional mount. V's familiar riding horse participates willingly; V+Ysendre+veteran+horse within10ft, legal caster plus3 willing creatures; carry existing supplies. After nightfall use V's valid associated ordinary key from ancestral seat last removed D343 expiry D523, same familiar safe exterior destination, not unverified interior or magical circle. Genuine visible Python secrets batch9fff4e571acf4c3089e480d01d4ba8f6 Teleport d10042 on-target, helm2→1/3; arrive at familiar accessible approach/receiving cistern, outside armed gate warning range. Ysendre recognizes surviving aqueduct/cistern and twin gatehouse layout matching her historical D334 sketch, visibly moved by return, says she remembers the road. No novel historical finding or memory restored to V, no guardian activation, combat, forced entry, final title, site-wide safety, safe drinking water, certified roof/overnight daylight shelter, verified current worker attendance or unverified new alternate key. Standing key exchange to be made when actual suitable alternate local key/custodian verified during visit; retain current valid key, no false refresh. Existing two guardians remain alive52HP each, gate rule denies visibly armed visitors, unarmed passage previously established; garden route also available, no need to force combat or erase past survey. Seat source prep/dm-only/dm-estate-ancestry.md @9a943c7e5e496670d0f8c771347c0bf1c85b158e; prior D342 safe survey @58849fac130e67fb2039b97d41016819b4b8bb39. Latest owning estate checkpoint @5f3b9b9a5d7c3d98a7891b6534d4b654b0dd8793 through D404~11:00; D395 external eave cap and D396–401 marked accessible path known, D405–407 scheduled cistern work/test and D406 earliest registry return not newly verified or adjudicated in this travel turn. Do not claim complete restoration, new estate costs, failed/stalled actual work or unseen Hessa report; reconcile scoped elapsed tasks on actual steward contact. Caul must remain out of sunlight and may choose to examine safe accessible areas tonight; daylight shelter or departure remains genuine practical consideration, no involuntary second cast. V horse fed under manor offered care on D410 before departure, packed6 feed-days retained; purse2340gp6sp6cp, HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 d6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 Whispers1/1, LR0/6, Tamsin stone0/1 Meret1/1. No reply to peer invitations or diplomatic news communicated to V during day. D410 after nightfall at ancestral exterior, V next decision.",
+        "before": "D410 morning Caul manor, helm2/3, one V horse, planned visit.",
+        "after": "D410 after nightfall ancestral exterior, V, Caul, veteran, horse safely arrived; helm1/3; await V decision.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 600,
+      "chunk_index": 464,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-UNARMED-SEAT-HISTORICAL-TOUR-001.json",
+      "source_blob": "72ad4a781d5c1427fc0e61f469bfa02c80ad542d",
+      "request_id": "PLAY-REC-D410-CAUL-UNARMED-SEAT-HISTORICAL-TOUR-001",
+      "source_checkpoint": "D410-2015-VAISHNAVI-SEAT-EXTERIOR-CAUL-RETURN-V-DECISION-001",
+      "destination_checkpoint": "D410-2050-VAISHNAVI-SEAT-CAUL-HOUSEHOLD-TOUR-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-UNARMED-SEAT-HISTORICAL-TOUR-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'No weapons, the guardian are strict.\n\nAnd show her around' D410~20:15–20:50. V warns Ysendre of fixed armed-entry rule and chooses ordinary unarmed tour of previously accessible ancestral-seat remains. Ysendre willingly leaves her ordinary arms (unspecified inventory, no invented magical weapon) with existing mortal veteran escort; V leaves actual inherited tangible silver sword and single Galepierce with that willing escort, who stays with V horse near safe exterior cistern outside 30ft warning range. This is temporary entrusted custody, no ownership transfer or remote recall; V cannot channel weapon/supernatural attacks without sword until physical retrieval; no additional mechanical benefits or new weapons. Both V and Ysendre enter via familiar main gate unarmed and lantern-lit, same established gate duty and genuine prior passage D342 @8ba4f9efaa61dd0e3a6ee555af2dfce232a2340f. Original two Stone Defenders remain alive52HP each at original posts, allow unarmed visitors, no attack, warning escalation, recognition, command interface or new guardian. Route only previously surveyed sound accessible grounds from forecourt to exposed household remains, garden and exterior record chamber view; no unstable gatehouse roof, unsupported floor, unsafe roofed vestibule, protected guardian-area works or new excavation. Seat layout and established evidence from prep/dm-only/dm-estate-ancestry.md @9a943c7e5e496670d0f8c771347c0bf1c85b158e, D342 survey @58849fac130e67fb2039b97d41016819b4b8bb39 and detailed survey @c16eeb2fcddd564ddd1ae3e45c8fbc6461c99cb5. Ysendre supplies bounded firsthand historical interpretation: existing audience benches were used for ordinary petitions by merchants, craftsmen, landholders and families; kitchens and separate servants' entrance reflect living administrative/domestic workforce of a mixed mortal/vampiric household. She recognizes garden's former social/diplomatic function consistent with her actual D334 testimony; she does not claim the surviving area was the entire court or identify new buildings, unseen hidden rooms, individual named visitors, laws, magical structures, or preexisting uncovered documents. At existing NE dedication for apartment allocated to recognized child Valenthia she is moved and admits she did not have occasion to enter family's private apartments, no new childhood memory, identity of mother or claim personal knowledge of V as child. Asks whether it brings anything back; no response or emotional state assigned to V. Stops with V at previously accessible household doorway before further choice, gives historical context of visible garden/record chamber from safe ground, no newly authorized archival interior entry. Exterior weather cover D395 remains limited, no habitable structure/safe daylight shelter or water certification. No inferred Hessa attendance, new registry result or alternate key exchange; existing key remains valid D523 until real exchange. No new roll required for ordinary prior safe route and voluntarily shared testimony. V HP54/54 AC19 MP8/8 Psi6/6 Sup4/4 HD8/8 helm1/3 LR0/6 Tamsin0/1 Meret1/1 purse2340gp6sp6cp feed6 unchanged. Escort retains temporary weapons and horse; no new rest, travel beyond footprint, cost, discovery or spell. No remote Wayfarer result conveyed. Earlier full owner reconciliation pending.",
+        "before": "V and Caul at exterior, horse and escort with weapons, awaiting approach.",
+        "after": "Weapons temporarily entrusted outside, V and Caul visit known accessible household remains unarmed; guards peaceful and historical interpretation offered; V at named doorway with Caul.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    }
+  ]
+}

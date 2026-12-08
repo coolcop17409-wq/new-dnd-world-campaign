@@ -21,3 +21,9 @@
 - `data/estate/operational-checkpoint.csv`
 - `data/estate/operational-checkpoint.csv` · `D391-WT-BOUNDED-INSTRUMENT`
 - `data/estate/operational-checkpoint.csv` · `D404-WT-FACTOR-NEXT`
+
+
+## Reconciled accepted developments through Day462
+
+- `D335-WESTERN-TOWER-POSSESSION-KEYS-HANDED-TO-V-001` — Peaceful station handover and physical keys. Knowledge: Scope is the local station. Source: `automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json`.
+- `D335-VOSS-APPOINTED-TOWER-STEWARD-POLICY-PROPOSAL-001` — Accepted the local tower appointment. Knowledge: Mandate bounded to local authority. Source: `automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-APPOINTED-TOWER-TAXATION-SETTLEMENT-PROPOSAL-001.json`.

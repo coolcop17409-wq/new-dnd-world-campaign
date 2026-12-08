@@ -1,0 +1,1067 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 101,
+      "chunk_index": 96,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-DESEN-SORNELL-DISCREET-CONTACT-ASSURANCES-PENDING-001.json",
+      "source_blob": "dd6c27111207202cff776249b80f27323bf03114",
+      "request_id": "PLAY-REC-D328-DESEN-SORNELL-DISCREET-CONTACT-ASSURANCES-PENDING-001",
+      "source_checkpoint": "D328-1230-ORSAVEN-DESEN-HARTHVALE-BRIEFED-SORNELL-CONTACT-CHOICE-001",
+      "destination_checkpoint": "D328-1325-ORSAVEN-DESEN-SORNELL-ASSURANCES-REPLY-PENDING-001",
+      "event": {
+        "event_id": "D328-DESEN-SORNELL-DISCREET-CONTACT-ASSURANCES-PENDING-001",
+        "accepted": true,
+        "evidence": "Day328~13:25 exact player 'I will come' accepts accompanying Desen for a discreet voluntary approach to Berric Sornell, not an immediate public confrontation, promise, payment or signed agreement. Desen advises preserving V's cover and sends a plainclothes Watch messenger to privately invite Sornell to speak with Desen and V about his concerns in a neutral private room, without announcing the investigation to other workers; ordinary actual messenger contact with Sornell at storehouse1 is completed and messenger returns to annex. Before roll DM fixed independent willingness d20:1–5 declines,6–10 requests assurances first,11–20 agrees to private conversation. Actual user-visible Python secrets receipt batch e7bb13d636abbe6699ce63b674de13cf d20 face6: Sornell does not yet accept interview and sends reply asking whether he can speak without being publicly identified, whether he is free to leave afterward, and what happens to his promised settlement. He has not confessed, resigned, agreed to testify, surrendered records, or claimed a specific threat. Desen states that he can arrange a confidential voluntary interview and consider lawful witness protection if there is a credible danger, but cannot promise immunity, conceal evidence from a court, or guarantee payment of Sornell's private settlement. Desen asks whether V has anything to add before he sends those assurances. No additional messenger dispatch yet, no actual interview or guaranteed protection, no new financial commitment, no transfer of records, no Harthvale knowledge or alarm established. Ordinary elapsed time only; no new expenditure or resource change. V chooses next action.",
+        "before": "Desen offers to approach Sornell or V can approach first.",
+        "after": "V agrees to accompany; messenger reaches Sornell, d20=6 requests assurances; Desen proposes limited lawful assurances and awaits V input before reply. No agreement or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 102,
+      "chunk_index": 97,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-SORNELL-ACCEPTS-LIMITED-ASSURANCES-INTERVIEW-OPENING-001.json",
+      "source_blob": "d0c5c22a8b4957153f40717fb0ca4d8bc03d7161",
+      "request_id": "PLAY-REC-D328-SORNELL-ACCEPTS-LIMITED-ASSURANCES-INTERVIEW-OPENING-001",
+      "source_checkpoint": "D328-1325-ORSAVEN-DESEN-SORNELL-ASSURANCES-REPLY-PENDING-001",
+      "destination_checkpoint": "D328-1430-ORSAVEN-SORNELL-VOLUNTARY-INTERVIEW-OPENING-PENDING-001",
+      "event": {
+        "event_id": "D328-SORNELL-ACCEPTS-LIMITED-ASSURANCES-INTERVIEW-OPENING-001",
+        "accepted": true,
+        "evidence": "Day328 exact player 'No this is good.\n\nI am surprised that this scale of operation has not been approached or taken over by organized crime yet' approves Desen sending the already stated assurances with no additions, and raises an observation about the local association. Desen explains that a coordinated illicit freight association buying inspection information is itself organized crime, despite its legitimate trade and respectable members. Three boats, two leased storehouses and political contacts do not establish control of the entire river or membership in a larger criminal network; no evidence currently held identifies a separate group trying to take it over, and Desen does not claim that no such group exists. He sends his plainclothes messenger back with the exact limited assurances: private voluntary interview, freedom to leave, consideration of lawful protection if credible danger, no guaranteed immunity, concealment from a court or private settlement payment. Before rolling DM fixed independent Sornell decision d20 1–7 declines for now, 8–20 agrees to speak. Actual user-visible Python secrets receipt batch f39b2c257661c876c2d2f1cd0ae8748a, face10, agrees. Messenger actually reaches Sornell and receives agreement; ordinary arrangements bring Sornell to a private room borrowed through Desen's existing customs-examiner contact at ~14:30, away from the storehouses. V and companions accompany Desen under prior authorization. Sornell comes voluntarily, without original ledgers, escorted only for directions not detained; no actual new threat, proven secret surveillance, resignation, immunity, settlement, sworn testimony or payment. Sornell opens 'You said I could leave when we are finished. I am here to speak, not to sign my life away.' Desen confirms voluntary status, and asks what has been happening with the promised settlement. Sornell glances at V, awaiting response before explaining. No new factual testimony yet, no link to murders or larger organization invented. No other resource or custody changes. V chooses next action.",
+        "before": "Sornell asks assurances; Desen's proposed reply awaiting V approval.",
+        "after": "V approves limited assurances; Sornell accepts voluntary private interview and arrives, no new testimony or settlement yet; next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 103,
+      "chunk_index": 98,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-V-SORNELL-COOPERATION-APPEAL-KNACK-PENDING-001.json",
+      "source_blob": "118bd74527af712ff244bea410e88e26b6989fff",
+      "request_id": "PLAY-REC-D328-V-SORNELL-COOPERATION-APPEAL-KNACK-PENDING-001",
+      "source_checkpoint": "D328-1430-ORSAVEN-SORNELL-VOLUNTARY-INTERVIEW-OPENING-PENDING-001",
+      "destination_checkpoint": "D328-1431-ORSAVEN-SORNELL-COOPERATION-APPEAL-KNACK-PENDING-001",
+      "event": {
+        "event_id": "D328-V-SORNELL-COOPERATION-APPEAL-KNACK-PENDING-001",
+        "accepted": true,
+        "evidence": "Day328~14:31 exact player 'Sornell this is a chance to save yourself. We already have the information we need to bring this whole thing down. You would be one of the first ones they will throw to the wolves once they are cornered. Help us help you.' appeals to Sornell's self-interest and voluntary cooperation, without actually threatening him or offering money, immunity, concealment from court or guaranteed settlement/protection. Cirren willingly Helps by reinforcing that Sornell can give his own account rather than let Harthvale speak for him. Predeclared Persuasion+7 (CHA3+proficiency3+Luckstone1), advantage, DC13 candid testimony/DC18 willingness to help secure the records. Actual user-visible Python secrets receipt batch4a72760b3950ffe30fb1f6a02d5ead4e faces3,3, keep3+7=10; initial failure by3, no feature used. Pause before final resolution for eligible Psi-Bolstered Knack d6 (needs3+ to reach13) and Knowledge from a Past Life d6 if specifically authorized. No extra d20, no automatic feature expenditure. Sornell visibly struggles with his decision but has not finalized refusal, admitted new facts, consented to sworn testimony, surrendered records, promised cooperation or left. V chooses feature use or accepts initial result. Desen's limited assurances remain; no new commitment, resource or custody change.",
+        "before": "Sornell voluntary interview opening, V reply pending.",
+        "after": "V appeals for cooperation with Cirren Help; initial Persuasion10/DC13,18, eligible enhancements pending. No feature spent or final response.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 104,
+      "chunk_index": 99,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001.json",
+      "source_blob": "67a35673709bb21c405d5e4bc13a859e2d950d5a",
+      "request_id": "PLAY-REC-D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001",
+      "source_checkpoint": "D328-1431-ORSAVEN-SORNELL-COOPERATION-APPEAL-KNACK-PENDING-001",
+      "destination_checkpoint": "D328-1440-ORSAVEN-SORNELL-COOPERATION-AGREED-DESEN-PRESERVATION-PENDING-001",
+      "event": {
+        "event_id": "D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001",
+        "accepted": true,
+        "evidence": "Day328~14:40 exact player 'use superiority dice and knack and past if needed' authorizes ordered conditional enhancements to SAME pending Persuasion10 (advantage3/3+7), DC13 candid testimony and DC18 willingness to help secure records. Commanding Presence applies to Persuasion per campaign/continuity/rules-combat-recovery.md; actual visible Python secrets receipt e720a8e8dff59b9f6c8fdabdb09b0bfa d8 face8 yields10+8=18, both thresholds met. Spend one Superiority Die4/4→3/4; no Knack or Past Life roll/spend, Psi4/6 PastLife1/3 unchanged. No new d20. Sornell independently elects to cooperate with Desen's voluntary inquiry, not under immunity or financial guarantee. He candidly confirms he personally entered D3206gp and D3238gp paid inspection notices in joint freight fee book, the broker reimbursed the payments from the account and Harthvale authorized the arrangement; Tavosk's signed14gp acknowledgement accompanied those entries. He confirms keeping Lot27 36gp sale records and that Halvessa's prospective250gp exclusivity investment is still a proposal, not paid; no claim he personally witnessed every cargo transfer or payment, no new prohibited goods or murder link established. Sornell says 'I will identify the books and explain the entries to your examiner. I won't go back there alone.' He agrees to give a truthful recorded statement to Desen; Desen makes contemporaneous notes, no completed signed deposition, original record surrender, retrieval, seizure, warrant or arrest yet. Sornell fears being blamed and seeks safety if he cooperates; no specific observed threat, order, resignation or guaranteed settlement asserted. Desen agrees to arrange a private safe place while coordinating lawful preservation with customs, not promise immunity or payment; the actual arrangements and securing of records remain pending. Desen takes responsibility for these ordinary professional steps, no compulsory further V undercover mission. Mara/Fenar/Cirren hear testimony; V chooses next action. No new money, document custody transfer, spell, HP, other resource or actual partnership change.",
+        "before": "Pending Persuasion10/DC13 and18, Sup4/4, Psi4/6, PastLife1/3.",
+        "after": "Commanding Presence8 yields18, both DCs met, Sup3/4, Psi4/6 PastLife1/3; Sornell agrees to voluntary testimony and help identify/secure records, Desen handles lawful preservation; no records yet recovered or arrest.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 105,
+      "chunk_index": 100,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-DESEN-SORNELL-WORKER-SAFETY-CLOSING-001.json",
+      "source_blob": "2674d6f1ba5d55174284b4a4e81ee3a7ae4659c1",
+      "request_id": "PLAY-REC-D328-DESEN-SORNELL-WORKER-SAFETY-CLOSING-001",
+      "source_checkpoint": "D328-1440-ORSAVEN-SORNELL-COOPERATION-AGREED-DESEN-PRESERVATION-PENDING-001",
+      "destination_checkpoint": "D328-1441-ORSAVEN-SORNELL-INTERVIEW-WORKER-SAFETY-NEXT-ACTION-001",
+      "event": {
+        "event_id": "D328-DESEN-SORNELL-WORKER-SAFETY-CLOSING-001",
+        "accepted": true,
+        "evidence": "Day328~14:41 exact player 'Great, hopefully no one else gets hurt from having to keep this operation running' expresses concern about avoiding further harm, not a new order, payment or commitment. Desen responds that the purpose of the lawful operation is to stop the corrupt trade while protecting the witness and ordinary workers; he will coordinate with customs and avoid treating everyone working on the boats as knowingly complicit. He does not promise a bloodless outcome, guaranteed safety, actual warrant or seizure. Sornell says 'Most of the porters just come to work. I don't want them paying for what I've done.' This is his personal observation and concern, consistent with ordinary hired porters being distinct from participating hands, not proof of any individual's guilt/innocence, new violence or an admission beyond his existing cooperation. Cirren acknowledges that distinction. Desen invites the party to leave further ordinary evidence preservation and witness arrangements to him; he will contact them if assistance is actually needed. No new dispatch, protection placement, signed deposition, arrest, seizure, appointment or confirmed future result. V remains with party, Desen and Sornell in the private room, free to leave or ask further questions; no departure or time skip assumed. All resources and custody unchanged.",
+        "before": "Witness cooperates; V next action pending.",
+        "after": "V expresses concern for safety; Desen and Sornell acknowledge ordinary workers' interests, interview ready to conclude; V next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 106,
+      "chunk_index": 101,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json",
+      "source_blob": "391dda99c75f2e2ddc76b66cf0279a2aad769e70",
+      "request_id": "PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001",
+      "source_checkpoint": "D328-1441-ORSAVEN-SORNELL-INTERVIEW-WORKER-SAFETY-NEXT-ACTION-001",
+      "destination_checkpoint": "D330-2100-WESTERN-OSSENT-ROUGH-TRACK-JUNCTION-ARMED-CAPTIVES-ENCOUNTER-V-DECISION-001",
+      "event": {
+        "event_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes let’s have one more night in n Orsaven, then head out for the ruins' authorizes return to Copper Hart and one ordinary city overnight at existing 2gp package, then the chosen western service-house expedition. D328 afternoon/evening party leaves Desen and Sornell to their independent lawful investigation, returns to inn, ordinary dinner/stabling/rooms paid once: 2039gp8sp6cp→2037gp8sp6cp; no carried provision charge. Standing pre-SR Psi Recovery used before planned rest: Psi4→5, feature1→0; full HP no Second Wind. Peaceful qualifying city overnight completes weighted LR4+2=6/6 at D329~07:30, resets new cycle0/6. Restore V Psi5→6/6, Sup3→4/4, PastLife1→3/3, freeWhispers0→1/1, PsiRecovery0→1/1; all other V pools and HD already full. Cirren and Fenar all pools/HD already full, retain existing Fenar CLIMB40 adaptation. No extra healing or double counted night.",
+        "before": "D328 14:41 V at private interview; purse2039gp8sp6cp LR4/6 Sup3/4 Psi4/6 PastLife1/3 freeWhispers0/1, other pools full.",
+        "after": "D329 dawn Copper Hart purse2037gp8sp6cp, full Long Rest completed, all party resources and HP full, new LR0/6, supplies21/28.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 107,
+      "chunk_index": 101,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json",
+      "source_blob": "391dda99c75f2e2ddc76b66cf0279a2aad769e70",
+      "request_id": "PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001",
+      "source_checkpoint": "D328-1441-ORSAVEN-SORNELL-INTERVIEW-WORKER-SAFETY-NEXT-ACTION-001",
+      "destination_checkpoint": "D330-2100-WESTERN-OSSENT-ROUGH-TRACK-JUNCTION-ARMED-CAPTIVES-ENCOUNTER-V-DECISION-001",
+      "event": {
+        "event_id": "D329-330-V-WESTERN-CROSSING-TWO-ROAD-DAYS-001",
+        "accepted": true,
+        "evidence": "Day329 dawn routine Tamsin Sending Stones contact, no specific new estate result. Actual pending paid Tavosk single-notice availability d20 face15 under previously declared1–15 no notice/16–20 receive; no notice arrived, no new payment. No new royal instruction or Desen outcome communicated; no daily Crown reroll. V authorized journey to previously identified western Ossent outlying service-house crossing (not later lost seat): Mara's authenticated survey48mi ordinary road WNW plus12 rough hill track (~3days each way). Party and coach/four horses depart Copper Hart after ordinary preparations; inn can retain addressed correspondence, no separate charge or new letter/dispatch implied. Route leg3days, cap floor(.7×3)=2 random encounter days, ordinary road DAY1–15/NIGHT1–7; exposed roadside camps, no assumed secured lodging. Local creature eligible list predeclared wolves/giant boar/owlbear; no monster result. D329 daytime37 quiet, day travel24mi, actual food/feed charge3/4→18 rations/24 feed; exposed night35 quiet, qualifying wilderness SR and LR0→1 at D330 dawn; no resource expenditure/extra refresh. Routine Tamsin contact D330, no specific new estate transaction. D330 daytime28 quiet, second24mi completed, total48 road miles. Day food/feed3/4→15 rations/20 feed. Camp beside road near final rough-track junction; actual coach staging/access choice still pending; no rough-track entry or crossing reached. No paid lodging, extra purchase, unchosen diversion, new royal decision or Watch outcome.",
+        "before": "D329 dawn Orsaven, full rest, rations21/feed28 LR0/6; departure authorized.",
+        "after": "D330 dusk roadside camp 48mi traveled, rations15/feed20 LR1/6; all HP/resources full, notice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 108,
+      "chunk_index": 101,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json",
+      "source_blob": "391dda99c75f2e2ddc76b66cf0279a2aad769e70",
+      "request_id": "PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001",
+      "source_checkpoint": "D328-1441-ORSAVEN-SORNELL-INTERVIEW-WORKER-SAFETY-NEXT-ACTION-001",
+      "destination_checkpoint": "D330-2100-WESTERN-OSSENT-ROUGH-TRACK-JUNCTION-ARMED-CAPTIVES-ENCOUNTER-V-DECISION-001",
+      "event": {
+        "event_id": "D330-WESTERN-OSSENT-NIGHT-ARMED-CAPTIVES-ENCOUNTER-001",
+        "accepted": true,
+        "evidence": "D330~21:00, exposed roadside camp at end of second road day before sleeping. Actual night occurrence5 (≤7), type53 (43–59 dangerous humanoid group), hostile severity42 (31–75 serious). New finite local incident: six armed abductors transporting two restrained adult captives for ransom, independent local group, no established connection to Harthvale, Quenwood, political conspiracy or ancestry. Fixed encounter roster before combat: one MM2014 Veteran, three Scouts, two Thugs; two ordinary adult captives (Commoners; both alive; one struggling from fatigue, no HP damage asserted). 1200 base/2400 adjusted XP with all six hostiles, three actual combat PCs; no encounter auto-level or reward. One man carries torch, others visibly armed; they are already acting coercively toward captives, not yet attacking V. Camp at (0,0), coach and tethered four horses and Mara near (0,-10), V/Cirren/Fenar near campfire before bed, exact personal combat squares to be established on declared actions. Road east-west at y=70, group centered around (40,70) roughly80ft from camp; six abductors and two captives loosely grouped within30ft along road, walking west toward track junction; torch bright20/dim20; campfire ordinary light; intervening low hawthorn and ditch provide partial visual screening, not automatic concealment/full cover. Voices audible, visible torch and silhouettes, one captive calls 'Please! He can't go any farther!' one guard hauls the stumbling other upright. Fenar alerts companions; no new V action or speech, no assumed surprise, attack, initiative, hostile detection of camp or guaranteed hidden party. V can approach/intervene/observe/avoid; choose next action. Actual current D330 night encounter consumes one of2 allowed random encounter days on this3-day leg; no D330 overnight completed, LR1/6 not yet reset by damage/expenditure. No roll beyond listed receipts; no arrival or forced new quest.",
+        "before": "D330 dusk exposed roadside camp, no encounter yet.",
+        "after": "D330~21:00 genuine night encounter, group/captives seen/heard; V next decision pending, no combat or new spend.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 109,
+      "chunk_index": 102,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-V-HAILS-ARMED-CAPTIVE-ESCORT-001.json",
+      "source_blob": "2c876b85a64507f3d740b9775e4d243a4b26575e",
+      "request_id": "PLAY-REC-D330-V-HAILS-ARMED-CAPTIVE-ESCORT-001",
+      "source_checkpoint": "D330-2100-WESTERN-OSSENT-ROUGH-TRACK-JUNCTION-ARMED-CAPTIVES-ENCOUNTER-V-DECISION-001",
+      "destination_checkpoint": "D330-2101-WESTERN-OSSENT-ESCORT-HALTED-CONFLICTING-CLAIMS-V-DECISION-001",
+      "event": {
+        "event_id": "D330-V-HAILS-ESCORT-CONFLICTING-CAPTIVE-CLAIMS-001",
+        "accepted": true,
+        "evidence": "Day330~21:00 exact player 'Hello, what’s going on?' is V's audible greeting/question to the armed group from the existing roadside camp, no additional movement, threat, weapon draw, spell, deception or attack. At about80ft the group hears the raised voice, halts and turns toward visible campfire. Its apparent leader (fixed Veteran, private) calls back 'Keep to your fire, traveler. These two are thieves. We're taking them to answer for it.' The woman already heard protesting calls back 'That's a lie! They took us from our home!' A guard orders her quiet. Her words are her firsthand claim; the leader's justification is a deliberate false cover for the already-fixed ransom abduction, not an established lawful warrant or proof V can yet see. No additional origin, ransom amount, relationship, faction link or injuries established. Escort remains on the road ~80ft away within original 30ft grouping, westward travel momentarily halted, one torch; existing low hawthorn/ditch and light unchanged. The group now knows there is at least one interlocutor at camp but not party identities, exact strength or hidden details. Leader wants to avoid trouble and move on with captives; no new attack, pursuit, initiative, guaranteed surprise, concession, roll or resource change. V chooses next action.",
+        "before": "Six armed abductors escort two captives past camp; V has not addressed them.",
+        "after": "Escort halted after V hails it; leader asserts thieves, captive denies and reports abduction; V next decision pending; no combat or mechanical changes.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 110,
+      "chunk_index": 103,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-CIRREN-INSIGHT-AND-ESCORT-JUSTIFICATION-001.json",
+      "source_blob": "c754ba06b903451c965c70579b85cfd6512a750c",
+      "request_id": "PLAY-REC-D330-CIRREN-INSIGHT-AND-ESCORT-JUSTIFICATION-001",
+      "source_checkpoint": "D330-2101-WESTERN-OSSENT-ESCORT-HALTED-CONFLICTING-CLAIMS-V-DECISION-001",
+      "destination_checkpoint": "D330-2102-WESTERN-OSSENT-ESCORT-SILVER-CLAIM-V-DECISION-001",
+      "event": {
+        "event_id": "D330-CIRREN-INSIGHT-ESCORT-INCONCLUSIVE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Cirren insights' asks Cirren to assess the conflicting claims. Owning cirren-skills.csv Insight +8 (WIS5 proficiency3); predeclared active DC13 for credibility from ~80ft in nighttime lighting. Actual user-visible Python secrets receipt batch a040ac50d029e2f3cd54719d16f7ca7a d20 face4+8=12, fails by1. Cirren cannot reliably discern which account is true; no mind-reading, confirmation of lawful custody, new facts or expenditure. The player interrupted the response after the visible roll and before the previous recovery write completed; listing D330 and head confirmed only preceding greeting chunk existed. Preserve actual roll in this combined original response chunk, not a reroll.",
+        "before": "Conflicting claims after V greeting, Cirren has not assessed credibility.",
+        "after": "Insight12/DC13 failed; no certainty or resource spent.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 111,
+      "chunk_index": 103,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-CIRREN-INSIGHT-AND-ESCORT-JUSTIFICATION-001.json",
+      "source_blob": "c754ba06b903451c965c70579b85cfd6512a750c",
+      "request_id": "PLAY-REC-D330-CIRREN-INSIGHT-AND-ESCORT-JUSTIFICATION-001",
+      "source_checkpoint": "D330-2101-WESTERN-OSSENT-ESCORT-HALTED-CONFLICTING-CLAIMS-V-DECISION-001",
+      "destination_checkpoint": "D330-2102-WESTERN-OSSENT-ESCORT-SILVER-CLAIM-V-DECISION-001",
+      "event": {
+        "event_id": "D330-V-QUESTIONS-ESCORT-STOLEN-SILVER-JUSTIFICATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'What did they steal and where are you taking them?' V asks these two questions from camp without new movement or threat. Leader calls back 'Silver. From our employer's house. We're taking them back there to answer for it.' This is his deliberately false explanation consistent with fixed ransom abduction; no actual theft, employer identity, destination, magistrate or lawful authority established. Bound woman replies 'We've never worked for these men!' The statements are competing claims, not automatically verified facts. Leader remains impatient, group still stopped on road about80ft from camp, no new approach, attack, pursuit, initiative or contested check. Cirren quietly says he cannot tell which account is true from here, but the man has not named an authority. V next choice.",
+        "before": "Escort claims thieves; Cirren cannot verify.",
+        "after": "Leader claims stolen silver and unnamed employer's house; woman disputes, group still halted, V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 112,
+      "chunk_index": 104,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-V-QUESTIONS-ESCORT-PRIVATE-AUTHORITY-001.json",
+      "source_blob": "b713037bd3b9647762809aca548b1d252493d96a",
+      "request_id": "PLAY-REC-D330-V-QUESTIONS-ESCORT-PRIVATE-AUTHORITY-001",
+      "source_checkpoint": "D330-2102-WESTERN-OSSENT-ESCORT-SILVER-CLAIM-V-DECISION-001",
+      "destination_checkpoint": "D330-2103-WESTERN-OSSENT-ESCORT-PRIVATE-CLAIM-FARM-ABDUCTION-V-DECISION-001",
+      "event": {
+        "event_id": "D330-V-QUESTIONS-ESCORT-PRIVATE-AUTHORITY-001",
+        "accepted": true,
+        "evidence": "Day330~21:03 exact player 'Well they are claiming something very different from you. Just want to make sure things are right. Can you tell me more about the situation?' V addresses leader from established camp without additional approach, threat or movement. Leader elaborates false justification that captives were caught leaving employer's property and his party are hired men, not town Watch; deliberately declines specific employer or verification. Woman says 'We live on a farm north of here! They came after sunset and dragged us out of our house. Ask them where this silver is!' This is her firsthand statement, consistent with already fixed private truth of ransom abduction; no farm location beyond north, no verified relationship, no actual silver stolen or recovered and no confirmation of legal authority. Guard tightens grip on woman's arm, orders silence, no quantified injury, attack or resource spend. Leader says private business, no quarrel, wants to end conversation and proceed with captives. Cirren observes contradictory stories and lack of named lawful authority; does not magically know truth or redo earlier failed Insight. Fenar remains poised, no initiative or attack. Mara near coach. V chooses how to respond before escort resumes; group still halted on road around80ft away, no auto-movement for V or expenditure. No new rolls because NPCs voluntarily give these claims and observable actions, no contested persuasion result or truth confirmation.",
+        "before": "Escort claims silver theft, Cirren inconclusive.",
+        "after": "Leader elaborates unverified private custody claim, captive states farm abduction; guard silences her, next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 113,
+      "chunk_index": 105,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-V-INSIGHT-ESCORT-CREDIBILITY-SUCCESS-001.json",
+      "source_blob": "1b2022784962376f3a7998bdd99fa5ec390c4417",
+      "request_id": "PLAY-REC-D330-V-INSIGHT-ESCORT-CREDIBILITY-SUCCESS-001",
+      "source_checkpoint": "D330-2103-WESTERN-OSSENT-ESCORT-PRIVATE-CLAIM-FARM-ABDUCTION-V-DECISION-001",
+      "destination_checkpoint": "D330-2104-WESTERN-OSSENT-V-INSIGHT-ESCORT-DECEPTION-V-DECISION-001",
+      "event": {
+        "event_id": "D330-V-INSIGHT-ESCORT-CREDIBILITY-SUCCESS-001",
+        "accepted": true,
+        "evidence": "Day330~21:04 exact player 'can I insight?' asks V's active Wisdom(Insight) check of the conflicting escort and captive accounts. V dice remain delegated. Owning trackers/csv/v/v-skills.csv Insight +4 (Wisdom1+proficiency3), attuned Luckstone +1=+5. Cirren, present and proficient, meaningfully Helps by directing V's attention to specific contradictions and visible behavior (not claiming his earlier failed check succeeded); standing Day173 proactive Help grants advantage. Predeclared DC13 for credibility, not objective mind reading. Actual visible Python secrets receipt batch223d6cc899dd129cc1c0a695d24698a1 faces5,16; keep16+5=21, success. No other die, superiority/Knack/Past Life expenditure. V judges leader's story to be improvised and his impatience to be more about avoiding scrutiny than delivering justice: the silver explanation remains vague, he avoids naming employer/authority and silences specific rebuttal instead of answering it. Woman's distress and account appear genuine; this is a strong credibility assessment, not independent proof of exact abduction details, identities, destination, ransom or all captive claims. V remains at existing camp; escort remains halted ~80ft away, preparing to continue. No movement/attack/initiative, new speech by V, spell or resource change. V chooses next action.",
+        "before": "Conflicting claims and Cirren inconclusive; V asks Insight.",
+        "after": "V Insight21/DC13 succeeds, strong credibility assessment; no independent legal proof or resource expenditure; pending V choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 114,
+      "chunk_index": 106,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-V-INTIMIDATES-ABDUCTORS-CAPTIVES-RELEASED-001.json",
+      "source_blob": "3e73654951284190f229cb5cb15784b427ac75bb",
+      "request_id": "PLAY-REC-D330-V-INTIMIDATES-ABDUCTORS-CAPTIVES-RELEASED-001",
+      "source_checkpoint": "D330-2104-WESTERN-OSSENT-V-INSIGHT-ESCORT-DECEPTION-V-DECISION-001",
+      "destination_checkpoint": "D330-2106-WESTERN-OSSENT-CAPTIVES-FREED-ABDUCTORS-WITHDRAWING-V-DECISION-001",
+      "event": {
+        "event_id": "D330-V-INTIMIDATES-ABDUCTORS-CAPTIVES-RELEASED-001",
+        "accepted": true,
+        "evidence": "Day330~21:06 exact player 'Okok, let them go and I don’t have to cave your skulls in' issues a credible explicit conditional threat from the existing camp, seeking immediate release, not yet an attack, pursuit, advance or resource spend. V Intimidation+7 (CHA3 proficiency3 Luckstone1); Fenar independently supports the threat by deliberately stepping into the visible firelight in a threatening ready posture, meaningful Help; predeclared advantage, DC18 release both captives/DC13 hesitation. Actual visible Python secrets receipt batch95803ecfcec70add2a35e17109e440e2 d20 faces6,17 take17+7=24 succeeds DC18. No superiority/Knack/Past Life or other finite resource spent. The leader looks between V and Fenar, judges ransom not worth risking his men and orders 'Cut them loose. We're leaving.' One guard cuts the two captives' wrist bindings; both captives are released alive without new injury, no silver recovered or ransom paid. The six armed men begin withdrawing west along the road away from the camp without attacking; still visibly within approximately100ft at the next decision, not disarmed/arrested, no guarantee they won't commit future crimes. The two released adults independently make their way cautiously toward the camp via the roadside opening; the woman supports her fatigued companion. Mara independently offers water and a place by the fire, Cirren waits to check them with consent. No medical spell, expenditure, new named identity, detailed story, exact home location, escort commitment or report yet. No V movement, speech beyond supplied words, initiative, weapon attack or automatic pursuit. V chooses whether to let abductors depart, intervene further or attend to captives. D330 encounter counted once; no night rest or recovery yet.",
+        "before": "Six armed figures hold two bound adults, preparing to leave; V Insight success suggests abduction.",
+        "after": "V's threat with Fenar Help succeeds24/DC18; both captives released without combat, six men withdrawing, V next decision; all resources unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 115,
+      "chunk_index": 107,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-CAPTIVE-RESCUE-PARTY-ACCOUNTABILITY-DISCUSSION-001.json",
+      "source_blob": "67c3721b4ff3f04eb38715b88dfd77d1370cddd8",
+      "request_id": "PLAY-REC-D330-CAPTIVE-RESCUE-PARTY-ACCOUNTABILITY-DISCUSSION-001",
+      "source_checkpoint": "D330-2106-WESTERN-OSSENT-CAPTIVES-FREED-ABDUCTORS-WITHDRAWING-V-DECISION-001",
+      "destination_checkpoint": "D330-2106-WESTERN-OSSENT-FREED-CAPTIVES-ACCOUNTABILITY-CHOICE-001",
+      "event": {
+        "event_id": "D330-CAPTIVE-RESCUE-PARTY-ACCOUNTABILITY-DISCUSSION-001",
+        "accepted": true,
+        "evidence": "Day330~21:06 exact player 'well maybe we should’ve caved their skulls in, they might just do this to someone else' expresses concern about repeat harm and regret, not a new attack/pursuit order. Fenar independently says she'd rather take their weapons than watch them leave; Cirren notes they complied with V's ultimatum, but release does not make them innocent, and suggests lawful apprehension if practicable or reporting the abduction with descriptions/testimony; Mara notes the freed people need immediate attention. Woman overhearing expresses fear 'They know where we live. What if they come back?' No further victim facts, identity, injury, actual future reprisal or legal authority established. The six men continue withdrawing west on road, torch still visible, distance increasing from last established~100ft; V has not pursued, ordered an arrest, attacked, promised protection or chosen a plan. No new contested check, time skip, initiative, resource use, custody or spending. V chooses next action now.",
+        "before": "Captives freed, abductors withdrawing ~100ft away, V chooses action.",
+        "after": "V expresses concern over recidivism, party and captive respond; V decides whether to intervene further.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 116,
+      "chunk_index": 108,
+      "source": "automation/recovery/chunks/D330/PLAY-REC-D330-CAPTIVES-SAFE-LOCAL-CONSTABLE-REPORT-001.json",
+      "source_blob": "8ada153795e33edc9d88a7690e69fcbbccd4b8a5",
+      "request_id": "PLAY-REC-D330-CAPTIVES-SAFE-LOCAL-CONSTABLE-REPORT-001",
+      "source_checkpoint": "D330-2106-WESTERN-OSSENT-FREED-CAPTIVES-ACCOUNTABILITY-CHOICE-001",
+      "destination_checkpoint": "D330-2210-WESTERN-OSSENT-CAPTIVES-REPORTED-REUNITED-CAMP-REST-PENDING-001",
+      "event": {
+        "event_id": "D330-ABDUCTORS-DESCRIPTIONS-LOCAL-CONSTABLE-REPORT-001",
+        "accepted": true,
+        "evidence": "Day330~21:06 exact player 'Sigh… unfortunately they did not actually attack us or pursue threats… \n\nLet a guard know what they look like and hopefully the law can help' chooses no pursuit or attack and authorizes ordinary report to local lawful authority. The withdrawing six men disappear westward along road into darkness; no pursuit or subsequent location established. Freed woman tells party there is a nearby hamlet about half a mile back toward Orsaven, with resident local constable and relatives who can shelter both adults. This is newly introduced local knowledge, not a new random encounter or claim of permanent security. After ordinary water and rest by fire, man is able to walk with support; no HP damage, healing roll, spell, exhaustion level, payment, or food charge established. At Cirren's own suggestion, Cirren and willing Fenar accompany the consenting adults along the known eastern road to the hamlet, while V and Mara remain at existing camp with coach/four horses; no V movement, speech, promise, or resource expense assumed. Constable receives both adults' firsthand account and Cirren/Fenar's descriptions, approximate group size six, two restrained victims, contradictory silver claim and westward withdrawal. He records report and intends to notify neighboring authorities/reeve; no verified pursuit, detention, identification or outcome. Both freed adults elect to stay with their relatives in hamlet rather than immediately return to their farm; constable knows their account and shelter location. No assertion that captives remain indefinitely safe. Cirren and Fenar return together to the camp about22:10 and confirm actual report received and adults with relatives. Entire party reunited, no additional encounter check this night (D330 random encounter already occurred); no new dice because ordinary local directions, willing report, familiar short walk and cooperative official, not a contested identification or enforcement action. No further night rest yet adjudicated; V chooses next action. No new financial, resource, inventory, estate, diplomatic, quest payment or custody change.",
+        "before": "Freed captives near camp; abductors withdrawing; V decision pending.",
+        "after": "V declined pursuit; captives reached relatives and gave report to constable; all companions reunited at camp; no verified arrest; night rest pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 117,
+      "chunk_index": 109,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HILL-TRACK-REST-TRAVEL-GNOLL-HUNTERS-SIGHTED-001.json",
+      "source_blob": "896e58c81dd78010f7bcca88003477a2e6eac7a3",
+      "request_id": "PLAY-REC-D331-HILL-TRACK-REST-TRAVEL-GNOLL-HUNTERS-SIGHTED-001",
+      "source_checkpoint": "D330-2210-WESTERN-OSSENT-CAPTIVES-REPORTED-REUNITED-CAMP-REST-PENDING-001",
+      "destination_checkpoint": "D331-1100-WESTERN-OSSENT-HILL-TRACK-GNOLL-HUNTERS-V-DECISION-001",
+      "event": {
+        "event_id": "D330-331-WESTERN-OSSENT-EXPOSED-CAMP-QUIET-REST-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok continue the journey' authorizes ordinary remaining overnight and continuation toward the previously chosen ruins, not a new discretionary expense or combat action. D330 after~22:10 no additional disturbance and a full qualifying wilderness night occurs by~06:30 D331; no extra occurrence roll because D330 encounter used. All pools already full, no Psi Recovery/Second Wind/HD expense. LR1→2/6, no full Long Rest. Routine dawn Tamsin contact per standing instructions, no specific estate result or other message receipt inferred. D331 morning Mara inspects actual track and wheel clearance before driving: this segment is a rough local supply cartway, rutted and slow but sufficiently wide/firm for the existing coach and team at careful walking pace, with room to halt; no guarantee beyond inspected section, no hired guide, paid staging, purchase or forced march. Party travels together on difficult ground toward western crossing. Predeclared leg cap2 encounter days, prior1 used; remote wilderness track day1–40, local monster table wolves/giant boars/owlbears. Actual user-visible Python secrets receipt batch d29d1226fcdbe80c1f3fe4b6d9fdf750 d100 occurrence9, type56 dangerous humanoids; independent hill-country hostile hunting group, not earlier abductors; user-visible severity receipt d182b8e4cdf3c0d16baf92ae37ff5d99 d100 face17 manageable. DM fixes finite five MM2014 Gnolls (CR1/2, AC15, HP22 each, 500 base/1000 adjusted XP for three combat PCs) hunting the hill country for meat, aggressive and opportunistic, no faction/ancestry/kidnapper connection. At~11:00 after roughly5 of12 rough miles, V/Mara/Cirren/Fenar with healthy coach/four horses halt when Fenar spots hyena-headed figures emerging among rocks and brush. They have spotted the approaching coach in daylight, barking calls and lifting weapons; one visibly nocks an arrow without firing. Center of gnoll group approximately100ft ahead along trail, spread across ~35ft: two with bows on low rocky rise~5ft above road on right, three at trail verge and left scrub, weapons ready; cover available behind rocks/trunks where applicable, no automatic surprise, attacks, forced movement, exact tactical squares or initiative rolled. Road locally wide enough for stopped coach; space behind party to turn back along traveled track, no guaranteed safe bypass. Mara holds reins near coach; companions ready, V decides response. No food/feed deduction for incomplete D331 travel day, no new charge, no resource use, no damage or completed arrival. D331 occurrence consumes second of2 allowed random encounter days for this three-day leg, no additional night roll this day. No actual combat before initiative and scoped statblock verification.",
+        "before": "D330~22:10 all party reunited, night rest pending LR1/6.",
+        "after": "D331 qualifying wilderness night completed LR2/6, all party resources already full.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 118,
+      "chunk_index": 109,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HILL-TRACK-REST-TRAVEL-GNOLL-HUNTERS-SIGHTED-001.json",
+      "source_blob": "896e58c81dd78010f7bcca88003477a2e6eac7a3",
+      "request_id": "PLAY-REC-D331-HILL-TRACK-REST-TRAVEL-GNOLL-HUNTERS-SIGHTED-001",
+      "source_checkpoint": "D330-2210-WESTERN-OSSENT-CAPTIVES-REPORTED-REUNITED-CAMP-REST-PENDING-001",
+      "destination_checkpoint": "D331-1100-WESTERN-OSSENT-HILL-TRACK-GNOLL-HUNTERS-V-DECISION-001",
+      "event": {
+        "event_id": "D331-WESTERN-OSSENT-ROUGH-TRACK-GNOLL-HUNTERS-SIGHTED-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok continue the journey' authorizes ordinary remaining overnight and continuation toward the previously chosen ruins, not a new discretionary expense or combat action. D330 after~22:10 no additional disturbance and a full qualifying wilderness night occurs by~06:30 D331; no extra occurrence roll because D330 encounter used. All pools already full, no Psi Recovery/Second Wind/HD expense. LR1→2/6, no full Long Rest. Routine dawn Tamsin contact per standing instructions, no specific estate result or other message receipt inferred. D331 morning Mara inspects actual track and wheel clearance before driving: this segment is a rough local supply cartway, rutted and slow but sufficiently wide/firm for the existing coach and team at careful walking pace, with room to halt; no guarantee beyond inspected section, no hired guide, paid staging, purchase or forced march. Party travels together on difficult ground toward western crossing. Predeclared leg cap2 encounter days, prior1 used; remote wilderness track day1–40, local monster table wolves/giant boars/owlbears. Actual user-visible Python secrets receipt batch d29d1226fcdbe80c1f3fe4b6d9fdf750 d100 occurrence9, type56 dangerous humanoids; independent hill-country hostile hunting group, not earlier abductors; user-visible severity receipt d182b8e4cdf3c0d16baf92ae37ff5d99 d100 face17 manageable. DM fixes finite five MM2014 Gnolls (CR1/2, AC15, HP22 each, 500 base/1000 adjusted XP for three combat PCs) hunting the hill country for meat, aggressive and opportunistic, no faction/ancestry/kidnapper connection. At~11:00 after roughly5 of12 rough miles, V/Mara/Cirren/Fenar with healthy coach/four horses halt when Fenar spots hyena-headed figures emerging among rocks and brush. They have spotted the approaching coach in daylight, barking calls and lifting weapons; one visibly nocks an arrow without firing. Center of gnoll group approximately100ft ahead along trail, spread across ~35ft: two with bows on low rocky rise~5ft above road on right, three at trail verge and left scrub, weapons ready; cover available behind rocks/trunks where applicable, no automatic surprise, attacks, forced movement, exact tactical squares or initiative rolled. Road locally wide enough for stopped coach; space behind party to turn back along traveled track, no guaranteed safe bypass. Mara holds reins near coach; companions ready, V decides response. No food/feed deduction for incomplete D331 travel day, no new charge, no resource use, no damage or completed arrival. D331 occurrence consumes second of2 allowed random encounter days for this three-day leg, no additional night roll this day. No actual combat before initiative and scoped statblock verification.",
+        "before": "Morning at road junction, 12 rough miles remain, coach access not established.",
+        "after": "Mara inspected local cartway and party traveled~5 rough miles; genuine encounter triggers five gnoll hunters sighted, V next action pending, no combat or extra spend.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 119,
+      "chunk_index": 110,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-PLAYER-REDRAW-DOLGAUNT-DOLGRIM-HUNT-001.json",
+      "source_blob": "ec7cf82682f17a176d4cd4f8e6a10bcd0d7b5d34",
+      "request_id": "PLAY-REC-D331-PLAYER-REDRAW-DOLGAUNT-DOLGRIM-HUNT-001",
+      "source_checkpoint": "D331-1100-WESTERN-OSSENT-HILL-TRACK-GNOLL-HUNTERS-V-DECISION-001",
+      "destination_checkpoint": "D331-1100-WESTERN-OSSENT-DOLGAUNT-DOLGRIM-HUNT-V-DECISION-001",
+      "event": {
+        "event_id": "D331-PLAYER-AUTHORIZED-GNOLL-SIGHTING-REPLACED-DOLGAUNT-DOLGRIM-HUNT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Maybe redo the gnoll encounter to see if this works' authorizes a narrow correction of the unengaged Day331 encounter selection and circumstances to demonstrate RANDOM-ENCOUNTER-BREADTH-D331-001. Preserve every accepted travel, rest, communication, supply and resource result; do not replay occurrence9/type56/severity17, count an additional encounter, advance time, or erase original immutable chunk. Only its five-gnoll roster/initial sighting is superseded by this one replacement. Before selection, DM prepared the 27 weighted creature-group/activity candidates in selection_table below from nine 2014-family sourcebooks, campaign context (western Ossent temperate wooded hills, rough cartway, shaded rocky cuts), and candidate library @cc07d27238d415112b8f8fa52dafc700d81438d6; provisional relative weights 6/3/1 are design assumptions, not a census or new population canon. Actual visible Python secrets receipt batch22c19be77726e02186468edee7137ee4 d81 face47 maps row12 range46–48 Dolgaunt and dolgrims (ERLW): aberrant foraging party emerging from hillside refuge, hunting surface prey. They fit type56's organized predator alternative even though their printed creature type is aberration. No redraw for desired outcome. Exact complete statblocks read in 5etools mirror data/bestiary/bestiary-erlw.json blob5a16d86a3175eaeb333dec8900ee67a25c100d6f, ERLW pp290–291, no _copy or template. One Dolgaunt CR3 (700XP), two Dolgrims CR1/2 (100 each) =900base×2=1800 adjusted XP for three combat characters, below 2250 medium threshold, consistent with manageable band. Composition chosen by DM within the fixed selected group/severity, not an additional rolled result. New local ecology: a finite three-creature aberrant hunting band inhabits a rocky hillside refuge, pursuing surface prey; no imported Eberron/Daelkyr nation, deity, specific plane, fresh portal, canon biological crossbreeding, named faction or ancestry link. Existing source/campaign lore allows Convergence-adapted populations. At same Day331~11:00 roughly5/12 rough miles, Mara stops coach on same general hill track, after hearing disturbance below the road. Visible downhill rocky hollow on right is about10ft lower than cartway; rough scrubbed slope between, difficult terrain off track; rock outcrops and trunks provide actual cover where applicable; road not blocked, route back open and road ahead physically passable at this instant. A dead deer lies near a dark rock fissure at ~65ft from nearest edge of coach/party group. An eyeless, sinewy dolgaunt with long shoulder tentacles stands near deer, two squat four-armed, two-mouthed dolgrims with shield and weapons accompany it. Fixed initial positions relative to road edge nearest halted coach: dolgaunt roughly65ft downhill, dolgrim A roughly55ft downhill/right, dolgrim B roughly75ft near fissure; sightlines unobstructed at initial visible positions, nearby rocks/trees permit cover by actual movement, no automatic cover for all. Exact PC combat squares to establish before initiative according to actual actions. Dolgaunt's 120ft blindsight can detect exposed coach/party within range; no through-wall sensing. Dolgrim A looks at horses and barks to companions. Band hostile/opportunistic toward potential prey; no attack, forced movement, surprise, initiative, chase, captive rescue or quest imposed. Fenar observes strange creatures, Mara holds reins, Cirren readies shield. V has not moved, spoken, acted or spent anything, may fight, keep driving, retreat or otherwise respond. Day/time, encounter caps, purse, provisions and all pools remain unchanged. No D331 day consumption or current night rest yet. Original encounter sighting is audit-only to extent superseded; original journey/rest and raw prior dice remain valid and must be applied exactly once. New checkpoint replaces only encounter setup.",
+        "before": "D331 original accepted journey/rest/occurrence/type/severity and five gnolls sighted, no attack or choice yet.",
+        "after": "Only five-gnoll roster and encounter sighting superseded with genuine weighted table result one dolgaunt/two dolgrims; all original nonencounter outcomes intact, no extra encounter or elapsed time. Resume exact replacement scene.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 120,
+      "chunk_index": 111,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-CIRREN-ABERRANT-HUNTERS-RECOGNITION-001.json",
+      "source_blob": "78ed907f03784cf3bcd948dca092d245429a4c8f",
+      "request_id": "PLAY-REC-D331-CIRREN-ABERRANT-HUNTERS-RECOGNITION-001",
+      "source_checkpoint": "D331-1100-WESTERN-OSSENT-DOLGAUNT-DOLGRIM-HUNT-V-DECISION-001",
+      "destination_checkpoint": "D331-1100-WESTERN-OSSENT-ABERRANT-HUNTERS-RECOGNITION-INCONCLUSIVE-V-DECISION-001",
+      "event": {
+        "event_id": "D331-CIRREN-ABERRANT-HUNTERS-RECOGNITION-INCONCLUSIVE-001",
+        "accepted": true,
+        "evidence": "Day331~11:00 exact player 'Anyone know what those things are?' asks present companions whether they recognize the three visible aberrant hunters. Cirren independently attempts Arcana+4 (INT1 proficiency3 per cirren-skills.csv), with Mara meaningfully assisting by recalling descriptions of unfamiliar Convergence-era creatures; predeclared advantage, DC13 specific identification, DC18 detailed dangerous abilities. Actual visible Python secrets receipt batch eecec837c4e00f6f46157308de517962 d20 faces5,3 take5+4=9; both thresholds fail. Cirren recognizes the creatures are very unlike ordinary wildlife and suspects aberrations but cannot name dolgaunts/dolgrims, establish their origins, or disclose printed traits/defenses as character knowledge. Mara has no specific identification. Fenar notes the eyeless creature visibly turned toward the coach and warns that the tentacles could reach farther than ordinary arms, an inference from observed anatomy/behavior, not exact reach/blindsight/grapple statistics. No spell, channel divinity, V check, extra roll, resource expense, new physical movement, initiative, attack, forced retreat or additional time beyond immediate quiet exchange. Three creatures remain at same initial visible positions, attentive to party/horses. V chooses next action.",
+        "before": "Replacement encounter sighted, no identification by party.",
+        "after": "Cirren's recognition failed; party knows only observable traits, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 121,
+      "chunk_index": 112,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001.json",
+      "source_blob": "6cc911ab885c3163e3efeff378375120f5db9bd1",
+      "request_id": "PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001",
+      "source_checkpoint": "D331-1100-WESTERN-OSSENT-ABERRANT-HUNTERS-RECOGNITION-INCONCLUSIVE-V-DECISION-001",
+      "destination_checkpoint": "D331-1100-WESTERN-OSSENT-ABERRANT-HUNTERS-R1-V-TURN-PENDING-001",
+      "event": {
+        "event_id": "D331-ABERRANT-HUNTERS-R1-INITIATIVE-001",
+        "accepted": true,
+        "evidence": "Day331~11:00 exact player 'let not let them take our horses, attack' initiates hostilities, but does not specify V target, movement, attack mode, action sequence or finite feature expenditure. Preserve V's turn choice. Both sides mutually aware, no surprise. Fixed initial local combat grid (5ft cells, ordinary diagonal convention), along cartway x axis, positive y toward difficult downhill scrub: V(0,0), Cirren(-5,0), Fenar(5,0) at roadside verge; Mara/coach behind verge around(0,-10), healthy four horses harnessed farther along road. No forced Mara/horse movement or mechanical contribution yet. Dolly A(15,55), larger Dolgaunt D(0,65), Dolgrim B(-15,75), downhill hollow roughly10ft lower, dead deer, rocks/trunks situational cover not universal. Initial lines of sight unobstructed. All creature profiles fixed in preceding redraw, verified ERLW source blob5a16d86a3175eaeb333dec8900ee67a25c100d6f; no new monster identification in-character. Genuine initiative receipt: C16+2=18, B15+2=17, D6+4=10, A5+2=7, V1+5 (DEX4+Luckstone1)=6, F1+2=3. ",
+        "before": "Mutually aware encounter, V chooses whether to engage.",
+        "after": "V orders combat, no surprise; initiative C18 B17 D10 A7 V6 F3.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 122,
+      "chunk_index": 112,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001.json",
+      "source_blob": "6cc911ab885c3163e3efeff378375120f5db9bd1",
+      "request_id": "PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001",
+      "source_checkpoint": "D331-1100-WESTERN-OSSENT-ABERRANT-HUNTERS-RECOGNITION-INCONCLUSIVE-V-DECISION-001",
+      "destination_checkpoint": "D331-1100-WESTERN-OSSENT-ABERRANT-HUNTERS-R1-V-TURN-PENDING-001",
+      "event": {
+        "event_id": "D331-ABERRANT-HUNTERS-R1-CIRREN-B-D-TO-V-001",
+        "accepted": true,
+        "evidence": "Day331~11:00 exact player 'let not let them take our horses, attack' initiates hostilities, but does not specify V target, movement, attack mode, action sequence or finite feature expenditure. Preserve V's turn choice. Both sides mutually aware, no surprise. Fixed initial local combat grid (5ft cells, ordinary diagonal convention), along cartway x axis, positive y toward difficult downhill scrub: V(0,0), Cirren(-5,0), Fenar(5,0) at roadside verge; Mara/coach behind verge around(0,-10), healthy four horses harnessed farther along road. No forced Mara/horse movement or mechanical contribution yet. Dolly A(15,55), larger Dolgaunt D(0,65), Dolgrim B(-15,75), downhill hollow roughly10ft lower, dead deer, rocks/trunks situational cover not universal. Initial lines of sight unobstructed. All creature profiles fixed in preceding redraw, verified ERLW source blob5a16d86a3175eaeb333dec8900ee67a25c100d6f; no new monster identification in-character. Genuine initiative receipt: C16+2=18, B15+2=17, D6+4=10, A5+2=7, V1+5 (DEX4+Luckstone1)=6, F1+2=3. R1 Cirren moves from(-5,0) to(-5,15) costing30ft in difficult slope, elects immediate ranged offense because spread/out of Spirit Guardians reach, uses BA Spiritual Weapon level2 (3→2/3), summoned adjacent A at(15,50). +8 attack face11=19 vs AC15 HIT force d8(4)+5=9, A13→4. Action Toll the Dead (one-action cantrip allowed with BA leveled spell), A WIS save face4+0=4/DC16 FAIL, wounded damage2d12(11,6)=17 necrotic, A4→0 dead (hostile ordinary monster, no death save or declared nonlethal). SW active nonconcentration for up to1 minute. No Spirit Guardians or other slot. B independently reacts to threat, moves15ft uphill from(-15,75) to(-15,60), cost30ft, at45ft from C, throws one spear and fires one hand crossbow as part of its multiattack (only one spear and one loading crossbow discharge; third attack unavailable out of morningstar reach; no invented extra ammo or weapon). Disadvantage for both long range; spear faces16/18 keep16+4=20 vsAC19 HIT d6(6)+2=8 piercing, C51→43/51; spear now thrown, B hand crossbow faces15/11 keep11+4=15 MISS. No concentration save because SW nonconcentration. No reaction or resistance. D Dashes uphill from(0,65) to(0,25), cost80ft total on difficult ground, ends10ft from Cirren,25ft from V/Fenar, no attack this turn, no grapple. A dead before its initiative. Round1 V turn now, V and F have not acted; no V movement, attack, resource expense or speech beyond supplied order. Wilderness LR2/6→0/6 from Cirren's slot use and damage, no rest during combat, no full D331 provision charge. No enemy attacks against horses and no Mara repositioned. B and D alive/unhurt. Roll receipts actually executed; no additional dice.",
+        "before": "R1 Cirren first, C51/51 slots4/3/3, all opponents full, LR2/6.",
+        "after": "A dead; C43/51 slots4/2/3 SW active; D at25ft B at60ft, unhurt; LR0/6; V turn, all V/F resources full.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 123,
+      "chunk_index": 113,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001.json",
+      "source_blob": "82823a8edfc2c715648086dccd854f7f1450a404",
+      "request_id": "PLAY-REC-D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001",
+      "source_checkpoint": "D331-1100-WESTERN-OSSENT-ABERRANT-HUNTERS-R1-V-TURN-PENDING-001",
+      "destination_checkpoint": "D331-1101-WESTERN-OSSENT-ABERRANT-HUNTERS-DEFEATED-ROAD-DECISION-001",
+      "event": {
+        "event_id": "D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Hold action to attack when an ally is in melee' uses V's R1 Ready action, trigger a conscious ally within5ft of an enemy in legal attack range. Under existing combat rules native Psychic Blade cannot be created through Ready reaction; DM selects V's already-owned reusable physical Galepierce Dart (doubled range40/120 vs ordinary dart20/60) to execute this requested ranged attack without adding V movement or finite resource spend, narrated through silver sword. V at(0,0), target D(0,25) within normal40 range and unobstructed; V keeps movement/BA unused. Fenar R1 initiative3 independently uses BA Rage4→3/4, chooses Beast Claws, moves20ft from(5,0) to(5,20) costing40 movement over difficult slope. Within5ft D under established diagonal convention, triggers V's readied reaction. Actual visible RNG receipt a8e0d150b8b2c7855611f990faf44f19 face13+9=22 hits AC16; Galepierce d4(4)+4=8 piercing plus eligible once-per-turn Sneak Attack2d6(2,4)=6 total14, D33→19HP. V reaction spent, dart physically at target, no Psi/MP/superiority/Action Surge. Fenar independently elects Reckless Attack, applies 2014 melee advantage until her next turn; Double-Claw Rend mechanically greataxe +8, adv19/17=27 HIT, d12(1)+STR5+Rage2=8 slashing D19→11; Beast Claw +9 (STR5/PB3/Insignia1), adv7/11=20 HIT, d6(6)+STR5+Insignia1+Rage2=14 slashing D11→0 dead. Actual visible receipt 5e32a6975fe011aa54a802c4a573ce1f; remaining additional claw attack has no reachable foe, no roll. No Shift or MP use. Fenar uninjured. Round2 Cirren initiative18 remains(-5,15) within60 of B(-15,60), casts Toll the Dead at unwounded B, WIS face13+0=13/DC16 FAIL, 2d8(8,7)=15 necrotic B13→0 dead; actual receipt569d6f2e8ee41575fa5618cb0737b085. Cirren can move SW20ft toward B but it is still10ft away, no extra attack or slot. All three encountered creatures dead, no further enemy actions. Immediate visible battlefield safe from these enemies; no claim entire fissure/refuge cleared. Under standing post-combat magical thrown-item recovery, V retrieves Galepierce Dart from D corpse in accessible hollow, no obstacles or check; returns to roadside group. Fenar ends Rage after danger ends, Cirren's nonconcentration Spiritual Weapon expires naturally by~11:01, no additional resource use. No loot/search of corpse, new passage entry, creature identity revelation, healing, reward, XP level-up, or further journey assumed. Cirren43/51 (8 prior R1 damage), V48/48, Fenar59/59. All horses and Mara healthy, no new physical damage. Day331~11:01, LR0/6 unchanged since R1 interruption, D331 full provision charge still pending. V chooses next action.",
+        "before": "R1 V turn pending; D33 B13 A0; Cirren43/51 slots4/2/3; F Rage4/4; V resources full.",
+        "after": "V Ready dart14 damage, Fenar Rage3/4 kills D, Cirren kills B R2; unique dart recovered; all encountered hostiles dead; no additional losses; next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/fenar/fenar-character.csv",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 124,
+      "chunk_index": 114,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-SHALLOW-REFUGE-INSPECTION-001.json",
+      "source_blob": "9f7985e301e890b12886173f69fb75b481a7068c",
+      "request_id": "PLAY-REC-D331-ABERRANT-HUNTERS-SHALLOW-REFUGE-INSPECTION-001",
+      "source_checkpoint": "D331-1101-WESTERN-OSSENT-ABERRANT-HUNTERS-DEFEATED-ROAD-DECISION-001",
+      "destination_checkpoint": "D331-1110-WESTERN-OSSENT-ABERRANT-REFUGE-INSPECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D331-ABERRANT-HUNTERS-SHALLOW-REFUGE-INSPECTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'let’s have us a look shall we' authorizes ordinary inspection of the just-defeated hunters' visible hillside refuge, not an automatic hazardous extended expedition, expenditure or claim on goods. At~11:01–11:10 Day331, V and willing Cirren/Fenar approach along the existing rough slope to the visible fissure; Mara voluntarily remains with stopped coach and four healthy horses. Newly fixed immediate physical geography: natural limestone fissure about5ft wide at mouth, opening into one low irregular shelter about25ft deep and15ft wide at widest, roots and small upper daylight gap allow ordinary visual inspection of back wall without a torch or spell; no concealed passage, additional creature, separate encounter, active trap or impassable obstacle. The finite previously fixed three aberrant hunters had used this local refuge. Ordinary visible findings: three separate flattened bedding hollows with dry grass/deerskin, heaps of animal bones and gnawed deer/livestock-sized remains, crude antler hooks, whetstone and scavenged worn harness buckles/straps. No identified humanoid remains or living captive, no obvious valuables or magical object, no verified source of harness, ownership, kill date, additional faction, specific ancient origin or ancestry link. No further lair beyond visible end; Cirren observes these creatures appear to have made a living here rather than merely wandered from a portal, but species and broader history remain uncertain. Fenar observes visible end of shelter, no additional threat present. No contested search, hidden clue, identification, coin roll, attack, new healing or spell; all are plainly visible during the ordinary look. No goods collected, corpses searched or stripped, ownership assumed, food/feed charged, coach moved, or full day travel concluded. Party at accessible fissure with Mara nearby above, next V decision whether inspect/take further action or return to road. Actual campaign time about11:10, unchanged HP/resources; LR0/6.",
+        "before": "Three hunters defeated, refuge uninspected; V decision.",
+        "after": "Immediate shallow refuge inspected, living occupancy consistent with three defeated hunters, no additional threat or obvious treasure; V chooses further action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 125,
+      "chunk_index": 115,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-WESTERN-CROSSING-ARRIVAL-FERRIER-CONTACT-001.json",
+      "source_blob": "8a81453cc8e258286ccd0338ef6ca6e55a7453f3",
+      "request_id": "PLAY-REC-D331-WESTERN-CROSSING-ARRIVAL-FERRIER-CONTACT-001",
+      "source_checkpoint": "D331-1110-WESTERN-OSSENT-ABERRANT-REFUGE-INSPECTED-V-DECISION-001",
+      "destination_checkpoint": "D331-1620-WESTERN-OSSENT-SERVICE-HOUSE-CROSSING-FERRIER-CONTACT-V-DECISION-001",
+      "event": {
+        "event_id": "D331-WESTERN-CROSSING-ARRIVAL-AND-INITIAL-FERRIER-CONTACT-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok then let’s get out of here' authorizes leaving the inspected refuge and continuing the already chosen western crossing journey. At Day331~11:10 V/Cirren/Fenar return to Mara and stopped coach on same road. Mara cautiously inspects continuing cartway and passes its actual traversable seven rough miles without damage or hired staging; no further random occurrence roll because D331 day already triggered and 2/2 leg cap used. Complete final7 rough route miles at ordinary difficult-ground pace (total12 rough miles today, 48 prior road miles, total60 route miles; approximately8h actual moving across entire day plus inspection/encounter/brief halt, no forced march). Charge full D331 provisions once, 3 carried rations15→12 and 4 feed20→16, same standing per-day accounting; no paid lodging, guide, ferry, horse/coach injury or purchase. Arrive Day331~16:20 at western Ossent's old service-house crossing in prep/dm-only/dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291. Visible ~50ft local freshwater stream, original collapsed stone bridge/rocky abutment, later timber ferry landing and short sheltered return eddy, occupied ferrier dwelling; no main river navigation or tidal assumption. Cartway widens on near bank; Mara halts coach/team on firm approach without entering the foot/pack/livestock landing, no agreed private staging or ferry use. Newly introduced actual ferrier Hessa Marr (middle-aged woman, practical working clothes, weathered, uses household's landing) is working on a mooring rope, approaches from landing, asks whether visitors seek crossing or old stonework; NPC interest in preserving livelihood and safe access, not secretly affiliated or automatic subordinate. No fee, labor, accommodation, agreement, grant presentation, ferrier rights change, site entry, undead confrontation, puzzle interaction, evidence collection, title transfer, recovery of salvage, commission earning or new quest acceptance. V next action. Ordinary travel and unobstructed arrival/contact do not require a further RNG draw. Earlier rest, combat, recovered Galepierce, resources and custody unchanged, LR0/6; no subsequent rest or night yet.",
+        "before": "Day331~11:10 inspected aberrant refuge;7 rough miles remain, rations15/feed20.",
+        "after": "Day331~16:20 arrived at crossing, rations12/feed16, Hessa approaches; V decision pending, no site entry.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 126,
+      "chunk_index": 116,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-FERRIER-OWNERSHIP-INTRODUCTION-001.json",
+      "source_blob": "7daa257466a72897dcc92d611434862025d95c34",
+      "request_id": "PLAY-REC-D331-FERRIER-OWNERSHIP-INTRODUCTION-001",
+      "source_checkpoint": "D331-1620-WESTERN-OSSENT-SERVICE-HOUSE-CROSSING-FERRIER-CONTACT-V-DECISION-001",
+      "destination_checkpoint": "D331-1621-WESTERN-OSSENT-HESSA-RESIDENT-RIGHTS-DANGEROUS-CHAMBERS-V-DECISION-001",
+      "event": {
+        "event_id": "D331-HESSA-OWNERSHIP-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'We are here to look through the ruins and clear it out of anything dangerous. With luck you may be looking at new owners.' V states purpose and conditional future ownership to Hessa Marr at western crossing on Day331~16:20. Does not present grant, assert current title, negotiate fees, promise compensation or direct entry. Hessa independently reacts with cautious interest: welcomes removal of danger from old chambers; expresses concern over continued home and family ferry operation (three generations), not hostility to V. She tells party that the old stair is behind the abutment, inner door scarred, disturbing scraping and voices heard from behind it by residents, household avoids going inside. These are local observations/bounded testimony, not firsthand identification of exact custodians or archaeology. No new hazard, actor, fee, acceptance or site entry. V decides response. No check because ordinary voluntary initial conversation; no action/resources/elapsed substantive time.",
+        "before": "Hessa asks purpose of visit.",
+        "after": "V states intent; Hessa expresses concern for home and ferry and gives limited warning about dangerous inner rooms; next V response.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 127,
+      "chunk_index": 117,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-NEIGHBORLY-REASSURANCE-001.json",
+      "source_blob": "ff246a22aedfddc1413f0e0981e4b8659c936157",
+      "request_id": "PLAY-REC-D331-HESSA-NEIGHBORLY-REASSURANCE-001",
+      "source_checkpoint": "D331-1621-WESTERN-OSSENT-HESSA-RESIDENT-RIGHTS-DANGEROUS-CHAMBERS-V-DECISION-001",
+      "destination_checkpoint": "D331-1622-WESTERN-OSSENT-HESSA-WELCOMES-NEIGHBOR-V-DECISION-001",
+      "event": {
+        "event_id": "D331-HESSA-NEIGHBORLY-REASSURANCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'No, your home is here. I just hope to become a helpful neighbor. And perhaps help make this place flourish again.' V explicitly reassures Hessa that her home remains here and expresses neighborly intent, not a binding spending promise, transfer, employment offer, title assertion or rebuilding commitment. Hessa visibly relaxes, smiles and welcomes the party, recalls her grandfather wishing better for the crossing, offers handshake and introduces herself by name. She volunteers to show them the old stair and indicates the safer path around her landing; ordinary neighborly introduction, no fee or agreement yet. V has not yet accepted the handshake, guidance or entered the site. No roll: sincere reassurance consistent with existing grant's preservation of actual dwelling/access/landing/return-channel rights, Hessa's voluntary reaction; no contested bargain or guaranteed future trust. Time Day331~16:22. No resource or custody change.",
+        "before": "Hessa cautiously worried about home and ferry.",
+        "after": "V reassures Hessa; warm welcome and offer of route guidance; V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 128,
+      "chunk_index": 118,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-GUIDES-TO-SERVICE-HOUSE-STAIR-001.json",
+      "source_blob": "704656c5d7049988e75e36ce5de3026b705734b2",
+      "request_id": "PLAY-REC-D331-HESSA-GUIDES-TO-SERVICE-HOUSE-STAIR-001",
+      "source_checkpoint": "D331-1622-WESTERN-OSSENT-HESSA-WELCOMES-NEIGHBOR-V-DECISION-001",
+      "destination_checkpoint": "D331-1625-WESTERN-OSSENT-SERVICE-HOUSE-STAIRHEAD-V-DECISION-001",
+      "event": {
+        "event_id": "D331-HESSA-GUIDES-TO-SERVICE-HOUSE-STAIR-001",
+        "accepted": true,
+        "evidence": "Exact player 'Follow' accepts Hessa's offered ordinary route guidance and follows her along the established 60ft abutment walkway to the top of the 30ft descending service-house stair. Cirren and Fenar voluntarily accompany V, Mara remains with the coach and four horses. At ~16:25 Day331, Hessa indicates the stairs, visible old lintel/inscription at barred receiving entrance below, and warns against the inner door from prior household experience; she does not enter the dangerous interior. V can see daylight-lit upper stair, lower entry in shadow, old carved marks not yet closely examined/read; no site combat, opening door, descent, evidence confirmation, check, expenditure, or magical knowledge assumed. Hessa's casual guidance offered without fee; no negotiated paid labor or lodging. Private fixed geometry and roster remain intact; no new trap or reinforcements. V next action at stairhead.",
+        "before": "Hessa offers to show old stairs.",
+        "after": "Party reaches stairhead, Hessa warns about door; V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 129,
+      "chunk_index": 119,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-LOCAL-GUIDANCE-RECEIVING-THRESHOLD-001.json",
+      "source_blob": "cc9794f9d9e0bbee4f5f32c0668c57f43fe9f875",
+      "request_id": "PLAY-REC-D331-HESSA-LOCAL-GUIDANCE-RECEIVING-THRESHOLD-001",
+      "source_checkpoint": "D331-1625-WESTERN-OSSENT-SERVICE-HOUSE-STAIRHEAD-V-DECISION-001",
+      "destination_checkpoint": "D331-1630-WESTERN-OSSENT-RECEIVING-THRESHOLD-VAISHNAVI-DEDICATION-CUSTODIAN-CHALLENGE-001",
+      "event": {
+        "event_id": "D331-HESSA-LOCAL-GUIDANCE-RECEIVING-THRESHOLD-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes let’s go. Anything else we should know about this place and the surrounding area?' accepts Fenar taking point, ordinary descent to entrance and asks Hessa for practical local context. Hessa voluntarily explains existing exterior maintenance ledge around abutment (narrow, alternate route, no claim safe unroped); warns old drains discharge by family's working landing and asks warning before any water controls operated. Local observable geography and livelihoods: wooded upland, scattered farms/grazing, small crossing serving local foot/pack/livestock traffic, not major commercial navigation; no new mapped settlements, faction, exact populations or ecological incidents claimed. Hessa stays outside dangerous entrance. Fenar leads V and Cirren down existing 30ft stairs to shadowed landing. Cirren compares visible carved lintel against familiar Vaishnavi survey/provenance marks: recognizable House name/designation establishes in-place association with Vaishnavi, inscription associates place with shelter/refuge; wording given as paraphrase, no invented exact ancient quotation or uncertain titulature decoded, no copy yet. Evidence from fixed prep and already known records, plain inspection; no roll required for core accessible evidence. The doorway's older promise of refuge contrasts visibly with later iron reinforcement and gouges. At the foot of the stair a dry rasp from inside and a hostile voice demanding purpose/authority are audible (first fixed custodian hears close party; language rendered as understood speech, no specific identity/knowledge of V, no magically sensed ancestry; no opening of barred receiving entry, no attack or surprise/initiative). Party stops at threshold for V decision. No paid guidance, lodging or ferrier commitment, no V speech beyond user words, no new resource expense, no full clearance or evidence copying. Day331~16:30.",
+        "before": "At stairhead, Hessa available, dedication not read.",
+        "after": "Party reaches still-closed receiving threshold; recognizes in-place Vaishnavi dedication, hears hostile challenge; V response pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 130,
+      "chunk_index": 120,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-V-INVOKES-SEVENTH-SEAT-CUSTODIAN-RESPONSE-001.json",
+      "source_blob": "cbbbdd39b476b8bec4d03d3902ddf4452de3aa34",
+      "request_id": "PLAY-REC-D331-V-INVOKES-SEVENTH-SEAT-CUSTODIAN-RESPONSE-001",
+      "source_checkpoint": "D331-1630-WESTERN-OSSENT-RECEIVING-THRESHOLD-VAISHNAVI-DEDICATION-CUSTODIAN-CHALLENGE-001",
+      "destination_checkpoint": "D331-1630-WESTERN-OSSENT-SEVENTH-SEAT-INVOKED-CUSTODIAN-ASKS-HOUSE-001",
+      "event": {
+        "event_id": "D331-V-INVOKES-SEVENTH-SEAT-CUSTODIAN-RESPONSE-001",
+        "accepted": true,
+        "evidence": "Exact player 'The seventh seat' is V's spoken response to the closed receiving-chamber custodian's challenge. Seventh Seat is an existing campaign designation with distinct Covenant history; no established link to this Vaishnavi warder or automatic authority over it. Custodian hears the words, pauses scraping, repeats the designation as heard and demands V's name/House and purpose, without confirming knowledge of the Seat, recognizing identity, accepting authority, obeying, unlocking, surrendering, attacking or disclosing history. Heavy movement audible behind closed door, roster unchanged. No contested check yet; ordinary dialogue with fixed hostile NPC, V chooses next response. No movement, resource spend, entry, initiative, surprise or further evidence.",
+        "before": "Custodian challenges authority through closed door.",
+        "after": "V invokes Seventh Seat; custodian asks House and business, next V choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 131,
+      "chunk_index": 121,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-V-NAMES-VAISHNAVI-CUSTODIAN-QUESTIONS-PURPOSE-001.json",
+      "source_blob": "27bb92277a32bc93f084ef1664c14cd8ce03d846",
+      "request_id": "PLAY-REC-D331-V-NAMES-VAISHNAVI-CUSTODIAN-QUESTIONS-PURPOSE-001",
+      "source_checkpoint": "D331-1630-WESTERN-OSSENT-SEVENTH-SEAT-INVOKED-CUSTODIAN-ASKS-HOUSE-001",
+      "destination_checkpoint": "D331-1630-WESTERN-OSSENT-VAISHNAVI-NAME-CUSTODIAN-QUESTIONS-RELIEF-001",
+      "event": {
+        "event_id": "D331-V-NAMES-VAISHNAVI-CUSTODIAN-QUESTIONS-PURPOSE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Valenthia Vaishnavi' spoken in response to the receiving-room custodian's demand for name/House. The ancient warder recognizes the House name as the historical institution it served, not V's identity or claimed succession. It pauses, repeats Vaishnavi, remarks on prolonged absence of House messengers and asks whether V comes to relieve its charge. No recognition of V as actual child, verification of title, obedience, oath, surrendered guard duty, door opening, attack, new historical proof, or connection of the Seventh Seat to this site. No contested check or time advancement beyond immediate dialogue. V chooses response. Existing hostile custodian and fixed roster/motives unchanged.",
+        "before": "Custodian asks name and business.",
+        "after": "V names himself; custodian recognizes House name, asks purpose of relief; next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 132,
+      "chunk_index": 122,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-CUSTODIAN-DESCRIBES-ANCIENT-CHARGE-001.json",
+      "source_blob": "1ce709b590ffd4e8409effa2232e72dd3c78c7f9",
+      "request_id": "PLAY-REC-D331-CUSTODIAN-DESCRIBES-ANCIENT-CHARGE-001",
+      "source_checkpoint": "D331-1630-WESTERN-OSSENT-VAISHNAVI-NAME-CUSTODIAN-QUESTIONS-RELIEF-001",
+      "destination_checkpoint": "D331-1630-WESTERN-OSSENT-CUSTODIAN-DESCRIBES-CHARGE-V-DECISION-001",
+      "event": {
+        "event_id": "D331-CUSTODIAN-DESCRIBES-ANCIENT-CHARGE-001",
+        "accepted": true,
+        "evidence": "Exact player 'To be frank, I don't know what your charge is. My memory is lacking' V admits ignorance of warder's charge and lacking memory, no command, promise, identity verification or entry. Custodian responds with contemptuous suspicion and describes its historical charge in its own words: safeguarding House possessions and persons placed in custody, prohibiting departure without proper authority. Cirren independently asks whether prisoners or refugees; custodian insists they were wards and departure forbidden. This is bounded testimony of the warder's own local duties and perspective, consistent with fixed refuge-then-confinement history in dm-estate-ancestry.md; not independent proof of exact orders, father's involvement, later victim fate or V's identity. It challenges whether V has authority to release what it guards. No door opening, entry, movement, combat, initiative, check, expenditure, proof or new magical revelation. Fenar remains ready at the closed threshold. V next response.",
+        "before": "Custodian asks if V comes to relieve it.",
+        "after": "V admits memory lacks knowledge, custodian describes charge and detention; V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 133,
+      "chunk_index": 123,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-CUSTODIAN-OPENS-DOOR-INSPECTS-V-001.json",
+      "source_blob": "00bf1cb13e09c0c3fe87d16617eafb3a64b5aa02",
+      "request_id": "PLAY-REC-D331-CUSTODIAN-OPENS-DOOR-INSPECTS-V-001",
+      "source_checkpoint": "D331-1630-WESTERN-OSSENT-CUSTODIAN-DESCRIBES-CHARGE-V-DECISION-001",
+      "destination_checkpoint": "D331-1631-WESTERN-OSSENT-RECEIVING-DOOR-OPEN-WARDER-INSPECTION-V-DECISION-001",
+      "event": {
+        "event_id": "D331-CUSTODIAN-OPENS-DOOR-INSPECTS-V-001",
+        "accepted": true,
+        "evidence": "Exact player 'See for yourself. I am not just a member of my house. I am the Viscount.' V invites the custodian to inspect him and asserts his title. Does not command attack, surrender weapons, offer evidence or move. The first fixed warder independently walks from (0,20) to (0,5) inside receiving hall, lifts inside bar and opens receiving door inward to examine claimant, armed and wary. V remains outside with Fenar at front and Cirren behind. Newly fixed exterior approach positions relative to entry(0,0) along stair axis: Fenar(0,-5), V(0,-10), Cirren(0,-15), following actual descent order; these are approximate along-stair distances, not flat elevation claims. Wight at(0,5) just within entrance; two fixed skeletons remain(-10,15)/(10,15), visible where doorway lines permit, no automatic through-door sight or attack. Wight visibly studies V and floating silver sword without recognizing V, lineage, particular sword history or validity of title; remarks on claimed Viscount and missing memory, treats claim with suspicion. He refuses passage while armed, demands weapons lowered/surrendered before entry as part of hostile custodial intent; V chooses whether to comply, challenge, talk, withdraw or fight. No authority check or automatic obedience, no new secret history, no V action beyond spoken claim, no attack, initiative, surprise, movement, resource use or new evidence. Door open; warder armed, receiving hall dimly lit by stair daylight at entrance; further interior dark. Second fixed group remains behind separate closed doors without alert or reposition. At approximately Day331 16:31.",
+        "before": "Receiving door closed; V asked about charge.",
+        "after": "Warder opens door and examines claimant without accepting authority; demands disarmament, V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 134,
+      "chunk_index": 124,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001.json",
+      "source_blob": "e39c4608a2cc93e96583d9a33b1307d7c7fc93bf",
+      "request_id": "PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001",
+      "source_checkpoint": "D331-1631-WESTERN-OSSENT-RECEIVING-DOOR-OPEN-WARDER-INSPECTION-V-DECISION-001",
+      "destination_checkpoint": "D331-1631-WESTERN-OSSENT-WARDER-PERMITS-ARMED-ENTRY-V-DECISION-001",
+      "event": {
+        "event_id": "D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Unfortunately I can’t. My weapon is part of my authority. And reveal the silver sword' refuses disarmament and deliberately displays the existing floating inherited silver sword at the open receiving threshold. No new supernatural ability, expenditure, attack or identity test. The warder had previously seen the sword; this is a closer deliberate display, not first sight. Cirren independently corroborates the party's actual historical investigation and documentary provenance without claiming verified parentage. Meaningful Help, V Persuasion advantage +7, predeclared DC16 for armed entry only. Actual executed Python secrets receipt batch e35d17a752e8959e5fb097edfe3ec4cf, d20 faces20,4; 20+7=27 succeeds. Natural20 not automatic skill success; total exceeds DC. The warder makes a limited concession: steps aside to (5,5), permits V and companions to enter armed under observation, temporarily addresses V as Viscount out of courtesy/provisional credence, not verified dynastic recognition, supernatural authority, loyalty, formal surrender or relinquishing custody. No recognition of particular sword provenance assumed. First receiving skeletons remain fixed positions. The warder remains armed and protective of guarded possessions, will resist unauthorized removal. No V or companion entry presumed until V chooses; no attack, initiative, new evidence/copy, or feature expenditure. No new title/quest success. Day331~16:31.",
+        "before": "Warder demands disarmament before entry.",
+        "after": "Successful Persuasion; warder permits armed entry, remains custodial and watchful. V next action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 135,
+      "chunk_index": 125,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ARMED-ENTRY-RECEIVING-HALL-OBSERVATION-001.json",
+      "source_blob": "540330b8ac18cbb3bf8fbafe7184dab5d30c5328",
+      "request_id": "PLAY-REC-D331-ARMED-ENTRY-RECEIVING-HALL-OBSERVATION-001",
+      "source_checkpoint": "D331-1631-WESTERN-OSSENT-WARDER-PERMITS-ARMED-ENTRY-V-DECISION-001",
+      "destination_checkpoint": "D331-1632-WESTERN-OSSENT-RECEIVING-HALL-ENTERED-WARDER-QUESTION-001",
+      "event": {
+        "event_id": "D331-ARMED-ENTRY-RECEIVING-HALL-OBSERVATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Of course. Enter' acknowledges the warder's limited custody condition and authorizes armed entry into receiving hall with companions. Fenar leads to(0,10), V follows to(0,5), Cirren to(0,0) at inside threshold. Wight steps aside to(5,5), skeletons remain(-10,15)/(10,15), watch without attacking as agreed. Entry remains open, stair daylight reaches near hall, deeper areas dim/dark as applicable; party observes the visible older stone sleeping-platform recesses and communal bread ovens, later iron bars/fittings contrasting with refuge layout, in accordance with fixed prep. Cirren observes the fittings were added later; no proof of father's command, exact dates, prisoners' fate, V's identity or complete history. The warder gives bounded firsthand account that people were sheltered here before doors were secured and says his duty continued when contact with the House ceased; his account and self-justification not independently established truth. Visible eastward doorway at(15,25) leads farther into ruins; no further room access, surrender, property removal, evidence copy, investigation check or entry into other room. Wight asks whether V has come for the House records or custody itself; not an offer of unrestricted access or recognition. V's next choice. No time beyond ordinary immediate entry to ~16:32, no roll, attack, initiative, new resource expenditure, formal agreement beyond temporary armed entry/custody condition. Hessa and Mara remain outside.",
+        "before": "Warder's armed entry permission; party outside.",
+        "after": "Party inside receiving hall, visible refuge fittings and later bars, warder questions purpose, V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 136,
+      "chunk_index": 126,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SEEKS-RECORDS-RESPONSIBILITY-AND-DANGER-EXPLANATION-001.json",
+      "source_blob": "3d4e2f1826c86ee243ab11bcea4171cf841b2a4f",
+      "request_id": "PLAY-REC-D331-V-SEEKS-RECORDS-RESPONSIBILITY-AND-DANGER-EXPLANATION-001",
+      "source_checkpoint": "D331-1632-WESTERN-OSSENT-RECEIVING-HALL-ENTERED-WARDER-QUESTION-001",
+      "destination_checkpoint": "D331-1633-WESTERN-OSSENT-WARDER-OFFERS-GALLERY-INSPECTION-001",
+      "event": {
+        "event_id": "D331-V-SEEKS-RECORDS-RESPONSIBILITY-AND-DANGER-EXPLANATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Both. And I’ve heard of dangers around or originating from here' answers the receiving warder's question: seeks both records and responsibility, raises reports of danger. Wight defensively says it has continued guarding chambers since roads broke and messengers stopped; Cirren mentions ferrier household's actual fear from scraping/voices, warder tells residents to stay outside. These are the warder's claims and attitude, not independently verified proof of no harm or guilt. Warder acknowledges another warder guards the lower custody chamber, offers to show V the adjoining gallery and its records in situ under existing armed-entry concession, with no taking guarded property and no assumption that second warder accepts his claim. No new NPC, monster, secret link, current victim, threat outside or evidence of attacks on residents invented; first and second fixed group unchanged. No party movement beyond previous receiving hall, no further entry/copy, release from charge, identity verification, title conveyance, payment, attack, initiative, resource use or check. V chooses response to offer. Day331~16:33.",
+        "before": "Warder asks purpose.",
+        "after": "V seeks records and charge; warder defends conduct, offers supervised gallery inspection; V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 137,
+      "chunk_index": 127,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SUGGESTS-VOLUNTARY-WARDER-SERVICE-001.json",
+      "source_blob": "8c01d5fdfe73288a04c412a3735c9088a34e6862",
+      "request_id": "PLAY-REC-D331-V-SUGGESTS-VOLUNTARY-WARDER-SERVICE-001",
+      "source_checkpoint": "D331-1633-WESTERN-OSSENT-WARDER-OFFERS-GALLERY-INSPECTION-001",
+      "destination_checkpoint": "D331-1634-WESTERN-OSSENT-WARDER-VOLUNTARY-RENEWED-SERVICE-POSSIBILITY-001",
+      "event": {
+        "event_id": "D331-V-SUGGESTS-VOLUNTARY-WARDER-SERVICE-001",
+        "accepted": true,
+        "evidence": "Preserve preceding unsaved dialogue: exact player 'They don’t seem to be hostile'; Cirren acknowledged distinction between nature and conduct, noted no attacks and permitted armed entry, expressed hope for resolution without destruction, lowered shield slightly without doffing it; Fenar said 'If they behave, Fenar behaves.' Warder remained beside gallery doorway. Exact current player 'Maybe they could serve our house, if they wish to continue' raises voluntary renewed service as a possibility, not an order, appointment, payment, oath, release, accepted employment or guarantee of safety. First warder overhears and turns toward V, asserts it never ceased service, describes centuries without reporting contact, replacement orders or relief; asks whether V intends to restore place to House and give new purpose beyond guarding remains. This indicates genuine conditional interest in changed duties but no established identity verification, allegiance, agreed terms, changed guard instructions, or disposition of the second warder. Cirren independently considers possibility conditional on protecting living people rather than confining them; no assertion existing undead attacked household or verified they are harmless. First warder, two skeletons, and separate lower group remain fixed; prior temporary armed passage and no property removal remain effective. V decides response. No movement beyond conversational gestures, attack, initiative, check, resource use, title, copying or new evidence. Day331~16:34.",
+        "before": "Temporary armed entry and supervised gallery viewing offered.",
+        "after": "Cirren acknowledges observed nonaggression, V raises voluntary continuing service; warder expresses conditional interest and asks purpose; V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 138,
+      "chunk_index": 128,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-FIRST-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001.json",
+      "source_blob": "bfc09dc9ca9afe157e7a71c0fc7e5db3db74670e",
+      "request_id": "PLAY-REC-D331-FIRST-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001",
+      "source_checkpoint": "D331-1634-WESTERN-OSSENT-WARDER-VOLUNTARY-RENEWED-SERVICE-POSSIBILITY-001",
+      "destination_checkpoint": "D331-1635-WESTERN-OSSENT-FIRST-WARDER-PROVISIONAL-SERVICE-SECOND-WARDER-PENDING-001",
+      "event": {
+        "event_id": "D331-FIRST-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001",
+        "accepted": true,
+        "evidence": "Exact player 'I plan to claim these lost ruins for House Vaishnavi once again. There are people above and travelers who will pass and stay, They are to be protected, but free. We will follow the laws of the crown and defend the weak.' V offers substantive voluntary change of duties, protection of residents/travelers, no confinement, Crown law and defense of weak, with intended future claim rather than already conveyed title. Cirren independently Helps by explaining the original sanctuary's purpose from visible dedication and fittings. Predeclared Persuasion advantage +7 DC18 for first warder's provisional allegiance to new duties, actual Python secrets receipt a693f3af135f23b0a9a91eba008c80d1, faces14/14 +7=21 success. The first warder voluntarily kneels and accepts changed purpose as guardian not gaoler, agrees to protect the living and not detain peaceful people; this is a provisional personal service commitment, not supernatural control or guarantee of safe conduct, hereditary proof, title, unrestricted jurisdiction, legal authorization of undead guards, wages or surrender of guarded property. Its two skeletons remain under its ordinary control and obey immediate order to lower weapons and not harm visitors. First warder offers to bring V to fellow warder and explain new charge; second warder's assent and actual disposition unresolved, no new room entry, no initiative, attacks or expenditure. Cirren favors cautious actual verification of ability to keep commitment, particularly around the living; no mandatory destruction of cooperative undead. No clearance certification, property transfer, new appointment of second warder, movement to gallery or copies. Day331~16:35.",
+        "before": "First warder interested in renewed voluntary service; old charge unchanged.",
+        "after": "First warder accepts provisional guardian service under V's stated terms; second warder pending, site safety and title unverified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 139,
+      "chunk_index": 129,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-FIRST-WARDER-LEADS-GALLERY-SECOND-CONTACT-001.json",
+      "source_blob": "0c4bed94bfd501f1a53c7d2a58a7203a3e09cd6c",
+      "request_id": "PLAY-REC-D331-FIRST-WARDER-LEADS-GALLERY-SECOND-CONTACT-001",
+      "source_checkpoint": "D331-1635-WESTERN-OSSENT-FIRST-WARDER-PROVISIONAL-SERVICE-SECOND-WARDER-PENDING-001",
+      "destination_checkpoint": "D331-1638-WESTERN-OSSENT-GALLERY-SECOND-WARDER-CONTACT-V-DECISION-001",
+      "event": {
+        "event_id": "D331-FIRST-WARDER-LEADS-GALLERY-SECOND-CONTACT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Follow' accepts the first warder's offered introduction to fellow warder, following him from receiving hall through east door and established20ft passage with6ft rise into unoccupied20x30 raised gallery. Fenar/Cirren follow voluntarily; receiving two skeletons remain at posts under first warder's new instruction, no attack. First warder claims V first of House to walk here in a very long time, expressing provisional belief, not independent lineage proof. Visible daylight from exterior ledge opening, ancient carved charter panel with protection/refuge/upkeep and limits on demanding service without protection, recognizable but not yet transcribed or fully decoded; three mechanical control levers and float gauge at north wall remain untouched. Cirren notes relevance of charter to V's newly proposed duty; no copies, bearing calculation or full translation yet. Warder leads to top of stairs toward lower chamber, party at southern gallery edge near(45,40), no descent into lower room or opening of its closed northern door(45,60). First warder calls down and speaks in V's favor, reporting claimant and provisional renewed protection duty. The second warder answers audibly from beyond door, challenges first warder's right to change ancient orders and asks for claimant's own explanation. Does not see party through door or know V's identity, no assent, attack, initiative, reinforcement or movement into party's space. First warder offers support, no automatic second allegiance. Day331~16:38. No roll: ordinary following and voluntary initial dialogue, not adjudicating second's contested allegiance. No new cost, resource, item, evidence custody or title change.",
+        "before": "First warder accepts new charge and offers introduction.",
+        "after": "Party in gallery; visible panel and controls, second warder challenges changed duty from closed lower room, V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 140,
+      "chunk_index": 130,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-SECOND-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001.json",
+      "source_blob": "a385edc759ef34af1b6dcafade9910630f8172a7",
+      "request_id": "PLAY-REC-D331-SECOND-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001",
+      "source_checkpoint": "D331-1638-WESTERN-OSSENT-GALLERY-SECOND-WARDER-CONTACT-V-DECISION-001",
+      "destination_checkpoint": "D331-1640-WESTERN-OSSENT-BOTH-WARDERS-PROVISIONAL-GUARDIANS-LOWER-DOOR-OPEN-001",
+      "event": {
+        "event_id": "D331-SECOND-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Explain ourselves and our intentions and our authority' explicitly delegates this explanation only. V explains established claimed Viscount of Vaishnavi identity, actually held Crown conditional recovery instrument (not current ownership), intention to restore the site, protect free residents/travelers, defend weak and follow Ossent law, and offers voluntary renewed guardianship on same terms as first warder. First warder meaningfully Helps by endorsing new charge and reporting its own provisional acceptance. Predeclared Persuasion +7 advantage DC18, genuine visible Python secrets receipt batch c02725f538bc73b87e2bafbf10efb373 faces16,1 take16+7=23 success. Second warder independently accepts provisional service on these terms, not automatic magical loyalty, recognition of verified lineage, title, or proof of safe future conduct. Second opens its own lower chamber door, remains armed but nonaggressive; its two skeletons lower weapons on its order. Water visibly about ankle-to-knee deep (~2ft) in lower chamber from stair sightline, no lever operated, no party descent or archive entry. Second warder offers inspection of guarded records and asks for clear direction about continued watch, no formal property transfer or confiscation. Names not yet established. First warder and second both provisionally accept duty to protect living and not detain peaceful people; each commands its existing two skeletons. No further encounter, attack, initiative, oath magic, copying, fees, wages, external resident consent, Crown legal certification, site clearance or new resource spent. V chooses next response. Day331~16:40.",
+        "before": "First warder provisionally allied; second challenges authority from closed lower chamber.",
+        "after": "V explains authority and intentions, successful persuasion, second warder provisionally accepts, opens lower door, offers records inspection; next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 141,
+      "chunk_index": 131,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-SERVICE-HOUSE-PRELIMINARY-CONDITION-EXPLANATION-001.json",
+      "source_blob": "4012abab8b7081153165de27a4d9b4c2278586ca",
+      "request_id": "PLAY-REC-D331-SERVICE-HOUSE-PRELIMINARY-CONDITION-EXPLANATION-001",
+      "source_checkpoint": "D331-1640-WESTERN-OSSENT-BOTH-WARDERS-PROVISIONAL-GUARDIANS-LOWER-DOOR-OPEN-001",
+      "destination_checkpoint": "D331-1641-WESTERN-OSSENT-PRELIMINARY-SERVICE-HOUSE-CONDITION-V-DECISION-001",
+      "event": {
+        "event_id": "D331-SERVICE-HOUSE-PRELIMINARY-CONDITION-EXPLANATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'What is the conditions of this place that makes them ruins?' requests preliminary observable physical condition explanation. Cirren and the cooperating warders describe existing site geometry/condition, no new hazardous movement or full survey: old bridge collapsed, surviving rocky masonry abutment stands, 30x30 receiving hall with older sleeping platforms/ovens and later restraints intact but abandoned/needs cleaning, furnishings and structural inspection; 20x30 raised gallery dry with carved charter and mechanical controls; 30x20 lower chamber visibly ~2ft standing water, waterworks require safe attention; 60ft walkway/30ft stair usable on already traveled route, narrow exterior ledge has damaged section per bounded local guidance. Ferry and Hessa's occupied cottage are functioning and separate from unoccupied service-house claim. No measured overall structural integrity, restoration estimate, final acreage, bridge repair obligation, authorized spending, new salvage/evidence collection, paid inspection, automatic clearance or title. Cirren notes that recovery grant requires genuine hazards secured, resident rights preserved and adequate verification, not rebuilding full bridge. Both warders' provisional guardian agreements reduce immediate danger, do not establish safe/legal deployment or entire site clearance. V remains at gallery stairhead with party and warders, lower door open; no controls touched or archive visited. No new roll or game-time advance beyond ordinary immediate explanation.",
+        "before": "Both warders provisionally agree new duties; V at gallery, lower door open.",
+        "after": "V knows preliminary physical condition and distinction from title/repair obligations; no work authorized.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 142,
+      "chunk_index": 132,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-WARDERS-CONSENT-NEIGHBOR-INTRODUCTION-001.json",
+      "source_blob": "0c532bd05867511da6cd988ec51bcc410dc86b02",
+      "request_id": "PLAY-REC-D331-WARDERS-CONSENT-NEIGHBOR-INTRODUCTION-001",
+      "source_checkpoint": "D331-1641-WESTERN-OSSENT-PRELIMINARY-SERVICE-HOUSE-CONDITION-V-DECISION-001",
+      "destination_checkpoint": "D331-1642-WESTERN-OSSENT-RHEVAN-OSSRIC-CONSENT-NEIGHBOR-INTRODUCTION-001",
+      "event": {
+        "event_id": "D331-WARDERS-CONSENT-NEIGHBOR-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Then can I introduce you to our neighbors? And assure them of your protection and let them know you are capable of coexistance?' asks both cooperating warders whether they consent to introduction to living neighbors and demonstration of willingness to coexist. Both voluntarily agree, identify themselves: first receiving warder Rhevan, second lower warder Ossric (new names delivered in play, no new creatures, powers or backstory). Ossric recognizes their appearance may frighten residents and prefers not to approach cottage unannounced. Both agree to leave their existing two skeletal sentries each at their posts, meet Hessa without weapons drawn, and honor their previous commitment to protect rather than confine or harm peaceful living people. Cirren recommends allowing Hessa to choose whether/where she meets them and letting conduct demonstrate trust; warders agree to wait in shade at entrance if invited. No actual encounter with Hessa, assurance by V beyond stated request, resident assent, movement, magic, attack, legal approval, verified safety, complete clearance or title yet. No check for willing consent to a proposal consistent with accepted duties. Day331~16:42, V chooses how to introduce them.",
+        "before": "Two unnamed warders provisionally accepted guardian duties; condition explained.",
+        "after": "Warders Rhevan and Ossric named, consent to peaceful introduction; Hessa's response pending V choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 143,
+      "chunk_index": 133,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-MARR-HOUSEHOLD-GUARDIAN-INTRODUCTION-001.json",
+      "source_blob": "98dde24093f9ca2ba7b9606986905c0c8f0da3ae",
+      "request_id": "PLAY-REC-D331-MARR-HOUSEHOLD-GUARDIAN-INTRODUCTION-001",
+      "source_checkpoint": "D331-1642-WESTERN-OSSENT-RHEVAN-OSSRIC-CONSENT-NEIGHBOR-INTRODUCTION-001",
+      "destination_checkpoint": "D331-1650-WESTERN-OSSENT-MARRS-ACCEPT-GUARDIAN-TRIAL-V-DECISION-001",
+      "event": {
+        "event_id": "D331-MARR-HOUSEHOLD-GUARDIAN-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Then lets make sure our neighbors know they are safe under your watch' authorizes actual introductions and assurance consistent with previously accepted guardian charge, no unrelated V promises or spending. V and companions return to surface, invite Hessa and her previously established husband to meet both warders. Both voluntarily meet at shaded abutment entrance; Rhevan and Ossric emerge into shade, weapons undrawn; all four skeletons remain at original posts. Hessa initially recoils, husband cautious. Rhevan apologetically explains changed purpose, Ossric promises household's home remains theirs and protection without service or tribute, consistent with V's existing orders; Cirren meaningfully Helps explain accepted agreement. Predeclared V Persuasion +7 advantage DC15 for cautious household acceptance; actual executed visible Python secrets receipt batch f4c12f2d2bb6c05c42674582a54c6729 d20 faces2,18 keep18+7=25 success. Hessa and husband agree to try coexistence and accept voluntary protection, not unconditional trust, guarantee of safety, legal approval of undead deployment or title. Husband asks about stone-wall mending, Ossric says he has had time to learn; this is NPC statement, not verified trade proficiency, quote or labor contract. No repair order, cost, wages, coercion, rent, new grant, structural inspection, property boundaries or evidence retrieval. Warders remain subject to actual 2014 traits including sunlight sensitivity, no automatic ability to safely resist predation certified. No new resource expenditure, attack or rest. Day331~16:50. V next action.",
+        "before": "Two warders consent to introduction; household has not met them.",
+        "after": "Actual peaceful introduction, successful persuasion and cautious household acceptance of protection; next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 144,
+      "chunk_index": 134,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-WARDERS-NEIGHBORS-DANGER-BRIEFING-001.json",
+      "source_blob": "948282d5f9b28b2e447f9db633432ee39f2cc208",
+      "request_id": "PLAY-REC-D331-WARDERS-NEIGHBORS-DANGER-BRIEFING-001",
+      "source_checkpoint": "D331-1650-WESTERN-OSSENT-MARRS-ACCEPT-GUARDIAN-TRIAL-V-DECISION-001",
+      "destination_checkpoint": "D331-1651-WESTERN-OSSENT-DANGER-BRIEFING-V-DECISION-001",
+      "event": {
+        "event_id": "D331-WARDERS-NEIGHBORS-DANGER-BRIEFING-001",
+        "accepted": true,
+        "evidence": "Preserves preceding unsaved conversation: exact player 'I am deathless, so why cant be my servants?' V expresses acceptance of deathless servants. Cirren judges companions by character rather than heartbeat, Fenar jokes Master is her favorite dead person, Rhevan affirms renewed devotion, Hessa responds warmly. No new authority, oath or mechanical effect. Exact current player 'What other dangers are down the hold and surroundings?' asks Rhevan, Ossric and Hessa for their own knowledge. Rhevan says only the two warders and four sentries occupy the known service-house chambers, no other creatures known inside; consistent with fixed roster, no guarantee of future safety or complete inspection. Ossric identifies standing water and neglected drainage as current physical hazard. Hessa reports occasional livestock losses to predators in surrounding wooded hills, travelers generally keep to tracks, little trouble at the landing itself; newly delivered ordinary local testimony, no species identified, no specific attack, lair, quest, report, population or additional encounter generated. Cirren notes damaged exterior ledge and potential dangerous discharge at family's landing, structural safety not yet professionally assessed. No additional threats known from these witnesses, wider area not surveyed; no promise of complete safety or formal legal clearance. V chooses next action, all participants remain at shaded surface entrance, no new movement, check, spending, repair, reward, evidence collection or rest. Day331~16:51.",
+        "before": "Marrs cautiously accept guardian coexistence; V at surface.",
+        "after": "V learns known threats and limits of witnesses' knowledge; no new threat generated; next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 145,
+      "chunk_index": 135,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-DRAINAGE-INSPECTION-SAFE-OPERATING-PLAN-001.json",
+      "source_blob": "fe5a86b19df433e7180e2aaffc62c8f65449971d",
+      "request_id": "PLAY-REC-D331-DRAINAGE-INSPECTION-SAFE-OPERATING-PLAN-001",
+      "source_checkpoint": "D331-1651-WESTERN-OSSENT-DANGER-BRIEFING-V-DECISION-001",
+      "destination_checkpoint": "D331-1705-WESTERN-OSSENT-DRAINAGE-INSPECTED-OPERATING-DECISION-001",
+      "event": {
+        "event_id": "D331-DRAINAGE-INSPECTION-SAFE-OPERATING-PLAN-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes let inspect the drainage' authorizes physical inspection, not operation or repair expenditure. Day331~16:51–17:05 V follows Ossric and willing Cirren into the established raised gallery/control alcove, with Fenar assisting exterior reconnaissance by ordinary safe route and Hessa voluntarily showing downstream apron; Mara remains with coach/four horses. Rhevan maintains watch, no changed permanent deployment. Based on fixed site prep dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291 lines154–162,192–194,216–218: visible rods/pictograms and float gauge identify INLET open (seep-fed header cistern), MAIN DRAIN closed (outfall beside family's working landing), RELIEF closed (slow downstream apron outlet). Gauge above safe-opening mark, lower chamber30x20 with about2ft standing water, ~1200 cubic feet. Existing passive overflow keeps water at ordinary level. Visible relief grate choked with loose gravel/leaves; accessible without diving, ordinary tools can clear it in10min; no blockage removed yet. Cirren explains safe procedure inferred from actual layout/maintenance sketch: isolate inlet, clear and open relief, allow about20min drawdown and check gauge/outfall, ask Hessa to move boat away from discharge, gradually open main over5min if water below mark; no sudden opening while high. Hessa's consent to actual boat relocation and operation not yet requested/assumed. No levers touched, no clearing or drainage performed, no expenditures, new enemies, forced movement, hidden clue, failed hazard or structural clearance. Inspection of obvious fixed clues does not require a roll. V at gallery controls with companions and Ossric; Fenar returns after reporting blocked outlet. Hessa outside, no actual repair authorized yet. No evidence copying, archive descent, title, recovery or reward.",
+        "before": "V at surface, informed of drainage hazard.",
+        "after": "V at gallery with drainage diagnosed and safe procedure proposed, all controls unchanged; operation pending choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 146,
+      "chunk_index": 136,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-SERVICE-HOUSE-RELIEF-CLEARED-LOWER-CHAMBER-DRAINED-001.json",
+      "source_blob": "6dc3ad1c9b4bcd4e4d269f14418ee1aa78fba041",
+      "request_id": "PLAY-REC-D331-SERVICE-HOUSE-RELIEF-CLEARED-LOWER-CHAMBER-DRAINED-001",
+      "source_checkpoint": "D331-1705-WESTERN-OSSENT-DRAINAGE-INSPECTED-OPERATING-DECISION-001",
+      "destination_checkpoint": "D331-1740-WESTERN-OSSENT-RELIEF-CLEARED-LOWER-CHAMBER-DRAINED-V-DECISION-001",
+      "event": {
+        "event_id": "D331-SERVICE-HOUSE-RELIEF-CLEARED-LOWER-CHAMBER-DRAINED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes lets do that. And we should unblock the relief drain' authorizes the entire previously explained safe drainage procedure including clearing relief obstruction, no unrelated expense or restoration. Day331 17:05–17:40, Ossric and Cirren operate existing controls, Fenar clears loose gravel/leaves from accessible downstream relief grate using ordinary tools, 10min, no diving or uncertain check. Hessa and husband voluntarily move their boat upstream and remain off exposed landing during discharge after being warned. Close INLET, clear grate, open RELIEF; wait ~20min, actual gauge falls below marked safe-opening line and outfall checked; gradually open MAIN DRAIN over5min. Exact safe deterministic sequence in dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291 lines154–162,192–194,218. Lower chamber standing water reduced from2ft (~1200cu.ft initial) to ordinary shallow residual wetness/ankle-water then substantially drained by main; floor visibly exposed and wet, no claim fully dry/mold-free/habitable, no invented exact final water volume. INLET shut, relief cleared/open, main open after gradual release; slow seep/overflow conditions remain subject to ongoing maintenance, no structural certification or permanent cure. No violent surge, damage, flood save, boat/landing/property injury, expenditures or materials purchased; no rolls required for actual authorized safe procedure. Both warders cooperate under renewed guardian duty; skeletons remain posted, no attacks. Hessa and husband confirm landing/boat undamaged after flow subsides, no new rights or labor contract. V and party remain in gallery near open lower doorway, archive accessible but not yet examined, no records copied or salvage taken. Rhevan on watch, Mara/coach/horses healthy. No title transfer, formal inspection, clearance or rest/reward. V chooses next action.",
+        "before": "INLET open, RELIEF closed and obstructed, MAIN shut, water2ft, unsafe-opening gauge high; V chooses.",
+        "after": "Relief grate cleared, inlet isolated, relief/main opened in safe sequence; lower chamber drained substantially, ferry safe, no expense; V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 147,
+      "chunk_index": 137,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-LOWER-ARCHIVE-INSPECTED-ANCESTRAL-BEARING-001.json",
+      "source_blob": "c2dfd6d83ea8918a110223f0c3b0813c5d18550c",
+      "request_id": "PLAY-REC-D331-LOWER-ARCHIVE-INSPECTED-ANCESTRAL-BEARING-001",
+      "source_checkpoint": "D331-1740-WESTERN-OSSENT-RELIEF-CLEARED-LOWER-CHAMBER-DRAINED-V-DECISION-001",
+      "destination_checkpoint": "D331-1815-WESTERN-OSSENT-ARCHIVE-INSPECTED-BEARING-COFFER-DISPOSITION-PENDING-001",
+      "event": {
+        "event_id": "D331-LOWER-ARCHIVE-INSPECTED-ANCESTRAL-BEARING-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes lets inspect' accepts inspection of the now-accessible lower chamber and records. Day331~17:40–18:15, Ossric leads V/Cirren/Fenar down the existing stairs through opened door to damp substantially drained 30x20 custody room. The two skeletons remain nonaggressive under his prior instructions. Ossric shows the actual raised archive niche; Fenar uses existing safe footing/rope assistance to facilitate ordinary examination, no hazardous climb or magical effect. Fixed prep dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291 lines72–83,101–103,114,188,216,222: engraved bronze/stone route instrument, lidded ceramic container with two inscribed metal leaves, historic sealed travel coffer containing old coin equivalent to180gp and nonmagical keepsakes. Ossric opens coffer for inspection as custodian, Cirren estimates metal value, no currency transfer or ownership assumption; originals and coffer remain in site custody. Ossric explains the older lettering and provides his firsthand perspective; servant record paraphrase faithfully preserves two fixed facts: household gave refuge/shared stores, later warders barred exit despite servant's request to release sheltered people. His expressed regret is genuine present NPC response, not exoneration. No father order, child memory, exact date, fate of wards, identity/function of heart's speaker proved. Physical evidence corroborates in-place House affiliation and old heart recovery/packing district, not manufacture. Cirren requests Mara's survey assistance; she voluntarily visits for comparison while Hessa's husband agrees to watch the stationary coach/team on the surface, no paid labor or relocation; Mara rejoins coach afterward. Cirren/Mara make durable working copies of dedication, charter/route instrument and readable servant account, corroborate Orsaven field-book sketch with surviving aqueduct/route instrument. Actual main-approach bearing established west-northwest inland from crossing, newly fixed local directional design detail (no exact azimuth, coordinates, distance, route or destination safety/title asserted). Gallery charter preserves upkeep/refuge and limitation on demanding service without protection; station reference can be compared to current western customs tower documentation, no present crime established. Copy time20min plus ordinary inspection/translation/comparison~15min; no finite spell, skill roll or price. Basic documentary conclusions are accessible under prep; ancient wording interpreted with warder's firsthand linguistic help, no universal translation, exact nonessential titulature/date remains uncertain. Hessa's protected landing and boat undamaged, safe drainage unchanged, both warders remain provisional guardians. V may decide disposition of historic coffer/next actions; no salvage taken, payment earned/received yet, no automatic title, inspection certification, legal authority, or additional quest acceptance. Day331~18:15. New copies held by party (Mara authenticated survey additions, Cirren journal/working notes), originals unchanged at site.",
+        "before": "Lower chamber drained, evidence offered but uninspected.",
+        "after": "Evidence inspected/copied, main approach bearing established, historic coffer inspected but not taken, V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 148,
+      "chunk_index": 138,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-PORTABLE-ARCHIVE-COFFER-MARA-VALUATION-CUSTODY-001.json",
+      "source_blob": "ce9f6845bd1fcda0d7e150b064a2ba8e18921b61",
+      "request_id": "PLAY-REC-D331-PORTABLE-ARCHIVE-COFFER-MARA-VALUATION-CUSTODY-001",
+      "source_checkpoint": "D331-1815-WESTERN-OSSENT-ARCHIVE-INSPECTED-BEARING-COFFER-DISPOSITION-PENDING-001",
+      "destination_checkpoint": "D331-1835-WESTERN-OSSENT-ARCHIVE-COFFER-MARA-SAFEKEEPING-V-DECISION-001",
+      "event": {
+        "event_id": "D331-PORTABLE-ARCHIVE-COFFER-MARA-VALUATION-CUSTODY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets take and preserve what evidence we can, and the coffers for valuation and mara' authorizes taking recoverable evidence and the historic coffer into Mara's care for preservation and valuation, not sale, spending, conversion to spendable currency or unilateral adjudication of title. Day331~18:15–18:35 at western Ossent service house. Mara and Cirren carefully document and pad the two original incised metal record leaves and their lidded ceramic container, with existing ordinary packing supplies, no new purchased materials or expense. Engraved bronze/stone route instrument and in-place architectural dedication and charter remain undisturbed at site because physical preservation is preferable; their measurements/working copies already made. Both provisional warders willingly consent to release portable documents and coffer for documented safekeeping/valuation; Hessa and her husband are informed and consent to the temporary custody arrangement without relinquishing any resident/property/salvage rights or purporting to authorize title on Crown's behalf. Cirren records the transfer and leaves a duplicate signed item-description/custody note with warders. Mara accepts physical custody aboard party coach of (1) two original incised metal record leaves, (2) original lidded ceramic container, (3) one historic travel coffer and its original contents: old coins previously estimated at180gp recoverable metal-equivalent and nonmagical keepsakes, exact count/denominations/provenance and professional collectible valuation pending. There is ONE known coffer, not newly duplicated. Keep whole assemblage together and separately from V's ordinary purse. Mara holds authenticated survey and copies; Cirren retains working records. No item sold, melted, spent, assigned personal/estate value or entered as spendable currency; no donation, permanent transfer of title, legal clearance or final salvage division. No additional dice because ordinary safe packing, willing documented custodial handover and routine carrying, no disputed coercive request or contested valuation undertaken. V/Fenar/Cirren return to near-bank surface/coach with Mara; Rhevan/Ossric remain provisional guardians, each pair of skeletons posted. Time~18:35. All party resources unchanged. V chooses next action.",
+        "before": "Original record leaves/container and coffer inspected in place, originals remain under warder custody.",
+        "after": "Portable originals and one coffer with contents in Mara's documented preservation/valuation custody; in-place evidence retained and copied; title/valuation pending, no cash or cost.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 149,
+      "chunk_index": 139,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-WARDERS-HEART-PROVENANCE-ANCESTRAL-INQUIRY-001.json",
+      "source_blob": "3e648ba7d40ac9725f720ba021e317f90d2ab142",
+      "request_id": "PLAY-REC-D331-WARDERS-HEART-PROVENANCE-ANCESTRAL-INQUIRY-001",
+      "source_checkpoint": "D331-1835-WESTERN-OSSENT-ARCHIVE-COFFER-MARA-SAFEKEEPING-V-DECISION-001",
+      "destination_checkpoint": "D331-1855-WESTERN-OSSENT-HEART-RECOVERY-DISTRICT-CORROBORATED-V-DECISION-001",
+      "event": {
+        "event_id": "D331-WARDERS-HEART-PROVENANCE-ANCESTRAL-INQUIRY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets learn what we can about my past and what brought the heart through here' authorizes ordinary inquiry of willing warders, comparison of existing recovered records and inspection of accessible outer loading district. Day331~18:35–18:55 V/Cirren/Mara/Fenar speak with Rhevan/Ossric. Bounded firsthand warder testimony: service-house guarded household possessions/provisions and persons during old disruption/loss of contact, answered to local household officers rather than serving personally at Sovereign's court; neither can identify or remember the particular silver-veined heart, give its maker/carrier/purpose or confirm V's childhood/parentage. This develops their actual local role without establishing a new court eyewitness or father's order. Mara takes authenticated Orsaven survey/tracing to accessible outer loading area and compares surviving pier, marked hauling-frame evidence and alignment to previously matched field-book sketch and carrier mark, confirming the documented recovery/packing location was the accessible outer loading district, not the sealed lower vault. This is the existing fixed provenance conclusion in dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291 lines5,49,75,186,198,214,222; no discovery of a new recovered document, heart transit date, named carrier or origin. Existing record of Nightglass Hall, Severin's association with Sanguine Sovereign/Verdana and V's actually experienced 'My child' recalled as known evidence, not a newly established supernatural answer. Cirren distinguishes ancestral House presence and former responsibilities, which are corroborated, from V's personal lineage/father's fate/heart function, still unproven. The instrument and field book yield actual WNW bearing already recorded; charter station reference and Orsaven field book suggest comparing present western customs tower's predecessor/records for additional institutional evidence, not known current crime or automatic route. No new coordinates, route mileage, destination access or quest acceptance. No copy duplication, new item, removal, finite spell, expenditures, contested roll or rest. Mara keeps metal leaves/container/coffer and copies in preservation/valuation custody unchanged; architecture/instrument remain in place. V and party at surface near outer loading remains and coach, warders cooperative, Hessa's household safe. No claim of comprehensive safety or Crown title. V next choice.",
+        "before": "Portable artifacts in Mara's custody; V asks to investigate personal past and heart transit.",
+        "after": "Warders' local knowledge bounded; outer loading recovery district physically corroborated, ancestral lead clarified, unresolved heart/personal identity questions remain; V choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 150,
+      "chunk_index": 140,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-CROSSING-TRADE-LOCAL-KNOWLEDGE-001.json",
+      "source_blob": "17bacd8a27e817d9a5f8a119bf98c5165d3176ea",
+      "request_id": "PLAY-REC-D331-HESSA-CROSSING-TRADE-LOCAL-KNOWLEDGE-001",
+      "source_checkpoint": "D331-1855-WESTERN-OSSENT-HEART-RECOVERY-DISTRICT-CORROBORATED-V-DECISION-001",
+      "destination_checkpoint": "D331-1857-WESTERN-OSSENT-HESSA-CROSSING-TRADE-DISCUSSION-V-DECISION-001",
+      "event": {
+        "event_id": "D331-HESSA-CROSSING-TRADE-LOCAL-KNOWLEDGE-001",
+        "accepted": true,
+        "evidence": "Preserve immediately preceding dialogue, exact player 'Is ther a clue of where that is?' Mara confirms previously established west-northwest ancestral-seat approach bearing, Rhevan knows general direction but never traveled there personally, landscape changed during Convergence; Cirren suggests optional comparison with western customs tower records. No exact location/distance/route or new quest. Exact current player 'Hessa, how much of this bridge and the business surrounding it do you know?' asks Hessa's own experience and commercial/local knowledge. Hessa says family operated ferry three generations, grew up helping father; knows actual local stream/banks, travelers, farmers, shepherds, pack merchants, occasional small herds, customary crossing demand and seasonal conditions; existing small ferry cannot accommodate loaded wagons, not main commercial shipping. Bridge was already ruined before grandfather's time; no personal pre-collapse knowledge, structural engineering expertise or reconstruction cost. She can describe local suppliers/customers, actual ferry receipts and expenses if invited to review her household accounts, and suggests potential ordinary shelter, animal feed, refreshments and pack-animal facilities as opportunities, not booked demand, quoted cost or proven business model. She does not offer to surrender dwelling, landing, independent ferry business, return-channel rights, accept employment, become V's steward, or grant toll monopoly; no accounting figures invented. All statements ordinary firsthand knowledge or clearly speculative opinions. No check, expense, transaction, travel, rest or new commitments. V next choice at surface. Approx Day331 18:57.",
+        "before": "Heart recovery district corroborated, V asks location and Hessa's knowledge.",
+        "after": "Hessa describes practical ferry/local trade experience and potential related services, no business decision yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    }
+  ]
+}

@@ -23,3 +23,9 @@
 - `campaign/continuity/npcs-contact-register.md`
 - `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json` · `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001`
 - `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001.json` · `D370-V-TOBIN-500GP-PERSONAL-GIFT-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001` — Tobin and Cirren chose continued correspondence after meeting. Knowledge: Private conversation. Only their limited account can travel. Source: `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json`.
+- `D370-V-TOBIN-500GP-PERSONAL-GIFT-001` — Tobin accepted the personal gift. Knowledge: No promise of subsequent contact. Source: `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001.json`.

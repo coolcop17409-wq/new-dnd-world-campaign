@@ -1,7 +1,7 @@
 "V — MARTIAL POINTS, SOULKNIFE & HOUSE RULES"
 "2014 base rules with additive approved homebrew. PDF export treats Martial Points as 20-charge spell entries, which is not authoritative."
 
-CURRENT MP,7,MAX MP,7
+CURRENT MP,8,MAX MP,8
 
 MARTIAL EXPLOITS (SOURCE REFERENCE)
 COST (MP),EXPLOIT,RULE STATUS,PURPOSE / SOURCE NOTES,AVAILABLE AT 6 MP
@@ -48,3 +48,4 @@ TACTICAL ASSESSMENT,1 superiority die,,,Add 1d8 to Intelligence (Investigation/H
 ACTION ECONOMY,1 bonus action/turn,,,"Quick Toss competes with native Soulknife bonus blade, Cunning Action, Second Wind, Psi Recovery. No free extra bonus action."
 SWORD CHANNEL,Confirmed flavor,,,"All of V's attacks narrated through inherited tangible silver sword, including mechanically PHYSICAL DART attacks. NEW Day182 rule: dart ammo unlimited, never count/deduct/retrieve dart units; Quick Toss still a thrown dart attack and expends one Superiority Die as normal. Native Soulknife Psychic Blades require Attack action; no mechanical substitution from Quick Toss."
 MP VS SUPERIORITY,Separate pools,,,Maximum6 Martial Points and4d8 Superiority Dice are separate pools. Live remaining quantities above link to V - Character.
+D404 Rogue5/Fighter3,Total level8; MP8; Sneak Attack3d6; Uncanny Dodge. Actual current uses belong to Character plus event journal.

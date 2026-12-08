@@ -183,3 +183,16 @@ Before speaking or deciding for a consequential NPC in a significant encounter, 
 For a new region or faction, consult its private roster for the people already acting there. Before closing a time advance, resolve every due or newly triggered scheme through the actual pause under `data/npcs/README.md` and the fast-path clock procedure. Include reachable local choices by people who have never met V, including antagonists in other regions. Record the outcome or concrete blocker in the same immutable response. An introduction requires a plausible encounter or information route. Look up personal contact in `prep/dm-only/npcs/contact.csv` before playing familiarity, and record an actual first meeting separately from discovering a title, office or allegiance.
 
 Use scope and depth from `data/npcs/README.md`. Pull the one missing fact if it affects the interaction. Keep answers and undisclosed motives out of narration. Carry them forward within the same conversation. Give the person their own voice, a concrete action or concern, and room to disagree. An ordinary greeting needs no seven-part audit. At material time skips, check eligible independent actions even when V goes elsewhere. Use the existing RNG, recovery and handoff procedure.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D393-STANDING-DELEGATED-INVITATION-FOLLOWTHROUGH-7-14-DAY-001
+
+Standing 7–14 elapsed-day follow-up and documented closure/next review.
+
+Standing player-directed procedure: Tamsin and other competent delegated stewards/authorized contacts track all open accepted hospitality/work/visit invitations and pending prerequisite/reply/transport arrangements. Follow suitable ordinary transport opportunities approximately every 7–14 elapsed campaign days (10-day default in this correction), arrange voluntary suitable escorts and follow booked departures to actual arrival; no duplicate bookings or new travel checks once arrived. Medical/legal reviews at actual jurisdiction/care intervals (14-day default here), only as relevant and elapsed. Stop/reclassify on voluntary decline, independent alternative, completed reply, actual arrival or genuine blocker; respect privacy, consent, ongoing supervision. Routine delegated arrangements within actual means require no repeated V authorization; material extraordinary costs and actual employment/medical approvals remain separate. Record unresolved prerequisite, responsible person, next review date, actual communication and arrival. Do not advance future game time or force travel simply to meet a schedule. No new V speech, stone use, cash, employment, treatment, or game-time passage.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0501-0550.json).

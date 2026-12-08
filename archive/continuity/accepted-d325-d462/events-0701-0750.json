@@ -1,0 +1,1091 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 701,
+      "chunk_index": 508,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001.json",
+      "source_blob": "8ba5b8881f62b16765d8d255569cfa5e5b02c2ab",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001",
+      "source_checkpoint": "D429-1113-BRIAR-LODGE-WOODCUTTER-ADVICE-V-DECISION-001",
+      "destination_checkpoint": "D429-1238-BRIAR-LODGE-NORTHWEST-TREELINE-DETECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D429-KORR-PRIORITIZES-SUPPLY-COVERAGE-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42912:00 Korr reviews the coverage measures he actually ordered D417 using his command's own duty assignments. He decides to retain emergency coverage of critical supply duties and postpone nonessential internal inspections rather than remove more field staff while the requested staffing review is unresolved. No actual receipt of his memorandum by Vask, reinstatement, newly allocated officer, fresh external record, expenditure or result claimed. This is an actual internal command-priority choice within established means. Next D43612:00 or field-return/army-staffing signal.",
+        "before": "D417 interim coverage and review request.",
+        "after": "Critical coverage retained; nonessential inspections postponed.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 702,
+      "chunk_index": 508,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001.json",
+      "source_blob": "8ba5b8881f62b16765d8d255569cfa5e5b02c2ab",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001",
+      "source_checkpoint": "D429-1113-BRIAR-LODGE-WOODCUTTER-ADVICE-V-DECISION-001",
+      "destination_checkpoint": "D429-1238-BRIAR-LODGE-NORTHWEST-TREELINE-DETECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D429-SOUD-CLOSES-UNSUPPORTED-ISSUE-CYCLE-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42912:00 Commissioner Soud reviews her own issuance plan after actual D422 closure of unsupported western line. She keeps that line suspended and directs the existing reviewing clerk to close its current accounting cycle with unresolved items explicitly marked, retaining records for any legitimate restart request; no restoration or reassignment of lost external assets, new operation, new target, V identification or received field report. No new quantified cost or external deployment. Next D43612:00 or western-stores/field-dispatch signal.",
+        "before": "D422 suspended western allocation.",
+        "after": "Unsupported line remains closed, internal cycle close directed.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 703,
+      "chunk_index": 508,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001.json",
+      "source_blob": "8ba5b8881f62b16765d8d255569cfa5e5b02c2ab",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001",
+      "source_checkpoint": "D429-1113-BRIAR-LODGE-WOODCUTTER-ADVICE-V-DECISION-001",
+      "destination_checkpoint": "D429-1238-BRIAR-LODGE-NORTHWEST-TREELINE-DETECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-GROUP-STEALTH-DETECTION-001",
+        "accepted": true,
+        "evidence": "Exact V 'Agreed, with both of you actually' accepts Cirren's proposed discreet scouting by V/C/F while willing Mara holds the four horses in a concealed rear position. D42911:13–12:33 travel remaining ~2 rough miles at ordinary difficult pace, stopping short of clearing, no new random leg. Mara independently chooses sheltered wooded position ~200ft west of clearing and remains with tethered healthy horses, within ordinary retreat route, not a combatant or magical Help. V/C/F circle within woodland to northwest observation point just outside clearing, using terrain to observe beyond north wall toward detached shed without crossing open clearing. Before final approach Cirren quietly uses known Guidance on himself, away from possible listeners (cantrip, no slot; expires after check). Predeclared 2014 group Dexterity (Stealth) DC14 (original hags PP14); V +11 (expertise10+Luckstone1), C+2 breastplate does not impose disadvantage, F+5. Genuine user-visible receipt eb68b34f580df4db50b21fd216b8b4a3: V4+11=15 success, C8+2+2 Guidance=12 failure, F8+5=13 failure; 1/3 succeeds, group fails. Near northwest tree edge about D42912:38 party positions V(-10,95), C(-15,95), F(-10,90), ground level, partial obscuration and tree-trunk total cover available when actually behind; daylight. They observe actual old lodge x40..90 y40..75, detached shed x100..120 y85..100, ordinary external bar on south door discernible from oblique view if visible later, not exact lock/occupancy. From present angle see closed shed and timber workpile near(95,75), and one of three original hags B by it, natural appearance (not using Illusory Appearance or invisibility during ordinary work on own grounds, no assumed prior disguise). She hears party disturbance, notices movement at woodland edge but not exact individual identities, number, hidden Mara, plans, or V's ancestry; turns and calls 'Who's there? Come out where I can see you.' She takes several cautious steps along north wall to (85,80), about95ft from V, not a free attack or casting, remains suspicious rather than immediate combat; other two inside (Gorse common room, A north room) hear ordinary voice through openings if within range but have not moved or joined, no invented automatic alarm. No initiative until actual hostile action/threat; pause for V response. Group no longer hidden from B's general attention, can seek fresh concealment or retreat using trees, parley or act. No new victims/creature/ward, no visual proof of anyone inside shed yet. Funding still provisional, reconnaissance underway; no payment waiver or new accepted commitment. All party HP and limited pools unchanged, no rest/spending, LR V4/6 C5/6 F2/6, helm2/3, purse2148gp9sp1cp; rations21/feed16 not yet consumed. Private D429 noon due reviews recorded here. Next D42915 surgeon/evening Gorse; no additional time review crossed. Source fixed packet PLAY-REC-D429-BRIAR-LODGE-RIDGE-WOODCUTTER-CONTACT-001, exact legacy Green Hag MM profile.",
+        "before": "Woodcutter advice received, party two miles from site.",
+        "after": "Three scouts at northwest treeline, group stealth failed, witch calls to them; V response pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 704,
+      "chunk_index": 509,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-WITCH-PARLEY-FIRST-CONTACT-001.json",
+      "source_blob": "a7eddc9e5655264b253a2a2badbeb7da3f419829",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-WITCH-PARLEY-FIRST-CONTACT-001",
+      "source_checkpoint": "D429-1238-BRIAR-LODGE-NORTHWEST-TREELINE-DETECTED-V-DECISION-001",
+      "destination_checkpoint": "D429-1239-BRIAR-LODGE-GORSE-PARLEY-TREELINE-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-GORSE-FIRST-PARLEY-001",
+        "accepted": true,
+        "evidence": "Exact V 'Welp, she saw us. We are here to see what all the fuss is about' authorizes speaking to the witch from the woodland edge, not advancing into clearing, attacking, bargaining for a specific service or accepting terms. D42912:38–12:39. B hears V's reply, regards the strangers with suspicious commercial interest, calls toward the lodge that visitors have come, and moves openly from(85,80) to(60,80) along north wall with clear sight toward woodland edge. She asks what they want, offers the possibility of bargains rather than divulging captives, and warns that idle curiosity is not worth her time. Gorse hears the call and independently exits via north/back door(80,75) into daylight, position(80,80), natural hag appearance, introduces herself as Mother Gorse, curious about prospective customers and armed strangers; A remains inside north room, no casting/invisibility or forced initiative. Gorse and B within20ft; no assertion of coven spell availability to players or automatic third actor movement. V(-10,95), C(-15,95), F(-10,90) remain treeline, B approx72ft away, Gorse approx91ft, sightline of north clearing; actual cover from trees available, no new positions imposed on V. Cirren quietly notes that they are trying to draw visitors closer, without claiming hidden motive as fact. Gorse asks specifically what they seek, tests whether strangers want a deal or are threatening her livelihood. Neither hag knows V's identity/commission, Mara's position, or hidden plans; no forced charm/deception check or evidence of current prisoners yet. Shed remains closed, two existing captives inside private fixed truth, no change. No spell, attack, roll, expenditure, injury, payment change or further time review. Mara and horses at rear, all prior resources and review clocks unchanged. Await V response; ability to approach, continue parley from trees, scout shed, withdraw or initiate attack remains. No new quest phase or forced encounter.",
+        "before": "One witch noticed movement and called toward treeline.",
+        "after": "Two visible witches invite party to state purpose; no hostile action or approach by PCs.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 705,
+      "chunk_index": 510,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-GORSE-ADMITS-DETAINING-DEBTORS-001.json",
+      "source_blob": "51de4dd6fa454ab0bfe829dfbdb26386bc837136",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-GORSE-ADMITS-DETAINING-DEBTORS-001",
+      "source_checkpoint": "D429-1239-BRIAR-LODGE-GORSE-PARLEY-TREELINE-V-DECISION-001",
+      "destination_checkpoint": "D429-1241-BRIAR-LODGE-GORSE-TWO-DEBTORS-ADMITTED-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-GORSE-ADMITS-TWO-DEBTORS-CONFINED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Approach carefully, say: Heard you are holding people against their willl. Anyone in there right now? What was the worst cost you’ve dealt for a wish?' V authorizes cautious approach and these exact questions, no attack, bargain or purchase. D42912:39–12:41 V walks 30ft east from(-10,95) to(20,95), Cirren and Fenar independently accompany at(15,95)/(20,90), retain weapons without initiating hostility; party near north edge in open approach, retreat to woodland remains available. B(60,80) about43ft from V, Gorse(80,80) about62ft, A remains inside north room with no newly established casting, contact or position change. Gorse's smile fades at the accusation. She openly admits two people are in the detached shed, claims both owe her debts and cannot leave until their obligations are satisfied; B confirms they keep them under lock. Gorse defends the detention as enforcement of a bargain, not proof of willing ongoing consent, contract validity, amount, identity, condition or a magical binding. In response to worst price she describes an earlier alleged bargain: a man sought relief from his son's debts, and she demanded the remainder of his own life in service in return for settling them; she claims he agreed, without supplying verifiable details. This is a new attributed anecdote consistent with her established coercive practices, not an independently established historical event, current additional victim, spell Wish, magical capability, enforced soul contract or new quest. Gorse says they can discuss release but asks whether V intends to settle the debts or take her property by force. Cirren objects verbally to equating a debt with ownership of a person; Fenar watches B, neither attacks or casts. Two existing adult captives remain in shed; party learns admission, has not independently seen or spoken to them. No hag movement, hostile action, initiative, charm, spell, new check, advance payment, commitment to buy freedom, new fee waiver, or V speech beyond exact user. Mara/horses remain sheltered west. All resources/time reviews unchanged except two minutes elapsed; next due D42915:00 and evening. Await V response at current position. Prior fixed coven and tactical packet unchanged.",
+        "before": "V at treeline, Gorse invites conversation; captive occupancy unconfirmed to party.",
+        "after": "V/C/F approach, hear direct admission of two confined debtors and alleged past lifetime-service price; no bargain accepted or hostile action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 706,
+      "chunk_index": 511,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-DEBTOR-BARGAIN-CLAIMS-THIRD-WITCH-APPEARS-001.json",
+      "source_blob": "2b6c88cc2874bbfd370379bce10bd4f134d4a2de",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-DEBTOR-BARGAIN-CLAIMS-THIRD-WITCH-APPEARS-001",
+      "source_checkpoint": "D429-1241-BRIAR-LODGE-GORSE-TWO-DEBTORS-ADMITTED-V-DECISION-001",
+      "destination_checkpoint": "D429-1242-BRIAR-LODGE-THREE-WITCHES-PARLEY-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-GORSE-DEBTOR-BARGAIN-CLAIMS-A-APPEARS-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Get slightly closer, keep them talking. Say: And is the request worth the payment? What did they request?' D42912:41–12:42. V advances cautiously 15ft east to(35,95), C follows at(30,95) and F at(35,90); no drawing attack, dash or concealment claimed. B remains(60,80), Gorse(80,80). Gorse responds to the question willingly, claiming one of the two existing detained people asked for money to survive the winter and the other for remedies for an ill relative; she says both agreed to repay in labor and rationalizes locking them up after they attempted to leave. These are newly heard attributable claims about the fixed two adult debtors, not independent verification of consent, contract terms, magical cure or any new person held. Gorse argues desperate clients set their own value. B scoffs at the idea they should be permitted to depart before the debt is settled. Original sister A, having heard B's earlier call and the ongoing conversation from the adjacent north room, independently comes to the back doorway at(80,75) to see what the visitors want; no attack, casting, spell preparation, surprise or new monster. Three visible hags now within 30ft of each other, actual coven eligibility under prior fixed legacy packet; no secret mechanics automatically disclosed in-world. Distances from V approximately29ft B,47ft Gorse,49ft A; Cirren and Fenar adjacent, tree line retreat available. Shed still shut, two captives inside as before, not directly seen or interviewed. Gorse asks if they have come to bargain or lecture her, and pauses for reply. All prior resources, NPC clocks and conditional commission unchanged; no dice or additional action. Mara/horses rear. No payment or hostile declaration by V inferred.",
+        "before": "Two witches visible, party at(20,95) and nearby; Gorse asks whether V intends to settle debts or take prisoners.",
+        "after": "Party advances15ft; Gorse provides attributed bargain claims, third original witch emerges at back doorway; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 707,
+      "chunk_index": 512,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-GORSE-LABOR-TERMS-QUESTION-001.json",
+      "source_blob": "4ab4929689939d6ee6ad6ffaa88cffdee5160bed",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-GORSE-LABOR-TERMS-QUESTION-001",
+      "source_checkpoint": "D429-1242-BRIAR-LODGE-THREE-WITCHES-PARLEY-V-DECISION-001",
+      "destination_checkpoint": "D429-1243-BRIAR-LODGE-LABOR-TERMS-DISCUSSED-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-GORSE-CLAIMS-LABOR-DURATION-TERMS-001",
+        "accepted": true,
+        "evidence": "Exact V 'Labor? What kind? How long?' asks Gorse to elaborate, no movement or attack authorized. D42912:42–12:43, same positions. Gorse claims ordinary lodge work including splitting wood, hauling water, gathering herbs and cleaning; describes original terms for the winter-money debtor as three months of service and remedy debtor as forty days, but admits she charges their board against the arrangement and adds service for attempted departure. She refuses to name an unconditional release date while asserting they still owe her. These are newly heard attributed claims, not independent validation of contract, compensation, exact accrued days, herbal cure, present victim condition or new historical event; no additional captive, magical debt binding or mechanic. Cirren asks whether they can repay and walk away, noting that no definite release date is being offered. Gorse impatiently says any settlement must be on her terms and asks whether V intends to make an offer. B and A remain at their prior positions, three visible witches within30ft of one another, no spell or hostile action. V(35,95), C(30,95), F(35,90); B(60,80), Gorse(80,80), A(80,75). Shed shut and fixed two captive occupants unchanged, not personally interviewed. Mara/horses rear. No check, expenditure, payment, movement, waiver, rest, initiative or further due NPC review; all counters unchanged. V next decision.",
+        "before": "Gorse asks whether party came to bargain or lecture.",
+        "after": "Gorse describes claimed labor terms and punitive extensions; V has not agreed to anything.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 708,
+      "chunk_index": 513,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-DISPUTED-LABOR-RELEASE-TERMS-001.json",
+      "source_blob": "02b8c0cc5b640e4c5a396fb6eb95d88566efcafe",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-DISPUTED-LABOR-RELEASE-TERMS-001",
+      "source_checkpoint": "D429-1243-BRIAR-LODGE-LABOR-TERMS-DISCUSSED-V-DECISION-001",
+      "destination_checkpoint": "D429-1244-BRIAR-LODGE-DISPUTED-SERVICE-TERMS-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-GORSE-CLAIMS-DISPUTED-SERVICE-AND-OFFERS-WINDOW-TALK-001",
+        "accepted": true,
+        "evidence": "Exact V 'Forty days doesnt sound too long… why’d they refuse?' asks the reason for the debtors' refusal. D42912:43–12:44, no movement. Gorse claims the remedy debtor said their original forty days had been served, but Gorse excluded some days when the debtor was too ill to work and added food and lodging charges. She says the other debtor wanted to return to their household before the three-month term was complete. These are her attributable new claims, not independent verification of elapsed labor, actual original contractual terms, illness diagnosis, amounts owed, or either adult's account. Gorse admits locking both in rather than allowing departure; she claims this protects repayment. Cirren proposes hearing the debtors' side. Gorse, weighing possible payment against visitors' intrusion, offers to let the party speak to them through the shed window while she listens, explicitly not unlock the door or transfer custody without settlement; no fee or mandatory acceptance. Neither debtor yet speaks, no movement or access assumed. All three original witches at B(60,80), Gorse(80,80), A(80,75), V(35,95) C(30,95) F(35,90), coven proximity unchanged. No hostility, spell, initiative, roll, payment, damage, resource use or further due scheme review. Await V response. Fee remains provisional, Mara/horses rear, all counters unchanged.",
+        "before": "Gorse asks whether V will purchase freedom; original labor terms disputed.",
+        "after": "Gorse gives her explanation and offers limited supervised contact with debtors; no agreement or further action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 709,
+      "chunk_index": 514,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-TWO-CAPTIVES-WINDOW-TESTIMONY-001.json",
+      "source_blob": "61c0f6599f5a038dc88587c8e74b1978ec879d99",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-TWO-CAPTIVES-WINDOW-TESTIMONY-001",
+      "source_checkpoint": "D429-1244-BRIAR-LODGE-DISPUTED-SERVICE-TERMS-V-DECISION-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-SHED-WINDOW-CAPTIVES-CONFIRMED-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-DIRECT-TWO-CAPTIVES-TESTIMONY-001",
+        "accepted": true,
+        "evidence": "Exact V 'Sure why not' accepts Gorse's immediately offered supervised conversation through the shed window, not purchase, payment, entry, surrender of arms or release of prisoners to anyone. D42912:44–12:48. Party follows Gorse around the north of lodge and along exterior north/east side of detached shed to its existing shuttered small east window. Gorse opens ordinary exterior shutter for conversation without unlocking barred south door; no new opening, magical lock, ward, alarm or check. V(125,95), Cirren(125,90), Fenar(120,105), Gorse(125,85), B(110,80) keeping watch at shed south door(110,85), A(100,80) watching from lodge-side approach. Ground level daylight, shed x100–120 y85–100, lodge x40–90 y40–75; no free surprise, attacks, spell, or forced separation. All three hags within30ft of one another, Gorse10ft from V, B~21ft, A~29ft; window grants bounded sight/speech, interior walls block other sightlines; no player inside. V/C/F directly observe original two adult captives alive, conscious, visibly tired but no new injury or mechanical condition asserted, not bound individually; barred door keeps them confined. Cirren asks whether they wish to leave and what they agreed to. Adult woman (remedy debtor) says she agreed forty days in exchange for remedies for an ill relative, has been at the lodge forty-seven days, was ill for several of them, and was never told in advance that food and shelter would extend the term. Adult man (winter-money debtor) confirms he accepted money and three months' work; he tried to leave before completion to return to his household, acknowledges he has not worked the whole term and offers to repay legitimate remaining debt after departure, but says the hags refused and locked him up. Both expressly say they want to leave and are being prevented from doing so. These are firsthand accounts of their own experience, not adjudication of exact debt, health diagnosis, magical remedy effectiveness, or every claim's objective truth. Gorse interrupts and insists she controls release; will not unlock door or permit exit simply because captives withdraw consent. B/A remain alert; no newly alleged victim, extra enemy, added resource, punitive hostage action, automatic attack, magical debt mechanic or hidden escalation. Clear direct evidence of involuntary detention now obtained, legitimate fee condition still unconfirmed; liberation and durable end to predation not achieved. Gorse asks whether V intends to make an offer; V remains free to question, negotiate, initiate action, attempt a creative rescue or leave. No V speech beyond exact acceptance, no spending, attack, resource use, initiative or due clock crossed. Mara/horses sheltered west, all previous counters unchanged; next review D42915:00 and evening. Exact tactical state retained for next turn.",
+        "before": "Gorse offers supervised window conversation; only hag's admission of two prisoners.",
+        "after": "Both existing captives directly seen and confirm unwilling confinement; exact positions established, liberation still pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 710,
+      "chunk_index": 515,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-COMBAT-R1-INITIATIVE-V-PARALYZED-001.json",
+      "source_blob": "7bf49cead7f09ac8842a580a3b8343546ec18187",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-COMBAT-R1-INITIATIVE-V-PARALYZED-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-SHED-WINDOW-CAPTIVES-CONFIRMED-V-DECISION-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R1-V6-PARALYZED-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R1-INITIATIVE-AND-PRE-V-TURNS-001",
+        "accepted": true,
+        "evidence": "Exact V 'I think you've done enough. And be attack. Siren use Spirit Guardians and Toll the Dead and spiritual weapon on his next turn. Penar to do all of her attacks. And I will see what I roll on my initiative' initiates hostilities, directs companions' legal tactics and retains V's own turn decisions. No free strike or surprise, visible parley participants aware. Roll initiative via genuine user-visible receipt56f9902d0b803f1269df98f1bc76bf49: A15+1=16, Fenar adv12/6+2=14, Cirren11+2=13, V1+5=6, B5+1=6, Gorse4+1=5; tie V before B by higher Dexterity as declared before resolving. R1 A moves from(100,80) via friendly B space (extra5ft) around shed south to(125,80), total30ft movement; sees V/C/F on east side, all within60ft and within30ft of one another. All three hags mutually within30ft, shared coven slots initially4/3/3/3/2/1. A casts Hold Person at fourth level targeting three PCs, consumes shared L4 3→2; concentration on A. Legacy PHB spells source data/spells/spells-phb.json @7e4ab1fb6e2961ed5d52cca76866b96946cf54b7, MM177 green hag and coven @ea2a16def25116746411fa1de80c346444228759. DC13 WIS saves genuine receipt5e43e7ad1930bf675d4c6d7f76aaa5a1: V9+3 (Wis1, cloak1,luckstone1)=12 fail PARALYZED; C11+8=19 success; F15+2=17 success. F closes around east side from(120,105) to(130,85), enters Rage BA 4→3/4, Beast Claws, no Shift/fang this turn. Reckless Attack, held greataxe double-claw rend+8 (1d12+7) and two Beast claws+9 (1d6+8 with insignia). Receipt b66e0dda148f811c9349ce9ed955066d: rend adv3,7+8=15 miss AC17; claw2 adv20,20 critical, damage 4+2+8=14, A HP82→68 and CON13+3=16 success vs DC10; claw3 adv20,17 critical, damage3+5+8=16, A HP68→52 and CON12+3=15 success vs DC10. Total30, Hold Person remains on V. F attacks against her have advantage through start next F turn, Rage active up to10min, no MP/shift spent, F LR2→0. Cirren at(125,90) attempts requested Spirit Guardians (level3, radiant, excludes V/F and both seen captives; would maintain concentration if resolved); Gorse at(125,85) within5ft, sees casting, uses reaction Counterspell level3 from shared slots, automatic interruption no roll; shared L3 3→2; C L3 3→2, SG fails and no ongoing concentration or aura, C LR5→0; no illegal bonus-action leveled spell same turn. Cirren plans requested Toll the Dead + Spiritual Weapon on next turn if legal/appropriate, V has requested this not a forced outcome. Stop at start V R1 initiative6, V paralyzed (incapacitated, can't move/speak, auto fail Str/Dex saves, attacks advantage and within5ft crit if hit), no V action/BA/movement/reaction possible while condition, end-of-turn repeat WIS save DC13 +3 pending not rolled. No B/G turns yet, Gorse reaction spent until her turn, B/A reactions ready. All PC HP unchanged. Positions ground level daylight V(125,95) C(125,90) F(130,85) A(125,80) Gorse(125,85) B(110,80); east shed window open, door locked, two adult captives inside alive, no attack on them, Mara/horses sheltered west. A52/82, Gorse82/82, B82/82, AC17 each; all three within30ft coven active, shared slots L1/2/3/4/5/6=4/3/2/2/2/1; A concentrating Hold Person (R1, max1min), no other conditions. V54/54 AC19 MP8/8 Sup4/4 Psi6/6 PastLife3/3 helm2/3 LR4/6 unchanged, C59/59 AC19 slots4/3/2/1 CD2/2 LR0, F68/68 AC16 MP7/7 Rage3/4 Shift3/3 THP0 LR0. Purse2148gp9sp1cp, ration21/feed16, Tamsin0/1 Meret1/1 unchanged. Time D429~12:48 first round, no scheduled review crossed, fee remains provisional. No extra rolls or actions, no victory or rescue yet.",
+        "before": "Parley at shed window; all three hags and party uninjured, no initiative.",
+        "after": "R1 V initiative6 start; V paralyzed, A52/82, F Rage spent and C SG countered, pending V repeat save then B/G turns.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 711,
+      "chunk_index": 516,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R1-V-HOLD-PERSON-REPEAT-SAVE-FAILED-001.json",
+      "source_blob": "aae0336b315b040750aa1bf8400a393b520be973",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R1-V-HOLD-PERSON-REPEAT-SAVE-FAILED-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R1-V6-PARALYZED-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R1-V-REPEAT-SAVE-FAILED-B6-NEXT-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R1-V-HOLD-PERSON-REPEAT-SAVE-FAILED-001",
+        "accepted": true,
+        "evidence": "Exact V 'Okay, well, roll my wisdom saving throw then' authorizes the pending end-of-turn repeated Wisdom save against A's active Hold Person, DC13, WIS+3 (Wis1, Cloak1, Luckstone1). R1 V initiative6, incapacitated/paralyzed throughout his turn, no action, bonus action, movement or reaction. Genuine user-visible Python secrets receipt584074fa1f71556837ad41aadb26ec7f face8+3=11, fails DC13. A's Hold Person concentration remains; V remains paralyzed and may repeat WIS save at the end of his next turn if still affected; concentration loss or spell ending may free him earlier. No unapproved limited-resource use, new attack, movement, roll, damage or change to other combatants. R1 V turn ends; next B initiative6 then Gorse5, both not yet acted. Positions, HP, shared slots4/3/2/2/2/1, conditions, reactions and all prior counters as previous packet; C's Spirit Guardians was counterspelled, next-turn Toll the Dead/Spiritual Weapon instruction retained. Time remains D42912:48, no due NPC review crossed. Exact requested save resolved; pause before B's turn.",
+        "before": "R1 V6 paralyzed, repeat WIS save pending.",
+        "after": "R1 V turn ends, save11 fails, still paralyzed; B6 next.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 712,
+      "chunk_index": 517,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001.json",
+      "source_blob": "608ca64a8365cdf2949265f56ba4a2d9d49b5763",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R1-V-REPEAT-SAVE-FAILED-B6-NEXT-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R2-V6-FREED-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001",
+        "accepted": true,
+        "evidence": "Exact V 'Continue til its my turn' authorizes independent intervening combat turns only. R1 B6 moves from(110,80) to(130,80) via southern path, through allied A space costs extra5ft, total25ft, stays within30ft of fellow hags. Claws Fenar(130,85) to protect concentrating sister A; advantage due Reckless, 5/19+6=25 hit AC16, 2d8(1,2)+4=7 slashing reduced by Rage to3, F68→65. R1 Gorse5 at(125,85) casts shared third-level Lightning Bolt 100ft long 5ft wide north along x125, hits C(125,90) and paralyzed V(125,95), no intersection shed x100–120 or allies (F130,85, A125,80 behind, B130,80); L3 shared2→1. DC13 Dex: V automatic fail due paralysis; Cirren19+2=21 success. 8d6(2,2,4,1,5,5,5,3)=27 lightning, V54→27, C59→46 (half round down13). V wilderness LR4→0 due damage; C/F already0. No concentration on Cirren, Spirit Guardians earlier countered; Gorse's reaction refreshes on her turn. R2 A16 stays(125,80), maintains Hold Person, attacks adjacent F with advantage from previous Reckless until start of F turn. 8/13+6=19 hit AC16, 2d8(4,2)+4=10 slashing reduced5, F65→60. Receipt6cc3d557432bd14dc40dd0df7ba4ee89. R2 Fenar14 independently focuses A to release V; uses Reckless again. Standing legal sequence held greataxe double-claw rend, beast claw, extra claw, bonus action activate Longtooth Shift with included fang. Attack roll receipt4fa19370a76a40e283c8d4a4223424f1: rend adv17/9+8=25 hit d12=12+7=19, A52→33, CON16+3=19 DC10 success; beast claw adv6/9+9=18, d6=1+8=9, A33→24, CON10+3=13 DC10 success; extra claw adv14/6+9=23, d6=5+8=13, A24→11, CON3+3=6 vs DC10 FAIL, Hold Person ends immediately, V free of paralysis; F activates Shift bonus action3→2/3, THP6 from2xPB, fang adv14/2+9=23, d6=5+8=13 piercing, A11→0 DEAD. No additional enemy or phase; shared coven spellcasting immediately unavailable as only two hags remain, shared slots4/3/1/2/2/1 inaccessible, no lingering Hold Person. F remains(130,85), Rage3/4 and Shift2/3 active, THP6, HP60/68, AC16, MP7/7, Reckless exposure through start R3 F turn; reaction available. R2 C13 remains(125,90); uses requested Spiritual Weapon level2 bonus action, slot L2 3→2, manifestation(130,90), +8 attack14+8=22 hit Gorse AC17, d8=1+5=6 force, HP82→76. Casts legal action Toll the Dead DC16 Wis on wounded Gorse, save7+2=9 fail, 2d12(4,2)=6 necrotic, Gorse76→70; receipt8d2b421102bcc8ac04f71b8391945535. No Counterspell available after coven broke. C slots4/2/2/1, HP46/59, CD2/2, no concentration, active Spiritual Weapon expires after 1min R2 cast (10 rounds unless dispelled), bonus-action move20ft and attack subsequent turns. R2 V6 start turn: V(125,95) HP27/54 AC19, no conditions, movement/action/BA/reaction available, full MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/freeWhispers1/1; helm2/3, LR0/6, all other counters unchanged. V not automatically healed, no limited feature spent. Gorse(125,85)70/82 10ft from V; B(130,80)82/82 ~16ft (grid15), A corpse(125,80); both surviving hags AC17, reactions ready, no spells/concentration, innate spellcasting and other individual traits retained. C(125,90)5ft from V; F(130,85)~11ft from V, adjacent Gorse and B; V has legal Sneak Attack support vs both if other conditions met. B6 and Gorse5 have not yet acted R2. Two captives inside shed remain alive, unhurt by lightning line, barred south door and opened east shutter unchanged, Mara/horses rear. No quest resolution, fee, rest, spending, travel or time crossing beyond combat seconds. Purse2148gp9sp1cp; LR V/C/F0/6. Fixed 2014 source and earlier packet intact. Await exact V action, no forced attack.",
+        "before": "R1 V ends turn paralyzed, V54/C59/F68 HP, A52 and Gorse/B82, B/Gorse next.",
+        "after": "R2 V free 27HP, C46, F60+6THP, A dead, coven broken, Gorse70 and B82, V turn.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 713,
+      "chunk_index": 518,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-GORSE-INVISIBLE-001.json",
+      "source_blob": "6f2f3dd574dd0157f3be06379b8c167bde2de3a5",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-GORSE-INVISIBLE-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R2-V6-FREED-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R3-V6-GORSE-INVISIBLE-B17-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R2-V-QUICK-TOSS-READY-R3-NPC-TURNS-001",
+        "accepted": true,
+        "evidence": "Exact V 'Quick toss G, hold action to attack next turn' authorizes Quick Toss at Mother Gorse, Ready main ranged Psychic Blade (approved D308 exception) to strike Gorse on next witch's observable action, and ordinary independent intervening turns until V acts again. R2 V6 at(125,95) BA Quick Toss normal unlimited physical dart, reskinned sword, Sup4→3/4, Gorse 10ft within normal20ft, clear effect AC17, +9 Dex4/PB3/Archery2, eligible adjacent C/F not incapacitated, no disadvantage. Genuine receipt cfd97e9942f1c4cb06cf4d90e965a5c2 d20=16+9=25 hit; d4=2+4=6 piercing, d8=7 superiority, Sneak3d6=3,6,3=12, total25, Gorse70→45. V uses action Ready for when B visibly attacks, retains reaction, no movement, no Action Surge/MP/Psi. R2 B6 at(130,80) independently claws adjacent reckless F to defend Gorse; advantage5,14+6=20 hit AC16; 2d8(2,6)+4=12 slashing halved6 by Rage, all absorbed by F THP6→0, F HP60 unchanged. Observable claw attack triggers V Ready; reaction spent, Gorse still visible and adjacent C/F, legal separate-turn SA, +9 psychic ranged 10+9=19 vs17, d6=4+4=8 psychic and SA3,6,3=12, total20, Gorse45→25. Receipt a794262d5a201d8898509d89eea7b950. R2 Gorse5, severely wounded and sister dead/coven broken, independently chooses Invisible Passage action to preserve herself, concentration as if spell (not casting a spell), then moves30ft east to(155,85) PRIVATE actual current position, leaves no physical evidence, no OA because not seen, no automatic escape or detection, remains alive25/82, invisible and concentrating, no attack/cast or new opponent. She cannot be tracked except by magic per Green Hag MM action; do not grant exact position to V or companion omniscience, visibility and actual spell/feature constraints apply. R3 A dead skipped. F14 at(130,85) remains adjacent B(130,80), Reckless with active Rage and Shift, all4 legal attacks, no MP or extra uses. Receipt4bb95e2d5119949bfe17e7956574f35c: rend advantage9/7+8=17 hit, 7+7=14; claw adv13/3+9=22,5+8=13; extra claw adv10/14+9=23,4+8=12; fang adv12/20 natural20,5+1+8=14; total53 B82→29. C13 at(125,90) protects injured party and captives, casts desired Spirit Guardians L3 radiant, DC16 Wis half, 15ft radius, selects V,F,both seen captives unaffected, 3rd slots2→1, concentration active 10min, B inside but no immediate damage until enters/starts turn, Gorse outside. Active Spiritual Weapon bonus action moves5ft from(130,90) to(130,85), attacks adjacent B, receipt bcec296d685f047d48693e6d114173e9 d20=9+8=17 hit, d8=7+5=12 force, B29→17. BA is existing spell effect, not spell casting. No Toll the Dead on same turn as action SG. Stop at R3 V6 start. V(125,95) HP27/54 AC19 MP8/8 Sup3/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/freeWhispers1/1, action BA movement reaction available (reaction refreshed); no conditions. C(125,90) HP46/59 AC19 slots4/2/1/1 CD2/2, Spirit Guardians concentration active R3, Spiritual Weapon(130,85) R2 cast duration1min. F(130,85) HP60/68 AC16 THP0 Rage3/4 Shift2/3 active, MP7/7 reckless exposed, reaction ready. B(130,80) HP17/82 AC17, in SG radius, turn pending after V; Gorse25/82 invisible at private(155,85), Gorse5 next. Both surviving hags individual abilities only, coven gone, A corpse(125,80). Shed closed/locked except opened shutter, two captives unharmed. No chase action or magic item use authorized by V, no loot/payment or quest closure. Time D42912:48+~12s, no due reviews crossed, Mara/horses rear, purse2148gp9sp1cp and supplies21/16 unchanged; all LR0. Await V turn.",
+        "before": "R2 V6 starts freed, Gorse70, B82, A dead, V Sup4, F THP6.",
+        "after": "R3 V6, Gorse25 invisible, B17 inside SG, V Sup3, F THP0, C slots4/2/1/1.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 714,
+      "chunk_index": 519,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R4-V-BOTH-HAGS-INVISIBLE-SHED-OPEN-001.json",
+      "source_blob": "10938ba51609ccb4f9253c6e4ed95615f3c2967d",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R4-V-BOTH-HAGS-INVISIBLE-SHED-OPEN-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R3-V6-GORSE-INVISIBLE-B17-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R4-V6-HAGS-FLEE-SHED-OPEN-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-B-INVISIBLE-R4-SHED-BROKEN-001",
+        "accepted": true,
+        "evidence": "Exact V 'Same thing again to visible hag' repeats prior legal Quick Toss/Ready main psychic blade action pattern with visible sister B as target and independent intervening turns to next V decision. R3 V6 at(125,95), B(130,80) normal dart range, ally F(130,85) grants Sneak Attack support if hit but obstructs firing lane granting B half cover (AC17+2=19). No V movement. BA Quick Toss spends superiority3→2/4, genuine receipt96d5a79b59d8a43d1d66de9d5c014d43 d20=5+9=14 miss, no damage or sneak. Action Ready ranged main psychic blade at visible B upon her being struck by the active guardians on her next turn, DM interprets same pattern's next-turn trigger as this observable event; no additional V spending. R3 B6 starts within C's Spirit Guardians, Wis save20+2=22 vs16 success, 3d8(5,2,1)=8 half4 radiant, B17→13. V reaction Ready triggers immediately after visible guardians damage, B still visible, same half cover AC19, d20=3+9=12 miss, no damage/sneak. Receipt ed51a93b72fe7ab962484351191805d5. B independently chooses survival over hopeless fight after sister A dead, Gorse invisible, severely wounded; action Invisible Passage (concentration as spell) then retreats south using available ground movement, PRIVATE endpoint(130,50) after leaving SG radius and regaining normal speed, no trackable physical evidence, no attack/cast/visible OA or automatic confirmed escape. Gorse R3 initiative5 remains invisible/concentrating25/82 and uses Dash moving east into dense woods (difficult ground,60ft movement budget covers30ft), PRIVATE endpoint(185,85), not guaranteed escaped or revealed to V. R4 F14 with no visible reachable enemy independently prioritizes the existing two captive adults, moves along south side of shed from(130,85) via(130,80) to(115,80) adjacent barred door(110,85), movement within40ft, remains raging/shifted. Fixed door AC15 HP18, actual attack with Reckless STR melee advantage, receipt7bd5cfe9178ed591355a601af6b2bf13 rend adv13,2+8=21 hit d12=7+7=14 HP18→4, claw adv20,11 critical d6(2,6)+8=16 HP4→0; door broken open, no further strike or attack on captives, no MP/Rage/Shift additional expenditure, F tells them to come out and stays by door. Both existing captives alive unharmed and now have open exit, no claim safely escorted to rear or fully liberated until actual voluntary departure/safe handling. No new hostage action. R4 C13 independently chooses to help pursue dangerous fleeing leader rather than retain idle aura: casts prepared 2014 Locate Object level2 using specific bone necklace Gorse wore and was observed within30ft during parley, valid known object, actual moving object within1000ft, no established lead obstruction, source PHB256 data/spells/spells-phb.json @7e4ab1fb6e2961ed5d52cca76866b96946cf54b7. C L2 2→1, ends concentration Spirit Guardians and begins Locate Object up to10min, knows direction to necklace and direction of movement eastward, not distance or exact location, does not see Gorse or track other sister, not negation of invisibility or automatic capture. C remains(125,90), Spiritual Weapon(130,85) active R2 cast, no target for BA strike. Stops at R4 V6 start; V(125,95) HP27/54 AC19 Sup2/4 MP8/8 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/freeWhispers1/1, action/BA/move/reaction refreshed, no conditions. C46/59 AC19 slots4/1/1/1 CD2/2, Locate Object concentration R4, no SG, active SW. F(115,80)60/68 AC16 THP0 Rage3/4 Shift2/3 active MP7/7 Reckless through next F turn, reaction ready. A dead(125,80); B13/82 invisible concentrating PRIVATE(130,50); Gorse25/82 invisible concentrating PRIVATE(185,85). Both remaining hags alive and retreating, not seen, no coven. Captive shed door destroyed and window open, two adult captives unharmed inside with voluntary exit available, F at entrance. Mara/horses rear. No new V action, pursuit or loot, fee still unconfirmed; no rescue payout or quest closure; all LR0, helm2/3 purse2148gp9sp1cp packed21/16 unchanged. Time D42912:48+~18s, no due review crossed. Await V choice whether to pursue or assist captives.",
+        "before": "R3 V turn, B17 visible, Gorse invisible25, shed locked.",
+        "after": "R4 V turn, both living hags invisible fleeing, B13 G25, shed door broken, Cirren tracks Gorse necklace, V Sup2.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 715,
+      "chunk_index": 520,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-INVISIBILITY-LOCATION-AWARENESS-CORRECTION-001.json",
+      "source_blob": "d488c274957bd76594a1d942c9d1140707187402",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-INVISIBILITY-LOCATION-AWARENESS-CORRECTION-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R4-V6-HAGS-FLEE-SHED-OPEN-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R4-V6-INVISIBLE-HAGS-LOCATION-CORRECTED-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-INVISIBILITY-NOT-AUTOMATIC-HIDE-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Exact player correction: 'Woohwoohwooh, being invisible just make them have disadvantage. Cirren and Fenar and I should still be about to get perception against their stealth to know where they are'. At unchanged R4 V6 start, correct prior narration/awareness, not actual movements or rolls. 2014 invisible condition and unseen-target rules do not automatically make a creature Hidden. Green Hag MM177 Invisible Passage verified exact source data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759 prevents physical passage evidence and mundane trail tracking; table interpretation consistent with player correction: it does not grant a free Hide action or magical silence, and immediate audible movement during combat can reveal approximate position without following a residual trail. Both hags used actions to become invisible, Gorse subsequently Dashed; neither took Hide or made a Stealth check. No invented opposed roll or Search action. In the still-close active combat, party can hear/locate B's retreat south, B(130,50) ~45ft south of V; Gorse's retreat east ~60ft from V at(185,85) is consistent with audible movement plus Cirren's already active necklace-direction spell. Their positions are currently localized for choosing attacks, not visible or magically outlined. No claim anyone can follow their trail indefinitely once out of immediate sensory contact; if genuine Hide/uncertainty occurs use Stealth vs passive Perception or actual Search as appropriate. Attack rolls against invisible targets at disadvantage unless legally canceled, respect actual range/cover/line of effect; spells/Opportunity Attacks requiring sight still cannot target them; Sneak Attack requires no disadvantage and otherwise qualifies. Area effects do not require sight of each target unless specified. Fenar's legal prisoner rescue and Cirren's valid Locate Object stand as independently chosen actions; no retcon of valid attacks or costs, no new free action/movement, time or spell use. V retains full R4 action/BA/move/reaction; no next action assumed. All HP/resources/positions/effects unchanged from prior chunk, neither witch escaped. A future player-authorized rewind if specifically requested may address earlier choices but this correction alone does not void actual rolls. Preserve actual enemy endpoints and current declared knowledge, not arbitrary free invisibility escape. This is a live mechanical adjudication correction, not a new spell or feature.",
+        "before": "R4 V start, prior narration implied both hags not locatable except Gorse via magic.",
+        "after": "Immediate location awareness corrected; both remain invisible, localized, alive, no additional combat action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/rules-combat-recovery.md"
+        ]
+      }
+    },
+    {
+      "sequence": 716,
+      "chunk_index": 521,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R5-V-ACTION-SURGE-GORSE12-PURSUIT-001.json",
+      "source_blob": "ed86e0d0916938c27d1c19b3ad1c5bdbc7a8ae6b",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R5-V-ACTION-SURGE-GORSE12-PURSUIT-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R4-V6-INVISIBLE-HAGS-LOCATION-CORRECTED-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R5-V6-GORSE12-B13-PURSUIT-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Yea action surge attack vex, regular attack, bonus attack Mother Gorse. Fenar and Cirren should have been able to attack witch 2 or Gorse as well'. Accept valid tactical correction that known invisible target may be attacked without sight where attack rules permit, Fenar can cancel disadvantage with Reckless, Cirren can use non-sight-requiring attacks; previous R4 F door break and C Locate Object are already accepted and not given extra turns or silently voided. On their next actual turns they pursue. R4 V6 remains(125,95), Gorse localized(185,85) 60ft on established five-foot-grid diagonal movement/range convention, no specific intervening cover established for this shot. V spends AS1→0, one MP for Vex MP8→7, first main psychic blade +9 disadvantage (invisible target, no ally adjacent, no SA) faces3,5 keep3+9=12 miss AC17, no Vex advantage. Second main Psychic Blade uses remaining Attack action, disadvantage9,8 keep8+9=17 hit AC17, d6=1+4=5 psychic Gorse25→20; concentration CON2+3=5 vs10 FAIL Invisible Passage ends. Bonus blade +9 straight as Gorse now visible, no Vex or adjacent ally; natural19+9=28 hit, d4=4+4=8 psychic Gorse20→12. Total13, no Sneak Attack, no unapproved resources. Receipt3b02e6d1f774d331d78956b700a9e5bd. R4 B6 invisible13/82 Dashes south from(130,50) to(130,-5), 50ft open clearing then last5ft dense woodland costing10ft, actual60ft budget, no Hide, immediate audible direction and local position still available to close pursuer. R4 Gorse5 at(185,85)12/82 independently uses Invisible Passage action again, concentration, moves15ft east in difficult woods to(200,85), no Hide or attack, not confirmed escaped. Visible last position and immediate sound plus existing Locate Object direction support pursuit, no mundane trail tracking once sensory contact lost. R5 F14 independently prioritizes B, from(115,80) moves and Dashes for80ft total on open clearing using normal diagonal grid movement, ends(130,0) adjacent B(130,-5), no MP cost, active Rage/Shift maintained. BA Longtooth fang using STR with Reckless cancels unseen disadvantage; genuine receipt ca87972ede12cad12dbf7d3774528c0f 5+9=14 miss AC17, no damage or concentration check, no Attack action or extra claw strikes after Dash. F60/68 Rage3/4 Shift2/3 MP7/7 THP0, reckless exposure through start R6 F, reaction available. R5 C13 independently pursues Gorse, moves from(125,90) to(145,90) using open ground then difficult woodland, gets close enough to cast a new Spiritual Weapon at(195,85) within60ft and adjacent Gorse localized(200,85). Old R2 manifestation ends on recast; last L2 slot1→0, new SW active through 1min, no sight requirement on melee spell attack, disadvantage19,2 keep2+8=10 miss AC17; receipt e85ef8bd63a5ccb4251b81ce4f507c1a. Locate Object remains concentration; no Toll the Dead because must see target, no illegal bonus-action spell combination. C uses remaining action Dash to close further to(160,90), within40ft of eastward hag (actual distance grid40), no extra slot/attack or automatic success. C46/59 slots4/0/1/1 CD2/2, concentration Locate Object R4, new Spiritual Weapon R5(195,85). R5 V6 start at(125,95), full own action/BA/movement/reaction available, HP27/54 AC19 HD8/8 MP7/8 Sup2/4 Psi6/6 AS0/1 SW1/1 other features full, helm2/3 LR0. B remains invisible13/82 at(130,-5) adjacent F, Gorse invisible12/82 at(200,85), C within40ft and weapon adjacent. A dead. Neither escaped, no new monster. V knows immediate current positions through nearby ongoing pursuit/companions' calls, not sight, can move into legal range or select rescue; no infinite trail tracking. Captive shed open, both alive, no verified safe escort yet; Mara/horses west, no new fee, loot, payment, spending or rest. Day42912:48+~24sec, no due review crossed; all other counters unchanged.",
+        "before": "R4 V turn, Gorse25/B13 invisible localized, all previous accepted turns intact.",
+        "after": "R5 V turn, Gorse12/B13 invisible pursued by C/F, AS and Vex spent, C last L2 spent; both enemies alive and localized.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 717,
+      "chunk_index": 522,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-FENAR-R4-PURSUIT-CORRECTION-B-DEAD-001.json",
+      "source_blob": "912d526a17cbe1549ea8140c3b4fcf8db24dcc7f",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-FENAR-R4-PURSUIT-CORRECTION-B-DEAD-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R5-V6-GORSE12-B13-PURSUIT-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R5-V6-CORRECTED-FENAR-B-DEAD-GORSE12-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-FENAR-R4-R5-PLAYER-TACTICAL-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Player explicitly corrects Fenar's tactics: 'Then Fenar would have chase after on round 4 and used outragous athletitism now, so she would have at least 3 more attacks'. Scoped player-authorized correction of Fenar's R4/R5 choices, not a fresh round or arbitrary favorable reroll. Preserve R3 V Quick Toss and Ready misses, B's SG damage and withdrawal to(130,50), Gorse's R3 retreat, C's R4 Locate Object, V's R4 Action Surge/Vex and all actual attack/concentration results against Gorse, Gorse's R4 reinvisibility/retreat, C's R5 Spiritual Weapon miss, position and slots. Specifically supersede the R4 F door-breaking timing/position component of D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-B-INVISIBLE-R4-SHED-BROKEN-001 and R4 B Dash/R5 F Dash and fang components of D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001. No original immutable file is edited; prior awareness correction retained. Corrected R4 F14 starts(130,85) and takes ordinary30ft movement south to(130,55), adjacent localized invisible B(130,50), no need to spend MP because within 40ft speed. Corrects failure to honor actual localized target and aggressive standing tactic. Reckless STR melee cancels unseen disadvantage; B AC17 HP13, no cover at melee. Genuine user-visible new receipt97c0758f4f990b41597c4cf927076b73 for changed target/mode: Double-Claw Rend7+8=15 miss; Beast Claw6+9=15 miss; extra claw16+9=25 hit, d6=2+8=10 damage B13→3, CON14+3=17 vs DC10 succeeds; BA Longtooth fang17+9=26 hit, d6=3+8=11 piercing B3→0 DEAD, concentration and invisibility end. Stop after death, no extra attack. Rage/Shift active, F HP60/68, MP7/7 (Outrageous Athleticism unnecessary on actual corrected path). B's old R4 Dash and R5 pursuit target are now impossible and void, including R5 fang roll5 in receipt ca87972ede12cad12dbf7d3774528c0f (audit only, not reused). Because B is slain in R4, no R5 chase of her. R5 F14 returns ~25ft via open south clearing to(115,80) and performs the same captive-door destruction originally played, now at its causal R5 time. Reuse the already actual identical attacks on same object under same mechanical conditions from receipt7bd5cfe9178ed591355a601af6b2bf13 (rend adv13,2+8=21 d12=7+7=14; beast claw adv20,11 critical d6=2,6+8=16, door AC15 HP18→4→0). This is a relocation of the original door action by one round, not a duplicate roll or extra attack: no extra door attacks remain at R4. No MP spent or no-target R5 fang; F tells captives to leave, exit open, not yet escorted. Gorse's corrected location/condition unaffected at(200,85) invisible HP12; Cirren(160,90) 46/59 concentration Locate Object, SW(195,85) R5, slots4/0/1/1, his original R5 miss remains; V(125,95) 27/54 full current turn, MP7/8 Sup2/4 Psi6/6 AS0/1 SW1/1, other pools full; F(115,80) 60/68 AC16 MP7/7 Rage3/4 Shift2/3 THP0, reckless exposure active; both sisters A and B dead, B corpse(130,50). No new turn, travel, payment, or extra resource expenditure, time remains D42912:48 R5 V6. Captives alive and door open, Mara/horses rear. User's intended tactical correction accepted; standing Outrageous Athleticism 2MP +30ft when necessary already binding, do not spend gratuitously. Await V decision against last hag.",
+        "before": "Prior R5 packet with B alive13 and F adjacent after Dash.",
+        "after": "Corrected R4 B slain, R5 door action preserved once; only Gorse alive, V R5 decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 718,
+      "chunk_index": 523,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json",
+      "source_blob": "55ecf597c074089c5eaf81e65afc61f94036ce8b",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R5-V6-CORRECTED-FENAR-B-DEAD-GORSE12-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-R6-V6-GORSE4-PURSUIT-START-TURN-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-R5-V-VEX-GORSE4-R6-PURSUIT-001",
+        "accepted": true,
+        "evidence": "Exact V 'Move in gorse’s direction, attack vex, bonus attack' authorizes ordinary movement, main ranged Psychic Blade with Vex (1MP), then bonus Psychic Blade at Gorse, no other expenditure. R5 V6 moves from(125,95) to(145,90) using up to30ft movement with edge woodland difficult terrain, firing line unobstructed by established specific cover, Gorse localized(200,85) within55ft on campaign grid. No adjacent ally for SA. MP7→6/8 on first attack mastery irrespective of hit; actual receipt d0f7bad0300ebc3cd44f6a451825f383: disadvantage16/12 keep12+9=21 hits AC17; d6=4+4=8 psychic Gorse12→4/82; Gorse CON7+3=10 succeeds DC10, Invisible Passage persists. Vex applies advantage on next attack, cancels invisible disadvantage, no SA because normal roll and no adjacent ally. Bonus blade d20=2+9=11 misses. No extra resource or movement. R5 Gorse5 independently continues fleeing while invisible and concentrating, takes Dash, moves30ft east through actual difficult woodland to(230,85), no Hide, no attack/casting, no automatic escape. Existing Locate Object on necklace confirms direction; closer pursuers maintain immediate audible location, no trail tracking once sensory contact lost. R6 F14 prioritizes preventing Gorse's escape, calls to the two captives to leave the opened shed toward west woodland and Mara's position (no claim they have already escaped or safely reached her); from(115,80) uses Outrageous Athleticism 2MP (7→5/7) increasing speed40→70 this turn, then Dash for140ft movement budget, crosses open eastern clearing and difficult woodland to(195,85), within35ft of localized Gorse. Despite exploit no legal adjacent melee reach this turn; does not invent bonus fang or Attack action. Keeps Rage/Shift active, THP0, HP60, reaction available, no new Reckless exposure because no attack; previous R5 Reckless expires at start R6. R6 C13 at(160,90) moves+Dashes through difficult woodland to(190,90) within40ft of Gorse, retains Locate Object concentration and uses BA move existing Spiritual Weapon20ft from(195,85) to(215,85), still15ft short of target, no legal melee spell attack this turn, no new spell slots. C HP46/59 slots4/0/1/1, CD2/2; SW R5 cast, Locate Object R4. No more enemies, actual remaining Gorse invisible4/82 at(230,85), approximate location confirmed through current magical direction and nearby Fenar's immediate audible pursuit, not visible; neither automatic capture nor escape. Both sisters dead. V R6 starts(145,90) HP27/54 AC19 MP6/8 Sup2/4 Psi6/6 AS0/1 SW1/1 other class pools full, helm2/3, LR0, action BA movement reaction ready. Gorse ~85ft east, beyond 60ft; movement plus authorized 2MP Outrageous Athleticism could close into range in difficult terrain, no automatic expenditure. Fenar35ft from Gorse, Cirren40ft, SW15ft. Captives alive, door open, not confirmed escorted, Mara/horses rear. Time D42912:48+~30sec, no due scheme reviews crossed. Purse2148gp9sp1cp, packed21/16, all other obligations unchanged. No loot, payment, quest completion or advance past V next decision.",
+        "before": "R5 V turn, Gorse12HP invisible75ft away, both sisters dead.",
+        "after": "R6 V turn, Gorse4HP invisible85ft east; V MP6, F MP5, current positions/resources specified; captives alive exit open.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 719,
+      "chunk_index": 524,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-ATHLETICISM-GORSE-DEAD-COMBAT-COMPLETE-001.json",
+      "source_blob": "515aff363e19ae6b9ea9c31bd4967c3172503d85",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-R6-V-ATHLETICISM-GORSE-DEAD-COMBAT-COMPLETE-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-R6-V6-GORSE4-PURSUIT-START-TURN-001",
+      "destination_checkpoint": "D429-1248-BRIAR-LODGE-COVEN-DEFEATED-GORSE-DEAD-V-DECISION-001",
+      "event": {
+        "event_id": "D429-V-R6-ATHLETICISM-VEX-BONUS-BLADE-GORSE-KILLED-001",
+        "accepted": true,
+        "evidence": "Exact V 'Yes, attack vex bonus attack' accepts immediately proposed Outrageous Athleticism movement to close the last invisible hag into range and main Psychic Blade with Vex then bonus Psychic Blade, with delegated genuine dice. R6 V6 starts(145,90), Gorse localized(230,85), HP4/82 AC17 invisible concentrating. V uses 2MP Outrageous Athleticism speed30→60ft, then moves30ft physical distance through difficult woods to(175,90), spending60ft movement, 55ft grid range to Gorse, no established intervening cover or other hostile actor; 1MP adopted Vex on main attack. MP6→3/8 total. No adjacent ally for Sneak Attack. Genuine visible Python secrets batch901590c038e1256717fe91d44a60b2b5: main +9 disadvantage faces19,7 keep7+9=16 MISS vs17, no Vex advantage because first attack misses; bonus psychic blade +9 disadvantage faces18,11 keep11+9=20 HIT, d4=2+4=6 psychic, Gorse4→0 DEAD, concentration/Invisible Passage ends immediately. No extra concentration roll after death, no Sneak Attack, extra resource or action. Gorse's body becomes visible at(230,85). All three original coven members dead (A at125,80, B at130,50, Gorse at230,85), no surviving combatant, no replacement phase/monster, initiative ends. Cirren and Fenar already within40/35ft respectively, see the final visible collapse where sightline allows and call that she is down; no invented loot, spells, corpse search or subsequent movement. Captives' shed door was opened in corrected R5 and they were directed toward Mara, no actual safe escort or payment verified at this pause. Party reunification, checking captives and any site search are actionable next choices; do not award provisional commission or claim fully completed rescue/settlement before actual evidence and lawful funds. V HP27/54 AC19 HD8/8 MP3/8 Sup2/4 Psi6/6 PastLife3/3 AS0/1 SW1/1 PsiRecovery1/1 Whispers1/1 helm2/3 LR0; C HP46/59 AC19 slots4/0/1/1 CD2/2 HD7/7, Locate Object concentration R4, Spiritual Weapon R5 active(215,85); F HP60/68 AC16 HD7/7 MP5/7 Rage3/4 Shift2/3 active THP0 CLIMB40, no new use or reset. V(175,90), C(190,90), F(195,85); Gorse corpse(230,85). Time D42912:48+~36sec. All LR0, purse2148gp9sp1cp, rations21/feed16, Tamsin0/1 Meret1/1, four healthy horses and Mara in western rear camp as previously established, no new spending or custody. Prior immutable corrections govern combat; owner sync backlog still prevents valid overlapping boundary; preserve combat completion in this verified chunk, not full posted owners.",
+        "before": "R6 V start, Gorse alive4HP invisible, V6MP, last opponent.",
+        "after": "Gorse dead, combat ended, V3MP, other HP and resources unchanged; captives' safety and site handling pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 720,
+      "chunk_index": 525,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json",
+      "source_blob": "aa5e799c74e51d47b33635dddb4dc083f5998367",
+      "request_id": "PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-COVEN-DEFEATED-GORSE-DEAD-V-DECISION-001",
+      "destination_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-RESCUE-RETURN-PAYMENT-PENDING-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-COVEN-SEARCH-TWO-CAPTIVES-LIBERATED-001",
+        "accepted": true,
+        "evidence": "Exact V 'Search, loot, free, then return' authorizes search of defeated hags and existing lodge, recovery of ordinary spoil/evidence, safe liberation and return to Caul manor, not new magic-item manufacture, ownership of lodge, indiscriminate seizure of victims' goods or use of teleportation. D429~12:49–13:40. V/C/F confirm all three bodies dead, return to shed; active Rage/Shift/SW naturally end and Cirren releases now-unnecessary Locate Object concentration. Both existing adult captives accept open exit freely, leave and reunite with party; offered own belongings returned if recognized, no new victims, forced transfer, debt enforcement or invented injury. They independently accept temporary escorted travel to Caul manor as a place to rest and arrange onward return to their own households, no compulsion to stay or blood/service obligation. Search of unoccupied existing lodge, rooms and bodies reveals ordinary iron keys from Gorse, mundane bone necklace, three ordinary spell component pouches, written debt/loan-and-service ledger, ordinary household furnishings and herbs, no special artifact, magic item, potion, additional threat or secret chamber. Before draw establish modest cash reserve as actual local hags' working purse in lodge, distinct from identified belongings: 2d6×10gp and 3d6sp; genuine visible receipt e6b8d7c32fc5f3e925e05dd39a53eabc gold faces1,3=40gp, silver6,4,4=14sp, total4140cp (41gp4sp). Investigation DC13 C +7 with V's meaningful Help and C's at-will Guidance (free concentration): adv19,15 keep19 +7+1=27 success. Ledger shows original specified service terms and separate added board/illness/escape extensions, corroborating actual two debtors' prior testimony and indefinite coercion, not every allegation or a new victim count. Existing two people can identify their own ordinary possessions and receive them; they do not identify the loose working coin as individually theirs. V takes distinct recovered unclaimed cash into his custody as party-held loot pending any actual ownership/restitution claim, not yet credit to personal purse, and Cirren retains original ledger and mundane keys as evidence/custody; no spurious cash value assigned to components, necklace or furnishings, no magic-item reward, no forced sale or item acquisition beyond actual search. Mundane pouches/necklace are recovered with ordinary loot in party custody, no new feature. Leave occupied structure and furniture standing, no ownership or new caretaker. The coven's local predation ended permanently by actual death of all three, both actual victims released. Gorse's independent D429 evening review is moot and closed by death, no successor or new hostage. Two substantive commission objectives achieved on site subject to already agreed funding condition; no money from Caul yet.",
+        "before": "Coven defeated; prisoners still inside/open door, loot unknown.",
+        "after": "Both released, local objectives met; 41.40gp unclaimed recovered cash and mundane evidence/custody recorded.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 721,
+      "chunk_index": 525,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json",
+      "source_blob": "aa5e799c74e51d47b33635dddb4dc083f5998367",
+      "request_id": "PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-COVEN-DEFEATED-GORSE-DEAD-V-DECISION-001",
+      "destination_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-RESCUE-RETURN-PAYMENT-PENDING-001",
+      "event": {
+        "event_id": "D429-SURGEON-NON-SUBJECT-DEMONSTRATION-PREPARATION-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42915:00 Surgeon reviews the existing apprentices' workroom preparation ordered D422 and has them complete a bounded ordinary non-subject demonstration setup of the existing apparatus; no new materials, new subject, funding, technical breakthrough or successful longevity rite. He elects to hold the prepared proposal until a credible patron can actually be approached, rather than promise unsupported efficacy. No new available patron or correspondence established, no knowledge of V. Next D43615:00 or actual patron-contact/chapel-supplies.",
+        "before": "Prior proposal retained, demonstration preparation ordered.",
+        "after": "Ordinary setup completed, no subject/patron/efficacy, next review.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/long-arc-two-antagonists-dm-only.md"
+        ]
+      }
+    },
+    {
+      "sequence": 722,
+      "chunk_index": 525,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json",
+      "source_blob": "aa5e799c74e51d47b33635dddb4dc083f5998367",
+      "request_id": "PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001",
+      "source_checkpoint": "D429-1248-BRIAR-LODGE-COVEN-DEFEATED-GORSE-DEAD-V-DECISION-001",
+      "destination_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-RESCUE-RETURN-PAYMENT-PENDING-001",
+      "event": {
+        "event_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+        "accepted": true,
+        "evidence": "D429~13:40–14:00 party reunites with Mara and four healthy horses, both freed adults join by choice, some ride/others lead as needed on same known rough path, no automatic faster sustained horse pace. Existing outbound journey used ~5h23 moving on difficult ground; to avoid needless forced-march checks and exhaustion among recently rescued civilians and wounded party, return 3.75 rough miles at normal1.5mph over2h30, total day's travel below8h; sheltered ordinary woodland camp around D42916:30, remaining4.25 rough miles D430. This is same active quest's escort route, no new ordinary random travel leg or extra generated threat, camp quiet, existing party watches without denying qualifying sleep/motionless rest; no teleport. Consume actual D429 camp/travel rations for five eating people (Mara,C/F and two rescued adults; V Reborn no food requirement)21→16, feed for four horses16→12; prior morning host care not counted twice. Ordinary shared water carried/refilled safely, no new cash expense or new food charge. Preplanned qualifying overnight V missing27HP and Second Wind ready: standing auto use d10 face5+Fighter3=8, HP27→35/54, SW1→0 before rest; Psi already6/6 no recovery use. D429 night→D430 dawn actual quiet wilderness Short Rest: V motionless>=4h, C/F rest>=8h, no interruptions. C spends two d8 Hit Dice, 5+3=8 then7+3=10 capped actual13 healing, HP46→59, HD7→5/7. F spends two d12 HD,5+2=7 and8+2=10 capped actual8 healing, HP60→68, HD7→5/7. V HD8/8 unchanged; no unapproved use. All dice same genuine receipt e6b8d7c32fc5f3e925e05dd39a53eabc. V SR restores MP3→8/8, Sup2→4/4, AS0→1/1, SW0→1/1, PsiRecovery ready, no LR/dawn recharge; all three LR0→1/6. C slots4/0/1/1 unchanged, CD2/2 ready, no concentration, both spells ended; F MP5→7/7, Rage3/4 and Shift2/3 unchanged, both inactive, THP0, retains CLIMB40. HP as above. D43006:30 depart camp, travel remaining4.25mi ~2h50, arrive familiar Caul manor D43009:20, daylight, all four horses healthy; host receives returning party and two guests, ordinary water/breakfast and stable care from household upon arrival, no additional ration/feed allocation or V expense on D430 before checkpoint. Both freed adults voluntarily report captivity and are offered temporary shelter/food pending independent return to their families, do not assume long-term stay or new employment. Cast ellan receives ordinary report of three hags defeated and two adults liberated, Cirren can present ledger, no remote verification of identities or funding assumed. Ysendre is resting away from daylight, no meeting or paid bounty yet; 1400gp conditional quote still unconfirmed, no fee waived, no automatic disbursement or new expense. Purse remains2148gp9sp1cp (separate recovered unclaimed41gp4sp), helm2/3, stones Tamsin0/1 Meret1/1, V HP35/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1/1 LR1/6; C59/59 AC19 HD5/7 slots4/0/1/1 CD2/2 LR1/6; F68/68 AC16 HD5/7 MP7 Rage3 Shift2 inactive LR1/6. Packed rations16/feed12, four horses. Both actual objectives done, reward settlement open and no further enemy. D43009:20 before scheduled D43010 Veyt/Oren and14 Chancellor. Crew return/refund and older owner sync remain unresolved. No claim full owner posting.",
+        "before": "Party and two freed adults at lodge; V27HP, C46, F60, short-rest resources spent.",
+        "after": "Both escorted to manor, V35 C59 F68; SR completed once, funds/payment pending, no more travel.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 723,
+      "chunk_index": 526,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json",
+      "source_blob": "5f19b6b5f4c6c7dae2da94b755c26d27dd38db35",
+      "request_id": "PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001",
+      "source_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-RESCUE-RETURN-PAYMENT-PENDING-001",
+      "destination_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
+      "event": {
+        "event_id": "D430-V-RETAINS-4140CP-BRIAR-LODGE-LOOT-001",
+        "accepted": true,
+        "evidence": "Exact V 'I keep the coin found' directs retention of the distinct recovered 4140cp (40gp14sp normalized41gp4sp) loose working cash. Earlier actual search returned the two freed adults' identified possessions; neither claimed these loose coins as individually theirs. No actual competing claimant established. Transfer the already recovered unclaimed spoil from separate party-held custody to V personal purse, not new coin generated, recovered victim property, Caul fee, or Wayfarer refund. Personal purse214891cp→219031cp (2190gp3sp1cp), separate recovered coin balance4140cp→0. Preserve evidence and any genuine subsequently established lawful ownership/restitution claim, not presume all unknown claims extinguished. Cirren retains original ledger and iron keys; mundane necklace and three pouches remain as previous party loot; no sale or further ownership transfer. Same D43009:20 manor, no time advance, rolls, expense, rest, additional payment, or new NPC signal; all remaining counters unchanged.",
+        "before": "V personal purse214891cp; separate recovered party cash4140cp.",
+        "after": "V personal purse219031cp; separate recovered cash0cp; no change in aggregate recovered coin.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 724,
+      "chunk_index": 527,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json",
+      "source_blob": "294ced72aa892d84bc4b8d840e745ef9f9558e5a",
+      "request_id": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001",
+      "source_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
+      "destination_checkpoint": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+      "event": {
+        "event_id": "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001",
+        "accepted": true,
+        "evidence": "Exact V 'Relax until we get paid' authorizes bounded hosted relaxation while Caul completes her own accounts and honors the negotiated completed commission, not open-ended time skipping or fresh investments. D43009:20 to evening, quiet ordinary manor hospitality with companions, meals/horse care offered and accepted, no personal spending or packed ration/feed deduction. Actual planned protected daytime Short Rest (at least4 hours including V motionless>=2h, ordinary companions quiet>=4h); standing pre-rest Second Wind d10 face2+3=5 restores V35→40/54, SW1→0 then actual SR restores0→1. No V HD spent, Psi full6/6 no Psi Recovery use. C/F already full HP, no HD or spell-slot changes. No qualifying additional overnight or LR unit; all retain LR1/6, helm2/3, sending stones Tamsin0/1 Meret1/1. C59/59 HD5/7 slots4/0/1/1 CD2/2; F68/68 HD5/7 MP7 Rage3 Shift2 inactive; V40/54 HD8/8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1, AC19. Rations16/feed12 and four healthy horses unchanged.",
+        "before": "D43009:20 V35HP and SW ready, no additional day rest.",
+        "after": "V40HP, SR pools full, no new LR.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 725,
+      "chunk_index": 527,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json",
+      "source_blob": "294ced72aa892d84bc4b8d840e745ef9f9558e5a",
+      "request_id": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001",
+      "source_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
+      "destination_checkpoint": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+      "event": {
+        "event_id": "D430-OREN-SEPARATES-OBSERVATION-FROM-RECONSTRUCTION-001",
+        "accepted": true,
+        "evidence": "Oren uses his actual two gauges and existing comparison invitation to mark observed instrument features separately from his interpretation of the missing crew; he prepares a comparison sheet which visiting researchers may challenge. No visit, external witness, new measurements at the bridge or retraction established. Existing means; next check on actual comparison/contact rather than repeated idle reviews.",
+        "before": "Oren's supervised comparison invitation open.",
+        "after": "Comparison notes prepared, no external result.",
+        "owner_paths": [
+          "prep/dm-only/dm-covenant-aftercare.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 726,
+      "chunk_index": 527,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json",
+      "source_blob": "294ced72aa892d84bc4b8d840e745ef9f9558e5a",
+      "request_id": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001",
+      "source_checkpoint": "D430-0920-CAUL-MANOR-BRIAR-LODGE-LOOSE-COIN-RETAINED-V-DECISION-001",
+      "destination_checkpoint": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+      "event": {
+        "event_id": "D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001",
+        "accepted": true,
+        "evidence": "D43020:30 actual evening meeting. Cast ellan has had the elapsed D413–430 period and today's ordinary account review to distinguish privately owned resources from disputed tribute/Tower money and liabilities. Cirren gives willing firsthand report and shows pertinent original ledger entries without surrendering it; actual two adults already gave direct accounts, no forced repeat testimony. Ysendre acknowledges both completed milestones without extra quest or check. Since exact private means were not previously fixed, this is a newly adjudicated current in-world account count, NOT a reconstructed prior ledger, actual external bank statement, invented historical income/transaction or reassignment of V/Tower funds. Before genuine visible RNG declared bounded 2d6×250gp verified unencumbered portion of the established noble manor's own liquid holdings, plausible scale of several months of aristocratic means, independent of quoted fee and not asserted total estate wealth. Count only demonstrably lawful own holdings separately documented in current examination, exclude disputed coercive proceeds, identified restitution funds and outstanding household/other commitments. Actual receipt58745fdde4f23c8abdf59bcd49799f00 faces5,5 =2500gp current verified free portion. Other account totals and precise prior earnings/restitution implementation not established, no blanket clearance of Caul's past conduct. Actual Caul personally authorizes and castellan counts/transfers 350gp for substantiated inquiry/liberation and1050gp for durable cessation in one 1400gp payment to V as usual party payee; no new split demanded or imposed, prior agreement whole-party fee. Identified free portion2500→1100gp, no tower/estate money, no outstanding fee, no double pay. V purse219031cp→359031cp (3590gp3sp1cp); recovered41gp4sp already in opening purse, not added again. Wayfarer projected65.90gp refund still unreceived. Briar Lodge completed and fully paid, no replacement threat, extra reward, imposed obligation, magical item or forced victims' residence. Caul remains responsible for distinct reforms; voluntary trial/donor conditions and other open commitments unchanged. Payment is newly played event grounded in actual account adjudication, not an assertion that historical owners already held the numbers. V next choice after payment.",
+        "before": "Both field objectives complete, fee conditional and unpaid, V219031cp.",
+        "after": "Actual 140000cp received, V359031cp, fee zero outstanding.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "data/npcs/schemes.csv",
+          "prep/dm-only/dm-orath-regional-arcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 727,
+      "chunk_index": 528,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001.json",
+      "source_blob": "ff6c961136e4798ffdba75ba2f5ebb6499f04a7b",
+      "request_id": "PLAY-REC-D430-HELM-OF-TELEPORTATION-CIRREN-CUSTODY-001",
+      "source_checkpoint": "D430-2030-CAUL-MANOR-BRIAR-LODGE-FULLY-PAID-V-DECISION-001",
+      "destination_checkpoint": "D430-2030-CAUL-MANOR-CIRREN-WEARS-HELM-ATTUNEMENT-PENDING-V-DECISION-001",
+      "event": {
+        "event_id": "D430-HELM-OF-TELEPORTATION-V-TO-CIRREN-PARTY-USE-CUSTODY-001",
+        "accepted": true,
+        "evidence": "Exact V 'Cirren you should wear the helm, it suits you better' offers the unique working Helm of Teleportation to Cirren for use. Cirren willingly accepts, carefully dons the original helm and expresses intent to attune during next qualifying Short Rest. This is an equipment/custody reassignment within the party, not sale, gift of legal title, assumption of V's financing debt or release of Halewood's security. V retains ownership and signed repayment obligation; principal16875gp, next installment D574 as previously established. Cirren physically holds/wears original helm, current charges2/3 unchanged; no automatic attunement, use, recharge, AC change or time advance. V remains attuned until actual end/transfer of attunement under 2014 rules, cannot cast with helm while not wearing it; Cirren cannot cast until actual qualifying attunement. V's other attuned cloak and luckstone unchanged. Cirren's known boots/shield require no attunement. No transfer of anchors, spending, rest, roll or new journey. Same D43020:30 Caul manor drawing room, purse3590gp3sp1cp, V40/54 HP, C59/59, F68/68; all earlier resource counters and pending Wayfarer refund unchanged. Await V next action.",
+        "before": "V owns, wears and is attuned to original helm, 2/3 charges.",
+        "after": "Cirren holds/wears original helm; attunement transfer pending, 2/3 charges, legal ownership and loan unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 728,
+      "chunk_index": 529,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-MARA-CONVERGENCE-INQUIRY-INTRODUCED-001.json",
+      "source_blob": "a554bc2ba3cf8b07421e0ae9a681e421e66fa172",
+      "request_id": "PLAY-REC-D430-MARA-CONVERGENCE-INQUIRY-INTRODUCED-001",
+      "source_checkpoint": "D430-2030-CAUL-MANOR-CIRREN-WEARS-HELM-ATTUNEMENT-PENDING-V-DECISION-001",
+      "destination_checkpoint": "D430-2033-CAUL-MANOR-MARA-CONVERGENCE-RESEARCH-OFFERED-V-DECISION-001",
+      "event": {
+        "event_id": "D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001",
+        "accepted": true,
+        "evidence": "Player 'Ok continue the game' and 'And read the github again' authorizes resuming the unchanged actual manor conversation, not a journey, rest, acceptance or spending. Latest runtime/QUEST_DELIVERY.md @7752cf09e1f4ed0c0ff933137a84acc5537334cd and LIVE_DM_FAST_PATH.md @8ea317dc93c4f6c10056ac5d8191764a295be8fc read, new quest-delivery procedure active. D430~20:30–20:33 after Cirren accepts Helm. In drawing room, Caul acknowledges her still unanswered peer introductions and desire to have her own voice when old court peers eventually speak; she does not claim an answer or demand new allegiance. Mara, drawing on her completed D428 survey work and independent scholarly ambition, opens her own research proposal. She wants to understand how lands from different worlds actually stayed joined in the Convergence, not just collect another old title or measure an estate. She proposes beginning at Orsaven's established Correspondence scholarly contacts, seeking independent drawings/accounts of the same landscape from both sides of a Convergence join and testing their shared landmarks; if the comparison warrants it, pursue the actual place. She asks V to accompany her. She wants to put her own defensible discovery in her future library. This is the playable introduction of mara-question in hooks.csv @be7f9cd4a542288b44547d6d48d79d118cdbbfe9, owner dm-covenant-aftercare.md 'Where the mountains met'. No actual conservator meeting, loan, paired drawings obtained, specific historic finding or undisclosed geographical answer; no commitment to travel, costs, expedition or disclosure. No new magic item use, attunement, payment, rest or roll. Caul/Cirren/Fenar present; their other eligible openings passed for this actual meaningful companion introduction rather than missed; no refusal inferred. Current region western-ossent, access retains Caul, Mara, Fenar, Cirren and the tower/seat potential visit sources (not present). V next decision: respond to Mara's request. All counters unchanged: V40/54 HD8/8 MP8/8 Sup4/4 Psi6/6 AS/SW/PsiRecovery/Whispers1/1 PastLife3/3 LR1/6 purse3590gp3sp1cp; C59/59 HD5/7 slots4/0/1/1 CD2/2 LR1, wears helm2/3 unattuned; V retains legal ownership and present attunement, transfer pending actual rest; F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive LR1; rations16/feed12, four healthy horses; Wayfarer refund pending, no new evidence received. D43020:33 before any next timed scheme review. Keep accepted chronology and owner backlog as previously recorded.",
+        "before": "Mara's Convergence epic prepared, not introduced.",
+        "after": "Mara's own scholarly proposal introduced; V response pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 729,
+      "chunk_index": 530,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001.json",
+      "source_blob": "e65986a09f1954bd29536b1eb914c9c8e9c96b19",
+      "request_id": "PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001",
+      "source_checkpoint": "D430-2033-CAUL-MANOR-MARA-CONVERGENCE-RESEARCH-OFFERED-V-DECISION-001",
+      "destination_checkpoint": "D431-0700-CAUL-MANOR-MARA-RESEARCH-ACCEPTED-CIRREN-ATTUNED-ORSAVEN-DEPARTURE-CHOICE-001",
+      "event": {
+        "event_id": "D430-V-ACCEPTS-MARA-CONVERGENCE-RESEARCH-ORSAVEN-NEXT-001",
+        "accepted": true,
+        "evidence": "Exact V 'Then thats where we go next' accepts Mara's own Convergence investigation with Orsaven as next destination, not an expenditure, an intercontinental itinerary or automatic consent to later hazardous research. D43020:33 drawing room. Mara delighted, kisses V cheek and agrees to depart tomorrow; Cirren gently teases her, Caul welcomes future return and promises to convey actual peer replies if received. No new peer receipt, dispatch, plot information or commitment. Mara's first action on arrival is the Correspondence research visit. Party settles for ordinary overnight hospitality before daylight departure.",
+        "before": "Mara's inquiry offered.",
+        "after": "Mara's inquiry accepted, Orsaven selected.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 730,
+      "chunk_index": 530,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001.json",
+      "source_blob": "e65986a09f1954bd29536b1eb914c9c8e9c96b19",
+      "request_id": "PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001",
+      "source_checkpoint": "D430-2033-CAUL-MANOR-MARA-CONVERGENCE-RESEARCH-OFFERED-V-DECISION-001",
+      "destination_checkpoint": "D431-0700-CAUL-MANOR-MARA-RESEARCH-ACCEPTED-CIRREN-ATTUNED-ORSAVEN-DEPARTURE-CHOICE-001",
+      "event": {
+        "event_id": "D430-431-CAUL-SECURE-NIGHT-CIRREN-HELM-ATTUNEMENT-001",
+        "accepted": true,
+        "evidence": "D430 evening to D43107:00 one quiet hosted night at already verified secure Caul manor, established 2 weighted Long Rest units per overnight. V standing pre-SR Second Wind genuine receipt7700bff757fe61b7adf76f38dd076760 d10=9+3=12, HP40→52/54, SW1→0 then actual qualifying Short Rest refresh0→1. V motionless >=2h, companions restful >=4h/overnight. Cirren freely spends qualifying rest focused on original worn Helm of Teleportation, successfully attunes (2014 item allows any creature; no competing attunement established), V's prior attunement ends on new attunement; V still owns and retains financing obligation. Helm charges2/3 unchanged, no AC effect or use, V cloak+luckstone attunement2/3, Cirren helm attuned. No V HD use or other expenditures. All three LR1→3/6, no Long Rest or recharge. V52/54 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1, purse3590gp3sp1cp. C59/59 HD5/7 slots4/0/1/1 CD2/2, F68/68 HD5/7 MP7/7 Rage3/4 Shift2/3 inactive, CLIMB40. All four healthy horses fed and stabled, breakfast hosted, ration16/feed12 unchanged, Wayfarer refund pending. No due independent review crossed before D43107:00; retain next D43109:00 stormhold and all later due review pins. Cirren offers the direct Orsaven arrival circle transit with party and four willing mounts for one Helm charge after V teaches actual known sequence, alternative roughly three days on ordinary established route. V has not authorized a charge or conveyed sequence yet. No actual departure, teleport or roll for travel. Await decision on method. Original prior owner synchronization gap remains unchanged.",
+        "before": "D43020:33 V40HP, LR1/6 all, Cirren wears helm unattuned.",
+        "after": "D43107:00 V52HP, LR3/6 all, Cirren attuned helm2/3, departure method pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 731,
+      "chunk_index": 531,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
+      "source_blob": "29416ff16b6d88f237880b7a49b322570c05b78d",
+      "request_id": "PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001",
+      "source_checkpoint": "D431-0700-CAUL-MANOR-MARA-RESEARCH-ACCEPTED-CIRREN-ATTUNED-ORSAVEN-DEPARTURE-CHOICE-001",
+      "destination_checkpoint": "D431-0850-ORSAVEN-SELLA-MARA-COMMON-RIDGE-HARROWDELVE-LEAD-V-DECISION-001",
+      "event": {
+        "event_id": "D431-CIRREN-LEARNED-ORSAVEN-CIRCLE-PARTY-TELEPORT-001",
+        "accepted": true,
+        "evidence": "Exact V 'Hmm if the worlds were originally mirrors of each other, that would explain it. And why they fit so easily. We teleport' supplies V's hypothesis (not new cosmological canon) and expressly chooses the proposed one-charge party teleport. Mara entertains it as a testable possibility without agreeing it is true. D43107:00–07:05 V teaches Cirren the actual learned CIRCLE-ORSAVEN-CROWN-ARRIVAL-001 sequence in private. Cirren studies/learns it; V's own knowledge remains. All four party members and four familiar willing horses gather within10ft of Cirren; caster plus7 targets (within8 additional), carried ordinary belongings/supplies only, no coach or object extra. Attuned Cirren expends original helm2→1/3, casts legacy2014 Teleport action. Genuine user-visible Python secrets receipt0c795edd37f58f0820ed62da37cde9d5 d10015, permanent circle on target01–100. All arrive unharmed at guarded Orsaven outer royal arrival chamber. Normal duty guards surprised but verify known V/credentials, allow ordinary exit after receiving explanation, no new unrestricted access, fee, alert, forced palace audience or revelation of strategic secrets beyond observed arrival and Cirren's casting. Departure from already secure hosted manor and routine noncombat travel to city preserves the prior accepted D428 teleport LR precedent (not an adventuring spell in danger); all LR3/6 unchanged. No new rest/recharge. No personal spending. D431~07:20 depart palace with all four horses. Prior Caul hospitality ended; Caul awaits real peer replies. V's bronze rose anchor not swapped: no verified new spare; prior anchor expiryD593 unchanged.",
+        "before": "Caul manor D43107:00, Cirren helm2/3, V knows Orsaven circle, departure choice pending.",
+        "after": "Party and horses safely at Orsaven, Cirren helm1/3 and knows sequence.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 732,
+      "chunk_index": 531,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json",
+      "source_blob": "29416ff16b6d88f237880b7a49b322570c05b78d",
+      "request_id": "PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001",
+      "source_checkpoint": "D431-0700-CAUL-MANOR-MARA-RESEARCH-ACCEPTED-CIRREN-ATTUNED-ORSAVEN-DEPARTURE-CHOICE-001",
+      "destination_checkpoint": "D431-0850-ORSAVEN-SELLA-MARA-COMMON-RIDGE-HARROWDELVE-LEAD-V-DECISION-001",
+      "event": {
+        "event_id": "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001",
+        "accepted": true,
+        "evidence": "D431~07:20–08:50, V and party proceed with the already accepted Mara research purpose to established Orsaven Correspondence network. Ordinary morning directions and compatible reading access; newly played first actual introduction of prepared paper conservator Sella Vey, willing to supervise her one existing private loan and comparison image in the reading room. Fenar willingly remains in the adjacent public courtyard with the four tethered horses and ordinary portable supplies while V/Mara/Cirren attend; no invented stable charge, booking or new horse custody. Sella wants a defensible comparison that protects loan provenance and credits the actual artists. She shows the two already fixed independent depictions under supervised access: stepped ridge with broken winter sky versus summer constellation, both with missing bridge pier later copyists mistook for decorative gap. Mara reverses one view and aligns ridge/pier, establishing common viewpoint without roll. This is concrete research progress, not proof identical/mirrored worlds, matching calendars, cause of Convergence, ancient crew intention or exact join mechanics. Sella shows existing city catalogue transfer history: one Kheldorn emigrant's post-Convergence tracing came to Orath with maker's family; other is later trade copy of a native bridge tender's diagram. Catalogue points to Harrowdelve, Kheldorn, Ironspine on Arden. Mara's proposed next step is actual field research at Harrowdelve and comparison with the surviving source traditions, or the independent Thornmere gauge impression first. Sella asks Mara to distinguish original evidence from hypothesis and preserve credit/custody; does not offer original transfer or guarantee site access. Mara expresses desire to reach Harrowdelve herself. No travel booking, paid expedition, new copying fee, item transfer, major reveal, expedition readiness certification or V decision on onward route. No roll needed for willing comparison. End D43108:50 in Orsaven reading room, before D43109 stormhold-concession check; NPC clock unchanged beyond time. V52/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1, C59/59 HD5/7 slots4/0/1/1 CD2/2 attuned helm1/3, knows Orsaven circle; F68/68 HD5/7 MP7 Rage3 Shift2 inactive CLIMB40; all LR3/6. Purse3590gp3sp1cp, rations16/feed12 (morning hosted, no additional consumption yet), 4 healthy horses, Tamsin0/1 Meret1/1. No Wayfarer refund or new remote report. Next V decision regarding Mara's proposed field expedition or city activity. Existing owner sync backlog unchanged.",
+        "before": "Mara research accepted, no Sella encounter or paired image comparison.",
+        "after": "Mara comparative finding and Harrowdelve lead actually established; field decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 733,
+      "chunk_index": 532,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001.json",
+      "source_blob": "b6d7b7cdca7f54bc4bd2e1d9c0fb185b82fe8b10",
+      "request_id": "PLAY-REC-D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001",
+      "source_checkpoint": "D431-0850-ORSAVEN-SELLA-MARA-COMMON-RIDGE-HARROWDELVE-LEAD-V-DECISION-001",
+      "destination_checkpoint": "D431-0853-ORSAVEN-MARA-THORNMERE-ALTERNATIVE-V-DECISION-001",
+      "event": {
+        "event_id": "D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'Mara, Arden is across the Greyreach sea... we would have to to take months long journey in the shallow coasts to avoid shipwrecking against the Blackweir reefs, since Greyreach currents push down too strongly.' Preserve this as player-established specific maritime geography: strong southward Greyreach currents create serious shipwreck risk against Blackweir reefs; ordinary safe Orath-to-Arden voyages on this route require a prolonged shallow/coastal route measured in months, not a casually assumed direct crossing or generic 2–6-week sea estimate. No exact route, duration, harbor or universal impassability invented. At D43108:50–08:53 in Orsaven Correspondence, Mara accepts V's geographic caution without treating it as abandonment of her larger research. Sella proposes the separately held Thornmere survey collection, whose rubbing of an exported quarry gauge has an accession history and maker's mark pointing toward Harrowdelve (existing dm-covenant-aftercare.md section II and mara-gauge hook). She can identify the collection as a scholarly referral, not promise access, custody, a result, a safe crossing or a teleportation circle. Mara asks to examine the local evidence at Thornmere first and considers a letter to Harrowdelve through actual correspondence, while deferring the voyage decision pending real logistics. She has no new gauge impression or conclusion yet. This is an actionable new local research source, not acceptance/refusal/deferral of entire active Mara arc. Cirren present, Fenar with horses outside. No travel, payment, letter dispatch, magic use, rest, dice, extra quest acceptance or time beyond brief conversation. V52/54 C59 F68; all LR3/6, Cirren attuned helm1/3, V purse3590gp3sp1cp, supplies16/12; previous pending refund, obligations and next D43109:00 review unchanged. Await V response to Mara's proposed Thornmere investigation.",
+        "before": "Mara proposed Arden investigation; direct travel not assessed.",
+        "after": "Specific maritime constraint recognized and independent Thornmere source offered; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "world/politics/geography-seats.md"
+        ]
+      }
+    },
+    {
+      "sequence": 734,
+      "chunk_index": 533,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json",
+      "source_blob": "ab85705baf638a9fce102cef1a1c969473203d79",
+      "request_id": "PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001",
+      "source_checkpoint": "D431-0853-ORSAVEN-MARA-THORNMERE-ALTERNATIVE-V-DECISION-001",
+      "destination_checkpoint": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "event": {
+        "event_id": "D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'Not to mention there is somehow an even worse war there with the Iron Dominion violently expanding'. At D431~08:54 Orsaven Correspondence, Mara acknowledges the Dominion's brutal expansion and the genuine risk to the exposed Ironspine routes. Cirren distinguishes known incursions/skirmishing at Kheldorn's frontier from unverified claims of a full siege of Harrowdelve. Sella suggests asking the Thornmere collection's custodians for a scholarly introduction to Kheldorn and eventually obtaining current route/conditions from knowledgeable local contacts before committing to Arden. Mara favors pursuing Thornmere's local gauge evidence now rather than entering another continent's conflict unprepared; the longer expedition is still her aspiration. Grounded in world/politics/iron-dominion.md and dwarves-accord.md: Gruumsh alive, Moradin active in Kheldorn defense, localized frontier skirmishes and vicious incursions, no established general Kheldorn invasion or siege; no new outbreak, casualty, faction link, travel, letter dispatched, or knowledge of a remote private scheme. V has not yet accepted the proposed Thornmere visit. No RNG, resources, rest or new scheduled review crossed. All counters and pending obligations unchanged from previous chunk. Await V response.",
+        "before": "Thornmere alternative offered; Arden maritime danger acknowledged.",
+        "after": "Dominion frontier danger acknowledged, informed introduction/local route information suggested; same pending decision.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 735,
+      "chunk_index": 534,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
+      "source_blob": "41cacbaab7036a44aff36b62b06b8542a3eda548",
+      "request_id": "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001",
+      "source_checkpoint": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "destination_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "event": {
+        "event_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+        "accepted": true,
+        "evidence": "Exact V 'We should go to Thornmere first then. I am not saying no Ardenn, I am just saying not yet. We have much to do on this continent already.' Accepts Mara's already proposed local Thornmere investigation, expressly postpones the separate transcontinental voyage decision, not decline/hold on Mara's ongoing research. Sella willingly notes the known collection reference in Mara's notebook for the ordinary inquiry; no obtained gauge, loan or access guarantee. Mara is pleased and agrees the Arden expedition will wait until a later deliberate decision, no deadline. Reverse established ten-day Orsaven-western gate to Thornmere cart-road journey; no known lawful Thornmere circle or valid anchor asserted, no charge spent, four party members ride their own four healthy horses carrying gear, no coach. Routine necessary food/feed purchase interpreted as incidental to authorized ten-day journey, not discretionary project expenditure: buy14 ration-person-days ×5sp=7gp and28 feed-animal-days ×5cp=1gp4sp, total8gp4sp (840cp) from V's personal purse359031cp→358191cp (3581gp9sp1cp), supplies16/12→30/40. Prior established rates from D265/D228 supplies precedents, no arbitrary fee, no estate funds. Ordinary city packing/directions only. Depart around D43109:30; no new magic or contact spending. Plan full leg N10 travel days, random event-day cap7, first segment ordinary trade road (day15%, exposed night7%), no forced march. Treat departure as actual transport decision not new unrelated commitment; disclose routine supply decision.",
+        "before": "Thornmere proposed, Arden voyage unchosen, purse3590gp3sp1cp; stocks16/12.",
+        "after": "Thornmere chosen, Arden not yet; actual departure, purse3581gp9sp1cp; stocks30/40.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 736,
+      "chunk_index": 534,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
+      "source_blob": "41cacbaab7036a44aff36b62b06b8542a3eda548",
+      "request_id": "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001",
+      "source_checkpoint": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "destination_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "event": {
+        "event_id": "D431-STORMHOLD-NEGOTIATOR-JOINT-INSTRUCTION-DRAFT-001",
+        "accepted": true,
+        "evidence": "PRIVATE D43109:00 Stormhold negotiator uses faction's already established own copy and office/drafting time to prepare the claimed joint instruction rather than narrower own-house mandate: aims to speak first on behalf of all houses despite known forged assent in fixed dossier. This is an actual private draft only, not a new forged signature, dispatched document, recognized concession, summoned clerk, hearing, house assent, new dragon bargain or change of custody. Existing office and copy suffice; no random roll needed for the deliberate choice. Next D43809:00 or actual house-business/concession-challenge signal. No report reaches V or Orsaven. Source prep/dm-only/npcs/stormhold-negotiator.md and schemes.csv opening.",
+        "before": "Private preparation only, D43109 review due.",
+        "after": "Actual joint-instruction draft, no presentation or recognition; next D43809/signal.",
+        "owner_paths": [
+          "prep/dm-only/npcs/stormhold-negotiator.md",
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 737,
+      "chunk_index": 534,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
+      "source_blob": "41cacbaab7036a44aff36b62b06b8542a3eda548",
+      "request_id": "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001",
+      "source_checkpoint": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "destination_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "event": {
+        "event_id": "D431-434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-001",
+        "accepted": true,
+        "evidence": "D431–433 travel along the established western cart-road on horseback at normal pace with ordinary quiet exposed roadside camps, no forced march or named new stop. Genuine user-visible secrets receipt c11cf524a8078435cbb20b11e26b0364, declared ordinary trade road day01–15, exposed night01–07: D431 day65/night65; D432 day65/night81; D433 day16/night66 all quiet. No category or enemy generation. Three actual travel days, encounter-day count0/7, streak0. Consume three companion ration-person-days and four horse feed animal-days each completed day; rations30→21, feed40→28, no D434 debit yet. V's standing pre-rest Second Wind on D431 d10face3+3=6, actual2 healing52→54/54, feature1→0→1 upon completed SR, routine recovery not significant adventuring use. Actual qualifying quiet wilderness nights D431→432,432→433,433→434 add one weighted LR unit each (3→4→5→6); all three complete one LR at D434 dawn, reset0/6, no further quiet-day gain. V54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/freeWhispers1/1, both sending-stone pairs1/1, no automatic call yet at dawn. Cirren59/59 AC19 HD5→7/7, all slots4/3/3/1, CD2/2, no concentration, original attuned helm1→2/3 genuine d3face1 at actual LR under D394 rule. Fenar68/68 AC16 HD5→7/7, MP7/7 Rage3→4/4 Shift2→3/3 inactive, retains chosen CLIMB40. No V HD used; no resource spent in combat, no additional item/expense, no new estate report or Wayfarer settlement received. All four horses healthy. D434~07:00 morning on Thornmere road, approximately seven travel days remain under prior ten-day planning scale, actual route beyond this point unplayed. Retain independently due schemes after cutoff. No claim of final arrival.",
+        "before": "D431 road departure, LR3/6, V52/54, C second slots0, helm1/3, supplies30/40.",
+        "after": "D434 dawn, three quiet days, full LR completed, V/C/F full HP and LR resources, helm2/3, supplies21/28, LR0/6.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 738,
+      "chunk_index": 534,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json",
+      "source_blob": "41cacbaab7036a44aff36b62b06b8542a3eda548",
+      "request_id": "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001",
+      "source_checkpoint": "D431-0854-ORSAVEN-MARA-THORNMERE-PROPOSAL-DOMINION-RISK-V-DECISION-001",
+      "destination_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "event": {
+        "event_id": "D434-FENAR-REQUESTS-FUTURE-RAUKHAR-HOME-VISIT-001",
+        "accepted": true,
+        "evidence": "D434 dawn as the party packs camp on the Thornmere road, Fenar voluntarily recalls the old Raukhar family home and the signal practice she did with surveyors D419. Wants to see Hedra, Maera and sisters again, tell them about her travels, and show how the family can teach others to signal for shelter/help when their hunter is away. She asks V to visit Raukhar's Rest in Ilvaran with her sometime after present work, not change route now. She has no actual fresh family letter, warning, refuge crisis, or knowledge of the future adventure's fixed facts. This delivers the fenar-signals companion opening from the current quest-delivery register; V has not accepted a separate itinerary or promised travel/expense. Mara remains pleased with Thornmere plans, Cirren present, no new personal decision for V imposed. Stop for V response at D43407:00 before travel resumes.",
+        "before": "Fenar's future home/refuge arc not yet introduced.",
+        "after": "Fenar's voluntary future family-visit request delivered; V response pending; no new itinerary.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 739,
+      "chunk_index": 535,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
+      "source_blob": "f5e245b09a4be68a0bdad28752e0d08b8b5362ce",
+      "request_id": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001",
+      "source_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "destination_checkpoint": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "event": {
+        "event_id": "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+        "accepted": true,
+        "evidence": "Exact V: 'That would actually be prefect. While we are waiting on the both courts to come to fruition, we can finally see your family Fenar. Thornmere happens to be on the route there.' V accepts Fenar's visit to Raukhar's Rest after the Thornmere research while existing diplomatic/court threads remain pending. Player confirms Thornmere is on the practical onward route to Ilvaran, not a new surveyed mileage, named border crossing, exact departure date beyond Thornmere, or spending authorization. Fenar excitedly embraces V, recalls Hedra, Dorrik and Kessa, Mara jokes; Cirren concurs. Neither a new family message nor a refuge crisis is established. No promise of Raukhar service or change in ownership. D434 morning continue already authorized Thornmere road.",
+        "before": "Fenar home proposed only.",
+        "after": "V accepts after Thornmere.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 740,
+      "chunk_index": 535,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
+      "source_blob": "f5e245b09a4be68a0bdad28752e0d08b8b5362ce",
+      "request_id": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001",
+      "source_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "destination_checkpoint": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "event": {
+        "event_id": "D434-CAUL-VOLUNTARY-DONOR-TERMS-HOLD-001",
+        "accepted": true,
+        "evidence": "PRIVATE D43420:30 voluntary-trial review after prior D430 account and commission settlement. Caul has verified 1100gp of the previously counted free portion after payment, not her total assets or evidence of fresh cash. In light of the D420 failed independent healer inquiry and no verified new qualified healer/donor consent or peer reply, she directs the castellan to retain a written draft of the existing voluntary donation terms: healer clearance before any session, one freely revocable choice each time, compensation proposal and no loss of household protection, work or services on refusal. She elects to defer actual recruitment/sessions until the existing independent referral yields a real willing healer. This is her own ordinary household paperwork and decision, no commitment of extra funds, payment, enrollment, forced donation, contact receipt, new success roll or transfer. Next D44120:30 or actual manor-accounts/donor-contact. V receives no news.",
+        "before": "Voluntary donor review pending.",
+        "after": "Draft terms preserved, recruitment remains on hold.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "data/npcs/schemes.csv",
+          "data/npcs/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 741,
+      "chunk_index": 535,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
+      "source_blob": "f5e245b09a4be68a0bdad28752e0d08b8b5362ce",
+      "request_id": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001",
+      "source_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "destination_checkpoint": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "event": {
+        "event_id": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+        "accepted": true,
+        "evidence": "Travel resumes D434, fourth of ten planned days, ordinary trade road day01–15, exposed camp night01–07. Genuine receipt d0eb0191136ac8f63d5495bd7bd024b0: D434 day95/night71 quiet; D435 fifth day occurrence8 triggers. One ordinary quiet overnight Short Rest and +1 wilderness LR unit after D434 dawn long rest, all1/6; V already full so no Second Wind or Psi recovery. Consume D434 full day three companion rations/four horse feed, stocks21/28→18/24, no D435 full-day debit before actual midmorning encounter. No added cost, no injuries, all four healthy horses. D435~10:30 actual occurrence, encounter-day 1/7 cap, streak1, skip night roll. No further travel or surprise/attack assumed.",
+        "before": "D434 dawn full LR, supplies21/28.",
+        "after": "D435 road encounter triggered, supplies18/24 LR1.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 742,
+      "chunk_index": 535,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json",
+      "source_blob": "f5e245b09a4be68a0bdad28752e0d08b8b5362ce",
+      "request_id": "PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001",
+      "source_checkpoint": "D434-0700-THORNMERE-ROAD-LONG-REST-FENAR-HOME-REQUEST-V-DECISION-001",
+      "destination_checkpoint": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "event": {
+        "event_id": "D435-THORNMERE-ROAD-FOUR-FUGITIVE-ACOLYTES-APPROACH-001",
+        "accepted": true,
+        "evidence": "D435 triggered d100 category43 humanoid (receipt31513cfa72b4ea10c210a5bdd3fc32a3); pinned dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context region 'Ossent western cart road Orsaven to Thornmere day 5', country Ossent continent Orath, worldRefs geography-seats.md @8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e and prior D434 recovery, habitats grassland hill forest, temperate daylight water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population/recentFamilies empty, recentSituations ['routine road patrol','fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow'] and recentThemes ['contract_payment_dispute'] carried from actual D426 scoped reviewed history. Plan accounts3809 profiles, reachable51/51. Family d14 ranges1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent armed company,9–11 rogue soldiers,12–14 sworn household conflict. Face9 receipt624ae83faf0d3b6732fc31923773e310 role:rogue_soldiers. Situation d3 face1 receipt869f509b696d76a776c9fc36d16e6ac1: 1–2 armed fugitives seeking escape through terrain conditional,3 pursuit deserters conditional. Nonhostile opening: small local military-service fugitives seeking passage and avoiding attention rather than initiating combat; no severity roll. Before selection fixed grouping basis 'small local armed military-service fugitives fleeing through mixed farmland and woods; avoid attention and seek passage rather than initiate combat. A few individuals can travel covertly, with different skills from same unit. No confirmed alliance or other species support.', maxIndividuals5,minIndividuals2,sameFamilyMix:true,pairings:[], party V8 participants3. Selection d72 group face2 receipt5a47c3b3b5b69b74f644d735920c65e6 acolyte|mm range2–7; exact Acolyte|MM single source deterministic1. Topology d7 face7 uniform (5–7; mixed1–3, mixed_three4); uniform forms d4 face3, receipt7b15b06b8e7ab64d602a42c5fae99ce9. Form uniform:acolyte|mm*4, exact supporting version deterministic1. Verified 2014 MM342 exact profile data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759: AC10 HP9 each speed30 STR/DEX/CON/INT/CHA10 WIS14 PP12 Common Medicine+4 Religion+2, club+2 1d4, spell DC12 +4, Light Sacred Flame Thaumaturgy, three L1 slots Bless Cure Wounds Sanctuary, no spell cast/slots spent established. Four local human novice military chaplains/field attendants of a local household retinue, generic 2014 acolyte mechanics; no foreign faction or extra pursuer spawned. They have left the employer's service and are avoiding being taken back, prefer a safe passage to Thornmere, independently ask to travel alongside if V permits; no claim of guilt, actual illegal conduct, imminent pursuit, or reliable truth of their account yet. Scene: broad cart-road at wooded farmland verge; V/Mara/C/F mounted, see four dusty adults carrying wooden clubs and worn service insignia emerge ~45ft ahead, not hiding/attacking. One raises empty hand and asks whether party is bound for Thornmere and whether they may ride/walk in company, says they want to keep away from their former company, no promised pay or forced escort. No Insight or initiative roll because no uncertain check attempted yet; preserve visible observable facts and their limited statement, no hidden motive as V knowledge. Stop before V's response at D435~10:30. No extra time, spell, money, encounter conclusion or quest acceptance.",
+        "before": "Category selected; no roster revealed.",
+        "after": "Four nonhostile fugitives ask company; V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 743,
+      "chunk_index": 536,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001.json",
+      "source_blob": "0ff0b413e12f80fab59427eee78784b0f3631493",
+      "request_id": "PLAY-REC-D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001",
+      "source_checkpoint": "D435-1030-THORNMERE-ROAD-FOUR-FUGITIVES-ASK-PASSAGE-V-DECISION-001",
+      "destination_checkpoint": "D435-1032-THORNMERE-ROAD-FUGITIVES-EXPLAIN-COERCION-V-DECISION-001",
+      "event": {
+        "event_id": "D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001",
+        "accepted": true,
+        "evidence": "Exact V 'Sure tell me more about it' permits friendly discussion and willingness to consider/accommodate their company, no promise of combat, investigation, employment, payment, slowed travel or new destination. D435~10:32 roadside: the four existing local human novice field chaplains/attendants voluntarily give their account. They served a local nobleman's armed household company tending wounded and rites; their captain increasingly used the company to seize supplies from farming households; yesterday two wounded farmers were brought into the company camp and the attendants were ordered to keep them alive until relatives paid for their release. They objected and the four left before dawn today. They do not know the captives' present condition, whether anyone is pursuing them, or whether the employer approved the captain's conduct. One can show where the company last was, off this road by a farm track a few hours' walk back east; wants help getting to Thornmere and telling someone independent of that company. Their primary intention is safety and no forced return, not to compel V to attack anyone. This is the bounded DM-established underlying local cause and firsthand testimony, not independently authenticated by V, not proof of the employer's culpability or a new faction connection. The two farmers were alive when the attendants left; their current condition/location and any actual finite company roster must be fixed and source-prepared before a return investigation or confrontation; no attack clock, extra enemy, magically pursuing force, newly generated encounter, promised reward or inferred V commitment. Cirren reacts to the stated abuse and asks for clarity. The four lower their clubs and remain peaceful; no Insight roll requested, no claim of truth detection. Pause with the man's request for safe company and potential report, V decides whether and how to pursue their account or continue. Same D435 travel day5/10, encounter1/7; all HP/resources/stocks/time clocks unchanged except two minutes of conversation. No extra supply or walking time yet. V54/54, C59/59 helm2/3, F68/68, all LR1/6; purse3581gp9sp1cp stocks18/24 four healthy horses. Existing accepted Thornmere then Raukhar's Rest route, postponed Arden, both court threads and pending refund unchanged. Next due D43609.",
+        "before": "Four field attendants request friendly passage, reasons unknown to V.",
+        "after": "Their voluntary account and last-known camp direction shared; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 744,
+      "chunk_index": 537,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json",
+      "source_blob": "75605801a02a76d9d54755de17dfa4a96455292e",
+      "request_id": "PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001",
+      "source_checkpoint": "D435-1032-THORNMERE-ROAD-FUGITIVES-EXPLAIN-COERCION-V-DECISION-001",
+      "destination_checkpoint": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+      "event": {
+        "event_id": "D435-V-ACCEPTS-RESCUE-CHAPLAIN-GUIDE-FARM-CAMP-OBSERVED-001",
+        "accepted": true,
+        "evidence": "Exact V 'We should help. Miliary or not, ransom is not tolerated.' Accepts helping the four field chaplains and intervening to free the two farmers if possible; reasonable approach to investigate the last-known camp, not an automatic commitment to lethal assault, expenditure, V speech, or disposition of prisoners/loot. D43510:32–~12:35. One of four existing chaplains freely volunteers to guide the party back along the eastward farm track, then withdraw to Mara and the other three at a sheltered wooded roadside holding point with four healthy horses ~200ft west of observation position. No new hire, spell or supplies use. The party travels at guide's walking pace along actual last-known local detour (~5 miles mixed road/track over ~2h); this is the already-triggered encounter's active investigation, not a second random encounter/day, no forced march or further Thornmere progress. V/C/F observe from behind the western hedgerow without crossing exposed yard or testing an uncertain approach; no Stealth roll or detection outcome assumed beyond their present concealed observational location, no surprise granted. DM privately fixes this small independent household company's actual local camp before revealing: two wounded adult farmers alive (ordinary Commoners AC10 max4HP, current 2 and 3HP respectively, conscious restrained wrists with mundane rope, not bleeding out) in open-sided old farm storage barn; captain knowingly holds them for ransom, has no established order to kill them or knowledge of V; original noble employer not proven complicit. Finite roster exactly one Knight captain, two Veterans, four Guards, no other fighters, hidden magic or contingent reinforcements; 2014 MM exact profiles data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759 verified. Raw XP2200, adjusted5500 seven opponents against three active PCs (approx deadly threshold at V8/C7/F7). Captain AC18 HP52 speed30 STR16 DEX11 CON14 INT11 WIS11 CHA15 Con+4 Wis+2 PP10, Brave adv fear saves, two melee attacks greatsword+5 2d6+3, heavy crossbow+2 100/400 1d10, Leadership action SR/LR recharge1/1 for1min allies seen within30 hearing/understanding add d4 to attack/save, incapacitation ends; Parry reaction +2 AC one visible hitting melee attack with melee weapon. Veterans each AC17 HP58 speed30 STR16 DEX13 CON14 INT10 WIS11 CHA10 PP12 Athletics+5 Perception+2, Multiattack two longswords+5 1d8+3 or2h1d10+3 plus shortsword+5 1d6+3 if drawn, heavy crossbow+3 100/400 1d10+1. Guards each AC16 HP11 speed30 STR13 DEX12 CON12 INT10 WIS11 CHA10 PP12 Perception+2, spear+3 1d6+1 5ft melee/20-60 thrown or1d8+1 two-handed melee with shield use constraints. All Common; normal reactions. Weapons/sheaths/shields according to actual held gear: captain has sheathed greatsword, sits outdoors near farmhouse table; veterans carry sheathed swords, crossbows on shoulder; four guards armed with held spears/shields. No initiative/precast yet. Fixed local 100x80ft yard coordinates east x/north y; farmhouse x0..25 y0..25 solid walls, barn x65..95 y15..45 timber walls, open west double door (65,35), no second barn exit known; open yard paths; west hedgerow observation V/C/F(-70,40) side by side spaced5ft (individual exact coordinates before first tactical action, C(-75,45), F(-75,35)); nearest veteran at(15,55) roughly85ft, captain(30,30), veteran1(40,40), guard3(10,5) western cart-track entry, guard4(45,65) north lookout; two guards G1(60,30), G2(60,40) barn mouth, captives(75,32) and(80,35) visible through door as bound people in daylight; guide identifies captain, both captives from his morning service, V sees rope-bound wrists and one guard shoving captive upright. Cover follows walls/hedge/actual lines, no new arbitrary cover or roll. Captain's primary objective preserve control and avoid reporting, may demand departure, negotiate or attack if opposed; no automatic hostage kill; veterans value pay/survival, guards may yield if overwhelmed or order rejected; no guaranteed surrender or mandatory lethality. Actual captives can be released with untied/cut rope, mundane tools/normal actions, no special lock. No invented bounty, treasure, connection to existing factions; legitimate confiscated goods remain identifiable owners' property. Multiple genuine approaches: open parley with eyewitnesses if willing, covert barn approach/withdrawal, direct assault or seeking help. V now chooses approach, no assumed V attack, perception/Insight check, stealth, limited spending or initiative. D43512:35, all previous HP/resources/LR1/6, purse3581gp9sp1cp, pack18/24, four horses, random day1/7 already consumed; no additional day debit until actual full day. Next NPC review D43609. No new external signals. Existing Thornmere and Fenar plans preserved; no full owner sync claimed.",
+        "before": "Chaplain account, rescue choice pending.",
+        "after": "V accepts rescue aid; two captives and seven soldiers observed, approach decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 745,
+      "chunk_index": 538,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FARM-CAMP-OPEN-APPROACH-CAPTAIN-CLAIMS-SURETY-001.json",
+      "source_blob": "139f7bbcc02bf6a368895dc78cdcd21b40cbeb49",
+      "request_id": "PLAY-REC-D435-FARM-CAMP-OPEN-APPROACH-CAPTAIN-CLAIMS-SURETY-001",
+      "source_checkpoint": "D435-1235-FARM-CAMP-TWO-BOUND-FARMERS-OBSERVED-V-APPROACH-DECISION-001",
+      "destination_checkpoint": "D435-1236-FARM-CAMP-CAPTAIN-CLAIMS-DEBT-SURETY-V-DECISION-001",
+      "event": {
+        "event_id": "D435-V-OPEN-APPROACH-CAPTAIN-DEMANDS-PAYMENT-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Lets all aproach together and get clarification on what they are doing exactly,' authorizes the three active observers V/Cirren/Fenar to approach openly together and inquire about the prisoners. Mara, the four chaplains and four horses remain at the established sheltered holding point; no summons or exposure of witnesses. D435~12:35–12:36. Trio leaves west hedge and openly walks 60ft east, stopping at V(-10,40), C(-15,45), F(-15,35) when western entrance guard challenges; guard3 moves from(10,5) to(0,25), spear held, no attack. Captain rises at existing(30,30), addresses travelers from there, claims 'Those men are being held as surety. They owe this company compensation. When their families pay, we release them.' Cirren asks what compensation is for; captain says 'Lost supplies. This is household business, under my lord's authority.' Captain's asserted debt, loss of supplies and authority are claims, not verified facts or proof of noble employer's complicity. Consistent with established actual ransom intent and desire to prevent reporting; no specific amount or further independent evidence revealed. The nearby veteran watches; remaining opponents and captives retain exact original positions, HP and gear, two farmers still bound alive. No weapon attack, initiative, Stealth, Insight or Persuasion check; ordinary inquiry elicits voluntary statement only. No V verbatim invented speech, threats, promises, expenditure, forced consent or further advance. Await V's response at western yard approach, captain ~40ft grid range, barn guards~70ft, barn entrance~75ft; guards aware of three travelers, no surprise assumed. V54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7/7 slots4/3/3/1 CD2/2 helm2/3 attuned; F68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive CLIMB40; all LR1/6, purse3581gp9sp1cp, rations18/feed24, horses healthy, no spent resources or new supplies. Prior quest plans, obligations, NPC clock next D43609 and original fixed roster persist. No new signals, no offscreen check due within one-minute ordinary continuation, no new hook or quest disposition. Existing owner sync backlog not claimed resolved.",
+        "before": "Three observers concealed behind western hedge; prisoners visible; approach pending.",
+        "after": "Three travelers openly challenged and addressed by captain, claims heard, next V decision pending; prisoners remain bound.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 746,
+      "chunk_index": 539,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001.json",
+      "source_blob": "ae0cde677e475e613f72c3c99544e6e4c9c331d6",
+      "request_id": "PLAY-REC-D435-V-DECLARES-OSSENT-LORD-CAPTAIN-EXPLAINS-REQUISITION-001",
+      "source_checkpoint": "D435-1236-FARM-CAMP-CAPTAIN-CLAIMS-DEBT-SURETY-V-DECISION-001",
+      "destination_checkpoint": "D435-1237-FARM-CAMP-CAPTAIN-REQUISITION-CLAIM-ASKS-HOUSE-V-DECISION-001",
+      "event": {
+        "event_id": "D435-CAPTAIN-CLAIMS-REFUSED-GRAIN-FODDER-REQUISITION-001",
+        "accepted": true,
+        "evidence": "Exact V 'I am a lord of Ossent, what is the issue exactly' declares his status and requests explanation, not a threat, formal jurisdiction claim, specific title introduction, order, persuasion attempt or promise. D435~12:37, same western yard positions. Captain responds with more guarded courtesy to asserted status but has not verified identity: claims that the two farmers refused to hand grain and fodder to the company's quartermaster, his men brought them in yesterday, and their families are to furnish the missing provisions and compensation for the trouble of collecting them before release. Says he is enforcing his household's requisition and asks which house V represents. This is new voluntary testimony from the existing captain, consistent with his prior ransom motive; it is not proof of lawful requisition, debt, lord's authorization, actual farmer wrongdoing or amount. No writ or other supporting evidence produced; neither farmer questioned. Captain has not surrendered, freed captives, or made a hostile attack. V/C/F and all soldiers retain last positions, weapons and HP; Mara, four chaplains and horses remain sheltered rear. No dice required for voluntary answer, no initiative, resources, spending or material time advance. No automatic recognition of V or authority over another household. All prior party counters/route/obligations and NPC clock D43609 preserved; no new scheme signal or quest introduction.",
+        "before": "Captain claimed debt surety, V response pending.",
+        "after": "Captain states alleged requisition and demands further identification; prisoners remain bound.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 747,
+      "chunk_index": 540,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-VAISHNAVI-DEMANDS-FORMAL-ORDER-CAPTAIN-ADMITS-NONE-001.json",
+      "source_blob": "61c6a681812aeab3240b6d372df014e43a14240a",
+      "request_id": "PLAY-REC-D435-VAISHNAVI-DEMANDS-FORMAL-ORDER-CAPTAIN-ADMITS-NONE-001",
+      "source_checkpoint": "D435-1237-FARM-CAMP-CAPTAIN-REQUISITION-CLAIM-ASKS-HOUSE-V-DECISION-001",
+      "destination_checkpoint": "D435-1238-FARM-CAMP-CAPTAIN-NO-WRITTEN-REQUISITION-EXTRA-COMPENSATION-V-DECISION-001",
+      "event": {
+        "event_id": "D435-CAPTAIN-ADMITS-NO-SPECIFIC-WRITTEN-REQUISITION-001",
+        "accepted": true,
+        "evidence": "Exact V 'Vaishnavi. Give me your formal order. And there better not be any additional requisitions above what was ordered.' identifies House Vaishnavi and demands formal requisition authority and no excess; no invented arrest, threat of a particular punishment, speech, seizure, or use of limited resources. D435~12:38 same farm yard positions. Captain independently chooses guarded candor to avoid escalating with a self-identified lord: admits he has no specific written order for these farmers or their grain/fodder; claims his lord instructed him to provision the company as needed and that extra compensation was his own decision to account for delay and trouble, not expressly ordered by his lord. No document produced or transferred, no independent corroboration of oral instructions or lawful authority; actual captives remain ransom victims per original fixed facts, no noble employer complicity established. Captain attempts to justify discretionary measure and asks if V disputes his authority; no acquiescence, surrender, release or attack. Cirren distinguishes the captain's admission from proof of his lord's authorization. V's house name spoken but no personal identity verification or assumed jurisdiction. All seven soldiers remain in established positions, two wounded restrained farmers alive, Mara/four chaplains/four horses rear. No roll for freely given admission, no initiative or spell, no damage/spend, no material elapsed interval or new NPC signal. Preserve all full resource counters, route, quest and NPC review next D43609. Owner posting remains blocked.",
+        "before": "Captain alleged requisition and asked V's house.",
+        "after": "Vaishnavi identified; captain admits no specific written order and personally added compensation, continues holding prisoners.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 748,
+      "chunk_index": 541,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-V-PERSUADES-CAPTAIN-FARMERS-RELEASED-001.json",
+      "source_blob": "a3b146c30321d96e823ea4fe65255f60246cbb37",
+      "request_id": "PLAY-REC-D435-V-PERSUADES-CAPTAIN-FARMERS-RELEASED-001",
+      "source_checkpoint": "D435-1238-FARM-CAMP-CAPTAIN-NO-WRITTEN-REQUISITION-EXTRA-COMPENSATION-V-DECISION-001",
+      "destination_checkpoint": "D435-1240-FARM-CAMP-TWO-FARMERS-UNTIED-FREE-V-DECISION-001",
+      "event": {
+        "event_id": "D435-CAPTAIN-RELEASES-TWO-FARMERS-AFTER-V-PERSUASION-001",
+        "accepted": true,
+        "evidence": "Exact V 'Honestly yes. We dont want to make enemies of our own subjects do we?' challenges captain's claimed discretionary authority by appealing to the harm of alienating the subjects. V dice delegated. Before roll fixed Persuasion DC16 to convince captain to end detention; V CHA+3 proficiency+3 Luckstone+1=+7, advantage from Cirren's meaningful corroborating argument about damaging local cooperation; no Guidance because conspicuous casting risks escalating armed standoff, no limited feature authorized/spent. Genuine user-visible Python secrets batch 43d17cfdda629c6ec593e1ae03cd5275 d20 faces16,17 keep17+7=24 vs16 SUCCESS. Captain values avoiding escalation/reporting and maintaining supplies; independently chooses to relent, orders both farmers untied and free to leave without payment, withdraws his extra compensation demand, but maintains his claimed original provisioning grievance without established debt or adjudication. Guards comply with captain's direct order, untie mundane ropes, return to barn mouth; two conscious farmers independently walk out toward V's party, stop near (10,35) and (10,40), HP2/4 and3/4 unchanged, no new attack, restraint or coercion. Captain still commands seven soldiers; V/C/F positions unchanged, guard3 at(0,25), captain(30,30), other fixed positions unchanged after release. Neither farmer's subsequent care, escort, testimony, destination, confiscated property, legal complaint or lord's liability resolved. No V speech beyond exact quote, no forced assurance of silence, payment or legal disposition. No initiative or combat. D435~12:40, same local rescue scene; Mara/four chaplains/four healthy horses sheltered rear. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR1/6, purse3581gp9sp1cp stocks18/24, route Thornmere then Raukhar's Rest, prior obligations and next scheme D43609 unchanged. Farmer release achieved, safe return/care and fugitive passage still pending. Existing owner backlog blocks a contiguous valid boundary; original remains durable, no overlapping sync or owner posting claimed.",
+        "before": "Two farmers restrained; captain challenges V's objection.",
+        "after": "Both farmers voluntarily freed without payment after successful persuasion; no violence or spending; V next choice.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 749,
+      "chunk_index": 542,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json",
+      "source_blob": "d4f923fa6a5d25c5447ad25cb421a2ff0431f73e",
+      "request_id": "PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001",
+      "source_checkpoint": "D435-1240-FARM-CAMP-TWO-FARMERS-UNTIED-FREE-V-DECISION-001",
+      "destination_checkpoint": "D436-0700-THORNMERE-ROAD-RESCUE-CLOSED-MARA-COMPARISON-V-DECISION-001",
+      "event": {
+        "event_id": "D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001",
+        "accepted": true,
+        "evidence": "Exact V 'Lets continue' after successful release authorizes finishing this local rescue and continuing the already accepted journey, not a fresh accusation, punishment, legal undertaking, promise to testify, purchase or V speech. V/Cirren/Fenar withdraw openly with the willing two freed farmers to the established sheltered holding point 200ft west of original hedge. Captain honors his stated unconditional release; no pursuit, attack, additional payment, confiscation, verified debt, employer complicity or invented reward. Mara and four chaplains reunited; two chaplains independently cast one first-level Cure Wounds each (2014 Acolyte MM WIS14 +2, previously no spent slots established). Genuine visible Python secrets batch 6c3d05e04a915f14fd4e291b6db9edf5, d8 faces8 and1; healing10 and3, farmer1 HP2→4/4, farmer2 HP3→4/4, respective chaplain L1 slots3→2 each, other two remain3. No party resources used. Farmers thank the group, choose to travel back with them along the known farm track to the cart road, then take their own familiar local homeward path together without soldiers following; at the road junction both are mobile, free, healed and beyond camp control. Actual home arrival not witnessed. Four chaplains willingly remain with the party for safe company to Thornmere; no employment, compulsory service or undertaking to testify imposed. Their voluntary report remains their decision. Local rescue completed, no payment or legal adjudication. Explicit Ossent identification in current accepted chain supersedes the competing Crownsunder-only branch PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001; preserve that original unchanged for audit, no replay or application of its alternate statements.",
+        "before": "Two wounded farmers unbound at farm camp; party departure pending.",
+        "after": "Farmers healed, voluntarily departed safely at junction; four chaplains travel with party.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 750,
+      "chunk_index": 542,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json",
+      "source_blob": "d4f923fa6a5d25c5447ad25cb421a2ff0431f73e",
+      "request_id": "PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001",
+      "source_checkpoint": "D435-1240-FARM-CAMP-TWO-FARMERS-UNTIED-FREE-V-DECISION-001",
+      "destination_checkpoint": "D436-0700-THORNMERE-ROAD-RESCUE-CLOSED-MARA-COMPARISON-V-DECISION-001",
+      "event": {
+        "event_id": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+        "accepted": true,
+        "evidence": "D435~12:40 onward; return to main road via actual known roughly5-mile detour ~2h, plus brief treatment/reunion and earlier morning travel. Continue west for remaining ordinary travel time within 8-hour walking/travel day, no forced march or extra daily encounter. Detour delays progress by roughly half a road day; retain ten-day original planning cap7 encounter days, actual remaining road time ~5–6 days, not precise surveyed mileage. D435 already had occurrence; skip night encounter check by rule. Quiet ordinary roadside camp, existing four healthy horses and four willing chaplains; chaplains supply their own evening provisions, no V payment or ration debit for them. Consume one completed D435 day three companion rations/four horse feed:18→15,24→20. Qualifying wilderness night D435→436; short-rest pools already full, no V feature/HD use. Long-rest progress1→2/6 all three, no LR or helm recharge. Stones ready. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm2/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. Purse3581gp9sp1cp unchanged. NPC review through D43607:00 no eligible timed or changed signal, latest verified folded next D43609:00. No unseen report or other quest outcome fabricated. D436 morning before next occurrence check.",
+        "before": "D435 rescue detour at midday; LR1/6 stocks18/24.",
+        "after": "D436 dawn, quiet rest, LR2/6 stocks15/20, no other party resource changes.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    }
+  ]
+}

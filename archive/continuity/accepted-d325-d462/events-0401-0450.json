@@ -1,0 +1,1100 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 401,
+      "chunk_index": 322,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R4-ATHLETICISM-HIDE-LEUCROTTA-4HP-CHASE-001.json",
+      "source_blob": "ed512c5041bccbeb86799142083bfee5b49c58ba",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R4-ATHLETICISM-HIDE-LEUCROTTA-4HP-CHASE-001",
+      "source_checkpoint": "D370-WEST-COMMON-R4-V-DECISION-LAST-LEUCROTTA-FLED-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R5-V-DECISION-LEUCROTTA-4HP-146FT-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R4-V-OA-HIDE-SNEAK-001",
+        "accepted": true,
+        "evidence": "Exact player 'move using outragous athletisism, hide, attack. Fenar can do the same' authorizes V spending2MP on Outrageous Athleticism and movement to legal hiding cover then attack last living L1; suggests Fenar also use her own ability if feasible, not permission for an extra turn or retroactive replacement of her earlier R4 Ready. D370~15:10+, R4 V17 at(47.3,65), L1(−20,−15)18HP. V uses Outrageous Athleticism2MP (7→5/7), speed30→60 for this turn. Moves approx58–60ft from bank crest to existing west sheepfold stone wall at(0,32), within legal60 movement including slope; no hostile melee crossed. This provides actual concealment with line of attack by peeking from corner. Cunning Action Hide d20(12)+Stealth11=23 vsPP13, success; no windborne scent disadvantage. Thrown main Psychic Blade at~51ft normal60 range, advantage(12,15) keep15+9=24 hits AC14; d6(4)+DEX4+SA2d6(2,4)=14 psychic; L1 18→4HP, not dead. Actual receipt b527e7d65eb57be3d59346366a36d89c. Attack reveals V's location; action, BA and movement spent, reaction unused. L1 R4 initi13 outside SG, no new save; takes Dash, runs100ft farther southwest via open escape terrain to approx(−100,−75), ~146ft from V at fold. No OA or other attack, no automatic escape death. C R4 init5 remains near flock/gate route with active SG, no attack possible against distant L1. F R4 turn already occurred and action Ready used, cannot repeat turn or trigger it for pursuit. R5 F22 refreshes, sees L1 far beyond her effective70ft OA move-and-attack range (roughly194ft from her original flock position), no useful hide-and-attack with melee kit or meaningful immediate attack after closing. Independently decides not to spend2MP just to chase a predator far beyond reach, tells V via Whispers. She and Cirren prioritize flock; F spends action guiding six ewes20ft west from(60,30) to(40,30) toward Nell's open fold gate, follows to approx(45,35), C screen near(45,30), Nell ready to receive; no injury, no final return inside yet. No forced pursuit, no other V resource expenditure. R5 V17 next, L1 alive4HP ~146ft away and running; V can elect pursuit or let flock recovery finish. Psychic Whispers active. Prior L3 corpse/Galepierce recoverable still not collected; L2 dead. No new bounty or travel/rest/payment.",
+        "before": "R4 V17 MP7/7, L1 18HP ~105ft fleeing; flock alive; F R4 action spent.",
+        "after": "V MP5/7, Hide23 succeeds, SA attack24 deals14 psychic; L1 4HP then Dashes to~146ft; no death, F preserves MP and guides ewes with C on R5.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 402,
+      "chunk_index": 323,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R5-PURSUIT-LAST-LEUCROTTA-KILLED-001.json",
+      "source_blob": "3153f1ec03620b79bc3625cf092fae70ca453000",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R5-PURSUIT-LAST-LEUCROTTA-KILLED-001",
+      "source_checkpoint": "D370-WEST-COMMON-R5-V-DECISION-LEUCROTTA-4HP-146FT-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R5-LAST-LEUCROTTA-SLAIN-COMBAT-COMPLETE-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R5-V-PURSUIT-FINAL-KILL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Outrageous Athleticism, bonus dash, attack' authorizes V's second pursuit use of Outrageous Athleticism, Cunning Action Dash, and main thrown Psychic Blade against fleeing L1. R5 V17 starts at west fold (0,32), L1 at approximately(-100,-75) ~146ft away, HP4/67 AC14. V spends2MP (5→3/7), speed30→60ft this turn, BA Dash provides60 additional movement (120 total), runs along existing open southwestern escape terrain toward L1 to approx(-82,-56) with ~26ft remaining between them. No new obstacle invented; no hostile melee crossed, no opportunity attack. Main thrown Psychic Blade +9 within60ft, no hidden/advantage/ally adjacency, no SA. Genuine receipt dbd1e2e17d7bf80e7564ca69db6c82e9: d20(15)+9=24 hits AC14; d6(4)+Dex4=8 psychic, L1 4→0, slain. V action, BA and movement used; reaction unused. All three fixed leucrottas dead, combat ends without further enemy/NPC turns or replacements. Six ewes alive/uninjured; F and C have already escorted flock to(40,30), Nell ready at open gate; they can finish guiding sheep inside without further risk or rolls, not yet claimed returned or counted at this precise pause. Fenar acknowledges kill via active link and continues herding, no extra resource expenditure. L1 corpse approximately(-100,-75), V ~26ft away, L2 dead(80,30), L3 dead(65,40) with physical Galepierce still lodged, uncollected. Fenar47/59+6THP with rage/shift still active as only seconds elapsed; Cirren51/51 concentrating Spirit Guardians, no additional slot. No loot, harvest, bounty, recovery of dart, actual postcombat return, travel time, rest, healing, or future quest event assumed. Combat conclusion is a synchronization boundary, but older D325 owner chain remains blocked by already documented immutable-source validation issues and existing maintenance handoff/supplement; preserve exact new chunk without overlapping boundary or advancing owner checkpoint artificially.",
+        "before": "V west fold, MP5/7, L1 alive4HP fleeing146ft; L2/L3 dead.",
+        "after": "V spent2MP and BA Dash, closed120ft, actual Psychic Blade dealt8 psychic killing L1; MP3/7, all three predators dead, no party injury or new reward, combat finished.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 403,
+      "chunk_index": 324,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json",
+      "source_blob": "e50c31cd52566a7c40000d6186667789e3078e61",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001",
+      "source_checkpoint": "D370-WEST-COMMON-R5-LAST-LEUCROTTA-SLAIN-COMBAT-COMPLETE-001",
+      "destination_checkpoint": "D370-1515-WEST-COMMON-FLOCK-SECURED-GALEPIERCE-RECOVERED-001",
+      "event": {
+        "event_id": "D370-V-GALEPIERCE-RECOVERED-001",
+        "accepted": true,
+        "evidence": "V retrieves single original Galepierce intact from L3 corpse; no new ammunition purchase or duplicate.",
+        "before": "Single Galepierce lodged in L3 carcass, not carried.",
+        "after": "Single Galepierce in V custody, available again.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "trackers/csv/v/v-inventory.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 404,
+      "chunk_index": 324,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json",
+      "source_blob": "e50c31cd52566a7c40000d6186667789e3078e61",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001",
+      "source_checkpoint": "D370-WEST-COMMON-R5-LAST-LEUCROTTA-SLAIN-COMBAT-COMPLETE-001",
+      "destination_checkpoint": "D370-1515-WEST-COMMON-FLOCK-SECURED-GALEPIERCE-RECOVERED-001",
+      "event": {
+        "event_id": "D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001",
+        "accepted": true,
+        "evidence": "Exact player 'grab it and regroup' authorizes retrieving the previously thrown Galepierce and returning to the group at the wool-gate after the actual R5 kill. D370~15:11–15:15 V walks back via safe common approaches to northern L3 carcass at(65,40), retrieves single original Galepierce physical magic dart intact (no repair/replacement or duplicated item), rejoins C/F/Nell at west sheepfold. No new expenditure, roll, harvesting, recovery of other loot, rest or out-of-region travel. Independently F/C complete the authorized safe escort of all six living ewes from(40,30) through open western gate; Nell counts six returned, all uninjured, then closes gate. Three fixed leucrottas confirmed slain, local immediate threat removed, no new pack/den or required further objective. Nell gratefully acknowledges result. Fenar enjoys earned success and asks Nell to keep the visible stop/move signals for future flock drives; Nell agrees and can teach others, no forced labor or new funding. All party at fold except Mara with coach/four horses in Orsaven. Cirren ends Spirit Guardians concentration voluntarily when escort finished; 3rd-level slot remains expended. Fenar ends Rage voluntarily once safe; claws cease, Shift transformation expires after actual more than one minute elapsed, remaining6THP retained under 2014 general THP rule as the adopted feature does not specify a separate THP expiration (no healing, fresh THP or rest). No further hostile turn, no animal damage, bounty or reward promised/received. Nell has her horn, no loan charged. Local hunt objective completed, wider Fenar arc independent, no new invitation or travel assumed. Player next choice after regroup; older owner reconciliation blocked; preserve immutable chunk and existing maintenance work without overlapping boundary.",
+        "before": "All predators slain; six living ewes still being escorted; V separated; rage/shift and SG active.",
+        "after": "Six ewes returned and counted unharmed, regrouped at fold, hunt completed, no bounty; effects ended as specified, resources unchanged except actual expirations.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 405,
+      "chunk_index": 325,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-ORSAVEN-RETURN-RETHWYN-BOAT-INQUIRY-001.json",
+      "source_blob": "104c366ccb3f3b1dda1b4330e9b7213582553f12",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-ORSAVEN-RETURN-RETHWYN-BOAT-INQUIRY-001",
+      "source_checkpoint": "D370-1515-WEST-COMMON-FLOCK-SECURED-GALEPIERCE-RECOVERED-001",
+      "destination_checkpoint": "D370-1815-ORSAVEN-COPPER-HART-RETHWYN-BOAT-ROUTE-PENDING-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-ORSAVEN-RETURN-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok lets move on if there isnt anything else to do here. I say to Rethwyn manor by boat?' authorizes leaving completed west-common hunt and proposes water travel to Rethwyn manor, not a particular fare/booking, coach shipment, horse custody transfer or departure to Crownsunder. D370~15:15 Nell has all six ewes safely inside fold; all three leucrottas slain, no additional local objective or promised payment. Party leaves the three carcasses unharvested; no new loot, resource use or animal payment. Cirren and Fenar discuss the proposed route with V. Established geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 confirms Miregate upstream landing followed by road access to Rethwyn, actually operated in D237–238 return with two qualified small craft and coach recovered at upper landing. Orsaven principal trade network exists but its exact connection to this specific branch, through service, passenger/cargo fares and current passage unverified; Rethwyn manor not river frontage. Fenar/Cirren agree water route worth investigating; no invented direct connection. V/C/F leave Nell with her recovered flock and walk established 2-mile grass drove plus 6-mile road back to Orsaven, ~3h, same D370 ordinary outing whose daytime check already resolved d10053 (no duplicate random check or artificial new leg); no new encounter. ~18:15 return to familiar Copper Hart; Mara with coach/four healthy stabled horses, party reunited. Psychic Whispers expires naturally ~18:10, free use stays expended, no Psi dice cost. Mara notes coach and four horses require carriage-capable freight vessel/boat or independently authorized land transport/stabling alternative, proposes ordinary waterfront carrier inquiry for through route, schedule, load and total price; no carrier contacted, fare, route confirmation, departure, purchase or coach movement assumed. No extra packed rations/feed consumed because same prepaid inn day/outbound packed meal previously accounted; no new rest, healing, overnight or Tamsin contact. Last prepaid night370→371 available. No new quest introduced, no other event or correspondence assumed. Owner reconciliation remains blocked by older D325 chain; preserve chunk without overlapping boundary.",
+        "before": "D370~15:15 west fold, V/C/F/Nell, hunt finished, Galepierce recovered, Whispers active until18:10.",
+        "after": "D370~18:15 Copper Hart, party reunited, three carcasses left unharvested, same-day return quiet, Whispers naturally expired, all other resources/custody unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 406,
+      "chunk_index": 325,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-ORSAVEN-RETURN-RETHWYN-BOAT-INQUIRY-001.json",
+      "source_blob": "104c366ccb3f3b1dda1b4330e9b7213582553f12",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-ORSAVEN-RETURN-RETHWYN-BOAT-INQUIRY-001",
+      "source_checkpoint": "D370-1515-WEST-COMMON-FLOCK-SECURED-GALEPIERCE-RECOVERED-001",
+      "destination_checkpoint": "D370-1815-ORSAVEN-COPPER-HART-RETHWYN-BOAT-ROUTE-PENDING-001",
+      "event": {
+        "event_id": "D370-V-RETHWYN-BOAT-ROUTE-PROPOSED-001",
+        "accepted": true,
+        "evidence": "V proposes travel by boat; companions consider established Miregate landing and road, Mara identifies need for coach/horse capable route inquiry; no actual booking or route confirmation.",
+        "before": "No next travel route selected after hunt.",
+        "after": "Rethwyn via boat proposed, local through-service and transport inquiry pending, no money spent.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 407,
+      "chunk_index": 326,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-MERET-RETHWYN-BOAT-PICKUP-INQUIRY-001.json",
+      "source_blob": "2051a5ec053822151db55a1b7bf2d5f409fad477",
+      "request_id": "PLAY-REC-D370-ORSAVEN-MERET-RETHWYN-BOAT-PICKUP-INQUIRY-001",
+      "source_checkpoint": "D370-1815-ORSAVEN-COPPER-HART-RETHWYN-BOAT-ROUTE-PENDING-001",
+      "destination_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+      "event": {
+        "event_id": "D370-V-MERET-RETHWYN-BOAT-ARRANGEMENT-STONE-001",
+        "accepted": true,
+        "evidence": "Exact player 'We should have a suitable vessel already, I will contact Meret by stone and let here know our arrival and needs' explicitly authorizes the separate V/Meret Sending Stone use and informing Meret of the party's intended boat journey from Orsaven toward Rethwyn with four travelers, coach and four horses; exact V wording not prescribed, message within25 words, no fixed arrival date asserted. At D370~18:15 Copper Hart the V/Meret pair is available after dawn, no earlier D370 activation in recovered chain; one shared use1→0/1 until dawn371, immediate reply, separate Tamsin pair unchanged. Source inventory.md @96307948ad3ec769939ed3d030e36255f4dd2f64 establishes two independent pairs and RB-BARGE-01 House ownership, local12t/qualified8t upper corridor with qualified master and two deckhands, RB-BARGE-02 local10t only, skiff/punt rated2 travelers plus operator each, River Heron independently owned. geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 confirms earlier upper landing route but no established Orsaven through link. Meret independently replies exactly 'Our twelve-ton barge is qualified upriver for eight tons. I’ll check horse transport, Orsaven access and availability, then arrange the earliest safe pickup.' (25 words or fewer.) She accepts routine coordination under existing authority; no extra approval sought for ordinary inquiry. No guarantee of barge's current position, customer commitment, livestock deck/ramp suitability, through passage, crew readiness, confirmed pickup day, actual dispatch, charge, or additional estate expenditure. Current later estate operational checkpoint/events content unavailable in connector read, so no invented operational status. No dice: voluntary immediate known-contact message and prudent response; no feasibility or uncertain outcome adjudicated. V's actual instruction and Meret receipt/reply accepted. No new rest, travel, funds, supplies, healing or quest movement. No new boundary due to existing owner-chain blocker.",
+        "before": "Meret unaware of new boat travel proposal; separate V/Meret pair available1/1.",
+        "after": "Meret notified of destination and transport requirements, agrees ordinary coordination, pair0/1 until dawn371; no expenditure or vessel commitment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 408,
+      "chunk_index": 327,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
+      "source_blob": "8da894d485e34458ab94d1e50d56a273088a0e0f",
+      "request_id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
+      "source_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+      "destination_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+      "event": {
+        "event_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+        "accepted": true,
+        "evidence": "Final paid night completed D370→371. LR0→2/6, V MP3→7 Sup3→4 AS0→1; Fenar spends two HD with actual d12 faces5,3 +2 each heals12; HP47→59 HD6→4, THP6 persists. Other long-rest-only resources unchanged. No extra payment.",
+        "before": "D370 evening LR0/6, V MP3 Sup3 AS0; F47HP+6THP HD6.",
+        "after": "D371 dawn LR2/6, V short-rest resources full, F59HP+6THP HD4, inn prepaid consumed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 409,
+      "chunk_index": 327,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
+      "source_blob": "8da894d485e34458ab94d1e50d56a273088a0e0f",
+      "request_id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
+      "source_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+      "destination_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+      "event": {
+        "event_id": "D371-372-ORSAVEN-MIREGATE-QUIET-TRAVEL-CAMP-001",
+        "accepted": true,
+        "evidence": "Ordinary south road 24mi first day, d10070 daytime and77 night quiet, actual wilderness night LR2→3/6. Tamsin routine daily exchange D371/D372; no specific news, Meret stone recharges. Two travel day provision allocations3/4 each, purse unchanged.",
+        "before": "D371 dawn at Copper Hart; supplies21/28 LR2/6.",
+        "after": "D372 midday ~36mi south, supplies15/20 LR3/6, no new damage or fees.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 410,
+      "chunk_index": 327,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
+      "source_blob": "8da894d485e34458ab94d1e50d56a273088a0e0f",
+      "request_id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
+      "source_checkpoint": "D370-1815-ORSAVEN-MERET-RETHWYN-PICKUP-COORDINATION-PENDING-001",
+      "destination_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+      "event": {
+        "event_id": "D372-MIREGATE-ROAD-OVERFLOW-ENCOUNTER-001",
+        "accepted": true,
+        "evidence": "Occurrence7 ordinary day trigger, type69 environmental, predeclared identity table actual33 overflow. 40ft section submerged, near shin-deep; coach halted on dry side; no attempt or damage. User next decision.",
+        "before": "D372 traveling on ordinary south road.",
+        "after": "D372~12:00 party halted before overflow, next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 411,
+      "chunk_index": 328,
+      "source": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json",
+      "source_blob": "1b74cddc8c4b5b865c6748276fc0a1d9b74a66f3",
+      "request_id": "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001",
+      "source_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+      "destination_checkpoint": "D374-1100-MIREGATE-KEEP-ARRIVAL-MERET-RECEIVES-001",
+      "event": {
+        "event_id": "D372-MIREGATE-ROAD-FLOOD-SAFE-BYPASS-001",
+        "accepted": true,
+        "evidence": "Fenar with Cirren Help Survival adv19,18+5=24/DC13; eastern firm detour verified and traversed safely, ~1h, no damage/cost.",
+        "before": "D372 noon 36mi, halted before overflow.",
+        "after": "D372 13:00 safely past overflow, continue established route.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 412,
+      "chunk_index": 328,
+      "source": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json",
+      "source_blob": "1b74cddc8c4b5b865c6748276fc0a1d9b74a66f3",
+      "request_id": "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001",
+      "source_checkpoint": "D372-1200-MIREGATE-SOUTHERN-ROAD-FLOODED-CAUSEWAY-DECISION-001",
+      "destination_checkpoint": "D374-1100-MIREGATE-KEEP-ARRIVAL-MERET-RECEIVES-001",
+      "event": {
+        "event_id": "D372-374-MIREGATE-QUIET-ROAD-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yea lets safe then sorry' authorizes safer bypass rather than driving into unknown floodwater and continuing the already chosen journey. D372~12:00 Fenar independently scouts higher eastern bank on foot with Cirren's meaningful Help checking ground and wheel clearance, while Mara remains with safe coach/horses; V not placed in hazardous water. Predeclared Survival +5 advantage DC13, success safe bypass ~1h lost, failure wider detour ~2h without crossing. Actual visible Python receipt afa9f88044c332c179a24ddb66b4f4ca d20 19,18 keep19+5=24 succeeds. Firm raised grass track around overflow verified on foot; four horses and coach follow safely, no check beyond verified passable ground, no injury/loss/cost. D372~13:00 back on dry road, progress ~36 route miles; onward 3h normal pace9mi, ~45 route miles by16:00, camp on higher dry land. Day372 random encounter already filled, no night check. D372→373 quiet ordinary wilderness overnight SR, LR3→4/6, no new feature/HD spend. D373 normal ordinary trade road (day trigger1–15/night1–7), actual day72, night93 quiet; 21 easy miles to mile66 then 1.5 rough miles at half pace in remaining hour, ~67.5 route miles by16:00, exposed safe campsite; D373→374 quiet wilderness overnight SR, LR4→5/6, no HP/resource change. D374 day43 quiet, last4.5 rough miles at1.5mph from~08:00, arrival Miregate Keep ~11:00. Actual receipt7f16685c74a914925b321572cb585f75 contains three occurrence rolls72,93,43; planned4-day max2 encounter days, one actual D372 environmental, no other event. Historical ~72mi route from archive/history-days-180-184.md @d76e1dbfdce0d81cfb1bcec1ef766da21d757fb5 retained conservative last6mi rough, no asserted current surveyed road improvement. D373 and D374 standard allocations3 rations/4 feed each, rations15→9/feed20→12, purse unchanged2250gp6cp. Tamsin daily routine contacts373/374 accounted, no new substantive reports inferred. V/C/F/Mara and four sound horses/coach arrive at familiar Miregate Keep. Meret Halwick personally receives party in courtyard, surprised by land arrival, learns no Orsaven pickup needed; she will coordinate boat and qualified crew for upper route from Miregate, no definite sailing/availability/livestock suitability confirmed, no new charter or payment. No new Meret stone activation, ready1/1, no fabricated earlier fleet movement/operational report, no new rest or meal/hospitality at keep yet. No new political/estate/quest outcome. Existing owner reconciliation backlog remains, no overlapping boundary.",
+        "before": "D372 LR3/6, supplies15/20, 36mi travelled, Meret not informed of land arrival.",
+        "after": "D374 11:00 arrived Miregate, LR5/6, supplies9/12, horses/coach intact, Meret receives and knows no Orsaven pickup needed, no boat committed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 413,
+      "chunk_index": 329,
+      "source": "automation/recovery/chunks/D374/PLAY-REC-D374-MIREGATE-PLAYER-ROUTE-CORRECTION-OWN-BARGE-READY-001.json",
+      "source_blob": "bad870646af218c0e1a1ba204a6e2af6a6631d9f",
+      "request_id": "PLAY-REC-D374-MIREGATE-PLAYER-ROUTE-CORRECTION-OWN-BARGE-READY-001",
+      "source_checkpoint": "D374-1100-MIREGATE-KEEP-ARRIVAL-MERET-RECEIVES-001",
+      "destination_checkpoint": "D374-1100-MIREGATE-OWN-BARGE-READY-FOR-LOADING-001",
+      "event": {
+        "event_id": "D374-PLAYER-CORRECTS-ORSAVEN-MIREGATE-LAND-ROUTE-001",
+        "accepted": true,
+        "evidence": "Latest explicit player correction, verbatim: 'DM what? WTF are you doing? There isnt a river connecting Orsaven to Miregate... otherwise we would have taken that shit by now... We are traveling on carraige to miregat from orsaven then taking our own barge'. This overrides all contradictory DM interpretations. Canon: NO river connection permitting boat travel Orsaven–Miregate; Orsaven's separate commercial waterways do not connect to the Miregate River. Required actual itinerary Orsaven→Miregate by coach (~72 road miles already played), then House barge upriver along the established Miregate corridor to upper landing, final road leg toward Rethwyn rural manor. Do not infer a direct boat route to manor/Blackthorn or join Dornal/Veyr. Owning geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3 formerly open Orsaven connection now explicitly settled by player. Supersede and exclude both erroneous D371 branch originals in their entirety, preserve immutable audit evidence: PLAY-REC-D371-ORSAVEN-BOAT-TRAVEL-CORRECTION-MERET-CARRIER-OFFER-001 @a026f1c41103b9ccfa48ca7188dccd1a7e34482a and PLAY-REC-D371-ORSAVEN-OWN-BARGE-PICKUP-SELECTED-001 @35f7031930de994120449e02cfda6fb6e326ad59. Their rollback, carrier offer/20gp, fabricated geographic link, carrier matching roll15, dawn371 Meret message and reply, proposed wait/6gp/Orsaven pickup are VOID for play. Restore the original actual road branch without replay or duplicate rolls/events: PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001 @8da894d485e34458ab94d1e50d56a273088a0e0f, PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001 @1b74cddc8c4b5b865c6748276fc0a1d9b74a66f3; all travel/overnight/actual RNG/HP/HD/supplies/custody/day contacts intact. Preserve original accepted rest D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001 once, not its erroneous branch duplicate. D370 Meret stone use and actual notice retained, but DM's misconstrued Orsaven pickup intent/reply wording and arrival surprise are specifically superseded: Meret was informed ahead of party's arrival at Miregate and needs for onward upriver passage with four travelers, four horses and coach; no need to wait for pickup in Orsaven. ",
+        "before": "Contradictory D371 rollback and fictional direct Orsaven river link.",
+        "after": "Original accepted D374 carriage arrival reinstated; direct river link and both erroneous D371 chunks void; D370 notice concerns onward pickup at Miregate.",
+        "owner_paths": [
+          "world/politics/geography-seats.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 414,
+      "chunk_index": 329,
+      "source": "automation/recovery/chunks/D374/PLAY-REC-D374-MIREGATE-PLAYER-ROUTE-CORRECTION-OWN-BARGE-READY-001.json",
+      "source_blob": "bad870646af218c0e1a1ba204a6e2af6a6631d9f",
+      "request_id": "PLAY-REC-D374-MIREGATE-PLAYER-ROUTE-CORRECTION-OWN-BARGE-READY-001",
+      "source_checkpoint": "D374-1100-MIREGATE-KEEP-ARRIVAL-MERET-RECEIVES-001",
+      "destination_checkpoint": "D374-1100-MIREGATE-OWN-BARGE-READY-FOR-LOADING-001",
+      "event": {
+        "event_id": "D374-MERET-OWN-BARGE-ADVANCE-PREPARATION-COMPLETE-001",
+        "accepted": true,
+        "evidence": "Meret used four-day notice to coordinate existing qualified RB-BARGE-01, master and two hands, D373 one positioning day from Reedbed to Miregate, reusable livestock fittings/ramp and own berth; ready at D374 arrival, final actual safe loading ordinary crew task. 4gp established positioning crew day cost incurred to Reedbed, not paid or posted, no personal fare, no other new expenditure. No boarding, departure, or extra time.",
+        "before": "D370 notice to arrange onward transport; prior arrival wording wrongly deferred coordination.",
+        "after": "BARGE01 at Miregate ready to load; crew assigned and actual positioning cost4gp accrued; V next choice departure time, no charter.",
+        "owner_paths": [
+          "data/estate/operational-checkpoint.csv",
+          "data/estate/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 415,
+      "chunk_index": 330,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json",
+      "source_blob": "72de051973b1a30e85d5167a4b3fc3d091dd49a4",
+      "request_id": "PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001",
+      "source_checkpoint": "D374-1100-MIREGATE-OWN-BARGE-READY-FOR-LOADING-001",
+      "destination_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+      "event": {
+        "event_id": "D374-MIREGATE-BARGE01-LOAD-AND-DEPART-001",
+        "accepted": true,
+        "evidence": "Player instructs earliest departure; prepared crew safely loads four horses/coach/four travelers, checks actual distribution under8t upper qualification; cast off12:30 D374 on established upper route, no charter or new expense apart from crew.",
+        "before": "Barge at Miregate ready to load.",
+        "after": "Barge underway with party and transport; Meret remains at keep.",
+        "owner_paths": [
+          "data/estate/operational-checkpoint.csv",
+          "data/estate/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 416,
+      "chunk_index": 330,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json",
+      "source_blob": "72de051973b1a30e85d5167a4b3fc3d091dd49a4",
+      "request_id": "PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001",
+      "source_checkpoint": "D374-1100-MIREGATE-OWN-BARGE-READY-FOR-LOADING-001",
+      "destination_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+      "event": {
+        "event_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+        "accepted": true,
+        "evidence": "D374 night94 quiet; actual nonsecure sheltered mooring overnight gives final1 unit to6/6 full LR. Restore all LR pools, F HD4→6 and THP6→0; no double count.",
+        "before": "LR5/6, V Whispers0, C slots4/3/2, F Rage3 Shift2 HD4 THP6.",
+        "after": "LR0/6, all party full resources, F THP0; dawn375 stone recharge and routine Tamsin.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 417,
+      "chunk_index": 330,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json",
+      "source_blob": "72de051973b1a30e85d5167a4b3fc3d091dd49a4",
+      "request_id": "PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001",
+      "source_checkpoint": "D374-1100-MIREGATE-OWN-BARGE-READY-FOR-LOADING-001",
+      "destination_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+      "event": {
+        "event_id": "D375-UPPER-MIREGATE-EBLIS-NIGHT-CONTACT-001",
+        "accepted": true,
+        "evidence": "D375 day86 quiet, night4/type20/identity82 as raw receipts; one Eblis visible35ft from deck and offers misleading invitation; no hostile act yet. D375 ration3/feed4 used, D374/375 actual crew8gp accrued (prior D373 cost4 separate), no other payment or rest.",
+        "before": "D375 dawn boat underway, full LR completed, supplies9/12.",
+        "after": "D375~20:30 moored, supplies6/8, one Eblis encounter pending, no arrival or second rest.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "data/estate/events.csv",
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 418,
+      "chunk_index": 331,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-FENAR-SWIM-ADAPTATION-EBLIS-ILLUSION-EXPOSED-001.json",
+      "source_blob": "43b5ac49edfda2e5a089abd21da70a83b5eaa962",
+      "request_id": "PLAY-REC-D375-FENAR-SWIM-ADAPTATION-EBLIS-ILLUSION-EXPOSED-001",
+      "source_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+      "destination_checkpoint": "D375-2030-UPPER-MIREGATE-FENAR-EXPOSES-EBLIS-ILLUSION-001",
+      "event": {
+        "event_id": "D375-FENAR-BESTIAL-SOUL-SWIM-REST-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Player explicitly corrects most recent actual qualifying rest D374→375 to SWIM40 and underwater breathing rather than previous CLIMB40. No new rest or cost.",
+        "before": "Fenar CLIMB40.",
+        "after": "Fenar SWIM40, underwater breathing, walking40; climb adaptation inactive.",
+        "owner_paths": [
+          "trackers/csv/fenar/fenar-features.csv",
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 419,
+      "chunk_index": 331,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-FENAR-SWIM-ADAPTATION-EBLIS-ILLUSION-EXPOSED-001.json",
+      "source_blob": "43b5ac49edfda2e5a089abd21da70a83b5eaa962",
+      "request_id": "PLAY-REC-D375-FENAR-SWIM-ADAPTATION-EBLIS-ILLUSION-EXPOSED-001",
+      "source_checkpoint": "D375-2030-UPPER-MIREGATE-BARGE-EBLIS-CONTACT-001",
+      "destination_checkpoint": "D375-2030-UPPER-MIREGATE-FENAR-EXPOSES-EBLIS-ILLUSION-001",
+      "event": {
+        "event_id": "D375-FENAR-INVESTIGATES-EBLIS-FAKE-CASKET-001",
+        "accepted": true,
+        "evidence": "Exact player 'What on What the fuck haha? Fenar should have swim on her last short rest Fenar can you go see what that bird is talking about?' explicitly corrects Fenar's Bestial Soul selection at already completed D374→375 rest to SWIM, and asks Fenar independently to investigate talking bird. Accepted correction only: replace CLIMB40 with SWIM40 and underwater breathing (Barbarian6 Tasha 2020 Bestial Soul, fenar-features.csv @17b98c5cedabcb4bc5564ecc8cf83838ae77227c); walking40 unchanged, no Rage/Shift/MP expenditure, no new rest or reroll. D375~20:30 moored barge, Fenar amused but chooses cautious approach rather than entering opaque reeds alone; tells V she'll stay within sight, uses own swimming adaptation to swim ~20ft across calm shallows to waterline, then stands in shallow water at edge, with crew lanterns illuminating bank. Newly fixed local coordinates for continuity: deck nearest edge x=0, bank waterline x=20ft, creature x=35ft initially, reeds farther inland; all V/Mara/C and crew remain aboard, horses/coach secured. No surprise, initiative, forced V movement or resource choice. Eblis independently tries deception rather than attack against witnessed superior numbers; uses its one daily innate minor illusion (ToA p219, 2014, image of object within30ft, DC11) to create a small silver casket image at x=23ft, 3ft from Fenar on bank, and beckons her farther ashore. Fenar reaches with end of held greataxe haft from waterline to test casket without approaching bird, physical interaction passes through image, revealing it as illusion without check under 2014 minor illusion rules. She calls back that box is fake and remains in shallows, refuses to follow into reeds. Creature backs ~15ft farther inland to x=50ft from barge, 30ft from Fenar, wings half-open, still visible in lantern spill, no actual flight, attack, capture, damage, initiative, hostile spell or combat yet. Eblis HP26 AC13, innate minor illusion expended0/1 (illusion still present faint to Fenar until 1min or dismissal), blur/hypnotic pattern1/1 each; no other creatures or treasure confirmed. Actual elapsed less than minute, no passage/rest advance. No rolls: ordinary swimming within active speed and spell's physical-interaction rule; no uncertain attack or insight contested check. No damage or new limited resources, V next choice react to exposed deception. Original D375 travel and rest valid; owner reconciliation remains blocked.",
+        "before": "Eblis 35ft from barge, all party aboard, minor illusion available, casket unconfirmed.",
+        "after": "Fenar safely at waterline20ft; minor illusion image tested and exposed; bird retreats to50ft from barge,30ft Fenar, no combat or injuries, next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 420,
+      "chunk_index": 332,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-UPPER-MIREGATE-EBLIS-SLAIN-001.json",
+      "source_blob": "df81349e6482dbec9078b372103db01dda7cd877",
+      "request_id": "PLAY-REC-D375-UPPER-MIREGATE-EBLIS-SLAIN-001",
+      "source_checkpoint": "D375-2030-UPPER-MIREGATE-FENAR-EXPOSES-EBLIS-ILLUSION-001",
+      "destination_checkpoint": "D375-2031-UPPER-MIREGATE-EBLIS-SLAIN-COMBAT-COMPLETE-001",
+      "event": {
+        "event_id": "D375-UPPER-MIREGATE-EBLIS-COMBAT-R1-SLAIN-001",
+        "accepted": true,
+        "evidence": "Exact player 'sigh, kill the bird Standard combat procedures roll for me' authorizes lethal combat against exposed Eblis, ordinary V tactical actions and delegated dice; does not grant unrelated limited feature expenditure, spending or speech. D375~20:30 upper Miregate moored BARGE01. Both sides aware, no surprise. V/C aboard x0, Fenar shallows x20, Eblis x50. Creature verified 2014 ToA p219 AC13 HP26 Dex+3 Wis+2, see https://onyx5e.com/en/bestiary/eblis/. Initiative actual receipt1b20a2445fa6206327b389be565e67c7: V20+5=25, C10+2=12, F7+2=9, Eblis1+3=4. Mara/crew protect horses aboard and do not participate in attacks. R1 V uses ordinary movement around lashed coach on deck, breaks line of sight behind its solid body, BA Cunning Action Hide d20(16)+11=27 vs PP14 succeeds. Peeks out and throws main Psychic Blade within60ft at visible Eblis, advantage20,10 keep natural20 (+9=29), crit; damage 2d6(4,3)+Dex4+critical Sneak Attack4d6(2,1,3,6)=23 psychic, HP26→3. Attack reveals V, no other V movement/feature/spell/attack, no resource expenditure, BA/action spent. C independently casts Toll the Dead from deck within60, Eblis WIS16+2=18/DC16 succeeds, no damage, no spell slot or Spiritual Weapon expended against nearly dead lone target. F independently moves from waterline x20 onto bank to x45 within5ft Eblis, 25ft within movement40, chooses Reckless ordinary greataxe mechanically, attack adv12,19 keep19+8=27 hits AC13, d12(3)+STR5=8 slashing, Eblis3→0 slain. No Rage/Shift/MP expended, no second attack rolled. All combat action and damage rolls actual receipt94af4ec342991406b48914aa50ea198a. Combat ends before Eblis turn, no enemy spells or attacks, no injury, no automatic treasure or search. F independently returns safely across shallows to boat after fight, active swim40 and underwater breathing retained, no new roll; crew remain moored, no further encounter, rest, or passage yet. Bird corpse on bank x50, no loot claimed, no casket exists. No significant limited resource expenditure or damage; upcoming overnight eligible if actually completed, no rest inferred. Existing owner reconciliation backlog blocks overlapping boundary; preserve accepted combat chunk and no false sync claim.",
+        "before": "Eblis26HP on bank, Fenar shallows, no initiative, V commands lethal combat.",
+        "after": "Eblis slain R1 by V23 psychic plus Fenar8 slashing; Cirren cantrip save succeeded; all party aboard unharmed, no resources spent, no loot/search/rest or travel.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 421,
+      "chunk_index": 333,
+      "source": "automation/recovery/chunks/D376/PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001.json",
+      "source_blob": "546bf21fe69ab67fc8ccb5d7ce2322027b1307c2",
+      "request_id": "PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001",
+      "source_checkpoint": "D375-2031-UPPER-MIREGATE-EBLIS-SLAIN-COMBAT-COMPLETE-001",
+      "destination_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+      "event": {
+        "event_id": "D376-UPPER-MIREGATE-QUIET-OVERNIGHT-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "After already resolved Eblis event, peaceful D375→376 overnight, LR0→1/6. Actual D376 d10089 quiet, upper landing ~12:00, safe unloading, BARGE01 under crew custody; fourth crew day4gp accrued; no personal cost.",
+        "before": "D375 moored postcombat, LR0/6, BARGE01 on river.",
+        "after": "D376 upper landing, LR1/6, party/coach/horses safely unloaded, BARGE01 moored; aggregate accrued16gp.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "data/estate/events.csv",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 422,
+      "chunk_index": 333,
+      "source": "automation/recovery/chunks/D376/PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001.json",
+      "source_blob": "546bf21fe69ab67fc8ccb5d7ce2322027b1307c2",
+      "request_id": "PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001",
+      "source_checkpoint": "D375-2031-UPPER-MIREGATE-EBLIS-SLAIN-COMBAT-COMPLETE-001",
+      "destination_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+      "event": {
+        "event_id": "D376-V-RETHWYN-RURAL-MANOR-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Established final few-hour carriage leg after landing; D376 provisions3/4 deducted once; Sela receives party ~16:00 and says Elara present at manor; no actual reunion/rest/letter report.",
+        "before": "Upper landing, supplies6/8, manor not reached.",
+        "after": "All party and transport at Rethwyn manor, supplies3/4, V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 423,
+      "chunk_index": 334,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
+      "source_blob": "0c08f7b4ff5ed5ae9be00eecc1b1edfeca98bee9",
+      "request_id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
+      "source_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "event": {
+        "event_id": "D376-383-RETHWYN-HOSTED-REUNION-WEEK-001",
+        "accepted": true,
+        "evidence": "Exact player 'Spend a week with Elara (quality time, catching up, making love with everyone)' authorizes seven days of peaceful hosted companionship at Rethwyn rural manor, D376~16:00→D383~16:00, not new marriage, legal agreement, estate spending, political disclosure or onward departure. D376 Sela welcomes party inside; Elara independently warmly receives V, her spouse under actual D314 marriage, Mara, Fenar and Cirren, offers established household rooms/meals and care of coach/four horses. Prior D310–313 and D238–241 secure staffed manor hospitality precedent retained; houses/assets remain separate. During week Elara chooses to make time for shared walks, fencing practice, meals, quiet personal conversation and reciprocal consensual private affection/intimacy with V, Mara and Fenar; all three adult women independently choose willing participation, no blanket consent, specific sexual acts, exact V speech, new exclusivity, formal relationship status, pregnancy or descendants assumed. Cirren joins meals, walks and friendly conversation as platonic companion; not intimate participant per NPCS @5e3f2898e31ca2b3e3f3c5af4b23c42aeebd9ab0 lines444–484. Fenar maintains third-person voice and Master address, shares completed sheep rescue and comical Eblis incident; Mara shares ordinary travel and her hope for eventual library; Cirren voluntarily shares that Tobin agreed to continue correspondence after first meeting, no private discussion details or new reconciliation. Elara attends her own normal household duties and enjoys reunion, no new diplomatic result/Severin assent, letter receipt, commission payment or substantive estate report asserted. No new adventure imposed. ",
+        "before": "D376 arrival, personal reunion and hospitality pending.",
+        "after": "D383 seven-day stay complete, Elara and companions voluntary quality time, private affection, platonic Cirren, no change of legal status or commitments.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 424,
+      "chunk_index": 334,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
+      "source_blob": "0c08f7b4ff5ed5ae9be00eecc1b1edfeca98bee9",
+      "request_id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
+      "source_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "event": {
+        "event_id": "D376-383-RETHWYN-SEVEN-SECURE-NIGHTS-001",
+        "accepted": true,
+        "evidence": "Seven hosted nights, starting LR1/6; dawn377 3,378 5,379 full reset0,380 2,381 4,382 full reset0,383 2. Full HP/HD/resources throughout; no expenditures; supplies3/4 and purse2250gp6cp unchanged; standing daily Tamsin377–383 contacts, no specific reports.",
+        "before": "LR1/6 at arrival, no stay yet.",
+        "after": "D383 LR2/6, all resources full, two qualifying Long Rests completed.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 425,
+      "chunk_index": 334,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
+      "source_blob": "0c08f7b4ff5ed5ae9be00eecc1b1edfeca98bee9",
+      "request_id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
+      "source_checkpoint": "D376-1600-RETHWYN-MANOR-SELA-RECEIVES-PARTY-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "event": {
+        "event_id": "D377-378-RB-BARGE01-DOWNSTREAM-RETURN-MIREGATE-001",
+        "accepted": true,
+        "evidence": "Qualified crew routine return from upper landing D377–378, d10033/88/87 all quiet actual receipt8571f52d9640ecc36fa12707b6f2dd86. Barge moored Miregate evening378, crew8gp accrual plus prior16=24gp total; no revenue or personal cost, no other movement or report inferred.",
+        "before": "BARGE01 moored upper landing after unloading, crew accrual16gp.",
+        "after": "BARGE01 at Miregate under Meret, crew accrual24gp unpaid/unposted.",
+        "owner_paths": [
+          "data/estate/operational-checkpoint.csv",
+          "data/estate/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 426,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D365-DEPOT-SECOND-RENEWED-DEMAND-REPORT-RECEIVED-D383-001",
+        "accepted": true,
+        "evidence": "New distinct D365 offer after isolation, actual advantage8,5 keep8/+0 misses DC14 and10; dated report delivered via existing official route, Elara receives during week. No later result.",
+        "before": "D363 demand failed; later outcome unknown.",
+        "after": "D365 demand also failed; dated information received, not D383 current status.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 427,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D383-CROWNSUNDER-FRONTIER-COMMISSION-1600-APPROVAL-001",
+        "accepted": true,
+        "evidence": "Actual d20 timing16 meets5–20 approval band; D368 dispatched certified evidence accepted by commissioning office, both remaining milestones300+1300 approved and payment order issued. Elara receives notice, no remittance/payment to V.",
+        "before": "1600gp claim submitted, unapproved/unpaid.",
+        "after": "1600gp authorized, uncollected; purse unchanged.",
+        "owner_paths": [
+          "campaign/continuity/quests.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 428,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D383-CROWNSUNDER-DIPLOMATIC-PACKET-RECEIPT-REVIEW-001",
+        "accepted": true,
+        "evidence": "Actual face5 review band; D369 confidential proposal reached competent Caereth officials, review acknowledged, Elara knows status.",
+        "before": "Packet accepted for forwarding, receipt unconfirmed.",
+        "after": "Received, under review; no meeting assent or authority.",
+        "owner_paths": [
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 429,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D383-RETHWYN-CORRESPONDENCE-AND-CORIS-STATUS-001",
+        "accepted": true,
+        "evidence": "D368 personal packet delivered via existing Rethwyn correspondent during week, Elara confirms receipt, private text undisclosed. Coris receipt status face1: no reply at manor, no refusal or reward.",
+        "before": "Elara letter receipt and Coris reply unconfirmed.",
+        "after": "Elara received three letters; Coris1100 unpaid and no reply at manor.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 430,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001",
+        "accepted": true,
+        "evidence": "Actual face20, all scoped field inspections completed/reports sent by383. Silverward372–373, safe accessible seat375–376, tower parallel Voss/local official. Existing unsafe/closed areas and public rights retained; summary reaches Tamsin through Orsaven/Tarnford and conveyed in already-accounted contact. No deed or newly certified rights/building.",
+        "before": "Priority circuit ordered, actual reports pending.",
+        "after": "Three scoped reports in Crown review; title decisions not yet issued.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 431,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001",
+        "accepted": true,
+        "evidence": "Actual funded draft delivered/settled in elapsed ordinary forwarding; Hessa confirms receipt in steward report, no new V debit, shared fund authority for SW/seat only. No current balance claimed.",
+        "before": "1000gp deducted from V D368 and held in forwarding custody.",
+        "after": "1000gp now received by Hessa; existing shared mandate effective; no duplicated contribution.",
+        "owner_paths": [
+          "data/estate/events.csv",
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 432,
+      "chunk_index": 335,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001.json",
+      "source_blob": "a530e97793fa2ff991d2cb840a908a395afa1e9b",
+      "request_id": "PLAY-REC-D383-RETHWYN-ELARA-CROWN-STEWARD-NEWS-001",
+      "source_checkpoint": "D383-1600-RETHWYN-MANOR-WEEK-TOGETHER-COMPLETE-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "event": {
+        "event_id": "D379-MERET-BARGE-RETURN-STONE-REPORT-001",
+        "accepted": true,
+        "evidence": "Meret initiates once-daily stone report after actual D378 return, no new cost or voyage. D379 charge used; dawn380 reset; 383 ready.",
+        "before": "Barge returned, V not yet notified.",
+        "after": "V informed safe return and24gp accrued crew expense, no extra charter fee.",
+        "owner_paths": [
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 433,
+      "chunk_index": 336,
+      "source": "automation/recovery/chunks/D383/PLAY-REC-D383-RETHWYN-SEVERIN-ASSOCIATION-REPLY-RECEIVED-001.json",
+      "source_blob": "44f695662fd8921d5e8b32cbbd5884bfad26158b",
+      "request_id": "PLAY-REC-D383-RETHWYN-SEVERIN-ASSOCIATION-REPLY-RECEIVED-001",
+      "source_checkpoint": "D383-1600-RETHWYN-CROWN-STEWARD-NEWS-RECEIVED-001",
+      "destination_checkpoint": "D383-1600-RETHWYN-SEVERIN-SIGNED-ASSENT-RECEIVED-001",
+      "event": {
+        "event_id": "D383-SEVERIN-SIGNED-ASSOCIATION-ASSENT-RECEIVED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Nothin from Severin? Has it been enough from the pigeons to go to and from?' prompts resolution of overdue correspondence at existing D383~16:00 garden news scene. 71 elapsed days since actual D312 Tarnford-homed pigeon release under PLAY-REC-D310-313-RETHWYN-ALLIANCE-POST-REST-001 @8c9d0560e84b8fe8c6d2b6a8fd26ae57c28c7efa. D289 Severin's independently approved in-principle alliance proposal @8470bc0440a7ac57bf0a322b3f343620d2d535e0 and autonomous coordinating council rationale @00fe445c671c1c5d98dbcf9737d8e95a98854750; D310 Elara's explicit consent principles @bdaff0b80dbee3f1f9e6e86991002a0250e8f781; D315 Elara's actual bounded V representation @b6595f38b75bf0b2898d6fdcc5fa8f3ca534707a. Newly adjudicate ordinary elapsed postal follow-through, not claim previously recorded deliveries: D312 bird carries compact memorandum to Tarnford home loft, commercial partner relays it on established Tarnford–Caer Veylan–Eastwatch road to Nightglass; actual ordinary delivery to Edric and Severin about D334, no direct arbitrary pigeon or instant post. Severin reads Elara's memorandum and independently concludes it meets his previously stated autonomy and consent concerns. Around D337 he signs one counterpart of the association's agreed principles and entrusts sealed reply to Edric for ordinary priority commercial return via Eastwatch/Caer Veylan/Tarnford and established House Rethwyn Caereth correspondent, onward local household delivery. Reply reached Caereth correspondent about D361–365 and was forwarded to rural manor with household correspondence during actual D376–383 hosted week, received by D383. This is new DM resolution of elapsed routine delivery and known voluntary NPC positions, not an old hidden recorded event; Day348 absence at Orsaven address remains true, different destination. No roll required for ordinary completed correspondence over sufficient elapsed time and voluntary assent matching Severin's existing expressed terms; no guarantee of other unrelated pending mail. Severin expressly approves association of Vaishnavi, Severin and Rethwyn on these terms: each house retains title, name, property, finances, staff, internal authority and lawful obligations; V recognized as senior coordinating chair, consultative council of three heads; each free to act in own name, shared representation of agreed positions, intelligence/trade cooperation and case-by-case mutual protection; affected houses' explicit consent before binding military, fiscal, diplomatic or property obligations, no automatic levy or fealty, no false claim of actual collective assent. Severin additionally consents to Elara as Caereth contact for the association's mutually agreed positions once effective, not independent authority to bind him or Crownsunder/Ossent; consistent with her existing separate V representation. Signed assent/counterpart now physically held by Elara and shown to V, no money or public recognition. Elara voluntarily confirms her own support and readiness to sign same terms; V's own formal assent/signature not dictated, no enacted charter yet, no forced trip to Nightglass or requirement for royal audience merely to exchange private counterparts. No new fees, new title, sovereign recognition, merged holdings, military commitment, or time advance. Prior D383 news omission corrected, no other news or status changed. Existing owner reconciliation backlog prevents overlapping sync boundary.",
+        "before": "D312 priority memorandum dispatched, Severin previously receptive in principle; no verified later reply.",
+        "after": "Signed assent received at manor, Severin accepts consent-based association and senior coordinating role; V ratification and Elara counterpart pending, no new expense or time.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 434,
+      "chunk_index": 337,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json",
+      "source_blob": "8995a9551f60d7f56bdeb436cb1631a2c38fdab5",
+      "request_id": "PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001",
+      "source_checkpoint": "D383-1600-RETHWYN-SEVERIN-SIGNED-ASSENT-RECEIVED-001",
+      "destination_checkpoint": "D384-1200-CAERETH-ROAD-ORC-RAID-DECISION-001",
+      "event": {
+        "event_id": "D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001",
+        "accepted": true,
+        "evidence": "V expressly accepts signing with Elara and existing Severin assent. Private association effective with agreed consent-based limits; V senior chair, Elara agreed interests representative; counterpart custody and Edric outgoing copy recorded, no royal recognition or costs.",
+        "before": "Severin signed assent received; V/Elara ratification pending.",
+        "after": "Three heads assented, private association effective, no automatic binding obligations on individual houses.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "world/politics/human-states.md"
+        ]
+      }
+    },
+    {
+      "sequence": 435,
+      "chunk_index": 337,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json",
+      "source_blob": "8995a9551f60d7f56bdeb436cb1631a2c38fdab5",
+      "request_id": "PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001",
+      "source_checkpoint": "D383-1600-RETHWYN-SEVERIN-SIGNED-ASSENT-RECEIVED-001",
+      "destination_checkpoint": "D384-1200-CAERETH-ROAD-ORC-RAID-DECISION-001",
+      "event": {
+        "event_id": "D384-RETHWYN-HOSTED-NIGHT-CAERETH-DEPARTURE-001",
+        "accepted": true,
+        "evidence": "D383 secure hosted night adds2 LR units2→4; Elara willingly accompanies, supplies3/4 supplement, D384 travel3/4 allocation, no personal cost. Dawn contacts accounted, departure08:00, 12mi by noon.",
+        "before": "D383 afternoon LR2/6 supplies3/4.",
+        "after": "D384 noon LR4/6 supplies3/4, party en route.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 436,
+      "chunk_index": 337,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json",
+      "source_blob": "8995a9551f60d7f56bdeb436cb1631a2c38fdab5",
+      "request_id": "PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001",
+      "source_checkpoint": "D383-1600-RETHWYN-SEVERIN-SIGNED-ASSENT-RECEIVED-001",
+      "destination_checkpoint": "D384-1200-CAERETH-ROAD-ORC-RAID-DECISION-001",
+      "event": {
+        "event_id": "D384-CAERETH-ROAD-ORC-RAID-OBSERVED-001",
+        "accepted": true,
+        "evidence": "Actual occurrence5/type53/identity37/severity21, five orcs and one orog fixed, two drovers threatened, cattle/wagon and actual geometry, no combat or V choice yet.",
+        "before": "Party traveling ordinary trade road.",
+        "after": "Halted at visible raid, V decision pending, no damage or combat yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 437,
+      "chunk_index": 338,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-DYNAMIC-V2-ROGUE-SOLDIERS-ENCOUNTER-CORRECTION-001.json",
+      "source_blob": "16dc9357c8c6926df974fcf675a633a7fd822433",
+      "request_id": "PLAY-REC-D384-DYNAMIC-V2-ROGUE-SOLDIERS-ENCOUNTER-CORRECTION-001",
+      "source_checkpoint": "D384-1200-CAERETH-ROAD-ORC-RAID-DECISION-001",
+      "destination_checkpoint": "D384-1200-CAERETH-ROAD-DYNAMIC-ROGUE-SOLDIERS-DECISION-001",
+      "event": {
+        "event_id": "D384-CAERETH-ROAD-ORC-RAID-SUPERSEDED-DYNAMIC-ROGUE-SOLDIERS-001",
+        "accepted": true,
+        "evidence": "Player expressly requests redo with new encounter builder. Explicit player instruction: 'We should redo this encounter using the the new encounter builder'. This is a targeted authorized replacement of the already revealed but unengaged road raid, not a restart of the journey or unrelated events. Preserve original immutable chunk PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001 @8995a9551f60d7f56bdeb436cb1631a2c38fdab5, its D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001 and D384-RETHWYN-HOSTED-NIGHT-CAERETH-DEPARTURE-001 exactly. Supersede ONLY D384-CAERETH-ROAD-ORC-RAID-OBSERVED-001 and its raid-specific identity37/severity21 results, cattle/drovers/orcs/orog and associated guard reaction as audit-only; retain original actual occurrence5 and type53 in receipt003a1ae167840d1bbaa70a5d6b7bc114, ordinary road day15% category43–59 humanoid, two-day leg cap1 already used. No repeat occurrence/category, no new elapsed time or resources. Dynamic v2 manifest @512f00a7f6722472be47f6871e78506f123a86a3, engine @338e874ebd05813a0ed4e8b0887260436ceed319, policy @e8fa2e59aeddb548d02b28434ca6f47766693f30, catalogue @f64380b3d286138358a22557f8cebd8d064677d0, rules-travel-communication.md @bce2d9453d9f157a7d49b4ec992cb12f97844214. Executed engine.plan over all 3809 profiles with grounded context region rethwyn-caereth-ordinary-coach-road, Crownsunder Orath, temperate, day, no local water, grassland/hill/forest region habitats, facts settled/farmland/trade/household_retainers/local_watch/open_flight; geography-seats @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3, human-states @77333e27aa5946858c824352e71af893aa6e1b96, original chunk travel facts only. No species-specific admissions, actual foreign operations, special hazards, population overrides or relevant recent humanoid-family repeats asserted; six local role families eligible. Frozen d14 ranges: coercive escort1; criminal robbery2; fugitives3–5; independent armed company6–8; rogue soldiers9–11; sworn household conflict12–14. Rogue soldiers situation d3 1–2 armed fugitives seeking escape through terrain (conditional hostility),3 armed pursuit of deserters (conditional). Genuine visible receipt9d1b5da4beafc5288dc03a83aa655f75 d14=11 d3=1; engine.pick confirmed both results. No new severity roll because no active hostile conduct toward party or other people has been established in this scene; old raid severity21 is historical only. Fix finite independent scene before reveal: four human former retainers of a lesser Crownsunder rural household (unnamed, no established house or national military implicated), veteran sergeant, two ordinary guards and scout; independently deserted after refusing a local superior's order to forcibly seize tenants' reserved seed grain, fear detention and want to cross the road away from their former post and find cover farther south; no present pursuers, no bounty/reward/political allegiance established, no compulsory pursuit, no relation to V or Elara, no known crimes against V; their motives are DM-only until independently learned, no guaranteed trust or rescue. They are exhausted in appearance only, no mechanical exhaustion, full listed HP; avoid confrontation if possible but willing to defend their escape if cornered. Road bend retained, halted coach at x0, road axis x eastward y0 and hedges y±15; veteran x65,y0, guard A x60,y5, guard B x72,y12, scout x55,y-10; scout has visible longbow in hand but not nocked, veteran longsword sheathed, guards spears and shields in hand; no hidden enemies, no detection roll/surprise/initiative, no attack or movement by V. Scout sees coach in daylight without hiding; veteran calls 'Keep moving. We're not looking for a fight.' Elara independently stays with Mara and coach, no blade drawn by assumed prior raid action; Fenar at reins, Cirren near coach, V controls response. All selected exact generic source profiles present in engine's eligible alternatives and independently resolved from pinned 5etools-mirror-3/5etools-src commit59e39dfbedd660ddaa044eed05972fe52c1b1f0c data/bestiary/bestiary-mm.json blob ea2a16def25116746411fa1de80c346444228759: Veteran MM350 AC17 HP58 speed30 init+1 PP12 Str16 Dex13 Con14 Int10 Wis11 Cha10 Athletics+5 Perception+2, longsword+5 1d8+3 or1d10+3 two hands, shortsword+5 1d6+3, multiattack two longsword plus shortsword if drawn, heavy crossbow+3 1d10+1 range100/400; Guard MM347 each AC16 HP11 speed30 init+1 PP12 Str13 Dex12 Con12 Int10 Wis11 Cha10 Perception+2, spear+3 1d6+1 or1d8+1 two-hand melee (shield equipped, cannot two-hand while using it), throw20/60; Scout MM349 AC13 HP16 speed30 init+2 PP15 Str11 Dex14 Con12 Int11 Wis13 Cha11 Nature+4 Perception+5 Stealth+6 Survival+5 keen sight/hearing advantage, multiattack two melee or ranged, shortsword+4 1d6+2, longbow+4 1d8+2 range150/600. Common, no spells or special reactions. No initiative/damage/other rolls. No old livestock wagon/drovers/cattle, no encounter resolution, no travel after noon. Party exact counters and association/custody/obligations unchanged. Original chunk remains required dependency; do NOT skip entire chunk or its preserved events. Existing owner reconciliation backlog means no overlapping boundary.",
+        "before": "D384 noon raid revealed, unengaged; old event D384-CAERETH-ROAD-ORC-RAID-OBSERVED-001, occurrence5/type53/identity37/severity21. Earlier alliance and travel accepted.",
+        "after": "D384 same noon, only raid observation superseded; original occurrence/type retained, actual dynamic family11/situation1 select four armed fugitive retainers, conditional hostility; no raid-specific people or creatures, no attack or advancement, V decision pending. Earlier two events remain accepted.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 438,
+      "chunk_index": 339,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-DYNAMIC-V3-MERCENARY-CONTRACT-ENCOUNTER-CORRECTION-001.json",
+      "source_blob": "10f953fb9d3c8e54510980513fdf65e831af5dd2",
+      "request_id": "PLAY-REC-D384-DYNAMIC-V3-MERCENARY-CONTRACT-ENCOUNTER-CORRECTION-001",
+      "source_checkpoint": "D384-1200-CAERETH-ROAD-DYNAMIC-ROGUE-SOLDIERS-DECISION-001",
+      "destination_checkpoint": "D384-1200-CAERETH-ROAD-DYNAMIC-V3-MERCENARY-DISPUTE-DECISION-001",
+      "event": {
+        "event_id": "D384-CAERETH-ROAD-DYNAMIC-ROGUE-SOLDIERS-SUPERSEDED-V3-MERCENARY-COMPANY-001",
+        "accepted": true,
+        "evidence": "Explicit player 'great then lets redo this encounter one more time' following v3 activation. Targeted replacement only of unengaged D384 v2 rogue-soldier observation and its family11/situation1, event D384-CAERETH-ROAD-ORC-RAID-SUPERSEDED-DYNAMIC-ROGUE-SOLDIERS-001 in PLAY-REC-D384-DYNAMIC-V2-ROGUE-SOLDIERS-ENCOUNTER-CORRECTION-001 @16dc9357c8c6926df974fcf675a633a7fd822433; preserve immutable audit trail and earlier original orc raid supersession. Original D383 alliance ratification, D384 hosted night/departure, actual occurrence5/category53 receipt003a1ae167840d1bbaa70a5d6b7bc114, cap1 used remain accepted; no new occurrence/category roll or copied RNG receipt. V3 executed from pinned engine, exact ranges frozen and selectRoster verified; reproducible inputs {\"commit\":\"e12256ad450018700171fef86fe0ec1f014a450e\",\"manifest_blob\":\"73ad385f7edebc912b96afb3f18f1e08204bddb5\",\"input_blobs\":[\"338e874ebd05813a0ed4e8b0887260436ceed319\",\"f64380b3d286138358a22557f8cebd8d064677d0\",\"e8fa2e59aeddb548d02b28434ca6f47766693f30\",\"8dcb9d839200636ce629f49a545b25217129ef15\"],\"context\":{\"region\":\"rethwyn-caereth-ordinary-coach-road\",\"country\":\"Crownsunder\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3\",\"world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96\",\"PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001 (travel facts only; encounter superseded)\"],\"habitats\":[\"grassland\",\"hill\",\"forest\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"settled\",\"farmland\",\"trade\",\"household_retainers\",\"local_watch\",\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[]},\"category\":\"humanoid\",\"audit\":{\"profilesAccounted\":3809,\"eligibleExactProfiles\":51,\"reachableExactProfiles\":51,\"reachability\":1},\"familyFace\":8,\"situationFace\":4,\"severityFace\":62,\"options\":{\"hostile\":true,\"severity\":\"serious\",\"party\":{\"vLevel\":7,\"participants\":3},\"grouping\":{\"basis\":\"Independent local hired company in active violence after broken contract; finite 2–6 members, compatible military and specialist roles, no foreign affiliation or unsupported species.\",\"minIndividuals\":2,\"maxIndividuals\":6,\"sameFamilyMix\":true}},\"faces\":{\"group\":65,\"source\":1,\"topology\":1,\"composition\":24,\"version\":1},\"selectedFamily\":\"role:independent_armed_company\",\"selectedSituation\":\"violent confrontation after a broken independent contract\",\"selectedAnchor\":\"Thug|MM\",\"topology\":\"mixed\",\"composition\":\"mixed:martial arts adept|mpmm*3+thug|mm*1\",\"selectedRoster\":[{\"ref\":\"Martial Arts Adept|MPMM\",\"count\":3,\"cr\":\"3\"},{\"ref\":\"Thug|MM\",\"count\":1,\"cr\":\"1/2\"}],\"adjustedXP\":4400,\"sourceSingleton\":\"Thug MM only: source=1 deterministic, no d1\"}. Original family d14 ranges 1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent company,9–11 rogue soldiers,12–14 household conflict; independent company d4 1 pursuit,2 retreat,3–4 violent confrontation. Frozen grouping before severity, serious roster variant d77 62–67 Thug MM, exact source singleton, topology d4 1–3 mixed 4 mixed_three, d30 form24 selects three adepts + thug, supporting source d2 1 MPMM 2 VGM. Actual new receipts below. Adjusted XP (3*700+100)*2=4400, serious between Medium2250 and Deadly5100. Road runs along x, hedges y±15; party/coach at x0, Fenar reins, Cirren and V beside coach, Elara and Mara near coach, no blade drawn or intervention assumed. Independent local four-person human hired company, not foreign, no faction link to V/Elara. Prior completed escort contract for regional merchant's wagon; merchant's factor refused agreed wages, claiming a disputed deduction. Company forcibly stops factor and driver at wagon demanding pay; factor's bag remains his, no adjudicated attack, damage, grapple or casualties. Actual hostile violence directed toward wagon party, not yet V. Three unarmored trained martial artists in travel wraps and sturdy boots (A x55,-5, B x65,10, C x75,-8); mace-bearing leather-armored quartermaster D x65,-8 with heavy crossbow slung; factor x70,-3 and driver x76,3 by wagon x70,0. A stands in front of road-facing wagon; B holds wagon's bridle, no mechanical grapple; C blocks escape on foot. Quartermaster strikes wooden wagon side with mace in anger and demands pay; both noncombatants alive and uninjured as established, wagon intact, no damage roll. Company wants wages and will use force to prevent departure; factor wants to retain funds/escape; merits not known to V, no automatic bounty, no hidden reinforcements or compulsory combat. Nearest~55ft; wagon cover. No initiative, surprise, attack roll, movement by V or time advance. Exact source reads 5etools-mirror-3/5etools-src @59e39dfbedd660ddaa044eed05972fe52c1b1f0c. Martial Arts Adept MPMM172 data/bestiary/bestiary-mpmm.json @a693f02080806bd61afe8dafe8d723b60146e96a, medium humanoid CR3 each AC16 Unarmored Defense, HP60 each, speed40, Str11 Dex17 Con13 Int11 Wis16 Cha10, init+3, PP13, Acrobatics/Insight/Stealth+5, Common. Multiattack three unarmed strikes OR five darts. Unarmed +5 reach5 1d8+3 bludgeoning; once per turn on hit choose DC13 Dex or prone OR DC13 Str or pushed up to10ft directly away. Dart +5 range20/60 1d4+3 piercing. Reaction Deflect Missile when hit by ranged weapon attack reduces damage 1d10+3, catch if zero and small/free hand. Thug MM350 data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759 medium humanoid CR1/2 AC11 leather HP32 speed30 Str15 Dex11 Con14 Int10 Wis10 Cha11 init+0 PP10 Intimidation+2 Common, Pack Tactics advantage with nonincapacitated ally within5ft of target, multiattack two melee attacks, mace+4 reach5 1d6+2 bludgeoning, heavy crossbow+2 range100/400 1d10 piercing. No spells or copy dependencies, no source blending. No new time, purchases, resource use or V choice. Existing owner backlog, no overlapping boundary.",
+        "before": "D384 noon unengaged v2 rogue soldiers; old raid already superseded; prior alliance/travel and occurrence/type accepted.",
+        "after": "D384 same noon; only v2 encounter replaced with genuine v3 selected mixed mercenary roster and active contractual confrontation. No initiative, V action or time/resources changed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 439,
+      "chunk_index": 340,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-V-INTERVENES-MERCENARY-WAGE-DISPUTE-001.json",
+      "source_blob": "5aa7263fff055bd949bb4a78a3f53326e697369f",
+      "request_id": "PLAY-REC-D384-V-INTERVENES-MERCENARY-WAGE-DISPUTE-001",
+      "source_checkpoint": "D384-1200-CAERETH-ROAD-DYNAMIC-V3-MERCENARY-DISPUTE-DECISION-001",
+      "destination_checkpoint": "D384-1200-CAERETH-ROAD-MERCENARY-DISPUTE-HEARING-001",
+      "event": {
+        "event_id": "D384-V-CALLS-FOR-PEACE-MERCENARIES-HEAR-HIM-001",
+        "accepted": true,
+        "evidence": "Exact player speech: 'Wooh easy there men, I'm sure we can settle this without violence'. V calls from the party's position beside halted coach; no approach, expenditure, attack, feature or threat implied. Quartermaster independently pauses striking wagon and lowers mace to his side (still held), willing to hear a possible way of getting wages without a fight; calls back that they escorted the wagon for six days as agreed and the factor is now refusing to pay the full agreed wage. Factor replies that a crate was broken on the journey and the loss must come out of the escort's pay; quartermaster disputes liability, saying the wagon axle gave way and his men helped unload/reload it. These are the parties' stated claims, not proven facts, amount of deduction or binding settlement. Fix underlying independent dispute: axle failure caused the crate damage, escort helped handle cargo; factor blames their handling and seeks to protect his accounts, company believes deduction unjust; exact contract terms, liability and amounts not yet disclosed or adjudicated. Adept A turns attention toward V, remains at x55,-5; B retains bridle, C blocks escape, D at x65,-8 with mace lowered, factor and driver positions unchanged. No compulsory trust, surrender, disarmament, departure, damage, or initiative. Quartermaster asks V whether he can get the factor to pay what is owed. No contested check necessary merely to gain voluntary hearing, no Persuasion success on final terms or peace guarantee. Elara and Mara remain by coach, Fenar reins, Cirren beside coach. Same D384~12:00; no material elapsed time, no resource/custody/quest change. Existing owner reconciliation backlog remains; no overlapping boundary.",
+        "before": "Company threatening merchant factor and driver; quartermaster striking wagon; V has not intervened.",
+        "after": "V calls for peaceful settlement; quartermaster lowers mace and asks for help getting paid; competing claims voiced; blockade and unresolved dispute remain; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 440,
+      "chunk_index": 341,
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-MERCENARY-WAGE-DISPUTE-PEACEFUL-SETTLEMENT-001.json",
+      "source_blob": "e0144df88c67a5dd3916d5a5b908e208dc345d84",
+      "request_id": "PLAY-REC-D384-MERCENARY-WAGE-DISPUTE-PEACEFUL-SETTLEMENT-001",
+      "source_checkpoint": "D384-1200-CAERETH-ROAD-MERCENARY-DISPUTE-HEARING-001",
+      "destination_checkpoint": "D384-1205-CAERETH-ROAD-MERCENARY-DISPUTE-RESOLVED-001",
+      "event": {
+        "event_id": "D384-CAERETH-ROAD-V-PERSUADES-FACTOR-FULL-ESCORT-WAGES-PAID-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'A crate was broken during the journey isnt the fault of these men. you as the proprietor must bear its cost'. V remains beside coach, addresses merchant's factor (representative, not proven actual owner), no promise or financial commitment. Cirren voluntarily supports V by asking driver for direct eyewitness account; driver confirms axle broke and escorts helped unload/reload, consistent with previously fixed cause and distinct from disputed liability. Factor has motive to protect merchant's accounts but can pay contract wage in full with a clear witness account of accidental equipment failure. Before RNG set DC15 to persuade factor to honor full escort wage, V Persuasion proficient +6 from v-skills.csv plus equipped Luckstone +1, Cirren meaningful Help advantage per Day173 ruling; no Guidance because conspicuous magic in tense armed dispute could escalate, no other limited features authorized. Genuine visible batch116dae2b581175f4ac972db8cdc728a3 d20 faces12,5 keep12 +7=19 vs15 SUCCESS. Ordinary local escort contract set at 2gp/person/day consistent with campaign regular guard wage; four guards six days total48gp, no V funding. Factor acknowledges wagon/axle failure is proprietor's cost and agrees to full wage rather than deduct crate damage; counts 48gp from merchant funds into quartermaster custody for company's wages (not V funds or loot). Quartermaster accepts payment, lowers/safely stows weapon; three adepts independently release bridle and clear wagon's passage, no pursuit or attack. Both civilians uninjured, no capture, no initiative, no damage, no spell or consumable, no reward/XP/milestone forced. Cirren witnesses actual payment and factor notes the axle failure in his own account; no V signature or contract assumed. ~5 minutes for discussion/payment, D384~12:05 same road, party remains at coach, no onward journey or rest. Encounter completed, day cap already used. All prior association, resources, custody and unresolved obligations unchanged. Existing owner reconciliation backlog blocks overlapping boundary; retain immutable completed-encounter entry for next valid owner sync.",
+        "before": "Mercenary company blocks wagon, factor disputes deduction, V asked for peaceful settlement.",
+        "after": "Factor pays company48gp, blockade released peacefully, no party resources changed, V next choice at D384~12:05.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 441,
+      "chunk_index": 342,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json",
+      "source_blob": "96127cfb5a8c6b81268967815dbbefa710c4859d",
+      "request_id": "PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001",
+      "source_checkpoint": "D384-1205-CAERETH-ROAD-MERCENARY-DISPUTE-RESOLVED-001",
+      "destination_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "event": {
+        "event_id": "D385-CAERETH-ROAD-QUIET-OVERNIGHT-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Player 'Continue' at D384~12:05 after completed peaceful wage dispute authorizes resuming the already selected ordinary Rethwyn–Caereth road journey, not a new expense or task. D384 afternoon travel resumes normal coach pace, completes ordinary day's journey; rest on firm ordinary roadside ground with the party's usual camp arrangements, no new fee, injury, resource expenditure or special weather hazard. Random travel checks deliberately skipped: D384 daytime encounter already used, two-day leg cap floor(0.7*2)=1 already filled, so no D384 night or D385 day roll under existing travel rule. D384→385 actual uninterrupted qualifying wilderness night adds1 weighted LR unit4→5/6; qualifying Short Rest with all pools already full, no Second Wind/Psi Recovery/HD use. D385 dawn routine Tamsin contact under standing D199 instruction, no specific new remote report asserted; both Sending Stone pairs recharge at dawn, Tamsin use accounted, Meret ready. D385 ordinary road travel allocation exactly3 ration-person-days and4 horse-feed animal-days from3/4→0/0; Elara independently provisioned her own horse and food. No additional purchase or personal debit. Arrive D385~16:30 at familiar Rethwyn Caereth city residence, established prior D313–314 route and residence, approximately 1.5–2 days from manor, no new toll or fee. Elara welcomes companions to stay at her city home as usual; household can receive coach and animals, no new overnight or paid booking, no formal acceptance of an extended stay or new V task assumed. No new palace audience, commission receipt, deed, payment, mail arrival or market turnover result asserted. Existing Three-House Association and exact custody retained. Source route PLAY-REC-D313-314-V-RELOCATES-CAMP-CAERETH-ARRIVAL-001, geography-seats.md @0909e168d3d39a8c959f60d1cd355e02b4a0a7c3, rules-travel-communication.md latest v3 and combat/rest rules. No roll required, existing reconciliation backlog blocks overlapping owner boundary.",
+        "before": "D384~12:05 road dispute resolved, LR4/6, supplies3/4, purse2250gp6cp.",
+        "after": "D385~16:30 familiar Caereth city residence arrival, LR5/6, supplies0/0, purse unchanged, all party resources full, new V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 442,
+      "chunk_index": 343,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json",
+      "source_blob": "901ca029b88e654162071d1fba941345297d7514",
+      "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "event": {
+        "event_id": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001",
+        "accepted": true,
+        "evidence": "Exact player 'First lets resupply, and shop for magic items. Especially interested int he helm of teleportation' authorizes normal replenishment to standing seven travel days and inquiry only for magic. At Caereth after D385 16:30 city-house arrival, ordinary market supplies received 21 ration-person-days at5sp=10gp5sp, 28 horse-feed days at5cp=1gp4sp, total11gp9sp. D300 accepted benchmark in inventory.md@96307948ad3ec769939ed3d030e36255f4dd2f64. Purse2250gp6cp→2238gp1sp6cp; supply0/0→21/28; no further consumption. Elara arranges normal household receipt/animal care without V charge.",
+        "before": "Purse2250gp6cp, packed0/0",
+        "after": "Purse2238gp1sp6cp, packed21/28",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 443,
+      "chunk_index": 343,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json",
+      "source_blob": "901ca029b88e654162071d1fba941345297d7514",
+      "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "event": {
+        "event_id": "D375-CAERETH-THISTLEPOINT-CUTLERY-REVIEW",
+        "accepted": true,
+        "evidence": "Scoped due review D375, receipt52>35, no change; next403. See PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+        "before": "1 offered2400gp, next375",
+        "after": "1 offered2400gp, next403",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 444,
+      "chunk_index": 343,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json",
+      "source_blob": "901ca029b88e654162071d1fba941345297d7514",
+      "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "event": {
+        "event_id": "D379-CAERETH-KING-S-ROAD-CARTERS-REVIEW",
+        "accepted": true,
+        "evidence": "Scoped due review D379, receipt7<=35 development3, 420→399gp, same custody/qty, next407. See PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+        "before": "1 offered420gp, next379",
+        "after": "1 offered399gp, next407",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 445,
+      "chunk_index": 343,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json",
+      "source_blob": "901ca029b88e654162071d1fba941345297d7514",
+      "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "event": {
+        "event_id": "D385-CAERETH-HIGHSPAN-SCAFFOLD-YARD-REVIEW",
+        "accepted": true,
+        "evidence": "Scoped due review D385, receipt30>10, no change, same conditions; next426. See PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+        "before": "Working tool350gp plus replacement, next385",
+        "after": "Same, next426",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 446,
+      "chunk_index": 343,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json",
+      "source_blob": "901ca029b88e654162071d1fba941345297d7514",
+      "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "event": {
+        "event_id": "D385-CAERETH-MAGIC-MARKET-BROWSE-001",
+        "accepted": true,
+        "evidence": "Scoped return review of relevant available local lots only; Dealers@15f7f01ab5115fca0d0f776f83760ddfc42e4b43, Rules@75cd47483ee0f1dca3e5399f0048c66c3f7adba6, Stock/Events current before inquiry. No concrete funded buyer before past due dates, incoming supplier, hold, or moved owner. Preserve original custodians. Frozen open-lot 35%, conditional development d3 1–2 withdrawal,3 price -5%; working tool10% reduction only, no release. D375-CAERETH-THISTLEPOINT-CUTLERY-REVIEW d10052>35 no change Serpent's Fang 1 offered2400gp, next403. D379-CAERETH-KING-S-ROAD-CARTERS-REVIEW d1007<=35 development3 price reduction420→399gp, one original Bag of Holding offered, same title/custody, next407. D385-CAERETH-HIGHSPAN-SCAFFOLD-YARD-REVIEW d10030>10 no change Immovable Rod working tool350gp conditional on tested reliable replacement bracing, next426 (+41). Actual local enquiries/price confirmation via trade counters and referrals: Bag399gp (2014 DMG 500lb/64cuft, 15lb bag); Serpent's Fang2400gp (CM p98 longsword, extra1d10 poison on hit); Immovable Rod350gp plus tested replacement bracing, not immediate handover; Stairwright's Last Boots of Striding and Springing399gp conditional fitted ordinary replacement included, two days, attunement, minimum walking30ft, triple jump bounded by movement, D353 last review next391 not due. No purchase, hold, deposit, acceptance, restock of withdrawn goods or magic item possession. Other non-offer/dealer specialist maintenance not adjudicated in this scoped live browse.",
+        "before": "No current inquiry; prior stock and reviews",
+        "after": "Four current options presented, no commitment",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 447,
+      "chunk_index": 343,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json",
+      "source_blob": "901ca029b88e654162071d1fba941345297d7514",
+      "request_id": "PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001",
+      "source_checkpoint": "D385-1630-CAERETH-RETHWYN-CITY-RESIDENCE-ARRIVAL-001",
+      "destination_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "event": {
+        "event_id": "D385-CAERETH-V-HELM-PRIVATE-HOLDER-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "D385 late afternoon targeted Helm of Teleportation sourcing in Caereth, distinct actual city from deferred D368 Orsaven failure, no old reroll. No Helm public stock anywhere in current Stock; prior D368 records no supplier, no existing circle/sigil. World Correspondence institutions@7f50bf59e3b49c01cdb9d622a9238a1d33560d57 and finite magic/trade@084883c06830bcf597655f526841bbfd88baa794; local noble/merchant channels support a new specifically requested independent private sourcing contact (not generic stock respawn). V with Elara meaningful Help via her local introductions; Cirren voluntarily casts Guidance before the conversation, safe/legal touch, one d4 no slot, consumed on check; no other feature. Frozen DC12 learned contact,17 qualified specialist referral,22 credible private Helm holder plus introduction (not sale). Genuine receipt a83765b74fb75b2f1d9ea3a201eb3bac advantage19,12 keep19 +7 Persuasion (incl Luckstone) +4 Guidance=30 vs22 SUCCESS. Newly introduced independent Caereth magical-goods appraiser Nera Vellin (not existing historical NPC); receives party through Elara's referral, earns future brokerage work by matching serious buyers, no present fee. Vellin has personally examined a rare Helm of Teleportation held privately in Caereth by retired expedition mage Rennic Halewood, who has asked her to identify serious potential buyers as he winds down distant expeditions. New DM-established source as actual played result of targeted inquiry, not already public stock or guaranteed purchase. Appraiser gives V a written introduction to Halewood, can be presented at his Caereth house tomorrow morning (no booked meeting or consent to a sale inferred). No firm seller price, charge condition, recharge regime, availability guarantee, commission terms, order, hold or deposit. Rare price guide2000–5000gp only indicative; owner must set terms. Known 2014 DMG helm requires attunement, 3 charges, spend1 to cast Teleport as action, standard regain1d3 at dawn; actual particular item infrastructure/recharge rules and condition must be confirmed with owner/Identify before purchase per D368 accepted world/PC mechanics distinction. Teleport same plane, caster+up to8 willing creatures, familiarity/associated object/known permanent circle matter, no automatic coach+passengers transport or new circle. No fee for inquiry, no travel, no independent Crown collection. Appraiser lead may be pursued separately from Crown1600gp payable; no promise of any actual acquisition or price.",
+        "before": "D368 Orsaven sourcing failed, future city intent only",
+        "after": "New Caereth Vellin/Halewood lead, V holds introduction, no sale or quote",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 448,
+      "chunk_index": 344,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001.json",
+      "source_blob": "916f9f1882ac0fd574bedecc07739c5b5f4df237",
+      "request_id": "PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001",
+      "source_checkpoint": "D385-1800-CAERETH-RESUPPLY-HELM-PRIVATE-INTRODUCTION-DECISION-001",
+      "destination_checkpoint": "D386-1000-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001",
+      "event": {
+        "event_id": "D386-CAERETH-V-ELARA-CROWN-AUDIENCE-OPEN-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok then lets see if we can get an audience with the court for all of our other matters' authorizes pursuing existing Caereth court matters and actual routine access/attendance, not signing a treaty, accepting a mission, transferring sensitive evidence or property, or spending. At D385~18:00 after resupply, Elara uses her established acknowledged liaison/household channel (D315-ELARA-CAERETH-REPRESENTATION-DELEGATION and D384 association ratification) to send ordinary local request for private audience with the same security councillor and royal secretary, identifying existing approved frontier commission payment, confidential cooperation proposal and previously requested recognition of the three-house consent-based association (now assents exist). No full agreement text, secret packet, new Kestrel exhibits or collective binding authority disclosed. Evening general court proceedings concluded; duty staff accept request. Independent councillor willing to receive V and Elara next morning because he commissioned the work, the dossier and authorized payment are already accepted, and an earlier recognition request is pending. No uncertain persuasion check for routine audience with established counterpart on existing business; appointment confirmed through household by evening. Elara independently offers usual secure Caereth city hospitality, party takes ordinary hosted night D385→386, dinner/horse care included, no personal fee or draw of carried travel provisions. Weighted LR5/6 +2 reaches qualifying full Long Rest at dawn386, reset0/6, all HP/HD/feature pools already full; no excess carryover, no limited resource expenditure. D386 routine Tamsin contact accounted, both stone pairs recharge, no substantive report invented. No meeting with Halewood booked or held; introduction retained, possible visit later, no new helm fact or expense. D386~10:00 V and Elara actually received at Caereth palace private council chamber by same Crown security councillor and royal secretary; Mara/Cirren/Fenar may wait with V's ordinary companions in adjacent reception, admitted if V requests for relevant matter; all healthy, coach/horses at house. Councillor confirms 1600gp approved payment order is available for lawful collection through royal treasury, NOT received/remitted or debited yet; earlier advance200 already paid and no duplicate amount. Confirms received Ossent confidential proposal incl practical annex/small bilateral counter-operation cell and operation-by-operation compensation preferences; discussion pending, no signed Crown assent, meeting with other sovereign, abandonment of throne claim, joint authority, new bounty, troop pledge, rank or treaty. Previously sought three-house recognition can now be considered since explicit assents exist, but V has not submitted instrument or exact terms to court; no sovereign recognition, merger or foreign title grant. Elara points out that Silverward, western tower and ancestral seat inspection/deed matters belong to Ossent royal land-records jurisdiction (D369 priority assignment), not Caereth; D383 completed reports remain pending final deeds, no invented new disposition or demand to V. Coris scholarly commission is independent private matter; no response or collection. Councillor welcomes V and asks where he wishes to begin; V controls substantive statements, presentation, requests, permissions and binding choices. No new political/private plot outcome, no dice, no personal expense beyond already accepted resupply. No owner reconciliation overlap.",
+        "before": "D385~18:00 at Caereth after market; no appointment; LR5/6.",
+        "after": "D386~10:00 actual private audience opened; full LR completed, all resources full, approved payment still uncollected, no Crown decisions, V agenda choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 449,
+      "chunk_index": 345,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-COUNCILLOR-ASSOCIATION-RECOGNITION-PATH-001.json",
+      "source_blob": "bb396dd1cff48e71b45c19ceec9ba07bd8235b5e",
+      "request_id": "PLAY-REC-D386-CAERETH-COUNCILLOR-ASSOCIATION-RECOGNITION-PATH-001",
+      "source_checkpoint": "D386-1000-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001",
+      "destination_checkpoint": "D386-1005-CAERETH-ASSOCIATION-RECOGNITION-TERMS-PENDING-001",
+      "event": {
+        "event_id": "D386-CAERETH-COUNCILLOR-PROPOSES-ASSOCIATION-RECOGNITION-PATH-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes lets start' authorizes beginning the already opened private court discussion, not unspoken V testimony, transfer of charter, negotiated terms or binding consent. D386~10:00–10:05: councillor independently directs royal secretary to have the approved1600gp commission payment prepared by treasury for collection after meeting; this is an internal instruction only, no tender/receipt/credit yet, earlier200 advance retained. Elara, actual head of Rethwyn and authorized representative of mutually agreed association positions, confirms in her own words Severin's signed assent and all three heads' private ratification, and explains previously agreed separate titles/estates/finances and consent-based joint action; no new commitments and no physical charter disclosure/submission. Councillor recognizes this satisfies his earlier requested prerequisite of actual assent in principle but needs authenticated instrument to verify exact text before formal recognition recommendation. He independently offers to sponsor a proposal before appropriate Crown/Assembly authorities: recognize the private association under Vaishnavi senior coordinating banner as a common political voice for expressly agreed positions, acknowledge Elara as its designated local representative within agreed mandate, and recommend regular invitations for V or Elara to relevant high-level security/trade consultations; these are his proposed terms/recommendation, not enacted Crown recognition, voting Assembly seat, hereditary dignity, authority to bind another House, foreign rights or automatic state support. Elara supports consideration on autonomy terms. Councillor keeps public association separate from confidential bilateral Veyr counter-operations; does not ask for disclosure to Assembly of secret proposal. He asks V if he will submit an authenticated counterpart for review and if this scope fits V's desired political standing. V retains counterpart and control of submissions; original Elara-held, no custody change or V speech beyond 'yes lets start'. No uncertain check to receive independent preliminary offer; later bargaining or decision may require checks. No payment, contract, new mission, law, treaty, title, resource expenditure or rest beyond previous accepted entry. D386~10:05, same private chamber, next V decision. Existing owner reconciliation backlog; no overlapping boundary.",
+        "before": "Private audience open; prior recognition request pending, approved payment not collected.",
+        "after": "Councillor offers to sponsor specified recognition/consultation proposal conditional on instrument verification and Crown/Assembly decision; treasury preparation directed, no payment, V response pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 450,
+      "chunk_index": 346,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-ASSOCIATION-SUBMITTED-COVERT-TALKS-001.json",
+      "source_blob": "11be1ac7dc0047cf3e8653c6053a96bbcfcbbc91",
+      "request_id": "PLAY-REC-D386-CAERETH-ASSOCIATION-SUBMITTED-COVERT-TALKS-001",
+      "source_checkpoint": "D386-1005-CAERETH-ASSOCIATION-RECOGNITION-TERMS-PENDING-001",
+      "destination_checkpoint": "D386-1020-CAERETH-CONFIDENTIAL-OPERATIONS-JURISDICTION-PENDING-001",
+      "event": {
+        "event_id": "D386-CAERETH-ASSOCIATION-COUNTERPART-REVIEW-SPONSORSHIP-LODGED-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' answers the councillor's two linked questions at D386~10:05: permits examination/submission of authenticated association counterpart and accepts the proposed political-standing scope as meeting V's ambitions. V presents authenticated counterpart of all three assents; councillor examines the written private terms (D383 actual ratification), confirms they preserve separate titles, estates, finances, authority and explicit affected-House consent. Returning V's counterpart, councillor directs secretary to make and lodge a certified transcription for the recognition file; actual copy completed/accepted by secretary during ordinary discussion, originals remain Elara household, V retains own counterpart, no additional fee or disclosure of unrelated private evidence. Councillor follows through on promised sponsorship: endorses and signs recommendation for formal recognition before proper Crown/Assembly authority and for regular relevant security/trade/foreign-relations consultation invitations to V or Elara, acknowledging local representation within agreed mandate. Recommendation lodged in court's outgoing internal file, not enactment, monarch approval, Assembly vote/seat, merged titles, foreign grant, new military/financial obligation or automatic sovereignty. No new signatures by V beyond previously ratified association. Councillor then independently accepts arranging confidential EXPLORATORY talks with authorized Ossent counterparts in response to already received D369 invitation/annex, within his existing demonstrated remit to organize preliminary correspondence/consultation (D316). Directs secretary to draft limited confidential reply accepting preliminary discussion and proposing nominated representatives; no finished dispatch, confirmed venue/date, Ossent acceptance, treaty or joint field mandate yet. Keeps House recognition separate from secret operations; acknowledges V's already stated commission-by-commission compensation, explicit objectives and right to decline, supports that as negotiating basis, not approved funds or operation. Crownsunder has not conceded throne claim; Ossent's previous condition and its officials' exploratory invitation remain distinct from final Crown assent. Councillor raises concrete unresolved jurisdiction question: whether future individually authorized covert missions should be limited to Crownsunder/Ossent territory or may include operations inside Veyr when both governments explicitly authorize and actual risks/means allow. No blanket extraterritorial permission, assassination authority or V commitment. He awaits V's view. ~15 minutes for review/copy/discussion, D386~10:20. Approved1600gp treasury preparation retained but no physical collection. No rolls, HP/features, purse, supplies, custody beyond court's new certified association copy, new mission or travel. Existing owner reconciliation backlog; no overlapping boundary.",
+        "before": "Recognition sponsorship proposed; V consent/document review pending.",
+        "after": "V assents, court copy lodged and councillor signs recommendation; competent recognition remains pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "world/politics/human-states.md"
+        ]
+      }
+    }
+  ]
+}

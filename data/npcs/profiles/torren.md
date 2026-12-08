@@ -18,3 +18,8 @@
 
 - `campaign/continuity/npcs-contact-register.md`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json` · `D397-404-BLACKTHORN-WEEK-TOUR-INTRODUCTIONS-AND-HOUSEHOLD-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D397-404-BLACKTHORN-WEEK-TOUR-INTRODUCTIONS-AND-HOUSEHOLD-001` — Tamsin showed the works. Consenting guests and former companions met during the visit. Knowledge: Only actual attendees have firsthand knowledge. Source: `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json`.

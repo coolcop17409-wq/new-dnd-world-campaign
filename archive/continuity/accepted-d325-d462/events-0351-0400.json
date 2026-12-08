@@ -1,0 +1,1119 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 351,
+      "chunk_index": 288,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001.json",
+      "source_blob": "b4576e8662976ac76b08e6d8bbafbaa687ae741a",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+      "source_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-TWO-HOSTILES-V-ACTIVE-001",
+      "destination_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+        "accepted": true,
+        "evidence": "Exact player 'attack bonus attack' authorizes main and bonus Psychic Blade against previously offered veteran P19 with adjacent allies enabling Sneak Attack. R3 V moves from(20,25) inside hut to adjacent unoccupied exterior square approx(-5,25) via existing west doorway, <=30ft, no OA, no crossing hostile space; local tactical movement ruling allocates30ft including doorway turn. Main and bonus melee nonlethal consistent with existing capture tactics. Genuine batch3ddd568114e2372e2e4ba37f42f1f393: main d20 15+7=22 vs AC17 hit, d6(4)+4=8 psychic plus SA2d6(6,4)=10, total18 P19 HP37→19; bonus10+7=17 hits d4(4)+4=8, HP19→11. V action, BA and movement spent, reaction remains, no new limited feature spend, no Vex because Sneak Attack applied. Pause before scout turn; no companion or enemy turns yet. V AS remains0/1 from prior turn. All other facts unchanged.",
+        "before": "Veteran37/58, V active R3",
+        "after": "Veteran11/58, V action BA movement spent, reaction remains; next scout turn",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 352,
+      "chunk_index": 289,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-COMPANION-TURNS-VETERAN-DOWN-001.json",
+      "source_blob": "2ecfa8c3374d33d9e8123bf4b27dadc20fcd826c",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R3-COMPANION-TURNS-VETERAN-DOWN-001",
+      "source_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-V-VETERAN-11HP-001",
+      "destination_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R4-V-LONE-SCOUT-2HP-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-HUT-R3-COMPANION-TURNS-VETERAN-DOWN-001",
+        "accepted": true,
+        "evidence": "Exact player 'Continue' ends V's completed R3 turn and authorizes adjudication of remaining combat turns, not additional V choices/spending. R3 controller stable skips; P22 Scout obeys previously failed Command Halt and cannot move or act on this turn; effect then ends. F attacks adjacent P19 Veteran11/58 AC17, Rage active, Reckless Attack. Genuine Python secrets batch a0958dcd6b3941a88a3d13afd58a8f98: greataxe flavored double-claw adv4,5 keep5+8=13 miss; Beast Claw adv7,13 keep13+9=22 hit d6(4)+8=12 P19 11→0 stable unconscious by nonlethal melee (no instant death); F moves from(-5,30) to(-5,20) adjacent P22(-10,20), extra Beast Claw adv5,3 keep5+9=14 vs13, d6(6)+8=14 P22 16→2. P19 actual d4 recovery2h due~19:30. F no new Rage/Shift/MP, Reckless vulnerability refreshed through next F turn. C moves from(-10,35) around fallen veteran to(-15,20), adjacent scout and outside active Silence. Demands surrender after other 7 defenders subdued; genuine Python secrets batch6ecf2bd7b99ac2bcb2b9105b56a1ec6f morale WIS d20 13+1=14 vs12, scout refuses. C uses nonlethal melee dagger +5, d20 6+5=11 vs13 miss; no new resource expenditure. C maintains Silence. P19/P18 stable skip turns, R4 begins at V24 active. P22 2/16 AC13 still hostile, not commanded on upcoming turn, no attempt to escape or attack yet since Halt already consumed R3 turn; F and C adjacent. V at(-5,25), approx5ft from P22 under usual grid (can move 5ft if needed), all R4 turn actions refreshed. All seven other command foes alive but incapacitated/surrendered, no automatic disarm/bind of newly fallen P18/P19 or loot. No further alarm/signal, no new arrival or report, no reward. No HP changes or V resource expenditure. Other custody, resource, estate, evidence, transport and mission facts unchanged. Time~17:30.",
+        "before": "R3 V completed, P19 11HP and P22 16HP hostile.",
+        "after": "P19 stable0, P22 2HP hostile, R4 V active; no party damage/spend.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 353,
+      "chunk_index": 290,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R4-LAST-SCOUT-SUBDUED-001.json",
+      "source_blob": "4170ceec6eb61edd21e270ad91d20bcb441b86a2",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R4-LAST-SCOUT-SUBDUED-001",
+      "source_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R4-V-LONE-SCOUT-2HP-001",
+      "destination_checkpoint": "D359-1730-ORSELD-COMMAND-ALL-EIGHT-SUBDUED-AFTERMATH-PENDING-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-HUT-R4-LAST-SCOUT-SUBDUED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Same routine' refers to immediately preceding attack and bonus attack against last remaining enemy, authorizes melee Psychic Blade attacks with available Sneak Attack and continuing established nonlethal intent. D359~17:30 R4 V at(-5,25) adjacent P22 scout2/16 AC13(-10,20); Fenar and Cirren adjacent. Genuine executed Python secrets receipt947cae1114e46292fd0d8bb3c71747a6: main d20=2+7=9 miss; BA blade d20=7+7=14 hit, d4(4)+4=8 psychic, SA2d6(4,4)=8, total16 P22 2→0; nonlethal melee stable unconscious, excess14<16, no massive damage. Actual recovery d4=1h, expected 18:30. V action and BA used, no other resource spent. Combat ended as last hostile subdued. All eight original command-post occupants alive at present, four previously consolidated in western recess, controller bound near doorway, commander/veteran/scout downed stable but not yet bound. Fenar lowers claws, no further V movement, search, binding, interrogation or expenditure authorized/assumed. Cirren retains Silence concentration for immediate aftermath, no new alert. No new harm, no distant report, no warning delivered by previously intercepted trail messenger. Local command neutralized, mast intact/unmanned; documents/dispatch seal/remittance not yet recovered. Separate depot remains active and Mara's courier still en route; no automatic sponsor verification, full regional suppression or payment. Party may now secure casualties, search actual command hut and barracks, disable mast, etc. Owner reconciliation pending.",
+        "before": "P22 active scout2/16HP, seven other field-command occupants subdued.",
+        "after": "All eight local command occupants alive subdued; combat ends, aftermath and evidence pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 354,
+      "chunk_index": 291,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-ALL-CAPTIVES-SECURED-RECORDS-SEAL-REMITTANCE-001.json",
+      "source_blob": "b2845e7375a1fdb38a7dd723779a4217dc1acc26",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-ALL-CAPTIVES-SECURED-RECORDS-SEAL-REMITTANCE-001",
+      "source_checkpoint": "D359-1730-ORSELD-COMMAND-ALL-EIGHT-SUBDUED-AFTERMATH-PENDING-001",
+      "destination_checkpoint": "D359-1810-ORSELD-COMMAND-PRISONERS-SECURED-EVIDENCE-CROSSMATCHED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-ALL-CAPTIVES-SECURED-RECORDS-RECOVERED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Bring everyone to a secure location and tie and gag and watch over them. Cirren and V searches and investigates whole Fenar watches over.' authorizes securing all eight command-site prisoners and thorough search/investigation with Fenar on guard. D359~17:30–18:10. V/C/F first bind and disarm P18/P19/P22, consolidate them and already-bound controller with P20/P24/P23/P21 from screened western recess into cleared sleeping bay. All eight present alive, none escaped; conscious P20/P24 gagged, unconscious prisoners airway unobstructed. Ordinary existing cords/straps, no new gear or expenditure. All weapons separated out of reach; Fenar watches bay doorway while V and Cirren search site together. C releases Silence before Guidance; F Rage expires~17:39, neither spell nor feature expended anew. C leads systematic search with V meaningful Help and Guidance; V separately leads crosscomparison with Cirren Help and Guidance, using genuine Python secrets batch6530646881fe62efce5050c64e45dadf: C adv18,16 keep18+7+1=26; V adv16,20 keep20+4+1=25; both exceed DC15/20. Existing prepared originals recovered: Primordial sponsor instructions and Common operational briefing from command hut, stamped supply remittance from separate sleeping bay box, authentic dispatch seal from controller's person. V/C preserve originals and note precise discovery locations, matching stamp/impression and issue/dispatch references across recovered records and prior retained packing chit/route notes; physical corroboration independently supports the quartermaster's reported Directorate liaison connection and exposes actual operational chain through controller, not yet complete reading of Primordial, not automatically adjudicated higher sponsor responsibility or Vask/Rhelka personal signature. Current party ability to translate Primordial not verified from inspected sheets; retain original, don't invent language proficiency or claim translation. Common briefing identifies intended staffed frontier wayhouse two trail miles south of command, deliberate opposing-color provocation, planned assault on mixed civilian traffic, actual supplies needed before organized deployment. No fixed departure date or attack already launched, no new deadline; disabling all eight command occupants stops current coordinated sortie. Signal mast and halyard intact, unmanned; search confirms no other occupants or reinforcements observed, no new dungeon/hidden troops, no new damage. Recovered ordinary equipment from fixed profiles: Knight plate1,greatsword1,heavy crossbow1; Veterans splint2,longsword2,shortsword2,heavy crossbow2; Scouts leather2,longbow2,shortsword2; Guards chain shirt2,shield2,spear2; controller shortsword1,hand crossbow1. Total plate1,splint2,leather2,chain shirt2,greatsword1,longsword2,shortsword5,heavy crossbow3,longbow2,hand crossbow1,spear2,shield2, ammunition uncounted. New mundane pocket money by same prior camp scale genuine batch four officers d6gp4,6,5,1=16gp; four enlisted d6sp3,1,6,2=12sp; consolidated separately under party custody, no automatic V purse posting or sale, supplies/food/cloth ownership unresolved and no invented quantity/value. V retains evidence physically with C assisting; depot originals still in transit to Mara. At~18:10 all command prisoners alive and supervised, P18/controller expected wake18:29,P22 18:30,P21 19:16,P19 19:30,P23 21:02. No interrogation while unconscious, no advance past wake times. P11 offsite unguarded bound1HP last known after failed escape check, no new observed escape/report; depot raid not yet mobilized, porter estimated18:50 arrival, no receipt. Crown300 and1300 contingent on evidence assessment and authenticated chain; new physical evidence strengthens claim, no reward/payment yet. All other facts preserved.",
+        "before": "All eight subdued, three unbound, command records/seal/remittance unacquired.",
+        "after": "All eight under guard in bay, originals recovered and physical crossmatch, current sortie prevented, loot separate, translation and custody decisions pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 355,
+      "chunk_index": 292,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-EVIDENCE-ESCORT-DISPATCH-001.json",
+      "source_blob": "c0193e8165ff22f045cd0b4f14cdd6011dabd015",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-EVIDENCE-ESCORT-DISPATCH-001",
+      "source_checkpoint": "D359-1810-ORSELD-COMMAND-PRISONERS-SECURED-EVIDENCE-CROSSMATCHED-001",
+      "destination_checkpoint": "D359-1815-ORSELD-COMMAND-V-ON-GUARD-COMPANIONS-DISPATCHED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-EVIDENCE-ESCORT-DISPATCH-001",
+        "accepted": true,
+        "evidence": "Exact player 'Secure the evidence and keep the loot. Send Fenar and Cirren out to meet Mara with the evidence and get a guard to come and collect' authorizes transfer of recovered evidence to Cirren's custody for delivery to Mara, companions' departure to arrange lawful guard collection, and V retaining recovered property and supervision of command captives. D359~18:10–18:15. Cirren packs original command Primordial sponsor instructions, Common operational brief, stamped supply remittance, authentic dispatch seal, earlier paired uniforms/depot packing chit, preserved witness/interview accounts and custody receipt in his document case/packs, with discovery context and explicit unverified translation/authentication status; V retains copied route and concise recovery inventory/receipt reference, not invented full certified copies. Depot originals already traveling separately with voluntary porter to Mara, estimated18:50, no receipt yet. F willingly accompanies Cirren; they agree to seek Mara at waystation and ask legitimate Ossent authorities to arrange sufficient armed escort for eight living captives, evidence assessment, equipment transport, and coordinate existing request for toll-fort raid/civilian rescue. No hiring, payment, promise of force size, dispatch, receipt or immediate guard arrival; no direct authority to command Ossent troops. They depart at~18:15 via known 8 trail miles to depot vicinity,12 road miles to former forward camp,6 trail miles to waystation, plan screened detour around occupied depot and safe overnight stop rather than assumed forced march. Ordinary travel estimate26mi, ~13h20 movement before detours/rest, no exact arrival fixed; Mara's separate earlier courier may arrive first. Companions may check intercepted scout's actual location as they pass, not yet observed/recovered. V remains alone at secured command post, actively supervising eight bound disarmed captives in sleeping bay(-30,40); no rest assumed, no prisoner escape or awakening yet, first three due~18:29/18:30. V retains custody of all command recovered equipment plate1 splint2 leather2 chain shirt2 greatsword1 longsword2 shortsword5 heavy crossbow3 longbow2 hand crossbow1 spear2 shield2 and ammunition uncounted, 16gp12sp consolidated separately from personal purse, earlier P11 recovered gear and1sp also separate under V supervision; no sale, stacking money or abandoning property; earlier camp loot remains with Mara. Food/supplies title unresolved. Evidence physically leaves with C/F, no magical delivery. No new rolls, time beyond departure, new encounter or combat/rest recovery. Eight original command enemies subdued; mast intact unmanned; target attack prevented but no new wayhouse warning or depot suppression confirmed. V next decision on solo custody and waiting/activities until return. Owner reconciliation pending.",
+        "before": "All three party members at secured command post with captives, evidence and recovered gear.",
+        "after": "Cirren and Fenar depart carrying evidence for Mara/authorities; V retains loot and supervises eight captives; delivery and guard mobilization pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 356,
+      "chunk_index": 293,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-V-SOLO-PRISONER-INTERVIEWS-001.json",
+      "source_blob": "6c73f9afa3cbf67f87368f20efe3e6cf41ddeb91",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-V-SOLO-PRISONER-INTERVIEWS-001",
+      "source_checkpoint": "D359-1815-ORSELD-COMMAND-V-ON-GUARD-COMPANIONS-DISPATCHED-001",
+      "destination_checkpoint": "D359-2115-ORSELD-COMMAND-V-SOLO-INTERVIEWS-ORIGINAL-CHECKS-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-V-SOLO-PRISONER-INTERVIEWS-001",
+        "accepted": true,
+        "evidence": "Exact player 'V interrogates the prisoners' authorizes individual questioning of all eight existing captives as they awaken; no torture, new promises, release, magic or limited V resource use. D359~18:15–21:15. V stays with captives in sleeping bay, ungags only current interviewee within supervision, restores gags when done, maintains all bindings and separated weapons. Interviews P20/P24 initially, controller/P18/P22 after their known18:29–18:30 natural recovery, P21 after19:16, P19 after19:30, P23 after21:02. Six previously unconscious stable regain1HP at existing times, no new healing/damage. Genuine executed Python secrets batch654c921cf6a1ca940ad063959d8fa318; V Persuasion+7 including Luckstone, no Help/Guidance because companions absent. P20 face13=20/DC16 cooperative, P24 face16=23/DC13 cooperative, controller face2=9/DC18 operational and DC20 sponsor fails, P18 face3=10/DC18 fails, P22 face2=9/DC13 fails, P21 natural20=27/DC13 cooperative, P19 face8=15/DC16 fails, P23 face16=23/DC13 cooperative. Natural20 check not automatic omniscience. P20 confirms deliberate dual-color impersonation and orders received via controller; P21 confirms planned wayhouse attack awaiting provisions, controller communicates with employer; P24/P23 corroborate operation and known command roles. These are additional separate captive accounts consistent with actual Common brief and physical records, not ultimate sponsor identity or independently authenticated approval. Controller refuses further disclosure, says 'You have our papers. What more do you expect me to tell you?' No actual name, new route, order, confession or personal sponsor proof from refused checks. Final proficient Insight d20=10+5=15/DC18 fails to establish concealed motives/omissions; apparent concern about betrayal is impression, not established knowledge. No new V limited feature use; retain original roll totals for immediate player-authorized augmentation (Knack/Commanding Presence/Tactical Assessment/Past Life) if chosen. All eight alive, awake, bound and gagged after questioning, weapons separated, V maintains active guard; no escape attempt or loss adjudicated while watched. No new combat, interrogation of offsite scout, qualifying rest, coin change or reward. V has not received evidence courier or companion/guard response, earlier ETA passed but offsite arrivals and mobilization not yet observed or adjudicated; resolve according to actual elapsed time and route, do not assert delayed delivery or freeze time. Current scene D359~21:15 before daily close, no new provisioning charge yet. Owner reconciliation pending.",
+        "before": "V alone guarding eight prisoners, six stable unconscious and two conscious.",
+        "after": "All awake under guard; four cooperative, four refused; additional corroboration but no new authenticated sponsor; original failed checks available for explicit augmentation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 357,
+      "chunk_index": 294,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001.json",
+      "source_blob": "246ef8d92e349bc72437bc6e6a5c1d3e6789d1d6",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+      "source_checkpoint": "D359-2115-ORSELD-COMMAND-V-SOLO-INTERVIEWS-ORIGINAL-CHECKS-001",
+      "destination_checkpoint": "D359-2115-ORSELD-COMMAND-SOLO-INTERVIEWS-SPONSOR-TESTIMONY-AUGMENTED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Use superiority dice, knack, and past if needed' authorizes immediate augmentation of the five unresolved original D359 solo prisoner interview checks, prioritizing controller sponsor threshold20, commander18, comparative Insight18, southern veteran16, southern scout13; no new d20 rerolls, coercive magic, torture, promises, release, or unrelated expenditure. Original base totals remain controller9, commander10, Insight15, P19 veteran15, P22 scout9. Genuine executed Python secrets receipt batch2a4e405f1eb565923a6a910e89f763d7: controller Commanding Presence d8=3, Knowledge from a Past Life d6=4, successful Psi-Bolstered Knack d6=5 yields9+3+4+5=21, meets DC18 operations and DC20 sponsor testimony. Commander CP d8=2, Knack d6=3 insufficient (not spent/applied), Past Life d6=1 gives10+2+1=13 vs18 fails. Comparative Insight Tactical Assessment d8=5 raises15→20 vs18 succeeds. Southern veteran CP d8=5 raises15→20 vs16 succeeds. Southern scout Knack d6=2 insufficient (not spent/applied), Past Life d6=3 raises9→12 vs13 fails. No second Knack attempt on same check, no reroll or use of failed bonus dice as damage/other bonus. Four superiority dice expended4→0, one successful Psi die4→3, three Past Life uses3→0. No other resource change. Controller's successful testimony explicitly identifies Veyran Service Directorate's western field-operation liaison as source of instructions and funding, with controller responsible for translating those instructions into Hollow Pennant operational orders and quartermaster handling provisions/payment. He acknowledges deliberate alternating Ossent/Crownsunder colors and intended civilian wayhouse attack to provoke mutual retaliation and divert both governments, confirms orders/remittance and actual dispatch seal seized are associated with that liaison's orders, not forged papers of actual Ossent/Crownsunder authorities. He does not establish a specific higher official's personal authorization or claim to have met First Marshal Vask. No invented named liaison or unseen document; evidence consistent with existing prepared command records and actual quartermaster surface-thought clue. P19 southern veteran corroborates field controller as operational authority and that the soldiers knew the wayhouse attack was deliberate false attribution; does not have independent sponsor-level knowledge. Commander and southern scout remain unwilling to disclose more, no force or new interrogation check. Successful comparative Insight20 identifies controller's tendency to minimize his personal culpability and the separation of his actual sponsor-level knowledge from other soldiers' limited knowledge; does not magically establish total truthfulness or secret names. Physical originals already entrusted to Cirren and being transported, testimony complements actual matched seal/remittance/brief and untranscribed Primordial instructions; exact high-level authorization and commission verification remain pending, no final payment or automatic proof of Rhelka/Vask personally ordering specific attacks. Immediate augmentation of already-played interviews at D359~21:15, no extra elapsed travel/wake/escape/custody change. All8 bound living conscious captives remain supervised by V. No offsite receipt, raid or arrival adjudicated. No new rest, injury, coin or other changes. V next decision.",
+        "before": "Five original failed checks, V Sup4 Psi4 Past3, eight captives in custody.",
+        "after": "Controller and veteran cooperate, Insight succeeds; two refusals remain; Sup0 Psi3 Past0, no extra time or custody changes.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/v/v-character.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 358,
+      "chunk_index": 295,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json",
+      "source_blob": "15ed3bc8eb35dfac7cd38e23bba29ce40ef8025a",
+      "request_id": "PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "source_checkpoint": "D359-2115-ORSELD-COMMAND-SOLO-INTERVIEWS-SPONSOR-TESTIMONY-AUGMENTED-001",
+      "destination_checkpoint": "D362-1150-ORSELD-COMMAND-ESCORT-ARRIVED-EIGHT-PRISONERS-HANDED-OVER-001",
+      "event": {
+        "event_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+        "accepted": true,
+        "evidence": "Exact player 'Remain til the team arrives' authorizes V remaining on guard at command site, routine care of prisoners and advancing actual independent companion/Mara/authority operations until team reaches V. D359~21:15 through D362~11:50. V keeps all eight living disarmed bound captives supervised in sleeping bay, provides ordinary water and meals from existing camp stores with gags removed for eating/airway safety, no new injury/escape/healing or interrogation; no invented quantity/value of camp provisions. As Reborn V does not need sleep, and takes three actual uninterrupted four-hour motionless conscious watch periods on nights D359→360, D360→361, D361→362, with all captives secured in view and no strenuous interruption during each period; DM logistical ruling counts each as qualifying wilderness SR and each night one LR unit, no automatic HD recovery or full LR. Standing pre-SR Psi Recovery when missing Psi: each night consumes ready feature to recover exactly1 die, then qualifying SR restores readiness; Psi3→4→5→6, Psi Recovery remains1/1, no new RNG. Recovery uses are recuperative not adventuring expenditure; no Second Wind needed at full48HP. Sup0→4, AS0→1, MP7 and SW1 already ready, HD4/7 unchanged, PastLife0 and freeWhispers0 unchanged; LR0→3/6. D359~18:50 porter delivers actual depot original rehearsal map, paired issue/shipment records and instructions to Mara at waystation; Mara leaves dawn D360 on known4-mile rough road to guard post and reaches duty sergeant~08:40, shows evidence and volunteered porter account (porter remains safe; no forced hire or fees). Duty sergeant coordinates nearby ordinary road patrols rather than invent unlimited troops. Newly adjudicated finite local response: 16 armed personnel (12 Guards,2 Scouts,2 Veterans including leader), assembled D360 afternoon while post retains sufficient staff for existing prisoners; no purchase, hiring charge, new V military authority or instant dispatch. They leave post~16:00 D360, reach waystation~18:40 and overnight. C/F left command18:15 D359, travel ~2h30 first evening. At known trail site recover P11 alive1HP, bound: actual prior escape failed, new meaningful attempt after unguarded time actual RNG e38badf24deda74d8e7f7d4316ee80de natural1+2=3 vs15 fails; no report delivered. C/F supervise P11 and rest overnight in screened location, continue D360 around occupied depot by screened detour, ordinary difficult/road pace, reach former forward camp region by afternoon, take overnight stop. D361 morning meet outbound guard party and Mara on six-mile waystation-camp trail, transfer actual command originals, seal/remittance and earlier witness evidence/custody receipt to Mara for consolidated delivery to competent authorities; C retains document case/custody of originals as supervised evidence until official receipt, Mara arranges safe presentation, no translation or authentication claimed. P11 transferred to lawful watch on D361, new prisoner custody noted separately from eight at command and earlier seven. Mara accompanies guard party with V's two riding horses (one led, both available for later transport), two draft horses and coach with earlier loot remain at waystation under voluntary proprietor supervision, no fee or ownership change. D361~14:30 force arrives at toll-fort after ordinary 8h travel plus stops; actual new surrender demand by Veteran lead with advantage from credible evidence/force, genuine e38badf24deda74d8e7f7d4316ee80de faces6,2 keep6+0=6 vsDC14 fails. Depot leadership refuses, not forced to surrender; watch chooses containment of main roads/visible exits pending reinforcement/safer action to protect four civilian laborers, not a completed siege or total blockade of unseen routes. Twelve remain (10 Guards,1 Scout,1 Veteran); no offscreen battle, death, injury, escape, inventory seizure or new enemy movement established. P11 stays in their lawful custody. Four escort (2 Guards,1 Scout,1 Veteran) with Mara/C/F overnight in screened guard camp and leave D362~06:30, 8 trail miles at1.5mph ~5h20, reach V at command~11:50. Companions independently obtain three qualifying ordinary overnight SRs during D359→360,360→361,361→362; genuine HD batch527544bf0714f86e5f20035f1ddd87aa C d8(6)+3=9 then d8(4)+3 capped1 actual, HP41→51 HD6→4; F d12(4)+2=6 then d12(7)+2 capped4 actual, HP49→59 HD5→3. C CD1→2, slots2/1/1 unchanged, F Rage0/4 and Shift2/3 unchanged, MP6 unchanged; no qualifying full LR. Quiet actual active quest logistics, no unrelated ordinary encounter roll, no forced march, no fabricated background events. At arrival lawful Ossent officer verifies eight prisoners and accepts custody with existing watch restraints and itemized receipt; all alive: P20 2/58,P24 5/11,P18 1/52,controller1/27,P22 1/16,P21 1/16,P19 1/58,P23 1/11; no medical healing since natural recovery. V retains all command loot plus scout recovered gear and coin, not sold or posted to purse, pack horses present but no loading/departure yet. V gives factual oral summary of controller confession to C/Mara/officer, no new check or signed confession fabricated. Command papers/Primordial instructions/Common brief/stamped remittance/dispatch seal/earlier originals physically with Cirren, depot originals with Mara, available for lawful review, no Crown reward paid. D359/360/361 charge established party3 rations and4 horse feed per day exactly once, rations12→3 feed16→4; D362 charge pending, provisions for prisoners separate camp food, guard force self provisioned, no unchosen purchases. Tamsin routine dawn contacts D360–362 per standing directive, no specific financial results invented. P11 no report delivered; remaining depot nine bodies Q/P10/P12 1HP six full fighters last confirmed, four workers, no completed capture. Command defeated, no actual sortie, mast intact unmanned. Target wayhouse2 miles south not separately visited or warned. All other prior facts unchanged. User next decision at D362~11:50 handoff complete, V reunited with party; owner reconciliation pending.",
+        "before": "V supervising eight captives solo, companions and porter in transit.",
+        "after": "V reunited with companions and lawful escort; eight command prisoners handed over, P11 recovered; depot contained but not captured; actual recovery/provision changes recorded.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/cirren/cirren-character.csv",
+          "trackers/csv/fenar/fenar-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 359,
+      "chunk_index": 296,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
+      "source_blob": "0dc371f0ca6e2c2b4074860bdc92845e3fb543c6",
+      "request_id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "source_checkpoint": "D362-1150-ORSELD-COMMAND-ESCORT-ARRIVED-EIGHT-PRISONERS-HANDED-OVER-001",
+      "destination_checkpoint": "D367-0940-ORSAVEN-RETURN-ARRIVAL-001",
+      "event": {
+        "event_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+        "accepted": true,
+        "evidence": "Exact player 'They can handle it let’s head back to orsaven' declines further direct involvement with the ongoing Ossent watch toll-fort containment and authorizes loading recovered gear and returning to Orsaven. D362~11:50–12:30 at captured command post, all previously transferred captives remain under lawful escort custody, V/C/F/Mara load the existing command recovered gear plus P11 seized armor, longbow, shortsword, quiver/uncounted ammunition and coin onto two healthy riding horses as pack animals, distribute loads within ordinary capacity, do not ride laden horses or invent wagon access to command. Command gear exactly plate1 splint2 leather2 chain shirt2 greatsword1 longsword2 shortsword5 heavy crossbow3 longbow2 hand crossbow1 spear2 shield2 ammo uncounted; 16gp12sp plus prior scout1sp retained separate seized coins under V/Mara supervision, no sale or automatic purse posting. Remaining camp supplies/title unresolved, mast intact unmanned. C holds original command instructions/brief/seal/remittance and earlier livery/chit/statements/receipts, Mara holds original depot map/issue/shipment documents available to watch for review/copy; no new transfer to authority or invented certified assessment. Escort returns along established8 trail miles from command to toll-fort vicinity, ~5h20 plus loading/halts, D362 evening. Twelve watch personnel still containing fort, no new battle/surrender observed; four escort retain actual eight captives, P11 already in watch custody. V explicitly leaves operation to authorities; no authority fee, commission payment or guaranteed future raid result. Watch provides routine basic food/water and horse forage for D363 return under existing cooperation; no coin cost or unclaimed loot appropriation, newly adjudicated incidental support. D362 daily charge3 ration/4 feed takes party3/4→0/0 once; D363 day supported by watch in kind, no stock deficit or cash. D362→363 quiet guarded wilderness overnight LR3→4/6. D363 ordinary 12 road miles+6 rough trail miles to waystation (~8h movement), arrive afternoon, Mara loads ALL command and P11 recovered gear onto coach with earlier seized camp loot, two riding horses rejoin two draft horses, all healthy. Eight prisoners remain under escort custody, not V responsibility, watch proceeds toward own post, no later prison admission asserted. Proprietor voluntarily offers fifteen ration-days and twenty animal-days feed as modest gratitude for saved livelihood and ordinary overnight hospitality, accepted as incidental travel support; no prior 80gp promise, cash, new contract, inflated reward or legal condition. D363→364 quiet wilderness overnight LR4→5/6. D364 departure 4 rough miles and16 road miles, D365 24 road miles, D366 24 road miles, D367 final8 road miles, 72 road+4 rough miles total as actual outbound route. Four ordinary travel days, cap2 encounter days. D364 frontier day30/night20; D365–367 ordinary trade road day15/night7. Genuine Python secrets receipt10f5a5303cdbb1fdab92e680b290a078: D364 day97 quiet, night6 triggers, type59 dangerous humanoid group. Fixed regional weighted identity rows prior to draw: 1–20 armed deserters bandits/veteran,21–38 hobgoblin patrol,39–54 goblin hunting party,55–69 gnoll hunters,70–81 independent brigand scouts,82–91 orc hunters,92–100 armed smugglers. Receipt6c9e38cbdd7d2e61321876c6cc1e480f identity47 goblin hunters, actual count d4=1+2=3 from receipt efafdef2b61da26083ad1bfcec4d5152. Three goblin hunters cross a distant trail while pursuing small game; watch detects them and they avoid occupied coach camp, no hostile contact, no initiative, no damage, no pursuit or spend; no lengthy interruption to rest. D364→365 qualifying wilderness overnight LR5→6/6 completes Long Rest dawn365, no double count. V recovers3 fighter d10 HD to7/7 (4d8+3d10), PastLife0→3, freeWhispers0→1, HP48/full other pools remain; C slots2/1/1→4/3/3 HD4→6, CD2; F Rage0→4 Shift2→3 HD3→6, THP0, HP59/full. No pre-rest feature needed. Receipt efafdef2b61da26083ad1bfcec4d5152 D365 day50 night81 quiet, D366 day8 triggers, type1 monster/beast. Context eligible table predeclared: 1–8 giant boar;9–16 ankheg;17–22 giant eagle;23–27 bulette;28–33 aurochs;34–38 deinonychus;39–42 flail snail;43–46 girallon;47–49 giant strider;50–52 gray render;53–55 howler;56–60 giant dragonfly;61–64 giant lynx;65–69 giant ram;70–74 fastieth;75–78 clawfoot;79–82 spotted lion;83–87 giant ox;88–92 owlbear;93–95 displacer beast;96–100 elk herd. Genuine receipt5220fe13614bf27f65745a35b0338086 identity97 elk herd (legacy MM), predeclared herd crossing pasture, coach slows briefly and passes when clear, no hostility or roll of severity/initiative, no damage. Two encounter days meet cap; D366 night check skipped and D367 quiet by cap, no fabricated draws. D365→366 and D366→367 qualifying peaceful wilderness nights LR0→2/6 after previous completion. D364/365/366 consume three rations/four feed each once, 15/20→6/8; D367 daily charge pending at arrival. Routine dawn Tamsin contacts D363–367 per established instruction, no invented specific financial outcomes. D367 late morning (~09:40 based on6:30 departure+2h40 travel+ordinary stops) party and coach/four healthy horses arrive Orsaven. No city expense, sale, translation, commission presentation, Coris reply, diplomatic delivery, or further scene chosen. V retains previous personal purse976gp2sp6cp and separately seized16gp13sp total; consolidated command+messenger gear loaded once, prior forward camp loot unchanged, no new item value. Two earlier commission milestones300+1300 contingent; Coris1100 conditional. Ossent containment still last verified D362 evening; no claim fort captured. V next actionable choice in Orsaven with evidence, gear and all companions. Owner reconciliation pending.",
+        "before": "D362 command post handoff; party depleted provisions, C/F reunited.",
+        "after": "D367 Orsaven arrival with all loot/evidence, full Long Rest D365, subsequent LR2/6, provisions6/8, toll-fort left to watch and outcome unverified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 360,
+      "chunk_index": 297,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001.json",
+      "source_blob": "735fd8899da25221d3ea6d37ad60266a5b38d856",
+      "request_id": "PLAY-REC-D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001",
+      "source_checkpoint": "D367-0940-ORSAVEN-RETURN-ARRIVAL-001",
+      "destination_checkpoint": "D367-1600-ORSAVEN-LOOT-SOLD-INN-BOOKED-CASE-HANDED-OFF-001",
+      "event": {
+        "event_id": "D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001",
+        "accepted": true,
+        "evidence": "Exact player 'First sell our excess equipment Second secure an Inn Third handoff evidence and collect our coin' authorizes ordinary sale of recovered surplus gear, one initial inn booking, presentation/hand-off of relevant frontier evidence and collection of actually payable commission balances, not sale of previously expressly retained plate, equipped/magic items or evidence, new costly contracts or unauthorized disclosure of unrelated private papers. D367~09:40–11:15. Based on D324 verified resale precedent PHB2014 replacement/half-price and negotiated tiers, V keeps the first suit of plate explicitly reserved D356–357 (unequipped); sells remaining complete mundane haul to established Orsaven arms dealers after inspection, Mara Help and Cirren Guidance. Lot plate1×1500, splint3×200, chain shirt5×50, leather6×10, greatsword2×50, longsword3×15, shortsword10×10, heavy crossbow5×50, longbow6×50, hand crossbow1×75, spear5×1, shield5×10; total replacement3335gp, base1667gp5sp; predeclared bulk negotiated DC18=1750,DC23=1850. Genuine executed receipt694dee2b770e610fbd44d05a637a1655: advantage18,13 keep18+Persuasion7+Guidance2=27, meets top tier1850gp, received once, entire listed lot transferred. Ordinary captured quiver/uncounted ammunition included as accessories without separate value; explicitly retained first plate, all personal/equipped/magical items and evidence not sold; no claim dealer buys a magical weapon. V collects separate seized command+messenger16gp13sp into purse once. D367~12:00 Copper Hart Inn accepts usual inclusive 2gp one-night package based on established D324/D347 and D348–353 bookings, two rooms, three non-V meals, four horses and carriage care; V pays2gp, no completed overnight or automatic LR. Final purse 976gp2sp6cp+1850gp+16gp13sp−2gp=2841gp5sp6cp (284156cp); D367 lodging supplies provided in package, no packed ration/feed debit for same day, stocks6/8. D367 afternoon party presents frontier investigation through prior actual Ossent royal correspondence contact using authentic limited credentials and D357/D362 custody receipts. Secretary arranges competent local frontier-security official to receive evidence in person; their official interpreter translates actual already-recovered Primordial instructions in presence of party. Translation confirms Directorate liaison instructions to controller and false attribution objective alongside matching Common briefing, stamped remittance and dispatch seal; does not name higher individual approval or produce new seal/record. Official accepts actual physical case evidence (paired livery, original camp packing chit, depot rehearsal map/issue and shipment records from Mara, command Primordial instructions/Common operational briefing, remittance/dispatch seal and prisoner/witness statements) under written itemized receipt, retains originals as local investigative exhibits; C/V retain authenticated copies/transcript and copies/receipt references to both prisoner handoffs; unrelated Kestrel, ancestry/Coris/estate documents not handed over. Evidence submitted supports both Crown commission milestones for assessment and corroborates local warning, actual route and command neutralization, not a criminal conviction or proof of higher named official's personal authorization. Official notes active containment last known and requests current field report; no capture asserted. Secretary accepts sealed certified evidence packet and claim for 300+1300gp for official forwarding to actual commissioning Crownsunder councillor in Caereth, with request for payment order via legitimate remittance channel to V in Orsaven. No final dispatch/receipt/approval or money yet; Ossent officials cannot pay a foreign commission out of their treasury, no newly invented local paying agent. No acceptance/ratification or dispatch of separate D347 sealed diplomatic counterproposal (uncollected) assumed. Coris follow-up with Mara at existing Exchange/map-room correspondence address, genuine same receipt694dee2b770e610fbd44d05a637a1655 face8, prior D348 bins1–8 no verified reply,9–15 receipt/assessment,16–20 documentary approval/payment instructions. No verified response/payment instruction at checked address, no certainty of loss/refusal of earlier D325/D344 packets. Mara files follow-up request referencing both existing submissions and signed 300/800 milestones, asks for payment instructions via ordinary correspondence, no extra fee or duplicate physical packet, no claim of newly dispatched courier. No 1600/1100 payment or personal loot double-count. No spell slot, limited feature, injury, rest or additional time beyond D367 afternoon. Other ongoing quests, estate, diplomatic, property, magic items and relationships unchanged. Scope: ordinary local official examination and translation newly adjudicated as part of actual presentation, not a previously established translation or already authenticated high-level chain.",
+        "before": "Orsaven arrival, surplus equipment unsold, separate coins, no lodging or commission claim submitted.",
+        "after": "Surplus sold, one plate retained, one night paid, purse2841gp5sp6cp, relevant original evidence receipted locally and certified case forwarded-request accepted; commissions unpaid.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/v/v-inventory.csv",
+          "trackers/csv/cirren/cirren-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 361,
+      "chunk_index": 298,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-RETAINED-PLATE-SOLD-001.json",
+      "source_blob": "52ba09d955b8001f15cc3118d702eaf272ed62c8",
+      "request_id": "PLAY-REC-D367-ORSAVEN-RETAINED-PLATE-SOLD-001",
+      "source_checkpoint": "D367-1600-ORSAVEN-LOOT-SOLD-INN-BOOKED-CASE-HANDED-OFF-001",
+      "destination_checkpoint": "D367-1625-ORSAVEN-ALL-CAPTURED-EQUIPMENT-SOLD-001",
+      "event": {
+        "event_id": "D367-ORSAVEN-RETAINED-PLATE-SOLD-001",
+        "accepted": true,
+        "evidence": "Exact player 'sell the other plate too' authorizes selling the one previously expressly retained mundane captured plate suit, unequipped, from the earlier D356 forward-camp haul. D367~16:00–16:25 return to established Orsaven arms dealer. Previous D367 negotiated bulk sale 1850gp for3335gp replacement (55.47% of list) established same-day favorable used-gear rate; dealer inspects remaining serviceable suit (2014 PHB replacement1500gp, baseline750gp) and offers830gp, rounded slightly down from same negotiated proportion, accepted under explicit sell instruction. This is a new mundane price determination using prior successful negotiation, not a reroll or guaranteed universal tariff. One retained plate transferred and full830gp actually received once. V purse2841gp5sp6cp→3671gp5sp6cp (284156→367156cp). No remaining captured gear, no personal/magic/equipped item sold, no AC change. All other resources, lodging, evidence/custody, pending commissions and prior quest/estate facts unchanged. No new overnight, commission payment, or additional purchases.",
+        "before": "One retained captured plate, purse2841gp5sp6cp.",
+        "after": "Final plate sold830gp, purse3671gp5sp6cp, all captured gear sold.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 362,
+      "chunk_index": 299,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001.json",
+      "source_blob": "63635d14369f98d342f3e978284d2b42c794450d",
+      "request_id": "PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001",
+      "source_checkpoint": "D367-1625-ORSAVEN-ALL-CAPTURED-EQUIPMENT-SOLD-001",
+      "destination_checkpoint": "D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001",
+      "event": {
+        "event_id": "D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001",
+        "accepted": true,
+        "evidence": "Confirmed specialist availability roll56, accepts same450gp commission terms,150gp paid once,300gp due delivery target395.",
+        "before": "Indicative prior quote, no order, purse3671gp5sp6cp.",
+        "after": "Unique accepted maker order, purse3521gp5sp6cp, no item delivery.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/stock.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 363,
+      "chunk_index": 299,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001.json",
+      "source_blob": "63635d14369f98d342f3e978284d2b42c794450d",
+      "request_id": "PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001",
+      "source_checkpoint": "D367-1625-ORSAVEN-ALL-CAPTURED-EQUIPMENT-SOLD-001",
+      "destination_checkpoint": "D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001",
+      "event": {
+        "event_id": "D367-ORSAVEN-RARE-ESTATE-ARMS-CONSIGNMENTS-001",
+        "accepted": true,
+        "evidence": "Actual successful broker/arms inquiries totals27 and19 uncover three distinct owner-authorized local offers with stable lot IDs and terms in source_evidence; no purchase, no unassigned package activation.",
+        "before": "No live rare offers in inspected Orsaven stock.",
+        "after": "Cloak3400, Ring3000, Dagger2850 ready sale offers, review suggested388, no hold or spend.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/stock.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 364,
+      "chunk_index": 300,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001.json",
+      "source_blob": "8d53e3c4f26d15ace3aa5c101d3bdab2ae4dd3df",
+      "request_id": "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001",
+      "source_checkpoint": "D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001",
+      "destination_checkpoint": "D368-1100-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-PENDING-001",
+      "event": {
+        "event_id": "D368-CIRREN-TOBIN-THIRD-LETTER-MEETING-INVITATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Let’s see if Tobin has sent anything, then I want to investigate what teleportation magic is available in this world. Maybe we can figure out a way to fast travel to my ancestral seat and the major cities' authorizes checking existing private family correspondence and researching actual magical transport, not buying magic, hiring a caster, committing to construction, disclosing protected family address or traveling. D367→368 quiet prepaid Copper Hart secure town overnight; LR2→4/6, no new full LR, all resources already full, D367 meals/feed included; dawn Tamsin routine contact D368 per standing order, no invented substantive reply. D368 morning direct visit to established Sabine Okoro's Concord office. Prior D324 actual second private letter to Cirren allowed further correspondence but no meeting, no verified later outgoing letter. 44 elapsed days, independent new correspondence decision predeclared d20 1–8 none,9–16 personal update,17–20 voluntary meeting invitation. Genuine Python secrets receipt2209765d2077f00cd0aa042575449256 face17; Sabine has actual new sealed third private Tobin letter received through confidential family channel, hands to Cirren, who privately reads and voluntarily shares that Tobin himself offers an in-person meeting. He intends to arrange through Sabine with son's consent, not a booked meeting, reconciliation, address disclosure, Liora attendance, new outgoing dispatch or commitment by V. Original belongs to Cirren. No new payment. Subsequent D368 research through Orsaven learned/commercial contacts and existing world/politics/institutions-wardens.md Correspondence (loose magical scholarly exchange, no central academy) and languages-magic-trade.md (finite reserves, specialist capacity, rare expensive magical services). Basic 2014 transport theory researched from ordinary learned sources with Cirren and Mara: Teleportation Circle 5th level, 50gp consumed material per casting, known same-plane permanent destination sequence, new permanent circle same place daily one year (campaign 360-day year =18000gp materials alone, require genuinely sustainable consecutive daily caster capacity, not self-activating two-way doorway); Teleport 7th level caster+up to8 willing creatures within range, same-plane, on-target with known permanent sequence or physical associated object taken from actual destination within last6 months, else familiarity table risk, object-only option not same as carriage+passengers; Transport via Plants 6th-level druid, suitable known destination plant; Word of Recall 6th cleric, up to5 companions, previously designated deity-linked sanctuary, Cirren Cleric6 cannot cast and deity/site qualification unresolved; Helm of Teleportation rare attunement, 3 charges casts Teleport using1, 2014 standard dawn1d3, actual piece and applicability of NPC/item recharge infrastructure to any offered piece to be checked before purchase, no stock found or recharge rule changed. Verified legacy PHB/DMG references: https://www.dndbeyond.com/spells/2276-teleportation-circle ; https://www.dndbeyond.com/spells/2275-teleport ; https://www.dndbeyond.com/spells/2282-transport-via-plants ; https://www.dndbeyond.com/spells/2304-word-of-recall ; https://www.dndbeyond.com/sources/dnd/basic-rules-2014/magic-items . Actual local introduction/access inquiry with meaningful Mara Help and Cirren Guidance, V Persuasion+7 advantage, predeclared DC12 qualified Correspondence teacher, DC17 firsthand circle access, DC22 credible high-level specialist/reusable item lead. Same genuine batch faces1,3 keep3+7+1=11; all thresholds fail, learned theory not contingent on private introduction; no named caster, city circle/route/sigil, offered teleport fee, available helm, commission, or authorization established. No reroll or limited V feature spent. V may authorize immediate eligible original-check augmentation. Existing ancestral site survey D342 no confirmed teleportation circle, surviving western vestibule structurally uncertified, stone guardians neutral only to unarmed entry, legal recovery grant conditional, no automatic teleport bypass or physical associated object confirmed. Suggest investigate existing safe local circle access and transport specialist first, targeted Helm sourcing, properly authorized safe site sample and survey for future permanent destination; these are recommendations, not played commitments. No new property, money transfer, magical transport or plot clue. D368~11:00 party in Orsaven after morning inquiries, no further lodging paid or full day charge. Existing Serpent Dart order target395 balance300, three rare offers unpurchased, prior evidence/reward statuses unchanged.",
+        "before": "Tobin last confirmed D324 willingness to continue letters, no meeting.",
+        "after": "Third sealed letter received, voluntary meeting invitation; private correspondence and arrangement pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/cirren/cirren-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 365,
+      "chunk_index": 300,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001.json",
+      "source_blob": "8d53e3c4f26d15ace3aa5c101d3bdab2ae4dd3df",
+      "request_id": "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001",
+      "source_checkpoint": "D367-1800-ORSAVEN-SERPENT-DART-ORDER-RARE-OFFERS-001",
+      "destination_checkpoint": "D368-1100-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-PENDING-001",
+      "event": {
+        "event_id": "D368-ORSAVEN-TELEPORTATION-RESEARCH-INITIAL-INQUIRY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Let’s see if Tobin has sent anything, then I want to investigate what teleportation magic is available in this world. Maybe we can figure out a way to fast travel to my ancestral seat and the major cities' authorizes checking existing private family correspondence and researching actual magical transport, not buying magic, hiring a caster, committing to construction, disclosing protected family address or traveling. D367→368 quiet prepaid Copper Hart secure town overnight; LR2→4/6, no new full LR, all resources already full, D367 meals/feed included; dawn Tamsin routine contact D368 per standing order, no invented substantive reply. D368 morning direct visit to established Sabine Okoro's Concord office. Prior D324 actual second private letter to Cirren allowed further correspondence but no meeting, no verified later outgoing letter. 44 elapsed days, independent new correspondence decision predeclared d20 1–8 none,9–16 personal update,17–20 voluntary meeting invitation. Genuine Python secrets receipt2209765d2077f00cd0aa042575449256 face17; Sabine has actual new sealed third private Tobin letter received through confidential family channel, hands to Cirren, who privately reads and voluntarily shares that Tobin himself offers an in-person meeting. He intends to arrange through Sabine with son's consent, not a booked meeting, reconciliation, address disclosure, Liora attendance, new outgoing dispatch or commitment by V. Original belongs to Cirren. No new payment. Subsequent D368 research through Orsaven learned/commercial contacts and existing world/politics/institutions-wardens.md Correspondence (loose magical scholarly exchange, no central academy) and languages-magic-trade.md (finite reserves, specialist capacity, rare expensive magical services). Basic 2014 transport theory researched from ordinary learned sources with Cirren and Mara: Teleportation Circle 5th level, 50gp consumed material per casting, known same-plane permanent destination sequence, new permanent circle same place daily one year (campaign 360-day year =18000gp materials alone, require genuinely sustainable consecutive daily caster capacity, not self-activating two-way doorway); Teleport 7th level caster+up to8 willing creatures within range, same-plane, on-target with known permanent sequence or physical associated object taken from actual destination within last6 months, else familiarity table risk, object-only option not same as carriage+passengers; Transport via Plants 6th-level druid, suitable known destination plant; Word of Recall 6th cleric, up to5 companions, previously designated deity-linked sanctuary, Cirren Cleric6 cannot cast and deity/site qualification unresolved; Helm of Teleportation rare attunement, 3 charges casts Teleport using1, 2014 standard dawn1d3, actual piece and applicability of NPC/item recharge infrastructure to any offered piece to be checked before purchase, no stock found or recharge rule changed. Verified legacy PHB/DMG references: https://www.dndbeyond.com/spells/2276-teleportation-circle ; https://www.dndbeyond.com/spells/2275-teleport ; https://www.dndbeyond.com/spells/2282-transport-via-plants ; https://www.dndbeyond.com/spells/2304-word-of-recall ; https://www.dndbeyond.com/sources/dnd/basic-rules-2014/magic-items . Actual local introduction/access inquiry with meaningful Mara Help and Cirren Guidance, V Persuasion+7 advantage, predeclared DC12 qualified Correspondence teacher, DC17 firsthand circle access, DC22 credible high-level specialist/reusable item lead. Same genuine batch faces1,3 keep3+7+1=11; all thresholds fail, learned theory not contingent on private introduction; no named caster, city circle/route/sigil, offered teleport fee, available helm, commission, or authorization established. No reroll or limited V feature spent. V may authorize immediate eligible original-check augmentation. Existing ancestral site survey D342 no confirmed teleportation circle, surviving western vestibule structurally uncertified, stone guardians neutral only to unarmed entry, legal recovery grant conditional, no automatic teleport bypass or physical associated object confirmed. Suggest investigate existing safe local circle access and transport specialist first, targeted Helm sourcing, properly authorized safe site sample and survey for future permanent destination; these are recommendations, not played commitments. No new property, money transfer, magical transport or plot clue. D368~11:00 party in Orsaven after morning inquiries, no further lodging paid or full day charge. Existing Serpent Dart order target395 balance300, three rare offers unpurchased, prior evidence/reward statuses unchanged.",
+        "before": "No confirmed local magic transport research.",
+        "after": "Basic 2014 theory researched, introduction check 11 fails, no local practitioner/sigil/offer confirmed; possible augmentation pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 366,
+      "chunk_index": 301,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001.json",
+      "source_blob": "84cad6352cb8b389ae43513fd89f3e79b1e8106d",
+      "request_id": "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-RESPONSE-AND-HELM-SOURCING-INTENT-001",
+      "source_checkpoint": "D368-1100-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-PENDING-001",
+      "destination_checkpoint": "D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001",
+      "event": {
+        "event_id": "D368-CIRREN-TOBIN-INVITATION-RESPONSE-RELAY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Helm of Teleportation is likely what we need. Let’s try in another city when we go. In the meantime we pursue Tobin.' declines augmentation/further local teleportation inquiry for now and establishes targeted future city inquiry for an original available Helm of Teleportation, not an order, reserve, purchase, guaranteed stock or travel destination. D368~11:00–11:40 party returns to Sabine's established Concord office. Cirren independently writes a private sealed response to actual Tobin invitation, accepts willingness to meet and proposes Sabine's neutral office with an initial father-son conversation subject to Tobin's preferences; Sabine voluntarily accepts physical reply in forwarding custody through existing trusted confidential family channel and agrees to arrange, no address disclosed, no new fee, no claimed delivery, confirmed date, venue acceptance by Tobin or attendance yet. Cirren asks V whether V would accompany him to the eventual meeting and remain nearby while the first conversation stays private. Mara and Fenar respect the family boundary; V's reply not chosen. No social roll needed for willing ordinary response and Sabine's agreed relay, no pressure/guarantee of forgiveness or reconciliation. Current family outline prep/dm-only/dm-cirren-family-mentor.md read, no forced extra quest, private letter text not revealed. All prior resources, property, quests, offers, evidence/commission statuses preserved, no new purchase, travel or paid night.",
+        "before": "Tobin invitation received, Cirren intends reply.",
+        "after": "Cirren reply in Sabine custody for confidential forwarding, actual meeting pending. Future helm search intent recorded.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/cirren/cirren-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 367,
+      "chunk_index": 302,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
+      "source_blob": "da0682a2b277fb4a532bd94a4634bcf116a630f2",
+      "request_id": "PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001",
+      "source_checkpoint": "D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001",
+      "destination_checkpoint": "D368-1500-ORSAVEN-STEWARD-ELARA-CORRESPONDENCE-FORWARDED-001",
+      "event": {
+        "event_id": "D368-CIRREN-V-COMPANY-ACCEPTED-001",
+        "accepted": true,
+        "evidence": "Player exact 'Yes my friend' agrees to accompany Cirren and remain nearby for actual future meeting.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md"
+        ],
+        "before": "Cirren response held by Sabine",
+        "after": "Player exact 'Yes my friend' agrees to accompany Cirren and remain nearby for actual future meeting."
+      }
+    },
+    {
+      "sequence": 368,
+      "chunk_index": 302,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
+      "source_blob": "da0682a2b277fb4a532bd94a4634bcf116a630f2",
+      "request_id": "PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001",
+      "source_checkpoint": "D368-1140-ORSAVEN-TOBIN-RESPONSE-SABINE-FORWARDING-PENDING-001",
+      "destination_checkpoint": "D368-1500-ORSAVEN-STEWARD-ELARA-CORRESPONDENCE-FORWARDED-001",
+      "event": {
+        "event_id": "D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001",
+        "accepted": true,
+        "evidence": "Exact intervening player 'Yes my friend' accepts Cirren's request to accompany him when his son Tobin's meeting happens and remain nearby for private father-son conversation; no meeting date, venue consent or delivery of response yet. Player then asks 'When should we expect the meet to happen? should we stay in Orsaven in the meanwhile?' accepts recommendation 'Ok then lets write to all of my stewards and Elara, updating them and checking in appropriately. Ask Mara and Fenar to write to Elara too.' This authorizes staying locally through the planning window Day371 and ordinary written household correspondence, not any new capital contribution, coercion or guarantee of reply. D368~11:40–15:00: party returns to established Copper Hart, books and pays three further nights D368→369,369→370,370→371 at accepted established inclusive2gp/night =6gp covering two rooms, three non-V meals, coach/four-horse care; no overnight elapsed yet, D368 packed provisions not charged when actual inn provision applies. Sabine can notify at inn when actual reply received; estimate three days is not a confirmed appointment. V and Mara prepare four addressed steward letters and one personal Elara packet, no unrelated sensitive exhibit disclosure. Tamsin Brack (Blackthorn): V/party safe after successfully disrupting Hollow Pennant command, evidence submitted, returning to Orsaven; ask actual quarry/mill production, contracts, sales/net operating income, liabilities/payroll/tax and repair/habitation status, Rusk/Torren recruitment follow-through and material problems; ordinary daily business/previous standing authorities continue. Meret Halwick (Miregate, Reedbed, Old Distributary Fort): ask site-by-site real collected revenues, expenses/net profitability, cash/obligations and sustainable customer acquisition, mill/storage/berth/boat-repair/handling, agricultural and safe freight progress, fort duty arrangements; continue already authorized active outreach/development daily, no new spending authorization or invented receipt. Hessa Marr (Silverward, joint ancestral development): ask mine, town/property survey, safe access, jobs/markets, restoration progress, inspector/grant/deed results, lawful rights and cash requirements; coordinate with Voss, report actual work/results. Aldren Voss (Western Customs Tower and joint ancestral development): ask actual collections under adopted local tax policy, cash and liabilities, security/passage/services, restitution and voluntary commercial introductions, agreed coordination of seat restoration and legal/safety survey; continue existing mandate. Both Hessa/Voss asked to note any evidence of old teleportation facilities during already authorized safe noninvasive survey and report findings/feasibility, not presume a circle, override guardians, hire a high-level caster, commission works, excavate or allocate new money. No new site conditions adjudicated. Elara Rethwyn: personal message of V's affection, wellbeing of all companions, successful disruption of false-flag cell, safe return to Orsaven, evidence passed to Ossent and Crown claim forwarded for assessment, remaining in town temporarily for Cirren's voluntary family meeting, hopes to reunite; ask how she is personally, her household/manor, any developments on House cooperation and reciprocal frontier diplomacy, and what she wishes/needs. Distinguish actual prior evidence submission from confirmation of payment/foreign treaty; separate sealed diplomatic counterproposal not collected or forwarded as part of personal letter. No full classified exhibits, private Tobin letter/address or financial guarantees sent. Mara independently willingly writes personal affectionate update to Elara, asks how her affairs/health are and looks forward to seeing her; Fenar independently willingly writes a shorter affectionate playful personal letter in third-person voice, asking how Elara is and hoping to meet again. Exact private content not prescribed or read by V, no new relationship commitment. Both sealed companion letters enclosed in same Elara packet with V's letter. Five sealed addressed packets accepted in actual outgoing forwarding custody through established Orsaven Exchange correspondence contact/partner carriers: Tamsin through Tarnford (use supported destination-homed pigeon/relay where available, usual planning2–3 days); Meret via existing Miregate River Reaches local commercial correspondence; Hessa and Voss separately via Silverward/tower branch regular carrier/relay; Elara care of established House Rethwyn Caereth correspondent, priority supported pigeon relays where available and onward ordinary carrier. No arbitrary universal pigeon routes, confirmed release or same-day delivery, receipt, substantive response or estate outcomes asserted. New ordinary bundled forwarding quote2gp for the five sealed lightweight packets, paid once under explicit correspondence instruction, DM-adjudicated reasonable local rate, not fixed historical tariff; prior D3442gp carrier precedent. Mara retains outgoing dispatch references and V copies/summary of own business letters; private personal originals only outgoing, no forced private content disclosure. Cost 6gp accommodation+2gp correspondence, purse3521gp5sp6cp→3513gp5sp6cp. Dawn Tamsin368 already accounted; no second activation of same Sending Stones, no use of Meret pair or spell slots. No new rest, resources, magical purchases, physical travel outside Orsaven, or advances to day371. Actual Tobin reply/meeting pending; continue city play. Owner reconciliation pending.",
+        "before": "Cirren response held by Sabine; purse3521gp5sp6cp; no D368 onward lodging or household letters sent.",
+        "after": "Five addressed packets with established forwarding contacts; three nights prepaid; purse3513gp5sp6cp; replies and meeting pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 369,
+      "chunk_index": 303,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001.json",
+      "source_blob": "36a18a8fe6f9d1763eb2bfaa3a124028f95c65c0",
+      "request_id": "PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001",
+      "source_checkpoint": "D368-1500-ORSAVEN-STEWARD-ELARA-CORRESPONDENCE-FORWARDED-001",
+      "destination_checkpoint": "D368-1710-ORSAVEN-SURPLUS-SOLD-VALUABLES-APPRAISED-001",
+      "event": {
+        "event_id": "D368-CIRREN-MUNDANE-SHIELD-SALE-001",
+        "accepted": true,
+        "evidence": "Cirren consents to sale of his unique original ordinary unequipped shield, dealer pays5gp to Cirren. No change to V purse or any AC.",
+        "before": "Cirren old shield1 unequipped",
+        "after": "Cirren old shield0; personal coin receipt5gp",
+        "owner_paths": [
+          "trackers/csv/cirren/cirren-inventory.csv",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 370,
+      "chunk_index": 303,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001.json",
+      "source_blob": "36a18a8fe6f9d1763eb2bfaa3a124028f95c65c0",
+      "request_id": "PLAY-REC-D368-ORSAVEN-SURPLUS-SHIELD-SALE-VALUABLES-APPRAISAL-001",
+      "source_checkpoint": "D368-1500-ORSAVEN-STEWARD-ELARA-CORRESPONDENCE-FORWARDED-001",
+      "destination_checkpoint": "D368-1710-ORSAVEN-SURPLUS-SOLD-VALUABLES-APPRAISED-001",
+      "event": {
+        "event_id": "D368-SILVERWARD-COFFER-APPRAISAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'lets sell our equipement we do not need, and appraise our valuables' authorizes routine surplus equipment disposal with companion consent and appraising retained valuables, not selling valuable magic, personal gifts, archives, evidence or historical coffer contents. D368~15:00–17:10 Orsaven, party reviews live inventory baselines, data/characters/events.csv and latest accepted recovery. Prior D315 sale 65gp (peryton parts55+small red gemstone10), D316 corrected sale275gp (3 garnets,2 amber,silver brooch,2 silver trade bars,ornate silver key,military insignia,captain signet), D324 road loot185gp, and D367 captured arms1850+830=2680gp already completed and included, not sold again. D337 Derro equipment/10gp46sp was discovered but expressly remained unclaimed at D338 departure; no inventory or sale. D331 portable historic travel coffer, old coins metal-equivalent180gp and nonmagical keepsakes, two incised metal leaves and lidded ceramic container placed in Mara custody; D341 temporarily secured in V coach during foot expedition, D344–347 coach and Mara reunited, no recorded disposition; carry original assemblage. Cirren independently consents to sell only his original unequipped ordinary shield replaced by Shield +1 on D324; armorer pays ordinary PHB half-price5gp, physical transfer, proceeds belong to Cirren, not V's purse, no duplicate sale of V's equipped shield, no AC change. Cirren retains practical tools, spell components and magic equipment; Fenar retains mechanical greataxe, two handaxes/four javelins and armor, no new sale or gear loss. V retains all useful gear, supplies, horses and coach; no confirmed other unneeded personal gear requiring liquidation. At established Ninth Shelf/Quillan antiquarian contact, Mara voluntarily presents only historic coffer's ordinary old coins and nonmagical keepsakes for a non-destructive private appraisal, retains records/metal leaves/container and provenance details not required for ordinary assessment, no A-04 exposure. DM adjudicates ordinary qualified valuation: coin group fair collectible estimate250gp (includes prior180gp recoverable metal equivalent, not additive), historic coffer and keepsake group25gp, combined275gp indicative collectible market value, no named exact counts/materials or new historical claims invented, not a guaranteed buyer/offer. Quillan offers ordinary no-charge appraisal for returning customer; no fee, sale or transfer, original items stay Mara's custody. Mara retains sentimental gift coins, House papers and nonpriced research artifacts; no assessment of A-04 as saleable property or unique inherited sword. Existing magic gear reference values from original documented purchases, not cash offers: V Cloak of Protection500, Luckstone375, Galepierce130, Clockwork Amulet50, Rope of Mending28, sealed Pixie Dust145, Hadiya Handy Quill420, Weaving Wasp Needles pair360, two functional Sending Stone pairs200+350 including remote partners (combined V network/reference2558gp). Cirren +1 Shield385, Boots of Elvenkind245, plus reserved diamond300, pearl min100, augury focus min25 kept for casting. Fenar Insignia of Claws330, breastplate340 original price (mundane separate). Team owned magic items reference total3518gp excluding mundane, components, artifacts, undelivered Serpent Dart and unpurchased rare items; these are recorded acquisition-price estimates, not fresh binding market appraisals. All actual V purse remains3513gp5sp6cp; no appraisal added to cash, no purchase or slot expenditure. Outstanding legacy salvage custody unresolved (old conduits, control fittings, separate signets), do not assert inspected or price unidentified/unverified material. No new private knowledge disclosure to merchants, no gratuitous title-clearance quest. Sabine/Tobin and estate replies pending, no night or new travel.",
+        "before": "D331 old coin metal estimate180gp; keepsakes unappraised",
+        "after": "Coins250gp collectible appraisal, coffer/keepsakes25gp; all retained with Mara, zero cash effect",
+        "owner_paths": [
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 371,
+      "chunk_index": 304,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-ANCIENT-COINS-SALE-MARA-KEEPSAKE-001.json",
+      "source_blob": "df86cc9f2b546dcf1d7bfed4298d2f0ea0989251",
+      "request_id": "PLAY-REC-D368-ORSAVEN-ANCIENT-COINS-SALE-MARA-KEEPSAKE-001",
+      "source_checkpoint": "D368-1710-ORSAVEN-SURPLUS-SOLD-VALUABLES-APPRAISED-001",
+      "destination_checkpoint": "D368-1730-ORSAVEN-ANCIENT-COINS-SOLD-MARA-GIFT-001",
+      "event": {
+        "event_id": "D368-SILVERWARD-ANCIENT-COINS-SALE-MARA-GIFT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Sell the ancient coins except 1 for Mara' authorizes sale of the remaining D331 Silverward historical coffer coin collection except one coin gifted to Mara, not sale of coffer, other keepsakes, original documents or Mara's two prior gifted coins. D368~17:10–17:30 Orsaven, Mara selects one ordinary historical coin willingly; local antiquarian Quillan values it at5gp as part of already appraised250gp coin collection, consistent with comparable ancient North Thorn silver coin sale at5gp each; newly adjudicated individual appraisal, no assertion of exact previously unrecorded collection count or denomination. Buyer agrees full remaining245gp collectible valuation and receives all other coins from this specific collection, pays245gp to V once. No additional bargaining requested or contested check, no fee, no fabricated official title finding, no disclosure of unrelated private provenance or artifacts. V personally gifts the single reserved coin to Mara, now her own third distinct gifted historical coin (prior Eastwatch and North Thorn gifts retained), not one of V's liquid assets. Coffer and nonmagical keepsakes group appraised25gp remains intact in Mara's custodial care, two metal leaves/ceramic container and other archival evidence retained. D331 original group metal estimate180gp included in250gp appraisal, not additional proceeds. Personal purse3513gp5sp6cp→3758gp5sp6cp (+24500cp, 351356→375856cp); no other financial, equipment, rest, quest or custody changes.",
+        "before": "Original historical coin lot250gp appraised in Mara custody; V purse3513gp5sp6cp.",
+        "after": "Remaining collection sold245gp, one coin gifted Mara5gp appraised, V purse3758gp5sp6cp. Coffer/keepsakes and records preserved.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 372,
+      "chunk_index": 305,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001.json",
+      "source_blob": "9f3b6c70b4f43742b52b396ea27cfbb8d1f269af",
+      "request_id": "PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001",
+      "source_checkpoint": "D368-1730-ORSAVEN-ANCIENT-COINS-SOLD-MARA-GIFT-001",
+      "destination_checkpoint": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+      "event": {
+        "event_id": "D368-SW-AS-CAPITAL-REMIT-1000-001",
+        "accepted": true,
+        "evidence": "1000gp funded draft accepted in Exchange forwarding custody for Hessa; actual V debit100000cp once, no fee; receipt by Hessa pending.",
+        "before": "V purse3758gp5sp6cp",
+        "after": "V purse2758gp5sp6cp; remittance principal1000gp in transit.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "data/estate/events.csv",
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 373,
+      "chunk_index": 305,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001.json",
+      "source_blob": "9f3b6c70b4f43742b52b396ea27cfbb8d1f269af",
+      "request_id": "PLAY-REC-D368-ORSAVEN-SILVERWARD-1000GP-SHARED-RESTORATION-FUND-001",
+      "source_checkpoint": "D368-1730-ORSAVEN-ANCIENT-COINS-SOLD-MARA-GIFT-001",
+      "destination_checkpoint": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+      "event": {
+        "event_id": "D368-HESSA-SW-AS-SHARED-FUNDS-RULING-001",
+        "accepted": true,
+        "evidence": "Exact user 'She can mix it, all her coin can be used for both Silverward and the ancestorial seat' overrides ringfencing for these two properties. Actual expenses/revenues separately attributed; no double-counting or authority over other funds.",
+        "before": "Silverward startup and seat restoration funding restricted to prior separate designated scopes.",
+        "after": "Hessa's available Silverward and seat funds fully interchangeable under standing mandate; all actual obligations and funding gates remain.",
+        "owner_paths": [
+          "campaign/continuity/rules-estate-economy.md",
+          "data/estate/README.md",
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 374,
+      "chunk_index": 306,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
+      "source_blob": "7fff335f5087c70900a78b268a3fac496e5b4326",
+      "request_id": "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
+      "source_checkpoint": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+      "destination_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+      "event": {
+        "event_id": "D369-COPPER-HART-LONG-REST-COMPLETE-001",
+        "accepted": true,
+        "evidence": "Prepaid secure town night completes full long rest; LR4+2=6 reset0; party already fully recovered.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ],
+        "before": "LR4/6→6/6",
+        "after": "completes LR at dawn then resets 0/6; V/C/F all HP, HD and resources already full, no new recovery beyond completion"
+      }
+    },
+    {
+      "sequence": 375,
+      "chunk_index": 306,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
+      "source_blob": "7fff335f5087c70900a78b268a3fac496e5b4326",
+      "request_id": "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
+      "source_checkpoint": "D368-1800-ORSAVEN-SILVERWARD-1000GP-SHARED-FUND-REMITTANCE-001",
+      "destination_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+      "event": {
+        "event_id": "D369-ORSAVEN-CROWN-ESTATE-PRIORITY-ASSIGNMENT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets go see if I can get inspections and all the boring official estate stuff moved up and prioritized' authorizes ordinary overnight at prepaid Copper Hart and next morning visit to existing Orsaven royal land-records office seeking expedited processing of D326/D347 conditional hereditary recovery grants for Silverward, western customs tower, ancestral seat and associated land/resource/access rights. D368→369 quiet secure city overnight, LR4/6→6/6 completes LR at dawn then resets 0/6; V/C/F all HP, HD and resources already full, no new recovery beyond completion, meals/horse care in prepaid booking, no extra personal expense or ration/feed draw, dawn Tamsin contact accounted per standing rule, no particular reply. D369~09:00–11:00 Mara helps present existing grants, survey material and new D368 1000gp funded restoration draft (receipt not yet confirmed), Cirren proactive Guidance. Source D347 grant recovery record and D368 estate results HANDOFF-D338/HANDOFF-D344 confirm Silverward engineer booked D369 at12gp payable after actual report; no Crown completed survey/inspection report known as of elapsed D368. Genuine Python secrets receipt878be88cccfaa8c986d2adb71f99a730: predeclared independent existing circuit status d20 face4 (1–6 delayed dispatch,7–14 on circuit,15–20 preliminary notes returned but not certified); registrar confirms original survey dispatch delayed by competing Crown work, no completed survey or deeds to claim. V priority negotiation advantage14,14+Persuasion7+Guidance3=24 succeeds DC12 tracked case lead, DC16 priority coordinated dates and independent safe parcel acceptance, DC20 parallel rights review, earliest safe release and direct steward reporting. Competent land-disposition officer elevates same existing circuit to Crown priority and issues actual written priority assignment to send surveyor/condition inspector today; planned departure afternoon D369 not actual observed journey or guaranteed arrival. Existing ~3-day route supports estimated Silverward arrival/inspection D372–373, dependent on actual travel and access. Ancestral seat inspection next as safe access permits, 24 terrain miles from Silverward, western customs tower verification expedited with Voss via competent local official if feasible or existing circuit; concrete schedule/report due on actual field route, no fabricated completion or independent second team guaranteed. Registry concurrently researches surrounding parcels, mineral, quarry, woodland, road/easement rights; accepts each qualifying property independently rather than waiting for entire restoration/circuit. Incorporate qualified Silverward engineer's actual D369 findings when produced, no redundant inspection mandate, do not equate structural hall test with Crown parcel/title review. Existing terms remain: zero price/bond, no full reconstruction required, actual parcel/title availability and safe secured or appropriately isolated hazards, access and existing resident/public rights, no monopoly or mineral franchise presumed. Registrar assigns single office lead and direct coordination with Hessa/Voss, prioritizes written decision/report via existing communication; V not required to attend routine inspection or reapply. No fees, bribes, new funding or formal title certification today. Earlier Hessa shared-fund ruling and 1000gp in transit remain effective, no duplicated contribution or assumed Hessa receipt. D369 estate engineer/payroll/collection outcomes remain actual-condition dependent, request scoped handoff for time-eligible execution only. Tobin meeting/reply not yet observed. Current D369~11:00 Orsaven, all prior state preserved except real LR and priority authorization.",
+        "before": "Conditional grants and uncompleted ordinary Crown circuit.",
+        "after": "Formal priority order for departure today, independent decisions and parallel registry review; actual travel, inspection, rights and deeds pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 376,
+      "chunk_index": 307,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+      "request_id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
+      "source_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+      "destination_checkpoint": "D369-1215-ORSAVEN-BILATERAL-INVITATION-FORWARDING-DECISION-001",
+      "event": {
+        "event_id": "D363-ORSELD-DEPOT-RENEWED-DEMAND-FIELD-REPORT-001",
+        "accepted": true,
+        "evidence": "Existing lead watch Veteran renews demand on actual field-command capture; 8/DC14 and below civilian release threshold10, fort remains occupied, observed no further casualties. Dated report conveyed by returning escort to post and ordinary courier, received D368, revealed D369.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ],
+        "before": "last confirmed D362 evening positions",
+        "after": "Existing lead watch Veteran renews demand on actual field-command capture; 8/DC14 and below civilian release threshold10, fort remains occupied, observed no further casualties. Dated report conveyed by returning escort to post and ordinary courier, received D368, revealed D369."
+      }
+    },
+    {
+      "sequence": 377,
+      "chunk_index": 307,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+      "request_id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
+      "source_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+      "destination_checkpoint": "D369-1215-ORSAVEN-BILATERAL-INVITATION-FORWARDING-DECISION-001",
+      "event": {
+        "event_id": "D368-CROWN-FRONTIER-CLAIM-OFFICIAL-DISPATCH-001",
+        "accepted": true,
+        "evidence": "D369 office confirms actual D368 dispatch of D367 accepted certified dossier/1600gp claim to commissioning Caereth councillor. No receipt/approval/payment yet.",
+        "owner_paths": [
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md"
+        ],
+        "before": "D367 accepted sealed certified intelligence case and claim1600gp",
+        "after": "D369 office confirms actual D368 dispatch of D367 accepted certified dossier/1600gp claim to commissioning Caereth councillor. No receipt/approval/payment yet."
+      }
+    },
+    {
+      "sequence": 378,
+      "chunk_index": 307,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
+      "source_blob": "d2521c0e63b38916dedbf3c19026a5cbf70999ec",
+      "request_id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
+      "source_checkpoint": "D369-1100-ORSAVEN-PRIORITY-CROWN-ESTATE-CIRCUIT-ORDERED-001",
+      "destination_checkpoint": "D369-1215-ORSAVEN-BILATERAL-INVITATION-FORWARDING-DECISION-001",
+      "event": {
+        "event_id": "D369-OSSENT-BILATERAL-COOPERATION-INVITATION-001",
+        "accepted": true,
+        "evidence": "Actual V Persuasion23/DC21 yields competent officials' limited liaison annex and confidential bilateral talks invitation, all conditional on Crownsunder assent, no treaty/claims concessions. Separate forwarding offered at no fee, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ],
+        "before": "D347 sealed counterproposal remains official custody.",
+        "after": "Actual V Persuasion23/DC21 yields competent officials' limited liaison annex and confidential bilateral talks invitation, all conditional on Crownsunder assent, no treaty/claims concessions. Separate forwarding offered at no fee, V decision pending."
+      }
+    },
+    {
+      "sequence": 379,
+      "chunk_index": 308,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-COVERT-BILATERAL-CELL-PROPOSAL-001.json",
+      "source_blob": "846524920dd1b60e81178cad6f01dc02d7223655",
+      "request_id": "PLAY-REC-D369-ORSAVEN-COVERT-BILATERAL-CELL-PROPOSAL-001",
+      "source_checkpoint": "D369-1215-ORSAVEN-BILATERAL-INVITATION-FORWARDING-DECISION-001",
+      "destination_checkpoint": "D369-1235-ORSAVEN-COVERT-CELL-PROPOSAL-DISPATCH-PENDING-001",
+      "event": {
+        "event_id": "D369-ORSAVEN-COVERT-COOPERATION-CONCEPT-PROPOSED-001",
+        "accepted": true,
+        "evidence": "Exact player: 'I believe we have a major opportunity here. Veyr doent know we captured one of their false flag operations. They do not know we are cooprating. They dont know we know... If we make this a small covert group to combat and take down the Veyr operation... we can have an upperhand'. D369~12:15–12:35 in existing Orsaven royal correspondence office. V proposes a compact confidential bilateral group to counter actual Veyran covert operations, exploiting present intelligence advantage rather than public alliance. Existing secretary closes door and includes already established frontier-security official; no new named NPC, intelligence source or knowledge leaked. Official acknowledges practical merits and distinction from existing disputed-throne obstacle; receptive to recommending a tightly scoped bilateral covert investigative/counter-operation group in confidential diplomatic discussions, subject competent authorization and counterpart agreement, not creation, treaty, dispatch, funding or unilateral commission. Cirren notes caught messenger and controller, but occupied depot and independent hostile communications make Veyr's present knowledge uncertain; no confirmed distant alert or proof Veyr is wholly unaware. Mara favors confidential cooperation and avoiding overt announcements or military posture changes that expose it. Official proposes small designated representatives for each Crown, V's independent party as potential common field partner, limited joint evidence-based inquiry/operations with appropriate authority, secure need-to-know reporting, shared verified intelligence and separately agreed support; no assumption of universal access, assassination authority, legal immunity, official rank or control of foreign services. V's past evidence identifies Directorate liaison, not higher individual's personal culpability. Existing D347 reply, D369 liaison annex and bilateral invitation still await express authorization to send; official offers confidential inclusion of this proposed small group's concept in that packet at Crown expense, and Caereth counterpart consideration including Elara as V's household representative, not sovereign signatory. No new roll: serious discussion and willingness to recommend proposal within prior successful23/DC21 invitation, not a contested guarantee of political assent. No personal spending, troop movements, commitments or departure. V next choice on proposed dispatch and role. Preserve all other facts.",
+        "before": "Confidential bilateral invitation and liaison annex available, separate transmission pending.",
+        "after": "Official receptive to including small covert joint group proposal; all actual authorization, dispatch, staffing, budget and operations pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 380,
+      "chunk_index": 309,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-V-ACCEPTS-CONDITIONAL-COVERT-FIELD-LEAD-001.json",
+      "source_blob": "e43103757a59bb171b7babd9ab2d450fd05754da",
+      "request_id": "PLAY-REC-D369-ORSAVEN-V-ACCEPTS-CONDITIONAL-COVERT-FIELD-LEAD-001",
+      "source_checkpoint": "D369-1235-ORSAVEN-COVERT-CELL-PROPOSAL-DISPATCH-PENDING-001",
+      "destination_checkpoint": "D369-1245-ORSAVEN-CONDITIONAL-FIELD-LEAD-ACCEPTED-PACKET-READY-001",
+      "event": {
+        "event_id": "D369-V-CONDITIONAL-COVERT-FIELD-LEAD-WILLINGNESS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes' answers frontier-security official's question whether V would be willing to lead field operations should both Crowns agree. D369~12:35–12:45 existing Orsaven royal correspondence office. V accepts willingness to lead proposed joint group's field operations CONDITIONAL on actual assent of both Crowns and negotiated mandate. This does not create appointment, military oath, authority, agreed pay, budget, accepted mission or treaty. Existing official agrees to include V's willingness and covert-cell proposal in confidential invitation to Crownsunder. Cirren independently advocates reliable intelligence, operational independence and clear objectives, not being disposable state agents; official acknowledges reasonable topics for negotiation. No new roll needed for voluntary willingness and official agreement to include proposal. Separate existing offer of no-fee official transmission: V's immediate 'Yes' is interpreted as accepting field-lead question and inclusion in invitation, not as unambiguously authorizing physical dispatch of the separate packet. Secretary prepares consolidated sealed packet (D347 counterproposal, D369 liaison annex and confidential meeting invitation, proposed small joint group and V's conditional willingness); ready for transmission, actual dispatch not yet established. No new recipient assent, Elara knowledge, hostile knowledge, authority, funding or field operation. All other pending facts unchanged.",
+        "before": "Official asks whether V would lead if both Crowns agree.",
+        "after": "V accepts conditional willingness; official incorporates proposal in prepared confidential packet, dispatch and bilateral approval pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 381,
+      "chunk_index": 310,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-COVERT-COMMISSION-FUNDING-PROPOSAL-001.json",
+      "source_blob": "a2de29d0e3dea7ebe38646db02ebc0430ecfb63e",
+      "request_id": "PLAY-REC-D369-ORSAVEN-COVERT-COMMISSION-FUNDING-PROPOSAL-001",
+      "source_checkpoint": "D369-1245-ORSAVEN-CONDITIONAL-FIELD-LEAD-ACCEPTED-PACKET-READY-001",
+      "destination_checkpoint": "D369-1255-ORSAVEN-COVERT-COMMISSION-TERMS-PACKET-READY-001",
+      "event": {
+        "event_id": "D369-V-COVERT-OPERATIONS-COMMISSION-FUNDING-CONDITION-001",
+        "accepted": true,
+        "evidence": "Exact player 'I would want this to be funded like any other bounty or request we've recieved so far' states V's preferred funding condition for proposed confidential bilateral group. D369~12:45–12:55 at existing Orsaven correspondence office. Existing frontier-security official accepts including independent operation-by-operation commission/bounty funding rather than standing payroll or V self-financing as a proposed negotiation basis, not an enacted bilateral financial commitment. Mara supports independence and negotiated compensation according to stakes, difficulty, duration, costs, and actual sponsoring authorities' means. Proposed terms: each particular operation has discrete objectives, negotiated compensation and explicit acceptance; milestones for larger assignments, negotiated advance or expense terms where material preparation/support costs warrant; mutually authorized operations funded by participating Crowns under agreed allocations, not automatic equal split or unconditional treasury; V free to decline, no standing compulsory service or personal underwriting, no requirement to accept an unpriced assignment. Preserve campaign Grains to Gold economic calibration and no duplicate rewards for same deliverable unless distinct explicitly agreed payment. Earlier Crown1800 total/200 paid/1600 outstanding remains separate and unchanged; Coris1100 outstanding remains separate. No new amount, deposit, fee, salary, budget, actual appointment, contract, covert mission, dispatch, counterpart approval, or cash received. Official adds V's funding preference to prepared confidential packet; actual separate transmission remains pending express player authorization; no new roll required to express a condition or prepare proposed text, not guaranteed future acceptance. All other prior facts unchanged.",
+        "before": "Conditional field leadership willingness, funding terms unspecified.",
+        "after": "Commission-based funding proposed and added to confidential packet, no actual financial commitment or dispatch.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 382,
+      "chunk_index": 311,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-001.json",
+      "source_blob": "afe872c40fcb511614809954d8bfe36326ca5009",
+      "request_id": "PLAY-REC-D369-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-001",
+      "source_checkpoint": "D369-1255-ORSAVEN-COVERT-COMMISSION-TERMS-PACKET-READY-001",
+      "destination_checkpoint": "D369-1305-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-ACCEPTED-001",
+      "event": {
+        "event_id": "D369-ORSAVEN-COVERT-PROPOSAL-FORWARDING-ACCEPTED-001",
+        "accepted": true,
+        "evidence": "Player's exact 'Good.' following final proposed commission funding terms and statement that packet is ready for dispatch is treated as assent to forwarding the existing nonbinding proposal, not acceptance of any future mission, appointment or treaty. D369~12:55–13:05 secretary, acting within previously established official authority, accepts consolidated sealed confidential D347 counterproposal, D369 liaison annex/invitation, proposed joint covert group, V's conditional field leadership willingness and commission-based funding preference into Crown's own outgoing diplomatic courier custody for no-fee forwarding to competent Crownsunder counterpart in Caereth. Secretary says he will send through confidential diplomatic channel; no claim actual courier departed, arrived, counterpart assented, Elara received it, or any new funds/authority. Existing terms remain proposed, not an enacted bilateral agreement; V independent and free to negotiate or decline individual commissioned assignments. Separate D368 commission dossier already dispatched, no payment. All other state unchanged.",
+        "before": "Confidential nonbinding proposal ready for dispatch.",
+        "after": "Crown outgoing custody accepts packet for no-fee forwarding; actual dispatch/receipt and bilateral agreement pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 383,
+      "chunk_index": 312,
+      "source": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-TOBIN-MEETING-CONFIRMED-001.json",
+      "source_blob": "757b0c2f1ecddec12898c2cf31ccf3e37b448c4d",
+      "request_id": "PLAY-REC-D369-ORSAVEN-TOBIN-MEETING-CONFIRMED-001",
+      "source_checkpoint": "D369-1305-ORSAVEN-CONFIDENTIAL-COOPERATION-PACKET-FORWARDING-ACCEPTED-001",
+      "destination_checkpoint": "D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001",
+      "event": {
+        "event_id": "D369-CIRREN-TOBIN-PRIVATE-MEETING-CONFIRMED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets go' accepts Mara's immediately preceding suggestion to return to Copper Hart to check for news from Sabine. D369~13:05–13:30 party walks back to inn. Newly adjudicated ordinary confidential family arrangements, not recovered prior event: Sabine had Cirren's willing D368 reply in forwarding custody; she uses existing private family channel within ordinary local reach, conveys his proposed neutral venue and first private conversation to Tobin. Tobin independently confirms the offered meeting at Sabine's office next morning D370 at10:00, first conversation father and son alone, ordinary public/neutral office exit and V welcome to wait nearby. Sabine informs Cirren via sealed note delivered to Copper Hart as previously planned, no family address or private wording disclosed, no fee, forced reunion, Liora attendance, forgiveness or promise of continued contact. Cirren reads and shares time and venue with his companions. No roll: willing existing invitation and functioning local confidential relay; not a contested persuasion gate. V has not attended the meeting or advanced past D369 afternoon. No expense, resource use, new overnight, quest/estate/payment or diplomatic developments.",
+        "before": "Tobin invited meeting; Cirren reply held by Sabine, time pending.",
+        "after": "Mutually agreed meeting D370 10:00 at Sabine's office, no reunion yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "trackers/csv/cirren/cirren-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 384,
+      "chunk_index": 313,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json",
+      "source_blob": "fd3bc1af93fc0bf939ba4bfb51efba8c0a27379b",
+      "request_id": "PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001",
+      "source_checkpoint": "D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001",
+      "destination_checkpoint": "D370-1045-ORSAVEN-TOBIN-FIRST-CONVERSATION-COMPLETE-INTRODUCTION-001",
+      "event": {
+        "event_id": "D370-COPPER-HART-PREPAID-OVERNIGHT-001",
+        "accepted": true,
+        "evidence": "Quiet secure inn night D369→370 actually completed, all resources already full; routine dawn Tamsin exchange, included provisions, no new charges.",
+        "before": "D369 afternoon, LR0/6, two nights prepaid remaining.",
+        "after": "D370 dawn LR2/6, one prepaid night remains; no other resource change.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 385,
+      "chunk_index": 313,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json",
+      "source_blob": "fd3bc1af93fc0bf939ba4bfb51efba8c0a27379b",
+      "request_id": "PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001",
+      "source_checkpoint": "D369-1330-ORSAVEN-TOBIN-MEETING-D370-CONFIRMED-001",
+      "destination_checkpoint": "D370-1045-ORSAVEN-TOBIN-FIRST-CONVERSATION-COMPLETE-INTRODUCTION-001",
+      "event": {
+        "event_id": "D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok let continue with tobin' directs continuation to the mutually confirmed D370 10:00 family meeting, under V's earlier express agreement to accompany Cirren and wait nearby, not to attend the private conversation. D369 afternoon/evening ordinary quiet Copper Hart downtime, no new purchases or specific V dialogue/choices invented. Prepaid D369→370 secure town night completed, weighted LR0→2/6, all HP/HD and resources already full, no further full LR or feature spend. Inn covers meals/horse care; rations6/feed8 unchanged. Dawn370 routine Tamsin check-in under standing order, no substantive report inferred. Cirren independently leaves breastplate and +1 Shield safely in his paid inn room for this ordinary family meeting, wears clean dark coat, retains holy symbol and personal case/ordinary dagger; currently AC12 unarmored without shield, no equipment sold, lost or transferred. V accompanies him on ordinary city walk, Mara/Fenar choose to remain at Copper Hart for the private appointment. D370~09:55 Sabine welcomes both, confirms Tobin actually arrived. Adult Tobin visibly turns toward Cirren; Cirren thanks V and enters; Sabine closes door. V waits in adjoining office, private first conversation not narrated from V's viewpoint or accessed magically. D370~10:45 conversation ends voluntarily. Cirren emerges visibly relieved, independently shares only his own summary: Tobin asked why now; Cirren acknowledges explaining absence is not the same as being there, listens to son's life and does not demand forgiveness; they agree to continue writing and would like another meeting next time Cirren is in Orsaven, no date or binding arrangement. Tobin voluntarily accompanies Cirren into reception, having heard about V from Cirren during the meeting, asks if V is the friend who came with him; first introduction after private conversation, consent to this greeting only, no private address, Liora attendance, full reconciliation, forgiveness or family obligations assumed. Tobin is not recruited or tied to a new case. No contested check: ordinary voluntary meeting, honest exchange and both men's independently chosen limited continuation, no forced trust or success roll. No new quest, material reward, expense, travel outside city, letter delivery unrelated to meeting, diplomatic/estate outcome or other unplayed preparation converted to fact. D370~10:45 pause for V's response to Tobin.",
+        "before": "D370 meeting confirmed, V agreed to accompany Cirren and stay nearby; no actual reunion yet.",
+        "after": "Private first meeting completed willingly; future letters and potential visit agreed, not forgiveness; Cirren shares limited summary, Tobin voluntarily introduces himself to V, who has not responded.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 386,
+      "chunk_index": 314,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001.json",
+      "source_blob": "835ae2e43f8827892c808902565d9499a7bb55fe",
+      "request_id": "PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001",
+      "source_checkpoint": "D370-1045-ORSAVEN-TOBIN-FIRST-CONVERSATION-COMPLETE-INTRODUCTION-001",
+      "destination_checkpoint": "D370-1050-ORSAVEN-TOBIN-FAMILY-GIFT-ACCEPTED-001",
+      "event": {
+        "event_id": "D370-V-TOBIN-500GP-PERSONAL-GIFT-001",
+        "accepted": true,
+        "evidence": "Exact player speech/action: 'I dont know what you both talked about, but Cirren is a good man who just got a little lost along the way. And if you and your mother ever need anything, all you have to do is ask. This is on the behalf of your father. I hand him 500 gold.' D370~10:45–10:50 Sabine's Concord office reception. V vouches personally for Cirren and offers Tobin and his mother Liora future ability to ask for help; this is goodwill, not blanket automatic future funding authorization, a binding stipend or promise of a specific further payment. V physically offers500gp from his personal funds. Tobin is surprised by its magnitude, looks to his father. Cirren independently clarifies that the gift is not compensation purchasing reconciliation, forgiveness or obligation. Tobin freely accepts the500gp, thanks V, says he and Mother will put it to good use, and affirms he intends to continue correspondence independently of money. Actual transfer to Tobin alone; no assumed onward distribution, actual Liora receipt, financial need, recruitment, House employment, family address or new date. Cirren appreciates generosity; prior private conversation, limited future correspondence and family independence preserved, no extra disclosure. V personal purse2758gp5sp6cp→2258gp5sp6cp (275856→225856cp), exact50000cp debit once; no Cirren expense or estate transfer. No roll: voluntary gift acceptance, not persuasion to reconcile. No other resource, gear, rest, quest or elapsed travel change.",
+        "before": "Tobin greeted V after private meeting, V purse2758gp5sp6cp, no gift or obligation.",
+        "after": "Tobin freely accepts500gp from V, purse2258gp5sp6cp, family correspondence independent, no onward transfer or future funding assumed.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "trackers/csv/v/v-inventory.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 387,
+      "chunk_index": 315,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-FENAR-WEST-COMMON-HUNT-OPENING-001.json",
+      "source_blob": "53b3b3e83c0264f7a2a55f0a0198c1581f36c37f",
+      "request_id": "PLAY-REC-D370-ORSAVEN-FENAR-WEST-COMMON-HUNT-OPENING-001",
+      "source_checkpoint": "D370-1050-ORSAVEN-TOBIN-FAMILY-GIFT-ACCEPTED-001",
+      "destination_checkpoint": "D370-1115-ORSAVEN-FENAR-WEST-COMMON-HUNT-OFFERED-001",
+      "event": {
+        "event_id": "D370-CIRREN-RETURNS-REEQUIPS-001",
+        "accepted": true,
+        "evidence": "Tobin leaves voluntarily; V and Cirren return to Copper Hart, Cirren dons secured breastplate/+1 shield, party reunited.",
+        "before": "At Concord office with Tobin; Cirren unarmored AC12; Mara/Fenar at inn.",
+        "after": "All party at inn; Cirren AC19; family encounter concluded.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 388,
+      "chunk_index": 315,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-FENAR-WEST-COMMON-HUNT-OPENING-001.json",
+      "source_blob": "53b3b3e83c0264f7a2a55f0a0198c1581f36c37f",
+      "request_id": "PLAY-REC-D370-ORSAVEN-FENAR-WEST-COMMON-HUNT-OPENING-001",
+      "source_checkpoint": "D370-1050-ORSAVEN-TOBIN-FAMILY-GIFT-ACCEPTED-001",
+      "destination_checkpoint": "D370-1115-ORSAVEN-FENAR-WEST-COMMON-HUNT-OFFERED-001",
+      "event": {
+        "event_id": "D370-FENAR-WEST-COMMON-NELL-INFORMED-OPENING-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok whats next?' asks for the next actionable scene after the concluded Tobin meeting and accepted gift. D370~10:50–11:15 Tobin voluntarily takes his leave, intends to keep writing (no new specific letter date); Cirren expresses relief and returns with V to the established Copper Hart. Ordinary return to party/inn is treated as routine continuation, no new V speech, spending, commitment or travel beyond the city. Cirren retrieves and reequips his breastplate and +1 shield from his secured inn room, AC12→19, unchanged item custody. Mara and Fenar already at inn; all party reunited, horses/coach stabled. Activate the local Fenar lead from private dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, OOC-COMPANION-EPICS-D369-001, with actual informed NPC presence newly played, not a retroactive encounter. Nell (original local drover) returned from the west common and speaks to stable hands at Copper Hart; Fenar independently listens, introduces V to her problem and offers to lead the hunt if V wants. Nell reports her own observed flock retreat and empty lookout stand answering the horn in a familiar voice/by name, missing breeding ewes vital to three cooperating households, common closed and her apprentice blames himself. She does not know predator identity or count, Fenar's past or hidden truths. She seeks safe recovery of strays and reopening the common, no promised bounty; offers route directions and use of her horn if undertaking the crossing, not yet transferred. Six road miles beyond west gate plus two miles grass drove, roughly three hours each way on foot (six hours total before actual hunt/rest/delays); give actual travel implications before choice, coach not committed or handler hired. Fenar independently wishes to lead this hunt; no chosen departure, accepted quest/fee, guarantee of recovery, combat, secret reveal, roll, new purchase, paid rest or new faction report. Other revised companion projects remain unintroduced. D370~11:15 inn stable yard, V decides whether to investigate Nell's problem.",
+        "before": "Fenar local adventure unintroduced.",
+        "after": "Actual Nell contact and Fenar-led hunt offered; V has not agreed or departed, no promised reward.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 389,
+      "chunk_index": 316,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001.json",
+      "source_blob": "02eadac4f95a32beb69df03d33ebf0f8be8148a8",
+      "request_id": "PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001",
+      "source_checkpoint": "D370-1115-ORSAVEN-FENAR-WEST-COMMON-HUNT-OFFERED-001",
+      "destination_checkpoint": "D370-1500-FENAR-WEST-COMMON-WOOL-GATE-RECON-DECISION-001",
+      "event": {
+        "event_id": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001",
+        "accepted": true,
+        "evidence": "Established unit prices 5sp ration/5cp feed; actual +15/+20, 850cp debit.",
+        "before": "Purse225856cp; rations6/feed8.",
+        "after": "Purse225006cp; rations21/feed28.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 390,
+      "chunk_index": 316,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001.json",
+      "source_blob": "02eadac4f95a32beb69df03d33ebf0f8be8148a8",
+      "request_id": "PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001",
+      "source_checkpoint": "D370-1115-ORSAVEN-FENAR-WEST-COMMON-HUNT-OFFERED-001",
+      "destination_checkpoint": "D370-1500-FENAR-WEST-COMMON-WOOL-GATE-RECON-DECISION-001",
+      "event": {
+        "event_id": "D370-FENAR-WEST-COMMON-HUNT-ACCEPTED-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Smile, ok then. Lets resupply and follow Fenar' accepts Nell's offered local hunt under Fenar's lead and ordinary resupply. D370~11:15–11:45 Copper Hart, Mara arranges +15 rations at5sp and +20 horse-feed units at5cp, existing D324 exact precedent, paid 850cp once; supplies6/8→21/28 (usual seven days), V purse225856→225006cp=2250gp6cp. Mara independently stays at prepaid Copper Hart with four healthy horses and coach; Cirren (AC19) joins V/Fenar, Nell volunteers as guide carrying her own horn; no fee, hire, bounty, new lodging or other transfer. D370~12:00 depart west gate, six road miles ordinary trade road then two miles grass drove, three hours total ordinary walking; source rules-travel-communication.md daytime encounter threshold1–15, actual visible Python receipt0e3cf8351c65a7c53f88313c3b5f1db1 d10053, no random encounter, one-day check done. Known fixed quest separate. Inn prepaid included provisions/horse care, ordinary packed meal from inn, no duplicate packed-stock charge yet, no overnight/rest progression. D370~15:00 arrive wool-gate, private source dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, OOC-COMPANION-EPICS-D369-001. DM fixes previously unspecified number at six missing breeding ewes using actual Nell tally (not a recovered prior number, not a death/recovery). Fenar visually compares two distinct large track sets at safe gate, concludes multiple predators without revealing count/identity; no skill roll for readily observable marks. Existing south-cut predator actually imitates previously learned lookout call 'Nell! Over here!' from beyond bank, Nell recognizes familiar voice and reports lookout safely home. No one reacts to lure by entering. All V/C/F/Nell at sheltered west wool-gate/fold side, closed gate, stone wall/slate sound baffle provides shelter, no initiative or detected attack, no assumed stealth or enemy knowledge. Show 100x60ft common, 15ft elevated north stand and ramp, ten-foot-deep south sheep road with visible dangerous lip, east lee pocket not yet visible. Fenar proposes cautious high-stand reconnaissance before moving strays, visible raised hand=stop and forward gesture=move, no reliance on voice; Nell holds gate from safe side, Cirren can support. V next decision to agree and approach the stand/alternative; do not place V on exposed ramp or spend limited features without assent. Three fixed CR3 leucrottas remain actual concealed DM-only keyed roster as prepared, no random substitutions or premature identification. No enemy attack, rescue, kill, escape, bounty, spell, rage, shift or personal exposure adjudicated. Fenar hunt accepted, other independent arcs unchanged.",
+        "before": "Nell's hunt offered, whole party at Copper Hart, no departure.",
+        "after": "Hunt accepted; V/C/F/Nell at sheltered wool-gate after quiet 3h approach, Mara/coach/horses at inn; tally and tracks/call observed; next reconnaissance decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 391,
+      "chunk_index": 317,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-HIGH-STAND-THREE-LEUCROTTAS-SIGHTED-001.json",
+      "source_blob": "822bcf85dba3559a14bd5668f5d47115094ade51",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-HIGH-STAND-THREE-LEUCROTTAS-SIGHTED-001",
+      "source_checkpoint": "D370-1500-FENAR-WEST-COMMON-WOOL-GATE-RECON-DECISION-001",
+      "destination_checkpoint": "D370-1510-WEST-COMMON-THREE-LEUCROTTAS-OBSERVED-PLAN-PENDING-001",
+      "event": {
+        "event_id": "D370-FENAR-HIGH-STAND-RECONNAISSANCE-COMPLETE-001",
+        "accepted": true,
+        "evidence": "Exact player 'follow and say we can use my psi link whenever we need to switch to a more nuanced communication' authorizes following Fenar's scouting approach and verbally offering Psychic Whispers when needed, not activating it yet or spending dice. D370~15:00–15:10 Fenar acknowledges link as an option, retains visible hand signals. Nell remains safely at west fold gate with her horn, Mara at Copper Hart. V/C/F follow the sheltered northern bank and ramp to 15-ft-high stone lookout, deliberately stay below crest and observe from behind stonework; no attack or move into open common, no automatic hidden/surprise status. Patient observation from prepared vantage reveals all fixed three leucrottas and six living ewes in east lee pocket, no roll needed for this readily observable keyed information. South creature repeats 'Nell! Over here!' with mouth visibly moving; Cirren identifies leucrottas by distinctive visible morphology and confirmed mimicry, no additional knowledge of secret motives or roster beyond seen. No predator has visibly reacted to scouts; detection/surprise not adjudicated, wind from pasture toward lookout and stone cover permit deliberate observation, not guaranteed stealth in later open movement. Coordinates newly fixed within existing keyed 100x60ft common for tactical clarity (ft; x east, y north, ground z0): west gate (0,30), stone lookout (0,60,z15), F/C/V together behind parapet, half cover against field attacks if peeking, full cover when crouched behind solid stone. Nell sheltered west of gate. Flock center (60,30); L1 south cut(40,0,z-10), about36ft horizontally from flock; L2 east apron(80,30,z0),20ft; L3 north ramp(35,60,z0), about39ft from flock. Approximate line-of-sight distances from stand: L3 38ft, L1 76ft including height, L2 87ft, flock69ft. Fixed three VGM p169 CR3 leucrottas all AC14 HP67 speed50, no extra creatures or new traits. Fenar proposes V use high vantage for nearest predator, Cirren support, Fenar descend/intercept and open sheep path, Nell holds gate and receives flock; wants psychic communication once separated, asks V before activation. No plan executed beyond reconnaissance, no initiative, attacks, surprise, action expenditure, spell, rage, shift, psionic use, injury, animal movement or fee. Exact next choice V agrees or changes plan/activates free link. Source prep dm-standing-story-directions.md @4c82fcd56148e6fde8129db673a435b52d93776f, finite roster and vantage-observation rule.",
+        "before": "At wool gate; two track sets, unknown identity/count, six missing animals; stand approach proposed.",
+        "after": "V/C/F at high stand; three identified leucrottas and all six living ewes observed, psychic communication offered but inactive; tactical choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 392,
+      "chunk_index": 318,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-PSYCHIC-WHISPERS-ACTIVATED-001.json",
+      "source_blob": "1afd6c0f237d7b2bcf7deae2a7512e999e322074",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-PSYCHIC-WHISPERS-ACTIVATED-001",
+      "source_checkpoint": "D370-1510-WEST-COMMON-THREE-LEUCROTTAS-OBSERVED-PLAN-PENDING-001",
+      "destination_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+      "event": {
+        "event_id": "D370-V-PSYCHIC-WHISPERS-FREE-USE-001",
+        "accepted": true,
+        "evidence": "Exact player 'psi link' accepts Fenar's request and explicitly authorizes activating Psychic Whispers now. D370~15:10 high lookout, V uses action and selects visible willing Fenar and Cirren (within PB3; Nell not included), free first activation since full LR D369. Actual user-visible Python receipt effbe59789358723905d3e4582f5b4d6 d6=3, duration3h through ~18:10; link allows V and each chosen creature two-way telepathic speech within1 mile, no shared automatic senses or direct Fenar-Cirren link; V may relay. Free use1→0, Psi6/6 unchanged; no concentration. Fenar telepathically asks V to take nearest leucrotta and intends descending ramp when he strikes; no movement, attack, surprise, initiative, spell, Rage, Shift, MP, other resources or combat action yet. All three remain observed and full HP; no enemy reaction detected, no guaranteed surprise. V next decision attack or other tactic.",
+        "before": "Free Whispers1/1, Psi6/6, no active link.",
+        "after": "Free Whispers0/1, Psi6/6, V-linked Fenar/Cirren for3h until~18:10, no concentration.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 393,
+      "chunk_index": 319,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json",
+      "source_blob": "637267b2dace6eefdfa7c599cc760fd77419e610",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001",
+      "source_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-INITIATIVE-OPENING-001",
+        "accepted": true,
+        "evidence": "Verified stealth, no surprise, initiative F22,V17,L1 13,L3 12,C5,L2 3.",
+        "before": "Three leucrottas observed, no initiative, V/C/F at lookout.",
+        "after": "R1 F22, V hidden with14 vs13, enemies aware of companions.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 394,
+      "chunk_index": 319,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json",
+      "source_blob": "637267b2dace6eefdfa7c599cc760fd77419e610",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001",
+      "source_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001",
+        "accepted": true,
+        "evidence": "V Quick Toss Galepierce17 and readied Psychic Blade8 on L1 turn, L3 67→42. Sup4→3, reaction spent, V ground(20,60), physical dart lodged in L3. F R1 Rage4→3 and Ready move to engage.",
+        "before": "V Sup4, Galepierce carried; L3 HP67; F Rage4.",
+        "after": "V Sup3, Galepierce in L3, R1 V action/BA/reaction spent, F raging; L3 HP42.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 395,
+      "chunk_index": 319,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json",
+      "source_blob": "637267b2dace6eefdfa7c599cc760fd77419e610",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001",
+      "source_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R1-ENEMIES-CIRREN-GUARDIANS-001",
+        "accepted": true,
+        "evidence": "L1 Dash adjacent V; L3 bites/hooves Fenar, 8 resisted damage, disengages; Cirren casts SG 3rd slot, L2 readies hooves guarding flock.",
+        "before": "F59/59, C slots4/3/3, L1 south cut,L3 ramp,L2 east apron.",
+        "after": "F51/59, C4/3/2 SG active, L1 adjacent V,L3(65,40),L2(75,35); all ewes alive. LR interrupted 2→0.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 396,
+      "chunk_index": 319,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json",
+      "source_blob": "637267b2dace6eefdfa7c599cc760fd77419e610",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001",
+      "source_checkpoint": "D370-1510-WEST-COMMON-PSYCHIC-LINK-ACTIVE-ATTACK-DECISION-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R2-FENAR-KILLS-NORTHERN-LEUCROTTA-001",
+        "accepted": true,
+        "evidence": "Fenar reaches L3 and Reckless three hits19+14+12=45, kills42HP L3; Shift preserved, no unused attacks rolled.",
+        "before": "R2 F turn, L3 HP42, F(30,60).",
+        "after": "R2 V turn, F(60,40), L3 dead, Galepierce uncollected, L1/L2 alive, six ewes alive.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 397,
+      "chunk_index": 320,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001.json",
+      "source_blob": "acae6fe274055a50997437bcb38d0464747a26d9",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001",
+      "source_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R3-V-TURN-TWO-LEUCROTTAS-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001",
+        "accepted": true,
+        "evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+        "before": "R2 V17, L1 67HP adjacent, AS1/1, V reaction available.",
+        "after": "L1 58HP after V9, V moves30ft, AS0/1, readied L2 attack.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 398,
+      "chunk_index": 320,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001.json",
+      "source_blob": "acae6fe274055a50997437bcb38d0464747a26d9",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001",
+      "source_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R3-V-TURN-TWO-LEUCROTTAS-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R2-SG-ENEMY-TURNS-V-READY-001",
+        "accepted": true,
+        "evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+        "before": "L1 58HP L2 67HP, F51HP, C51HP, SG active, V ready attack.",
+        "after": "L1 44HP, L2 53HP, F47HP, C51HP, SG retained, V reaction spent; R3 starts.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 399,
+      "chunk_index": 320,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001.json",
+      "source_blob": "acae6fe274055a50997437bcb38d0464747a26d9",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001",
+      "source_checkpoint": "D370-WEST-COMMON-R2-V-TURN-NORTH-LEUCROTTA-DEAD-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R3-V-TURN-TWO-LEUCROTTAS-DEAD-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R3-FENAR-KILLS-L2-SHIFT-001",
+        "accepted": true,
+        "evidence": "Exact player 'action surge attack  l1, bonus disengage, move 30 feet close r to l2, hold action to attack l2 when fenar is in melee'. D370~15:10+, R2 V17. Main melee Psychic Blade L1 at(20,55) +7 vsAC14, no Sneak Attack because C at(15,60) is ~7ft from L1, no hidden/advantage; genuine receipt34a10fe31a3e28903931698c73c890f4 natural20, 2d6(1,4)+4=9 psychic, L1 67→58. BA Cunning Action Disengage, move30ft directly toward L2 from(20,60) toward(75,35) ends(47.3,47.6), no opportunity attack, not adjacent L1/L2. Spend Action Surge1→0/1 for Ready main thrown Psychic Blade using latest D308 explicit exception; trigger L2 and Fenar become melee adjacent, valid visible trigger. V action/BA/move spent, reaction available until trigger. L1 start inside Cirren Spirit Guardians: Wis13+1=14/DC16 fail, 3d8(8,5,1)=14 radiant, L1 58→44. L1 advances to melee caster C, bite12+6=18 vsAC19 MISS; hooves5+6=11 MISS; BA Disengage, moves toward flock to(40,50) outside initial aura, never comes within5ft V after V's move. C R2 follows toward flock to(35,55), still concentrates on SG, moving aura to cover L1/V does not immediately deal new damage; Toll the Dead wounded L1 Wis20+1=21/DC16 success, no damage. No concentration checks needed since no C damage; no new slots. L2's R1 readied hooves not triggered and expire on its turn. L2 approaches Fenar to(65,40) within5, triggering V R2 readied blade on L2 distinct turn, range~19ft, no adjacent hostile to V, eligible SA because F adjacent; attack17+9=26, hit, d6(3)+4+2d6(5,2)=14 psychic, L2 67→53, V reaction spent. L2 attacks Reckless-exposed Fenar with adv, bite9,3 keep9+6=15 MISS AC16, hooves1,12 keep12+6=18 HIT, 2d6(4,1)+4=9→4 after rage, F51→47HP. BA disengage to(80,30), six sheep remain alive at(60,30). R3 F22 refreshes reaction, approaches(75,30) (~18ft), Reckless and rage active, independently commits to kill L2 before flock threatened. Receipt4ac1547024456e5845758aaf27be4fad axe double claw rend adv1,6 keep6+8=14 hits, d12(10)+7=17, L2 53→36; claw adv11,6 keep11+9=20, d6(5)+8=13, 36→23; extra claw adv7,15 keep15+9=24, d6(6)+8=14, 23→9. Since L2 remains alive F uses Longtooth Shift BA3→2/3, grants6THP per owning MotM2012-compatible tracker fenar-features.csv (2×PB3), 1min duration, immediate fang attack adv11,18 keep18+9=27, d6(6)+8=14, L2 9→0 dead. Insignia +1 applies to unarmed fang attack; no Beast Bite healing. F moves remaining ~16ft back toward flock to(60,35), guards ewes, Reckless exposure through start of R4; action/BA spent, reaction ready, total movement~34ft within40. Last L1 at44HP sees two packmates fall; prepared last-survivor flee intention on its own turn if route remains, not yet moved/fled. R3 V17 next. No new V resource choices or reactions beyond authorized. Galepierce still at dead L3(65,40). All sheep alive, Nell still gate. No extra time/rest/sync or new financial/quest facts.",
+        "before": "R3 F22, L2 53HP, F47HP Shift3/3.",
+        "after": "L2 killed, F47HP+6THP Shift2/3 active, six ewes alive, V R3 next.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 400,
+      "chunk_index": 321,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R3-HIDE-SNEAK-LAST-LEUCROTTA-FLEES-001.json",
+      "source_blob": "4baf1cb03ef9098675286b43a6b6d23be0bbe5f3",
+      "request_id": "PLAY-REC-D370-WEST-COMMON-R3-HIDE-SNEAK-LAST-LEUCROTTA-FLEES-001",
+      "source_checkpoint": "D370-WEST-COMMON-R3-V-TURN-TWO-LEUCROTTAS-DEAD-001",
+      "destination_checkpoint": "D370-WEST-COMMON-R4-V-DECISION-LAST-LEUCROTTA-FLED-001",
+      "event": {
+        "event_id": "D370-WEST-COMMON-R3-V-HIDE-SNEAK-L1-FLIGHT-001",
+        "accepted": true,
+        "evidence": "Exact player 'HIde, attack' authorizes V using ordinary movement to reach available concealment, Cunning Action Hide and one thrown Psychic Blade against last live L1, not further V resource use or pursuit. R3 V17 begins(47.3,47.6), L1(40,50)44HP, no melee adjacency. Open pasture cannot support hiding. Use previously established northern bank/crest as concealment: move ~20ft north/up bank to(47.3,65), crouch beyond crest, break sightline, never within5ft L1. Wind from pasture toward lookout as previously established, no scent advantage here. Cunning Action Hide bonus action d20(5)+Stealth11=16 vs passive13 success. Brief peek from crest and throw Psychic Blade at L1 ~17ft, advantage(2,19) keep19+9=28 hit AC14; damage d6(5)+4+SA2d6(4,1)=14 psychic, L1 44→30HP. Attack reveals V's position, no automatic re-hide. V action/BA spent, ~10ft movement remaining unused, reaction available, no MP/Psi/Sup expenditure. L1 R3 init13 starts within Spirit Guardians of C(35,55): Wis4+1=5 vsDC16 fail, 3d8(6,4,2)=12 radiant, L1 30→18HP. As prepared last surviving predator flees seeing both packmates killed. It takes Dash, moves away from flock via southwestern sloped exit, approx route (40,50)→(20,30)→(0,0)→(-20,-15) about89ft plus slope, clears C's aura after ~10ft; dynamic speed25 within aura,50 outside, available Dash movement up to100ft once out. No ally within5ft at departure or along route, no opportunity attacks; no attack on civilians or animals. L1 remains alive18HP, outside common, ~105ft from V at bank, no guaranteed death/permanent deterrence. C R3 init5 independently moves ~27ft from(35,55) to(45,30) to shield flock/gateward approach, maintains SG concentration, no attack out of range (L1 ~79ft), does not expend additional slot. F R4 init22 independently stays with flock at(60,35), uses Ready to intercept any renewed hostile approach to ewes, no additional attack/feature spend; reaction refreshed. All six ewes alive, not yet recovered inside fold, Nell at sheltered west gate with horn. Fenar calls via Whispers asking V whether to pursue or bring sheep home, no unilateral V decision. R4 V17 pending possible pursuit vs securing flock, no combat declared fully closed until this choice/actual disengagement. Actual single executed receipt d1158a7c3dc1bfbaff80f9da3883a555; no new rolls. Two dead leucrottas remain L2(80,30), L3(65,40), Galepierce lodged L3 recoverable but uncollected. No loot, bounty, hide harvesting, quest reward, spending, rest, travel or wider quest result inferred.",
+        "before": "R3 V turn, L1 44HP within ~8ft, two dead packmates, six living ewes.",
+        "after": "V hits14 psychic from successful Hide, SG12 radiant, L1 flees alive18HP ~105ft away; R4 V choice pursuit or secure sheep. All six alive, no extra expenditures.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    }
+  ]
+}

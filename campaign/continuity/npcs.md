@@ -1,3 +1,5 @@
+> Reconciled through accepted Day462: [chronological npcs changes](../../archive/continuity/accepted-d325-d462/npcs.md). This owning annex supplies the post-Day325 changes; later explicit corrections take precedence over older entries below.
+
 # NPC evidence and historical contacts
 
 For current recurring profiles, directed relationships, schemes and dated change indexes, use [the recurring NPC registry](../../data/npcs/README.md). Original testimony, voices and unmigrated material remain here. Check later accepted recovery before relying on a dated location, attitude or obligation.

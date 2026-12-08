@@ -1,0 +1,1124 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 501,
+      "chunk_index": 396,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R3-CIRREN-SLAYS-ALDREN-COMBAT-END-001.json",
+      "source_blob": "ad44ecbd08d780b37e5f7303607ee71203fdf967",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-R3-CIRREN-SLAYS-ALDREN-COMBAT-END-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-R3-V-FIRST-BLADE-MISSED-BA-PENDING-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-SLAIN-AFTERMATH-PENDING-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-R3-ALDREN-SLAIN-COMBAT-END-001",
+        "accepted": true,
+        "evidence": "Exact player 'Sure' authorizes V's bonus Psychic Blade against Aldren after the first blade missed R3; no other resource spend. At V(80,-5) to Aldren(135,10) clear line within60ft; F adjacent, Sneak Attack available. Genuine visible Python secrets batch b6735fca469fd13e5a86d980b13e404a face2+9=11 misses AC15; no damage, no Psi or Superiority use, V BA spent. Aldren at17HP seeks escape and uses his last L2 Hold Person on Fenar (L2 1→0, DC14 Wisdom). Genuine batch f10d64c0185d7aaf8a8fbdb31748ab0a F WIS20+2=22 succeeds; no paralysis, no concentration retained. Aldren moves east from(135,10) toward(165,10), provokes F's opportunity claw when departing reach. F reaction spent, Reckless advantage applies only on her own turn; no legal other target in her reach for Instinctive Charm redirection. Face7+9=16 hits AC15, d6face3+8=11 piercing/slashing natural claw damage (Beast Claws mechanically slashing), Aldren17→6HP, continues his move to(165,10). Cirren, fire extinguished and civilians safe, moves30ft to(105,-5) through open southern road approach, 60ft on standard 5ft-square distance rule, clear sight/line. Casts known Toll the Dead on injured Aldren, no spell slot or concentration; Aldren WIS save face10+4=14 fails DC16, 2d12 faces5,4=9 necrotic, Aldren6→0 slain; actual receipt c826fa92a1d2f511baf22a1ae583cb5c. No more targets; Fenar does not make another attack. End combat before F's R3 turn; Druid dead at(100,-5), Aldren dead at(165,10), F(130,10), C(105,-5), V(80,-5). No party HP damage, new limited feature expenditure by party, or unapproved loot/XP/cash/award. F active Rage and Shift/6THP remain with real timers; F reaction used in R3, no combat active. V reaction unused; action and BA used R3, AS0/1. All five civilians unharmed; burned canvas already extinguished, damage remains. The actual spoken claims are still testimony; no compelled confession or verified accounting/restitution yet. Mara coach/horses safe at yard. D390~17:01+18 seconds, encounter ended, day count unchanged, LR0/6. V decides aftermath including tending survivors, examining or leaving bodies, and whether to investigate further. No automatic loot, spend, payment, quest or travel. Recovery owner reconciliation remains pending; do not open overlapping owner sync while prior boundary remains unresolved.",
+        "before": "R3 V first blade missed, BA pending, Aldren17HP.",
+        "after": "V bonus blade misses; Fenar resists Hold Person and damages fleeing Aldren to6HP; Cirren Toll kills him. Both hostile spellcasters dead, all civilians and party unharmed, aftermath pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 502,
+      "chunk_index": 397,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-ATTACKERS-DEATH-SAVES-STABILIZED-CORRECTION-001.json",
+      "source_blob": "2cc3c632f960c3609ae1777d129e9a5d4bf5c541",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-ATTACKERS-DEATH-SAVES-STABILIZED-CORRECTION-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-SLAIN-AFTERMATH-PENDING-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-STABLE-ALIVE-DECISION-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-ATTACKERS-DEATH-DECLARATIONS-CORRECTED-STABILIZED-001",
+        "accepted": true,
+        "evidence": "Explicit player correction 'Not yet, death saves… and we stablelize' overrides premature slain/dead declarations in R2/R3, not actual damage, combat rolls, earlier spell slots, actions, injuries or resources. Apply 2014 0HP unconscious/death saves to both actual opponents; neither suffered massive-damage instant death (Druid 6HP before18 damage excess12<27; Aldren6HP before9 damage excess3<40). No nonlethal ranged attack claim. Druid's skipped R2 and R3 initiative death saves filled with genuine receipt278f4a6ceb9f31072e359453f6bbaa45 faces9 and2, two failures, neither wakes or acts so previously accepted combat remains unchanged. At R3 after Cirren's Toll the Dead drops Aldren, Druid's R3 save and F turn resolved; Aldren has not reached first death save yet. F moves from(130,10) to(160,10), within5ft Aldren(165,10), action Medicine+2 DC10 face4+2=6 fails. R4 V(80,-5) moves15ft to(95,-5) adjacent Druid(100,-5), uses authorized stabilization Medicine WIS1+Luckstone1=+2 face6+2=8 fails DC10. Aldren R4 death save face5 one failure, remains unconscious. Cirren at(105,-5) adjacent Druid uses action Medicine proficiency+8, face16+8=24 succeeds DC10, stable at0HP and death successes/failures reset, before Druid's next save. These four rolls genuine batch b86ee7fc539e184b8280139bb3185cc2. F R4 retries Medicine DC10 face10+2=12, genuine batch e44a46a5305fb0d293c282c24e028a57, Aldren stable0HP, death counters reset. No further death saves while stable, both remain unconscious, no regained HP or automatic healing/kit consumption. No additional spells, slots, class features, costs, attacks or loot; no Guidance retroactively or unavailable Help. Actual active house Rage/Shift durations continue subject to existing timers; no damage/feature spend. End initiative after R4 F; approximate 17:01:24, both alive, stable and unsearched. No restraints, confiscation, interrogation or automatic waking. Five civilians unharmed, canvas extinguished but damaged, Mara/coach safe. Preserve all accepted combat damage/slots, original quest/gear, travel, encounter count and finances. This correction supersedes only death declarations and dependent narration in earlier R2/R3 chunks; previous exact receipts retained. No inferred civilian response to earlier erroneous declaration. Owner reconciliation pending.",
+        "before": "Erroneously declared Druid and Aldren dead at 0HP; combat damage established.",
+        "after": "Both alive, unconscious and stable at 0HP, all actual attacks and damage retained, genuine death saves and stabilization actions resolved.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 503,
+      "chunk_index": 398,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-CIVILIAN-COERCED-LABOR-TESTIMONY-001.json",
+      "source_blob": "bd95ecb2dd4ff9cbfbfcdaf04442be0cdc74f4d3",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-CIVILIAN-COERCED-LABOR-TESTIMONY-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-BOTH-ATTACKERS-STABLE-ALIVE-DECISION-001",
+      "destination_checkpoint": "D390-1703-TRAILHEAD-CIVILIAN-TESTIMONY-V-DECISION-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-CIVILIANS-EXPLAIN-FORCED-TIMBER-LABOR-001",
+        "accepted": true,
+        "evidence": "Exact player 'Dont like bullies much. Ask the people what happened?' authorizes ordinary conversation with the sheltered travelers, no interrogation or healing of unconscious prisoners, compulsory further quest, discretionary spending or restitution collection. V walks the short distance from(95,-5) to the civilian shelter vicinity(85,-10); C stays beside stable green-cloaked mage(100,-5), F stays with stable Aldren(165,10), Mara remains at coach. C expresses independent concern about how long perpetrators operated. Two adult escaped coerced laborers introduce themselves as Jory and his sister Lenna, human travelers, names first revealed now. Jory states they were traveling toward Caereth when the two mages stopped them, took their possessions, marched them into woods, forced them to cut and haul timber; says Aldren used magic when they refused. V sees old wrist abrasions on Jory, consistent with his account but not full independent proof. Lenna says they escaped yesterday, unrelated travelers sheltered them, and attackers set shelter ablaze seeking them. One other adult camp occupant, woman previously calling out, confirms she and companions gave the siblings shelter yesterday and the two mages demanded surrender before setting canvas alight; camp occupants had no prior association with attackers. Jory reports camp is off an eastward road track among pines, roughly one hour walk away by his recollection, belongings left there, and they saw no other captives during their captivity; no guarantee no others ever existed. This is material new firsthand testimony with limited knowledge, consistent with fixed D390 two-person coercive company and no hidden reinforcements; no independently inspected work camp, surveyed map pin, state affiliation, secret faction, or verified ownership/value of missing property. No automatic new quest acceptance or further travel. DM fixes modest nearby timber work camp as actual local setting, not an additional armed roster; further examination subject to actual play. Both mages stay unconscious stable and alive, unrestrained/unsearched, death counters reset. C and F keep watch independently, no added spell/kit/loot or restraint assumed. Approx two minutes of ordinary conversation, D390~17:03; F independently ends Rage after fighting, Longtooth Shifting expires by its ordinary one-minute duration, THP6 retained under established rules, feature uses unchanged. No recovery or wake yet, no new rolls required for willing testimony or direct visible evidence. Five civilians alive, original camp fire extinguished, damage remains; no assessed or paid compensation. No other resource, quest or travel change; owner reconciliation pending.",
+        "before": "Both perpetrators stable at0HP, five civilians safe after fire.",
+        "after": "Jory and Lenna testify to forced timber labor, possessions at reported nearby work camp; another witness corroborates shelter and assault; both prisoners guarded, no restitution or investigation chosen.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 504,
+      "chunk_index": 399,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-PRISONERS-SECURED-TIMBER-CAMP-APPROACH-001.json",
+      "source_blob": "b34f3c1068afe8c6f62bfec2c042288a957ce6f6",
+      "request_id": "PLAY-REC-D390-PRISONERS-SECURED-TIMBER-CAMP-APPROACH-001",
+      "source_checkpoint": "D390-1703-TRAILHEAD-CIVILIAN-TESTIMONY-V-DECISION-001",
+      "destination_checkpoint": "D390-1813-TIMBER-CAMP-APPROACH-PRISONERS-SECURED-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-PRISONERS-SECURED-TRANSPORTED-TIMBER-CAMP-001",
+        "accepted": true,
+        "evidence": "Exact player 'Oo no, they will answer for what they’ve done. Bring them with us to the camp. We can knock them out again before we assault.' authorizes securing/disarming, transporting both actual living stable prisoners to the reported timber camp, no actual further attack or discretionary spending. Prior conversational remark about privilege and humanity elicited Cirren/Fenar's opinions and Lenna's fear of recurrence, no material state change. Cirren and Fenar independently secure both unconscious stable adults using V's one confirmed recovered original D130 50ft hemp rope, both wrists/feet secured, same intact rope deployed in coach custody, no duplicate coil, no cutting, no assumed manacles or other unavailable ropes. Both ordinary staffs removed and actual carried spellcasting component pouches secured separately by Cirren as temporary safety/evidence custody; no complete personal search, unknown additional possessions remain unsearched, not claimed as V loot or valued. Ordinary component supplies consistent with already demonstrated spell use, no magical staff properties or expensive special components established. C monitors prisoners' breathing and condition during transport; when conscious Aldren's speech/hand use prevented by ordinary supervised bindings and gag, not a blanket antimagic effect. C argues no unnecessary strike at already stable0HP or defenseless restrained prisoners, no further attack performed. Existing coach and four healthy horses, Mara freely agrees to drive on actual passable timber-haul cart track after inspecting it, no new conveyance or hired labor. F and C load both recumbent stable prisoners safely on coach with care, V/C/F/Mara travel together, Jory willingly guides, Lenna stays with the other three travelers at original fenced trailhead, no forced return to captivity. No separate property transfer or shelter payment. Departure after approx10min preparation D390~17:13, short locally used eastward track among pines, roughly one hour walking-distance as Jory estimated, careful coach walking pace ~1h, not a new mapped long-distance leg or exact surveyed miles. D390~18:13 arrive at visible timber camp clearing entrance, Mara stops coach a short distance (~60ft) outside work area on cart track, road retreat open. No new random encounter roll because D390 already used. Genuine visible Python secrets batch5ca52a018846aada2665d8dae77b9f61 D4 green mage2h, Aldren1h from stabilization ~17:01:24. Thus green mage remains unconscious stable0/27 through arrival, if no healing/interruption scheduled natural1HP ~19:01:24; Aldren naturally regains1/40 HP at ~18:01:24 en route, conscious, bound/disarmed and supervised, briefly struggles but ceases on realizing guard/restraints, no escape attempt beyond ordinary struggle or hostile spell, no damage or additional roll. No repeat recovery rolls. Fixed D390 coercive company only two attackers, no hidden armed reinforcements. Newly viewed modest actual work clearing: rough plank shelter, stacked felled timber, chopping block, crude lean-to and cart track; no visible armed people or active threat, no inspection, search, entry or actual assault yet. Jory recognizes site and indicates possessions reportedly inside shelter, testimony not verified by search; no newly established captives, treasure, valuables, magical wards, faction, secret superior or extra quest. End at first actionable approach; inspect before entering, V chooses whether to search, question, seek evidence, etc. C/F remain full HP, F Shift and Rage inactive, THP6 retained; no magical healing/rest/limited resource use or expenditure, no double food/feed allocation. Mara remains at coach and willing Jory at approach. LR0/6. All prior expedition, political, financing and travel facts stand. Recovery owner reconciliation pending.",
+        "before": "Both stable unconscious unrestrained, travelers testified, party reunited at trailhead.",
+        "after": "D390~18:13 timber camp approach; one prisoner awake1HP secured, other stable0HP, safety/evidence custody and deployed original rope; no entry/assault, no new expenses, rest or combat.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "trackers/csv/v/v-inventory.csv",
+          "trackers/csv/cirren/cirren-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 505,
+      "chunk_index": 400,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TIMBER-CAMP-ALDREN-ADMISSION-CIRREN-OPPOSES-EXECUTION-001.json",
+      "source_blob": "f243a4253f1773e1534b5efcce0f36abd8b8518a",
+      "request_id": "PLAY-REC-D390-TIMBER-CAMP-ALDREN-ADMISSION-CIRREN-OPPOSES-EXECUTION-001",
+      "source_checkpoint": "D390-1813-TIMBER-CAMP-APPROACH-PRISONERS-SECURED-001",
+      "destination_checkpoint": "D390-1817-TIMBER-CAMP-ALDREN-ADMISSION-CIRREN-OBJECTION-V-DECISION-001",
+      "event": {
+        "event_id": "D390-TIMBER-CAMP-ALDREN-ADMITS-COERCION-CIRREN-OPPOSES-EXECUTION-001",
+        "accepted": true,
+        "evidence": "Catch up immediate preceding actual dialogue: V 'Lets talk to the Aldren first. Why? Someone like you must’ve had an education or training. And to do what? Slavery? Why?' authorizes questioning conscious restrained Aldren at the timber camp approach. Cirren temporarily permits speech under close direct supervision; hands remain bound and components/staff secured, no blanket antimagic. Aldren voluntarily states he studied enchantment eleven years, had expensive apprenticeship, claims nobles employed him to influence negotiations, merchants sought competitors' secrets, husbands wanted more agreeable wives. These are his statements, not independently authenticated employers or established wider institutional wrongdoing. He says he left that work to build timber business; paying labor would reduce profits, he had means to compel obedience, and did. Jory says 'You could have asked us to work for you.' Aldren admits greed and thinking he could get away with it. He appears exhausted and resentful rather than remorseful, an observation/inference, not omniscient detection. No check necessary for voluntary testimony, no compelled confession/spell. Current exact V 'Oo I see. Cirren I will kill him if that ok with you.' asks for Cirren's opinion/conditional intent, NOT a completed attack or explicit unconditional execution after objection. Cirren independently says no, distinguishes killing a fighting opponent from executing a helpless captured person, favors magistrate, victim testimony and lawful compensation; his opinion does not establish local sentence, forfeiture, authority or actual repayment. V retains agency. Aldren remains alive at1/40HP, bound/disarmed with monitored speech; no attack, damage, execution, renewed death saves, release, movement, restitution, search, custody handoff or spent resources. Green mage remains stable unconscious0/27, natural recovery due ~19:01:24. Approx ordinary conversation D390~18:17, no other scene advance. Camp remains unentered, Jory present, Mara/coach/horses safe; previous private facts, testimony separation and Halewood agreement preserved.",
+        "before": "At camp approach, both prisoners alive secured, Aldren conscious, camp not entered.",
+        "after": "Aldren admits using coerced labor to increase profit; other past claims unverified. Cirren opposes execution; V's next decision pending; both prisoners remain alive.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 506,
+      "chunk_index": 401,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TIMBER-CAMP-ALDREN-NONLETHAL-KNOCKOUT-001.json",
+      "source_blob": "e3b764d46cd4b21947e6f93af207a2af461031d1",
+      "request_id": "PLAY-REC-D390-TIMBER-CAMP-ALDREN-NONLETHAL-KNOCKOUT-001",
+      "source_checkpoint": "D390-1817-TIMBER-CAMP-ALDREN-ADMISSION-CIRREN-OBJECTION-V-DECISION-001",
+      "destination_checkpoint": "D390-1817-TIMBER-CAMP-BOTH-PRISONERS-UNCONSCIOUS-DECISION-001",
+      "event": {
+        "event_id": "D390-TIMBER-CAMP-ALDREN-NONLETHAL-MELEE-KNOCKOUT-001",
+        "accepted": true,
+        "evidence": "Exact player 'I know… Im just kidding :) I knock him out again' explicitly withdraws any suggestion of execution and authorizes nonlethal incapacitation of the bound conscious Aldren. V makes an ordinary melee Psychic Blade attack via inherited sword, +7 vs AC15, advantage because wrists and feet bound preventing effective defense. Genuine visible Python secrets batch d22136cae47ea9051efed3427d72ecdc: d20 faces18,14 keep18+7=25 hits; d6 face3+4=7 psychic damage; Aldren 1→0HP, excess6<40 max. Explicit 2014 melee knockout choice renders target unconscious and stable, no death saves or additional Medicine check. No Sneak Attack or limited resource spent. Recovery d4 face3 hours from this new knockout, due D390 approximately21:17 if uninterrupted. Previous recovery time no longer applies. No further attack, execution, search, entry, release or renewed restraint expenditure; existing bindings/disarmament remain. Cirren disapproves of unnecessary roughness but checks that Aldren remains stable; no automatic agreement with violence. Druid still stable0/27 with prior recovery due~19:01:24. Both alive, no concentration. Current scene remains camp approach ~18:17, party full HP and resources otherwise unchanged, coach and horses safe, Jory present, camp not searched. No new quest resolution, money or loot.",
+        "before": "Aldren conscious 1/40 HP, bound and disarmed.",
+        "after": "Aldren unconscious stable 0/40 HP, bound and disarmed; recovery due approximately21:17. Druid unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 507,
+      "chunk_index": 402,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TIMBER-CAMP-INSPECTION-EVIDENCE-RECOVERED-001.json",
+      "source_blob": "b07f00285e9ac64466560134e318d3726de112ac",
+      "request_id": "PLAY-REC-D390-TIMBER-CAMP-INSPECTION-EVIDENCE-RECOVERED-001",
+      "source_checkpoint": "D390-1817-TIMBER-CAMP-BOTH-PRISONERS-UNCONSCIOUS-DECISION-001",
+      "destination_checkpoint": "D390-1832-TIMBER-CAMP-EVIDENCE-RECOVERED-RESTITUTION-DECISION-001",
+      "event": {
+        "event_id": "D390-TIMBER-CAMP-INSPECTED-RESTRAINTS-LEDGER-POSSESSIONS-001",
+        "accepted": true,
+        "evidence": "Exact player 'I hope he gets brain damage from these concussions\n\nOk lets check out the camp' authorizes investigation of the already reached timber camp; no additional attack or adjudicated permanent injury (HP abstraction; last knockout psychic, no established concussion), no blanket seizure, expenditure or punitive disposition. C expresses preference for a prisoner able to answer a magistrate; F makes a dry joke. F independently remains beside Mara and guarded coach/prisoners about60ft from shelter; V/C/Jory inspect the clearing and enter ordinary unlocked plank shelter, no check for obvious accessible site or danger absent. Fixed D390 two-person operation, no invented reinforcements, traps, or other captives. New local physical observations: stacks of cut pine prepared for transport, mundane woodworking tools and lean-to, single-room shelter with two iron restraints secured to heavy beam, two straw pallets and water bucket; Jory identifies former sleeping place, consistent physical corroboration of prior testimony, not independent proof of every allegation. Two ordinary personal packs in shelter identified by Jory as his and Lenna's; he willingly retrieves both for himself and sister, her confirmation of completeness/ownership still pending; no claim coin amounts or all missing possessions recovered, no V loot. Open ordinary business ledger and accessible cash box; C compares dated sales and recorded labor/output entries with site and Jory's account, V meaningfully assists, C casts self-Guidance before check, genuine visible Python receipt 5f6109cc035e222a6a23e0cfd505c15e adv9,14 keep14+7+Guidance1=22 vs DC13 succeeds. Ledger records three completed timber sales and labor/output attributed to two workers without corresponding recorded wage payments. Supports existing coerced labor testimony and admission, not proof of every past employer, buyer culpability, tax or title. C independently preserves original ledger as evidence, separate from staffs/component pouches; no legal conviction or confiscation order. Cash box contains actual authored finite operating money 23gp4sp counted in place; no randomized treasure guarantee or retrospective purse transfer, money remains at camp pending V decision/lawful restitution. Timber, iron restraints and tools remain in place, no appraisal or established ownership transfer. Brief inspection finds no other captives, current occupants, additional armed threat or evidence of wider operation in this clearing. No extra quest gate. Approx 15min elapsed, D390~18:32. Both prisoners stable unconscious0HP, guarded, original recovery times unchanged (green ~19:01:24, Aldren ~21:17), no death saves, new damage, spell slot, feature expenditure or rest. V/C/Jory at shelter; F/Mara by coach/four horses safe. Guidance expended on check, no concentration retained. Purse and supplies unchanged; no loot or compensation distributed. V next chooses what to do with cash, evidence, timber, restraints, and prisoners. Preserve Halewood private history and agreement, all other records; owner reconciliation pending.",
+        "before": "Unentered timber camp, both prisoners alive secured, belongings reportedly in shelter.",
+        "after": "Camp inspected, two restraints/pallets visible, Jory retrieved two personal packs, C secured original business ledger, 23gp4sp operating cash remains at camp, no further captives or foes; restitution decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/cirren/cirren-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 508,
+      "chunk_index": 403,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
+      "source_blob": "94bdc3a11db388f24f30259fb159047437590bce",
+      "request_id": "PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001",
+      "source_checkpoint": "D390-1832-TIMBER-CAMP-EVIDENCE-RECOVERED-RESTITUTION-DECISION-001",
+      "destination_checkpoint": "D392-1500-CAERETH-WATCH-PRISONER-HANDOFF-V-DECISION-001",
+      "event": {
+        "event_id": "D390-TIMBER-CAMP-RESTITUTION-POSSESSION-001",
+        "accepted": true,
+        "evidence": "Player explicitly directs all camp assets to victims. All five reunited; claimants accept practical possession of whole camp and 23gp4sp, recorded evidence, no adjudicated title. Jory volunteers to testify. Four food units inventoried and voluntarily provided for escort.",
+        "before": "Camp inspected, property not disposed, both prisoners secured unconscious, other witnesses at trailhead.",
+        "after": "Claimants hold all camp assets; C retains evidence; both prisoners recover naturally at their previously rolled times, supervised; party returns trailhead with Jory.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 509,
+      "chunk_index": 403,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
+      "source_blob": "94bdc3a11db388f24f30259fb159047437590bce",
+      "request_id": "PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001",
+      "source_checkpoint": "D390-1832-TIMBER-CAMP-EVIDENCE-RECOVERED-RESTITUTION-DECISION-001",
+      "destination_checkpoint": "D392-1500-CAERETH-WATCH-PRISONER-HANDOFF-V-DECISION-001",
+      "event": {
+        "event_id": "D390-392-RETURN-CAERETH-REST-TRAVEL-001",
+        "accepted": true,
+        "evidence": "D390/391 qualifying nights, quiet actual D391 day37/night28 D392 day38; normal 48 road miles. AS0→1, F MP4→6, LR0→2, V food9→1 incl Jory, feed12→4. Separate camp food4 consumed by prisoners. Dawn Tamsin391/392 accounted. No coin.",
+        "before": "D390 LR0/6 AS0 F MP4, food9/feed12.",
+        "after": "D392 Caereth, LR2/6 AS1 F MP6, food1/feed4, purse unchanged, full HP.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 510,
+      "chunk_index": 403,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
+      "source_blob": "94bdc3a11db388f24f30259fb159047437590bce",
+      "request_id": "PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001",
+      "source_checkpoint": "D390-1832-TIMBER-CAMP-EVIDENCE-RECOVERED-RESTITUTION-DECISION-001",
+      "destination_checkpoint": "D392-1500-CAERETH-WATCH-PRISONER-HANDOFF-V-DECISION-001",
+      "event": {
+        "event_id": "D392-CAERETH-WATCH-PRISONERS-EVIDENCE-HANDOFF-001",
+        "accepted": true,
+        "evidence": "Authorized city justice handoff; both living1HP detainees accepted by city watch, original ledger, recorded statements, inventory, staffs/pouches transferred. Jory gives statement; C holds receipt; V rope recovered. No sentence, title or cash adjudication.",
+        "before": "Both captives and evidence party custody.",
+        "after": "City watch actual custody, C receipt, no further prisoner duties. V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/cirren/cirren-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 511,
+      "chunk_index": 404,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-HALEWOOD-BAND-INSPECTION-RETURN-INTERVIEW-001.json",
+      "source_blob": "fd0009532534f370d17b44349b40d2e3d52ae865",
+      "request_id": "PLAY-REC-D392-HALEWOOD-BAND-INSPECTION-RETURN-INTERVIEW-001",
+      "source_checkpoint": "D392-1500-CAERETH-WATCH-PRISONER-HANDOFF-V-DECISION-001",
+      "destination_checkpoint": "D392-1530-HALEWOOD-BAND-INSPECTED-PROVENANCE-QUESTIONS-PENDING-001",
+      "event": {
+        "event_id": "D392-HALEWOOD-RETURN-BAND-INSPECTION-QUESTIONS-PENDING-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok lets go see an old man and get an helmet fixed… and maybe clarify some details about his story' authorizes ordinary local visit to Rennic Halewood, presentation of the recovered integral focusing band for agreed restoration and opportunity to question, not automatic statements by V, separate payment, attunement, teleportation or successful delivery. D392 ~15:00–15:30 party leaves watch station after actual handoff; Jory remains voluntarily providing testimony. Mara stops coach/four healthy horses in ordinary safe adjacent street, attends coach; V/C/F visit Halewood's familiar residence; Mara may join later by actual arrangement, no fee or new stable/inn booking. Halewood voluntarily receives party, expresses relief all returned, sees band and examines it at workbench with V's permission implicit in repair request. Original recovered band temporarily in Halewood's hands at table under V's observation for inspection, not sold or surrendered independently; seating and grooves match damaged helm, intact on ordinary competent inspection, no further missing part apparent, no uncertainty requiring check. He expects existing agreed careful restoration to take one to two workshop days, can begin today; no completed repair, charge, attunement, working demonstration, purchase transfer or loan accrual yet. Original research folio remains V-held and available under agreement; no automatic final delivery or copying before V chooses how to handle questioning/records. Halewood is moved by recovered work and asks about expedition; Cirren notes they have questions concerning helm's history. No historical claim from Halewood beyond what he already said; do not reveal fixed private provenance or presume truth of future testimony. Private prep verified prep/dm-only/dm-helm-teleportation.md @166ced0895092705df2f61983bcc29dda4ec80bf, testimony-independence correction controls. D392~15:30 in study, V has opportunity to ask actual questions, agreed restoration available and no new conditions. No new roll, damage, spend, rest, custody change other than supervised physical handling, or political/estate advancement.",
+        "before": "D392 15:00 watch handoff complete, V held both field objectives.",
+        "after": "D392 15:30 Halewood study; component inspected and repair feasible, folio retained for agreed delivery, next V question pending; no debt or handover.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 512,
+      "chunk_index": 405,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-HALEWOOD-PROVENANCE-AND-FORMER-USE-TESTIMONY-001.json",
+      "source_blob": "153a5de29a07840cf78d8e0288bbd634acd3e925",
+      "request_id": "PLAY-REC-D392-HALEWOOD-PROVENANCE-AND-FORMER-USE-TESTIMONY-001",
+      "source_checkpoint": "D392-1530-HALEWOOD-BAND-INSPECTED-PROVENANCE-QUESTIONS-PENDING-001",
+      "destination_checkpoint": "D392-1535-HALEWOOD-PROVENANCE-ACCOUNT-DOCUMENTS-OFFERED-001",
+      "event": {
+        "event_id": "D392-HALEWOOD-ORIGIN-FORMER-USE-ACCOUNT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Well… the more we investigated… the more the situation did not add up. The waystation was clearly highly advanced and doing research that have some significant ties to spacial travel… to have lost a part there is suspicious a the least… Additionally Teleportation is a 7th level spell… to be contained in an object would take someone of tremendous power to be able to do. i know you were once a capable mage, but to that extent? I am not sure. I am not judging, I just want to know the truth. Our deal hasnt changed.' V asks about credible origin, maker, station link, actual magical capability and accident; explicitly affirms unchanged deal. Halewood voluntarily answers that he did not make the helm and never personally mastered seventh-circle spells; says he inherited it and papers eighteen years ago from survey scholar/teacher Sella Brannock; points out actual small stamped inventory designation inside brow rim, claiming its connection to the same survey association as the station. Cirren notes possible connection, not authenticated. Halewood states that he and colleagues spent years studying it, replenished two sets of two charges with specialist help, used four transits on two research round trips, and had exhausted its reserves before taking it overland to the station. Says they brought it to understand how the old surveyors made long-distance travel reliable and hoped to reduce the costs of operating it; it was not an escape device during collapse. Names technical colleague Isen Dareth and cartographer Lysa Harlowe, states Isen survived and Lysa died; says only their small team witnessed use. Offers his teacher's witnessed bequest/estate inventory, inherited technical papers and his own workshop notebook, actually places them on table for examination but no authentication, copy or transfer assumed. Does not volunteer responsibility for pressing on despite Lysa's warning or full intended commercial enterprise; prior private truth and D390 testimony-independence correction @166ced0895092705df2f61983bcc29dda4ec80bf govern, no automatic assumption of honesty, no omniscient reveal. No claim maker identified or complete chain of ownership established. His claims are testimony; actual visible stamp and offered papers are observations, their contents and authenticity not yet independently checked. V has not handed over original research folio, paid, attuned or activated helm. Band remains on workbench under supervised repair arrangement, restoration not complete. Approx five minutes ordinary dialogue, D392~15:35. No new roll or resource use.",
+        "before": "Halewood inspected recovered band, V questions pending.",
+        "after": "Halewood provides specific provenance and past usage claims and offers documents for scrutiny; deal unchanged, questions/evidence inspection available, no working handover.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 513,
+      "chunk_index": 406,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-HALEWOOD-TEACHER-ACQUISITION-TESTIMONY-001.json",
+      "source_blob": "b6d0c33d5d279d7599baf446c5d0e64ad41c628a",
+      "request_id": "PLAY-REC-D392-HALEWOOD-TEACHER-ACQUISITION-TESTIMONY-001",
+      "source_checkpoint": "D392-1535-HALEWOOD-PROVENANCE-ACCOUNT-DOCUMENTS-OFFERED-001",
+      "destination_checkpoint": "D392-1536-HALEWOOD-TEACHER-ACQUISITION-ACCOUNT-001",
+      "event": {
+        "event_id": "D392-HALEWOOD-TEACHER-ACQUISITION-ACCOUNT-001",
+        "accepted": true,
+        "evidence": "Exact V question 'Where did your teacher get it from?' Halewood voluntarily states Sella Brannock acquired the helm from a private collection belonging to an old surveyor's family, as he understands it. He draws one of her offered papers toward him and points to an early disposition reference that he says records the survey association transferring the helm to a field surveyor in settlement of outstanding service at its dissolution. He explicitly acknowledges intervening custody gaps and cannot establish every transfer. Cirren observes the document and distinguishes this claimed historical disposition and teacher's acquisition from a verified complete chain of ownership. Halewood says Brannock possessed the item structurally complete but exhausted, and did not make it operational herself. These are Halewood's statements and reference to an actual offered paper, not an independently authenticated historical record or a finding of legal title; no roll or detailed examination yet. Consistent with fixed private prep @166ced0895092705df2f61983bcc29dda4ec80bf, testimony-independence correction remains governing. No new name for original surveyor, exact purchase cost, actual origin date, or intervening custody invented. D392~15:36, same study; all resources/custody/agreement unchanged; no successful repair, transfer, activation, payment, or debt.",
+        "before": "Halewood's prior use and inheritance testimony; papers offered.",
+        "after": "Additional claimed acquisition and historical disposition; chain gaps expressly acknowledged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 514,
+      "chunk_index": 407,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-HALEWOOD-ORIGINAL-RECHARGE-TESTIMONY-001.json",
+      "source_blob": "85f243f60e57e8c1b72f17ab367b18fd3ee27807",
+      "request_id": "PLAY-REC-D392-HALEWOOD-ORIGINAL-RECHARGE-TESTIMONY-001",
+      "source_checkpoint": "D392-1536-HALEWOOD-TEACHER-ACQUISITION-ACCOUNT-001",
+      "destination_checkpoint": "D392-1538-HALEWOOD-ORIGINAL-RECHARGE-ACCOUNT-001",
+      "event": {
+        "event_id": "D392-HALEWOOD-ORIGINAL-RECHARGE-ACCOUNT-001",
+        "accepted": true,
+        "evidence": "Exact player question 'How did you get it to work originally?' Halewood voluntarily explains his claimed original activation process: colleague Isen Dareth was better at magical artificing; inherited helm was structurally complete with existing enchantment but exhausted reserves, so they attempted replenishment rather than recasting/binding a seventh-circle spell. He says Isen constructed a small charging apparatus using refined arcane materials, substantial experimentation and pooled professional earnings; opens his previously offered workshop notebook to diagrams of helm surrounded by supporting instruments. Says first successful replenishment supplied two charges, used for one outward research transit to a previously surveyed location and one return. Describes second separately prepared two-charge reserve as enabling a second round trip, no ongoing free historical NPC daily recharge; no precise recipe, cost, new spell, attunement gate, named destination or new PC restriction established. His stated objective at Wayfarer's Station was to learn whether ancient survey methods could improve reliability and reduce operating cost; does not volunteer full commercial ambitions or disagreement preceding accident. All are claims by Halewood plus observable notebook diagrams, not independent authentication of past use or a general established recharge technology. Private authored history and testimony-independence correction remain governing. No successful current restoration, additional quest, ownership transfer, fee, test or new resource use. Approx two minutes ordinary dialogue, D392~15:38 same study.",
+        "before": "Teacher's provenance testimony and documents offered.",
+        "after": "Halewood describes alleged original recharge method and past finite use; notebook open, current restoration pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 515,
+      "chunk_index": 408,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-HALEWOOD-RECOVERY-DELIVERED-RESTORATION-STARTED-MARA-INVITATION-001.json",
+      "source_blob": "ce62f300e66da089adc5789ea6f2f29bfcef6c83",
+      "request_id": "PLAY-REC-D392-HALEWOOD-RECOVERY-DELIVERED-RESTORATION-STARTED-MARA-INVITATION-001",
+      "source_checkpoint": "D392-1538-HALEWOOD-ORIGINAL-RECHARGE-ACCOUNT-001",
+      "destination_checkpoint": "D392-1545-HALEWOOD-RESTORATION-UNDERWAY-MARA-INVITATION-V-DECISION-001",
+      "event": {
+        "event_id": "D392-HALEWOOD-BAND-FOLIO-DELIVERED-RESTORATION-STARTED-001",
+        "accepted": true,
+        "evidence": "Catch up preceding conversational exchange: V 'Then the station is still considerably important'; Halewood agrees reliable economical teleportation could transform travel, says original surveyors' precise knowledge was important but they never established that ancient workers solved magical reserve replenishment. Cirren notes possible scholarly value and suggests Mara study the records before or through consensual access. No proof of lost recharge method, active portal, new historical conclusion or independent authentication. Current exact player 'Ok I understand. Thank you for being honest with us. Lets continue the deal. And maybe you could work with Mara in the future. Your legacy can continue with a new generation of scholars.' Reaffirms unchanged D387 signed bargain, accepts proceeding with agreed restoration and delivery of recovered original focusing band and expedition research folio to Halewood. Player's decision to trust his account is not independent historical verification, do not collapse testimony/private truth. Halewood is moved by recognition of his scholarly legacy, voluntarily welcomes future collaboration with Mara, offers her access to read and copy the recovered expedition research and discuss it at his study by mutual arrangement, no mandatory quest, additional fee, intellectual ownership transfer beyond agreed originals, guaranteed major discovery or employment. Mara is still nearby at coach, not present to accept invitation; her consent and actual research/visits remain future independent choices. Cirren approves opportunity. V delivers original band and recovered folio pursuant to accepted agreement; Halewood receives both and starts the ordinary careful workshop restoration, confirms anticipated 1–2 workshop days if condition remains straightforward; no extra missing part or imposed check, no additional delay. Original folio now Halewood-held under bargain; V retains route/repair copies, signed counterpart, site-associated bronze tube, rope, personal equipment. Halewood retains actual helm and recovered band; no completed repair, charge gain, attunement, test, functioning delivery, new debt, payment or interest. His offered historical papers remain his, not authenticated, copied or acquired. D392~15:45 study, conversation concludes naturally, V next choice return to Rethwyn residence/other city business/rest while Halewood works. No additional time, rolls, resource use, expenditure, or future event assumed beyond stated interaction. Preserve all accepted prior events and outstanding unrelated items.",
+        "before": "V holds recovered folio, band at Halewood workbench for inspection; repair not begun.",
+        "after": "Halewood holds original folio and band, work begun, Mara invited to future collaboration subject to her independent consent; no helm handover or debt.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 516,
+      "chunk_index": 409,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-RETHWYN-RESIDENCE-REUNION-MARA-INFORMED-001.json",
+      "source_blob": "a565bc4e9030224ab5fce9c0e22a4dcc4aeae025",
+      "request_id": "PLAY-REC-D392-RETHWYN-RESIDENCE-REUNION-MARA-INFORMED-001",
+      "source_checkpoint": "D392-1545-HALEWOOD-RESTORATION-UNDERWAY-MARA-INVITATION-V-DECISION-001",
+      "destination_checkpoint": "D392-1615-RETHWYN-RESIDENCE-REUNION-ELARA-CONVERSATION-001",
+      "event": {
+        "event_id": "D392-RETHWYN-RESIDENCE-RETURN-MARA-INVITATION-RELAYED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes, lets go' accepts Fenar's suggestion to return home after Halewood visit, not an overnight, purchase, new mission, political action, or early helm completion. D392~15:45–16:15 ordinary coach journey within Caereth to familiar Rethwyn city residence, V/C/F/Mara and all four V horses/coach arrive safe. No new road roll, fare, stable charge, ration/feed deduction, spell, injury or feature use. Elara voluntarily greets V warmly on return at her residence and welcomes companions; household prepares dinner and routine hosted horse care, no extra personal fee. No specific political result, estate report, diplomatic dispatch, title or official correspondence invented on return. Cirren tells Mara of Halewood's invitation to study/copy expedition research and work with him by mutual arrangement; Mara expresses independent enthusiasm to speak with him when they return D394, no new formal appointment/employment, payment, research, authentication or actual visit. Halewood's restoration continues offscreen from D392~15:45 with expected D394 check, not complete. Original recovered band and folio remain Halewood-held under agreed bargain; V holds other established gear and signed notes. Elara asks V how expedition went, no automatic V speech or summary to her, no automatic bedtime/rest or meal completion. D392~16:15 at Rethwyn residence with party together, next V action conversation/ordinary city activity or choose rest; all counters and obligations unchanged.",
+        "before": "D392 15:45 Halewood repair underway, Mara unaware of invitation, return home pending.",
+        "after": "D392 16:15 Rethwyn residence reunited with Elara; Mara informed and interested; no overnight, expense or change to helm contract.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 517,
+      "chunk_index": 410,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D392-MARA-WAYFARER-RESEARCH-PREPARATION-AUTHORIZED-001.json",
+      "source_blob": "01b6078214848cfde09eb31044b53105cf8399c5",
+      "request_id": "PLAY-REC-D392-MARA-WAYFARER-RESEARCH-PREPARATION-AUTHORIZED-001",
+      "source_checkpoint": "D392-1615-RETHWYN-RESIDENCE-REUNION-ELARA-CONVERSATION-001",
+      "destination_checkpoint": "D392-1620-RETHWYN-MARA-RESEARCH-PREPARATION-MANDATE-001",
+      "event": {
+        "event_id": "D392-MARA-WAYFARER-RESEARCH-PROPOSAL-AUTHORIZED-001",
+        "accepted": true,
+        "evidence": "Catch up immediately preceding dialogue at residence: V offers Mara a future proper research expedition to Lost Wayfarer's Station once helm is functional, with other suitable scholars and time to study site in relation to her independent Convergence research. Mara enthusiastically accepts the opportunity, cautions that post-Convergence station may preserve earlier observations rather than firsthand proof of cause, proposes working with Halewood, identifies research proposal as first step. Elara suggests historians/artificers/surveyors; Fenar volunteers to help against spiders. No site safety, title, discovery, historical connection or extra expedition already established; fixed site truth and Mara's independent epic remain intact. Current exact player 'Yes, prepare what you need. I promised you a library, and look and what delivered instead :)' authorizes Mara to independently prepare the research proposal, identify suitable specialists in consultation with Halewood, conservation and safety needs, logistics and prospective budget for future expedition. This authorizes planning and ordinary inquiry, not unlimited spending, hiring contracts, excavation/property claim, teleportation, deployment of civilian researchers into uncleared hazards, or a guaranteed discovery. Mara intends to speak to Halewood on Day394 return visit, begin gathering an appropriate team and plan safe access, records, copies and field preservation. She personally values the future library and accepts the expedition as a potential foundational contribution, not a replacement of V's existing library promise. She controls her scholarship/credit/publication, no forced tie to V ancestry or proof of cause of Convergence. Elara warmly supports preserving the research; Fenar remains willing to help secure the site. All funds, equipment, work/custody permissions and actual travel to be decided on evidence and submitted for consequential V choices; Mara may handle routine preparatory work independently within existing means. At D392~16:20 conversation at Rethwyn residence, dinner being prepared. No actual hired researchers, finished proposal, new purchases, sleep, rest or repair completion. Helm still Halewood-held under agreed restoration expected D394, no debt until functioning handover. Original folio/band delivered; V holds sighting tube associated object; unresolved resident hazards and historical uncertainties preserved. No new rolls or independent owner reconciliation. All prior party, finances and political facts retained.",
+        "before": "Mara invited to speak with Halewood, future exploration not authorized.",
+        "after": "Mara accepts invitation and V's preparation mandate for proposed scholarly expedition, no hiring/deployment/spending yet; library promise retained.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 518,
+      "chunk_index": 411,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001.json",
+      "source_blob": "2ce69b3a51eb630474a6997b0752d4167082814d",
+      "request_id": "PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001",
+      "source_checkpoint": "D392-1620-RETHWYN-MARA-RESEARCH-PREPARATION-MANDATE-001",
+      "destination_checkpoint": "D393-0930-RETHWYN-WAYFARER-LAND-CHARTER-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETHWYN-HOSTED-REST-ELARA-WAYFARER-CLAIM-INQUIRY-001",
+        "accepted": true,
+        "evidence": "Catch up immediately preceding accepted conversation: V said he should ask Crownsunder for claiming rights over Lost Wayfarer's Station to protect Mara's work against Crown appropriation or newly asserted deeds. Elara proposed registered hereditary ownership, bounded surrounding grounds, archaeological authorization/custody rights, protection from arbitrary seizure subject to genuine prior claims, Mara's independent scholarship; she offered discreet initial land-record inquiry. Exact current player 'Yes lets do that. First thing in the morning. Today lets rest.' authorizes that inquiry and ordinary hosted evening/overnight, not unconditional acceptance of financial/title terms, disclosure of helm's power, or a new expedition. D392 evening Rethwyn city residence dinner, family/companions enjoy ordinary hosted rest and horse care, no personal fee or extra packed ration/feed use; prior D392 allocation already charged. Quiet secure-city night D392→393 qualifies Short Rest for all and adds2 weighted LR units2→4/6, NOT full LR. All HP/Psi and short-rest pools already full; no SW/Psi Recovery expenditure, no HD spent, no long-rest recovery; V PastLife2/3, Fenar Rage1/4 Shift1/3 and THP6 unchanged, C slots4/2/1 unchanged. Dawn393 both stone pairs recharge; routine Tamsin exchange accounted under standing instruction, Meret1/1; no specific remote report, new approval or estate result fabricated. Breakfast and hosted horse care customary, no packed food/feed or cash charged. Elara independently takes the known site location/route description and V's request for ordinary preservation/reclamation rights to competent Crownsunder land office first thing D393 morning; does not disclose helm, folio contents, potential teleport research, Halewood's history or confidential politics. DM newly fixes current local land context through competent ordinary registry review: old abandoned survey complex and immediate disused grounds are recorded within residual Crown-administered upland land; no subsequent private grant for the identified complex located in current central record search. Not proof every ancestral assertion is impossible, title of broad adjacent forest, or exhaustive field boundary survey. This is actual ordinary records access, not a contested bargain, so no roll needed. Local path/ordinary lawful users' access preserved. Given V's established standing, House Rethwyn introduction, proposed privately funded preservation/security of a neglected dangerous site and ordinary Crown land responsibilities, the officer is prepared to offer a bounded hereditary recovery charter with no purchase price, granting exclusive authorized archaeological work and preservation/custody of lawfully recovered finds within the identified complex/immediate grounds, subject to genuine preexisting claims and ordinary law; no arbitrary confiscation or Crown automatic share/monopoly; ordinary taxes apply to actual taxable activity, no extra levy proposed. Final hereditary deed after parcel boundaries confirmed and safe access/containment documented; interim charter would protect the bounded claim against later administrative regrant and authorize clearance, preservation and research. No blanket surrounding forest/mineral rights, public route closure, mandatory publication, compulsory military service, research appropriation, blanket royal search immunity, or permanent site ownership presently acquired. This is a prospective concrete offer conveyed by Elara for V to accept or negotiate; no signed charter/application commitment or fee yet, no new legal title/estate ledger. Elara can handle ordinary filing and survey coordination upon approval without redundant errands. Mara's earlier research-preparation mandate and Halewood D394 repair return preserved; no hired researchers, budget, completed repair, new political recognition, title or estate outcome. Elara returns to residence ~09:30 D393 with result; V next decision on offered charter terms. All other exact accepted state preserved.",
+        "before": "D392 16:20 household conversation, LR2/6, research proposal authorized, title inquiry proposed.",
+        "after": "D393 09:30 LR4/6; discreet title inquiry identifies Crown residual administration and concrete bounded charter offer, no legal grant or expenditure; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 519,
+      "chunk_index": 412,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-WAYFARER-RECOVERY-CHARTER-REGISTERED-001.json",
+      "source_blob": "da94d6fbc23a277bc8e921a074c12f4194e8692d",
+      "request_id": "PLAY-REC-D393-WAYFARER-RECOVERY-CHARTER-REGISTERED-001",
+      "source_checkpoint": "D393-0930-RETHWYN-WAYFARER-LAND-CHARTER-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D393-1200-RETHWYN-WAYFARER-CHARTER-REGISTERED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-WAYFARER-REGISTERED-CONDITIONAL-HEREDITARY-RECOVERY-CHARTER-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes' accepts Elara's immediately preceding concrete offer to arrange the Wayfarer's Station hereditary recovery charter on the already stated terms. Authorizes her ordinary filing/coordination, not undisclosed new obligations, expenditure, teleport research disclosure or final unverified title. D393~09:30–12:00 Elara returns to the competent Crownsunder land office, communicates V's assent as his expressly authorized representative for this bounded filing, and completes the offered routine registration. Officer executes and records the conditional hereditary recovery instrument in favor of Valenthia/House Vaishnavi; official counterpart retained by office, Elara brings signed counterpart home to V. No new oath, purchase price, filing fee, rent, bond, tax exemption, exclusive surrounding woodland/mineral franchise, or mandatory Crown share imposed. Charter scope: identified Lost Wayfarer's Station surviving complex and immediate disused grounds necessary for access, protection and conservation, exact parcel boundary to be surveyed; exclusive archaeological authorization and custody/ownership of lawfully recovered finds subject to legitimate preexisting rights and ordinary law; preserve public paths/other lawful access, secure/isolate dangerous areas, preserve historic fabric and pay ordinary applicable taxes; Crown protects the registered recovery claim against conflicting later administrative regrant and arbitrary confiscation under ordinary law. Mara's scholarship and credit remain hers, no compulsory Crown publication or appropriation. This is an actual signed registered recovery charter, not final unconditional hereditary deed, new revenue-producing estate, surveyed acreage or proof of full clearance. Final deed after competent boundary confirmation and safe access/containment evidence. No legitimate current competing title located on prior inquiry, not a guarantee no genuine prior right can exist. Ordinary routine follow-up survey scheduling and boundary/safety documentation may be coordinated by Elara within existing authorization; no survey date, cost, completed inspection or field clearance invented. Crown office receives site/location and preservation purpose only; no disclosure of helm, teleportation research or recovered folio content. Elara returns D393~12:00, shows V signed instrument and informs Mara. V holds counterpart, no new funds spent or transferred. Household and horses safe. No roll needed for completing already offered ordinary terms, no new rest or class recovery. LR4/6 remains; Halewood expected D394 restoration inspection, not complete. Mara's independent preparation mandate continues; no team hired, budget agreed or expedition underway. All unrelated political/estate/financial facts unchanged. Owner reconciliation remains pending; no overlapping sync boundary.",
+        "before": "Bounded charter offered; no grant yet.",
+        "after": "Signed conditional hereditary recovery charter registered and counterpart V-held; final deed conditional on boundary and safety confirmation, no expense.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/property/",
+          "data/estate/"
+        ]
+      }
+    },
+    {
+      "sequence": 520,
+      "chunk_index": 413,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-CORRESPONDENCE-GUESTS-CORIS-APPROVAL-001.json",
+      "source_blob": "47bc6ce5d173c641bb8a14fa487623e96ac811a6",
+      "request_id": "PLAY-REC-D393-CORRESPONDENCE-GUESTS-CORIS-APPROVAL-001",
+      "source_checkpoint": "D393-1200-RETHWYN-WAYFARER-CHARTER-REGISTERED-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "event": {
+        "event_id": "D393-BLACKTHORN-GUEST-FOLLOWTHROUGH-CORIS-1100-APPROVAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets check our communications. Maybe the goblins and others finally arrived to Blackthorn. Maybe we will get our money from the ancesrial seat discovery.' authorizes checking ordinary available correspondence and specific long-open follow-through, no new dispatch fee, hire, cash advance, forced relocation, or optional payment collection action. D393~12:00–13:00 household/established commercial forwarding correspondence checked by Mara with V; Tamsin's routine Sending Stone D393 already accounted, no second use, Meret pair unused. Source review: NPCS @21fdfa56fd7c04092a2fc4b8fa38a0b602ed45f4, QUESTS @884aebcdbac0fc8354094a06afecbfe8bbfcefda, operational-checkpoint @8c95ea5d3494b58ca4dab8ced3250dbef34ed6e3, D344 actual Coris packet, D367 no reply and follow-up, D368 steward letters and known Tarnford/Orsaven/House Rethwyn ordinary forwarding channels; no actual later prior guest or commission reply found. Resolve distinct elapsed NPC/administrative opportunities prospectively at current mail check, newly adjudicated background and correspondence, NOT recovered original historical mail, not rerolling earlier failed D245/D254/D348/D367 outcomes. Genuine Python receipt bec28864c67753aca6f27699d50f8f18: Grik family already voluntarily accepted, later travel face1+5=6/DC10 failed, no arrival. Tamsin's actual later correspondence confirms Grik/Sella/Nib/Pippa alive by contact, still want to come; they have deferred departure while waiting for safe suitable shared/escorted travel rather than risk moving their child on an uncertain route, no newly invented attack or death. Tamsin can coordinate next feasible ordinary escorted journey through established intermediary/merchant contacts without repeat owner permission; no guaranteed date, actual booked transport or new fee, housing remains available subject to real arrival. Davin's D251 fitness clearance preserved, later follow-through face17+4=21/DC10 success, d20 arrival16 +355=Day371, now physically at Blackthorn as voluntary guest exploring suitable work; no retroactive guard wage or salaried post assumed. A-03 previously reached intermediary but no reply, now new contact face17+2=19/DC12 success, voluntary note confirms alive and able to correspond through intermediary, wants independent life for now and has not chosen to relocate; no forced travel, disclosed precise address, research or employment. Imani failed Day254 civil review; distinct later review face16+3=19/DC12 success, civil discharge permission now obtained and reported by subsequent ordinary correspondence; wants to visit Blackthorn once ordinary voluntary journey feasible, NOT arrived or employed. Ulric separate later supervised travel review face3+2=5/DC14 fails, remains at Thornmere, continued intrusive-memory/reliability concerns, no departure permission, involuntary transfer or coerced research. Elias/A-02 still last-confirmed Eastwatch care, Aven already at Hold since245 voluntary guest, Rusk/Torren actually arrived261 and working from262; no re-arrival or novel payroll. Actual forwarded Tamsin report and related correspondence reaches V via established ordinary household/merchant channels at this check. New arrival/guest care implications to reconcile in owning records, not invented historic payroll/invoices. Coris assessment distinct from D348 and367 no verified reply: actual D344 original packet and documented evidence, new elapsed response opportunity face12+5=17 exceeds both DC10 documentary300 and DC15 field800 thresholds. Newly received written approval of both contracted remaining milestones totaling1100gp, prior100 advance unchanged; actual signed remittance authorization/payment instructions for collection through ordinary legitimate Caereth commercial correspondence/payment channel, payable not received cash, no instant magical money, fee, double award, or new contract. V now knows approval, may collect. D388 dated seat report available only as verified latest owner's status, not new delivered live progress beyond existing D383 known inspection: parcel review returned bounded clarification D384, exterior survey underway scheduled D384–389, final deed still not established; no fabricated completion, new payment or estate income. Distinguish OOC records available to DM from in-world delivered report. D393~13:00 residence, actual letters in V/Mara custody; no gameplay day advanced, resource expenditure, rest, new roll after recorded batch or unrelated Crown/diplomatic result. Purse3838gp1sp6cp unchanged. Halewood restoration D394 still pending, Mara mandate and registered Wayfarer charter unchanged.",
+        "before": "D393 noon charter registered, older guest statuses and Coris conditional unpaid.",
+        "after": "D393 13:00 received newly adjudicated correspondence; Davin guest arrival371, other distinct guest/review outcomes, Coris1100 approved not collected, no personal cash change.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 521,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETRO-GRIK-FAMILY-D294-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Grik/Sella/Nib/Pippa D152 assent 9+5=14/DC10 and D245 arrival failure1+2=3/DC10 preserved. D255 1+5=6/DC10 fail; D265 2+5=7 fail; D275 19+5=24 success, d11=6 ->13+6=19 days booking/transit, actual joint arrival D294 via willing suitable shared escort and existing welcome. Original D393 genuine1+5=6/DC10 application superseded because journey complete; no duplicate arrival or further travel checks. No forced work or exact route.",
+        "before": "D245 failed arrival; D393 later failed check interpreted as still absent.",
+        "after": "D294 four arrived; later absence superseded; travel checks stop.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 522,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETRO-DAVIN-D279-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "D251 fitness17+2=19/DC10 and note received261 preserved. D271 7+4=11/DC10 transport success, d8=3 ->5+3=8 days, arrival D279 voluntary guest/prospective employee. Original D393 17+4=21 and arrival d20=16 (D355+16=D371) remain raw, application superseded by earlier actual arrival. No retroactive employment/payroll; actual work assessment/arrangements under ordinary Tamsin mandate separate.",
+        "before": "D251 fitness; D393 recorded D371 arrival.",
+        "after": "D279 supersedes D371; no duplicate arrival or payroll.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 523,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETRO-IMANI-D296-D332-CLEARANCE-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "D183 ordinary recovery; D202/229 and D254 5+3=8/DC12 failed civil reviews preserved. D268 2+3=5 fail; D282 5+3=8 fail; D296 10+3=13/DC12 civil discharge success. D306 voluntary transport20+3=23/DC10 success, d15=6 ->20+6=26 days, arrival D332. Original D393 later16+3=19/DC12 remains raw but application superseded. Voluntary visit, not forced permanent residency/employment.",
+        "before": "D254 failed review; D393 later clearance no arrival.",
+        "after": "D296 discharge; D332 arrival; later status superseded.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 524,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETRO-ULRIC-D260-D301-SUPERVISED-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "D200/209/238 failures preserved. D260 originally scheduled review15+2=17/DC14 succeeds for supervised travel only, not full release/cure. D270 appropriate supervised arrangement18+2=20/DC14 success, d15=11 ->20+11=31 days, actual approved supervised visit arrival D301. Proper authorization/supervision part of arrangement; no indefinite custody transfer, research consent, subsequent return/departure or ongoing expenses assumed. Original D393 later3+2=5/DC14 preserved raw but obsolete application superseded; last confirmed arrival Blackthorn.",
+        "before": "D260 scheduled review unadjudicated; D393 later failure.",
+        "after": "D260 approved supervised travel, D301 arrival; no permanent transfer.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 525,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETRO-OUTSTANDING-PERSONAL-INVITATION-RESPONSES-001",
+        "accepted": true,
+        "evidence": "A03 intermediary D214/no reply preserved. D256 4+2=6/DC12, D266 1+2=3, D276 4+2=6 fail; D286 14+2=16 succeeds voluntary reply; D393 genuine note remains confirmation of independent life/no relocation, not forced travel. Odran earlier D196/234 no replies preserved, D256 12+1=13/DC12 personal reply, no employment offer or location claim. Elias/A02 chose Eastwatch care/letters, no new recruitment without consent; Aven arrived245, Rusk/Torren actual arrival261/work262 unchanged; Lysa Marr declined, no repeated pressure.",
+        "before": "A03 and Odran lacked replies by D246; D393 A03 note.",
+        "after": "A03 D286 reply, D393 independent choice retained; Odran D256 personal reply.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 526,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-RETRO-SEDGECROSS-VOLUNTARY-INVITATION-FOLLOWTHROUGH-001",
+        "accepted": true,
+        "evidence": "D285 offer to 11, D286 correction and D293 actual previous results preserved (P1/5/6 departed, P2/3/4/10 plans, P11 safe contact pending, P7–9 flat transfer failures). New consensual reply windows d20 1–5 no reply,6–14 alternative closes invitation,15–20 interested: D303 P1=18 interested,P2=6 alternative,P3=11 alternative,P4=10 alternative,P5=8 alternative,P6=1 no reply,P7=17 interested,P8=7 alternative,P9=19 interested,P10=13 alternative,P11=17 interested; D313 P6=15 interested. Interested former flat patients readiness+2/DC15: D317 P7=5+2=7 and P9=9+2=11 fail; D331 P7=14+2=16 succeeds supported travel, P9=12+2=14 fail; P9 D345 10+2=12,D359 10+2=12,D373 2+2=4,D387 2+2=4 all fail; next actual review D401, still interested, no cure or guaranteed ongoing paid care/location. Maintain consenting care-intermediary contacts; prior D299 care end no extension or new payment invented. Suitable legal escort+actual safe available lodging joint check+3/DC12, no new room or unlimited capacity; success implies willing ordinary host/occupied lodging and completed journey after d10+20 days. D313 P1=14+3=17 success duration10+20=30 arrival343; P11=12+3=15 success duration1+20=21 arrival334. D323 P6=3+3=6 fail, D333 P6=14+3=17 success duration1+20=21 arrival354. D341 P7=7+3=10 fail, D351 P7=12+3=15 success duration3+20=23 arrival374 by supported travel. Four voluntary arrivals, six independent alternative preferences (P2/3/4/5/8/10), one outstanding P9; no jobs, full recovery, coerced relocation or exact final residence for alternate choices. No duplicate D285 payment, no assumed use of existing 22gp6sp restricted contingency, no new expense amount or unpaid wage fabricated.",
+        "before": "D293 patient statuses, D285 invitation, no subsequent individual Blackthorn arrivals documented.",
+        "after": "Four arrivals D334/343/354/374, six alternatives, one medical blocker D401 review.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 527,
+      "chunk_index": 414,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "source_blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "request_id": "PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001",
+      "source_checkpoint": "D393-1300-RETHWYN-CORRESPONDENCE-CORIS-APPROVED-1100-V-DECISION-001",
+      "destination_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "event": {
+        "event_id": "D393-STANDING-DELEGATED-INVITATION-FOLLOWTHROUGH-7-14-DAY-001",
+        "accepted": true,
+        "evidence": "Standing player-directed procedure: Tamsin and other competent delegated stewards/authorized contacts track all open accepted hospitality/work/visit invitations and pending prerequisite/reply/transport arrangements. Follow suitable ordinary transport opportunities approximately every 7–14 elapsed campaign days (10-day default in this correction), arrange voluntary suitable escorts and follow booked departures to actual arrival; no duplicate bookings or new travel checks once arrived. Medical/legal reviews at actual jurisdiction/care intervals (14-day default here), only as relevant and elapsed. Stop/reclassify on voluntary decline, independent alternative, completed reply, actual arrival or genuine blocker; respect privacy, consent, ongoing supervision. Routine delegated arrangements within actual means require no repeated V authorization; material extraordinary costs and actual employment/medical approvals remain separate. Record unresolved prerequisite, responsible person, next review date, actual communication and arrival. Do not advance future game time or force travel simply to meet a schedule. No new V speech, stone use, cash, employment, treatment, or game-time passage.",
+        "before": "Prior periodic follow-through not consistently enforced.",
+        "after": "Standing 7–14 elapsed-day follow-up and documented closure/next review.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/rules-dm-procedures.md",
+          "campaign/continuity/rules-travel-communication.md"
+        ]
+      }
+    },
+    {
+      "sequence": 528,
+      "chunk_index": 415,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json",
+      "source_blob": "4f5df03ba146fcc356663ae8fd5774020cd63988",
+      "request_id": "PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001",
+      "source_checkpoint": "D393-1300-RETHWYN-GUEST-FOLLOWTHROUGH-CORRECTED-CORIS-APPROVED-V-DECISION-001",
+      "destination_checkpoint": "D393-1400-RETHWYN-CORIS-COMMISSION-PAID-V-DECISION-001",
+      "event": {
+        "event_id": "D393-CORIS-DOCUMENTARY-FIELD-1100GP-PAID-001",
+        "accepted": true,
+        "evidence": "Exact player 'Collect coin' authorizes collecting the already approved Coris Tallen documentary300gp and field800gp remittance, not new spending, further negotiations, estate transfer or rest. D393~13:00 V leaves House Rethwyn city residence for the established legitimate Caereth commercial payment channel identified in the signed remittance authorization received earlier today. Routine walk, presentation of valid written authorization, ordinary verification of recipient and funds, full 1100gp paid in coin to V; payment recorded and ordinary receipt returned to V. No check needed for honoring already approved and payable milestones; no new fee, deduction, advance or financial obligation. Existing100gp D289 advance remains paid once; total commission1200gp paid, outstanding0. V personal purse3838gp1sp6cp (383816cp)→4938gp1sp6cp (493816cp), one credit110000cp; this is personal commission income not an estate capital contribution or a second payment of the advance. By~14:00 V has returned to the residence with coin and receipt; no unrelated purchase, rest, correspondence, repair completion or new journey. All corrected invitation outcomes remain in prior immutable chunk and are not rerolled or reposted. LR4/6 and all other resources unchanged; Halewood inspection D394 remains pending.",
+        "before": "D393~13:00 approved300+800gp outstanding, signed remittance in V custody, prior100gp advance paid, purse383816cp, no cash collected.",
+        "after": "D393~14:00 full110000cp collected once, personal purse493816cp, commission120000cp paid including original10000cp advance, outstanding0, receipt V-held, no expenses or other changes.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 529,
+      "chunk_index": 416,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-ELARA-BLACKTHORN-FUTURE-VISIT-INVITATION-001.json",
+      "source_blob": "7a61ed4b8eb1ad3548ebf09fccc3817dc937f81a",
+      "request_id": "PLAY-REC-D393-ELARA-BLACKTHORN-FUTURE-VISIT-INVITATION-001",
+      "source_checkpoint": "D393-1400-RETHWYN-CORIS-COMMISSION-PAID-V-DECISION-001",
+      "destination_checkpoint": "D393-1405-RETHWYN-ELARA-BLACKTHORN-VISIT-INTENT-V-DECISION-001",
+      "event": {
+        "event_id": "D393-ELARA-ACCEPTS-CONDITIONAL-BLACKTHORN-VISIT-INTENT-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'Once the helm is fixed, Elara I’d like to take you to Blackthorn and see where our empire started'. At D393~14:00 in Rethwyn city residence, Elara responds independently and affectionately, expressing voluntary interest in a future visit contingent on verified functioning helm and feasible safe journey/return. Elara smiles, takes V's hand and says: 'Our empire? You've become rather ambitious, haven't you?' Then warmly: 'I'd love to. You've told me so much about Blackthorn and Tamsin. I want to meet the people who helped you build it, and see the place for myself. No grand reception, though. I want to see Blackthorn as it really is.' She adds, 'Once Halewood has the helm working and we know we can get there and back safely, take me there.' Aspirational empire language is personal, not declaration of sovereignty, altered House compact, marriage, political claim, new title or acquisition. No guaranteed teleport destination, charge, test, attunement, actual itinerary, departure, return, message to Tamsin, reception arrangements, payment, resource use or rest. D394 restoration check remains the next planned commitment. Ordinary brief conversation advances only a few minutes.",
+        "before": "D393~14:00 residence; no specific future helm-assisted joint Blackthorn visit agreed in this scene.",
+        "after": "D393~14:05 mutual interest in future visit conditional on restored functionality and safe feasible travel; no travel commitment executed, all counters and custody unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 530,
+      "chunk_index": 417,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json",
+      "source_blob": "a7cde9f6bdd121b27f5e1022e182584da4a142ee",
+      "request_id": "PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001",
+      "source_checkpoint": "D393-1405-RETHWYN-ELARA-BLACKTHORN-VISIT-INTENT-V-DECISION-001",
+      "destination_checkpoint": "D394-0800-RETHWYN-LONG-REST-COMPLETE-HALEWOOD-VISIT-PENDING-001",
+      "event": {
+        "event_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok lets relax the rest of the day then' chooses ordinary quiet hosted afternoon/evening and overnight at the secure House Rethwyn city residence, through the next morning before the previously agreed D394 Halewood return. No discretionary expenditure, chosen V dialogue, teleportation, purchases, new correspondence or workshop result. Elara enjoys relaxed company; Mara leisurely sorts her own notes, Fenar enjoys a substantial supper, Cirren rests with the household. No new encounter or interruption in protected residence, no need for random encounter roll. Ordinary hosted meals/horse care with no extra personal fee or packed allocation. D393→394 quiet secure-city night counts two weighted LR units4→6 and completes one full Long Rest dawn394 under rules-combat-recovery.md @1ccb273840bd08f2eb399b192ff5a90d3428f7f1; no double-counted next cycle. No pre-rest Second Wind or Psi Recovery expenditure since V HP/Psi already full. V PastLife2→3/3, all other full pools unchanged (48/48 HP, HD7/7, MP7/7, Sup4/4, Psi6/6, AS1, SW1, PsiRecovery1, freeWhispers1). Cirren slots4/2/1→4/3/3, HP51/51 HD6/6 CD2/2; long-rest resources refreshed per existing maxima, no additional spell cast or changed preparations. Fenar HP59/59, HD3→6/6 (half total HD regained), Rage1→4/4, Shift1→3/3, temp HP6→0 at long-rest completion per 2014, MP6/6, no active Rage/Shift, retains CLIMB40 by independent selection. Dawn394 both stones recharge, ordinary Tamsin daily exchange accounted once per standing rules, no material new remote news invented, Meret1/1. D394~08:00 after hosted breakfast, party and coach/four horses healthy, purse4938gp1sp6cp and unallocated1 ration/4 feed unchanged. V/Mara/C/F/Elara at residence; Mara intends to accompany V to Halewood for research conversation, no actual departure, repair conclusion, acquisition, debt, attunement, charge, first teleport or Blackthorn trip. Await V direction. Existing owner synchronization backlog still blocks a legitimate covering boundary; preserve original chunks and do not submit overlapping or incomplete manifests.",
+        "before": "D393~14:05 LR4/6, V PastLife2/3; Fenar THP6 HD3/6 Rage1/4 Shift1/3; Cirren slots4/2/1; purse493816cp.",
+        "after": "D394~08:00 LR6/6 complete, V PastLife3/3; Fenar THP0 HD6/6 Rage4/4 Shift3/3; Cirren slots4/3/3; other full pools unchanged; Tamsin394 accounted, Meret ready; purse493816cp, supplies1/4 unchanged; no helm result.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 531,
+      "chunk_index": 418,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
+      "source_blob": "b97d39e75ba0612e8171c8bf37065f8874632142",
+      "request_id": "PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001",
+      "source_checkpoint": "D394-0800-RETHWYN-LONG-REST-COMPLETE-HALEWOOD-VISIT-PENDING-001",
+      "destination_checkpoint": "D394-0850-HALEWOOD-HELM-RESTORED-DELIVERED-ATTUNEMENT-PENDING-001",
+      "event": {
+        "event_id": "D394-HALEWOOD-HELM-RESTORATION-IDENTIFY-COMPLETE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets go' accepts Mara's invitation to visit Halewood for the agreed restoration inspection, not an attunement, cast, expenditure beyond the already signed conditional financing, or new trip. D394~08:00–08:30 ordinary local visit from Rethwyn residence, V/Mara/Cirren/Fenar enter familiar workshop with Halewood's welcome, Elara remains at residence for her own affairs, coach/four healthy horses remain in household care. Halewood completed ordinary one-to-two-day restoration within the agreed window after D39215:45 intact band and folio delivery; original focusing band now seated and secured, no new missing component, artificial difficulty, extra cost or required check. At Cirren's independent suggestion, Halewood consents to examination. Cirren casts always-prepared Knowledge domain Identify as 11-minute ritual using his established reusable pearl and owl feather (prior D290 accepted ritual @a9727bb85afa2a459b32d879f174479773642153); no slot or consumable expenditure. Identify confirms the now-restored functioning magic item properties and current charge count, not historical testimony or actual cast. Legacy 2014 DMG Helm of Teleportation rare wondrous item requires attunement, maximum3 charges, action expends1 to cast Teleport, PC normal 1d3 expended charges regained at dawn after attunement per private owner prep/dm-only/dm-helm-teleportation.md @166ced0895092705df2f61983bcc29dda4ec80bf section2; verified D&D Beyond Basic Rules 2014 magic-items and legacy Identify/Teleport. The formerly exhausted helm is restored but currently0/3 charges: restoration of physical focusing assembly not a recharge, no retroactive NPC recharge or new free charge. Under established PC exception the next dawn after V attunes allows normal genuine d3 recharge; no extra reagent cost. Distinguish confirmed usable enchantment from actual successful transit, which has not occurred. Halewood delivers functioning inspected helm to V under already signed D387 exact terms @5e410baa7078f1f538cd0278cbea35a334556c97, no new bargain or cash payment. Title/use/custody transferred with helm-only security retained by seller; outstanding financed principal18000gp from actual D394 handover, zero down; first due D484 (90 days later), principal1125gp plus90gp opening-balance quarterly interest=1215gp, 16 quarterly principal payments 1125gp each +0.5% outstanding opening principal; 4 campaign years, total scheduled18765gp, last due D1834, no estate lien or additional fees. No advance interest paid or new personal purse debit. V not attuned (still2/3 slots), no teleport, destination registration, automatic charge, or forced first trip. Mara and Halewood voluntarily meet properly and agree she may examine/copy the folio by mutual arrangement, discuss future research; Mara intends to stay briefly with his notes if V wishes to carry on, no hired team, funded expedition, research result or new ownership transfer. At~08:50 V holds restored helm in workshop, party together, awaiting actual choice on attunement or other action. D394 LR complete, all stats, supplies and purse unchanged. Full owner sync blocked by earlier causal backlog; no overlapping boundary.",
+        "before": "D394 dawn helm Halewood-held, repair pending; original band intact, folio delivered, prior charges exhausted.",
+        "after": "D394~08:45 repaired integral band installed, Identify verifies functioning rare Helm of Teleportation and 0/3 stored charges, no spell slot, no actual cast.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 532,
+      "chunk_index": 418,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
+      "source_blob": "b97d39e75ba0612e8171c8bf37065f8874632142",
+      "request_id": "PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001",
+      "source_checkpoint": "D394-0800-RETHWYN-LONG-REST-COMPLETE-HALEWOOD-VISIT-PENDING-001",
+      "destination_checkpoint": "D394-0850-HALEWOOD-HELM-RESTORED-DELIVERED-ATTUNEMENT-PENDING-001",
+      "event": {
+        "event_id": "D394-HELM-OF-TELEPORTATION-FINANCED-HANDOVER-18000GP-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets go' accepts Mara's invitation to visit Halewood for the agreed restoration inspection, not an attunement, cast, expenditure beyond the already signed conditional financing, or new trip. D394~08:00–08:30 ordinary local visit from Rethwyn residence, V/Mara/Cirren/Fenar enter familiar workshop with Halewood's welcome, Elara remains at residence for her own affairs, coach/four healthy horses remain in household care. Halewood completed ordinary one-to-two-day restoration within the agreed window after D39215:45 intact band and folio delivery; original focusing band now seated and secured, no new missing component, artificial difficulty, extra cost or required check. At Cirren's independent suggestion, Halewood consents to examination. Cirren casts always-prepared Knowledge domain Identify as 11-minute ritual using his established reusable pearl and owl feather (prior D290 accepted ritual @a9727bb85afa2a459b32d879f174479773642153); no slot or consumable expenditure. Identify confirms the now-restored functioning magic item properties and current charge count, not historical testimony or actual cast. Legacy 2014 DMG Helm of Teleportation rare wondrous item requires attunement, maximum3 charges, action expends1 to cast Teleport, PC normal 1d3 expended charges regained at dawn after attunement per private owner prep/dm-only/dm-helm-teleportation.md @166ced0895092705df2f61983bcc29dda4ec80bf section2; verified D&D Beyond Basic Rules 2014 magic-items and legacy Identify/Teleport. The formerly exhausted helm is restored but currently0/3 charges: restoration of physical focusing assembly not a recharge, no retroactive NPC recharge or new free charge. Under established PC exception the next dawn after V attunes allows normal genuine d3 recharge; no extra reagent cost. Distinguish confirmed usable enchantment from actual successful transit, which has not occurred. Halewood delivers functioning inspected helm to V under already signed D387 exact terms @5e410baa7078f1f538cd0278cbea35a334556c97, no new bargain or cash payment. Title/use/custody transferred with helm-only security retained by seller; outstanding financed principal18000gp from actual D394 handover, zero down; first due D484 (90 days later), principal1125gp plus90gp opening-balance quarterly interest=1215gp, 16 quarterly principal payments 1125gp each +0.5% outstanding opening principal; 4 campaign years, total scheduled18765gp, last due D1834, no estate lien or additional fees. No advance interest paid or new personal purse debit. V not attuned (still2/3 slots), no teleport, destination registration, automatic charge, or forced first trip. Mara and Halewood voluntarily meet properly and agree she may examine/copy the folio by mutual arrangement, discuss future research; Mara intends to stay briefly with his notes if V wishes to carry on, no hired team, funded expedition, research result or new ownership transfer. At~08:50 V holds restored helm in workshop, party together, awaiting actual choice on attunement or other action. D394 LR complete, all stats, supplies and purse unchanged. Full owner sync blocked by earlier causal backlog; no overlapping boundary.",
+        "before": "D387 signed conditional offer only, no debt or item custody V, purse493816cp.",
+        "after": "D394~08:50 helm V-held and un-attuned0/3, 1800000cp personal financed principal triggered, first D484 due121500cp, total scheduled1876500cp, zero cash paid, purse493816cp unchanged. Helm-only security, no estate obligation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 533,
+      "chunk_index": 418,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
+      "source_blob": "b97d39e75ba0612e8171c8bf37065f8874632142",
+      "request_id": "PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001",
+      "source_checkpoint": "D394-0800-RETHWYN-LONG-REST-COMPLETE-HALEWOOD-VISIT-PENDING-001",
+      "destination_checkpoint": "D394-0850-HALEWOOD-HELM-RESTORED-DELIVERED-ATTUNEMENT-PENDING-001",
+      "event": {
+        "event_id": "D394-MARA-HALEWOOD-SCHOLARLY-COLLABORATION-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets go' accepts Mara's invitation to visit Halewood for the agreed restoration inspection, not an attunement, cast, expenditure beyond the already signed conditional financing, or new trip. D394~08:00–08:30 ordinary local visit from Rethwyn residence, V/Mara/Cirren/Fenar enter familiar workshop with Halewood's welcome, Elara remains at residence for her own affairs, coach/four healthy horses remain in household care. Halewood completed ordinary one-to-two-day restoration within the agreed window after D39215:45 intact band and folio delivery; original focusing band now seated and secured, no new missing component, artificial difficulty, extra cost or required check. At Cirren's independent suggestion, Halewood consents to examination. Cirren casts always-prepared Knowledge domain Identify as 11-minute ritual using his established reusable pearl and owl feather (prior D290 accepted ritual @a9727bb85afa2a459b32d879f174479773642153); no slot or consumable expenditure. Identify confirms the now-restored functioning magic item properties and current charge count, not historical testimony or actual cast. Legacy 2014 DMG Helm of Teleportation rare wondrous item requires attunement, maximum3 charges, action expends1 to cast Teleport, PC normal 1d3 expended charges regained at dawn after attunement per private owner prep/dm-only/dm-helm-teleportation.md @166ced0895092705df2f61983bcc29dda4ec80bf section2; verified D&D Beyond Basic Rules 2014 magic-items and legacy Identify/Teleport. The formerly exhausted helm is restored but currently0/3 charges: restoration of physical focusing assembly not a recharge, no retroactive NPC recharge or new free charge. Under established PC exception the next dawn after V attunes allows normal genuine d3 recharge; no extra reagent cost. Distinguish confirmed usable enchantment from actual successful transit, which has not occurred. Halewood delivers functioning inspected helm to V under already signed D387 exact terms @5e410baa7078f1f538cd0278cbea35a334556c97, no new bargain or cash payment. Title/use/custody transferred with helm-only security retained by seller; outstanding financed principal18000gp from actual D394 handover, zero down; first due D484 (90 days later), principal1125gp plus90gp opening-balance quarterly interest=1215gp, 16 quarterly principal payments 1125gp each +0.5% outstanding opening principal; 4 campaign years, total scheduled18765gp, last due D1834, no estate lien or additional fees. No advance interest paid or new personal purse debit. V not attuned (still2/3 slots), no teleport, destination registration, automatic charge, or forced first trip. Mara and Halewood voluntarily meet properly and agree she may examine/copy the folio by mutual arrangement, discuss future research; Mara intends to stay briefly with his notes if V wishes to carry on, no hired team, funded expedition, research result or new ownership transfer. At~08:50 V holds restored helm in workshop, party together, awaiting actual choice on attunement or other action. D394 LR complete, all stats, supplies and purse unchanged. Full owner sync blocked by earlier causal backlog; no overlapping boundary.",
+        "before": "Mara aware of invitation, not yet met Halewood in this capacity.",
+        "after": "Mara and Halewood met and mutually agree study/copy access to his original records by arrangement; no completed research, employment or paid expedition.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 534,
+      "chunk_index": 419,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-FIRST-QUARTER-1215GP-PREPAID-001.json",
+      "source_blob": "b6061671bb88320cf64621def67ac368f82df99a",
+      "request_id": "PLAY-REC-D394-HALEWOOD-FIRST-QUARTER-1215GP-PREPAID-001",
+      "source_checkpoint": "D394-0850-HALEWOOD-HELM-RESTORED-DELIVERED-ATTUNEMENT-PENDING-001",
+      "destination_checkpoint": "D394-0855-HALEWOOD-FIRST-INSTALLMENT-PREPAID-ATTUNEMENT-PENDING-001",
+      "event": {
+        "event_id": "D394-HALEWOOD-HELM-INSTALLMENT-01-1215GP-ADVANCE-PAID-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Beautiful. I want to pay the first quarter in advance' authorizes payment of the first agreed scheduled installment of 1215gp to Halewood now, not extra principal, renegotiation, or estate expenditure. At D394~08:50–08:55 in Halewood's workshop, Halewood willingly accepts the full scheduled first-quarter installment early with no added fee, counts the coin and signs a dated receipt marking installment 1 of 16 (originally due D484) satisfied in full. Apply 1125gp to principal immediately and 90gp as advance settlement of the agreed first-quarter interest, not accrued interest already elapsed, not a second charge on D484. Existing fixed quarterly schedule and later due dates remain; 15 installments left, outstanding principal16875gp; next installment originally D574 is 1125gp plus 84.375gp scheduled interest =1209.375gp before copper rounding; remaining scheduled interest675gp and total17550gp before copper rounding. No additional discount, penalty, interest charge, new collateral, accelerated schedule or amended later terms. Actual personal coin debit121500cp once; purse493816cp→372316cp =3723gp1sp6cp. Halewood thanks V; receipt in V custody and matching acknowledgment retained by Halewood. Helm remains V-held unattuned 0/3, no recharge or cast. Apply subsequent verified OOC D394 rulings: dawn-based uses including both Sending Stone pairs now recharge upon completed qualifying Long Rest; helm regains1d3 up to3 at eligible completed Long Rest after attunement, no retroactive recharge; Tamsin0/1, Meret1/1. All other resources, rights, relationships, pending Mara research, travel and custody unchanged. No roll needed for consensual routine payment. Earlier owner synchronization backlog still prevents valid covering boundary; preserve accepted original chunks.",
+        "before": "D394~08:50 purse493816cp; outstanding principal1800000cp, 0/16 installments paid, first D484 scheduled121500cp.",
+        "after": "D394~08:55 purse372316cp; payment121500cp, principal reduced112500cp to1687500cp, first-quarter interest9000cp prepaid, installment1/16 satisfied, D484 zero due, next D574, remaining scheduled total1755000cp before copper rounding; receipt V-held.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 535,
+      "chunk_index": 420,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "source_blob": "0e25807a15c486ad823db7cfe7f5f1ce1506b46c",
+      "request_id": "PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001",
+      "source_checkpoint": "D394-0855-HALEWOOD-FIRST-INSTALLMENT-PREPAID-ATTUNEMENT-PENDING-001",
+      "destination_checkpoint": "D397-0800-RETHWYN-MARA-WAYFARER-PROPOSAL-V-DECISION-001",
+      "event": {
+        "event_id": "D394-396-MARA-WAYFARER-RESEARCH-PREPARATION-TEAM-QUOTES-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'I want spend the next 3 days helping Mara prepare for her archeological restoration and investigation of the waystation. Finding the right people and tools and whatever is needed for her.' Authorizes three elapsed city days of real collaborative preparation, practical inquiries, introductions, review, and ordinary hosted rest; material employment, equipment purchases and field deployment await specific budget assent per previous mandate. D394 from 08:55 in Halewood workshop through D396 evening, V helps Mara relate firsthand explored routes and hazards to surviving drawings and the recovered folio. Halewood willingly lets Mara work with and copy research notes using ordinary existing workshop paper/tools without charge, retains originals and his independent historical claims remain testimony, not automatically verified. Mara now holds working annotated folio copy and route/conservation notes. She leads scientific questions: post-Convergence mapmaking, comparison of older geographical descriptions with later measured bearings, survival of observations/records, construction/abandonment, and relationship of portable magical navigation to actual survey practice. No evidence newly discovered about Convergence cause, planar portal or recharge method. Halewood offers continuing desk consultation without a contracted wage or field expedition, identifies existing absent former colleague Isen Dareth as possible independent technical contact and provides ordinary correspondence route; Mara prepares a letter for him via Halewood's existing outgoing correspondence, accepted for forwarding, no delivery/reply, exact residence, fee or attendance guaranteed. Elara introduces municipal trade/professional contacts (including established Selda Berrow/Greywall referral and Halden freight network), helps clarify charter boundary/survey requirements without disclosing helm. Cirren reviews documentary/inscription methods and safe routes; Fenar advises regarding surviving dangers, no civilian deployment into hazard. Actual accepted D389 bridge P1 survived retreat, P2 killed, Roper and archive guardian defeated, two Piercers undisturbed, water disturbance/possible bound creature followed drain, lower sump isolated but no proof of death or permanent dry condition; latter exact creature identity not confirmed to V. Rope recovered D390, bridge gap remains, no structural/site clearance or new creature movement inferred. D394–396 predeclared independent candidate availability checks (qualified willing conditional quotes only): engineer+3/DC12, historical surveyor+3/DC12, conservator+4/DC13, experienced hazard-clearance team+3/DC14; initial Halewood/Elara contacts, on failures distinct trade/guild referrals next day, no reroll same candidate, stop each when secured. Actual visible batch edf05964ffbc90793a8a5a138946184f: D394 structural engineer20+3=23 success, surveyor8+3=11 fail; conservator19+4=23 success; clearance team13+3=16 success; D395 distinct surveyor7+3=10 fail; D396 third surveyor14+3=17 success. Newly introduced Gethin Roake (structural engineer, stabilization and historic masonry, referred through Greywall professional network; independent of prior Selda contracts), Amabel Stroud (artifact conservator, fragile parchment and corroded metal), Dagna Muir (historical surveyor/cartographer, skilled independent field mapper), Huw (leader of independent experienced four-person hazard-clearance group, no surname yet). Name screen current NPC, contact, quest, regional political and private outline records; Huw no conflicting first name observed, no surname reused. All meet or discuss actual assignment and offer conditional terms; no person contracted, paid or sent. Gethin requires exclusion of unstable freight cavern and real structural checks; Amabel wants preservation rather than polishing/removing original sights; Dagna wants original bearings mapped against present terrain. Huw offers scoped independent hazard clearance/containment and documented safe-route handoff for160gp inclusive of own team's provisions/travel/equipment, expected ~9 calendar days from actual agreed departure (3 road/trail each way plus up to3 site days), 40gp mobilization and120gp on documented clearance/containment handoff; not a guaranteed victory, requires exact 2014 roster/tactics verification and actual outcome before workers enter, no paid mobilization or booked date yet. Alternative V/companions may voluntarily handle this phase, with their own later supplies/time. Regular guards protect camp and ordinary routes, not substitute for qualified hazardous-ruin clearance. Site charter remains conditional, no final deed, no survey completion, no discovery or new estate revenue. All subsequent study belongs to Mara as lead with independent credit and Halewood retaining originals. No forced research conclusion, strategic disclosure or extra quest.\nD395–396 actual city quote collection and plan: first 21-calendar-day survey and initial stabilization expedition AFTER confirmed safe access, 6 transit days +15 onsite calendar days (12 planned workdays, 3 rotating rest days); 18 paid duty/work/travel days per field hire per approved six-day workweek, guard rotations scheduled within 72 guard-duty days, no free unlimited night watches. Mara leads (no new salary inferred, her existing terms unaffected). Conditional willing team of 13 hires: engineer Gethin5gp/day×18=90; conservator Amabel5×18=90; surveyor Dagna2×18=36; two skilled riggers/masonry hands2each×18=72; two field assistants1each×18=36; two pack handlers1each×18=36; one watch lead2×18=36; three ordinary guards1each×18=54. Total450gp. Quotes based on latest campaign estate wages @d479b235cc77c54f01ba872e54516f649f12b40b. Fourteen persons including Mara, 21 days at0.5gp ration/person/day=147gp. Halden network prospective ordinary wagon/two draft horses and four pack mules hire54gp, 6 animals×21×0.05gp feed6.3gp, trailhead protected staging/yard care8gp, total68.3gp. 48mi normal road and12 rough trail miles; hired wagon remains at roadhead, conservative pack limits, staged caches and multiple mule shuttle loads; do not claim one lift, road beyond pathhead, new magical transport, clean drinking water in ruins, permanent bridge or heavy stone freight. Take water containers, test/boil local water and replenish from verified safe supply as needed; no banned spell assumptions. Materials/tools conditional supplier quotes: survey/recording20gp (measuring cords, plumb, angle sight, drawing boards); conservation28gp (paper, wrapping, brushes, padded cases); rigging42gp (ropes, pulleys, anchors, portable ladders/harnesses); camp and safety36gp (shelter, lamps, water vessels, first-aid materials, no healing potions); portable shoring35gp (braces/boards/wedges, no permanent reconstruction). Total161gp. Phase field subtotal826.30gp (450+147+68.30+161). Optional qualified contractor hazard work160gp; contingency ceiling80gp unspent for actual reasonable costs. Recommended initial maximum1066.30gp if both stages funded; 906.30gp without contracted hazard team, V's own clearance expedition costs separate. These are new prospective in-world quotes, not paid expenses, not a complete restoration price, no open-ended authorization. Full restoration to follow measured condition report and separate justified budget, avoid destroying original historical fabric. Written field proposal delivered to V by Mara at breakfast D397; awaiting approval of staged scope and budget/clearance approach, no bookings or withdrawals. No new personal/estate expenses incurred, no new hires or equipment custody. No Serpent Dart delivery assumed: D395 target elapsed in Caereth, actual completion/test/remote notice unconfirmed, Orsaven300gp balance still payable upon actual satisfactory delivery; existing order remains with maker and separate specialist review. No new diplomatic, commercial, police or estate report invented.",
+        "before": "D394 workshop, Mara has access and prep mandate, no specific team, field budget or working copy.",
+        "after": "D396 evening Mara holds working copy/route notes, all four specialist availability outcomes resolved, 13 conditional field hires and separate 4-person clearance offer, actual initial cap proposal1066.3gp, no hire/purchase/transfer/deployment, charter unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 536,
+      "chunk_index": 420,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "source_blob": "0e25807a15c486ad823db7cfe7f5f1ce1506b46c",
+      "request_id": "PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001",
+      "source_checkpoint": "D394-0855-HALEWOOD-FIRST-INSTALLMENT-PREPAID-ATTUNEMENT-PENDING-001",
+      "destination_checkpoint": "D397-0800-RETHWYN-MARA-WAYFARER-PROPOSAL-V-DECISION-001",
+      "event": {
+        "event_id": "D394-397-RETHWYN-THREE-QUIET-NIGHTS-LONG-REST-001",
+        "accepted": true,
+        "evidence": "D394 afternoon through D396 ordinary safe city work, then three genuinely quiet hosted nights D394→395, D395→396, D396→397 at protected Rethwyn city residence, count2+2+2=6/6 new Long Rest complete D397 dawn. No HP loss, combat, feature expenditure, V speech scripted or random encounter; no pre-rest SW/Psi Recovery because full. All V/C/F HP and pools already full and stay full, no HD changes, Fenar retains CLIMB40 on independent rest selection, THP0. Helm remains unattuned0/3 by V agency, no eligible recharge and no d3 rolled. Per D394 OOC recharges now Long Rest, Tamsin pair spent on394 and no magical exchanges395/396; Meret1/1 unused, no dawn recharge. Actual completed D397 rest refreshes both to1/1, then one routine standing Tamsin exchange accounted at D397 dawn under existing mandate, no new specific remote news; Tamsin0/1 and Meret1/1. Ordinary hosted meals and horses care no personal fee or packed supply use. D397~08:00 V/Mara/C/F/Elara at Caereth residence, coach/four healthy horses in household care, purse3723gp1sp6cp, rations1/feed4, all other facts unchanged. Mara proposes qualified team/equipment and staged restoration. User controls next decision on 1066.3gp maximum proposal or alternate scope, V attunement remains pending. Genuine qualifying rest boundary reached but full owner synchronization still blocked by preexisting backlog; no overlapping manifest.",
+        "before": "D394 morning previous LR completed; Tamsin0/1 Meret1/1, helm unattuned0/3, all class pools full, purse372316cp.",
+        "after": "D397 dawn new LR completed, all class pools full, Tamsin new charge used once in standing exchange0/1 Meret1/1, helm unattuned0/3, purse372316cp supplies1/4 unchanged, proposal pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 537,
+      "chunk_index": 421,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-FUND-AUTHORIZED-001.json",
+      "source_blob": "eee420893abc40e3b6628cafe53d1dd600af2e07",
+      "request_id": "PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-FUND-AUTHORIZED-001",
+      "source_checkpoint": "D397-0800-RETHWYN-MARA-WAYFARER-PROPOSAL-V-DECISION-001",
+      "destination_checkpoint": "D397-0810-RETHWYN-MARA-WAYFARER-FUNDED-V-DECISION-001",
+      "event": {
+        "event_id": "D397-MARA-WAYFARER-EXPEDITION-MANDATE-AND-FUND-106630CP-001",
+        "accepted": true,
+        "evidence": "Exact V response 'One hell of an expensive library Mara. Its yours.' immediately answers the DM's specific offer to authorize the full 1066gp3sp budget and give Mara authority to manage this expedition independently. Accept full initial staged budget, including independent 160gp clearance team, 826.30gp field survey/stabilization and 80gp contingency; no unlimited personal gift, final land transfer, promise of permanent restoration cost, or additional owner liability inferred. At D397~08:00–08:10 at Rethwyn city residence, Mara laughs warmly at V's joke, is visibly moved and accepts responsibility as expedition director: 'I'll make it worth having. And I promise I won't turn every old stone into a new expense.' She intends to arrange Huw's advance clearance and keep specialists out until documented safe access, negotiate/book the already quoted team, tools, provisions and hired transport within approved scope; Elara can assist ordinary charter/survey coordination under existing authority. V provides 106630cp (1066gp3sp) from personal purse to separately held, accountable Mara-managed Wayfarer expedition fund for project use; Mara accepts custody and responsibility, funds safely held with her at residence pending actual procurement. Personal purse372316cp→265686cp (2656gp8sp6cp); project fund0→106630cp; this is an internal project funding transfer, NOT already incurred/paid expenses or unrestricted personal remuneration. No double deduction for subsequent spending from fund; track receipts, balances, scope, liabilities, actual wages and procurement. Mara may independently contract and disburse ordinary authorized expenses and choose substitutes within cap; preserve staged Huw terms40gp mobilization/120gp only on documented handoff, finite opposition, actual execution RNG and mechanics; no assumed victory, cleared site, contracted worker, dispatched crew or vendor payment in this conversation. 80gp contingency stays in fund unless genuinely needed. First 21-day field phase begins only after safe access; permanent structural restoration needs later measured report and separate authority. House Vaishnavi conditional registered charter unchanged, Mara's scholarly independence preserved. No transfer of hereditary title or physical site to Mara inferred from affectionate wording. No attunement, teleport, further rest or other V action; D397 morning, all other current resources unchanged, Tamsin0/1 Meret1/1, helm0/3 unattuned. Full owner synchronization remains blocked by earlier backlog; funding is durable recovery, not completed owner posting. Mara handles actual next authorized steps on elapsed game time without repeatedly seeking V's permission.",
+        "before": "D397~08:00 purse372316cp, project budget106630cp proposed, fund0, no hire/commitment or deployment.",
+        "after": "D397~08:10 personal purse265686cp; restricted Mara-managed project cash106630cp unspent, full staged cap approved, independent management authorized; no supplier payment, wage, site title transfer, or clearance yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 538,
+      "chunk_index": 422,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
+      "source_blob": "fc0c0bec3e78e71e16998995a3451f4a0739415f",
+      "request_id": "PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001",
+      "source_checkpoint": "D397-0810-RETHWYN-MARA-WAYFARER-FUNDED-V-DECISION-001",
+      "destination_checkpoint": "D397-1015-RETHWYN-HELM-ATTUNED-ZERO-CHARGES-BLACKTHORN-PENDING-001",
+      "event": {
+        "event_id": "D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001",
+        "accepted": true,
+        "evidence": "Exact player: 'With this taken care of, Mara I will leave you to it. Fenar and Cirren should accompany you to the site. I will teleport to you when the expedition is at its end\n\nElara lets teleport to Blackthorn. I have a key to the Hold which should work as the focus.' D397~08:10 at Rethwyn residence. Mara accepts independent expedition leadership and V's proposed later reunion; Cirren willingly agrees to accompany her as investigator/cleric and Fenar willingly agrees as protector, familiar with residual dangers. They will accompany the actual survey expedition after advance hazard clearance, not replace Huw's signed-off work or take scholars into unsafe areas. No completed departure or site work. Mara will coordinate ordinary mail via established Caereth/trailhead/Tarnford channels and send V a progress notice in time for an intended end-of-field-phase reunion where practical; no instantaneous contact or delivered notice presumed, no guaranteed date. The project remains Mara-managed; two additional companions' ordinary 21-day ration allowance 2*21*0.5=21gp can be covered within existing 80gp contingency (59gp remaining unallocated planning allowance), not spent yet; no new salary, cost beyond cap, or unapproved withdrawal. Mara takes first actual ordinary implementation step during the morning: uses existing authorized funds to accept Huw's previously quoted160gp scoped independent hazard clearance/containment and documented safe-route handoff, pays40gp mobilization once to Huw following agreed terms, remaining120gp payable only upon actual documented handoff. Huw acknowledges receipt and plans mobilization/departure D398 morning; no actual departure or safety outcome assumed. No other vendor purchases/hire payments yet; field team arrangements remain Mara's ordinary delegated duty. Project fund106630cp→102630cp (1026gp3sp); personal purse unchanged265686cp. Elara gladly accepts proposed Blackthorn visit but will not use nonworking charge or unsafe transit; household retains her horse, V's coach/four horses and ordinary equipment in care pending actual onward decisions. Player explicitly establishes he has the actual mundane Blackthorn Hold key; distinguish from old sold ornate silver key and other unrelated keys. Accept owner/player correction that V carries the Hold key from his last actual Blackthorn departure D262 (135 days before D397, within six campaign months); if last removal occurs at D262, this is a valid associated object for the Hold, no invented permanent circle, no consumption or need for it to be magical. This is a reasonable narrow continuity interpretation of explicit present key assertion and established D262 departure; track D262 as most recent departure anchor, expires after D442 absent refreshed association. 2014 Teleport text verified D&D Beyond legacy https://www.dndbeyond.com/spells/2275-teleport: associated object taken from destination within six months 100% on target; willing creatures up to eight plus caster within10ft, not extra coach. No cast or d100 roll yet. User's explicit direction to teleport authorizes requisite ordinary attunement to his restored helm, not retroactive attunement or a skipped rest. After short conversation V spends uninterrupted two consecutive hours motionless in secure city residence physically contacting and focusing only on helm, approx08:15–10:15, as required by legacy 2014 magic item attunement and campaign Reborn safe-town SR rule. No roll, cost or resource use; all V short-rest pools full already, no pre-rest recovery necessary, attunement2/3→3/3 (Cloak, Luckstone, Helm), no recharge; helm remains0/3. D397 Long Rest already completed before attunement; next normal eligible full Long Rest after three quiet city nights could finish D400 dawn; do not assume V waits three days or choose other activities for V. No teleport, transport, first destination cast, travel time advance beyond this Short Rest or new personal expense. Existing purse2656gp8sp6cp, all HP/resources unchanged, Tamsin0/1 Meret1/1, LR complete397 previous cycle, no new overnight. Await V decision whether to spend the three days in Caereth for recharge, or choose another course. Owner reconciliation still blocked; no overlapping boundary.",
+        "before": "Mara funded, V/C/F together, no companion assignment or Huw mobilization paid.",
+        "after": "Mara directs expedition, C/F voluntarily agree to accompany field stage, Huw160gp contract accepted40 paid from Mara fund; remaining fund102630cp,120 conditional on documented handoff, projected 21gp companion rations within contingency; planned D398 clearance departure, no deployment yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 539,
+      "chunk_index": 422,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
+      "source_blob": "fc0c0bec3e78e71e16998995a3451f4a0739415f",
+      "request_id": "PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001",
+      "source_checkpoint": "D397-0810-RETHWYN-MARA-WAYFARER-FUNDED-V-DECISION-001",
+      "destination_checkpoint": "D397-1015-RETHWYN-HELM-ATTUNED-ZERO-CHARGES-BLACKTHORN-PENDING-001",
+      "event": {
+        "event_id": "D397-V-HELM-ATTUNEMENT-BLACKTHORN-KEY-ASSOCIATION-001",
+        "accepted": true,
+        "evidence": "Exact player: 'With this taken care of, Mara I will leave you to it. Fenar and Cirren should accompany you to the site. I will teleport to you when the expedition is at its end\n\nElara lets teleport to Blackthorn. I have a key to the Hold which should work as the focus.' D397~08:10 at Rethwyn residence. Mara accepts independent expedition leadership and V's proposed later reunion; Cirren willingly agrees to accompany her as investigator/cleric and Fenar willingly agrees as protector, familiar with residual dangers. They will accompany the actual survey expedition after advance hazard clearance, not replace Huw's signed-off work or take scholars into unsafe areas. No completed departure or site work. Mara will coordinate ordinary mail via established Caereth/trailhead/Tarnford channels and send V a progress notice in time for an intended end-of-field-phase reunion where practical; no instantaneous contact or delivered notice presumed, no guaranteed date. The project remains Mara-managed; two additional companions' ordinary 21-day ration allowance 2*21*0.5=21gp can be covered within existing 80gp contingency (59gp remaining unallocated planning allowance), not spent yet; no new salary, cost beyond cap, or unapproved withdrawal. Mara takes first actual ordinary implementation step during the morning: uses existing authorized funds to accept Huw's previously quoted160gp scoped independent hazard clearance/containment and documented safe-route handoff, pays40gp mobilization once to Huw following agreed terms, remaining120gp payable only upon actual documented handoff. Huw acknowledges receipt and plans mobilization/departure D398 morning; no actual departure or safety outcome assumed. No other vendor purchases/hire payments yet; field team arrangements remain Mara's ordinary delegated duty. Project fund106630cp→102630cp (1026gp3sp); personal purse unchanged265686cp. Elara gladly accepts proposed Blackthorn visit but will not use nonworking charge or unsafe transit; household retains her horse, V's coach/four horses and ordinary equipment in care pending actual onward decisions. Player explicitly establishes he has the actual mundane Blackthorn Hold key; distinguish from old sold ornate silver key and other unrelated keys. Accept owner/player correction that V carries the Hold key from his last actual Blackthorn departure D262 (135 days before D397, within six campaign months); if last removal occurs at D262, this is a valid associated object for the Hold, no invented permanent circle, no consumption or need for it to be magical. This is a reasonable narrow continuity interpretation of explicit present key assertion and established D262 departure; track D262 as most recent departure anchor, expires after D442 absent refreshed association. 2014 Teleport text verified D&D Beyond legacy https://www.dndbeyond.com/spells/2275-teleport: associated object taken from destination within six months 100% on target; willing creatures up to eight plus caster within10ft, not extra coach. No cast or d100 roll yet. User's explicit direction to teleport authorizes requisite ordinary attunement to his restored helm, not retroactive attunement or a skipped rest. After short conversation V spends uninterrupted two consecutive hours motionless in secure city residence physically contacting and focusing only on helm, approx08:15–10:15, as required by legacy 2014 magic item attunement and campaign Reborn safe-town SR rule. No roll, cost or resource use; all V short-rest pools full already, no pre-rest recovery necessary, attunement2/3→3/3 (Cloak, Luckstone, Helm), no recharge; helm remains0/3. D397 Long Rest already completed before attunement; next normal eligible full Long Rest after three quiet city nights could finish D400 dawn; do not assume V waits three days or choose other activities for V. No teleport, transport, first destination cast, travel time advance beyond this Short Rest or new personal expense. Existing purse2656gp8sp6cp, all HP/resources unchanged, Tamsin0/1 Meret1/1, LR complete397 previous cycle, no new overnight. Await V decision whether to spend the three days in Caereth for recharge, or choose another course. Owner reconciliation still blocked; no overlapping boundary.",
+        "before": "D397~08:10 V helm unattuned0/3, two existing attunements; Blackthorn intent and key newly stated.",
+        "after": "D397~10:15 V attuned helm0/3, all three slots occupied; Hold key carried from D262 qualifies as associated object subject to six-month limit; Elara agrees future cast, no teleport or further rest; purse265686cp unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 540,
+      "chunk_index": 423,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-HELM-ATTUNEMENT-TIMING-CORRECTED-BLACKTHORN-ARRIVAL-001.json",
+      "source_blob": "158fde5d508bc1ecbf2a6a744d22e06abfbc4dec",
+      "request_id": "PLAY-REC-D397-HELM-ATTUNEMENT-TIMING-CORRECTED-BLACKTHORN-ARRIVAL-001",
+      "source_checkpoint": "D397-1015-RETHWYN-HELM-ATTUNED-ZERO-CHARGES-BLACKTHORN-PENDING-001",
+      "destination_checkpoint": "D397-0815-BLACKTHORN-V-ELARA-TELEPORT-ARRIVAL-V-DECISION-001",
+      "event": {
+        "event_id": "D397-CORRECT-D394-HELM-ATTUNEMENT-AND-D397-LR-RECHARGE-001",
+        "accepted": true,
+        "evidence": "Exact player correction: 'DM I attuned to it immediately and rest 3 days already…' explicitly establishes attunement immediately after D394 acquisition/payment, not D397. Respect prior D394–397 accepted preparation and three quiet hosted nights, and previous explicit D397 order 'Elara lets teleport to Blackthorn. I have a key to the Hold which should work as the focus.' Retrospectively locate ordinary two-hour motionless city attunement D394~08:55–10:55 following first installment payment; this fits the otherwise broadly elapsed D394 preparation block, no prior actions displaced or duplicated, no die, no extra Short Rest resource change as pools already full. Replace only erroneous earlier statements of unattuned helm during preparation and D397 two-hour attunement/wait; attunement already3/3 by D394, D397 extra time not elapsed; Huw 40gp payment/contract and willing C/F commitments, funding and all six genuine recruitment rolls unchanged. Actual qualifying Long Rest completed dawn D397 with helm attuned; apply new Long Rest recharge rule once, no new overnight. Genuine visible Python secrets receipt batch93e1b0f9973431b03840ed556fcc2419: d3 FACE1, helm0→1/3 at D397 dawn. At D397~08:15 after morning farewells and Mara's already accepted arrangements, Elara consents to immediate visit knowing only one charge is available, expects to stay at Hold while V can recharge under normal conditions or arrange ordinary road return; no guaranteed immediate return, new obligation or expenditure. V's previous declared teleport action is still pending solely due to erroneous recharge ruling, now legal and resolved without another approval. V holds the verified recent associated Blackthorn key as per previous player clarification (last removed D262, within six months); V selects safe familiar open inner courtyard of Blackthorn Hold as arrival destination within the stated Hold, Elara willing within10ft; V uses action and one helm charge1→0. 2014 Teleport associated object 01–100 on target, visible genuine d100 FACE5, on target, no mishap/off target/damage. Both V and Elara arrive in Blackthorn Hold courtyard D397~08:15, 135 days after V's prior departure, no travel days, no coach or horse transported; V carries usual personal worn/carried gear including key and bronze sighting tube, no extra cargo; key not consumed. Mara/Cirren/Fenar remain Caereth with research fund and scheduled Huw departure D398, Elara and V's coach and horses remain in secure Rethwyn household care (no change of ownership, new cost or booking). On arrival ordinary yard worker notices the pair and looks up in surprise; no guard attack, established guest presence or estate update invented. V controls next action, e.g. introduce Elara, see Tamsin or tour. Current owner financial synchronization and latest estate D388 partial remain separate; no estate profit, payment, occupancy, new staff, project outcome or remote information assumed. V HP/resources unchanged, all 3 attunements intact, helm0/3, Tamsin0/1 Meret1/1; purse265686cp unchanged, project fund102630cp unchanged. LR completed D397 dawn; subsequent use follows campaign interruption rules, no next overnight. No new dawn or charge. Preserve exact old immutable originals; correction supersedes only timing, charge and location affected, not earlier events.",
+        "before": "Incorrect D397 attunement timing and no eligible recharge.",
+        "after": "Corrected D394 attunement after acquisition; D397 already completed LR eligible, genuine d3=1 charge restored; extra D397 wait void; other prep unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 541,
+      "chunk_index": 423,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-HELM-ATTUNEMENT-TIMING-CORRECTED-BLACKTHORN-ARRIVAL-001.json",
+      "source_blob": "158fde5d508bc1ecbf2a6a744d22e06abfbc4dec",
+      "request_id": "PLAY-REC-D397-HELM-ATTUNEMENT-TIMING-CORRECTED-BLACKTHORN-ARRIVAL-001",
+      "source_checkpoint": "D397-1015-RETHWYN-HELM-ATTUNED-ZERO-CHARGES-BLACKTHORN-PENDING-001",
+      "destination_checkpoint": "D397-0815-BLACKTHORN-V-ELARA-TELEPORT-ARRIVAL-V-DECISION-001",
+      "event": {
+        "event_id": "D397-V-ELARA-TELEPORT-BLACKTHORN-HOLD-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact player correction: 'DM I attuned to it immediately and rest 3 days already…' explicitly establishes attunement immediately after D394 acquisition/payment, not D397. Respect prior D394–397 accepted preparation and three quiet hosted nights, and previous explicit D397 order 'Elara lets teleport to Blackthorn. I have a key to the Hold which should work as the focus.' Retrospectively locate ordinary two-hour motionless city attunement D394~08:55–10:55 following first installment payment; this fits the otherwise broadly elapsed D394 preparation block, no prior actions displaced or duplicated, no die, no extra Short Rest resource change as pools already full. Replace only erroneous earlier statements of unattuned helm during preparation and D397 two-hour attunement/wait; attunement already3/3 by D394, D397 extra time not elapsed; Huw 40gp payment/contract and willing C/F commitments, funding and all six genuine recruitment rolls unchanged. Actual qualifying Long Rest completed dawn D397 with helm attuned; apply new Long Rest recharge rule once, no new overnight. Genuine visible Python secrets receipt batch93e1b0f9973431b03840ed556fcc2419: d3 FACE1, helm0→1/3 at D397 dawn. At D397~08:15 after morning farewells and Mara's already accepted arrangements, Elara consents to immediate visit knowing only one charge is available, expects to stay at Hold while V can recharge under normal conditions or arrange ordinary road return; no guaranteed immediate return, new obligation or expenditure. V's previous declared teleport action is still pending solely due to erroneous recharge ruling, now legal and resolved without another approval. V holds the verified recent associated Blackthorn key as per previous player clarification (last removed D262, within six months); V selects safe familiar open inner courtyard of Blackthorn Hold as arrival destination within the stated Hold, Elara willing within10ft; V uses action and one helm charge1→0. 2014 Teleport associated object 01–100 on target, visible genuine d100 FACE5, on target, no mishap/off target/damage. Both V and Elara arrive in Blackthorn Hold courtyard D397~08:15, 135 days after V's prior departure, no travel days, no coach or horse transported; V carries usual personal worn/carried gear including key and bronze sighting tube, no extra cargo; key not consumed. Mara/Cirren/Fenar remain Caereth with research fund and scheduled Huw departure D398, Elara and V's coach and horses remain in secure Rethwyn household care (no change of ownership, new cost or booking). On arrival ordinary yard worker notices the pair and looks up in surprise; no guard attack, established guest presence or estate update invented. V controls next action, e.g. introduce Elara, see Tamsin or tour. Current owner financial synchronization and latest estate D388 partial remain separate; no estate profit, payment, occupancy, new staff, project outcome or remote information assumed. V HP/resources unchanged, all 3 attunements intact, helm0/3, Tamsin0/1 Meret1/1; purse265686cp unchanged, project fund102630cp unchanged. LR completed D397 dawn; subsequent use follows campaign interruption rules, no next overnight. No new dawn or charge. Preserve exact old immutable originals; correction supersedes only timing, charge and location affected, not earlier events.",
+        "before": "D397 after correction V+Elara Caereth; helm attuned1/3, associated key, prior player cast instruction pending.",
+        "after": "D397~08:15 V and Elara arrive on target at Blackthorn inner courtyard, d1005, helm0/3; no damage, costs or other moves; C/F/Mara and animals remain Caereth.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 542,
+      "chunk_index": 424,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-BLACKTHORN-TELEPORT-ANCHOR-KEY-EXCHANGED-001.json",
+      "source_blob": "9f913ee9df26208b602dc4721cb20dc1686b241a",
+      "request_id": "PLAY-REC-D397-BLACKTHORN-TELEPORT-ANCHOR-KEY-EXCHANGED-001",
+      "source_checkpoint": "D397-0815-BLACKTHORN-V-ELARA-TELEPORT-ARRIVAL-V-DECISION-001",
+      "destination_checkpoint": "D397-0820-BLACKTHORN-ANCHOR-KEY-ROTATED-V-DECISION-001",
+      "event": {
+        "event_id": "D397-BLACKTHORN-ANCHOR-KEY-A-RETURN-B-COLLECTED-001",
+        "accepted": true,
+        "evidence": "Player's explicit standing direction OOC-D397-STANDING-TELEPORT-ANCHOR-EXCHANGE-001 authorizes actual mundane exchange on every estate visit, including the currently reached Blackthorn Hold. D397~08:15–08:20 inner courtyard, V returns his prior carried ordinary Blackthorn key (last removed D262, previous expiry D442) to the Hold's ordinary duty key custodian, who willingly supplies a different existing serviceable spare key from the Hold's own key stock. This is newly adjudicated routine present custody handling, not a claim of previously recorded spare count, lock replacement, new manufacture, fee or meeting with Tamsin. Old key stays locally for future rotation; new key (logical identity BLACKTHORN-ANCHOR-KEY-B, prior key A) now carried by V, no duplicate key, purchase or charge use. Collection D397 establishes fresh association; because V remains at Hold, actual removal clock is finalized upon his next physical departure, expiry D577 if leaving D397 or later +180 from actual departure. No assumption of departure or additional estate visits. Existing Wayfarer's detached sighting tube removed D390 remains V-held and valid to D570, exchange on next actual visit using another detached/non-destructively available site tube; no new tube acquired or damage to instruments. Caereth permanent royal circle sequence learned D386 remains known, nonexpiring, guarded and subject to established arrival coordination. Other current/future estates eligible for automatic rotation but no unverified anchors created. No new teleport, roll, spending, remote information, encounter or time advance beyond ordinary exchange. V/Elara at Hold; companions and horses unchanged. Owner sync backlog remains; no overlapping boundary.",
+        "before": "D397~08:15 V at Blackthorn carrying key A last removed D262, prior expiry D442; no standing rotation recorded.",
+        "after": "D397~08:20 key A returned to local custodian, V carries key B collected D397, departure date pending, expiry +180 days from actual removal; no expense, extra charge, or other resource change.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 543,
+      "chunk_index": 425,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-ALL-ESTATE-KEYS-ANCHOR-REGISTER-CORRECTION-001.json",
+      "source_blob": "1c9c0e422be5e203b422e5dec9e3872565767123",
+      "request_id": "PLAY-REC-D397-ALL-ESTATE-KEYS-ANCHOR-REGISTER-CORRECTION-001",
+      "source_checkpoint": "D397-0820-BLACKTHORN-ANCHOR-KEY-ROTATED-V-DECISION-001",
+      "destination_checkpoint": "D397-0820-BLACKTHORN-ALL-ESTATE-ANCHORS-CORRECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D397-ALL-ESTATE-KEYS-CUSTODY-AND-ANCHOR-REGISTER-CORRECTED-001",
+        "accepted": true,
+        "evidence": "Exact player 'I should have keys for all my estates so update that in the anchors' is a direct inventory-custody continuity correction. Accept ordinary carried site keys for the seven registered estate holdings, including chartered or conditional sites, without inventing new acquisition costs, journeys, recent courier deliveries, or title changes. Blackthorn replacement and Wayfarer tube already documented, Caereth circle already learned. Scope from data/estate/operational-checkpoint.csv @8c95ea5d3494b58ca4dab8ced3250dbef34ed6e3 (D388 seven registered accounts), data/estate/fixed-assets.csv, D397 actual Wayfarer charter. Last visit/return anchors from archive/history-days-185-195.md @b49c56b397ebd4db8b86c1d095e160339f620f99 lines52–55 (Fort D187, Reedbed D190), D375 departure chunk @72de051973b1a30e85d5167a4b3fc3d091dd49a4 (Miregate D374), D335–337 departure chunk @8f4a2923ad1c082e2cd8423acd358bd66a8e5a81 (tower D336), D342–344 return chunk @6707dfa3fe212956de6e77f16634e89a8f90f4d6 (seat D343), D344–347 return chunk @08f4369c3d06b5dd06eaa08bff8a9cd1b030e5a0 (Silverward D345). Preserve real historical journeys; assign ordinary carried anchor keys by current explicit owner correction, use most recent established removal-date proxies conservatively. Private V teleportation anchor register D397: (1) Blackthorn Hold replacement key B, carried, collected D397, next actual removal pending, expiry actual departure+180 (D577 if D397); prior key A returned locally. (2) Miregate Keep ordinary key, carried by explicit player custody correction, last established physical site departure D374, conservative expiry D554, valid. (3) Reedbed Bargeyard ordinary key, carried by player correction, latest verified site departure D190, conservative expiry D370, expired D397. (4) Old Distributary Fort ordinary key, carried by player correction, latest verified site departure D187, conservative expiry D367, expired D397; distinct from the original bronze service key surrendered to Marshwick Watch D186, does not convey freehold or unrestricted hydraulic access. (5) Western Customs Tower ordinary key, carried by player correction, actual site departure D336, expiry D516, valid. (6) Silverward Crossing ordinary key, carried by player correction, last actual departure D345, expiry D525, valid; destination safe known crossing/household exterior, not remote mine interior or assertion of mineral title. (7) Vaishnavi ancestral seat (estate register Silverward Ancestral Seat) ordinary site key, carried by player correction, actual departure D343 after exterior camp, expiry D523, valid; only accessible exterior approach, not proof of a working ancient lock or permission to cross guarded boundaries. (8) Lost Wayfarer's Station detached bronze sighting tube D390, expiry D570, valid; no separate key required. (9) Caereth permanent royal arrival circle CIRCLE-CAERETH-CROWN-ARRIVAL-001 learned D386, no time expiration, planned arrivals coordinate with palace security. All dates use 180 campaign days. For newly backfilled carried keys last documented departure is a conservative removal-date proxy, not a recovered historical transfer receipt; earlier river keys may be refreshed if later genuine removal evidence emerges or a different locally held key is physically conveyed or exchanged. Until such evidence, do not treat expired anchors as guaranteed destinations. Standing rotation rule applies to all holdings. No Caul private mansion key/title or additional mine-site anchor inferred. No gameplay time, gold, roll, charge, transfer of land rights, new visit or actual key swap beyond prior D397 Blackthorn exchange. Seven ordinary keys plus one bronze tube, known circle is knowledge not physical inventory. Owner posting remains pending earlier causal backlog.",
+        "before": "D397 V holds Blackthorn key B, Wayfarer tube and learned Caereth circle; other estate key custody not recorded.",
+        "after": "Private V teleportation anchor register D397: (1) Blackthorn Hold replacement key B, carried, collected D397, next actual removal pending, expiry actual departure+180 (D577 if D397); prior key A returned locally. (2) Miregate Keep ordinary key, carried by explicit player custody correction, last established physical site departure D374, conservative expiry D554, valid. (3) Reedbed Bargeyard ordinary key, carried by player correction, latest verified site departure D190, conservative expiry D370, expired D397. (4) Old Distributary Fort ordinary key, carried by player correction, latest verified site departure D187, conservative expiry D367, expired D397; distinct from the original bronze service key surrendered to Marshwick Watch D186, does not convey freehold or unrestricted hydraulic access. (5) Western Customs Tower ordinary key, carried by player correction, actual site departure D336, expiry D516, valid. (6) Silverward Crossing ordinary key, carried by player correction, last actual departure D345, expiry D525, valid; destination safe known crossing/household exterior, not remote mine interior or assertion of mineral title. (7) Vaishnavi ancestral seat (estate register Silverward Ancestral Seat) ordinary site key, carried by player correction, actual departure D343 after exterior camp, expiry D523, valid; only accessible exterior approach, not proof of a working ancient lock or permission to cross guarded boundaries. (8) Lost Wayfarer's Station detached bronze sighting tube D390, expiry D570, valid; no separate key required. (9) Caereth permanent royal arrival circle CIRCLE-CAERETH-CROWN-ARRIVAL-001 learned D386, no time expiration, planned arrivals coordinate with palace security. All dates use 180 campaign days. For newly backfilled carried keys last documented departure is a conservative removal-date proxy, not a recovered historical transfer receipt; earlier river keys may be refreshed if later genuine removal evidence emerges or a different locally held key is physically conveyed or exchanged. Until such evidence, do not treat expired anchors as guaranteed destinations. Standing rotation rule applies to all holdings. No Caul private mansion key/title or additional mine-site anchor inferred.",
+        "owner_paths": [
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/v/v-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 544,
+      "chunk_index": 426,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-BLACKTHORN-TAMSIN-ELARA-WELCOME-001.json",
+      "source_blob": "2f2d80230374e324e125fc7028d838d42766ca26",
+      "request_id": "PLAY-REC-D397-BLACKTHORN-TAMSIN-ELARA-WELCOME-001",
+      "source_checkpoint": "D397-0820-BLACKTHORN-ALL-ESTATE-ANCHORS-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "event": {
+        "event_id": "D397-TAMSIN-WELCOMES-VALENTHIA-AND-WIFE-ELARA-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'Tamsin! I’m home! And I brought my wife! Lady Elara!' D397~08:20 Blackthorn inner courtyard. Tamsin Brack hears V's call from near the occupied main hall, sets aside her ordinary papers and emerges; surprised and pleased by his unexpected physical return after 135 days, warmly greets V and offers a respectful curtsey to Lady Elara. Tamsin says 'My lord! Good heavens, you're here!' and 'Lady Elara, welcome to Blackthorn. I've been looking forward to meeting you.' Elara answers 'And I've been looking forward to seeing the place that started all this. V speaks very highly of you.' Tamsin smiles: 'Well, then, I hope we live up to the stories. Come inside, both of you. I'll have tea brought out. There's a great deal I'd like to show you.' V's identification of Elara as wife is consistent with actual D314 marriage confirmed by D383 household reunion @0c08f7b4ff5ed5ae9be00eecc1b1edfeca98bee9; Elara remains independent head of House Rethwyn and separate estate interests unaffected. Tamsin now knows actual personal visit and wife introduction; no implied prior knowledge of helm/teleport mechanics, formal public reception, new authority, estate report, other guest location, hospitality expenditure, meal consumption, room transfer, tour, rest or financial settlement. Ordinary greeting progresses ~5min to D397~08:25. V and Elara still courtyard with Tamsin by hall entrance; tea and tour offered, V chooses response. No check, new charge, expense or other changes. Earlier owner synchronization backlog remains.",
+        "before": "D397~08:20 V/Elara in courtyard, no Tamsin meeting or formal introduction yet.",
+        "after": "D397~08:25 Tamsin greets both, learns Elara's identity as V's established wife, offers tea and tour; no further action or resource changes.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 545,
+      "chunk_index": 427,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "source_blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001",
+      "source_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "destination_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D397-404-BLACKTHORN-WEEK-TOUR-INTRODUCTIONS-AND-HOUSEHOLD-001",
+        "accepted": true,
+        "evidence": "Exact player 'Spend the next week here getting updated, and updating. Tour, introduce, see the improvements, the new faces, all the works!' authorizes D397~08:25→D404~08:25 ordinary home downtime with spouse Elara, visits/introduction/tours and review, not unbounded spending or specific new employment/appointments. Tamsin takes them through occupied Hold and operating quarry/timber/sawmill, shows drainage-preserving hillside gate completed271 costing58gp, weather-sealed western breach circulation completed283 costing88gp, existing covered separators and drying/grade arrangements, old working mill and repairs. Sources fixed-assets.csv @f2472989ced3c779c83f4385309d45aca87ea489; D246–251/251–261 actual records; operational-checkpoint.csv @8c95ea5d3494b58ca4dab8ced3250dbef34ed6e3. Dangerous SectionIV remains excluded with earlier surface warnings/assay; don't certify unfinished north gallery/east tower/smithy/guest wing/lord rooms without evidence. Ordinary tours and meetings only. Elara remains wife and independent Rethwyn head; no estate merger/command transfer. Newly adjudicated actual present voluntary reunions during this week (not invented historical arrivals): Rusk/Torren remain guard and ranger in already established employment, meet Elara, share old recollections; Grik/Sella/Nib/Pippa family (arrived294), Aven (voluntary guest), Davin Ketter (arrived279), Imani Chalk (arrived332) and Sedgecross P11/P1/P6/P7 (actual arrivals334/343/354/374) are available for this week's visits/introductions, enjoy welcome/meals and converse with V/Elara, no new binding employment, permanent tenancy, cost, medical diagnosis, research consent or exact prior continuous residence inferred. Tamsin confirms Ulric's completed supervised visit D301; he is not among this week's in-person introductions, exact current location/return date not inferred, keep ordinary care-contact channel and scope. A03 independent, Elias/A02 Eastwatch, Tessa/Odran separate existing correspondence. Elara observes Hold as community, spends quiet affectionate time with V, meals/walks and friendly discussions; no exact unspoken V dialogue or new commitments. Ordinary staffed Hold hospitality and seven quiet nights, no personal charge, no packed consumption; actual household expenses if evidenced belong in estate ledger, not zero-cost assertion. Tamsin provides last reconciled D388 partial-day books: cash1300.30gp liabilities152.55 available1147.75, no receivables then; older D244 figures superseded, do not present snapshot as D404 actual. Reviews current dated obligations, holds unresolved records for ordinary ledger reconciliation, no invented profit/current balance. Existing authority continues without repeat approval. Owner-wide D389–404 accruals, payroll, estate outreach, orders, tax and other independent obligations need owner catch-up from verified evidence; no claim full synchronization or missing income as zero.",
+        "before": "D397 welcome, seven-day stay not yet played.",
+        "after": "D404 week completed, V/Elara toured actual gate/breach/working estate, met old and new guests, latest verified financial snapshot reviewed; no personal expense or new commitments.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 546,
+      "chunk_index": 427,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "source_blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001",
+      "source_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "destination_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D401-BT-NORTH-QUAY-SEASONING-INSPECTION-001",
+        "accepted": true,
+        "evidence": "At actual D401, Hedda independently performs due 60-day North Quay five-ton seasoning/quality inspection of stack established D341 (operational-checkpoint.csv D356-EST-BLACKTHORN and D388-COVERAGE-Blackthorn, previously established Hedda+4/DC12 and 42gp/t, 5t/210gp). Genuine receipt f0e72a0eeb39b2e5c87676e66e99a01e face19+4=23/DC12 pass, no duplicate trial or new stock creation. D402 planned buyer pickup proceeds normally on passed grade, North Quay accepts its reserved 5t seasoned construction lumber at established42gp/t and pays210gp into BLACKTHORN estate cash; buyer collects at yard, no additional House freight, title passes once, not V personal purse. This is new actual played autonomous fulfillment, not recovered preposted ledger row. Owner event to post exact stable D402-BT-NQ-FIVE-TON-SEASONED-GATE-SALE-001, reconcile existing reservation/order stock and COGS/Carrow/tax on causal owner pass, no duplicate revenue. Full live balance not calculated because D389–404 independent receipts/accruals not reconciled. Tamsin and Hedda report this completed sale in person.",
+        "before": "Reserved5t stack needs D401 QC, D402 contingent pickup.",
+        "after": "D401 QC19+4=23/DC12 pass, reserved stack saleable.",
+        "owner_paths": [
+          "data/estate/operational-checkpoint.csv",
+          "data/estate/blackthorn-operations-events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 547,
+      "chunk_index": 427,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "source_blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001",
+      "source_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "destination_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D402-BT-NQ-FIVE-TON-SEASONED-GATE-SALE-001",
+        "accepted": true,
+        "evidence": "At actual D401, Hedda independently performs due 60-day North Quay five-ton seasoning/quality inspection of stack established D341 (operational-checkpoint.csv D356-EST-BLACKTHORN and D388-COVERAGE-Blackthorn, previously established Hedda+4/DC12 and 42gp/t, 5t/210gp). Genuine receipt f0e72a0eeb39b2e5c87676e66e99a01e face19+4=23/DC12 pass, no duplicate trial or new stock creation. D402 planned buyer pickup proceeds normally on passed grade, North Quay accepts its reserved 5t seasoned construction lumber at established42gp/t and pays210gp into BLACKTHORN estate cash; buyer collects at yard, no additional House freight, title passes once, not V personal purse. This is new actual played autonomous fulfillment, not recovered preposted ledger row. Owner event to post exact stable D402-BT-NQ-FIVE-TON-SEASONED-GATE-SALE-001, reconcile existing reservation/order stock and COGS/Carrow/tax on causal owner pass, no duplicate revenue. Full live balance not calculated because D389–404 independent receipts/accruals not reconciled. Tamsin and Hedda report this completed sale in person.",
+        "before": "Five reserved tons passed quality, no accepted sale or paid cash yet.",
+        "after": "Five tons delivered to North Quay buyer at yard, 210gp actually received by Blackthorn; stock/title and cash posting pending, no V purse increase.",
+        "owner_paths": [
+          "data/estate/blackthorn-operations-events.csv",
+          "data/estate/events.csv",
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 548,
+      "chunk_index": 427,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "source_blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001",
+      "source_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "destination_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D401-SEDGECROSS-P9-TRAVEL-READINESS-PASS-001",
+        "accepted": true,
+        "evidence": "Scheduled D401 P9 separate care-provider reassessment under D393 chronological correction: genuine batch40caf44017c0a2e54fb00149e339d2b3 face14+2=16/DC15 PASS for supported travel readiness, not complete cure/discharge, no journey yet. Existing care/transport contact can pursue ordinary willing safe supported transfer and available lodging; next transport opportunity D411 (10-day default after medical readiness), no pre-roll, exact expenses or remote report/delivery to V assumed. Stop repeat medical readiness gate unless material change; other 11 invitations' actual results unchanged.",
+        "before": "P9 D387 failed, review due D401.",
+        "after": "D401 face14+2=16/DC15 pass; D411 next supported transport check, no booking/arrival.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 549,
+      "chunk_index": 427,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "source_blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001",
+      "source_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "destination_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D397-404-MARA-WAYFARER-FIELD-PREPARATION-ADVANCE-ASSESSMENT-001",
+        "accepted": true,
+        "evidence": "Parallel independent Mara project work D397–404, DM-side until actual communication: authorized funding and prior Huw40gp paid unchanged. D398 Huw and his already quoted four-person independent team actually mobilize and depart Caereth on known 48mi ordinary road +12mi rough path three-day outward journey. Genuine outbound timing d20face11+3=14/DC10, no delay; reach exterior D400. No asserted stat-dependent combat or guaranteed wilderness safety, travel timing check only, no new encounters adjudicated. D401 noncombat documented exterior staging access assessment genuine d20face3+3=6/DC12 fail: cannot give sufficient evidence that the planned approach and staging area can be safely operated with civilian workers while known bridge gap and surviving creature risks are unresolved. No invented collapse, injury, creature movement, kill, replenishment or permanent barrier. D401–403 use remaining scoped field days to compare visible existing wayhouse/map and approach routes from previously safe exterior ground, mark retreat/exclusion priorities and document unresolved hazard and route verification; choose not to expose team to unverified interior in this reconnaissance, no false full clearance, no arbitrary new required item. Huw begins ordinary return D404, expected Caereth D406 subject actual travel, report not delivered yet; remaining120gp payable only on genuine documented clearance/containment handoff, not earned merely for attempted assessment. Actual first visit was preliminary risk mapping, no signed civilian safe-access release. Mara independently follows through on previously approved quote and mandate: D398–400 accepts all 13 qualified field participants' conditional assignments at existing 450gp/18 paid duty-day total, work/travel duty begins only on actual staged mobilization, no early wages; buys quoted survey20gp + conservation28gp + rigging42gp + camp/safety36gp + portable shoring35gp =161gp actual disbursed from existing project cash, supplies held in consenting Halden-network protected staging yard pending departure, no extra purchase or unapproved lodging fee. No new contract rate, new property or personal purse debit. Hires' start and hired transport departure contingent on actual safe route handoff; food/supplier delivery and 21gp additional C/F rations planned within authorized contingency, not paid or consumed yet. Project fund1026.30→865.30gp; 120 conditional clearance balance, 665.30 remaining field baseline (450 wages+147 food+68.30 transport),80 contingency includes21 additional rations. Mara/Cirren/Fenar stay Caereth; no worksite entry, new research discoveries or returned message known to V; Mara will review Huw's actual report on return and coordinate qualified clearance with C/F if they independently agree, no need repeated V approval within budget. This is actual elapsed independent preparation/partial field assessment, not a declaration of complete quest or field phase. No forced return teleport or changed player reunion plan.",
+        "before": "Fund102630cp, Huw planned departure, no actual field supplies or team start.",
+        "after": "Fund86530cp after16100cp equipment; 13 conditional hires, Huw arrived400, D401 failed staging assessment, no safe release, returning404; 120gp contingent not paid; C/F and Mara still Caereth.",
+        "owner_paths": [
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 550,
+      "chunk_index": 427,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "source_blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "request_id": "PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001",
+      "source_checkpoint": "D397-0825-BLACKTHORN-TAMSIN-WELCOMES-V-ELARA-V-DECISION-001",
+      "destination_checkpoint": "D404-0825-BLACKTHORN-WEEK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D403-BLACKTHORN-LONG-REST-HELM-RECHARGE-001",
+        "accepted": true,
+        "evidence": "Blackthorn is isolated staffed Hold, established wilderness-weighted 1 unit per quiet overnight, NOT automatically safe city (archive/continuity/session-log-day246-251-blackthorn-rest-legacy-20261120.md @94ca51f15a183c7d5e85be07236b188865c9ae2a). D397–404 seven ordinary protected quiet nights, starting next cycle0/6; dawn398 1/6,399 2,400 3,401 4,402 5,403 completes6/6 reset0,404 1/6. No hostile activity/damage/feature expenditure, no gratuitous night encounters under previous staffed Hold precedent; ordinary tours/reunions no interruption. V HP48/48 HD7/7 MP7/7 Sup4/4 Psi6/6 AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 Whispers1/1, three attunements maintained. D403 actual completed qualifying LR with attuned Helm: genuine receipt40caf44017c0a2e54fb00149e339d2b3 d3=2, charge0→2/3. No extra rest/recharge or cast. Both sending pairs reset once D403, Tamsin0→1/1 (no daily stone messages needed in person), Meret1/1 unchanged, no extra magical calls. C/F separately in Caereth remain all resources full with no asserted adventuring expenditure; no invented separate recovery rolls. Purse265686cp and carried provisions1 ration/4 feed unchanged; horses/coach in Caereth care. Hold key B collected D397, still physically at Hold, final removal/expiry pending actual departure, earliest D404→D584. Other anchors unchanged; no additional travels. D404~08:25 V/Elara at Blackthorn, Tamsin/locals, V free to choose next action. No new extraordinary spending, owner transfer, tax payment, expedition conclusion or court news.",
+        "before": "D397 helm0/3, next cycle0/6, Tamsin0/1 Meret1/1.",
+        "after": "D403 actual completed LR, helm2/3, both pairs1/1, D404 LR1/6, no personal cost or teleport.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    }
+  ]
+}

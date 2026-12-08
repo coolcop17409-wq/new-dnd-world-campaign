@@ -18,3 +18,8 @@
 
 - `automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json` · `D393-CORIS-DOCUMENTARY-FIELD-1100GP-PAID-001`
 - `campaign/continuity/npcs.md`
+
+
+## Reconciled accepted developments through Day462
+
+- `D393-CORIS-DOCUMENTARY-FIELD-1100GP-PAID-001` — Remaining documentary and field remittance collected. Knowledge: Index of the completed remittance. Verify posting in the finance owner before reconciliation. Source: `automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json`.

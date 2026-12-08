@@ -1,0 +1,1084 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 301,
+      "chunk_index": 244,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+      "source_blob": "a86a68db55d7bb149459f5e84258fbb0c81caf2b",
+      "request_id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
+      "source_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "destination_checkpoint": "D356-1010-ORSELD-WAYSTATION-ARMED-REQUISITION-OBSERVED-001",
+      "event": {
+        "event_id": "D353-ORSAVEN-HADIYA-QUILL-COMPLETED-DELIVERED-001",
+        "accepted": true,
+        "evidence": "Actual original D325 order finished and tested, balance280gp paid; one unique Hadiya's Handy Quill in V custody, unattuned. Total420gp including previously paid140 deposit, no duplicate.",
+        "before": "Accepted order,280gp balance outstanding.",
+        "after": "Delivered one item, paid in full.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 302,
+      "chunk_index": 244,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+      "source_blob": "a86a68db55d7bb149459f5e84258fbb0c81caf2b",
+      "request_id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
+      "source_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "destination_checkpoint": "D356-1010-ORSELD-WAYSTATION-ARMED-REQUISITION-OBSERVED-001",
+      "event": {
+        "event_id": "D353-ORSAVEN-WASP-NEEDLES-COMPLETED-DELIVERED-001",
+        "accepted": true,
+        "evidence": "Actual original D325 order finished and tested, balance240gp paid; one unique paired set of Weaving Wasp Needles in V custody. Total360gp including previously paid120 deposit, no duplicate; both balances together520gp, purse1486gp4sp6cp→966gp4sp6cp.",
+        "before": "Accepted order,240gp balance outstanding.",
+        "after": "Delivered one set, paid in full.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 303,
+      "chunk_index": 244,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+      "source_blob": "a86a68db55d7bb149459f5e84258fbb0c81caf2b",
+      "request_id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
+      "source_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "destination_checkpoint": "D356-1010-ORSELD-WAYSTATION-ARMED-REQUISITION-OBSERVED-001",
+      "event": {
+        "event_id": "D353-356-ORSELD-ROUTE-TRAVEL-AND-WAYSTATION-OBSERVATION-001",
+        "accepted": true,
+        "evidence": "Actual four-day outward travel 72 road+4 rough miles, three qualifying nights LR0→3, actual RNG receipts preserved, only D354 family social encounter, provisions30/40→21/28. Fixed prepared quest waystation detachment observed on actual approach, no combat, sponsor proof, deadline, new reward or further V action.",
+        "before": "Party at Orsaven, authorized departure.",
+        "after": "D356~10:10 at waystation wooded rise, actionable scene and resources as pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 304,
+      "chunk_index": 245,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-WAYSTATION-V-HAILS-ARMED-DETACHMENT-001.json",
+      "source_blob": "43e2c78d4054e662d7e00bd8fa5b65be49a24558",
+      "request_id": "PLAY-REC-D356-ORSELD-WAYSTATION-V-HAILS-ARMED-DETACHMENT-001",
+      "source_checkpoint": "D356-1010-ORSELD-WAYSTATION-ARMED-REQUISITION-OBSERVED-001",
+      "destination_checkpoint": "D356-1011-ORSELD-WAYSTATION-SCOUT-CHALLENGES-V-001",
+      "event": {
+        "event_id": "D356-ORSELD-WAYSTATION-V-HAILS-ARMED-DETACHMENT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Wave them down.. we repress both sides' interpreted in context as waving the armed men down and saying 'We represent both sides' (obvious typo repress→represent; does not confer actual authority or commit either Crown). V steps to the visible edge of the wooded rise and raises a hand, calls out his stated claim; Cirren and Fenar remain nearby, Mara remains with screened coach and four horses. Approx120ft west of station, no closer movement or weapon draw chosen. P3 southern wagon-barricade scout sees/hears V's hail and calls back in Common, 'Stay where you are. This is military business. Both sides? Who sent you?' P2 lookout turns attention toward party, remains on existing20ft perch; P3 remains at barricade, ready but has not made attack or begun initiative. P1 Veteran leader and P4 Guard remain partly obscured at fixed east approach, no additional movement, signals, threats executed or assaults assumed. Shouting near east side temporarily pauses; civilians at western refuge, including one visibly assisting a limping person, continue seeking cover; no new injury inflicted or complete count learned. No ally speech or extra V promises. NPC challenge is ordinary response to hail and assertion, no uncertain check or successful deception/persuasion, no credentials physically shown, no allegiance or actual command verified. Existing Crown credentials are limited to inquiry and messenger/facilitation, no authority over either army and no binding bilateral agreement. Fixed prep roster/duty/motives and clue placement unchanged, no new reinforcement, deadline, automatic combat, private knowledge or sponsor revelation. V next response/action.",
+        "before": "Party observes armed men from wooded rise, not visibly noticed.",
+        "after": "V hails and asserts representing both sides; visible scouts alert and ask who sent V; no combat or concession.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 305,
+      "chunk_index": 246,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-WAYSTATION-V-ASSERTS-DUAL-AUTHORITY-001.json",
+      "source_blob": "dcd4477f85137cc5064f3aaf7629b87560c97780",
+      "request_id": "PLAY-REC-D356-ORSELD-WAYSTATION-V-ASSERTS-DUAL-AUTHORITY-001",
+      "source_checkpoint": "D356-1011-ORSELD-WAYSTATION-SCOUT-CHALLENGES-V-001",
+      "destination_checkpoint": "D356-1012-ORSELD-DETACHMENT-LEADER-REQUESTS-CREDENTIALS-001",
+      "event": {
+        "event_id": "D356-ORSELD-WAYSTATION-V-ASSERTS-DUAL-AUTHORITY-001",
+        "accepted": true,
+        "evidence": "Exact player 'We carry the authority of both ossent and crownsunder' is V's stated claim in response to P3's challenge, not actual enlargement of limited inquiry/diplomatic messenger credentials, new treaty or bilateral command authority. D356~10:12 P3 calls back 'Then show us your orders. Who signed them?' P1 Veteran leader, hearing the exchange from east approach, calls to P3 to keep the newcomers outside and steps into view around southern side of station, accompanied by P4 Guard who remains at east approach. P1 moves from fixed east approach toward south corner only, about30ft of ordinary movement during brief precombat dialogue; his exact position relative to east door is (15,-15) in local coordinates east +x/north +y; unobstructed view toward wooded rise after coming around corner. P3 remains at wagon barricade50ft south of east door, P2 remains on perch60ft NE z20, P4 at(40,0); no weapons drawn/fired, no attack, alarm signal, initiative, spell or deception check yet. P1 asks whether V has written authorization and says their detachment is requisitioning provisions for border defense. This is actual spoken cover claim, not proof of legitimate requisition or faction. Existing fixed hostile independent motive and evidence placement unchanged; no automatic acceptance of V's asserted authority and no fabricated credential. Player chooses whether to show actual papers, ask about orders, approach or other action. Civilians sheltering, no new injury or assault adjudicated, 8 total incl2 injured per private packet. No V movement, speech beyond exact claim, new spending or resource change.",
+        "before": "Scout asks who sent V.",
+        "after": "V asserts dual authority; leader appears and demands written orders; no combat or actual authority granted.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 306,
+      "chunk_index": 247,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-DECLARES-COOPERATION-CREDENTIAL-CLARIFICATION-001.json",
+      "source_blob": "b721316268c32da9b6f2b51783413a6fe6ca92ae",
+      "request_id": "PLAY-REC-D356-ORSELD-V-DECLARES-COOPERATION-CREDENTIAL-CLARIFICATION-001",
+      "source_checkpoint": "D356-1012-ORSELD-DETACHMENT-LEADER-REQUESTS-CREDENTIALS-001",
+      "destination_checkpoint": "D356-1012-ORSELD-COOPERATION-DOCUMENT-CLARIFIED-001",
+      "event": {
+        "event_id": "D356-ORSELD-V-DECLARES-COOPERATION-CREDENTIAL-CLARIFICATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Since now! Show the cooperation agreement'. V says 'Since now!' to detachment leader and intends to show the cooperation agreement. Continuity clarification: D347 Crown counterproposal was orally conveyed, sealed original held at Orsaven correspondence office, not collected or transmitted before D353 departure; no bilateral assent or signed treaty exists. V cannot display a document he does not possess. Cirren discreetly reminds V of actual status and carried Crownsunder intelligence commission and limited diplomatic messenger credentials/receipt; no substitute shown without V choice, no disclosure to detachment beyond V's spoken words. P1 remains skeptical and awaiting papers; positions and finite roster unchanged, no new threats, attack, initiative, rolls, resource or custody changes. D356~10:12, brief exchange only. V decides whether to show actual credentials or other action.",
+        "before": "Officer demands signatory and written orders.",
+        "after": "V declares 'Since now!' but no agreement exists in carried custody; actual papers not yet shown; next choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 307,
+      "chunk_index": 248,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-PRESENTS-CREDENTIALS-REQUESTS-REQUISITION-ORDERS-001.json",
+      "source_blob": "48dcd2f1a318eb991b5fcf1aa3098c8bbc84f083",
+      "request_id": "PLAY-REC-D356-ORSELD-V-PRESENTS-CREDENTIALS-REQUESTS-REQUISITION-ORDERS-001",
+      "source_checkpoint": "D356-1012-ORSELD-COOPERATION-DOCUMENT-CLARIFIED-001",
+      "destination_checkpoint": "D356-1013-ORSELD-REQUISITION-CHALLENGE-OFFICER-REQUESTS-SOLO-APPROACH-001",
+      "event": {
+        "event_id": "D356-ORSELD-V-PRESENTS-CREDENTIALS-REQUESTS-REQUISITION-ORDERS-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' accepts the immediately proposed action of presenting actual Crownsunder frontier inquiry commission, limited diplomatic messenger credentials and Ossent delivery acknowledgment, and demanding inspection of the detachment's requisition orders. V holds up those actual papers from the wooded rise, makes them available for inspection and requests the officer's orders; Cirren corroborates their genuine investigative remit, meaningful Help, no claim that the unsigned counterproposal is a treaty. Neither V nor party advances beyond current positions, no originals surrendered to armed men and no papers read from beyond legible distance. Predeclared V Persuasion +6 proficiency/CHA and +1 attuned Luckstone =+7 with Cirren's Help advantage; DC16 engage with credentials and explain authority, DC21 additionally secure temporary pause of requisition. Genuine executed user-visible Python secrets receipt b37f80431b128d6b8f424139cb754fc2 d20 faces2,9 keep9 +7=16 meets DC16, does not meet DC21. No Knack/Commanding Presence/Past Life expenditure authorized or needed for basic success. P1 Veteran responds to the challenge rather than immediately dismissing party: claims requisition was verbally authorized by frontier command and refuses to show any written requisition orders, arguing they are on operational duty and V has no right to halt it. He offers to inspect V's papers if V approaches alone, without actually reading/accepting them or conceding authority, and directs P4 verbally to continue collecting the station's stores. P4 remains at fixed east approach as instruction is delivered, no confiscation, civilian injury, signal, attack or new forced time adjudicated yet. P1's claim is spoken unverified cover, not established genuine military authority, no new fabricated document/lead or identity revelation. Cirren notes the discrepancy between claimed lawful requisition and inability to produce written orders. V has not accepted invitation to approach alone. All fixed positions, numbers, civilian dispositions, stats and other facts retained; next actionable choice at D356~10:13. No initiative, V limited resource use, coin or custody change.",
+        "before": "Officer demands credentials, actual agreement unavailable.",
+        "after": "V presents genuine papers at distance; Persuasion16 secures explanation but no stand-down. Officer claims verbal authorization and invites solo approach; V next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 308,
+      "chunk_index": 249,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-RANK-AUTHORIZATION-DEMAND-PAUSES-REQUISITION-001.json",
+      "source_blob": "6b0b1b7a9584849d741abb650a50f46e116ea227",
+      "request_id": "PLAY-REC-D356-ORSELD-V-RANK-AUTHORIZATION-DEMAND-PAUSES-REQUISITION-001",
+      "source_checkpoint": "D356-1013-ORSELD-REQUISITION-CHALLENGE-OFFICER-REQUESTS-SOLO-APPROACH-001",
+      "destination_checkpoint": "D356-1014-ORSELD-REQUISITION-PAUSED-TOLL-FORT-CLAIM-001",
+      "event": {
+        "event_id": "D356-ORSELD-V-RANK-AUTHORIZATION-DEMAND-PAUSES-REQUISITION-001",
+        "accepted": true,
+        "evidence": "Exact player 'I am a viscount a huge estate, and a member of the crownsunder governing assembly… You need to show me your authorization' is V's spoken assertion of rank/estate/Assembly standing and demand for authorization; no new office, jurisdiction or automatic command conferred. V remains at wooded rise, no solo approach or papers surrendered. Fenar independently steps visibly alongside V, backing his demand without attacking, meaningful Help for coercive social pressure. New leverage after previous Persuasion result: predeclared Intimidation+7 (+6 skill, +1 Luckstone) advantage, DC16 officer pauses requisition and addresses challenge, DC21 additionally gives concrete identifying detail of alleged command, no result creates genuine orders or forces full confession. Executed Python secrets receipt batch401e26f5f66b2d6b669049be11ae5a2d d20 faces19,7 keep19+7=26, both thresholds succeed. P1 Veteran is unwilling to expose the detachment by immediately escalating against an apparent titled official with armed companions; he visibly signals/calls P4 to hold the collection temporarily. P4 obeys and stops the requisition activity, no completed removal of stores assumed. P1 repeats that there is no written authorization carried, but supplies a concrete claim: the quartermaster at the old Orseld toll-fort gave the requisition instruction, and that is where the supplies are meant to go. This is his spoken claim and actionable investigative lead consistent with fixed prepared depot and command structure, not proof of genuine Crown authority, confession, verified patron, directions, precise distance, or surrender. P1 asks whether V means to stop a supposed supply detail pending verification. No automatic compliance beyond temporary pause, no attack, initiative, signal, movement into gate/approach, confiscation, injury, spend or resource use. All fixed roster/positions and prior evidence preserved; V next choice.",
+        "before": "P1 claimed verbal orders and directed continuation, requested solo approach.",
+        "after": "Requisition temporarily paused; alleged quartermaster at old Orseld toll-fort identified as source and destination; no actual authorization or allegiance proved.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 309,
+      "chunk_index": 250,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-ORDERS-SUSPENSION-DETACHMENT-WITHDRAWS-001.json",
+      "source_blob": "42f0ab9f75a99fa70ed8b369a1c8c9c43d0450ed",
+      "request_id": "PLAY-REC-D356-ORSELD-V-ORDERS-SUSPENSION-DETACHMENT-WITHDRAWS-001",
+      "source_checkpoint": "D356-1014-ORSELD-REQUISITION-PAUSED-TOLL-FORT-CLAIM-001",
+      "destination_checkpoint": "D356-1016-ORSELD-REQUISITION-SUSPENDED-DETACHMENT-DEPARTING-001",
+      "event": {
+        "event_id": "D356-ORSELD-V-ORDERS-SUSPENSION-DETACHMENT-WITHDRAWS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes. That is exactly what i am instructing. There is truce between Ossent and Crownsunder while the Veyr invasion is ongoing' directs the armed detachment to suspend its requisition pending verification and cites the truce as reason. Treat as V's in-character statement; existing Ossent/Crownsunder armistice is canonical, but D347 limited-cooperation counterproposal remains unratified/unforwarded and no new bilateral command authority or active general invasion of Ossent/Crownsunder is established by speech. D356~10:14–10:16 P1 Veteran, already successfully intimidated by actual prior total26 vs16/21 and asking for explicit instruction, decides confrontation with apparent titled official and companions risks compromising the operation; orders his four-person detail to withdraw without collecting the station's stores. P4 leaves supplies undisturbed, P2 descends existing perch by its ordinary access without sending signal, P3 leaves wagon barricade; all four regroup east of station and start along eastward trail together toward their own camp/verification route, still visible from station as departing, no arrival or relay report yet. P1 says 'Very well, Viscount. We will take this matter back to the quartermaster.' This is compliance with immediate suspension only, not surrender, confession, proof of genuine authority or promise of permanent cessation. No new roll required because prior successful pressure and explicit instruction resolves the exact pending choice; independent tactical withdrawal rather than forced fight. No enemy casualties, additional troops, attack or spell. One civilian at western refuge visibly watches departing party, then cautiously gestures to V, no testimony or contract offered yet. V/C/F remain at rise, Mara coach/horse custody unchanged. No unchosen pursuit, approach, document seizure, weapon draw, money, food or feature change. Local immediate requisition halted peacefully, stores preserved; evidence gathering and civilian welfare still available, Crown intelligence milestones not yet earned. Fixed roster remains 4 departing, other4 at camp,9 depot,7 command, existing quartermaster/controller. V chooses speak with civilians, follow trail, or other action.",
+        "before": "Requisition temporarily paused; officer asks whether suspension intended.",
+        "after": "Officer obeys immediate instruction and four depart without supplies; no fight, surrender or proven authority; civilian contact/pursuit pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 310,
+      "chunk_index": 251,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-WAYSTATION-CIVILIAN-OPPOSITE-COLORS-TESTIMONY-001.json",
+      "source_blob": "d8a83e05b932950c6cd7edb9b639050ac403a270",
+      "request_id": "PLAY-REC-D356-ORSELD-WAYSTATION-CIVILIAN-OPPOSITE-COLORS-TESTIMONY-001",
+      "source_checkpoint": "D356-1016-ORSELD-REQUISITION-SUSPENDED-DETACHMENT-DEPARTING-001",
+      "destination_checkpoint": "D356-1026-ORSELD-WAYSTATION-FALSE-COLOR-WITNESS-ACCOUNT-001",
+      "event": {
+        "event_id": "D356-ORSELD-WAYSTATION-CIVILIAN-OPPOSITE-COLORS-TESTIMONY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ask the civilians' authorizes approaching the sheltered civilians and asking what happened, not pursuit, accepting payment/contract, sharing classified papers, spending or forcing testimony. D356~10:16–10:26 V/Cirren/Fenar approach the western refuge safely after four armed men withdraw, Mara voluntarily remains with the screened coach/four horses nearby. Waystation proprietor willingly greets party with relief and provides first-hand testimony consistent with fixed independent clue from prep/dm-only/dm-hollow-pennant.md @ba86b23cb89d85846bb0ae8652d31cf47fd2e4d6: on D353 (newly established actual witness recollection, not previously dated play), the same recognizable officer came to the station wearing Ossent colors, claimed to be requisitioning provisions, and demanded supplies. Today D356 the proprietor personally recognizes that same face/voice despite Crownsunder colors and renewed demands for stores. This is attributable witness evidence of deliberate contradictory claimed identity, independent of D306 frontier report and V's own current observation; no proof of exact company name, sponsor, genuine orders, next attack date, or universal national involvement. Proprietor confirms today's demanded supplies remained at station when four withdrew. He does not know their ultimate employer, route after eastward departure or depot's exact location; V has officer's prior spoken toll-fort lead, not verified directions. All eight noncombatants accounted for by ordinary observation and conversation, two existing injured travelers require assistance walking, no additional wounds from current requisition or invented attribution of old injuries to named soldiers. Cirren checks they are conscious and presently stable, offers ordinary assistance; no mechanical HP restored, spell or kit expense, no invented civilian stat blocks. Fenar watches east trail; after ten minutes soldiers disappear beyond bend, exact subsequent movement/arrival unobserved; no pursuit or signal assumed. Proprietor willing to explain account privately to competent investigators if safety protected, no signed deposition, contract, reward, new acceptance or guaranteed anonymity. No uncertainty roll required for willing eyewitness account and visible welfare check. V chooses next action, including questions, examination of station, or following eastern trail; no seized enemy material, no new independent clue of packing chit/reversed livery (remain with departing detail), no Crown milestone automatically earned or paid. V/C/F at western refuge near(-30,0) relative east door, Mara with coach at wooded rise~120ft west. All actual party resources/custody/purse unchanged, other state preserved.",
+        "before": "Requisition stopped, civilians sheltering, soldiers departing.",
+        "after": "Proprietor volunteers firsthand evidence of same officer wearing opposing colors on two occasions; stores preserved, civilians accounted, further evidence/pursuit pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 311,
+      "chunk_index": 252,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-DETACHMENT-TRACKED-TO-FORWARD-CAMP-001.json",
+      "source_blob": "c63c67cbabc410597b55c9921b38e8bccce097a5",
+      "request_id": "PLAY-REC-D356-ORSELD-DETACHMENT-TRACKED-TO-FORWARD-CAMP-001",
+      "source_checkpoint": "D356-1026-ORSELD-WAYSTATION-FALSE-COLOR-WITNESS-ACCOUNT-001",
+      "destination_checkpoint": "D356-1430-ORSELD-FORWARD-CAMP-OBSERVED-FROM-WOODLAND-001",
+      "event": {
+        "event_id": "D356-ORSELD-DETACHMENT-TRACKED-TO-FORWARD-CAMP-001",
+        "accepted": true,
+        "evidence": "Exact player 'Follow them' authorizes pursuit of the four departing requisition soldiers, not combat, surrender of credentials, entering their camp, or new expenditure. D356~10:26–10:30 Mara voluntarily agrees to remain at the rescued waystation with V's coach/four healthy horses, proprietor willingly offers temporary shelter/yard access for the investigation without fee; no paid lodging, hire, permanent custody transfer, or guaranteed safety. V/Cirren/Fenar follow the eastward tracks on foot, maintaining distance and not calling out. Fenar leads tracking on six-mile established camp trail; predeclared Wisdom(Survival)+5 DC12 (failure would cost one hour recovering trail), genuine Python secrets receipt batch c3a1da60ea26f42e8ea1e153be4bba6b d20 face16+5=21 succeeds. No Help, Guidance, Psi, or other feature used. Travel at ordinary difficult trail pace ~1.5mph, no forced march; four soldiers return to their actual forward camp around14:16 after leaving10:16, V/C/F reach wooded rise outside camp~14:30. No new ordinary travel random encounter roll because this is active quest-specific pursuit of fixed detachment along its established trail, not a separate ordinary journey. Source fixed packet dm-hollow-pennant.md @ba86b23cb89d85846bb0ae8652d31cf47fd2e4d6. Camp is rectangular timber palisade100x80ft, west gate(0,0), central clearing(40,0), stores/tent(70,20), captain area(70,-20), watch perch(40,40,z15), dry culvert(70,-40) hidden until investigated. V/C/F stop behind intervening woodland/outcrop approx(-150,0) west of gate before stepping into exposed sightline; no stealth check adjudicated or guaranteed undetected beyond cover; camp has not visibly reacted to their presence. P1–P4 have returned alive/full HP to actual clearing near own bedrolls; P1 reports the interruption/claimed titled investigator and that no supplies obtained to P5 Knight captain. Captain orders existing watch maintained; no additional troops, departure, supply procurement, confirmed hostile action, distant report or final attack clock, since no supplies arrived. P5 at captain/tent area, P6 Scout on perch, P7 Guard at west gate, P8 Guard stores; actual total eight fighters now in camp, no double count. From approach, party sees timber palisade, west gate guard and elevated lookout, foot tracks entering gate, glimpses movement inside but cannot count/identify all eight through timber walls or see hidden culvert/porters without further recon. Fixed eight-fighter composition and defenses retained (P1 Veteran HP58 AC17, P2/P3/P6 Scouts HP16 AC13, P4/P7/P8 Guards HP11 AC16, P5 Knight standard2014 HP52 AC18), two coerced adult porters in work shelter(50,-20) not yet revealed; depot9, command7, quartermaster/controller unchanged. Cirren notes they have found where the men actually returned, not yet the toll-fort. No new attack, initiative, civilian injury, field evidence seizure, commission milestone, payment, political claim or knowledge of sponsor. D356 daily supply charge remains pending (party separated but same total three eaters/four horses, no duplicate consumption); resources all unchanged. V next decision how to reconnoiter, approach, bypass, or return.",
+        "before": "Party at waystation, four soldiers disappeared along east trail.",
+        "after": "Fenar tracks to actual forward camp, detachment returned with no supplies, party observes from woodland, Mara/coach at waystation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 312,
+      "chunk_index": 253,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-FORWARD-CAMP-VALENTHIA-SOLO-RECON-001.json",
+      "source_blob": "283b46f45f4f01cfa25f94ea831f64d506a99d69",
+      "request_id": "PLAY-REC-D356-ORSELD-FORWARD-CAMP-VALENTHIA-SOLO-RECON-001",
+      "source_checkpoint": "D356-1430-ORSELD-FORWARD-CAMP-OBSERVED-FROM-WOODLAND-001",
+      "destination_checkpoint": "D356-1450-ORSELD-FORWARD-CAMP-SOLO-RECON-CULVERT-FOUND-001",
+      "event": {
+        "event_id": "D356-ORSELD-FORWARD-CAMP-VALENTHIA-SOLO-RECON-001",
+        "accepted": true,
+        "evidence": "Exact player 'let me sneak and assess what we are dealing with' authorizes V's solo exterior reconnaissance, not entry into camp, combat, expenditure of limited resources, freeing porters, stealing records or ordering allies to attack. Cirren and Fenar willingly wait under existing woodland cover near(-150,0), Mara remains at waystation with coach/four horses. V moves cautiously around palisade using woods and elevated exterior sightlines to observe the interior over time; no crossing of gate/palisade, forced climbing, or magical movement. Predeclared V Dexterity(Stealth)+11 (expertise10 plus attuned Luckstone1) vs highest active perimeter lookout passive Perception15; genuine executed Python secrets batch f53dd8270749387d5d8349ab844c78f8 d20 face11+11=22 success. Conditional Wisdom(Perception)+5 (+4 proficiency/ability plus Luckstone1), DC13 count/classify visible fighters, DC17 find southern culvert and signs of porters; same batch d20 face13+5=18 succeeds both. By D356~14:50 V confirms all eight armed figures present over the observation interval, recognizes original four from waystation, notes heavily armored apparent captain separate from officer, three scout-type lightly equipped ranged fighters including one elevated sentry and three ordinary guard-type fighters incl gate and stores; no exact HP/AC/identity or allegiance revealed to V. Observed two unarmed adults in/around work shelter under watch; likely coerced labor, not certain status until contact. Fixed camp geometry dm-hollow-pennant.md @ba86b23cb89d85846bb0ae8652d31cf47fd2e4d6: palisade100x80ft, west gate(0,0), central clearing(40,0), stores/tent(70,20), captain area(70,-20), perch(40,40,z15), work shelter(50,-20), dry escape culvert interior(70,-40), exterior mouth in eastern scrub40ft outside east palisade, locally fixed approximate(140,-40). V sees mouth, dry narrow crawlspace about3ft clearance, no interior inspection or traversal, plausible bypass to south/east area, cannot verify entire passage unobstructed until entry. V ends concealed approx(155,-60) in southeast/eastern scrub 25ft from exterior mouth, Cirren/Fenar still west, no telepathic link or contact assumed. P1–P4 returned to clearing, P5 captain area, P6 perch, P7 gate, P8 stores unchanged; two porters in work shelter. Camp has not detected V; no alarm, attack, roll of initiative, deployment, additional supply, remote report or final attack clock. No further clues, seized goods, confirmed names or sponsor, or earned reward. All resources, daily provision charge, coins and custody unchanged. V chooses retreat/report, enter culvert, or further action.",
+        "before": "Three party members west of camp, two sentries visible, no stealth check.",
+        "after": "V covertly circles camp, counts eight fighters, observes two likely coerced workers and finds possible culvert bypass; concealed southeast, allies west, no combat or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 313,
+      "chunk_index": 254,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-FORWARD-CAMP-CULVERT-GROUP-STEALTH-FAILED-001.json",
+      "source_blob": "9c4e9119cf625ca5597892b0a48f21567ef850dc",
+      "request_id": "PLAY-REC-D356-ORSELD-FORWARD-CAMP-CULVERT-GROUP-STEALTH-FAILED-001",
+      "source_checkpoint": "D356-1450-ORSELD-FORWARD-CAMP-SOLO-RECON-CULVERT-FOUND-001",
+      "destination_checkpoint": "D356-1512-ORSELD-CULVERT-APPROACH-LOOKOUT-CHALLENGE-001",
+      "event": {
+        "event_id": "D356-ORSELD-FORWARD-CAMP-CULVERT-GROUP-STEALTH-FAILED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Tell my party to come and try under the palisades' authorizes regrouping with Cirren and Fenar and attempting the culvert approach together, not attack, feature expenditure or forcing further entry after detection. V retraces previously successful screened exterior path to western waiting allies without a fresh independent obstacle; quietly briefs them on eight fighters, two apparent laborers and culvert. C/F voluntarily follow V around camp using terrain. No Psychic Whispers assumed or spent. Predeclared group Dexterity(Stealth) DC15 highest perimeter scout passive, at least2 of3 succeed; V+11 incl Luckstone, Cirren+2 with Boots of Elvenkind advantage for quiet movement, Fenar+5. Genuine Python secrets receipt batch1b164d3e3119424f876353ba705dd348: V7+11=18 succeeds, Cirren advantage4,3 keep4+2=6 fails, Fenar5+5=10 fails; one of three succeeds, GROUP FAILURE. As they near final gap in eastern scrub approximately(155,-60) ~25ft from exterior culvert mouth(140,-40), P6 elevated lookout at(40,40,z15) notices movement/figures through a break in vegetation and calls toward east side 'Movement in the trees! Who's there?' V remains individually concealed insofar as his successful movement, but group approach compromised; no claim enemies have perfect sight through palisade, know identities, exact number, or culvert use. C/F crouch in nearby cover with V, no rush into culvert; all three approximately(155,-60), actual passage unentered, enemy lookout watching east; no alarm signal sent beyond audible call, no reinforcements, initiative or attacks yet. P5/P1–P4/P7/P8 remain at their fixed positions as call occurs, may react on subsequent actual turns/actions. Two laborers remain in shelter, no harm. D356~15:12. Player chooses immediate response: enter culvert before guards investigate, retreat, or deal with challenge. No new V resource spend, damage, food, coin, custody or reward; no retroactive successful stealth.",
+        "before": "V alone at eastern culvert approach, C/F concealed west.",
+        "after": "Party regrouped near culvert; group check fails, lookout calls challenge, no entry or combat.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 314,
+      "chunk_index": 255,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CULVERT-ENTRY-ALERTED-CAMP-001.json",
+      "source_blob": "2c866589377b43536c53e70637f2799308e81723",
+      "request_id": "PLAY-REC-D356-ORSELD-CULVERT-ENTRY-ALERTED-CAMP-001",
+      "source_checkpoint": "D356-1512-ORSELD-CULVERT-APPROACH-LOOKOUT-CHALLENGE-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CULVERT-INNER-OPENING-GUARD-NEARBY-001",
+      "event": {
+        "event_id": "D356-ORSELD-CULVERT-ENTRY-ALERTED-CAMP-001",
+        "accepted": true,
+        "evidence": "Exact player 'enter the culvert' directs V/Cirren/Fenar to use the already discovered dry drainage crawlspace despite P6's challenge, not attack, spend a feature, or emerge into open camp regardless of danger. D356~15:12 party moves 25ft from southeast scrub to sheltered exterior mouth near(140,-40), using existing vegetation/ground cover rather than claiming a successful new Stealth check. V leads, Cirren follows, Fenar follows willingly. Passage ~3ft clearance, traversable by ordinary crawling at half movement; approximate70ft path from exterior mouth to interior(70,-40) fixed from prior surveyed endpoints; no invented lock, trap, obstruction or limited resource. Resolve roughly half a minute of movement while enemy reacts to actual failed group Stealth: P6 remains on perch, calls attention to movement outside eastern side; P5 orders P8 to check southern/eastern inner perimeter. P8 leaves stores(70,20), moves along inside to approximately(85,-30), 18ft from inner opening, examining perimeter, not magically aware of culvert intruders or precise identities. P1–P4 in clearing are alert to shout, P5 stays captain area, P7 west gate, P6 perch; no actual signal or additional force. As V nears interior opening he can see daylight and P8 moving/watching nearby from within passage; he stops short of exposing himself, C and F in single file behind. V approx10ft along passage short of interior opening, C5ft behind V, F5ft behind C, party entirely within culvert and no open interior entry yet. Existing prior group Stealth failure remains consequential: camp alert and P8 has relocated, no new successful concealment or surprise guaranteed. Guard has not yet visibly identified them inside culvert; no attack/initiative or contested new stealth roll because party moved within covered path and halted before direct exposure. No additional alarm beyond actual shouted challenge/order, no injury, spell, coin, food or gear use. Fixed camp roster eight and two laborers unchanged; no new report/deployment. V next action at inner mouth before potential detection; may wait, retreat, attempt quiet emergence or engage. All prior facts preserved.",
+        "before": "Party 25ft from exterior mouth, lookout alerted to movement.",
+        "after": "Party inside culvert near inner mouth; P8 moved to investigate perimeter, camp alert; no open entry or combat.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 315,
+      "chunk_index": 256,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CULVERT-GUARD-INVESTIGATION-INITIATIVE-R1-V-ATTACK-001.json",
+      "source_blob": "dbbc0f5180123d37730c2a600b4176a9a42328d6",
+      "request_id": "PLAY-REC-D356-ORSELD-CULVERT-GUARD-INVESTIGATION-INITIATIVE-R1-V-ATTACK-001",
+      "source_checkpoint": "D356-1513-ORSELD-CULVERT-INNER-OPENING-GUARD-NEARBY-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-ATTACK-P8-6HP-BONUS-PENDING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-INITIATIVE-001",
+        "accepted": true,
+        "evidence": "P8 inspects mouth, V initially hidden Stealth29 vs Perception5. Genuine initiative P7 16,V15,P2 14,P3 13,P4 12,P5 11,P8 9,P6 8,C5,P1 4,F3, no surprise. P7 holds gate Dodging.",
+        "before": "Precombat at culvert.",
+        "after": "R1 V active; P8 at inner mouth within5ft.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 316,
+      "chunk_index": 256,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CULVERT-GUARD-INVESTIGATION-INITIATIVE-R1-V-ATTACK-001.json",
+      "source_blob": "dbbc0f5180123d37730c2a600b4176a9a42328d6",
+      "request_id": "PLAY-REC-D356-ORSELD-CULVERT-GUARD-INVESTIGATION-INITIATIVE-R1-V-ATTACK-001",
+      "source_checkpoint": "D356-1513-ORSELD-CULVERT-INNER-OPENING-GUARD-NEARBY-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-ATTACK-P8-6HP-BONUS-PENDING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R1-V-MELEE-PSYCHIC-BLADE-P8-001",
+        "accepted": true,
+        "evidence": "Authorized conditional Attack from prone/crawl while hidden; adv/disadv cancel, no SA. d20 13+7=20 hit AC16, d6 1+4=5 psychic, P8 HP11→6; V revealed to P8. Action spent, BA/movement/reaction available, no limited resources used.",
+        "before": "P8 HP11; V action ready.",
+        "after": "P8 HP6; V Attack spent, next V choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 317,
+      "chunk_index": 257,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-BONUS-BLADE-MISS-001.json",
+      "source_blob": "1c07e704bbccd81acf77decd9411b5f2cd3d0285",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R1-V-BONUS-BLADE-MISS-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-ATTACK-P8-6HP-BONUS-PENDING-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-BONUS-MISS-MOVEMENT-PENDING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R1-V-BONUS-BLADE-MISS-001",
+        "accepted": true,
+        "evidence": "Exact player 'bonus attack' selects V's legal bonus-action Psychic Blade melee attack against the same wounded Guard P8 at culvert inner mouth, after main Psychic Blade attack this turn. V still crawling/prone in 3ft-high culvert, revealed by previous attack; no advantage, disadvantage applies. No ally within5ft of P8, no Sneak Attack. +7 melee vs AC16. Genuine Python secrets receipt batch2e313f19832412f50f5fd2c9de05f874, d20 faces6,14 keep6+7=13 MISS. No damage roll, P8 remains6/11 HP conscious; V bonus action spent, normal action already spent, reaction and movement remain. No limited feature or resource expenditure, movement, end-turn delegation, other creature turn, attack, alarm signal or new consequence assumed. V next choice remaining movement or end turn.",
+        "before": "V R1 BA available, P8 HP6/11.",
+        "after": "V BA spent, attack missed, P8 HP6/11; movement and reaction remain.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 318,
+      "chunk_index": 258,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001.json",
+      "source_blob": "48935fb9dbc2e82dcb3b3c6ee48ebd580b941ce2",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-BONUS-MISS-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-VEX-CORRECTED-BONUS-MISS-MOVEMENT-PENDING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Wait no i would’ve have vex on the first attack if I didn’t have sneak attack' explicitly retroactively chooses adopted Weapon Mastery Vex on successful main melee Psychic Blade attack, costing 1 Martial Point. Preserve main attack13+7=20 vs16, damage5 psychic, P8 HP11→6, no Sneak Attack. V MP7→6/7. Vex grants advantage on next attack against P8; crawling/prone disadvantage cancels, so previously adjudicated BA disadvantage roll (6,14) is superseded, not selected for favorable outcome. Explicitly announced fresh neutral single d20 for corrected dice mode, executed genuine Python secrets batch ba8b20935de0928f38c271069deb8195 face1+7=8 natural1 miss, no damage or Sneak Attack. Vex benefit used, P8 stays6/11, all other turns/positions unchanged, V action/BA spent movement/reaction available. Significant combat MP expenditure breaks ongoing qualifying wilderness LR sequence 3→0/6 under standing rest rule. No other expenditure. Player tactical priority is Vex when main hit did not qualify for Sneak Attack, proactively account for it and prompt before other limited feature use; no blanket delegation of unrelated resource spends.",
+        "before": "MP7/7, BA disadvantage miss, LR3/6",
+        "after": "MP6/7, Vex consumed on corrected neutral BA natural1 miss, guard6/11, LR0/6",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/rules-combat-recovery.md"
+        ]
+      }
+    },
+    {
+      "sequence": 319,
+      "chunk_index": 259,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json",
+      "source_blob": "acb4bff475fb0a0601fcce1303ecdac8be8fa7ca",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R1-V-VEX-CORRECTED-BONUS-MISS-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
+        "accepted": true,
+        "evidence": "Exact player 'Keep going on o make room for the others' authorizes V moving out of culvert and making room, treated as end of R1 after action/BA already spent. Temporary explicit geometry ruling honors prior DM offer to emerge: P8 leans at opening rather than sealing full opening, V can crawl into adjacent unoccupied interior square(65,-35) without crossing P8's space. V crawls5ft actual costing10ft and stands15ft, total25ft/30ft movement; remains in P8 reach, no OA, no additional resource spent. V upright, 5ft unused ends turn. P2 Scout moves to(65,0) with clear bow line; P3 Scout moves(40,-30) with clear southern shooting lane; P4 Guard moves(60,-35); P5 Knight moves(65,-30) and orders 'Inside the walls! To arms!' after observing V emerge; P8 at mouth(70,-40); P6 perch(40,40,z15) has partial cover from melee bodies, V effective AC21 against P6, otherwise AC19. Genuine batch64346020f3a2fef41412593b662900fe: P2 longbow d20 8+4=12 miss,11+4=15 miss; P3 longbow18+4=22 hit d8 8+2=10 V48→38,13+4=17 miss; P4 spear nat20 critical 2d6(6,3)+1=10 V38→28; P5 greatsword14+5=19 hit 2d6(4,3)+3=10 V28→18, nat1 miss; P8 spear8+3=11 miss; P6 longbow nat20 critical 2d8(3,3)+2=8 V18→10,17+4=21 hit d8(5)+2=7 V10→3. Total45 damage, no V reaction or unchosen resource use. Cirren R1 crawls from 10ft inside through unobstructed side route, 15ft actual/30ft movement, ends prone(75,-30). Independently prioritizes V at3HP: BA third-level Healing Word, slots3rd3→2, genuine batch c8f3565471ad826e438b1f5ad6c6f46f 3d4(3,4,4)+Wis5=16 heal V3→19; action Toll the Dead vs wounded P8 WIS save nat1+0=1 vs16 fails, 2d12(2,8)=10 necrotic, P8 6→0 dead ordinary hostile NPC. No concentration. P1 Veteran R1 moves to(65,-5) and fires heavy crossbow at V with half cover from melee; genuine batch3ebfcd73b9504db90d0d485dc6c7e7dc 5+3=8 vs21 misses. Fenar R1 uses Athlete feat (stand costs5ft), crawls15ft costing30ft, stands5ft, advances5ft to(70,-35), uses40ft speed no MP. BA Rage chooses claws, Rage4→3/4, active house10min, Reckless attacks vs captain AC18. Same batch: double-claw rend greataxe adv4,15 keep15+8=23 hit d12(1)+7=8, P5 52→44; beast claw adv17,10 keep17+9=26 hit d6(2)+8=10 P5 44→34; extra claw adv11,9 keep11+9=20 hit d6(6)+8=14 P5 34→20. Fenar full59/59, attacks against Fenar advantage until next turn start, Rage resistance, Shift inactive. R2 P7 maintains west gate and Dodges, no movement/no attack, ordinary defense, current V initiative15 with fresh action/BA/movement/reaction. No remote signal sent, two unarmed laborers remain unharmed, no reinforcements, no morale break trigger yet. No automatic Sneak Attack or spend on V's upcoming turn; Fenar now adjacent to captain, so V can attack captain with SA if no disadvantage. All other custody, evidence, provisions, purse, diplomacy, estate unchanged; LR already0/6. Full RNG receipts in visible execution and event data.",
+        "before": "R1 V after corrected BA miss, V48 P8 6, party in culvert.",
+        "after": "R2 V19/48 standing; C51 third slots2 prone; F59 Rage3 active reckless; P8 dead P5 20/52, seven enemy fighters remain, R2 V pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 320,
+      "chunk_index": 260,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json",
+      "source_blob": "3d711dca62b05ab92fb4061db54a010a3d29a5f3",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-ACTIVE-CAPTAIN-DOWN-GATE-SURRENDER-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok Action surge attack the one in melee, move and hold action to attack the next closest one when an ally gets in melee, bonus second wind' authorizes normal main melee Psychic Blade vs P5 captain, BA Second Wind, movement staying within existing hostile reach, Action Surge Ready main melee Psychic Blade under accepted D308 exception triggered by ally engaging closest other target P4 Guard. R2 V initiative15 from(65,-35), P7 Dodge already completed. Genuine batch893098c0fa81bba19cc9fd1781918f30: attack2+7=9 miss AC18, no SA damage; Second Wind d10 face3+Fighter3=6, HP19→25, SecondWind1→0. V moves 5ft diagonally to(60,-30), stays within reach P4/P5, no OA; spends ActionSurge1→0 to Ready one melee Psychic Blade targeting adjacent P4 when companion enters melee. No Vex on miss or extra spend. R2 P2/P3 exploit Fenar Reckless, half cover effective AC18; P4 attacks V AC19; P5 defends against Fenar AC16; P6 shoots Fenar effective AC18. Genuine batch91afcfe2dd306dd2ce61ceeea11180a6: P2 bow adv(11,10)+4=15 miss,(13,1)+4=17 miss; P3 bow adv(13,16)+4=20 hit d8(5)+2=7 pierce halved3 Fenar59→56,(9,2)+4=13 miss; P4 spear8+3=11 miss V; P5 greatsword adv(8,20) critical 4d6(6,1,4,2)+3=16 slashing halved8 Fenar56→48; adv(10,5)+5=15 miss; P6 bow adv(8,13)+4=17 miss,(8,5)+4=12 miss. R2 C stands 15ft, moves from(75,-30) to(65,-35) 10ft actual, enters adjacency to P4 (60,-35), V authorized Ready trigger met. Genuine batch4c27722cabcb752f6b89695e8a77fe65: V reaction melee psychic15+7=22 vs16 hits, d6(2)+4 plus SA2d6(2,1)=9 psychic, P4 11→2HP, V reaction spent, no new MP; Cirren casts 3rd level Spirit Guardians (slots4/3/2→4/3/1), concentration active 15ft radius centered C; designates allies/unarmed laborers unaffected, hostile entering/starting turn DC16 Wis, 3d8 radiant half on success; appearance itself not immediate damage. P1 stays(65,-5) outside radius and shoots concentrating Cirren through melee half cover AC21, same batch d20 nat1+3=4 miss. Fenar R2 activates Longtooth Shift BA Shift3→2/3, 8 temporary HP (level6+Con2), one minute; no separate fang BA on same turn, Rage active. Reckless attacks captain: genuine batch6f25ca9e64484cdc1759a531f050d59d adv(14,6)+8=22 hit d12(4)+7=11 P5 20→9; claw adv(17,11)+9=26 hit d6(3)+8=11 P5 9→0 dead; steps to now vacant captain square(65,-30) adjacent wounded P4, extra claw adv(19,3)+9=28 hit d6(5)+8=13 P4 2→0 dead. R2 ends, P5/P4/P8 dead. Existing fixed morale trigger captain disabled applies: R3 P7 sees captain fall from gate across clearing, drops spear and calls surrender, remains at gate no Dodge/hostile attack, other survivors have not yet had R3 turns and may surrender/retreat on their own choices, no instant mass capitulation, no V attack on surrendered foe. No distant signal/extra troops or civilian injury. Actual D356 camp time ~15:13; V R3 active. R3 action/BA/reaction/movement refreshed; SA available when eligible, action surge and Second Wind spent. No party coin/custody changes. All prior facts preserved.",
+        "before": "R2 V active HP19, captain20, 7 hostile fighters, P8 dead.",
+        "after": "R3 V active HP25, C51, F48+8THP; captain and P4 dead, P7 surrendered, 4 active hostiles; V AS/SW spent, C Spirit Guardians active, F shifted/raging.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 321,
+      "chunk_index": 261,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R3-V-HIDE-SCOUT-7-DAMAGE-001.json",
+      "source_blob": "f42dc4d484bc758f9f84457f31b8638f3daf8805",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R3-V-HIDE-SCOUT-7-DAMAGE-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-ACTIVE-CAPTAIN-DOWN-GATE-SURRENDER-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-P3-9HP-MOVEMENT-PENDING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R3-V-HIDE-SCOUT-7-DAMAGE-001",
+        "accepted": true,
+        "evidence": "Player exact 'Bonus hide then attack scout 1' authorizes BA Cunning Action Hide and Attack on closest scout P3. V moves10ft from(60,-30) to screened corner of existing work shelter around(60,-20), establishing concealment from P3 using existing structure, not hiding from all other enemies; no crossing occupied hostile space. Genuine Python secrets batch1e205e3e44083615939c7528133cb9af: Stealth16+11=27 vs passive15 succeeds; thrown main Psychic Blade normal range, advantage16,10 keep16+9=25 vs AC13 hits; base d6(1)+4=5, Sneak Attack2d6(1,1)=2, total7 psychic, P3 HP16→9. No Vex as SA applied. Attack reveals V to target. No other actions/rolls, no civilian injury, no enemy turn adjudicated. V BA and action spent, 20ft movement/reaction available, no changes to pools or health; pause on V R3.",
+        "before": "V R3 fresh turn P3 HP16",
+        "after": "V action/BA spent P3 HP9; V movement/reaction available",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 322,
+      "chunk_index": 262,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R3-V-COVER-MORALE-BREAK-001.json",
+      "source_blob": "8b2b152744ff317dd973e6167e87d4a3c580e648",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R3-V-COVER-MORALE-BREAK-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-P3-9HP-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R4-V-COVER-THREE-SCOUTS-RETREAT-TWO-SURRENDERED-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R3-V-COVER-MORALE-BREAK-001",
+        "accepted": true,
+        "evidence": "Exact player 'Get cover' directs V to take cover with remaining movement after R3 Hide and Attack; treated as ending V turn once positioned, no new attack/reaction/resource use. V moves from(60,-20) approximately15ft around existing work shelter to(50,-30), upright, behind its southern wall; total cover vs northern archers/veteran where wall intervenes, no blanket cover vs all angles or new Hide (attack already revealed). No hostile within reach along path; no OA. Prepared camp morale trigger captain disabled, prior P7 surrender, three hostile casualties. P2 Scout at(65,0) chooses withdrawal rather than shoot, Dash west along clear camp route toward gate, ends(5,0) after60ft. P3 wounded Scout at(40,-30) also Dashes to gate and outside, ending roughly(-10,0) west of gate after up to60ft on 2014 ordinary grid movement; still alive HP9, actual visible departure, no confirmed onward route/arrival. P6 Scout leaves lookout via existing ladder15ft descent costing30 movement, Dash remaining30ft toward west gate ending approx(20,20), no attack or signal, still inside. All choose retreat via accessible west exit rather than attempt guarded culvert; intending to circle east once clear consistent with fixed retreat policy, not teleported to distant depot. P7 surrendered at gate, no renewed hostility. Cirren on R3 moves10ft to(65,-25), keeping veteran at(65,-5) outside Spirit Guardians radius15, and calls on him to drop weapons after his captain's death; does not spend spell or use another check, no Spirit Guardians damage/trigger because veteran remains20ft away and retreating scouts outside area. P1 Veteran recognizes operation's collapse, chooses survival under fixed morale surrender trigger, on own turn sets heavy crossbow down, agrees to disarm and surrenders, HP58 unchanged. Fenar R3 moves from(65,-30) to(65,-10) within5ft of surrendered veteran; orders his longsword/shortsword set aside, watches him while he complies voluntarily, no hostile strike, grapple or spending; Rage and Shift still active; prior Reckless effect ends start of her turn and not renewed. Weapons left on ground under Fenar's supervision, no assumed confiscation/transfer or tied custody, P7 still at gate unbound. Two laborers in shelter unharmed and unapproached. Round4 P7 remains surrendered at west gate, no attacks. V next at R4 initiative15. Still three retreating armed scouts (two inside/one just outside gate); potential pursuit or let them go, actual state not combat completed. No RNG because cover movement, Dash, and voluntary surrender are determined movement/independent prepared morale responses without uncertain attack, contested action or forced social check. All other resources unchanged; no automatic reward or knowledge of employer.",
+        "before": "R3 V action/BA spent, movement available; 4 active hostiles, 1 surrendered.",
+        "after": "R4 V in cover; veteran surrenders and three scouts retreat toward/out west gate; no new damage or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 323,
+      "chunk_index": 263,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
+      "source_blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R4-V-COVER-THREE-SCOUTS-RETREAT-TWO-SURRENDERED-001",
+      "destination_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-NPC-DEATH-SAVES-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Player explicit correction; nonmassive 0HP opponents use death saves, P4 massive damage death, P8/P5 stabilized by Cirren. SG corrected independent targeting/concentration only, no altered attack rolls.",
+        "owner_paths": [
+          "campaign/continuity/rules-combat-recovery.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ],
+        "before": "P8 and P5 were unconscious dying, not dead.",
+        "after": "Player explicit correction; nonmassive 0HP opponents use death saves, P4 massive damage death, P8/P5 stabilized by Cirren. SG corrected independent targeting/concentration only, no altered attack rolls."
+      }
+    },
+    {
+      "sequence": 324,
+      "chunk_index": 263,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
+      "source_blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R4-V-COVER-THREE-SCOUTS-RETREAT-TWO-SURRENDERED-001",
+      "destination_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-R4-R5-PURSUIT-001",
+        "accepted": true,
+        "evidence": "Genuine rolls and delegated tactics as detailed above; two scouts dying, one surrendered, no escape, V MP6→2 F MP6→2, no further damage or spell slots.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ],
+        "before": "R4 V advances30ft to(20,-10), P2 Scout AC13 HP16",
+        "after": "Genuine rolls and delegated tactics as detailed above; two scouts dying, one surrendered, no escape, V MP6→2 F MP6→2, no further damage or spell slots."
+      }
+    },
+    {
+      "sequence": 325,
+      "chunk_index": 264,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001.json",
+      "source_blob": "54465de2ced5189d2ca5e90196966c88421a4ae3",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001",
+      "source_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "destination_checkpoint": "D356-1935-ORSELD-FORWARD-CAMP-EVIDENCE-SECURED-INTERROGATIONS-COMPLETE-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-CASUALTY-CARE-CORRECTION-AND-CUSTODY-001",
+        "accepted": true,
+        "evidence": "R6/R7 V stabilizes two remaining scouts; all seven survivors secured, P4 massive-damage death unchanged. See full source_evidence and RNG.",
+        "before": "Five living captives/2 dying, one dead, no restraints.",
+        "after": "Seven living disarmed restrained captives, four recover natural1HP as rolled, one dead.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 326,
+      "chunk_index": 264,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001.json",
+      "source_blob": "54465de2ced5189d2ca5e90196966c88421a4ae3",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001",
+      "source_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "destination_checkpoint": "D356-1935-ORSELD-FORWARD-CAMP-EVIDENCE-SECURED-INTERROGATIONS-COMPLETE-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-SEARCH-EVIDENCE-LOOT-PORTERS-001",
+        "accepted": true,
+        "evidence": "Investigation22 with Help/Guidance, existing livery and route chit, 2 coerced porters freed, seized gear/8gp18sp separate custody; see source_evidence.",
+        "before": "Camp unsearched, laborers still sheltered.",
+        "after": "Evidence and seized property secured, route/depot corroborated, porters freed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 327,
+      "chunk_index": 264,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001.json",
+      "source_blob": "54465de2ced5189d2ca5e90196966c88421a4ae3",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001",
+      "source_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "destination_checkpoint": "D356-1935-ORSELD-FORWARD-CAMP-EVIDENCE-SECURED-INTERROGATIONS-COMPLETE-001",
+      "event": {
+        "event_id": "D356-ORSELD-CAMP-PRISONERS-QUESTIONED-001",
+        "accepted": true,
+        "evidence": "Seven separate successful persuasion checks, corroborate company identity/false flags/route but no sponsor proof; Insight17/DC20 failure, Sup4→3, failed Knack no cost; no rest, 19:35.",
+        "before": "Prisoners restrained, not questioned; Sup4.",
+        "after": "Interrogations complete, evidence for 300gp conditional claim, Sup3, V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 328,
+      "chunk_index": 265,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-LOOT-CUSTODY-PLATE-TO-CIRREN-QUARTERMASTER-LOCATION-001.json",
+      "source_blob": "93046402a3ff2f74ff958e81211ac9ec6c321881",
+      "request_id": "PLAY-REC-D356-ORSELD-LOOT-CUSTODY-PLATE-TO-CIRREN-QUARTERMASTER-LOCATION-001",
+      "source_checkpoint": "D356-1935-ORSELD-FORWARD-CAMP-EVIDENCE-SECURED-INTERROGATIONS-COMPLETE-001",
+      "destination_checkpoint": "D356-1940-ORSELD-LOOT-COLLECTED-QUARTERMASTER-LOCATION-CONFIRMED-001",
+      "event": {
+        "event_id": "D356-ORSELD-LOOT-CUSTODY-PLATE-TO-CIRREN-QUARTERMASTER-LOCATION-001",
+        "accepted": true,
+        "evidence": "Player exact 'Collect the coin, evidence, and expensive equipment. Give cirren the plate armor. Ask where is the quartermaster?' authorizes moving previously seized coins into V personal custody, retain evidence, select valuable mundane equipment and allocate plate to Cirren, plus follow-up question. No new loot generation or sale. D356~19:40 V takes the existing 8gp18sp cash, previously separate seized coin; purse 966gp4sp6cp +8gp18sp =976gp2sp6cp, normalized 10sp/gp, no additional value. Original two-color uniforms and depot packing chit retained in V evidence custody; captive and proprietor accounts retained. Select valuable gear from previously adjudicated list: plate1 assigned to Cirren, splint1, chain shirts3, greatsword1, heavy crossbows2, longbows3 consolidated for transport as V/party recovered gear. Physical collection/segregation in secured camp, not false claim loaded onto coach six trail miles away or carried all simultaneously; Cirren accepts plate as assigned recovery equipment but keeps breastplate and +1 shield equipped. Cirren Knowledge Cleric6 STR9 DEX14, ordinary medium armor/shield proficiency, no established heavy armor proficiency or Strength15; plate not donned, no AC change (19) or speed/spellcasting penalty. Remaining lesser arms/armor and shields stay secured in camp, no destruction or sale; food/cloth separate pending owners. Captain and veteran already cooperative following successful interrogation; direct follow-up requires no repeat check. They confirm quartermaster is stationed in disused old Orseld toll-fort twelve road miles beyond forward camp, where officers obtain supplies and instructions; expected to work from fort's office, no confirmed current movement, exact identity or sponsor disclosed. Existing prepared quartermaster location office and fixed depot geometry unchanged, no automatic sight/recon or additional verified layout/force count to V. Freed porter reiterates offer to guide, not yet departed or hired. Seven bound living captives and one dead, no further damage/healing/rest. No departure, coach relocation, payment of commission or new contract. All other accepted resources unchanged; next decision how to rest, secure prisoners/transport, or proceed.",
+        "before": "Seized coins/equipment separate, prior captive statements.",
+        "after": "Cash collected once, expensive items segregated for transport, plate assigned unequipped, quartermaster location clarified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/v/v-inventory.csv",
+          "trackers/csv/cirren/cirren-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 329,
+      "chunk_index": 266,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json",
+      "source_blob": "0b7f93d7b1dd629624d7bcb6d84c6d59e7d109dc",
+      "request_id": "PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "source_checkpoint": "D356-1940-ORSELD-LOOT-COLLECTED-QUARTERMASTER-LOCATION-CONFIRMED-001",
+      "destination_checkpoint": "D357-2110-ORSELD-GUARD-POST-SEVEN-PRISONERS-HANDED-OVER-001",
+      "event": {
+        "event_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+        "accepted": true,
+        "evidence": "Exact player 'Oo actually I will keep the plate armor. We can bring the carriage, collect everything. Let’s walk these prisoners to the nearest guard station.' supersedes plate assignment to Cirren before equipping or transport; V retains ownership of plate1, unequipped, no AC/proficiency change for either character. V authorizes retrieving coach, collecting entire already recovered equipment lot, escorting all seven living bound captives to lawful local custody. DM logistical decisions disclosed: late D356 and four recently downed captives at1HP make immediate night march imprudent; party secures camp overnight, takes turns keeping watch, V remains motionless at least4 consecutive hours, C/F ordinary overnight qualifying rest with ordinary rotating watch; no enemy arrival, disturbance, spell expenditure or forced march, no routine random travel check at actively secured quest camp. Newly established local geography based on freed porter's firsthand route knowledge, not previously mapped fact: staffed Ossent roadside guard post at the already traversed junction of four-mile upland spur and main road, nearest lawful post known to locals; no new town, extra mileage or map relocation. D356→357 completed one wilderness overnight, LR0→1/6; V MP2→7, Sup3→4, AS0→1, SW0→1, PsiRecovery already ready, Psi6/6 and PastLife3/3 unchanged. No pre-rest SW available; no missing Psi; no V HD spend authorized, HP25 unchanged. C CD2/2 unchanged, slots4/3/1 unchanged, HP51. F MP2→6, Rage3/4 and Shift2/3 unchanged, independently spends one d12 HD genuine batch da0d06e288bf29c97e7bf2e27d09b49f face10+CON2=12, actual11 heal48→59, HD6→5; THP8 retained per established precedent. Ordinary daylight logistics D357: one freed porter volunteers to carry message to Mara at waystation six trail miles away, leaves dawn~06:00, arrives~10:00 at difficult trail pace1.5mph. Other freed adult stays voluntarily. Mara receives message, voluntarily drives coach/four healthy horses along existing supply-wagon track to camp~14:00, route confirmed passable by porter familiar with hauling supplies, slow and careful; no fee or hire. V/C/F supervise seven prisoners while waiting; prisoners receive basic food/water from existing camp provisions, no fabricated amount, healing or new expenditure. By~14:30 load all previously recorded mundane recovered equipment onto coach, including V's plate1, splint1, chain shirts3, leather armor3, greatsword1, longsword1, shortswords4, heavy crossbows2, longbows3, spears3, shields3; total ordinary gear load manageable for existing four-horse coach. Original evidence uniforms/chit remain in V custody and not counted twice as sale gear; purse976gp2sp6cp already includes coin, no duplicate. Camp food/cloth preserved separately, remaining stores not appropriated or claimed as V's property pending local authorities/owner identification; report their location and dead guard body to duty watch, no invented commercial value or whole-camp ownership. Seven prisoners are physically capable of walking at slow escorted pace with stops, remain restrained, no new damage, spell, escape or coerced march. V/C/F accompany prisoners and coach six trail miles back to waystation arriving~18:30, Mara rests horses and stays with loaded coach so no forced march (8h actual horse travel); two freed porters reach safety at station, one freely agrees to accompany party to post and give firsthand account, other chooses to stay at waystation. Party escorts seven prisoners on foot remaining four rough miles at~1.5mph to staffed road-junction guard post, arrival~21:10, no PC forced march (10 rough miles~6h40 on D357). This is direct active quest custody transport, no additional random ordinary travel occurrence roll; no signal or known hostile interception; no hidden automatic reinforcement. Duty sergeant accepts temporary lawful custody after seeing V's genuine limited inquiry papers, confirming physical evidence, voluntary porter testimony and separate accounts; does not confer Ossent military command or pre-judge guilt. Seven living prisoners P1 Veteran58,P3 Scout9,P7 Guard11,P5 Captain1,P8 Guard1,P2 Scout1,P6 Scout1 handed over disarmed, guard post replaces camp lashings with own restraints, gives written seven-person custody receipt. Officer informed of dead P4, camp supplies, evidence of deliberate false-color raids, confirmed toll-fort lead, requests inquiry through competent authorities, no new operation promised or dispatch assumed. V retains original evidence, permits ordinary copies/record descriptions and porter statement; no evidence transferred away except actual copies, no Crown milestone payment, no legal outcome or reward invented. D356 and D357 daily ration/feed charges each3/4, rations21→15, feed28→20, no duplicate days, routine Tamsin contact D357 per standing authorization, no extraordinary results. Mara/coach/four horses and all recovered gear at waystation four trail miles from guard post. D357~21:10 V/C/F at guard post, next choice return to Mara, arrange secure lodging, or decide next actions. No further travel, rest, reward or automatic assault. All other prior state unchanged.",
+        "before": "Seven prisoners camp, gear awaiting retrieval, plate assigned Cirren.",
+        "after": "Plate retained V, rest and retrieval complete, all gear coach at waystation, seven prisoners lawful Ossent custody, V/C/F at guard post.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/v/v-inventory.csv",
+          "trackers/csv/cirren/cirren-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 330,
+      "chunk_index": 267,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001.json",
+      "source_blob": "2798b4ec80e1efe72adab5388d452c2bbec3d1d9",
+      "request_id": "PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001",
+      "source_checkpoint": "D357-2110-ORSELD-GUARD-POST-SEVEN-PRISONERS-HANDED-OVER-001",
+      "destination_checkpoint": "D357-2110-ORSELD-GUARD-POST-V-HEALED-FULL-001",
+      "event": {
+        "event_id": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001",
+        "accepted": true,
+        "evidence": "Player exact 'use some hit dice and second wind' authorizes V healing expenditures. Apply explicit requested Hit Dice retroactively within already completed D356→357 qualifying overnight Short Rest, because previous response left V HD untouched; no second rest, night or reroll created. Actual V CON+1, Fighter3; HP25/48, HD3d10+4d8. Executed genuine Python secrets receipt bc96330fa17d803c2a12432b74dd3017: use three Fighter d10 dice in order (2+1=3,4+1=5,5+1=6), total14, HP25→28→33→39, HD7→4 remaining4d8. At current D357~21:10 guard post use refreshed Second Wind d10 face9+Fighter3=12 potential, actual9 capped HP39→48, SW1→0. No second recovery or new rest. DM scope ruling for this recovery: ordinary out-of-combat recuperation at guarded post is not significant adventuring resource expenditure for wilderness long-rest interruption; preserve existing LR1/6, not a blanket exemption for using Second Wind to overcome a threat. No other resource, time, location, custody, travel or NPC action changes.",
+        "before": "V25/48 HD7 SW1/1 LR1/6",
+        "after": "V48/48 HD4/7 (4d8), SW0/1, LR1/6; other state unchanged",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/v/v-character.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 331,
+      "chunk_index": 268,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json",
+      "source_blob": "4dbec5271975fcf902f8721cf892a5b084533314",
+      "request_id": "PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+      "source_checkpoint": "D357-2110-ORSELD-GUARD-POST-V-HEALED-FULL-001",
+      "destination_checkpoint": "D359-0930-ORSELD-TOLL-FORT-EXTERIOR-OBSERVED-001",
+      "event": {
+        "event_id": "D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+        "accepted": true,
+        "evidence": "Exact player 'Let’s go find this quartermaster' directs continuation of established investigation to old Orseld toll-fort. Starting D357~21:10 at guard post, V full48 after corrected HD/Second Wind. To avoid unapproved forced march, party accepts duty watch's ordinary protected overnight shelter without charge; this small roadside post counts as wilderness overnight for recovery, not safe town (guarded for camping-encounter purposes). D357→358 qualifying overnight SR, V SW0→1/1, all other short-rest pools already full; LR1→2/6, no HD expenditure or new HP/spell recovery. D358 dawn standard Tamsin contact per standing instruction, no invented specific reply. V/C/F walk4 rough miles back to waystation (~2h40); rejoin Mara, agree she will keep coach/four healthy horses and all recovered gear safely at waystation; one willing freed porter guides V/C/F voluntarily to fort outskirts, no hired wage, coercion, new agreement, or additional V ration charge for guide (own food/water arranged at station). From waystation follow established6 rough trail miles to former camp, then4 road miles toward depot, total D358 eight hours actual travel, ordinary pauses; stop at secluded roadside camp for overnight rather than force march. Established two-day frontier ordinary travel leg D358–359 cap1 random encounter day, daytime30%, exposed night20%; genuine Python secrets receipt batch d1522db6564ce83c7efd6b5c77568137: D358 day52 quiet, night63 quiet, D359 day10 triggers, type71 material environmental hazard. D358→359 uneventful qualifying wilderness SR, LR2→3/6. D358 daily ordinary provisions3 ration-days+4 feed units charged once 15/20→12/16; D359 charges pending; dawn359 standard Tamsin accounted. D359 walk remaining8 road miles, actual environmental hazard type71 fixed mundane collapsed road bank/slumped section (new local terrain observation), guide leads safe longer bypass, ~50 minute delay rather than dangerous scramble; no uncertain crossing/check or injury because bypass avoids hazard, no second random event this leg. Arrival D359~09:30. No automatic enemy knowledge, reinforcements, camp resupply, final attack deployment or timetable; missing forward camp supplies remain missing, no evidence of actual courier arrival. Fixed source prep/dm-only/dm-hollow-pennant.md, depot140x100 west haul ramp rises10ft to gate(0,0), courtyard center(40,0), hall(95,0), office(95,40), storm-cut postern(110,-50), cistern stair(120,25), P9 Veteran/P13 Guard at gate, P11 Scout gate roofz15, P12 Scout rear roof, P14/P15 Guards courtyard, P10 Spy and Q Spy office, P16/P17 Guards stores; 4 civilian laborers hall. Fixed remaining total nine fighters+Q; command7+C remains 8trail miles beyond. V/C/F and guide stop under intervening tree/terrain cover approximately180ft west of gate, not crossing exposed ramp or claiming successful stealth. Observable two armed gate sentries, elevated lookout on gate roof, wagons/ramp and stone wall; no confirmed full count or enemy statblocks; guide firsthand points to fort and identifies quartermaster inspecting shipments and office, can describe rear service opening used by workers if asked, but has not reconnoitered current watch or guaranteed access. No magic, combat, new item, spend, arrest, payment, quest advancement beyond arrival. User chooses next actionable reconnaissance/approach; V48/C51/F59, full available short-rest pools, other state preserved.",
+        "before": "V healed at guard post D357 evening; Mara/coach at station.",
+        "after": "Two qualifying nights and route travel, supply charge, real environmental detour, arrival concealed outside fixed depot.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 332,
+      "chunk_index": 269,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-TOLL-FORT-SOLO-RECON-001.json",
+      "source_blob": "0327e2c95298007158de59e433b11c52e7bfca4f",
+      "request_id": "PLAY-REC-D359-ORSELD-TOLL-FORT-SOLO-RECON-001",
+      "source_checkpoint": "D359-0930-ORSELD-TOLL-FORT-EXTERIOR-OBSERVED-001",
+      "destination_checkpoint": "D359-1000-ORSELD-TOLL-FORT-EXTERIOR-RECON-COMPLETE-001",
+      "event": {
+        "event_id": "D359-ORSELD-TOLL-FORT-SOLO-RECON-001",
+        "accepted": true,
+        "evidence": "Player exact 'I should scout around for all the info i can get' authorizes solo exterior reconnaissance, no breach, attack, new feature spend, or scouting by allies. D359~09:30–10:00 V/C/F and freed porter initially screened at(-180,0) west of toll-fort; C/F and porter stay at screened position while V scouts the wooded perimeter using terrain and higher sightlines. Fixed site geometry from current prep/dm-only/dm-hollow-pennant.md lines86–102. Predeclared solo V Stealth+11 vs scout passive15; genuine Python secrets batch31002a5352df4b9935eda23854b22577 d20 17+11=28 succeeds. Conditional Perception+5, DC13 perimeter and approaches, DC16 count visible defenders, DC19 glimpse rear-hall workers/distinguish office activity; d20 11+5=16 succeeds first two, not DC19. V observes six distinct exposed armed defenders: veteran-type and ordinary guard at gate(P9/P13), scout on gate roof(P11), two guards in courtyard(P14/P15), scout on rear roof(P12). No exact HP/AC, complete count, unseen occupants or full enemy identities revealed. Observes 140x100ft approximate stone fort outline, west haul ramp rises10ft, carts provide partial cover, courtyard and large hall exterior, intact roof parapets, storm-cut southern/rear postern near(110,-50) and external approach to cistern stair near(120,25); both plausible alternate entrances, no traversal, locking state or safe passage confirmed. Guide's prior firsthand testimony places quartermaster's work in fort and describes office on northern side of hall, no verified current presence or interior guard/civilian count; no peek through opaque walls. Returns via covered exterior route to C/F and porter approx(-180,0) without new independent obstacle; shares observations. No alarm, signal, initiative, attack, spell/feature spend, detection, new evidence seizure or deployment. P9 Veteran58 AC17/P13 Guard11 AC16 gate, P11 Scout16 AC13 gate roofz15, P12 Scout16 AC13 rear roof, P14/P15 Guards11 AC16 courtyard, P10 Spy27 AC12 and Q Spy27 AC12 office, P16/P17 Guards11 AC16 stores, four civilians hall remain fixed and unrevealed where not observed. No additional troops/remote knowledge. All resources, provisions, purse, custody and other facts unchanged.",
+        "before": "Exterior approach west of toll-fort; gate and one lookout visible.",
+        "after": "Successful solo reconnaissance; six exposed defenders and two alternate entrances located, party reunited, no alarm or resource expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 333,
+      "chunk_index": 270,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001.json",
+      "source_blob": "42556857d1558aceaf2bb491eeeb9303feafa292",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001",
+      "source_checkpoint": "D359-1000-ORSELD-TOLL-FORT-EXTERIOR-RECON-COMPLETE-001",
+      "destination_checkpoint": "D359-1020-ORSELD-DEPOT-REAR-SCOUT-SUBDUED-V-R1-ACTIVE-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001",
+        "accepted": true,
+        "evidence": "Exact player 'We could potentially take out the cistern stairs guard quietly and get to the office before anyone notices. Lets try silence and attacking at the same time' authorizes coordinated quiet rear approach, Silence and attacks to neutralize observed sentry, then reach office by rear access if feasible; not new V resource expenditure, attack on civilians, or unconditional entry into unseen occupied rooms. Clarify existing rear rooftop P12 is the only previously observed defender overlooking cistern stair, no extra stair guard. Freed porter willingly remains concealed west with instructions to avoid fighting, no coercion. D359~10:00–10:20 V/C/F circle along previously surveyed covered terrain, reach screened eastern slope. For encounter geometry local rear roof scout P12 approx(130,25,z15), eastern wall x140, cistern external approach near(145,25), interior stair(120,25); V initially(165,25,0), C(170,35,0), F near(150,25,0). Roof access F can reach via Bestial Soul climb40 (10ft approach+15ft climb+10ft roof <=40). Group Stealth DC15 against active scout passive; V1+11=12 fail, C boots adv14,16 keep16+2=18 success, F15+5=20 success, 2/3 group success. Genuine batch e7c55c9515f81df272ec87e7bd0093c1 includes initiatives: P12 18+2=20, P13 15+1=16, P9 14+1=15, P15 14+1=15, P10 10+2=12, P16 11+1=12, C8+2=10,F8+2=10,P17 9+1=10,Q8+2=10,P14 8+1=9,V1+5=6,P11 2+2=4. DM ties P9 before P15, P10 before P16, coordinated C then F before unalerted P17/Q. Initiative prior to combat; P12 surprised on first turn, cannot act, surprise ends at end of that turn. Other occupants not aware of threat or in sight, continue normal duties; no free attack outside initiative, no guaranteed ongoing concealment. C initiative10 casts Silence at clear unobstructed point in air near rear roof(141,25,z15), 20ft radius, concentration up to10min, second-level slots3→2. C outside sphere; rear scout inside, cannot audibly shout; silence does not block sight or prevent running. Roof separated from front sentries by actual fort structures and oriented watch, no observed reaction by others. F initiative10 climbs from screened rear approach to adjacent scout, activates Rage claws BA3→2/4, active up to10min; chooses Reckless for melee, attacks with nonlethal intent consistent with quiet capture and prior prisoner rescue. Genuine batch7280408fc85bad3108af3e94b7800197: double-claw rend mechanically greataxe adv14,17 keep17+8=25 vsAC13, d12(1)+7=8 slashing P12 16→8; Beast Claw adv7,3 keep7+9=16 hit, d6(1)+8=9 slashing P12 8→0, melee knockout stable unconscious, no death saves, no extra attack rolled, V attack not needed/rolled. F stops further attacks. No audible alarm or observed other reaction; front and interior guards remain fixed, no signal/report, no automatic knowledge. V at initiative6, not yet attacked or moved on R1, C holding Silence, F adjacent to unconscious scout on roof; no unseen stairs/office breach, no tie/looting or confiscation yet, party can quietly secure scout/rejoin and enter stairs after assessing. One hostile neutralized, remaining nine (8 hired + Q) active unalerted so far; four civilians in hall not yet visible, P11 still on roof unalerted. Significant adventuring slot/Rage expenditure resets LR3→0/6. No HP/coin/provisions change or other resources spent, no departure or reinforcements.",
+        "before": "Party concealed west after solo recon, no spell or combat.",
+        "after": "Silence active, rear scout stable KO, V R1 active exterior, no alarm observed; entry pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 334,
+      "chunk_index": 271,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-SCOUT-CONCEALED-REAR-HALL-CHALLENGE-001.json",
+      "source_blob": "186253e02d8692938959bf6188fdbdae1a250888",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-SCOUT-CONCEALED-REAR-HALL-CHALLENGE-001",
+      "source_checkpoint": "D359-1020-ORSELD-DEPOT-REAR-SCOUT-SUBDUED-V-R1-ACTIVE-001",
+      "destination_checkpoint": "D359-1021-ORSELD-DEPOT-REAR-HALL-GUARD-CHALLENGE-V-R5-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-SCOUT-CONCEALED-REAR-HALL-CHALLENGE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Move the body to a hidden spot and go to the office' authorizes concealment of stable unconscious P12 and quiet approach to office, not killing him, attacking other guards, seizing papers, changing Silence location or new V feature spend. D359~10:20–10:21, continue existing initiative, R1 V moves 20ft under cover toward east cistern exterior, P11 unaware. R2 Cirren keeps Silence concentration and moves to rear access under cover; Fenar drags P12 stable0HP about10ft behind rear parapet/low roof edge where not visible from ground/front watch, uses scout's own ordinary belt/straps to restrain wrists, leaves him alive and breathing, no loot or new V gear consumed. R3 Fenar descends using Bestial Soul climb, rejoins; three enter previously identified cistern staircase, which is firm and passable per fixed prep. R4–5 advance slowly through rear hall, using stacked existing supplies for cover toward north-side office. Predeclared new group Stealth DC12 vs hall watch, DC16 for unnoticed office approach; genuine batch f1236e1c388aee0655f466b3462f91f8 V7+11=18, Cirren boots adv8,9 keep9+2=11, Fenar3+5=8. Only V succeeds at either threshold; group fails at hall. This is new obstacle, not reroll of approach. V individually remains concealed behind crates; C/F spotted at east/northeast hall near exit from stairs. P16 store Guard at approx(95,10) challenges 'Who are you? You're not supposed to be in here.' P17 store Guard around(90,-5) notices colleague's challenge, remains near stores, neither has attacked or summoned remote help; P16 and P17 take Dodge on their R5 turns as suspicious guards watching unexpected intruders, no weapon attack, shout of alarm or signal. C/F halt rather than force office entry or initiate unrequested attack; C maintains original Silence centered(141,25,z15), radius20, concentration, ~24 seconds elapsed, fixed sphere does not extend to this part of hall. P10/Q in office remain out of sight, no confirmed knowledge of party. Four existing civilian laborers visible working among hall supplies, no proof of coercion yet or direct conversation. V concealed near(110,15,0); C(115,15,0), F(110,20,0) in view. P16 ~15ft from V, P17 ~20ft, office doorway near(95,30,0) approximately20–25ft from V via northern passage, not entered. At R5 V initiative6 active, action/BA/movement/reaction refreshed; P11 init4 remains on front roof. P12 stable tied hidden, earliest natural recovery >=1h; actual recovery hour roll deferred until relevant. No new resource spend, damage, attack, new alarm, reinforcements or remote knowledge. Existing prepared nine other fighters+Q adjusted actual surviving roster 8 hired conscious+Q, P12 subdued. No automatic surprise; localized challenge and choice whether bluff, subdue, advance, retreat. All counters and custody unchanged.",
+        "before": "Rear scout unconscious on roof; V R1 active outside cistern.",
+        "after": "Scout concealed alive and restrained, party inside supply hall; failed group Stealth, localized challenge, V R5 active in cover, office not entered.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 335,
+      "chunk_index": 272,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-APPROACH-001.json",
+      "source_blob": "33058da78e74ec53268c6ccbe401ecdda8ac572d",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-APPROACH-001",
+      "source_checkpoint": "D359-1021-ORSELD-DEPOT-REAR-HALL-GUARD-CHALLENGE-V-R5-001",
+      "destination_checkpoint": "D359-1022-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-DOOR-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-APPROACH-001",
+        "accepted": true,
+        "evidence": "Exact player 'New recruits, need to report to the quartermaster' authorizes in-character deception to hall guards, not forging orders, identifying a real recruit or attacking office staff. V steps out of crate concealment sufficiently to address P16/P17, relinquishing hidden state against these guards. Cirren independently corroborates the stated destination and calmly presents himself as a recruit, meaningful Help; maintains Silence concentration, no Guidance (would break concentration). Predeclared Charisma(Deception)+10 incl Luckstone, advantage, DC17 acceptance with escort, DC22 unescorted permission, genuine Python secrets batch f7421670466ad43c17fc076c4d641e70 d20 faces19,16 keep19+10=29 meets both. P16 accepts the cover story, directs party to north passage/office and tells them not to touch supplies; P17 accepts colleague's response, no alert, escort or authentication. This is local social success only, not proof of actual recruitment or automatic belief by quartermaster. V/C/F are allowed to advance along the existing hall passage without renewed stealth checks against these persuaded guards; V moves approx20ft to office entrance near(95,30,0), C/F follow willingly on their available movement as hostile initiative is suspended because there is no active fighting or unresolved imminent attack; prior rounds and actual effects retained. Party halts outside office at ~10:22, no door breach, no attack, no new rolls or expenditures. Doorway provides audible conversation: two male voices discussing supply manifests, one complains 'The forward camp is overdue with its provisions.' This is newly established local NPC reaction to known failed supply delivery and missed routine return, not evidence of knowledge of the camp's defeat, an alarm, new deployment or an imposed attack deadline. No identity confirmed by voice alone. P10/Q remain office, no confirmed sight or awareness of V's party; no sponsor/evidence obtained. P16/P17 remain hall on ordinary duty, no magical lasting deception or surprise guarantee; four laborers still present unharmed. P12 remains unconscious stable restrained on roof. C Silence still fixed roof radius20 concentration, F Rage claws active, other counters unchanged. No clock reset by suspension of initiative; approximately one minute elapsed since casting, up to9 minutes remaining on Silence and Rage subject to actual elapsed time. V next choice enter as recruits, observe/listen further, or initiate another approach; no V choice of further speech, attack or limited resource assumed.",
+        "before": "Two suspicious hall guards challenge visible allies, V concealed.",
+        "after": "Successful bluff, guards permit unescorted approach; party outside office with audible supply conversation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 336,
+      "chunk_index": 273,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001.json",
+      "source_blob": "e1fa71b2c1c29220a8fd52fb546a26ea3bcf9426",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001",
+      "source_checkpoint": "D359-1022-ORSELD-DEPOT-RECRUIT-BLUFF-OFFICE-DOOR-001",
+      "destination_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-SILENCE-PARTY-INSIDE-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Wait til they are out of earshot. Certain silence the inside of this office and we will go in.' interprets 'Certain' as Cirren and 'they' as the hall guards, since the two occupants are intended targets of office isolation. Authorizes waiting for a screened casting opportunity, replacing current Silence with new Silence on office, and entering together, not attack, coercion, seizure or other V resource use. D359~10:22–10:24 party waits in north passage under accepted recruit cover until P16/P17 resume ordinary supply duties farther down hall, away from north passage and screened by crates/stone turn; no new assigned patrol or guard added. Cirren positions about(95,15) along the existing north passage outside new sphere, clear straight path through open office doorway near(95,30) to center(95,40,0); V/F wait just outside doorway. Cirren casts ordinary 2014 Silence (V/S, one action, 120ft, concentration up to10min, radius20ft), second-level slots2→1, ends previous rear rooftop Silence as new concentration begins. No assumption of subtle/inaudible spellcasting or perfect invisibility: hall guards are away/screened, no observed reaction or general alarm; occupants notice own conversation abruptly cut off and may notice casting, not guaranteed surprised. No roll for uncontested spell effect and routine waiting under successful existing cover; no guaranteed future stealth. V/C/F enter through open office doorway, halt just inside southern part of 20x20ft office without attack, approximate local positions V(95,35),F(90,35),C(100,35), P10(100,40),Q(95,45), ordinary desk and papers observable but unexamined; all five within Silence sphere, cannot speak/hear or cast verbal-component spells. The two occupants look up, one behind desk with papers, the other hand near belt in suspicion, not yet attacking, fleeing, or sounding alarm. Quartermaster identification probable from context not independently authenticated. No new hostile turn or initiative until actual attack/hostile movement begins, no free strike/automatic surprise. P12 scout remains stable restrained roof now outside Silence, no recovery yet; original spell ended, no stacked spheres. Four laborers hall unharmed, other defenders ordinary duties; no reinforcements/remote report/attack clock. Fenar Rage claws active ~4min elapsed since R1, expires around10:30, no new spend. No V attack, action choice, papers seizure, injury or other changes. V next decision in silent office, both occupants aware of presence and sound loss.",
+        "before": "Party outside office, rooftop Silence active.",
+        "after": "Office Silence active, roof spell ended, party inside with two suspicious occupants; no attack yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/cirren/cirren-character.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 337,
+      "chunk_index": 274,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001.json",
+      "source_blob": "dad0433c04c875f09646419072014ebf291436c5",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001",
+      "source_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-SILENCE-PARTY-INSIDE-001",
+      "destination_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-TWO-MEN-COOPERATE-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Psychic whispers the two men and cirren. Tell them: Either cooperate or you’ll become unconscious.' authorizes Psychic Whispers with the two visible office occupants and Cirren, and exact telepathic threat; no attack, physical restraint, confiscation, interrogation beyond ultimatum, or other V limited feature expenditure. D359~10:24 V uses action Psychic Whispers, three targets within proficiency bonus3, visible, can understand language; first use since Long Rest free (freeWhispers1→0, Psi6/6 unchanged), genuine d6 duration1h from Python secrets batch70977ed0e1ee0a9a5625ff2a887cf122, expires ~11:24, 1-mile link V to each chosen creature, not group mind-reading or link between targets, each can end own link; Fenar not linked. Silence remains in office; psychic communication unaffected. V communicates exact ultimatum. Fenar independently reinforces by displaying claws and blocking easiest exit, meaningful intimidation Help without attack. Predeclared V Intimidation+7 (Luckstone included), advantage, DC16 associate stands down, DC20 quartermaster cooperates rather than fight; same genuine batch faces5,18 keep18+7=25 meets both. P10 removes hand from weapon and raises hands, Q telepathically identifies himself as quartermaster and asks what V wants. Both conscious and provisionally cooperative under immediate threat, not disarmed, restrained, searched, truthful under magic, or transferred custody; no names/sponsor or records examined. Q still at desk and P10 nearby, V/C/F maintain positions; no new combat/initiative/attack, external alarm, movement or resource use. Office Silence remains; previous roof Silence ended. Fenar Rage active until ~10:30. No automatic future obedience or permanent surrender, no external force changes. All prior evidence/custody/commission/estate facts unchanged.",
+        "before": "Silenced office, two suspicious occupants, no link.",
+        "after": "Free 1-hour Psychic Whispers link to both men and Cirren; Intimidation success, both provisionally cooperate; Q identifies role.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 338,
+      "chunk_index": 275,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json",
+      "source_blob": "4d2656c958db3e217c2c77eda91d7b23fd14d2b0",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+      "source_checkpoint": "D359-1024-ORSELD-DEPOT-OFFICE-TWO-MEN-COOPERATE-001",
+      "destination_checkpoint": "D359-1027-ORSELD-DEPOT-OFFICE-RECORDS-AND-KNACK-OPERATIONS-REVEALED-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+        "accepted": true,
+        "evidence": "Exact player 'Secure their weapons. Get all the info and evidence on what’s going on and who’s giving orders' authorizes disarmament, ordinary safe restraint, questioning, and securing existing office papers. Subsequent exact correction 'I have knack for both' authorizes Psi-Bolstered Knack on both failed proficient checks. D359~10:24–10:27. Fenar disarms the two cooperative Spy-profile occupants (P10 and quartermaster Q), securing each existing shortsword and hand crossbow and ordinary bolts (quantity not counted), binds wrists using available office freight cord (new mundane scene determination, no personal rope or coin consumed); both remain conscious27/27 and under immediate supervision. Cirren gathers actual desk paperwork, maintains Silence and helps question/compare records without Guidance. Psychic Whispers remains V-to-each Q,P10,C; no intertarget telepathy or Fenar link. Original genuine batch0e2a83ba026c87b3d50cfd6bdbaff730: Persuasion adv8,2 keep8+7=15 vs DC16 operational details / DC20 sponsor testimony; Investigation adv9,8 keep9+4=13 vs DC15 locate/identify office rehearsal map and issue records / DC20 independent interpretation tying marks to known raid. Initial failed check narration and Cirren's independently chosen Channel Divinity Read Thoughts retained: Q WIS save natural1+1=2 vs DC16 fails, genuine batch604e6d39ba74c0facfde17e948d8ef92, CD2→1, reads current surface thoughts about Veyran Service Directorate liaison, not objective proof/memory or automatic confession. Player explicitly applies Knack to each original failed proficient check, genuine batch62978c8f34dc7783d6a6466775fe0576: Persuasion15+d6(4)=19 meets16 not20, spends1 Psi; Investigation13+d6(3)=16 meets15 not20, spends1 Psi; Psi6→4/6. No additional roll, no higher DC success, no Tactical Assessment or Commanding Presence spend. Q now supplies operational detail: supplies and paired uniforms are issued from this depot to raiding crews under field controller's instructions; headquarters/signal post eight trail miles onward, can indicate direction on existing rehearsal map; planned provocation at mixed-use frontier wayhouse requires supplies and organized deployment, neither actual departure nor target attack date established. Q does not yet give independently authenticated sponsor testimony or named liaison, thought evidence remains only indication. Existing office rehearsal map and paired issue tallies/office paperwork secured in V/C custody; identify corresponding shipment/route markings and two-color equipment allocations but no authenticated linkage of specific drovers' shelter raid at DC20 or signed higher authorization, no newly invented sponsor seal/command originals. Existing matching warehouse crate marks and laborer firsthand loading account remain to be acquired. P10 corroborates basic office function but no additional invented knowledge. No additional dice, combat, injury, external detection, removal of warehouse kit, or prisoner handoff. Q/P10 restrained and alive in office, Fenar guarding exit, office silence still active, no new actor added. Cirren's Read Thoughts up to1min, no Suggestion cast, expiration as time elapses. V chooses further corroboration, secure warehouse, or departure. Prepared field command remains intact; no countdown started. No reward paid.",
+        "before": "Two men provisionally cooperating but armed, records unread.",
+        "after": "Disarmed restrained; operational details and existing office records acquired, Directorate surface thought; higher corroboration unresolved, Psi4/6 CD1/2.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 339,
+      "chunk_index": 276,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
+      "source_blob": "aa7b00e5de5a3171e03991a8cba8747532fac136",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
+      "source_checkpoint": "D359-1027-ORSELD-DEPOT-OFFICE-RECORDS-AND-KNACK-OPERATIONS-REVEALED-001",
+      "destination_checkpoint": "D359-1040-ORSELD-DEPOT-EVIDENCE-WITHDRAWAL-LOCAL-SUSPICION-001",
+      "event": {
+        "event_id": "D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Get the evidence, knack these two out and leave.' interpreted in context as take recovered evidence, knock both captive men unconscious nonlethally, and withdraw, not kill, spend Knack/MP, attack other occupants, free workers, or clear the depot. D359~10:27, V secures existing original rehearsal map, paired issue tallies and shipment paperwork in pack; no invented new documents, sponsor seal or warehouse search. Q and P10 already disarmed, wrists tied, not mechanically restrained/paralyzed simply by wrist binding; both protect themselves with Dodge on their turns, no unarmed attack or escape attempted while exit controlled by Cirren. Initiative genuine batch a1475e9a1d0a892daa4431cd884b6b74 Q19+2=21,V11+5=16,P10 7+2=9,C5+2=7,F3+2=5. V uses melee Psychic Blades and declared nonlethal intent, Fenar independently accepts limited nonlethal incapacitation to prevent immediate alarm, Cirren guards doorway and maintains Silence, does not strike. Allies adjacent to target when required; no SA with uncanceled disadvantage. R1 V P10 main13+7=20 vs12, d6(4)+4+SA2d6(1,1)=10, HP27→17; BA2+7=9 miss. F Q Reckless advantage canceled by Dodge: greataxe-flavored double claw2+8=10 miss; beast claw3+9=12 hits d6(5)+8=13 Q27→14, extra claw8+9=17 hits d6(3)+8=11 Q14→3. R2 V P10 Dodge disadvantage main19,6 keep6+7=13 hit d6(4)+4=8 P10 17→9; BA14,13 keep13+7=20 hit d4(4)+4=8 P10 9→1; no SA. F Q double claw5+8=13 hits d12(10)+7=17, Q3→0 nonlethal stable; F moves adjacent P10, claw17+9=26 hits d6(6)+8=14 P10 1→0 nonlethal stable. No massive damage (excess14/13<27). All attacks original genuine receipt, total V26 against P10, F41 against Q and14 against P10. No new V limited resource or HP change. Q/P10 remain bound and stable in office, disarmed weapons separated in room, no new gear or coin taken. D359 natural recovery timer batch7deac1b7f2c5fc26145310c84ec82242 P12 d4=1h (from10:20 ~11:20), Q d4=4h (~14:27), P10 d4=1h (~11:27); do not advance to those times yet. Office Silence maintained during encounter and initial withdrawal. Party leaves office under already accepted recruit cover, records concealed in pack, crosses supply hall and exits via cistern stair. No new hall attack or speech by V, four civilian workers unharmed and still present; no seizure/destruction of uniforms stored at depot, no crate corroboration or laborer testimony obtained. Exterior withdrawal group Stealth DC15 genuine same batch V16+11=27, C boots adv9,6 keep9+2=11, F3+5=8; only one succeeds, group failure. As party skirts around outer slope toward west-side guide, front elevated scout catches glimpses of C/F in exposed gap and calls attention to movement near outer track; V individually remains concealed. Other sentries do not yet know office attack or recognize party as proven enemies; they remain on watch and one gate guard looks toward the reported movement, no pursuit or attack observed, no distant signal/confirmed report. Party gains intervening woodland cover without new encounter and rejoins willing guide at screened exterior location, ~10:40, withdraws beyond direct sight; no guaranteed undetected escape or claim no alarm at all. No observed discovery of captives yet; local suspicion may cause independent investigation with actual elapsed time. Cirren ends Silence once safely out, no replacement slot; Read Thoughts duration expires, F Rage expires around10:30, no Shift, reckless expires. Psychic Whispers still active V-to-Q,P10,C until~11:24, within mile where applicable, targets unconscious cannot reply or hear as conscious interlocutors. Seven active fighters remain at depot, P12/Q/P10 stable bound, command7+C intact. No final wayhouse attack clock, no remote reinforcement, no reward payment. Next decision outside fort with guide, physical evidence sufficient for route and corroboration; actual sponsor authentication unresolved, command route 8 trail miles per Q/map.",
+        "before": "Two conscious disarmed captives in office; papers secured locally.",
+        "after": "Both captives stable unconscious, evidence carried away, party reunited outside fort; failed withdrawal concealment creates localized suspicion.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 340,
+      "chunk_index": 277,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-EVIDENCE-DISPATCH-COMMAND-TRAIL-MESSENGER-OBSERVED-001.json",
+      "source_blob": "7c130c3793d43732aadd915f6c53f066103dfac6",
+      "request_id": "PLAY-REC-D359-ORSELD-EVIDENCE-DISPATCH-COMMAND-TRAIL-MESSENGER-OBSERVED-001",
+      "source_checkpoint": "D359-1040-ORSELD-DEPOT-EVIDENCE-WITHDRAWAL-LOCAL-SUSPICION-001",
+      "destination_checkpoint": "D359-1405-ORSELD-COMMAND-TRAIL-APPROACHING-SCOUT-OBSERVED-001",
+      "event": {
+        "event_id": "D359-ORSELD-EVIDENCE-DISPATCH-COMMAND-TRAIL-MESSENGER-OBSERVED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok let’s get this evidence to Mara and get her to get a team to raid the place we just left. We in the mean while will find the field commander post' authorizes transfer of recovered depot evidence to Mara, instruct her to seek a competent raiding team and pursue field command with V/C/F; no specific mercenary hiring price or unilateral military command, no new combat attack or resource expenditure authorized. At D359~10:40–10:50 freed porter voluntarily accepts carrying the original rehearsal map and paired issue/shipment records, with a written summary of Q testimony and Cirren's Directorate-liaison surface-thought indication distinguished from proof, to Mara at waystation. V retains a copied route sketch/directions, earlier original opposing uniforms, packing chit, proprietor/captive statements and custody receipt; no new magical message, delivery or expense. Porter knows actual return road 12 normal road miles to camp +6 difficult trail miles to waystation, approx8h at normal pace, expected arrival~18:50 conditional on travel; no receipt yet. Instructions: Mara to arrange lawful armed action with Ossent guard post 4 rough miles from waystation, share/copy evidence, seek protection/evacuation of civilian workers, seizure of remaining false-color kit and records and lawful custody of perpetrators, no claim of already mobilized force or cost commitment. V/C/F set out~10:50 on identified 8-mile upland trail toward command, ordinary difficult-terrain pace1.5mph, expected~16:10 arrival absent interruption. Active pursuit/investigation along fixed route, not ordinary random journey; no random travel encounter draw. Independent depot response after actual prior localized lookout challenge: P16 checks north office around10:50 in course of seeking instructions and finds Q/P10 bound unconscious, alerts P9 locally; P12 found by ordinary rear-roof watch check, bindings removed under depot supervision, no invented recovery. P12 naturally wakes~11:20 at1HP and P10~11:27 at1HP per prior real recovery timers, Q remains stable0HP until ~14:27; P10 reports office seizure and incapacitation. Weapons previously left separated are available to own force, no new equipment invented. P9 directs existing front lookout P11 Scout (16HP AC13) to carry warning to field command by known trail at~11:30, fast difficult-terrain pace~1.875mph; no extra fighters, message not yet delivered. P11 is moving visibly on same ascending trail, not hiding, intent to warn command; actual V knowledge is only observable armed lone runner from direction of depot. At~14:05 party reaches a wooded switchback roughly4.9 trail miles beyond depot, around3.1 miles from command; Cirren's passive Perception23 and clear view down slope detect lone armed scout moving quickly uphill from rear, approximately120ft along visible trail (route separation approximate). Party halts in natural cover at bend, runner has not visibly reacted; no new Stealth, surprise, initiative or attack guaranteed. This is an actionable consequence of already played failed withdrawal group stealth and subsequent discovery, no forced fight. Existing P11 removed from depot roster, seven original active fighters minus P11 now six full-HP defenders P9/P13/P14/P15/P16/P17 plus P10/P12 awake1HP and Q stable0, four civilian workers unchanged; no report yet to command, no distant reinforcement or supply deployment. No fabricated delivery/raid success, no time advance past immediate scout decision. Psychic Whispers expired~11:24, all other party resources unchanged; D359 daily provision charge still pending. User chooses whether to intercept/question, conceal and let him pass, or continue. Owner reconciliation pending.",
+        "before": "Party outside depot with evidence; three bound unconscious enemies, local suspicion.",
+        "after": "Evidence dispatched with volunteer, party follows command trail, actual depot response sends existing scout; party spots him before report arrives.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 341,
+      "chunk_index": 278,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json",
+      "source_blob": "a723d8aeb90f67628106f7521920bbc403e49333",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+      "source_checkpoint": "D359-1405-ORSELD-COMMAND-TRAIL-APPROACHING-SCOUT-OBSERVED-001",
+      "destination_checkpoint": "D359-1410-ORSELD-COMMAND-MESSENGER-BOUND-SEARCHED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+        "accepted": true,
+        "evidence": "Player exact 'We need to intercept and take him out' authorizes ambushing the actual approaching scout and incapacitating him, not a new remote attack or killing unconscious prisoners. Subsequent exact 'Search and tie em up' authorizes searching, disarming and binding him. D359~14:05–14:10 on wooded switchback about4.9 trail miles beyond depot,3.1 miles short of field command. V/C/F wait until P11 within15ft of V/F and20ft of C. Group Stealth DC15 genuine Python batch559ab05a47e77ad0e0b4cf6f27d20685 V3+11=14,C boots adv6,17 keep17+2=19,F1+5=6, failure; P11 notices approach before ambush, not surprised. Initiative same genuine batch C13+2=15,F12+2=14,P11 5+2=7,V1+5=6. C independently casts Command 'Halt' first-level slot, P11 Wisdom13+1=14 vsDC16 fails, C slots1st4→3. F moves into melee, two Reckless greataxe attacks narrated double-claw rend, no Rage or Shift, genuine batchff13162ab6fd7edf856727f62f14c255: adv4,9 keep9+8=17 hits AC13, d12(4)+5=9 P11 16→7; adv3,3 +8=11 miss. P11 obeys Halt on his turn, no movement/action. V moves into melee beside F, genuine batchd44d397135ead8971e627c73dd411d15 d20 9+7=16 hit; psychic d6(3)+4=7 plus Sneak Attack2d6(1,5)=6 total13 P11 7→0, nonlethal melee knockout stable; excess6<16, no death save. No bonus attack or additional damage rolled. Same genuine batch d4=3h natural recovery at approximately17:06; no actual awakening yet. No party injury or V/F limited feature spend. F moves scout into shaded undergrowth off trail; on player's subsequent instruction searches and uses ordinary scout belt/pack cord to bind wrists/ankles, no personal rope expenditure or contested check; stable unconscious alive, not abandoned or handed off yet. Recover standard Scout leather armor1, shortsword1, longbow1, quiver1 with uncounted ordinary arrows, 1sp personal coin from genuine minor coin roll batchda902f3beff1bbfd052fb25f79af2daa d6=1; held as seized property separate from V purse, no sale. No written dispatch or orders recovered; newly adjudicated messenger intended verbal warning, does not prove sponsor. No interrogation, forced awakening, automatic permanent incapacitation, new enemy or signal. All other custody and travel facts unchanged. P11 existing depot fighter detached, warning intercepted before reaching command; command still no report from him, no omniscient response. V next choice whether continue, arrange custody, or await recovery.",
+        "before": "Party observed approaching scout 120ft away.",
+        "after": "Scout stable bound and searched, warning intercepted, C spent one first-level slot, gear and 1sp held separately.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/cirren/cirren-character.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 342,
+      "chunk_index": 279,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-FIELD-COMMAND-APPROACH-001.json",
+      "source_blob": "35220a40912c2477a7805aec75319ff1b640bd93",
+      "request_id": "PLAY-REC-D359-ORSELD-FIELD-COMMAND-APPROACH-001",
+      "source_checkpoint": "D359-1410-ORSELD-COMMAND-MESSENGER-BOUND-SEARCHED-001",
+      "destination_checkpoint": "D359-1615-ORSELD-FIELD-COMMAND-EXTERIOR-OBSERVED-001",
+      "event": {
+        "event_id": "D359-ORSELD-FIELD-COMMAND-APPROACH-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes let’s keep going' accepts Fenar's proposal to proceed on the remaining established 3.1-mile trail after messenger interception; no further attack, new feature spend or scouting breach authorized. D359~14:10 V/C/F leave P11 unconscious stable0/16, wrists/ankles bound, disarmed, concealed in shaded undergrowth off trail; do not claim continued supervision or permanent secure custody after departure. Natural recovery due~17:06, no awakening or escape yet. Recovered 1sp, leather armor1, shortsword1, longbow1 and quiver/uncounted arrows remain separately held party recovered property, now carried from the site, no sale or purse posting. Ordinary difficult-terrain pace1.5mph, 3.1mi ~2h04, arrival~16:15. Active investigation route, no ordinary random travel encounter; no new roll for following copied established route. Party approaches sheltered field-command terrace from wooded southern slope, stops behind rock/trees approx(0,-180,0) relative to southern ramp(0,0), before exposed approach, no fresh stealth check or guaranteed concealment beyond current cover; no observed enemy response. Visible from southern approach: rising signal mast with pennants, timber command buildings and sheltered terrace, armed veteran-type watch at southern raised overlook(20,0,z10) and scout-type companion near overlook, visible ramp and partial cover terrain; western footpath not yet observed, internal occupants/count/records unrevealed. Fixed source prep/dm-only/dm-hollow-pennant.md current command packet: terrace120x80, southern ramp20ft wide at(0,0), west path20ft at(-60,40), mast(20,55,z20), command hut40x30 center(20,30), sleeping bay(-30,40), P18 Knight52 AC18 and C Spy27 AC12 in hut, P19 Veteran58 AC17 overlooking south, P20 Veteran58 AC17 westpath, P21 Scout16 AC13 mastbase, P22 Scout16 AC13 overlook, P23/P24 Guards11 AC16 sleeping bay. Actual eight bodies (seven fighters and controller), V knows organized post and observed two defenders only. No warning delivered by P11; no second dispatched messenger observed or adjudicated, no arbitrary troop transfer, no actual sortie/order/deadline or remote knowledge. Depot Q naturally regains1HP~14:27 as previously genuinely rolled, P10/P12 alive1HP; local garrison aware of break-in, pending messenger report, no invented immediate reinforcement; six other full-health fighters at depot, P11 removed. Voluntary porter traveling original evidence and instructions to Mara, anticipated waystation~18:50, not yet delivered. No new injuries, resources, provision charge, coin, rest, testimony, property acquisition or reward; current time~16:15. V next choice reconnaissance, approach or other tactic. Command not known to be alerted; no automatic surprise. Owner reconciliation pending.",
+        "before": "Scout bound at trail bend 3.1mi short of command.",
+        "after": "Party at covered southern vantage, scout left bound unguarded, no warning delivered or attack.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 343,
+      "chunk_index": 280,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-FIELD-COMMAND-SOLO-RECON-001.json",
+      "source_blob": "3182001ff7ccb3afd6ca54106afa80f25065a9d6",
+      "request_id": "PLAY-REC-D359-ORSELD-FIELD-COMMAND-SOLO-RECON-001",
+      "source_checkpoint": "D359-1615-ORSELD-FIELD-COMMAND-EXTERIOR-OBSERVED-001",
+      "destination_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
+      "event": {
+        "event_id": "D359-ORSELD-FIELD-COMMAND-SOLO-RECON-001",
+        "accepted": true,
+        "evidence": "Exact player 'Let’s get close but out of sight. I’ll get intel quietly' authorizes screened group approach and V solo quiet exterior reconnaissance, not breach, attack, spell, spending or surrender. D359~16:15–16:35 V/C/F use actual intervening rock/woodland terrain to approach concealed boulders approx(-45,-75) relative southern ramp(0,0), ~87ft from ramp; no exposed crossing or extra group Stealth assumed, C/F wait willingly while V scouts. Predeclared V Stealth+11 vs scout passive15, actual Python secrets batch f36f9c06fb20cd1e2e3908e804076391 d20 7+11=18 succeeds; conditional Perception+5 DC13 approaches/structures, DC16 count exposed defenders, DC19 identify occupants' activity via actual openings, d20 natural20+5=25 succeeds all. Natural20 ability check not automatic success beyond DC. V circles wooded slope and west perimeter, observes fixed western footpath20ft wide at(-60,40) with second veteran-type defender, southern ramp20ft wide(0,0) with P19 veteran-type at(20,0,z10) and P22 scout-type near overlook, P21 scout-type at mastbase(20,55), two guards at sleeping bay(-30,40), and two hut occupants visible through ordinary doorway over observation interval: heavily armored apparent commander P18 and less-armored man with papers consistent with controller C, specific identities unconfirmed. V obtains credible count8 armed/command figures, no exact statblock or magical knowledge. Existing terrace120x80, hut40x30 centered(20,30), sleeping bay and signal mast with raised signals/halyard, two approaches; no third secret entry or invented defenses. From exterior cover near ordinary command-hut opening hears fragment 'No provisions, no march. Keep the signal ready.' This is independent visible/audible local evidence of existing waiting for supply, not proof of awareness of actual camp/depot losses, guaranteed timetable, next target identity or new attack order. No actual deployment/attack clock, no delivered warning, no confirmation of sponsor or original orders; no record examined or seized. V returns to C/F at screened boulders by~16:35, reports observations. No new combat or initiative, no alarm noticed, no Guidance cast because audible spell and reconnaissance duration incompatible with meaningful safe timing, no limited feature use, no injury/time beyond stated. P11 remains bound unguarded stable0/16 until expected17:06, no escape/recovery yet; porter still en route original depot papers/instructions to Mara expected18:50, no receipt or raid mobilized. Fixed command roster P18 Knight52 AC18 and controller Spy27 AC12 hut, P19/P20 Veterans58 AC17 south overlook/west path, P21/P22 Scouts16 AC13 mast/overlook, P23/P24 Guards11 AC16 bay, all full health no reassignment. No new supplies or remote knowledge. All previous counters and custody unchanged. V next tactical choice at covered approach. Owner reconciliation pending.",
+        "before": "Party at covered southern vantage, two visible defenders.",
+        "after": "Closer screened position and solo recon completed, eight occupants and two approaches observed, supplies still awaited.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 344,
+      "chunk_index": 281,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001.json",
+      "source_blob": "5e591e8bf126964b43b5fd163880884b656026ec",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+      "source_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
+      "destination_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+        "accepted": true,
+        "evidence": "Exact player 'cirren silence ritual from afar, fenar and i will coordinate moving close to take him out together' authorizes ritual casting, coordinated covered approach and attacks on western sentry P20, no additional V limited-use expenditure or attack on surrendered target. D359~16:35–16:50 V/C/F move through screened western slopes using prior recon. Cirren independently chooses concealed sheltered casting point approximately(-150,5) within ~97ft of P20 at(-60,40), clear path to spell point, terrain/wind screens ordinary audible verbal components from local watch at this distance. Ritual Silence prepared (2014 10 additional minutes plus normal action, no slot), maintains concentration through casting, completes before attack near16:50, sphere20ft radius centered(-60,40,0), duration up to10min until~17:00. V/F close to separate screened positions~15ft from P20 as ritual completes. Local passive Perception12 (Veteran; distant scouts lack direct sightline on screened west slope). Genuine batch f4877617262ac9128ea5d42693f2cf27: V Stealth13+11=24, F20+5=25, both succeed. Initiative P20 19+1=20,F10+2=12,V5+5=10,C5+2=7. No automatic surprise: P20 notices abrupt silence, uses Search on first turn, genuine batch1eb6e4d13e01d0bf1712c1308737fc6e d20 2+2=4 vs24/25, neither detected before attacks, no move or alarm. F moves into melee, BA Rage claws2→1/4, Reckless Attack. Same batch vs P20 AC17 HP58: double-claw rend adv9,2 keep9+8=17 hit d12(10)+7=17, HP41; Beast Claw adv16,6 keep16+9=25 hit d6(2)+8=10 HP31; extra claw adv16,13 keep16+9=25 hit d6(1)+8=9 HP22. V advances from concealed position into melee, hidden first strike advantage; main psychic blade adv18,11 keep18+7=25 hit d6(6)+4 plus SA2d6(5,5)=20 psychic HP22→2, Fenar adjacent additionally enables SA. V BA melee psychic blade normal8+7=15 miss. Both intended nonlethal if target reduced to0; no V MP, Psi, superiority, Action Surge or Second Wind used; no extra attack. P20 cannot audibly shout within sphere. C uses movement and Dash to close via screened route to approximate(-95,25) outside Silence, maintaining concentration, no new spell slot. R2 P20 at2/58, two attackers adjacent; predeclared morale DC10 WIS+0, failure surrender, success disengage30ft toward bay and try warn beyond sphere; actual Python secrets batchb8b2f7555963196924e78260f2d64cf6 nat1+0=1 fails, P20 voluntarily drops weapons and raises hands, conscious wounded2/58, no attack/flight or audible alarm. V/F halt attacks on surrender; no binding or search yet, next player choice. Local skirmish over, no damage to party. Other seven command occupants P18/C hut,P19/P22 overlook,P21 mast,P23/P24 bay remain fixed and no observed response; no general alarm, no supply/attack deployment or reinforcement. F Rage active until~17:00, Reckless exposure until next own turn. P11 remains stable bound unguarded until expected17:06; courier not yet delivered, no Mara response. No loot/coin/food or other resource change. User may secure sentry and decide further infiltration; owner reconciliation pending.",
+        "before": "Party concealed south-west, western sentry full HP.",
+        "after": "Ritual Silence cast no slot; western veteran wounded2HP and surrendered, other command defenders unaware as observed; F Rage1/4.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "trackers/csv/fenar/fenar-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 345,
+      "chunk_index": 282,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001.json",
+      "source_blob": "79f895b73f50e3b6b009d61e604e3a470e6004d4",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+      "source_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
+      "destination_checkpoint": "D359-1651-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Tie and gag him and move him to a hidden spot' authorizes binding and concealing the voluntarily surrendered western sentry alive. D359~16:50–16:51 Fenar secures P20's dropped weapons out of his reach, binds his wrists and ankles using ordinary straps/cord from his own kit, applies a cloth gag without obstructing breathing, and helps him walk the short distance to a screened recess behind existing western rocks near(-85,35), outside the direct sightline of the sleeping bay and path. P20 remains conscious2/58HP, complies following actual morale failure; no contested roll or attack, no healing, no new purchased gear or injury, no claim mechanically Restrained by ordinary bindings or guarantee against escape. His weapons are separated nearby under party control, no new loot taken or inventory posting, no search. V/C/F regroup concealed by the western recess, C maintains ritual Silence centered(-60,40), fixed radius20ft, expires~17:00; F remains raging until~17:00, no new resource spent. No visible reaction by remaining seven defenders, no signal, patrol movement, new warning or attack clock adjudicated. Prisoner not yet left unsupervised; await V's next action before leaving. Prior custody, evidence, resources and dispatches unchanged.",
+        "before": "P20 surrendered alive, unbound at western path.",
+        "after": "P20 bound, gagged, disarmed and concealed alive under supervision; no damage or alarm.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 346,
+      "chunk_index": 283,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
+      "source_blob": "c5ea8730ef3f8629632498064eaf13d3fac1e6d6",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
+      "source_checkpoint": "D359-1651-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+      "destination_checkpoint": "D359-1703-ORSELD-COMMAND-BARRACKS-TWO-GUARDS-SECURED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Same thing Cirren ritual silence the barracks Fenar and I go in to take out the soldiers, Cirren makes sure no one escapes outside' authorizes coordinated ritual, quiet entry, melee incapacitation, and Cirren blocking escape. D359~16:51–17:02. V/F/C leave P20 bound/gagged conscious2HP in western concealed recess(-85,35), unguarded during operation, no escape established. Cirren moves to screened western casting vantage with clear spell path to existing sleeping bay's entrance and completes Silence as prepared ritual (10min plus one-action casting time, ~11min with positioning); old western spell ends and F's previous Rage expires~17:00. New fixed Silence centered at approximate bay western doorway(-45,40,0) radius20ft covers both guards inside bay and their doorway; exterior beyond sphere not silent. Bay door position local tactical ruling consistent with fixed bay centered(-30,40), no invented additional exits. No spell slot expended. V/F approach through western concealment; actual Stealth DC12 batch563fb8b748742691dc6d1eebdfdfa314 V1+11=12 and F12+5=17 both succeed; natural1 is not automatic failure on ability check. Guards notice loss of sound and then intruders, no automatic surprise. Initiative same actual batch: C6+2=8; V1+5=6,F4+2=6,P23 5+1=6 (tie DM resolves V,F,P23); P24 2+1=3. C moves to block doorway and Readies grapple if guard flees, concentration retained, no spell or actual reaction used. V/F enter side by side within melee of P23, F adjacent qualifies SA, no hidden advantage assumed once in view. Both declare nonlethal melee finishing blows. F conserves final Rage, uses Reckless double-claw rend mechanically ordinary greataxe. Actual batch359ed9a8db6826b858e2d439f00556f8: V main P23 19+7=26 vs16, d6(2)+4=6 + SA2d6(1,3)=4, P23 11→1; BA12+7=19 hit d4(1)+4=5, P23 1→0 stable unconscious (excess4<11). F P24 adv14,11 keep14+8=22 hit d12(1)+5=6, 11→5; second adv3,2 keep3+8=11 miss. P24 on own turn sees comrade down and doorway covered, actual morale d20 5+0=5 vs DC12 fails, drops spear and surrenders; no attempt to run past C. No enemy attack/damage/escape/signal, no other defenders visibly alerted. F independently binds/disarms the two in keeping with the same quiet capture procedure, keeping them together within barracks out of other defenders' view and supervised currently, ordinary kit lashings, no new costs or gear seizure. P23 natural recovery d4=4h actual batch932034a07505025af9da0edb18a52023 due~21:02, alive stable; P24 conscious5/11. No search or remittance acquired. D359~17:03. Five remaining active enemies retain positions, no warning or deployment observed. P11 expected natural recovery17:06 not elapsed yet, P20 unguarded bound, no automatic lasting detention. C Silence concentration up to~17:12, no Rage active, no V limited use or HP change. Owner reconciliation pending.",
+        "before": "West sentry bound, prior Silence and Rage nearing expiration.",
+        "after": "Barracks Silence ritual completed, one guard nonlethally knocked out and one surrendered, both secured, five other active defenders; no alarm observed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 347,
+      "chunk_index": 284,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-CAPTIVES-CONSOLIDATED-001.json",
+      "source_blob": "58780312d879ad0f6b720ef4385024f74c16e054",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-CAPTIVES-CONSOLIDATED-001",
+      "source_checkpoint": "D359-1703-ORSELD-COMMAND-BARRACKS-TWO-GUARDS-SECURED-001",
+      "destination_checkpoint": "D359-1705-ORSELD-COMMAND-THREE-CAPTIVES-CONSOLIDATED-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-BARRACKS-CAPTIVES-CONSOLIDATED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Tie gag and move to a secure location' authorizes securing and relocating the two already subdued barracks guards. D359~17:03–17:05 V/C/F consolidate P23 stable unconscious0/11 and P24 surrendered conscious5/11 with P20 in existing screened western rock recess(-85,35). Fenar carries P23; P24 complies and walks under supervision. Both remain disarmed, wrists/ankles bound using existing kit lashings; conscious P24 gagged, P23 kept with airway unobstructed while unconscious rather than risk suffocation. Existing P20 bound/gagged alive2/58 still in recess when party returns, no escape. No new gear purchase, damage, search, loot transfer, healing or contested check. Short movement retraces previously scouted screened western approach, no exposure requiring another stealth check, no observed enemy response. Weapons secured separately out of captives' reach, not added to purse or inventory. All three captives currently supervised in recess but not guaranteed secure if abandoned. C maintains fixed barracks Silence centered(-45,40,0) radius20 until~17:12; does not extend to recess. Five remaining active foes unchanged, no observed alarm, actual deployment or warning. Time stops~17:05 before distant P11 expected recovery~17:06. No additional actions, rests, spends or distant developments assumed.",
+        "before": "Two guards subdued in barracks, P20 concealed separately.",
+        "after": "Three living captives consolidated in western recess under party supervision, no new damage or alert.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 348,
+      "chunk_index": 285,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
+      "source_blob": "aca87d7c18bd5872f65db2316435a1ea480aff9c",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+      "source_checkpoint": "D359-1705-ORSELD-COMMAND-THREE-CAPTIVES-CONSOLIDATED-001",
+      "destination_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-ACTIVE-THREE-ENEMIES-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+        "accepted": true,
+        "evidence": "Exact player 'Same thing to the scout near the mast, then we move to the command hut with the same strategy' authorizes the same coordinated ritual Silence, quiet approach, nonlethal attacks and securing captives, Cirren controlling exits, not an automatic kill or destruction of evidence. D359~17:05–17:16 Cirren ritual Silence from screened vantage, original barracks effect ends as concentration switches; new sphere radius20 centered on mast base(20,55,0), no slot. V/F approach via bay/hut cover, Stealth DC15 actual batch2b2fc8d6da6823689f1c1382a8e7a477: V11+11=22 F19+5=24, both success. Initiative V16+5=21,C9+2=11,P21 5+2=7,F2+2=4. V closes to P21 Scout AC13 HP16, hidden first melee nonlethal attack, genuine batch d044805dfcafc61de2efbabe4d997349: adv18,6 keep18+7=25, d6(1)+4=5 plus SA2d6(4,4)=8, total13, P21 16→3; BA15+7=22 hit d4(2)+4=6, 3→0 stable unconscious. Natural recovery d4=2h due~19:16. Fenar binds and moves him behind barracks in sheltered western cover, airway clear, weapons removed from reach; consolidates at existing western recess with P20/P23/P24 during preparatory movement, no guaranteed supervision once party departs. No visual response by southern pair, no mast sabotage, no new V resource spend, no F Rage or spell slot. P11 previously bound scout awakens at1HP~17:06, genuine first escape check batch588bb31a703576ced3d7511341b78d06 face7+2=9 vsDC15 fails, remains bound without warning delivery. D359~17:18–17:29 Cirren prepares new ritual Silence with clear spell path through ordinary western entrance of command hut, centered approx(15,35,0), radius20, no slot; previous mast spell ends when new ritual concentration begins. Local doorway near(0,35), hut existing footprint x0..40 y15..45. C guards doorway; V/F use cover and approach. Same batch V Stealth13+11=24 F19+5=24 vsDC12 both succeed, initiative V19+5=24, controller17+2=19,F14+2=16,C10+2=12,P18 4+0=4. Occupants aware of silence as it settles, no surprised condition assumed. R1 V approaches less-armored controller, melee nonlethal, actual batch ed4addb64b7fd4cdd1283db9c18a7891: main adv11,8 keep11+7=18 hit AC12, base d6(3)+4=7 SA2d6(3,5)=8 total15, controller27→12; BA11+7=18 hit d4(1)+4=5, 12→7. V ends near(15,30), no limited feature spend. Controller uses BA Cunning Action Disengage, moves around desk toward west doorway and attempts shove of Cirren, genuine batch78b4349ac3d1ad430a93af19dd249aa0 Athletics10+0=10 vs C Acrobatics2+2=4, succeeds, pushes C5ft west, exits toward(-5,40) beyond new Silence boundary and cries for help; no OA due Disengage. Existing P19 veteran and P22 scout hear and turn toward disturbance; genuine batch3444960b10c7a7c474c2c112368f2da0 initiative P19 5+1=6,P22 16+2=18; P22 uses Dash from raised overlook around west side of hut toward(-10,20), no attack, line blocked before closing. F R1 at16 uses final Rage BA1→0, claws active 10min, moves to controller adjacent and attacks Recklessly with declared nonlethal finishing blows. Same batch F double-claw rend adv19,4 keep19+8=27 vsAC12, d12(1)+7=8, controller7→0 stable unconscious, recovery d4=1h ~18:29. F moves remaining lawful distance into hut to(20,30) adjacent P18 at(25,25), Beast Claw adv3,14 keep14+9=23 vs18 hit d6(1)+8=9, Knight52→43; extra claw adv20,9 nat20 hit 2d6(6,2)+8=16, Knight43→27. C at initiative12 secures unconscious controller wrists with available cord and guards him at west door/exterior, concentration retained, no new slot or attack. P19 initiative6 dashes from raised overlook along same western approach to approx(-10,30), near C, no attack. Knight initiative4 remains in melee with Reckless Fenar and attacks twice, actual batch37b9167934a7c5aeece6e601d5c38950: adv7,19 keep19+5=24 hit 2d6(1,4)+3=8 halved by Rage to4 absorbed by THP8→4; adv12,1 keep12+5=17 hit 2d6(1,4)+3=8 halved4 absorbed THP4→0, F HP59 unchanged. No further attacks, no evidence taken from hut, no mast disabled, no distant warning assumed. R2 V next at init24; controller down, Knight and two southern guards active, party in active combat. No unchosen pursuit or use of V limited features. Prior depot originals in transit, Mara not yet received, no remote raid completion.",
+        "before": "Three captives, five active enemies, no alarm.",
+        "after": "Mast scout stable captured, controller stable captured; commander wounded, southern pair locally alerted and engaged, R2 V pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 349,
+      "chunk_index": 286,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-001.json",
+      "source_blob": "09f8d828385cf7e4e761de375aff9888b16106ef",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-001",
+      "source_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-ACTIVE-THREE-ENEMIES-001",
+      "destination_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-MOVEMENT-PENDING-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-001",
+        "accepted": true,
+        "evidence": "Exact player 'Attack and bonus attack' authorizes main and bonus Psychic Blade attacks against P18 commander, the prior offered eligible melee target. V moves 10ft from(15,30) to(20,25) adjacent to P18 at(25,25), Fenar adjacent at(20,30); no opportunity attack or crossing hostile space. Both declared nonlethal melee consistent with same capture strategy. Genuine Python secrets receipt223410c0b7e5d49db2b771847cb05f57: main d20 14+7=21 vs AC18 hit, d6(3)+4=7 psychic plus SA2d6(6,2)=8, total15 P18 HP27→12; bonus d20 19+7=26 hit d4(3)+4=7, HP12→5. Sneak Attack applied once on own turn, no Vex or other limited resource use. V action and BA spent,20ft movement and reaction remain; pause before enemy turns. All other positions, conditions, resources and prior evidence/custody unchanged.",
+        "before": "V R2 full turn, P18 HP27.",
+        "after": "V moved10ft and used action/BA, P18 HP5, V remaining movement/reaction.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 350,
+      "chunk_index": 287,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json",
+      "source_blob": "6399bd6a2013ed466852dd132d9640ae44e3335f",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001",
+      "source_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-COMMANDER-5HP-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D359-1730-ORSELD-COMMAND-HUT-R3-TWO-HOSTILES-V-ACTIVE-001",
+      "event": {
+        "event_id": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Action surge attack' authorized one extra Attack action against P18 after R2 main/BA; genuine earlier Python receipt9c2b6e38ac43b86853814abc681bb3dd d20=6+7=13 vs18 misses; no additional SA on same turn, AS1→0. Exact subsequent 'continue' ends V turn in place without additional movement/reaction/resource use and resolves remaining R2 actors. P22 scout fires two longbows at C, genuine Python secrets batch8a500a77e68befe5b27e7fbcdc828294: d20 10+4=14 miss,15+4=19 hits d8(8)+2=10 piercing C51→41, concentration d20(12)+3=15 vs10 success Silence retained. F R2 remains raging, conserves Shift; Reckless melee declared nonlethal, P18 double-claw rend adv11,1 keep11+8=19 vs18 hit d12(12)+7=19, P18 5→0 stable unconscious, excess14<52; natural recovery d4(1) ~18:29. F moves approx35ft from(20,30) through west doorway to(-5,30), adjacent P19 at(-10,30), no OA from unconscious P18, no crossing occupied hostile square; remaining Beast Claw attacks against P19 adv8,3 keep8+9=17 vs17 hits d6(4)+8=12, extra claw adv19,7 keep19+9=28 hits d6(1)+8=9; P19 58→37. C steps to(-10,35) outside fixed Silence while remaining in P19 reach, casts first-level Command: Halt at P22 within60ft and able to hear; slot3→2, P22 WIS save d20(4)+1=5 vs16 fails; cannot move or act on next turn; concentration Silence unaffected. P19 after commander down chooses morale check d20(19) vs DC12 succeeds, remains hostile; attacks adjacent F with Reckless advantage two longsword strikes and shortsword, +5 vs AC16: adv16,7 keep16+5=21 hit d8(2)+3=5 halved2; adv15,17 keep17+5=22 hit d8(5)+3=8 halved4; adv9,15 keep15+5=20 hit d6(6)+3=9 halved4. F59→49, no temp HP. P18 skips incapacitated turn, no death saves from explicit melee knockout. All six subdued enemies alive; two active (P19 veteran, P22 scout under pending Command). V remains(20,25) inside hut, next R3 V24 actions refreshed; no attack/movement or spend on V behalf beyond user-directed AS. V can reach P19 via west doorway with 30ft movement using grid diagonal or thrown blade if line clear; allies adjacent qualify SA only if attack lacks disadvantage. No new enemy, reinforcement, warning or external deployment adjudicated; mast unmanned; command evidence unsecured. All prior unrelated facts retained. D359~17:29–17:30.",
+        "before": "V R2 attack and BA spent, AS1; P18 at5, C51 F59.",
+        "after": "R3 V active AS0, P18 stable, P19 HP37, P22 Halt next turn, C41 slot2/1/1, F49.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/cirren/cirren-character.csv",
+          "trackers/csv/fenar/fenar-character.csv"
+        ]
+      }
+    }
+  ]
+}

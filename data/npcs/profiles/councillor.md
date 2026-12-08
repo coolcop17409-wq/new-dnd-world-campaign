@@ -18,3 +18,9 @@
 
 - `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json` · `D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json` · `D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001` — Elara chose the political lead in the private council discussion. Knowledge: No meeting date, binding pledge or independent legislative power. Source: `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json`.
+- `D404-CROWNSUNDER-THREE-HOUSE-ASSOCIATION-FORMAL-LIMITED-RECOGNITION-001` — Written limited recognition of the three-house association by the Crown and Assembly of Crownsunder. Knowledge: The separate confidential exchange with Ossent had no substantive return in Caereth by the briefing. Source: `automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RETURN-ASSOCIATION-RECOGNITION-STATE-BRIEFING-001.json`.

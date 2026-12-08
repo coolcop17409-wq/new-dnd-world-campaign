@@ -1,3 +1,5 @@
+> Reconciled through accepted Day462: [chronological quests changes](../../archive/continuity/accepted-d325-d462/quests.md). This owning annex supplies the post-Day325 changes; later explicit corrections take precedence over older entries below.
+
 # Current quest status — ADMIN-QUEST-D462-20261206-01
 
 Through D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json @5f53f74d71971cdbe6afa64948a016187ced554d. Accepted recovery supplies the live pause.

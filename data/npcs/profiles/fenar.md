@@ -26,3 +26,9 @@
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json` · `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001`
 - `automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json` · `D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D370-FENAR-WEST-COMMON-FLOCK-RETURNED-001` — Six ewes returned unharmed following the West Common hunt. Knowledge: No evidence Fenar’s family received the news. Source: `automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-GALEPIERCE-RECOVERED-FLOCK-RETURNED-001.json`.
+- `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001` — Mara leads the survey. Cirren and Fenar volunteered. Huw accepted the scoped advance assignment. Knowledge: Civilian field phase awaits actual clearance. Source: `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json`.

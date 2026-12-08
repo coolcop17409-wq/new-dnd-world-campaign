@@ -1,0 +1,1080 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 601,
+      "chunk_index": 465,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-V-FRAGMENTARY-MEMORIES-DISCUSSION-001.json",
+      "source_blob": "33ee3bedc5c2438045fba6dc09bbd9a80911bbb8",
+      "request_id": "PLAY-REC-D410-CAUL-V-FRAGMENTARY-MEMORIES-DISCUSSION-001",
+      "source_checkpoint": "D410-2050-VAISHNAVI-SEAT-CAUL-HOUSEHOLD-TOUR-V-DECISION-001",
+      "destination_checkpoint": "D410-2052-VAISHNAVI-SEAT-CAUL-MEMORIES-DISCUSSION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-V-FRAGMENTARY-MEMORIES-DISCUSSION-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'Just feelings and brief glimpse of my past. Enough to know who I am but not what I did.' D410~20:50–20:52 at the previously surveyed doorway of the apartment allocated to Valenthia within the ancestral seat. Ysendre learns the limited nature of V's present impressions; she responds with sympathy, says he may choose who he becomes rather than be bound to an unrecalled former life, and expresses interest in reading the surviving record tablets. No invented recovered memories, actual childhood occupancy, new parentage details, magical effects, physical discoveries or independent authentication. She turns toward the record chamber and proposes reviewing the previously identified inscriptions; V has not yet moved there or authorized any new hazardous work. Both remain unarmed on established accessible ground, escort holds their weapons and V's horse outside at cistern; original two guardians unchanged, no new threat. No restored shelter, potable water, steward attendance, key exchange or separate elapsed estate results inferred. All prior resources and circumstances unchanged, including HP54/54, helm1/3, LR0/6, personal purse2340gp6sp6cp and horse feed6. Await V next action. Earlier full owner reconciliation pending.",
+        "before": "Caul asks whether standing at V's allotted apartment brings memories back.",
+        "after": "Caul learns V's stated limited impressions and offers historical inquiry at existing record tablets; no new memories or resource changes.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 602,
+      "chunk_index": 466,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001.json",
+      "source_blob": "eb27da925e720ceda46dee7bf5ae3fdb2345197e",
+      "request_id": "PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001",
+      "source_checkpoint": "D410-2052-VAISHNAVI-SEAT-CAUL-MEMORIES-DISCUSSION-V-DECISION-001",
+      "destination_checkpoint": "D410-2115-VAISHNAVI-SEAT-CAUL-RECORD-TABLETS-INTERPRETED-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Go and show her' accepts Ysendre's proposal to view surviving record tablets. D410~20:52–21:15 V leads Ysendre unarmed from household doorway to existing record chamber x80..120,y185..215. Lantern light; use previously verified sound western5ft strip and north bedrock footing, avoid unsupported eastern floor, no uncertain crossing, excavation, damage, removal or roll. Two original docket tablets inspected in situ, per prep/dm-only/dm-estate-ancestry.md @9a943c7e5e496670d0f8c771347c0bf1c85b158e and actual D342 survey @58849fac130e67fb2039b97d41016819b4b8bb39. Existing text concerns public audience/household allocations and subsidiary Silverward station, independently corroborates V's allotted apartment and former institutional relationship, no new inscription, names, missing archive, hidden rooms or maternal evidence. Ysendre supplies contextual interpretation based on actual former service and existing D334 account: distinction between private sovereign household and delegated administrative institutions; Silverward as subsidiary service establishment supporting infrastructure, travelers/court business; old officers' delegated court authority, not automatically personal hereditary possession. These are her historical testimony/inferences, not modern legal rights, complete original law, new evidence of past specific acts or claim that all historical services were voluntary. She compares delegated offices to V's present stewards and acknowledges the tablets do not tell mother's identity, father's fate, or personal history. She expresses interest in preserving existing records and proposes documenting the old institutional distinctions for V's prospective court, no new labor/spending or restoration order. Both V and Ysendre remain unarmed on safe strip at record chamber, escort with weapons and horse at exterior; two guards unchanged, no hostile activity. No daylight-safe shelter yet certified, no new steward contact or physical key exchange, no actual estate results or remote expedition knowledge delivered. V HP54/54 helm1/3 LR0/6 feed6 and all other resources unchanged. Await V next choice. Earlier full owner reconciliation pending.",
+        "before": "V and Ysendre unarmed at household doorway, tablet review proposed.",
+        "after": "Existing tablets viewed without damage; Caul provides limited contextual interpretation; V and Caul at sound record-chamber footing, no new ancestry discovery.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 603,
+      "chunk_index": 467,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-EXPLAINS-SILVER-COURT-INSTITUTIONS-001.json",
+      "source_blob": "202e9e96bceb094536491df1f8125ebd83845651",
+      "request_id": "PLAY-REC-D410-CAUL-EXPLAINS-SILVER-COURT-INSTITUTIONS-001",
+      "source_checkpoint": "D410-2115-VAISHNAVI-SEAT-CAUL-RECORD-TABLETS-INTERPRETED-V-DECISION-001",
+      "destination_checkpoint": "D410-2125-VAISHNAVI-SEAT-CAUL-SILVER-COURT-INSTITUTIONS-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-SILVER-COURT-INSTITUTIONAL-ACCOUNT-001",
+        "accepted": true,
+        "evidence": "Exact V question 'Yes, what did, what exactly did the silver court do' D410~21:15–21:25 at safe record-chamber footing with Ysendre. She gives substantive firsthand institutional account, grounded in previously accepted D334 recollections @8aa20007d96f8e020cb4b58d61724400f804f656, former-service account @938a5fd4fe9d86e09ba21c585162a5bd1cafd68b, prior D410 tablet interpretation @eb27da925e720ceda46dee7bf5ae3fdb2345197e and established mixed mortal/vampiric household. As bounded new historical elaboration in live testimony, she describes five concrete former functions: (1) administration through sworn subordinate nobles like herself maintaining estates, infrastructure, revenues, soldiers, service and allegiance; Sovereign mediated disputes between subordinate houses and could intervene in failures of obligations; (2) agriculture/craft/trade/transport wealth and subsidiary service establishments such as Silverward supporting movement of goods, people and provisions; (3) soldiers, protection of important routes, communities and traders, with burdens ranging from reasonable to coercive; (4) patronage of scholars, antiquarians and magic practitioners, preserving cross-generational knowledge; (5) diplomatic audiences with ambassadors and foreign nobles for commercial agreements, dispute settlement and relationships; influence beyond direct holdings, allies not automatically subjects. She distinguishes genuine benefits from unequal predatory obligations and explains that V may preserve useful institutions without restoring coercion. Her testimony is not an exhaustive constitution, modern title grant, surveyed territorial boundaries, specific tax schedule, census, military roster, mapped polity, precise historical laws, specific new artifact/magical powers, recovered maternal identity or documented new discovery. No invented separate ancient nation or named historical event; no claim that ancient government was wholly voluntary or that every member shared ideals. No roll or expenditure, no V decision to found/rename a court, appoint officers, grant authority or accept an oath. Both remain unarmed in safe portion of record chamber; escort and weapons/horse outside, original guardians unchanged. No actual restored habitation, key exchange, safe shelter, estate status update or new information from remote expedition. V HP54/54 helm1/3 LR0/6, feed6, purse2340gp6sp6cp, all prior affairs unchanged. Await next choice; earlier owner reconciliation pending.",
+        "before": "Caul offered to explain former institutions following tablet review.",
+        "after": "V learns Caul's bounded historical account of administration, commerce, protection, scholarship and diplomacy; no new obligations or mechanical changes.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 604,
+      "chunk_index": 468,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-SEVEN-SEATS-INQUIRY-KNOWLEDGE-BOUNDARY-001.json",
+      "source_blob": "c13b93364e73353d0168e7780d654da70c38d928",
+      "request_id": "PLAY-REC-D410-CAUL-SEVEN-SEATS-INQUIRY-KNOWLEDGE-BOUNDARY-001",
+      "source_checkpoint": "D410-2125-VAISHNAVI-SEAT-CAUL-SILVER-COURT-INSTITUTIONS-V-DECISION-001",
+      "destination_checkpoint": "D410-2126-VAISHNAVI-SEAT-CAUL-SEVEN-SEATS-QUESTION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-SEVEN-SEATS-INQUIRY-KNOWLEDGE-BOUNDARY-001",
+        "accepted": true,
+        "evidence": "Exact V question 'And what about the seven seats?' D410~21:26 at the ancestral seat's safe record chamber footing. Caul expresses curiosity and cannot confidently place a Seven Seats institution within the Silver Court hierarchy from her actual former service. She asks V to describe what he has encountered, including whether he is suggesting an association with another organization. V has not disclosed his Covenant/Seventh Seat history or functions, Archive-Seven, Thornmere, subjects or A-04; Caul receives only the words 'seven seats' in this turn. Source check: archive/history-days-0-44.md @14d9aae248eda2a82523ded7340ab82fdca98271 (V's earlier Seventh Seat and Sixth Seat/Thornmere evidence); archive/history-days-130-162.md @2dae3fe5611fc69e35173dbaf6da50491c02815c (Sixth Continuity operations and Seventh independent review/suspension); prep/dm-only/long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223 (distinct Covenant and Silver Court/Regency, no retroactive causal linkage, actual Caul knowledge limits); prep/dm-only/dm-covenant-aftercare.md @5b892eb8ce379c5d0b641011b720df975cd5313a. No established seven-office Silver Court governing body found in scoped sources; do not invent one, or assert either proven historical connection or exhaustive impossibility of any association. Her expressed lack of recognition is bounded NPC testimony/adjudication, not new complete historical truth. No roll, new evidence, recovered memory, expenditure, spell, relocation, shelter, key exchange or further time skip. Both remain unarmed on sound archive footing, escort holds weapons and horse outside, all prior state unchanged. Await V's voluntary answer.",
+        "before": "V and Caul discussing old Silver Court institutions.",
+        "after": "Caul hears the phrase seven seats, cannot confidently identify it within Court governance and asks V for context. No additional disclosure or historical connection established.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 605,
+      "chunk_index": 469,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-COVENANT-COURT-KNOWLEDGE-BOUNDARY-001.json",
+      "source_blob": "9f63a4e1c33c94af2ad2db3da4dd8a32342c9200",
+      "request_id": "PLAY-REC-D410-CAUL-COVENANT-COURT-KNOWLEDGE-BOUNDARY-001",
+      "source_checkpoint": "D410-2126-VAISHNAVI-SEAT-CAUL-SEVEN-SEATS-QUESTION-V-DECISION-001",
+      "destination_checkpoint": "D410-2129-VAISHNAVI-SEAT-CAUL-COVENANT-QUESTION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-COVENANT-COURT-KNOWLEDGE-BOUNDARY-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'Oh surely you know about the covenant. And it's far-reaching network of prisons and research institutes. What connections does the silver cord have to that?' D410~21:26–21:29 safe record chamber. V explicitly identifies Covenant and its far-reaching prison/research network to Ysendre, clarifying previous Seven Seats phrase. In response to player expectation, Caul recognizes Covenant at a broad institutional level (new bounded NPC recollection, not proof of access to its private hierarchy or sites). She distinguishes Covenant from Silver Court, recalls no direct subordination of Covenant to Sovereign and no authority exercised personally by her over its facilities, cannot attest to a particular agreement or deny possibility of father's individual contacts. Prior Court scholarly patronage and external diplomacy established. Preserve distinct institutions/causes per prep/dm-only/long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223 lines27–30,118–126 and Covenant scope per dm-covenant-aftercare.md @5b892eb8ce379c5d0b641011b720df975cd5313a lines47–64. No new treaty, funding, membership, causal link, research program, family history, conspiracy, command or ancient institutional ownership created. She asks whether V has found evidence personally connecting him to Covenant, no automatic inference of actual Seventh Seat role, A-04, specific facility or sealing cause. No roll, expenditure, new location, rest, shelter/key exchange, new discovery or resource change. Both unarmed on safe record chamber footing; escort with weapons and horse outside; prior affairs unchanged. Await V next response. Earlier owner reconciliation pending.",
+        "before": "Caul did not place Seven Seats within the Court hierarchy.",
+        "after": "Caul recognizes the named Covenant in broad terms and cannot establish a specific Court connection; asks about V's evidence. No further disclosure or action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 606,
+      "chunk_index": 470,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-V-DISCLOSES-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001.json",
+      "source_blob": "2cb72e2a75b18bd6644239abfd450ec3a3aff420",
+      "request_id": "PLAY-REC-D410-V-DISCLOSES-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001",
+      "source_checkpoint": "D410-2129-VAISHNAVI-SEAT-CAUL-COVENANT-QUESTION-V-DECISION-001",
+      "destination_checkpoint": "D410-2132-VAISHNAVI-SEAT-CAUL-COVENANT-LEADERSHIP-STASIS-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-LEARNS-V-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'Well, I was definitely one of its I guess you can call heads. But now I'm starting to wonder whether I was a prisoner or not, considering my stasis'. D410~21:29–21:32, safe record chamber at ancestral seat. V voluntarily discloses former Covenant leadership and uncertainty whether his own stasis constituted imprisonment to Ysendre. She is surprised, recognizes that authority does not preclude later imprisonment, and considers betrayal, voluntary protective stasis, and confinement intended as protection as alternative conjectures, not established truths, exclusive alternatives, or newly discovered clues. She asks what evidence V found about the circumstances of his confinement, whether someone authorized it or whether it bears any indication of voluntary entry. She knows only V's general leadership claim and stasis uncertainty, not his specific Seventh Seat designation or powers, actual recovered documents, occupied subjects, A-04, mechanism, authorship, culpability or precise site. No new family/Court/Covenant linkage, recovered memory, attribution, revelation of DM truths, involuntary confession or new investigative prerequisite. Both remain unarmed on known sound footing, escort with weapons and horse outside. No roll, expense, resource change, new physical discovery, relocation, rest or other time skip. Earlier pending affairs intact. Await V next response.",
+        "before": "Ysendre asks about V's personal Covenant connection.",
+        "after": "She learns V's general former leadership and uncertain stasis, considers hypotheses and asks about evidence. No other discovery or action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 607,
+      "chunk_index": 471,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-V-CAUL-CONDITIONAL-SILVER-COURT-FUTURE-001.json",
+      "source_blob": "2e204639ded1437b51544885c31667772ed0fccf",
+      "request_id": "PLAY-REC-D410-V-CAUL-CONDITIONAL-SILVER-COURT-FUTURE-001",
+      "source_checkpoint": "D410-2132-VAISHNAVI-SEAT-CAUL-COVENANT-LEADERSHIP-STASIS-V-DECISION-001",
+      "destination_checkpoint": "D410-2136-VAISHNAVI-SEAT-CONDITIONAL-SILVER-COURT-VISION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-V-CAUL-CONDITIONAL-SILVER-COURT-FUTURE-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'No, not yet, but I will. Anyway, regarding this silver court, I'd like to see where this goes. Whether this silver court has any place in this time. This court of course would need others to believe in its cause. And if the others that we find are not as agreeable as you, then I'd rather let it fall than try and cling on to whatever monstrosity remains'. D410~21:32–21:36, safe record chamber of Vaishnavi ancestral seat. V states no answer yet to stasis authorship and intends continued investigation. He expresses conditional willingness to explore restoration of a Silver Court founded on shared cause and genuine agreement rather than inherited privilege or preserving a monstrous institution. This is his stated political/moral preference, not an oath, charter, appointment, formal founding, repudiation of inherited assets, order to kill peers, or ultimatum dispatched. Ysendre responds thoughtfully, says peers must earn place and may resist surrendering privileges; she prefers negotiation over war with longstanding associates, recognizes neither has unquestionable claim on her loyalty, and agrees to explore whether a renewed court is worth building. Her independent interests, pragmatic reform, past culpability and judgment remain intact; no unconditional allegiance, military promise, full moral conversion or completed reform. Existing separately dispatched invitations remain pending actual responses. No new revelation of peer motives or secret projects, message, expenditure, roll, relocation, recovery, or other material change. V and Ysendre remain unarmed on previously established sound record-chamber footing; escort holds weapons and horse outside. Daylight shelter and key exchange still pending; helm1/3 HP54/54 LR0/6, all prior affairs unchanged. Await V's next action. Earlier owner reconciliation remains pending.",
+        "before": "Caul asks about V's stasis and has separately arranged pending peer introductions.",
+        "after": "V states conditional court vision; Caul agrees to explore it while retaining independent judgment. No institutional change or other action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 608,
+      "chunk_index": 472,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-CANDID-PEER-PREDATION-AND-CULPABILITY-001.json",
+      "source_blob": "73e065704de5ec89a703b3ce43423080bfa2dae9",
+      "request_id": "PLAY-REC-D410-CAUL-CANDID-PEER-PREDATION-AND-CULPABILITY-001",
+      "source_checkpoint": "D410-2136-VAISHNAVI-SEAT-CONDITIONAL-SILVER-COURT-VISION-V-DECISION-001",
+      "destination_checkpoint": "D410-2140-VAISHNAVI-SEAT-CAUL-CANDID-PEER-PREDATION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-CANDID-PEER-PREDATION-AND-CULPABILITY-001",
+        "accepted": true,
+        "evidence": "Exact V speech: 'My lady I need you to be honest with me. I need to know if the man I'm going to be dealing with are monsters or not. No matter how long you've known them, I cannot stand for anyone intentionally harming others Taking blood is one thing with consent. But killing for ritual, for souls, that's a different story. And I need to know'. D410~21:36–21:40, sound footing of ancestral seat record chamber. V directly requests candid moral assessment of peers, makes consent versus deliberate ritual murder/soul predation a clear red line. Ysendre chooses to answer frankly rather than obscure their conduct; under prior admission D407 @c1eb08d49c880445c7d377b6138fa649414a0a4b and established informed association, newly reveals bounded knowledge of actual Chancellor murders in pursuit of immortality, soul consumption and treating unwilling humans/mortals as research material; Exarch's willingness to sacrifice mortal lives for sacred authority/preservation and his view of sacrifice/obedience as legitimate. Both knowingly predatory, not merely misunderstood; she cannot attest to every particular offense, site, victim count or current ritual. Canon pins prep/dm-only/long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223 lines128–151; prior knowledge limits and fixed moral core preserved. She also acknowledges her own knowing role in coercion, captivity and punitive killings, without inventing specific victims/events/counts, does not seek absolution by comparison or imply all her own abuses have ceased. Her distinction between her willingness to attempt change and her peers' established conduct is a genuine present position, not full conversion or promise of reform by others. Advises meetings may be useful for learning and negotiating but neither peer's cooperation, harmlessness or surrender of predation is assured; offers to withdraw her invitations if V decides, not unilaterally cancels them. No specific secret faction names, hidden facilities, phylactery/heart location, active project details or victim identities revealed; her candid testimony is meaningful evidence not exhaustive independent verification. No roll: voluntary disclosure prompted by V's established trust and explicit request, not compelled confession or mind reading. No declaration of war, alliance, founding, message dispatched, retraction of invitations, new resources, travel, rest, or spending. Both remain unarmed on sound record chamber footing; escort holds horse and weapons outside. Earlier daylight shelter, key exchange and estate contact pending. V HP54/54 helm1/3 LR0/6 unchanged. Await V decision; owner reconciliation pending.",
+        "before": "V considering conditional renewal of Court; peer invitations pending; general harmful immortality practices known.",
+        "after": "V receives candid testimony about peers' deliberate predation and Caul's own culpability; meetings remain pending his choice; no mechanical or institutional change.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 609,
+      "chunk_index": 473,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-CONFESSION-AND-PEER-MEETINGS-RETAINED-001.json",
+      "source_blob": "5177dbac5f9b3ba002b8c038df2bf836f37a24e8",
+      "request_id": "PLAY-REC-D410-CAUL-CONFESSION-AND-PEER-MEETINGS-RETAINED-001",
+      "source_checkpoint": "D410-2140-VAISHNAVI-SEAT-CAUL-CANDID-PEER-PREDATION-V-DECISION-001",
+      "destination_checkpoint": "D410-2145-VAISHNAVI-SEAT-CAUL-CONFESSION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-CONFESSION-AND-PEER-MEETINGS-RETAINED-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'No, I will meet them. I will face them and that may become my enemies one day. And you are right. You have sinned. Tell me the extent of them'. D410~21:40–21:45, on sound footing in ancestral seat record chamber. V explicitly retains both separately dispatched peer invitations, accepts possibility of future enmity but does NOT declare war, order killing, swear allegiance, or commit to concessions. Asks Caul directly for extent of her own sins. Caul voluntarily gives candid bounded confession: forced coin/produce/labor obligations and punished refusals/denied free departure; personal involuntary blood feeding and permitting household predation; ordered abductions and confinement of resisting dependents beyond the two actually released D335; permitted captive use in magical trials knowingly without consent; authorized punitive killings including witnesses threatening her interests. Grounds: long-arc-two-antagonists-dm-only.md @7a2976cc91e6921afb5a626027fb1aa1de6e5223 lines129–145, ashen-regency-field-operations-dm-only.md @409bf7637ccdfeeccf211edb5f3bc9231554a212 lines82–100, actual D334 levy confession @e35123dbd28e5d57ac02f7972c06c5792ccc1711, D334–335 actual release and D407 limited trial. Disclosure is her testimony and admission of established culpability, not full victim register, invented exact historical totals, unnamed new incident with date/location, specific secret partner identity, current captive count, confession to all unrelated crimes or absolution. She acknowledges one of two dependent communities has had a limited voluntary pilot, second not established under same terms, cannot honestly certify all abuses ceased. She says no reliable complete tally of deaths to give here; some records/witnesses can substantiate harm, but records may not capture all victims. She voluntarily offers to open her own records to a meaningful review, permit victims to speak freely if they choose, account for captives and restitution and cease remaining coerced feeding/labor/retention; this is her present intent/offer, not already executed orders, releases, payments, universal reformation or V acceptance. She refuses to use prior companionship or attraction to claim forgiveness. No new recipient details, secret faction title, specific active rituals, named victims or extraordinary powers revealed. No actual dispatch, reform implementation, new resources, travel, roll, rest or payment; both remain unarmed at archive with weapons and horse outside in escort's custody. Daylight shelter/key exchange/steward contact still pending. Helm1/3 HP54/54 LR0/6 unchanged. Await V response; full owner reconciliation pending.",
+        "before": "V knows broad peer predation and Caul culpability, invitation cancellation offered.",
+        "after": "V retains meetings and learns more explicit categories of Caul's actual wrongdoing; she offers accounting and restitution without confirmed execution. No new costs, resource use or other action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 610,
+      "chunk_index": 474,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ATONEMENT-ACCOUNTABILITY-PROPOSAL-001.json",
+      "source_blob": "b8598f9bf35f5ada3a81557a1f54d8bd574faa01",
+      "request_id": "PLAY-REC-D410-CAUL-ATONEMENT-ACCOUNTABILITY-PROPOSAL-001",
+      "source_checkpoint": "D410-2145-VAISHNAVI-SEAT-CAUL-CONFESSION-V-DECISION-001",
+      "destination_checkpoint": "D410-2149-VAISHNAVI-SEAT-CAUL-ATONEMENT-PROPOSAL-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-ATONEMENT-ACCOUNTABILITY-PROPOSAL-001",
+        "accepted": true,
+        "evidence": "Exact V question 'it sounds like you need to be punished. What do you think you need to do to be resolved of your sins? Should I punish you?' D410~21:45–21:49 on sound footing in ancestral-seat record chamber. V asks for Ysendre's judgment about atonement and punishment, not an actual sentence, coercion, attack, sexual act, forgiveness or order to pay. Ysendre acknowledges culpability and argues that meaningful atonement must protect and repair harm to victims at real cost to her, not merely personal suffering or a gesture satisfying V. She voluntarily proposes an unconditional personal cessation of unwilling feeding and further predation, ending all remaining compulsory blood/labor/retention in her holdings, accounting for and releasing any persons unlawfully held under her authority without conditions, opening her records to independent scrutiny with voluntary victim participation, returning wrongfully taken property and compensating survivors/families out of her own actual resources, and accepting scrutiny of her right to govern, including loss of authority where warranted. She acknowledges killings cannot be erased or forgiveness bought and that V's personal favor cannot absolve crimes against others. She welcomes V holding her to measurable obligations and consequences, but does not give him unlimited personal punitive authority or consent to physical punishment, torture, execution, forced intimacy or a predetermined sentence; she retains her independent judgment and survival interests. Proposals build directly on D410 confession @5177dbac5f9b3ba002b8c038df2bf836f37a24e8 and D407 actual limited reform trial, not retroactive evidence of changes. No actual orders to remote staff, prisoner releases, ledger audit, identified victim count, compensation, forfeiture, new judicial jurisdiction or institutional abolition yet; no claim all existing abuses already ceased or independent review accepted by others. Specific obligations, resources, lawful authority and actual delivery/implementation remain to be resolved if pursued. Both prior peer invitations remain pending. No dice, travel, expenditure, rest, weapon retrieval or mechanical change. V and Ysendre remain unarmed at the record chamber; escort holds arms and horse outside, daylight shelter and key exchange unresolved; HP54/54 helm1/3 LR0/6 unchanged. Await V's next response. Earlier full owner reconciliation pending.",
+        "before": "Caul confessed past wrongdoing and offered reform/accounting; V has imposed no sentence.",
+        "after": "Caul proposes concrete costly atonement and accepts accountability while retaining personal agency; no sentence or reform implementation established.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 611,
+      "chunk_index": 475,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ATONEMENT-APPROVED-FLIRTATION-001.json",
+      "source_blob": "7b845d13727ab0c02f13caed4a22c788a5a91b64",
+      "request_id": "PLAY-REC-D410-CAUL-ATONEMENT-APPROVED-FLIRTATION-001",
+      "source_checkpoint": "D410-2149-VAISHNAVI-SEAT-CAUL-ATONEMENT-PROPOSAL-V-DECISION-001",
+      "destination_checkpoint": "D410-2151-VAISHNAVI-SEAT-CAUL-ATONEMENT-APPROVED-FLIRTATION-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-ATONEMENT-APPROVED-FLIRTATION-001",
+        "accepted": true,
+        "evidence": "Exact V speech/action: 'that’s a good plan\n\nbut you’ve been a bad girl\nAs I approach her in a sexy manner\nI put my fingers under her chin and lift it up\nWith sexual innuendo, I say to her\nHow would you like me to punish you?' D410~21:49–21:51, on sound footing in ancestral-seat record chamber. V approves Ysendre's own proposed atonement plan. Ysendre voluntarily confirms she intends to implement it and will direct her own castellan upon actual communication; approval is not forgiveness, adjudication of criminal liability, blanket authority, expenditure from V or completed restitution/release/reform. Her earlier commitment to stop personal predation stands; no remote orders yet or assumed outcome. V approaches flirtatiously and lifts her chin; adult Ysendre willingly accepts that touch, responds with reciprocal teasing smile, hand on his chest, and distinguishes consensual romance from accountability for her crimes. She is open to a kiss if V wishes, but does not offer physical punishment, coercion, forced intimacy or exchange of sexual favors for forgiveness. No kiss or additional V action assumed. Her attraction and independent judgment remain genuine; no magical Charm or other ability use. Both peer invitations remain pending actual replies. No roll, expense, travel, rest, resource change, shelter, key exchange or recovery. Both remain unarmed at safe record-chamber footing, escort holds their arms and V's horse outside, HP54/54 helm1/3 LR0/6 and prior affairs unchanged. Await V response; full owner reconciliation pending.",
+        "before": "Caul proposed accountability and restitution; V response pending.",
+        "after": "V approves plan, initiates flirtation, Caul willingly reciprocates and maintains independent boundaries. Implementation still pending actual orders and work; no mechanical change.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 612,
+      "chunk_index": 476,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-CONSENSUAL-KISS-BOUNDARY-001.json",
+      "source_blob": "99665b7e634f569c520f9a33d8fa63de6085e6b8",
+      "request_id": "PLAY-REC-D410-CAUL-CONSENSUAL-KISS-BOUNDARY-001",
+      "source_checkpoint": "D410-2151-VAISHNAVI-SEAT-CAUL-ATONEMENT-APPROVED-FLIRTATION-V-DECISION-001",
+      "destination_checkpoint": "D410-2152-VAISHNAVI-SEAT-CAUL-KISS-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-CONSENSUAL-KISS-BOUNDARY-001",
+        "accepted": true,
+        "evidence": "Exact V declared action: 'I grip the back of her neck and bring her in violently in a violent kiss'. D410~21:51–21:52, safe record chamber at Vaishnavi ancestral seat. Ysendre had explicitly welcomed a consensual kiss in preceding exchange, not force or physical punishment. As V attempts forceful approach she catches his wrist and states her boundary, 'Passion, darling. Not force.' She independently chooses to close the distance and kisses him, draws back and states preference for desire rather than conquest. Brief mutual romantic contact only; no injury, forced sexual act, extended intimacy, commitment, ability use, Charm, attack roll or additional V action assumed. Her moral accountability and intended atonement remain separate from romance and unchanged; no forgiveness or implementation inferred. Both unarmed at known safe record chamber footing, escort holds weapons and horse outside, daylight shelter/key exchange/steward contact unresolved. All resources unchanged. Await V response; earlier owner reconciliation pending.",
+        "before": "Caul invites consensual kiss.",
+        "after": "Caul declines force, chooses brief kiss and draws back; no other changes.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 613,
+      "chunk_index": 477,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-GARDEN-EVENING-RETURN-EXTERIOR-001.json",
+      "source_blob": "4ad105a1ba425506df3fe0549a3cd92b278a724b",
+      "request_id": "PLAY-REC-D410-CAUL-GARDEN-EVENING-RETURN-EXTERIOR-001",
+      "source_checkpoint": "D410-2152-VAISHNAVI-SEAT-CAUL-KISS-V-DECISION-001",
+      "destination_checkpoint": "D410-2345-VAISHNAVI-SEAT-EXTERIOR-AFTER-CAUL-EVENING-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-GARDEN-EVENING-RETURN-EXTERIOR-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'spend the rest of the time doing whatever she wants' accepts ordinary mutually willing companionship for the remainder of the evening, not blanket delegation of V expenditure, combat, teleport charges, or other consequential choices. D410~21:52–23:45, Ysendre chooses to leave record chamber by previously surveyed sound west/north footing and spend quiet time together on safe ground in familiar garden, sharing affection and conversation about already established court recollections; no specific new historical event, hidden clue, intimacy beyond ordinary affectionate companionship, binding romantic commitment or V speech invented. She rests head against V's shoulder, expresses pleasure in their time and thanks him for bringing her. Before midnight she chooses to return with V unarmed through established main gate; two original Stone Defenders remain at posts and permit passage, no damage or change. At exterior cistern willing escort returns actual inherited silver sword and Galepierce to V, and Ysendre receives her own ordinary arms; V's horse remains safe in exterior custody. No new coin, charge, rations or feed consumption; D410 feed provided by manor before departure, packed6 remains. No qualifying overnight or intentional Short Rest completed (social time/ordinary movement, no motionless duration), LR0/6. D410~23:45 she acknowledges ruin has no established certified suitable daylight shelter, suggests arrange protected shelter or depart before sunrise. She asks V to decide any further teleport or other consequential travel, no automatic charge spent, no invented safe roof/tent, no forced sunrise exposure. V HP54/54 helm1/3 all other pools unchanged, personal purse2340gp6sp6cp, both stone counts Tamsin0 Meret1. Current seat key valid original through523, no genuine alternate physical exchange established yet. No new steward report, completed repair, atonement orders, peer reply, Wayfarer communication or new day. Both remain at exterior with escort and horse; V next decision about overnight arrangements/further visit. Earlier full owner reconciliation pending.",
+        "before": "Both unarmed inside record chamber, escort holds weapons and horse.",
+        "after": "Evening companionship completed, both exit peacefully and retrieve weapons; outside before midnight with horse and escort. Await safe daylight arrangements.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 614,
+      "chunk_index": 478,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-MANOR-RETURN-ANCHOR-OFFER-001.json",
+      "source_blob": "b8714b067bce3e07c6494ca6028b79933b7037b9",
+      "request_id": "PLAY-REC-D410-CAUL-MANOR-RETURN-ANCHOR-OFFER-001",
+      "source_checkpoint": "D410-2345-VAISHNAVI-SEAT-EXTERIOR-AFTER-CAUL-EVENING-V-DECISION-001",
+      "destination_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D410-CAUL-MANOR-RETURN-ANCHOR-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact V offer: 'I can teleport back to your home is you have your key. Unless there is somewhere else you'd like to go that you have an anchor of'. D410~23:45–23:46, exterior cistern of Vaishnavi ancestral seat. Ysendre independently prefers return to her manor to resume personal atonement and household duties. She presents the already carried ordinary lantern, actually brought from her manor on D410 in arrival record PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-EVENING-TELEPORT-ARRIVAL-001 @34358fe4be2bff9cb07c9ba2de045cff37c3a9c3 and used on actual tour. Under established 2014 associated-object teleport rule this is a valid recently removed object for her familiar manor; removal D410, expiry D590, currently her custody, not a V-owned estate key, permanent gift, new acquisition, or prior mansion key retroactively invented. She and existing willing escort favor home, offers V ordinary guest hospitality thereafter. Conditional offer of transport does not yet explicitly choose expenditure of V's last charge using this alternative anchor; pause before any cast. V may choose to teleport V+Ysendre+veteran+horse to familiar manor courtyard after dark with associated object, one charge if chosen; no forced cast, travel or splitting party. Original carried ancestral seat key remains valid through D523, no alternate spare physically verified or exchanged. No new expense, gear transfer, rest, damage, recharge, remote messages, peer responses, or estate work outcomes. V HP54/54 helm1/3 LR0/6 feed6 purse2340gp6sp6cp all other resources unchanged. Await V's decision.",
+        "before": "At seat exterior considering daylight shelter or departure, no verified manor key.",
+        "after": "Ysendre prefers return home and presents actual D410 lantern as associated object; awaiting V's choice before last charge is spent.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 615,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D405-SOUD-WESTERN-RETURNS-DISCRETIONARY-HOLD-001",
+        "accepted": true,
+        "evidence": "PRIVATE retrospective resolution in already accepted D404–407 elapsed interval: at her established logistics command Commissioner Soud reviews expected returns against the reports and allocations she actually controls. In absence of a corroborating return for the disrupted western channel, she withholds further discretionary allocation to that channel and directs that any new allocation require a reconciled return. This is her own administrative decision, not a claim she knows V or the watch evidence, a newly established route, precise missing sum, recovered asset, named courier or delivered external report. No opposition roll or material resource transfer is asserted.",
+        "before": "Unresolved local returns and no verified personal receipt.",
+        "after": "Further discretionary allocation to the unaccounted channel held; finite existing resources unchanged.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 616,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D405-MARA-SCOPE-DESK-PREPARATION-001",
+        "accepted": true,
+        "evidence": "PRIVATE: during actual D404–407 Caereth stay, Mara reviews her authorized folio copy against the route account she already holds, makes the provisional distinction between exterior documentation and interior work, and chooses not to send civilian crew before Huw's actual return. No novel finding, dispatched crew, new spend or safety certification.",
+        "before": "Conditional assignments pending route report.",
+        "after": "Written provisional scope retained; awaiting Huw.",
+        "owner_paths": [
+          "data/npcs/events.csv",
+          "data/npcs/schemes.csv",
+          "campaign/continuity/quests.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 617,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D406-ELARA-RETHWYN-TRADE-CONSULTATION-001",
+        "accepted": true,
+        "evidence": "PRIVATE to Elara and household: in Caereth during verified downtime, Elara consults her own household trade representative about practical effects of frontier escort obligations. She adopts a Rethwyn-only working position favoring dependable protection and avoiding compulsory uncompensated escort obligations on carriers. No shared three-house mandate, council audience, changed law, new funds or message to V; no uncertain external agreement assumed.",
+        "before": "Limited recognition and promised consultation, no dated appointment.",
+        "after": "Rethwyn working position ready for actual relevant notice; other houses remain independent.",
+        "owner_paths": [
+          "data/npcs/events.csv",
+          "data/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 618,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D406-CHANCELLOR-ATTESTATION-REVIEW-001",
+        "accepted": true,
+        "evidence": "PRIVATE retrospective action: the Chancellor examines the old attestations already accessible at his own court and decides that uncorroborated claims will not receive his endorsement; he prepares a request for independent corroboration before any binding attempt. No invented identifiable heir, new victim, named oath, physical ritual, receipt of Caul's later D408 invitation, effect, additional apparatus, or verified witness access. The review is a deliberate choice using established resources, not an uncertain successful magical test.",
+        "before": "Fixed objective with untested working; no contemporary identification.",
+        "after": "Pursuit narrowed to corroboration; no binding attempted.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 619,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D408-VEYT-BOUNDED-SUPPLY-RETURN-REQUEST-001",
+        "accepted": true,
+        "evidence": "PRIVATE retrospective action: Director Veyt uses her existing Directorate office and correspondence channel to issue a narrowly scoped internal request for one actual military supply return and an independently held counterpart. She directs comparison before asking for wider screening. Issuing the request is within her authority; no response, named accused, arrest, proof, delivered brief to Vask, additional budget or increase in authority.",
+        "before": "Prepared screening proposal and institutional opposition.",
+        "after": "Specific record request issued; external response pending.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 620,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D409-KORR-STAFFING-IMPACT-REQUEST-001",
+        "accepted": true,
+        "evidence": "PRIVATE retrospective action: Marshal Korr directs an existing supply officer within his field command to document what duties went uncovered following the known removal of experienced officers and to preserve the underlying returns. No reinstatement order, response, named new officer, finding, accusation, released prisoner or external delivery is assumed.",
+        "before": "Known removals, demand for review, no new release.",
+        "after": "Internal reconstruction requested; review dependent on actual evidence.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 621,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D409-SURGEON-WORKROOM-INVENTORY-DIRECTION-001",
+        "accepted": true,
+        "evidence": "PRIVATE retrospective action: in the fixed restricted workroom the Surgeon directs the two already established apprentices to account for existing stock and separates demonstrable work from claims he cannot support. Chooses to defer a new patron's promise until a credible inventory and terms exist; no invented stock totals, patron, captive, supply, rite, successful experiment or extra expense.",
+        "before": "Finite existing workroom; no new patron or subject.",
+        "after": "Inventory ordered, patronage offer limited pending actual report.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 622,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D410-PELL-COUNTERPART-REVIEW-HOLDS-CLAIM-001",
+        "accepted": true,
+        "evidence": "PRIVATE retrospective action: Pell examines his existing signed counterpart and elects not to voluntarily disclose his beneficial carrier stake or initiate a correction at this time, intending to defend the entries if challenged. He neither changes another person's claim nor convenes a hearing. No new withdrawal, public finding, franchise award or contact with Cirren.",
+        "before": "Existing private conflict and signed withdrawals.",
+        "after": "Chooses concealment and defense; waits for actual notice or challenge.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 623,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D410-V-CAUL-MANOR-RETURN-TELEPORT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Teleport to Ysendre's home and stay for 3 days.' D410~23:46. V, Ysendre, her willing mortal veteran escort and V's willing horse within 10ft; V spends last attuned helm charge. Valid associated object is Ysendre's actual lantern removed from manor D410 and in her custody (valid through D590 while away), destination familiar accessible manor courtyard, 2014 on-target 1–100. Actual visible Python secrets receipt defd68ab4de54da0da7bdcd797bfd172 d10029. All four arrive safely in courtyard at night, no gear or ownership transfer, lantern returned with Ysendre to her own manor (not V's carried key), no extra mount, injury, fee, or arrival mishap. V retains sword/Galepierce, seat key through D523, packed feed6 and purse2340gp6sp6cp. Ordinary guest quarters and stabling accepted under her existing invitation. No new V speech or consequential commitment.",
+        "before": "D410~23:46 seat exterior, helm1/3.",
+        "after": "D410~23:46 manor courtyard, helm0/3, all four safe.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 624,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D411-WAYFARER-INITIAL-WORK-SCOPE-001",
+        "accepted": true,
+        "evidence": "PRIVATE distant expedition: Gethin and Mara begin actual nonintrusive inspection from established exterior A and documented dry C-D route, brief the crew to keep the drain open, avoid sump, broken bridge and deeper freight areas, place existing guards/watch within established authority and restrict heavy loading until an actual structural assessment warrants it. Mara assigns ordinary documentation of accessible approaches and existing folio/room features, not a novel historical conclusion or new clearance. No extra hiring, supplies purchase, excavation, hazardous entry, enemy activation or automatic final deed. Three days' ordinary bounded work proceed with existing crew without engaging residual creatures.",
+        "before": "Crew arrived D410, no field work begun.",
+        "after": "Initial measured-scope work underway; no load-bearing acceptance or new discovery.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 625,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D411-CAUL-ACCOUNTABILITY-ORDERS-MANOR-001",
+        "accepted": true,
+        "evidence": "Ysendre, acting independently on her D410 atonement commitment, takes her castellan into confidence regarding implementation only. At her manor she issues written orders to her own household officers suspending coercive blood and labor demands under her authority, directs a complete review of confinement and tribute records and an inventory of people presently held, orders that people found unlawfully held be released without extracting payment or service, and begins preparing voluntary victim testimony and compensation review from her own resources. She instructs her castellan to convey the suspension to the second existing dependent community and to find an independent healer willing to discuss safe freely revocable donor terms. Manor household receives actual instruction; downstream arrival, specific captive count, actual release, community compliance, healer acceptance, restitution amount, completed reform and any fee remain unverified. No V spending, imposed duty, disclosure of V's confidences, or legal sentence.",
+        "before": "Approved personal atonement proposal; only one limited pilot previously evidenced.",
+        "after": "Own household orders issued and locally received; downstream implementation/independent review pending.",
+        "owner_paths": [
+          "data/npcs/events.csv",
+          "data/npcs/schemes.csv",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 626,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D412-OREN-DRY-GAUGE-REVIEW-001",
+        "accepted": true,
+        "evidence": "PRIVATE independent scholarly action: at Harrowdelve Oren reviews the paired gauges in his custody against the already accessible dry local sightlines and notes that the gauges alone do not establish the intent of the missing crew. He marks the assertion in his own working notes as requiring independent corroboration and elects to seek another supervised dry comparison instead of attempting a live powered demonstration. No published retraction, Dena meeting, new physical measurement result, expedition, breach of insulated bays, new discovery or knowledge conveyed to Mara/V.",
+        "before": "Published accusation and existing gauges.",
+        "after": "Privately recognizes limit of current evidence; seeks independent comparison.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 627,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D413-WAYFARER-THREE-DAYS-BOUNDED-WORK-SUPPLIES-001",
+        "accepted": true,
+        "evidence": "PRIVATE remote actual D411–413 three ordinary workdays under D411 bounded instruction and existing 21-day D408–428 project. Thirteen hires accrue 25gp/day x3 =75gp additional wages; cumulative150gp accrued unpaid, prior D410 delivered supply payable153.30gp unchanged, known incurred unpaid total303.30gp before separate hire/staging settlements. Gross project cash745.30gp unchanged pending actual authorized settlement; no duplicate cost against665.30 baseline or personal purse debit. Food for13 hires uses39 of255 original ration-days ->216; Mara/Cirren/Fenar use remaining9 personal ration-days ->0 (ordinary contingency-funded C/F supplemental food may be procured after actual need, no purchase/spend inferred). Six hired animals use18 of108 feed-days ->90; three House horses use9 of12 packed feed-days ->3. C/F three quiet wilderness sheltered wayhouse nights D410→411,411→412,412→413, each1 unit, complete LR at dawn413 from prior3/6. Already full HP/HD and pools remain full; Cirren59/59 AC19 HD7/7 slots4/3/3/1 CD2/2, Fenar68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 THP0 climb40; no new spell, feature, adaptation change or injury. No fourth night at D413 evening. Mara's ordinary documentation and conservative work continues; no new research result, structural clearance, heavy work, safe-water finding, legal deed, field incident or remote communication to V. Three companion horses still there, project independently directed by Mara. Need actual supplemental ration allocation before further days; no automatic new V spending.",
+        "before": "D410 evening, 3/6 LR, 9 companion rations, 255 project rations, 12 horse feed, 108 hired feed,75 wages.",
+        "after": "D413 evening, companions LR complete, 0 companion rations,216 project rations,3 horse feed,90 hired feed,150 wages; project unchanged scope.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "prep/dm-only/npcs/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 628,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D413-CAUL-ACCOUNTABILITY-FIRST-FOLLOWUP-001",
+        "accepted": true,
+        "evidence": "Ysendre checks with her own castellan on the instructions already given: household work is being organized, but verified victim accounting, downstream implementation and independent healer acceptance still require evidence. She retains responsibility and tells V, in substance, that she has ordered an end to compulsory demands under her authority and begun accounting; that she cannot yet tell him everyone is free or every order obeyed. She does not ask V to choose a punishment, spend or promise support. Peer introductions remain outgoing D408 letters; no verified reply has reached her manor by this pause, no remote whereabouts or assent inferred.",
+        "before": "Orders locally received; actual results pending.",
+        "after": "Actual limited report to V; no completion claim; follow-up dependent on concrete evidence.",
+        "owner_paths": [
+          "data/npcs/events.csv",
+          "data/npcs/schemes.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 629,
+      "chunk_index": 479,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json",
+      "source_blob": "f49486c9b47cededddfe7d93b5ab6140e78ad3b0",
+      "request_id": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001",
+      "source_checkpoint": "D410-2346-VAISHNAVI-SEAT-CAUL-MANOR-RETURN-ANCHOR-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D413-V-CAUL-MANOR-THREE-DAY-STAY-LONGREST-001",
+        "accepted": true,
+        "evidence": "Exact authorized stay from arrival D410~23:46 to D413~23:46 (three elapsed days). Ysendre honors protected established guest quarters, ordinary conversation/companionship and horse care without charge. Quiet qualifying nights D410→411,411→412,412→413 weighted2+2+2 complete one LR dawn413; no extra fourth overnight. Full V HP54/54 AC19 HD8/8 (5d8+3d10), MP8/8, Sup4/4 d8, Psi6/6 d6, AS1/1 SW1/1 PastLife3/3 PsiRecovery1/1 freeWhispers1/1; no unnecessary pre-rest use. Actual visible receipt defd68ab4de54da0da7bdcd797bfd172 d3=3, helm0→3/3 at eligible completed LR. Both sending-stone pairs refresh, routine D413 V/Tamsin check-in consumes one shared use under standing instruction (Tamsin0/1, Meret1/1); no unverified estate report or invented material news. V horse receives hosted fodder/stabling, packed feed6 intact, purse2340gp6sp6cp unchanged; no additional vows, forced intimacy, new secrets, payment, travel, further cast, or departure. Caul conducts her own household business; V's stay ends at late evening D413, next action open. No received peer reply/appointment at manor, no known V receipt of Ossent/Caereth message. Other remote actions remain private unless actual communication. Earlier owner sync backlog and unverified estate reconciliation remain; do not treat owner D325 as latest play.",
+        "before": "D410 after teleport, helm0/3 LR0/6.",
+        "after": "D413 23:46 protected stay complete, helm3/3 LR0/6, V full, next choice.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 630,
+      "chunk_index": 480,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-CORRECTED-001.json",
+      "source_blob": "a529b60fccbcf0ef657b2a59908141104bf2bc58",
+      "request_id": "PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-CORRECTED-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-THREE-DAY-STAY-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-GORSE-REGIONAL-ADVENTURE-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact V asks 'Ysendre, before I leave, I want to know there is anything I can help you with within your region? You must have enemies, with the power you've accumulated'. At the existing fireside conversation late D413, Ysendre identifies personal enemies and an actual actionable regional lead: Mother Gorse, leader of three witches she has known as dangerous independent rivals in the western wooded uplands, occupying a disused hunting lodge on a separate ridge reached by an approximately eight-mile broken hill path from her manor (not on the established tower/ancestral-seat approaches). She says she negotiated a noninterference boundary with the women years ago, tolerated their coercive bargains outside her own protected dependents, and personally saw an adult debtor held against their will at the lodge during a past visit. She accepts her own culpability for tolerating this. She cannot confirm who is presently there, exact current numbers, or guilt of every person there. Her objective is to learn whether the witches still confine people, free actual unwilling captives if possible, and end predation without merely transferring control to her. She offers to provide directions and ordinary firsthand particulars now, not an imposed oath or an order to assassinate her rivals. V can take the lead, ask more, approach witnesses, investigate in daylight with companions or decline. She does not claim regional jurisdiction over the lodge, no definite payment offered or demanded, no new prisoner release or alliance, no new letters or expenditure. No physical route sketch transferred, no travel or attack; V next decision. This is newly introduced authored regional background and Caul's attributed testimony, not a recovered earlier played encounter.",
+        "before": "V and Ysendre in manor; no specific Mother Gorse lead known to V.",
+        "after": "Ysendre discloses old rivalry, past detention and an offered independent investigation; V has not accepted or departed.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-orath-regional-arcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 631,
+      "chunk_index": 481,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-BRIAR-LODGE-800GP-PROVISIONAL-QUOTE-001.json",
+      "source_blob": "20bbd202369cd06a02f9d9ef29d427e770c06a95",
+      "request_id": "PLAY-REC-D413-CAUL-BRIAR-LODGE-800GP-PROVISIONAL-QUOTE-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-GORSE-REGIONAL-ADVENTURE-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-PROVISIONAL-QUOTE-V-DECISION-001",
+      "event": {
+        "event_id": "D413-CAUL-BRIAR-LODGE-PROVISIONAL-800GP-QUOTE-001",
+        "accepted": true,
+        "evidence": "Exact V: 'And payment? I dont risk death for free on principle.' Ysendre respects V's professional principle and voluntarily proposes 800gp total whole-party compensation from her own lawful private discretionary manor funds, 200gp upon substantiated investigation and safe liberation of any actual unwilling captives within reach (if no captivity exists, credible verification of absence suffices for this stage), 600gp additional upon demonstrated durable end to the coven's predatory confinement/bargains, by any genuine effective method, no kill-only condition. If both achieved together both earned once. She offers ordinary manor hospitality and supplies already available, not open-ended reimbursement. Specific cash quote provisional pending castellan's verification of actual unencumbered liquid private funds after household obligations, existing commitments and victim restitution provisions. Established manor, surviving dependents and prior 20gp voluntary wages evidence some private means, not proof of 800gp free cash; former tower revenues/assets unavailable and V/House/estate funds prohibited. Caul will handle verification herself before asking V to commit or depart under these terms; no guaranteed cash, fabricated balances, new funded escrow, payment or advanced time. Offer only, no acceptance, fee, treasure allocation, recruitment, travel, new knowledge of witches, spell or resource change. No negotiation roll because V asks for initial price rather than a contested counteroffer. V remains late D413 at manor, next choice open.",
+        "before": "Regional investigation offered without price; V uncommitted.",
+        "after": "Provisional whole-party 800gp fee and partial/full milestones proposed; funding verification and player acceptance pending, no transfer.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 632,
+      "chunk_index": 482,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-BRIAR-LODGE-1400GP-NEGOTIATED-QUOTE-001.json",
+      "source_blob": "70802eb25f61de5fcd477e8e335133cc49fb6c9b",
+      "request_id": "PLAY-REC-D413-CAUL-BRIAR-LODGE-1400GP-NEGOTIATED-QUOTE-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-PROVISIONAL-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "event": {
+        "event_id": "D413-CAUL-BRIAR-LODGE-1400GP-NEGOTIATED-QUOTE-001",
+        "accepted": true,
+        "evidence": "Exact V counterargument: 'A lady with her own domain, avoiding these witches for so long... we both know you can do better for the trouble they present'. Ysendre recognizes the value of ending a longstanding independent threat and the danger to V's party; the prior 800gp offer stays available on failure. Predeclared before visible RNG: Persuasion +6 proficient, +1 Luckstone; no eligible present allied helper (Ysendre is counterparty), normal d20; total >=13 provisional1000gp, >=18 provisional1200gp, >=23 provisional1400gp. Actual visible Python secrets receipt 41db16c115a30fc0440546c812f6f5ee: d20 face19 +7=26, meets highest DC23. She voluntarily revises proposed whole-party fee to1400gp, split350gp for substantiated investigation and safe liberation of actual unwilling captives within reach (or verified absence of captivity), additional1050gp for demonstrated durable end to predatory confinement/bargains by any genuinely effective means, both milestones payable once if achieved together. Existing hospitality and available ordinary provisions unchanged. Funding remains explicitly provisional, payable solely from verified unencumbered lawful private manor funds after household obligations, existing commitments and victim restitution provisions; she undertakes to have castellan confirm capacity before V commits. No evidence of exact private reserve or cash verification yet, no funds of V, tower or House estate, no actual transfer or signed contract, no commitment to unaffordable amount, no new advance, no treasure entitlement. No limited feature used. No travel, rest, time skip, new knowledge transfer or additional resource change. V remains at manor late D413 awaiting reply.",
+        "before": "Provisional800gp offer; player uncommitted.",
+        "after": "Negotiated provisional1400gp fee,350/1050 milestones; actual funding and acceptance pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 633,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D413-V-BRIAR-LODGE-CONDITIONAL-COMMISSION-ACCEPTANCE-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Consider it done once I gather my party. Will be back in a few weeks. I take a small trinket from her home and ride off to Orsaven.' V accepts the intended Briar Lodge undertaking after gathering willing companions, under the existing negotiated provisional 1400gp whole-party quote (350gp substantiated inquiry and release of actual unwilling captives within reach or verified absence, 1050gp durable end to predatory practices), subject to previously disclosed verification of Ysendre's lawful unencumbered private means net of obligations/restitution before hazardous work. She accepts the intention and approximate return, promises to have her castellan check the funds; no fixed return date, unconditional funded contract, advance, payment, escrow, troop or companion assent, mandatory killing, or V authority to spend third-party resources. She gives ordinary directions to the separately located ridge/lodge as already offered; no new victim knowledge or guaranteed enemy identity/location. No newly revealed hidden fact or immediate pursuit.",
+        "before": "V considering negotiated conditional quote.",
+        "after": "V intends to perform commission after regrouping; funding remains pending, no deadline or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 634,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D413-CAUL-MANOR-BRONZE-ROSE-ANCHOR-TRANSFER-001",
+        "accepted": true,
+        "evidence": "With V requesting a small trinket before departing, Ysendre willingly gives him a small ordinary bronze rose paperweight from her own manor writing table. Mundane and pocketable, no magic property, fee or other ownership claim. Physical origin and consenting custody transfer directly evidenced in this newly played scene. V carries it when leaving manor D413~23:55; valid legacy 2014 associated object for Caul manor through D593 (180 campaign days), safe familiar courtyard destination when eligible. Ysendre's previously carried lantern stays at manor. No teleport cast or charge consumed.",
+        "before": "No V-owned Caul manor anchor; lantern in Ysendre custody.",
+        "after": "V carries bronze rose anchor removed D413, expires D593.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 635,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D414-V-CAUL-TO-WESTERN-TOWER-QUIET-RIDE-001",
+        "accepted": true,
+        "evidence": "V rides out just before midnight D413~23:55, with healthy familiar horse. Entire 54-mile manor→Orsaven leg: 12 rough miles manor to tower, 6 rough from tower to western trade road and 36 ordinary road miles to Orsaven, normal pace 12 rough/24 road miles per eight hours; intended three travel days, cap floor(0.7×3)=2 random encounter days, no consecutive prior encounter on this leg. D414 remote upland overland threshold01–40, actual visible d10077 quiet. Actual existing fallen trunk on tower/manor path still obstructs main route; V uses previously traversed safe uphill walking bypass with horse, approximately25min, no new uncertain task or damage. Arrival at staffed Western Customs Tower around D41408:20, ordinary rest/stabling opportunity under existing House authority. Daily packed horse-feed6→5; V Reborn no ration. No teleport, purchase, estate title or financial update, and no extra forced-march hour.",
+        "before": "Caul manor with horse, feed6, LR0/6.",
+        "after": "Tower reached with horse safely, feed5, no encounter.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 636,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D414-SEAT-RESTORATION-REVIEW-HELD-OWNER-EVIDENCE-001",
+        "accepted": true,
+        "evidence": "No new installation/test/deed event is accepted. Hessa's D404 accepted 16gp inlet scope and D401 annotated registry return are already documented; actual delivery, available shared funding leg, work and response are unverified in estate owner (latest cutoff D404). Do not interpret missing posts as actual refusal/failure or prevent competent delegated work. Hold new acceptance/charge assertions only until specialist evidence, revisit D420 or actual estate result. V does not ask for or receive new material estate report during tower transit.",
+        "before": "D413 outstanding verification.",
+        "after": "No newly evidenced result; dependent claim/charge still held.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 637,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D414-WAYFARER-STRUCTURAL-LIGHT-WORK-ASSESSMENT-001",
+        "accepted": true,
+        "evidence": "PRIVATE remote development, not communicated to V: at D41409:00 Gethin with Dagna's meaningful measured-line assistance makes bounded test of the previously cleared dry archive work surface for light survey equipment only, predeclared advantage +3 DC13. Actual visible receipt adac08a9fb3f90197f46eb84e72030d0 faces12,9, keep12+3=15 success. Establish safe placement for light nonintrusive equipment on assessed surface only; no certification for heavy work, unsafe bridge, sump, deeper freight cavern, new access, whole station, or changed surviving creature roster. Mara directs measured room/route sketches and catalogue of accessible physical features; D414–415 completed routine duties, D416 work in progress at15:30. No novel historical conclusion, new artifact, final deed or extra hazard resolution. Existing finite crew, guard and exclusion instructions continue. Mara uses existing project provisions to sustain all16 people (13 hires and three companions), allocates 48 ration-days D414–416, 216→168. Companion horse packed3 feed consumed D414,0 thereafter; hired/project feed covers six hired animals D414–416=18 and three companions' horses D415–416=6, 90→66. Healthy animals, no forced deprivation. Under authorized project contingency she directs existing transport lead to seek extra24 ration-days and42 feed-days through established roadhead supply channels, indicative campaign rates5sp/5cp =14.10gp within80 contingency; no actual supplier assent, delivered supply, new debit or V purse spending. Need receipt before posting purchases. Two full duty days D414/415 accrue50gp wages, prior150→200 unpaid; D416 full workday not yet closed. Gross project cash745.30gp unchanged; previously delivered supplies153.30gp payable, plus200gp wage obligations before actual hire settlement, no duplicate charges. C/F remain full after D413 LR, quiet D413–416 nights three wilderness units, no damage or significant feature expenditure, no new completed LR. Next scoped work and provisioning check D41709:00, earlier actual supply signal. No V knowledge of these remote events.",
+        "before": "D413 bounded work began, structural assessment pending, personal rations0, 3 horse feed, project216 rations/90 feed.",
+        "after": "Light work assessment succeeds; ordinary measured survey progresses and provisioning requisition directed, no further access.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/events.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 638,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D415-V-WESTERN-TOWER-ANCHOR-ROTATED-DEPARTURE-001",
+        "accepted": true,
+        "evidence": "Occupied staffed tower offers ordinary no-fee rest; D414→415 one uninterrupted wilderness-weighted night under existing explicit tower classification (D335 precedent), LR0→1/6, no encounter camping check inside genuinely secured tower. Voss confirms alternate ordinary local Tower key A in the existing duty key set (physically returned by V D407), V returns carried Tower key B and takes A under standing physical exchange; leaves Tower D415~07:30, expiry D595 for key A. No new asset or cash transfer, no teleport, Voss handles routine affairs independently. Horse healthy, packed daily feed tracked separately.",
+        "before": "Tower anchor key B expires D587; LR0/6.",
+        "after": "Key A physically rotated on D415 departure; expires D595; LR1/6.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 639,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D415-SOUD-WESTERN-ALLOCATION-REVIEW-001",
+        "accepted": true,
+        "evidence": "PRIVATE: at her existing logistics command Rhelka reviews the previously withheld discretionary allocation. No corroborating western return has been established to her. Instead of launching a new operation she assigns an existing office staff member to reconcile outstanding internal entries before any new western allocation; keeps the unsupported line closed to further discretionary issue. No named courier, enemy identification, external report receipt, new deployment, quantified expenditure or new authority. This is an actual internal priority decision within her means, not automatic knowledge of V. Next review D42212:00 or actual relevant signal.",
+        "before": "D405 allocation held pending reconciled return.",
+        "after": "Existing internal staff tasked with reconciliation, no new field allocation.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/veyr-western-program-field-operations-dm-only.md"
+        ]
+      }
+    },
+    {
+      "sequence": 640,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D415-SURGEON-STOCK-REVIEW-AND-REVISED-OFFER-001",
+        "accepted": true,
+        "evidence": "PRIVATE: the two established apprentices account for existing workroom stock as directed D409; the Surgeon reviews their internal inventory, without asserting exact stock quantities or new acquisitions. He elects to prepare a limited patron proposal based on demonstration of the existing apparatus without new subjects rather than promise proven longevity. Keeps proposal in workroom until actual viable patron contact. No new sponsor, captive, experiment, supernatural result, payment or disclosure. Next review D42215:00 or actual patron/supply signal.",
+        "before": "Existing apprentices previously tasked with stock accounting.",
+        "after": "Inventory reviewed, unsupported promise withheld, bounded draft prepared.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/necromantic-surgeon.md"
+        ]
+      }
+    },
+    {
+      "sequence": 641,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D415-GORSE-COVEN-RETAINS-EXISTING-CAPTIVES-001",
+        "accepted": true,
+        "evidence": "PRIVATE, new adventure's fixed D413 premise: at D415 evening Mother Gorse independently checks the existing locked shed, elects to retain the two existing adult debtors and directs one of her two existing sisters to maintain the ordinary latch/lock and watch arrangements rather than permit free departure. She continues her coercive enterprise within the fixed site. No new victim, injury, death, ward, creature, extra resource, move, magical bargain mechanic, or knowledge of V's intent. No surprise escalation merely because V left. Next private check D422 evening or actual meaningful trigger. Not in current structured scheme table yet; carry in accepted recovery and register only through owner sync, no double review.",
+        "before": "D413 fixed two captives and three hags, V had only historical Caul testimony.",
+        "after": "Two captives remain; existing coven chooses to continue confinement.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/dm-orath-regional-arcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 642,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D415-V-WESTERN-ROAD-QUIET-TRAVEL-CAMP-001",
+        "accepted": true,
+        "evidence": "D41507:30 depart tower, 6 rough miles/4h then12 ordinary trade-road miles/4h along the established 36-mile road to Orsaven. Actual d10057, declared remote/mixed route threshold40, quiet. Reach familiar Silverward track junction about15:30 with 24 road miles remaining, camp on firm ground by western road under prior D336 site precedent. D415 exposed ordinary-road night threshold7, actual d10071 quiet, uninterrupted wilderness night D415→416 adds one LR unit1→2/6. Packed horse feed5→4, V no ration, no purchase. No extra check or encounter.",
+        "before": "Tower departure, feed5 LR1/6.",
+        "after": "Road camp reached and night complete, feed4 LR2/6, 24mi remain.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 643,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D416-VEYT-SUPPLY-INQUIRY-SCOPE-REVIEW-001",
+        "accepted": true,
+        "evidence": "PRIVATE: Veyt reviews her bounded D408 internal request and distinguishes records presently held from the independent counterpart still unverified. Directs her existing office to identify specific gaps rather than classify missing returns as proven misconduct; withholds any new request for wider screening until independent evidence can be compared. Actual internal decision; no named accused, newly received return, court briefing, arrest, finding, additional funds or release. Next review D42310:00 or actual supply-account/directorate-brief signal.",
+        "before": "D408 bounded records request awaiting corroboration.",
+        "after": "Review narrowed to actual records and gaps; no wider screening yet.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/sera-veyt.md"
+        ]
+      }
+    },
+    {
+      "sequence": 644,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D416-CHANCELLOR-ATTESTATION-INDEX-REVIEW-001",
+        "accepted": true,
+        "evidence": "PRIVATE: at D41614:00 the Chancellor organizes the attestations already accessible within his separate record room, separates uncorroborated references from those he is presently willing to cite and declines to sponsor an unverified identity claim until a genuinely accessible corroborator can be approached. He directs preparation of a narrow request for corroboration but no dispatch or new patron/witness access is assumed. No claimed receipt of Caul's D408 invitation, recognition of V, new ritual, subject, discovery, or power. Next review D42314:00 or actual court-attestation/archive-access signal.",
+        "before": "D406 initial review and intent to seek corroboration.",
+        "after": "Actual index review and narrowed claim; outreach remains dependent on real access.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/pale-chancellor.md"
+        ]
+      }
+    },
+    {
+      "sequence": 645,
+      "chunk_index": 483,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json",
+      "source_blob": "447d21800115ba99be65416942495441c9f6b113",
+      "request_id": "PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001",
+      "source_checkpoint": "D413-2346-CAUL-MANOR-BRIAR-LODGE-NEGOTIATED-QUOTE-V-DECISION-001",
+      "destination_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "event": {
+        "event_id": "D416-V-ORSAVEN-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "D41607:30–15:30 follow final24 miles of ordinary trade road toward Orsaven; day threshold15, actual d10037 quiet. Entire three-day leg completed without any random encounter (D41477/40,D41557/40,night71/7,D41637/15), zero of cap2; no encounter categories drawn because no occurrence. Packed horse feed4→3, V Reborn no ration, horse healthy. No inn or stable booking/payment, trade, correspondence inquiry, city audience, guild visit or new magic offer yet. V enters familiar Orsaven late afternoon around D41615:30. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS1/1 SW1/1 PsiRecovery1/1 freeWhispers1/1, helm3/3, LR2/6, Tamsin0/1 Meret1/1, purse2340gp6sp6cp; sword/Galepierce carried. Caul anchor bronze rose valid D593; Tower key A D595; ancestral seat existing key valid D523; no other anchor changes. No automatically received peer replies, crown news, shop order completion or remote expedition knowledge. D413 quote remains pending funding confirmation; no actual 1400gp reward paid. Exact next V decision in Orsaven, no other action chosen.",
+        "before": "24 ordinary road miles remain, feed4 LR2/6.",
+        "after": "Orsaven safely reached, feed3, all other resources unchanged; V decides next action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 646,
+      "chunk_index": 484,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-REFERRAL-ACCESS-CHECK-001.json",
+      "source_blob": "3dd37eafdc26927b9994edbac9ab5610328b1701",
+      "request_id": "PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-REFERRAL-ACCESS-CHECK-001",
+      "source_checkpoint": "D416-1530-ORSAVEN-ARRIVAL-FROM-CAUL-MANOR-V-DECISION-001",
+      "destination_checkpoint": "D416-1620-ORSAVEN-ROYAL-CIRCLE-REFERRAL-KNACK-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-ROYAL-CIRCLE-EXISTENCE-REFERRAL-ACCESS-CHECK-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Get in contact with the court to anchor to Orsaven's teleportation circle'. D416~15:30–16:20: V takes ordinary familiar route to royal receiving offices with his healthy riding horse, presents previously accepted legitimate Ossent court relationship/credentials and requests authorized inspection and learning of a permanent destination circle for future travel. Ordinary attendant accommodates horse in receiving courtyard during contact, no paid stabling, overnight or fee. Prior D326 frontier councillor audience, D347 counterproposal and bounded recovery instruments, D367 evidence custody support direct routine access, not treaty power or diplomatic immunity. The previously met Ossent royal frontier councillor (distinct from Caereth councillor) receives V in familiar outer receiving chamber. New DM-established world fact in actual informed court contact: the Ossent Crown maintains one functioning permanent inbound teleportation circle in a guarded arrival chamber off the palace outer receiving complex in Orsaven. Credible exceptional infrastructure of old royal capital, parallel but independent of established D386 Caereth circle; no precise construction date, network census, current outbound spell capacity, ward mechanics or public service assumed. Preserves D368 failed private scholarly inquiry (no known circle then); no retroactive V knowledge. Councillor confirms existence and explains restricted access and advance coordination; V requests permission to learn sequence, not construction, teleport cast, purchase, disclosure of helm or unrelated secret. Predeclared comparable D386 thresholds: DC12 referral to keeper, DC18 supervised inspection/sequence access. V delegated dice, Persuasion +6 per v-skills.csv, +1 attuned Luckstone, no present eligible companion Help, no Guidance or limited-use ability. Actual user-visible Python secrets batch 0a29fbeed896df06d13ac1b40b0a3524 face6 +7=13; meets referral DC12, misses sequence-access DC18 by5. Councillor offers authorized introduction to duty keeper and says access to sequence requires further assurance, pending immediate player decision on whether to invoke applicable Psi-Bolstered Knack on failed higher tier or accept referral. No automatic additional roll, spent feature, new oath, payment, sequence inspection, learned anchor, physical circle arrival, teleport charge, map pin, rest, or other court news. No guarantee of later access; referral is a genuine available next step, no compulsory quest. All D416 counters unchanged, horse healthy, packed feed3, purse2340gp6sp6cp, helm3/3 LR2/6; V still at court with councillor, companions Wayfarer, no material clock advance past next due NPC review (Caul D41620:30).",
+        "before": "D416 Orsaven arrival; no confirmed local circle or known sequence.",
+        "after": "Officially confirmed functioning royal inbound circle; referral earned, supervised sequence study not yet permitted; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "world/politics/geography-seats.md"
+        ]
+      }
+    },
+    {
+      "sequence": 647,
+      "chunk_index": 485,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001.json",
+      "source_blob": "f88fa48aaa4aae3b99c83f0717e7dc8ae85b7dc5",
+      "request_id": "PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001",
+      "source_checkpoint": "D416-1620-ORSAVEN-ROYAL-CIRCLE-REFERRAL-KNACK-DECISION-001",
+      "destination_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-SEQUENCE-LEARNED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Superiority dice, and knack, and past' authorizes Commanding Presence, Psi-Bolstered Knack and Knowledge from a Past Life on the pending Persuasion check. Before visible RNG, DM states resource-conserving order: Commanding Presence first, Past Life if still short, Knack only if remaining failure; stop on success. Original check total13 vs DC18 from actual preceding receipt. Actual new user-visible Python secrets receipt d540a63fb16e249ffb7786562493d118: Commanding Presence d8 face4, total17, spend one superiority die4→3; Past Life d6 face5, total22, spend one use3→2; DC18 succeeds. Knack unnecessary, not rolled or spent, Psi6/6. No repeated d20, additional limited-use resource or check. Councillor grants supervised inspection and learning of the existing permanent royal inbound circle, not unrestricted palace access or permission for arbitrary travelers. Attendant escorts V to guarded arrival chamber off outer receiving complex; duty keeper verifies completed permanent circle, V studies actual sigil sequence for at least one minute, learns destination CIRCLE-ORSAVEN-CROWN-ARRIVAL-001. It is a known permanent circle for legacy 2014 Teleport, 100% on-target when eligible, subject to actual barriers and security; no portal opened, teleport cast, fee, item transfer, construction, spell service or disclosed helm mechanics. Planned arrivals should be coordinated with palace security as at Caereth; no magical restriction invented, identity verification and onward access remain ordinary. Horse remains in receiving courtyard during visit. V alone learns sequence, no disclosure to distant companions or unrelated people. D416 approximately16:40, V at outer arrival chamber, next choice open. HP54/54 AC19, Sup3/4, PastLife2/3, Psi6/6, MP8/8, HD8/8, all other pools unchanged, helm3/3, purse2340gp6sp6cp, feed3, LR2/6 (ordinary social activity within secure city, no rest completed); no material time advance past next due private review D41620:30. Existing recovery backlog unchanged.",
+        "before": "Original Persuasion13, DC18 not met; Sup4/4 PastLife3/3 Psi6/6.",
+        "after": "Final22 meets DC18; Sup3/4 PastLife2/3 Psi6/6; escorted study granted.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 648,
+      "chunk_index": 485,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001.json",
+      "source_blob": "f88fa48aaa4aae3b99c83f0717e7dc8ae85b7dc5",
+      "request_id": "PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001",
+      "source_checkpoint": "D416-1620-ORSAVEN-ROYAL-CIRCLE-REFERRAL-KNACK-DECISION-001",
+      "destination_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-SEQUENCE-LEARNED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-CROWN-PERMANENT-CIRCLE-SEQUENCE-LEARNED-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Superiority dice, and knack, and past' authorizes Commanding Presence, Psi-Bolstered Knack and Knowledge from a Past Life on the pending Persuasion check. Before visible RNG, DM states resource-conserving order: Commanding Presence first, Past Life if still short, Knack only if remaining failure; stop on success. Original check total13 vs DC18 from actual preceding receipt. Actual new user-visible Python secrets receipt d540a63fb16e249ffb7786562493d118: Commanding Presence d8 face4, total17, spend one superiority die4→3; Past Life d6 face5, total22, spend one use3→2; DC18 succeeds. Knack unnecessary, not rolled or spent, Psi6/6. No repeated d20, additional limited-use resource or check. Councillor grants supervised inspection and learning of the existing permanent royal inbound circle, not unrestricted palace access or permission for arbitrary travelers. Attendant escorts V to guarded arrival chamber off outer receiving complex; duty keeper verifies completed permanent circle, V studies actual sigil sequence for at least one minute, learns destination CIRCLE-ORSAVEN-CROWN-ARRIVAL-001. It is a known permanent circle for legacy 2014 Teleport, 100% on-target when eligible, subject to actual barriers and security; no portal opened, teleport cast, fee, item transfer, construction, spell service or disclosed helm mechanics. Planned arrivals should be coordinated with palace security as at Caereth; no magical restriction invented, identity verification and onward access remain ordinary. Horse remains in receiving courtyard during visit. V alone learns sequence, no disclosure to distant companions or unrelated people. D416 approximately16:40, V at outer arrival chamber, next choice open. HP54/54 AC19, Sup3/4, PastLife2/3, Psi6/6, MP8/8, HD8/8, all other pools unchanged, helm3/3, purse2340gp6sp6cp, feed3, LR2/6 (ordinary social activity within secure city, no rest completed); no material time advance past next due private review D41620:30. Existing recovery backlog unchanged.",
+        "before": "Existence of guarded Orsaven royal arrival circle confirmed; sequence not known.",
+        "after": "V actually studies and learns permanent circle sequence, no spell cast.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "world/politics/geography-seats.md"
+        ]
+      }
+    },
+    {
+      "sequence": 649,
+      "chunk_index": 486,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-V-CIRCLE-ACCESS-KNACK-BEFORE-PAST-LIFE-CORRECTION-001.json",
+      "source_blob": "d53b9f94b7e2c3232742786c9f8250a65531a2f6",
+      "request_id": "PLAY-REC-D416-V-CIRCLE-ACCESS-KNACK-BEFORE-PAST-LIFE-CORRECTION-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-SEQUENCE-LEARNED-V-DECISION-001",
+      "destination_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Exact player correction: 'I would have used knack first before past. same dice so same result.' Player expressly corrects ordering of the already authorized augmentation, retaining the actual existing die faces and final success. Supersedes only resource attribution and ordering in D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001 and corresponding resource captions in D416-ORSAVEN-CROWN-PERMANENT-CIRCLE-SEQUENCE-LEARNED-001. Original Persuasion13/DC18 (d20=6,+7) and original visible batch d540a63fb16e249ffb7786562493d118 remain immutable: Commanding Presence d8 face4 →17, then by explicit player-directed correction reuse the already executed d6 face5 originally labeled Past Life as the Knack contribution (not a fresh tool execution or duplicate RNG receipt), →22/DC18 success. Exactly one Superiority Die remains spent (3/4), one Psi die is expended because Knack converts failure into success (6→5/6), restore the mistakenly charged Past Life use (2→3/3). No new roll, rest, feature activation or passage of time. For future checks where the player has authorized both resources, use Knack before Past Life when eligible, stopping upon success; no new general delegation to spend either resource unasked. Circle sequence learned, palace permission, knowledge, horse custody and all other events/counters unchanged. V at Orsaven outer arrival chamber D416~16:40, next action open.",
+        "before": "Sup3/4, Psi6/6, PastLife2/3; circle learned with total22.",
+        "after": "Sup3/4, Psi5/6, PastLife3/3; same total22 and circle knowledge; corrected ordering for future authorized combined augmentations.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/rules-combat-recovery.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 650,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-WYCHSTONE-HOLD-CONTRACT-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Check for quests here, resupply, then magical items'. D416~16:40–17:15 V retrieves his healthy horse from receiving courtyard, makes ordinary local contract inquiry through survey/trade contacts, and meets the prepared civilian lease claimant for Wychstone Hold. Actual applicant shows old maintenance lease and reports livestock disappearing near abandoned keep and troubling sounds from below. Two grazing households' existing use and rights are acknowledged; no proven cause, species, title or verified physical conditions to V yet. Offer 150gp whole-party from claimant's own finite established design-funded discretionary means (50gp condition survey, additional100gp safe access/durable threat removal or containment); funding basis in prep/dm-only/dm-wychstone-hold.md, no payer invented from V property. Directions one to two normal days by country tracks from Orsaven toward northern wooded hills; final half-mile broken track. Survey, threat and access objectives distinct; no guaranteed ownership, compulsory purchase or new tax. V has not accepted, departed, or received a payment. No roll for voluntary source disclosure or ordinary introduction.",
+        "before": "Older Wychstone rumor only, no offered job.",
+        "after": "Actual lease claimant and finite 150gp offer known to V; unaccepted.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-wychstone-hold.md"
+        ]
+      }
+    }
+  ]
+}

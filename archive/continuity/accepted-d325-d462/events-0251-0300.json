@@ -1,0 +1,1074 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 251,
+      "chunk_index": 213,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001.json",
+      "source_blob": "2e41e82fab2112d8b4573175e24a8662455a0911",
+      "request_id": "PLAY-REC-D338-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001",
+      "source_checkpoint": "D338-0649-DERRO-RUBBLE-CLEARED-CAVERN-SHELF-PENDING-001",
+      "destination_checkpoint": "D338-0658-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001",
+      "event": {
+        "event_id": "D338-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' authorizes Fenar establishing a safe rope descent and party following into the newly visible cavern. D338~06:49–06:58. Fenar inspects the existing ore hoist rope in lower gallery: new DM-adjudicated mundane physical detail, sound approximately45ft length, sufficient for30ft drop and secure anchors, no new personal equipment assumed. She temporarily detaches rope from unused basket, secures it around sound rock on shelf away from fractured lip, and climbs down the rough near wall using existing Bestial Soul CLIMB40 adaptation (no ability check for difficult climb surfaces), checks lower landing and steadies rope. V and Cirren follow one at a time with rope and substantial footholds, not an uncertain free climb; no check, fall or damage. Rope stays deployed and recoverable, site-owned/unclaimed, no expenditure or ownership transfer. Mara stays with intact coach/four horses on road. New natural cavern geometry DM-established as exploration: roughly65ft long,40ft wide, ceiling rising to shelf height; near dry gravel/rock bank and narrow underground stream crossing far end, enters low rock opening and leaves through another low water channel, no verified safe dry continuation. Visible sediment/debris above current waterline on lower walls suggests water sometimes rises well above its current level; no active surge or certain prediction. The same metallic-gray seam is visibly exposed in near wall over a larger unworked stretch and appears again along opposite bank where rock is exposed; whether continuous through intervening rock, assay, grade, volume, ownership and commercial viability remain unverified. No fresh mining cuts, camp, built structure or hostile creature observed on illuminated landing and adjoining bank; no blanket cavern clearance, no exact reason for Derro sealing proven. Cirren's Light still active until~07:10; Detect Magic already expired. No crossing stream, new roll, HP or limited resource change, claim of loot, rest or supply consumption. V may inspect cavern/vein, examine watermarks, take samples, or return.",
+        "before": "Braced opening cleared; natural shelf and drop observed, no rope descent secured.",
+        "after": "Party safely on near bank of natural cavern, rope secured, larger exposed seam and variable water levels observed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 252,
+      "chunk_index": 214,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-CAVERN-VEIN-AND-DRY-BANK-EXAMINATION-001.json",
+      "source_blob": "c3c47cbb54ed5d741ec36614eef4f109d8723783",
+      "request_id": "PLAY-REC-D338-DERRO-CAVERN-VEIN-AND-DRY-BANK-EXAMINATION-001",
+      "source_checkpoint": "D338-0658-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001",
+      "destination_checkpoint": "D338-0708-DERRO-CAVERN-VEIN-EXAMINED-NEXT-ACTION-001",
+      "event": {
+        "event_id": "D338-DERRO-CAVERN-VEIN-AND-DRY-BANK-EXAMINED-001",
+        "accepted": true,
+        "evidence": "Exact player 'let’s continue' authorizes continuing exploration of the accessible natural cavern. D338~06:58–07:08 V/Cirren/Fenar walk the dry near bank, inspect exposed wall and both visible stream openings from firm ground, and compare loose mineral fragments with their memory of the sorted Derro ore. No commitment to crossing or entering low water channels. DM establishes observable details: roughly30ft of irregular metallic-gray mineralized exposure along near wall, another shorter exposed band on opposite bank, broken pale host rock with dense dark-gray metallic crystals and occasional bright reflective faces; irregular exposed band not a measured ore reserve. Cirren makes Nature with feasible Fenar Help comparing rocks and physical features and self-Guidance. Predetermined DC14 for likely lead-silver mineralization family; DC18 for recognition of distinction between promising mineralization and demonstrated silver content. Genuine visible Python secrets batch ba8b65b2e0ab5f6180a98ebc54339e51: advantage d20 faces13,20 keep20 +4 Nature + Guidance d4=1 =25, meets both thresholds. Cirren identifies material as resembling galena/lead ore that can carry silver; Derro silver-stone sorting labels and exposed vein make a promising prospect, but actual silver content, recovery costs, deposit size, value and legal title require specialist assay and survey. No guaranteed silver discovery, commercial valuation or mine asset. Near bank examination reveals no onward dry passage besides return rope: existing stream enters/exits low rock channels with insufficient dry clearance for ordinary upright travel; no submerged-route depth, safety or destination verified. High silt lines support periodic water rise as a plausible explanation for sealing, not proven motive. No additional habitation or creature seen in examined area, no secret or ancestral tie revealed. Fenar independently recommends taking a representative sample and bringing an experienced mining specialist rather than risking the water route; no collection or hire authorized/performed yet. Guidance consumed, no spell slot, limited resources, damage, custody, supplies, funds or rest change. Light on Cirren shield remains until~07:10; cantrip may be renewed as needed. Pause on dry bank with return route secured; V chooses next action.",
+        "before": "At natural cavern landing, vein and stream observed, no detailed examination.",
+        "after": "Dry bank examined, likely galena-family mineralization identified, no verified silver grade, no dry onward route found, samples and onward action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 253,
+      "chunk_index": 215,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001.json",
+      "source_blob": "27fdee66bf1db0db90b99a53196858080ef83cdd",
+      "request_id": "PLAY-REC-D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001",
+      "source_checkpoint": "D338-0708-DERRO-CAVERN-VEIN-EXAMINED-NEXT-ACTION-001",
+      "destination_checkpoint": "D338-1150-SILVERWARD-HESSA-MINE-INSPECTOR-CONTACT-001",
+      "event": {
+        "event_id": "D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Let see if our steward at silverward knows an mine inspector' authorizes returning to Silverward and asking Hessa Marr about a mining specialist. D338~07:08–07:40 V/Cirren/Fenar retrace secured rope routes to surface, Cirren renews Light cantrip on shield as needed (no slot), leaves borrowed site rope safely deployed and bracing intact; reunite with Mara and healthy coach/four horses. No ore samples, coins, notes, equipment or other abandoned property claimed by V; original Galepierce already recovered. Depart ~07:45 on established remaining six rough miles of D335–338 western tower-to-Silverward reverse route (1.5mi/h, 4h), arrival Silverward ~11:45 same day, completes leg30/30mi. Day337 random encounter already filled leg cap1/1; no extra random occurrence roll on remaining leg, no new established threat. Allocate D338 full travel-day rations3/feed4 once at arrival, stock24→21/32→28. No toll, purchase, rest or limited-feature use. Hessa present and consulted ~11:50. DM establishes grounded ordinary new local contact via her longstanding ferry traffic and local crafts/supplier network: Hessa has previously dealt with a traveling mining surveyor through stone and ore merchants, knows how to contact him through those merchants; he has experience in assessing old workings and arranging ore assays. Name, exact residence, present availability, fees, travel time, willingness and credentials not yet verified. She agrees under existing stewardship mandate to make discreet inquiries for a site assessment, assay, structural/flood safety and likely extraction costs, obtaining a quote before any engagement or expense, and to keep the suspected silver-bearing site confidential except necessary arrangements. No actual hire, fee, payment, message receipt, inspection, title claim, estimate, production or asset value. No new named NPC introduced; role/contact only. No uncertain skill or encounter roll warranted for ordinary firsthand acquaintance; no assumed response to future inquiry. Hessa's existing workday/payroll/other restoration planning remains unreconciled, no results fabricated or erased. Party at Silverward; Hessa awaits actual follow-through and V may give further instructions. Other existing estate/ancestry/quest/custody unchanged.",
+        "before": "D338 07:08 in cavern, 6 rough miles short of Silverward, supplies24/32, mine inspector not contacted.",
+        "after": "D338 11:50 Silverward, leg completed, supplies21/28, Hessa knows surveyor contact and agrees to seek quote, no hire or asset title.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 254,
+      "chunk_index": 216,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-HESSA-RESTORATION-TRADE-PLAN-001.json",
+      "source_blob": "bb68af184b2255ef0fd8dec7bfbaef77884b62cc",
+      "request_id": "PLAY-REC-D338-SILVERWARD-HESSA-RESTORATION-TRADE-PLAN-001",
+      "source_checkpoint": "D338-1150-SILVERWARD-HESSA-MINE-INSPECTOR-CONTACT-001",
+      "destination_checkpoint": "D338-1205-SILVERWARD-HESSA-RESTORATION-REPORT-FUNDING-PENDING-001",
+      "event": {
+        "event_id": "D338-SILVERWARD-HESSA-RESTORATION-TRADE-REPORT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Good i’ll leave it to you then. What about the plans you have made up?' accepts Hessa continuing the discreet mine surveyor inquiry within prior quote-only mandate and asks her to report the plans and actual work since her Day332 start. No open-ended hire or capital expenditure authorized. No previous posted completed Silverward workday results were found in scoped recovery/estate handoff review; earlier accepted mandate and pending reconciliation preserved. At D338~11:50–12:05 Hessa reports her actual ordinary independent planning/outreach over six completed workdays D332–337, now adjudicated once, not a replay or new elapsed days. Fixed daily genuine checks situational +3 for her longstanding ferry/customer network, DC12 credible lead, DC17 specific conditional interest, no paid service before safe opening. Actual visible Python secrets batch2f9aced548238e9065fb0ad165267438: D332 pack merchants13+3=16 credible lead for sheltered pack storage and overnight stop, D333 local farmers/shepherds3+3=6 no viable paid lead, D334 traveling merchants13+3=16 credible lead for simple meals/beds, D335 local pack carriers17+3=20 specific conditional interest from a small regular pack string (two handlers/four animals, roughly weekly if safe lodging, tethering and storage available at an acceptable rate), D336 repeat trader follow-up7+3=10 no commitment, D337 farm/livestock customers3+3=6 no viable lead. No signed/paid/guaranteed bookings, customer cargo, advance, revenue or transfer of independent Marr ferry business. Hessa has used ordinary inquiries to identify an experienced local mason and assistant who could undertake a two-day condition inspection; preliminary planning allowance15gp (5gp/day specialist x2 +1gp/day assistant x2 +3gp travel/tools), not binding quote, hire, debt or completed technical clearance. Existing daily work mandate: Hessa earned5gp each of actual D332–337 six days=30gp wage obligation; first D334 payroll15gp for332–334 is due and no payment established; D335–337 accrued15gp toward341. Day338 incomplete not charged, no new personal cash movement, no estate opening balance invented, no duplication of earlier posted or subsequently discovered evidence. Ordinary guardian duties remain voluntary, no extra hire. Proposal stage1 inspect structure and damaged exterior ledge, isolate unsafe access, retain functioning drainage, clean receiving hall, confirm resident rights and parcel with Crown; bridge rebuild deferred as unnecessary for limited safe operation. Stage2 after safety signoff: modest fit-out four simple sleeping places, covered pack tethering, secure small storage, basic meals/feed sold only against demand, use existing receiving hall/oven where safe; provisional additional35–55gp allowance excludes major structural works, bridge, mine or wage liabilities; cost subject to inspection and actual quotes. Stage1+2 provisional50–70gp capital, not approved or spent. At standard Hessa5gp/workday, six workdays/week=30gp labor before food/feed/material costs; one conditional weekly pack string is plainly insufficient, no guaranteed profit or forecast booked revenue. Hessa recommends starting small, testing actual demand and securing repeat trade before hiring further crew, and investigating the mine separately as a potential anchor customer; no presumption mine belongs to Silverward or that unverified silver subsidizes estate. She will continue daily outreach, survey quote and inspection proposal; actual funding/engagement requires V authorization. V's next decision on report/funding or other action. No roll beyond six market checks, no new restoration, legal title, income, payments or capital commitments.",
+        "before": "Six completed steward days elapsed, outcomes unadjudicated, V asks report.",
+        "after": "Six actual workdays/outreach resolved, wage accrual30gp unposted; two leads/one conditional prospect, preliminary capital plan50–70gp, no booked business, hire or spend; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "trackers/csv/property/estates.csv",
+          "data/estate/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 255,
+      "chunk_index": 217,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-500GP-STARTUP-FUNDING-MANDATE-001.json",
+      "source_blob": "c9f0182222593749375677fb636e482a283bae76",
+      "request_id": "PLAY-REC-D338-SILVERWARD-500GP-STARTUP-FUNDING-MANDATE-001",
+      "source_checkpoint": "D338-1205-SILVERWARD-HESSA-RESTORATION-REPORT-FUNDING-PENDING-001",
+      "destination_checkpoint": "D338-1210-SILVERWARD-500GP-STARTUP-MANDATE-ACCEPTED-001",
+      "event": {
+        "event_id": "D338-SILVERWARD-OWNER-CAPITAL-500GP-001",
+        "accepted": true,
+        "evidence": "V physically transfers 500gp once to Hessa in separate Silverward estate startup custody. Personal purse2020gp8sp6cp→1520gp8sp6cp. Record one owner capital inflow (not revenue), not a cost or inter-estate transfer; no spending from estate cash yet. Existing liabilities remain until actual payment.",
+        "before": "V purse2020gp8sp6cp; new capital not transferred.",
+        "after": "V purse1520gp8sp6cp; Hessa receives500gp Silverward startup cash.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "data/estate/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 256,
+      "chunk_index": 217,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-500GP-STARTUP-FUNDING-MANDATE-001.json",
+      "source_blob": "c9f0182222593749375677fb636e482a283bae76",
+      "request_id": "PLAY-REC-D338-SILVERWARD-500GP-STARTUP-FUNDING-MANDATE-001",
+      "source_checkpoint": "D338-1205-SILVERWARD-HESSA-RESTORATION-REPORT-FUNDING-PENDING-001",
+      "destination_checkpoint": "D338-1210-SILVERWARD-500GP-STARTUP-MANDATE-ACCEPTED-001",
+      "event": {
+        "event_id": "D338-SILVERWARD-HESSA-FUNDED-STARTUP-MANDATE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Give her 500 gold as a startup investment, and tell her to go ahead and start the work getting the repairs, contracts, and mine up and running.' At D338~12:10 V physically transfers exactly500gp from personal purse2020gp8sp6cp to Hessa Marr's custody as separate Silverward startup capital; V purse1520gp8sp6cp. No second charge for this same investment or automatic transfer to a different estate. Hessa accepts the funded operating mandate and is authorized to obtain and accept reasonable professional quotes, engage qualified craftsmen and mining surveyor/assayer, repair and fit out the service-house after appropriate structural safety checks, establish modest safe lodging/meals/feed/tethering/storage and actively pursue, follow up, negotiate and fulfill commercially viable customer contracts as capacity becomes available. For the mine, discreetly arrange site survey, assay, flood/structural assessment, access/parcel and lawful mineral-rights verification, feasibility and extraction plans, and begin safe development/operation if rights, technical and economic prerequisites are satisfied, within available funding. No need for routine V signoff inside mandate; no borrowing, additional V funds, forced resident/ferry rights transfer, unverified mineral title, unfunded obligations, major expansion beyond available capital or unsafe extraction. Hessa begins arranging contact with her known mason and mining specialist today, using her local contacts, with first actual quotes, acceptance and visits yet to be resolved. Existing 50–70gp provisional service-house estimate and pending survey quote are not incurred expenses. Existing agreed stewardship wage5gp/actual day and voluntary guardians retained. data/estate/README.md latest run D337-ESTATE confirms separate Silverward account and overdue15gp D334 payroll pending lawful funding; Hessa is authorized to settle already verified payroll from the new funds, but no actual payout yet adjudicated. Six completed days D332–337 total30gp earned per prior accepted report; reconcile against existing owner journal, never repost prior wage accruals or earlier outreach, D338 remains open. No new contract, worker engagement, actual payment beyond V's 500gp capital transfer, inspection, construction, sales, revenue, or mine production claimed. Hessa to continue active daily outreach and follow-through and report material costs, results and setbacks; start work now, not wait for more ordinary approvals. No roll required for voluntary acceptance and actual authorized transfer. Prior Hessa independent home/ferry rights, conditional service-house grant, guardian arrangements, all other estate accounts/quest/custody unchanged.",
+        "before": "Quote-only mandate; unfunded proposals and overdue payroll.",
+        "after": "Funded operational authorization, existing due payroll may be settled, Hessa begins contact arrangements, actual quotes/engagement and outcomes pending.",
+        "owner_paths": [
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 257,
+      "chunk_index": 218,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
+      "source_blob": "d49cc6229b56551cdb08e52450166cae01047e19",
+      "request_id": "PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001",
+      "source_checkpoint": "D338-1210-SILVERWARD-500GP-STARTUP-MANDATE-ACCEPTED-001",
+      "destination_checkpoint": "D341-0630-SILVERWARD-LONG-REST-RESUPPLIED-SEAT-TRANSPORT-PENDING-001",
+      "event": {
+        "event_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+        "accepted": true,
+        "evidence": "Three qualifying nights in newly arranged occupied protected Marr household, distinct from old outdoor camp. LR0→2→4→6 at dawn341 then reset0. V HD0→3 (Fighter d10), Second Wind0→1, all other V pools full; C slots3/0/0→4/3/3, HD6 unchanged; F HD0→3, Rage0→4 Shift2→3, THP6→0, CLIMB retained; all HP full. No dice, fees, unverified estate outcomes or other resource change.",
+        "before": "Day338 noon, depleted HD/rage/cleric slots, LR0/6.",
+        "after": "Day341 dawn full Long Rest, restored pools and half-max spent HD, LR0/6.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 258,
+      "chunk_index": 218,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
+      "source_blob": "d49cc6229b56551cdb08e52450166cae01047e19",
+      "request_id": "PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001",
+      "source_checkpoint": "D338-1210-SILVERWARD-500GP-STARTUP-MANDATE-ACCEPTED-001",
+      "destination_checkpoint": "D341-0630-SILVERWARD-LONG-REST-RESUPPLIED-SEAT-TRANSPORT-PENDING-001",
+      "event": {
+        "event_id": "D341-SILVERWARD-TEN-DAY-PROVISIONS-001",
+        "accepted": true,
+        "evidence": "D339/D340 daily consumption6 ration-days/8 feed; 21/28→15/20. Purchase15 ration days x5sp and20 feed x5cp, 8gp5sp actual personal payment, loaded30/40; V purse1520gp8sp6cp→1512gp3sp6cp. D341 charge pending, no estate cash.",
+        "before": "Rations21 feed28; purse1520gp8sp6cp.",
+        "after": "Rations30 feed40; purse1512gp3sp6cp.",
+        "owner_paths": [
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 259,
+      "chunk_index": 218,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
+      "source_blob": "d49cc6229b56551cdb08e52450166cae01047e19",
+      "request_id": "PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001",
+      "source_checkpoint": "D338-1210-SILVERWARD-500GP-STARTUP-MANDATE-ACCEPTED-001",
+      "destination_checkpoint": "D341-0630-SILVERWARD-LONG-REST-RESUPPLIED-SEAT-TRANSPORT-PENDING-001",
+      "event": {
+        "event_id": "D341-SEAT-EXPEDITION-ROUTE-BRIEFING-001",
+        "accepted": true,
+        "evidence": "Mara briefs WNW aqueduct corridor from actual acquired copies/sketch, provisional24 terrain miles, coach first8 only, last16 foot/led animals, about2 days each way; actual transport/care choice pending V. No departure or unplayed discovery.",
+        "before": "Seat bearing known; expedition intent.",
+        "after": "Route planning delivered; transport decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 260,
+      "chunk_index": 219,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-SEAT-FOOT-EXPEDITION-HOBGOBLIN-SCOUTS-SIGHTED-001.json",
+      "source_blob": "7f03700a30349cd2c2092738229b5c8a1449fcf2",
+      "request_id": "PLAY-REC-D341-SEAT-FOOT-EXPEDITION-HOBGOBLIN-SCOUTS-SIGHTED-001",
+      "source_checkpoint": "D341-0630-SILVERWARD-LONG-REST-RESUPPLIED-SEAT-TRANSPORT-PENDING-001",
+      "destination_checkpoint": "D341-1130-SEAT-FOOT-TRACK-HOBGOBLIN-SCOUTS-SIGHTED-001",
+      "event": {
+        "event_id": "D341-SEAT-FOOT-DEPARTURE-CARE-001",
+        "accepted": true,
+        "evidence": "V chooses walk. Actual voluntary care agreement for intact coach/four horses with Hessa household up to7 days, existing V-owned feed, no fee; party carries21 ration days and route copies, leaves9 and40feed in coach plus original fragile records/coffer in secured safekeeping. Depart~07:30, 6mi in4h on rough track; no daily charge yet.",
+        "before": "Silverward, transport pending.",
+        "after": "All four on foot, coach/horse temporary care arranged, 6/24mi.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 261,
+      "chunk_index": 219,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-SEAT-FOOT-EXPEDITION-HOBGOBLIN-SCOUTS-SIGHTED-001.json",
+      "source_blob": "7f03700a30349cd2c2092738229b5c8a1449fcf2",
+      "request_id": "PLAY-REC-D341-SEAT-FOOT-EXPEDITION-HOBGOBLIN-SCOUTS-SIGHTED-001",
+      "source_checkpoint": "D341-0630-SILVERWARD-LONG-REST-RESUPPLIED-SEAT-TRANSPORT-PENDING-001",
+      "destination_checkpoint": "D341-1130-SEAT-FOOT-TRACK-HOBGOBLIN-SCOUTS-SIGHTED-001",
+      "event": {
+        "event_id": "D341-HOBGOBLIN-SCOUTS-ENCOUNTER-SIGHTED-001",
+        "accepted": true,
+        "evidence": "Exact player 'No let’s walk' selects the offered foot expedition, all four party members (V/Cirren/Fenar/Mara). D341~06:30–07:30 Hessa and her husband willingly agree to keep V's intact coach and four healthy horses in their sheltered yard and feed/water/check them with V's own stored feed for up to seven days, no added fee or estate payroll, guardian duties remain unchanged; no permanent custody/ownership transfer. Mara retains her actual documents/copies; portable ancestral coffer/original metal leaves/container left in secured coach in Hessa's agreed safekeeping for the expedition, not transferred as property or cashed; party carries relevant copies/sketch. DM routine provisioning decision: 21 of30 ration-person-days (seven days for three eaters) divided into traveling packs, remaining9 rations and40 feed animal-days stored with coach; no new purchase or expense. Daily D341 ration/feed charge remains pending until day allocation; no consumption posted twice. D341~07:30 depart on foot WNW along old broad upland track; private route fixed by prep/dm-only/dm-estate-ancestry.md ADMIN-QUEST-D338-20261127-01:24 terrain miles, first8 coachable then16 rough paths, expected2 eight-hour difficult-terrain days plus possible survey delay, cap1 random encounter day. Remote upland occurrence thresholds40 day/30 exposed night; real visible Python secrets d100=34 triggers day encounter (no night check), type54 dangerous humanoid/organized predator. Actual candidate pool fixed BEFORE identity selection, 32 rows weighted total60 from prior source-pinned random-encounter catalogue (MM/VGM/MTF/ERLW/BGG/IDRotF/WBtW/MOT/ToA/GoS/GGR/FTD, source metadata not full mechanics for unselected rows), context woodland/hills/cuts, recent gnoll/derro/dolgaunt downweighted, no named imported factions. Weighted rows in exact order: goblin scouting game3H; hobgoblin troop mapping paths3H; bugbear ravine ambush3H; orc deer hunting3H; gnoll ridge hunt1H; derro shaded expedition1H; duergar salvage2N; drow shaded scouts1H; dolgaunt/dolgrim hunters1H; kobold burrow scavengers3H; bandit stolen goods3H; independent armed scouts3N; deserters old shelter2N; ogre foragers3H; trolls feeding ground2H; ettin hill raid2H; hill giant with ogres1H; stone giant rock watchers1N; firbolg wardens2N; fensir game skirmishers1H; goliath hunters2N; verbeeg raiders2H; harengon brigands2H; satyr thornbearers2N; tabaxi hunters2N; firenewt warm seep1H; lizardfolk stream hunters1N; kraul ravine foragers1N; draconian remote scouts1N; cult raiders cairn2H; veteran bounty hunters2N; meazel shaded hollow hunters1H. H hostile if confronted; N independent potentially dangerous. Actual d60=6 row2 range4–6, hobgoblin scouts mapping paths; actual severity75 serious. Fixed composition before any player response: three Hobgoblin Iron Shadows (VGM p162, GitHub 5etools-mirror-3/5etools-src/data/bestiary/bestiary-vgm.json blob096692c78697e6eb42fa2133565afca0a2a40baf full selected record), CR2 each450XP, base1350 x2=2700 adjusted serious near Hard threshold2900, no extra forces. Each HP32 AC15 speed40 STR14 DEX16 CON15 INT14 WIS15 CHA11, Acrobatics+5 Athletics+4 Stealth+5 passive12 darkvision60 Common/Goblin; wizard DC12 attack+4, cantrips minor illusion/prestidigitation/true strike, L1 3 slots charm person/disguise self/expeditious retreat/silent image, no precasts. Multiattack four unarmed/dart attacks +5,1d4+3 B/P, dart20/60; may Shadow Jaunt once before/after attack, magical teleport30ft to visible unoccupied space, BOTH origin and destination dim light/darkness; no sunlight sensitivity or imported deity/lore. Independent motive reconnaissance of usable old upland routes for their own armed band's movement, seek to prevent observed witnesses compromising scouting; not ancestry connection or proven named employer. D341~11:30 after6 terrain miles/4h along first broad track, broken aqueduct arches visible among woodland. Cirren notices three masked red-skinned hobgoblins measuring and sketching the track from about85–105ft, one gestures to other two. Tactical local grid north +y, track15ft wide, party clustered behind bend/outcrop near(0,0), H1(0,85) on track in daylight, H2(20,100) by masonry arch in deep dim shade and half cover, H3(-15,105) by shaded stone/tree cover (half cover), broken slope/brush off track difficult, open retreat south; uphill bypass through rough woods possible but unsurveyed. No active concealment check, no guaranteed surprise, no enemy initiative/attack or V decision; bend and enemy focus means party has observed before obvious contact, NPCs not yet visibly reacting. No additional encounter roll, travel beyond6mi, HP/resources spent or daily supply charge. Pause at first actionable sighting. Actual raw receipts preserved.",
+        "before": "New leg, no random encounter.",
+        "after": "Actual serious encounter sighted, three fixed Iron Shadows, cap1/1 used, V decision pending, no combat.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 262,
+      "chunk_index": 220,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-IRON-DOMINION-INQUIRY-001.json",
+      "source_blob": "691eaede06d644e1a42b6bec732c453976d61cdf",
+      "request_id": "PLAY-REC-D341-HOBGOBLIN-SCOUTS-IRON-DOMINION-INQUIRY-001",
+      "source_checkpoint": "D341-1130-SEAT-FOOT-TRACK-HOBGOBLIN-SCOUTS-SIGHTED-001",
+      "destination_checkpoint": "D341-1131-HOBGOBLIN-SCOUTS-QUESTION-V-DESTINATION-001",
+      "event": {
+        "event_id": "D341-HOBGOBLIN-SCOUTS-IRON-DOMINION-INQUIRY-001",
+        "accepted": true,
+        "evidence": "Exact player: 'Approach and ask: It’s a long way from the Iron Dominion. What your business in this part of the world?' V approaches openly along the track from screened bend toward H1; at about40ft separation (V at approximately0,45) H1 notices him and raises a hand to halt, V delivers exact chosen question. C/F/Mara accompany a few feet behind on road (approximately0,35–40), no forced weapons draw, no spell, no hiding or surprise assumed. H1 responds in Common, 'The Dominion? You think every hobgoblin serves the orc god?' Then says their business is surveying the old road and asks where V is going. H2 stops sketching, folds map and watches from existing shaded masonry; H3 remains at existing shaded flank, hand near darts. DM retains fixed independent motive of mapping usable upland routes for their own armed band and preventing witnesses compromising reconnaissance; no proven named employer or affiliation with Dominion, no automatic truthful denial beyond the actual words, no added troops, threats, invented regional state or compulsory battle. Canon world/politics/iron-dominion.md confirms independent goblinoids beyond Dominion. Hostility remains plausible if they judge party a threat; initial wary exchange is not a check to win cooperation, no initiative or attack yet. V next response. No new RNG, time advance beyond brief encounter dialogue, damage, resource, provisions, coin or custody change.",
+        "before": "Hobgoblin scouts sighted from bend, not visibly aware.",
+        "after": "Party approaches, scouts alert and ask destination; no combat or confirmed affiliation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 263,
+      "chunk_index": 221,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-ROAD-SURVEY-PURPOSE-001.json",
+      "source_blob": "6ed2abd65c56a4e307d4e6b6b858faeb4c4d5dd3",
+      "request_id": "PLAY-REC-D341-HOBGOBLIN-SCOUTS-ROAD-SURVEY-PURPOSE-001",
+      "source_checkpoint": "D341-1131-HOBGOBLIN-SCOUTS-QUESTION-V-DESTINATION-001",
+      "destination_checkpoint": "D341-1132-HOBGOBLIN-SCOUTS-COMPANY-PURPOSE-REVEALED-001",
+      "event": {
+        "event_id": "D341-HOBGOBLIN-SCOUTS-ROAD-SURVEY-PURPOSE-001",
+        "accepted": true,
+        "evidence": "Exact player reply: 'To my home. Why are you surveying? For who/what?' V states his destination only as his home and asks their purpose and beneficiary. H1 is surprised at the claim of a home farther along the ruined track, replies that they are scouting for their own captain and armed company, assessing where a formed group can pass, where paths are obstructed and who controls the land; he does not identify the captain, company's allegiance, strength, destination or intended operation. This is a guarded partial truthful disclosure consistent with the already fixed reconnaissance motive, not proof of allegiance to or independence from the Dominion. H1 asks whether V lives here and whether the way ahead is his territory; he makes no demand for a guide or map yet. H2 and H3 remain alert at their existing positions; no attack, spell, weapon draw or shift to automatic friendliness. No new roll because ordinary volunteered limited information, no persuasion success or coerced disclosure. No new player speech, movement or resource use beyond the exact stated words. V chooses next reply or action.",
+        "before": "Scouts ask V's destination.",
+        "after": "V states home; scouts disclose limited purpose and ask about land; allegiance and ultimate intent unconfirmed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 264,
+      "chunk_index": 222,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-V-ASSERTS-LAND-CLAIM-001.json",
+      "source_blob": "65dd03ea344a6dd2f43e90f2b2c33d83a29f9c85",
+      "request_id": "PLAY-REC-D341-HOBGOBLIN-SCOUTS-V-ASSERTS-LAND-CLAIM-001",
+      "source_checkpoint": "D341-1132-HOBGOBLIN-SCOUTS-COMPANY-PURPOSE-REVEALED-001",
+      "destination_checkpoint": "D341-1133-HOBGOBLIN-SCOUTS-PASSAGE-QUESTION-PENDING-001",
+      "event": {
+        "event_id": "D341-HOBGOBLIN-SCOUTS-V-ASSERTS-LAND-CLAIM-001",
+        "accepted": true,
+        "evidence": "Exact V reply 'Not abandoned anymore. And yes it is.' asserts the land ahead is his and no longer abandoned. H1 takes this as a claim, not proof of legal ownership, tells H2 to note that the land is claimed, and asks whether V intends to permit the company passage through the hills or bar the road. H2 takes note; H3 remains watchful. H1's request serves the fixed reconnaissance motive, no automatic allegiance, recognition of title, grant of passage or right to exclude, concession, guarantee of peaceful intent or additional force established. No NPC attack, initiative, check or movement; no extra V speech or consent. V next response.",
+        "before": "H1 asks if land is V's.",
+        "after": "V asserts claim; H1 asks about passage, no agreement or title recognition.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 265,
+      "chunk_index": 223,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-FLINT-BANNER-NEGOTIATION-001.json",
+      "source_blob": "7e1e13e858020c787716b16aa0a1f85a9f47e31a",
+      "request_id": "PLAY-REC-D341-HOBGOBLIN-SCOUTS-FLINT-BANNER-NEGOTIATION-001",
+      "source_checkpoint": "D341-1133-HOBGOBLIN-SCOUTS-PASSAGE-QUESTION-PENDING-001",
+      "destination_checkpoint": "D341-1134-FLINT-BANNER-IDENTITY-TERMS-PENDING-001",
+      "event": {
+        "event_id": "D341-HOBGOBLIN-SCOUTS-FLINT-BANNER-NEGOTIATION-001",
+        "accepted": true,
+        "evidence": "Exact player: 'Whose company or state do you work under? Perhaps we can work out an agreement to operate through my territory'. H1 responds with newly adjudicated identity consistent with preexisting independent reconnaissance motive: they serve the Flint Banner, an independent company of soldiers for hire, not an Iron Dominion or Ossent state formation. This particular survey is for their own captain, not a disclosed outside employer. They seek a reliable route for their own armed company and pack animals, including access to supplies, rather than a claim to V's ruins. Newly authored company name checked by repository search (no matching result; not exhaustive verification). H1 volunteers this limited identity and purpose, is interested in a practical arrangement that would avoid fighting over passage and allow purchase of supplies, and says he can discuss proposed terms and carry them to his captain but cannot bind the entire company without authority. H1 asks what sort of arrangement V has in mind. No sworn assurance of conduct, independently verified allegiance, company strength, actual route permission, price, employment, alliance or meeting arranged. Existing underlying reconnaissance motive and concern about witnesses unchanged; armed scouts remain wary and in their existing positions. No roll needed for ordinary volunteered information and conditional willingness to discuss, not a successful Persuasion check or acceptance of terms. No new player speech, movement, expense, damage, resources or initiative. V's choice pending.",
+        "before": "Scout asks whether company passage permitted; V offers possible agreement and asks allegiance.",
+        "after": "Company identifies itself, offers to discuss terms for captain; no agreement, independently verified allegiance, or passage granted.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 266,
+      "chunk_index": 224,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-FLINT-BANNER-PRELIMINARY-COMMERCIAL-MILITARY-TERMS-001.json",
+      "source_blob": "9f097160a2ca0241c34210f2ecc734609fed6c1c",
+      "request_id": "PLAY-REC-D341-FLINT-BANNER-PRELIMINARY-COMMERCIAL-MILITARY-TERMS-001",
+      "source_checkpoint": "D341-1134-FLINT-BANNER-IDENTITY-TERMS-PENDING-001",
+      "destination_checkpoint": "D341-1135-FLINT-BANNER-PRELIMINARY-OFFER-MEETING-PENDING-001",
+      "event": {
+        "event_id": "D341-FLINT-BANNER-PRELIMINARY-COMMERCIAL-MILITARY-TERMS-001",
+        "accepted": true,
+        "evidence": "Exact V reply 'All of the above, depending on the offer' expresses interest in paid passage, trade and military service conditional on actual terms; no acceptance, permission, employment, spending or disclosure of destination. H1 offers newly adjudicated preliminary negotiating figures within his ordinary company knowledge, subject to captain ratification: 5gp per full-company passage using a specifically agreed route over land V can lawfully control, not a toll on a public road, no automatic camp/garrison or exclusive rights; company purchases its own food, fodder, repairs and storage at agreed local rates as available, no guaranteed minimum orders or advance; a four-soldier professional escort/security detachment at indicative12gp per day including its own provisions and ordinary company overhead, actual availability and assignment subject to captain and agreed scope, not three Iron Shadows automatically available at that rate. H1 states the company numbers about three dozen fighting members (spoken claim, not independently verified; no reinforcements at encounter) and that he cannot bind the company; more substantial work to be quoted separately. He proposes carrying terms to his captain and asks where to deliver a reply or arrange a meeting. No actual price acceptance, paid passage, verified title, supply purchase, hiring, military alliance, company movement, meeting or additional NPC presence. Existing independent reconnaissance motive, cautious stance and tactical positions unchanged. Ordinary volunteered offer, no uncertain concession/check or RNG, no V resource expenditure or additional speech.",
+        "before": "Scout asks which type of agreement V seeks.",
+        "after": "Preliminary nonbinding terms offered and contact location requested; no transaction or passage agreed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 267,
+      "chunk_index": 225,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-FLINT-BANNER-CUSTOMS-TOWER-CONTACT-001.json",
+      "source_blob": "e538b8b988e5e5cc93e16776a39bccd8c4338972",
+      "request_id": "PLAY-REC-D341-FLINT-BANNER-CUSTOMS-TOWER-CONTACT-001",
+      "source_checkpoint": "D341-1135-FLINT-BANNER-PRELIMINARY-OFFER-MEETING-PENDING-001",
+      "destination_checkpoint": "D341-1136-FLINT-BANNER-TOWER-CONTACT-NAME-PENDING-001",
+      "event": {
+        "event_id": "D341-FLINT-BANNER-CUSTOMS-TOWER-CONTACT-001",
+        "accepted": true,
+        "evidence": "Exact player 'We have men near the customs tower. We will also be clearing a way up to around 20 miles from here (near the supposed ancestral seat)' informs the scouts of V's people near the existing western customs tower and intended route clearance approximately20 miles farther from present encounter. H1 recognizes the tower as a practical proposed rendezvous, says a messenger could approach it to arrange discussions, and notes a usable cleared upland route would interest the company. H1 asks whose name to give and whom to approach there, and offers to keep the proposed arrangements separate from any actual passage permission. H2 marks the approximate proposed future corridor, not an exact location of the seat or verified surveyed road. This is prospective discussion only: no actual clearance, site disclosure beyond player's approximate distance, new route survey, title, permission to traverse, payment, contract, meeting date, dispatch or captain's assent. V's statement of intent does not authorize spending on roadworks or diverting his existing men. No roll, new combat, movement or expenditure. V next reply.",
+        "before": "Scout asks where captain may meet V.",
+        "after": "V identifies tower contact area and intended corridor; scout asks for introduction details.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 268,
+      "chunk_index": 226,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D341-FLINT-BANNER-VOSS-INTRODUCTION-001.json",
+      "source_blob": "a47ff29d86a06d10bb15d4abbc38185ab31012f0",
+      "request_id": "PLAY-REC-D341-FLINT-BANNER-VOSS-INTRODUCTION-001",
+      "source_checkpoint": "D341-1136-FLINT-BANNER-TOWER-CONTACT-NAME-PENDING-001",
+      "destination_checkpoint": "D341-1137-FLINT-BANNER-DEPARTS-SEAT-JOURNEY-PENDING-001",
+      "event": {
+        "event_id": "D341-FLINT-BANNER-VOSS-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "Exact player instruction 'Tell my steward Voss that Viscount Valenthia sent you' authorizes the scouts to use V's stated name/title as introduction to Voss at the western customs tower for preliminary discussions. H1 records Viscount Valenthia and Voss, acknowledges the introduction, and says he will take the proposed opportunity to his captain and direct a representative to the tower if the captain agrees. He calls off the other scouts and the three depart together back along the track toward their own route; they do not enter the intended ancestral-seat corridor or demand V's map. Immediate encounter ends peacefully, no combat, spell, check, payment, promise of employment, permission for armed passage, verified title/territorial claim, accepted price or guaranteed future agreement. No Voss notification, captain assent, messenger arrival or meeting yet occurred. V's existing authority for Voss covers preliminary ordinary negotiations only; no binding military commitment or new expenditure authorized. NPCs retain independent aims and actual knowledge. V/Cirren/Fenar/Mara remain on the road at their encounter positions; onward expedition available. No further travel/time, HP, inventory, money or supply change beyond brief farewell.",
+        "before": "Scout asks V for name and tower contact.",
+        "after": "V supplies introduction; scouts leave peacefully, possible negotiations pending actual captain decision and contact.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 269,
+      "chunk_index": 227,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
+      "source_blob": "75e7ced96702c8b49a19366873d0dd35fcd59034",
+      "request_id": "PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001",
+      "source_checkpoint": "D341-1137-FLINT-BANNER-DEPARTS-SEAT-JOURNEY-PENDING-001",
+      "destination_checkpoint": "D342-1630-ANCESTRAL-SEAT-OUTER-APPROACH-V-DECISION-001",
+      "event": {
+        "event_id": "D341-342-SEAT-FOOT-TRAVEL-REST-PROVISIONS-001",
+        "accepted": true,
+        "evidence": "Complete remaining6mi D341, quiet overnight LR0→1, D342 12mi plus one-hour ridge survey, cap skips night/day rolls, daily supply charges3/4 twice: carried21→15, stored9 unchanged, feed40→32. No HP, feature, money or other resource changes. Tamsin dawn routine contact.",
+        "before": "D341 11:37,6/24mi, carried21 feed40 LR0/6.",
+        "after": "D342 16:30,24/24mi, carried15 feed32 LR1/6.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 270,
+      "chunk_index": 227,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
+      "source_blob": "75e7ced96702c8b49a19366873d0dd35fcd59034",
+      "request_id": "PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001",
+      "source_checkpoint": "D341-1137-FLINT-BANNER-DEPARTS-SEAT-JOURNEY-PENDING-001",
+      "destination_checkpoint": "D342-1630-ANCESTRAL-SEAT-OUTER-APPROACH-V-DECISION-001",
+      "event": {
+        "event_id": "D342-SEAT-OUTER-APPROACH-LANDMARKS-SIGHTED-001",
+        "accepted": true,
+        "evidence": "At approach(0,0) see broken conduit/cistern/terraced road/twin gatehouses matching Caul sketch; likely ancestral seat, independent household evidence not yet found; no threshold crossed, attack or claim.",
+        "before": "WNW approach journey underway.",
+        "after": "At suspected old seat's outer approach, V chooses next action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 271,
+      "chunk_index": 228,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-CISTERN-EXAMINATION-GATE-WARDERS-WARNING-001.json",
+      "source_blob": "0ca429f12d6de3421c259fe44677415377ba56c6",
+      "request_id": "PLAY-REC-D342-SEAT-CISTERN-EXAMINATION-GATE-WARDERS-WARNING-001",
+      "source_checkpoint": "D342-1630-ANCESTRAL-SEAT-OUTER-APPROACH-V-DECISION-001",
+      "destination_checkpoint": "D342-1645-ANCESTRAL-SEAT-GATE-GUARDIANS-WARNING-V-DECISION-001",
+      "event": {
+        "event_id": "D342-SEAT-CISTERN-EXAMINATION-001",
+        "accepted": true,
+        "evidence": "Mara copies visible cistern rim inscription and compares surviving dressed stone junction to sketch from safe edge. Landmarks corroborated, not household/title proof.",
+        "before": "Cistern and gatehouses sighted from road.",
+        "after": "Cistern exterior examined and inscription copied; no unsafe entry.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 272,
+      "chunk_index": 228,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-CISTERN-EXAMINATION-GATE-WARDERS-WARNING-001.json",
+      "source_blob": "0ca429f12d6de3421c259fe44677415377ba56c6",
+      "request_id": "PLAY-REC-D342-SEAT-CISTERN-EXAMINATION-GATE-WARDERS-WARNING-001",
+      "source_checkpoint": "D342-1630-ANCESTRAL-SEAT-OUTER-APPROACH-V-DECISION-001",
+      "destination_checkpoint": "D342-1645-ANCESTRAL-SEAT-GATE-GUARDIANS-WARNING-V-DECISION-001",
+      "event": {
+        "event_id": "D342-SEAT-GATE-GUARDIANS-WARNING-001",
+        "accepted": true,
+        "evidence": "At V (0,82), two fixed gate guardians rise and point back upon visible armed approach; party stops before gate, no combat or uncertain roll.",
+        "before": "No visible active guardians.",
+        "after": "Two guardians visibly warning; V decides response.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 273,
+      "chunk_index": 229,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-VALENTHIA-PRESENTS-SWORD-TITLE-001.json",
+      "source_blob": "87b849960551e3617d19071aa0e71a96fb9caaf9",
+      "request_id": "PLAY-REC-D342-SEAT-VALENTHIA-PRESENTS-SWORD-TITLE-001",
+      "source_checkpoint": "D342-1645-ANCESTRAL-SEAT-GATE-GUARDIANS-WARNING-V-DECISION-001",
+      "destination_checkpoint": "D342-1646-SEAT-GUARDIANS-WARNING-AFTER-INTRODUCTION-001",
+      "event": {
+        "event_id": "D342-SEAT-VALENTHIA-PRESENTS-SWORD-TITLE-001",
+        "accepted": true,
+        "evidence": "Exact player 'I bring out my silver sword and state my name and title' directs V to present his existing floating silver sword visibly and identify himself by name and title (Viscount Valenthia, the title he used earlier D341). No attack, movement across the arch, attempted command, additional claim or resource expenditure is implied. At D342~16:46 the two gate guardians turn toward V's presented weapon and keep their warning gesture, pointing back down the road. Neither speaks, bows, acknowledges lineage, recognizes a name/seal as authority, or attacks. This is fixed original duty from prepared packet dm-estate-ancestry.md @6b212651690e00944bf9db891893a5fcd6749167: deny armed entry, no magical ancestry recognition or control through name/seal, understands creator's Elvish but cannot speak. Language not specified by player; no claim about comprehension or inner thoughts. Cirren observes the gesture has not changed and suggests their instructions may concern the weapons rather than identity. Mara remains cautious; no new proof about V's past or title. All positions, HP, resources, gear, time-sensitive statuses and supplies unchanged except brief dialogue; V next decision. No roll because fixed deterministic warning behavior, no attack or uncertain skill use.",
+        "before": "Guardians warning visibly armed party away.",
+        "after": "V presents sword and name/title; guardians retain warning, no recognition or attack.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 274,
+      "chunk_index": 230,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-GUARDIAN-BEHAVIOR-INVESTIGATION-001.json",
+      "source_blob": "5d912abfe8da04fe249449121d190106ba67c061",
+      "request_id": "PLAY-REC-D342-SEAT-GUARDIAN-BEHAVIOR-INVESTIGATION-001",
+      "source_checkpoint": "D342-1646-SEAT-GUARDIANS-WARNING-AFTER-INTRODUCTION-001",
+      "destination_checkpoint": "D342-1650-SEAT-GUARDIAN-BEHAVIOR-ASSESSMENT-TEST-PENDING-001",
+      "event": {
+        "event_id": "D342-SEAT-GUARDIAN-BEHAVIOR-INVESTIGATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'can we any sense of what they are or how to pacify them?' requests party assessment of the active gate guardians and possible peaceful approach. D342~16:46–16:50 from existing safe warning position Cirren examines visible masonry joints and the repeated warning gesture; V assists by comparing observed sword reaction and approach, feasible Investigation Help (V proficient per v-skills.csv; Cirren Investigation expertise+7 per cirren-skills.csv), no new V speech, movement, limited feature, spell or risky test. Fixed before actual executed Python secrets draw: Investigation+7 advantage DC14 identify fixed entry-control behavior versus general aggression, DC18 infer specific weapons restriction with confidence. Raw receipt batch6c04583f0004f2f54637b35d7d9a8a d20 faces10,3 keep10+7=17 succeeds DC14, misses DC18. Cirren identifies apparent animated stone constructs performing a prescribed gatekeeping duty, not undead or ordinary living guards; their behavior shows warning rather than indiscriminate aggression, no evidence that name or title overrides instructions. He suspects visible arms may matter based on reaction to sword but cannot confirm precise condition or safe command; no control password, spell, full stat block, vulnerabilities or proven peaceful passage revealed. Mara proposes a cautious reversible test from outside arch: someone without visibly carried weapons approaches while others remain back, stopping immediately at any warning; no test actually performed, no disarming, no casting or crossing. East breach remains possible alternative. Fixed two guardians remain in original warning positions, no combat or further movement; no resources/time beyond brief study. V chooses whether/how to test, communicate or bypass.",
+        "before": "Guardians ignore name and title, retain warning.",
+        "after": "Cirren identifies fixed entry control; possible weapon restriction, untested; V chooses.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 275,
+      "chunk_index": 231,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-FENAR-UNARMED-GATE-TEST-001.json",
+      "source_blob": "8909c477d223f783abf16be2dcdf3990eb578c10",
+      "request_id": "PLAY-REC-D342-SEAT-FENAR-UNARMED-GATE-TEST-001",
+      "source_checkpoint": "D342-1650-SEAT-GUARDIAN-BEHAVIOR-ASSESSMENT-TEST-PENDING-001",
+      "destination_checkpoint": "D342-1652-SEAT-FENAR-UNARMED-APPROACH-ACCEPTED-001",
+      "event": {
+        "event_id": "D342-SEAT-FENAR-UNARMED-GATE-TEST-001",
+        "accepted": true,
+        "evidence": "Exact player 'I’d rather fenar approach without weapons' requests Fenar rather than Mara perform the proposed reversible unarmed approach test. Fenar voluntarily agrees, leaves her mechanically carried greataxe (Double-Claw Rend visual reskin), two handaxes and four javelins in Mara's temporary custody at (0,70), not abandoned or transferred as property. Rage and Shift remain inactive; no Beast weapons manifested; no resource spent. She approaches alone visibly unarmed, hands open, V/Cirren/Mara stay outside, armed V's existing sword stays visible. D342~16:52 Fenar walks along track to (0,105), immediately before the arch and between the two guards' approaches, stops without crossing into inner courtyard. Fixed original gate duty permits visibly unarmed visitors: neither guardian attacks nor moves to bar her individually, both continue warning the visibly armed party behind her; Fenar pauses and tells party they aren't stopping her. This is actual evidence of differential behavior, not yet a completed passage, reprogramming, pacification, disarm requirement for all party members, title or absolute safety. No initiative or RNG: deterministic programmed response from preexisting prep dm-estate-ancestry.md @6b212651690e00944bf9db891893a5fcd6749167. No extra V action or companion passage, HP/time/food/gold changes beyond brief test and temporary gear custody. V next decision.",
+        "before": "Guardians warn armed party; test proposed.",
+        "after": "Fenar temporarily unarmed and permitted approach to arch; guards still warn armed party, no crossing.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 276,
+      "chunk_index": 232,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-FENAR-RETURNS-SWORD-QUESTION-001.json",
+      "source_blob": "c20bd3aecf27bd86ef38992cc8d6442637b0b0c2",
+      "request_id": "PLAY-REC-D342-SEAT-FENAR-RETURNS-SWORD-QUESTION-001",
+      "source_checkpoint": "D342-1652-SEAT-FENAR-UNARMED-APPROACH-ACCEPTED-001",
+      "destination_checkpoint": "D342-1653-SEAT-FENAR-RETURNED-SWORD-TEST-PENDING-001",
+      "event": {
+        "event_id": "D342-SEAT-FENAR-RETURNS-SWORD-QUESTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'hmm come back… will they grant passage to my sword i wonder' requests Fenar's return and raises an exploratory question, not a command to send or relinquish V's sword, cross the gate, attack or disarm. Fenar voluntarily returns along same track to (0,75–77), retrieves her temporarily entrusted greataxe/Double-Claw Rend, two handaxes and four javelins from Mara at(0,70), gear custody restored; no attack, roll or change of ownership. Both stone defenders remain by arch, warning armed party. Cirren notes the visible presentation of the sword already failed to change their warning, but whether the blade alone would be treated differently cannot be known from that test; suggests a reversible test while V stays outside, if V wishes. No sword movement commanded or executed. Fixed prepared gate duty unchanged; no recognition or magical control inferred. V next decision; all other positions/resources unchanged.",
+        "before": "Fenar unarmed outside arch, weapons with Mara.",
+        "after": "Fenar returns and reequips, V retains sword; next choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 277,
+      "chunk_index": 233,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-SILVER-SWORD-GATE-WARNING-TEST-001.json",
+      "source_blob": "7e56d0304aa614c2b3cc6328f5d176c7d51048f7",
+      "request_id": "PLAY-REC-D342-SEAT-SILVER-SWORD-GATE-WARNING-TEST-001",
+      "source_checkpoint": "D342-1653-SEAT-FENAR-RETURNED-SWORD-TEST-PENDING-001",
+      "destination_checkpoint": "D342-1654-SEAT-SILVER-SWORD-WARNING-TEST-COMPLETE-001",
+      "event": {
+        "event_id": "D342-SEAT-SILVER-SWORD-GATE-WARNING-TEST-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' accepts the immediately offered reversible test of sending his existing silver sword toward the entrance while V remains outside, not crossing the threshold, attacking, disarming permanently, or expending a feature. Under existing rules the tangible inherited sword floats at V's will; DM adjudicates this limited noncombat positioning toward the arch as a one-scene cosmetic test, not new established remote attack range, throw property, telekinesis or control mechanism. D342~16:54 V remains(0,82); sword floats slowly forward to approximately(0,102), stopping outside the gate arch. Both guardians turn their attention toward the approaching blade and maintain their existing warning toward the road; neither steps aside, salutes, acknowledges the sword or attacks. V brings the sword back to his side as completion of reversible test. Original fixed duty from prep/dm-only/dm-estate-ancestry.md @6b212651690e00944bf9db891893a5fcd6749167 unchanged: deny visibly armed intruders, no magical ancestry detection or control via name/seal. Observed evidence supports no special recognition or passage permission for presented blade; cannot conclusively establish response to sword actually crossing arch or reprogramming, neither tested. Cirren notes no visible sign they recognize it, suggests unarmed passage or inspecting exterior for original control instructions as possibilities, not guarantee such control exists. No roll, attack, initiative, change of custody, new spell, spend, damage or threshold crossing. Fenar's weapons all retained after previous test; all other party/estate/ancestry facts unchanged.",
+        "before": "Fenar returned; sword test proposed.",
+        "after": "Sword approached outside arch, guardians retain warning, sword returned safely. No granted passage.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 278,
+      "chunk_index": 234,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-PARTY-UNARMED-PASSAGE-001.json",
+      "source_blob": "8ba4f9efaa61dd0e3a6ee555af2dfce232a2340f",
+      "request_id": "PLAY-REC-D342-SEAT-PARTY-UNARMED-PASSAGE-001",
+      "source_checkpoint": "D342-1654-SEAT-SILVER-SWORD-WARNING-TEST-COMPLETE-001",
+      "destination_checkpoint": "D342-1700-SEAT-UNARMED-PARTY-FORECOURT-EXPLORATION-PENDING-001",
+      "event": {
+        "event_id": "D342-SEAT-PARTY-EXTERIOR-WEAPON-CACHE-001",
+        "accepted": true,
+        "evidence": "All actual listed carried weapons cached at marked sheltered exterior recess near(-25,30), all party entering. V sword and Galepierce temporarily outside, F greataxe/2 handaxes/4 javelins, C dagger; no loss or ownership transfer, no extra magical abilities.",
+        "before": "Party armed outside gate.",
+        "after": "Party unarmed, listed gear in marked exterior cache.",
+        "owner_paths": [
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 279,
+      "chunk_index": 234,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-PARTY-UNARMED-PASSAGE-001.json",
+      "source_blob": "8ba4f9efaa61dd0e3a6ee555af2dfce232a2340f",
+      "request_id": "PLAY-REC-D342-SEAT-PARTY-UNARMED-PASSAGE-001",
+      "source_checkpoint": "D342-1654-SEAT-SILVER-SWORD-WARNING-TEST-COMPLETE-001",
+      "destination_checkpoint": "D342-1700-SEAT-UNARMED-PARTY-FORECOURT-EXPLORATION-PENDING-001",
+      "event": {
+        "event_id": "D342-SEAT-PARTY-UNARMED-PASSAGE-001",
+        "accepted": true,
+        "evidence": "All four pass arch unarmed under original programmed duty and enter forecourt(0,135); guardians remain intact and neutral, no further exploration.",
+        "before": "Party outside arch, guardians warning.",
+        "after": "Party in forecourt, next exploration decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 280,
+      "chunk_index": 235,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-SAFE-SURVEY-HOUSEHOLD-IDENTITY-RECORDS-001.json",
+      "source_blob": "58849fac130e67fb2039b97d41016819b4b8bb39",
+      "request_id": "PLAY-REC-D342-SEAT-SAFE-SURVEY-HOUSEHOLD-IDENTITY-RECORDS-001",
+      "source_checkpoint": "D342-1700-SEAT-UNARMED-PARTY-FORECOURT-EXPLORATION-PENDING-001",
+      "destination_checkpoint": "D342-1805-SEAT-SAFE-SURVEY-HOUSEHOLD-PROOF-RETURN-CHOICE-001",
+      "event": {
+        "event_id": "D342-SEAT-HOUSEHOLD-DEDICATION-IDENTITY-001",
+        "accepted": true,
+        "evidence": "Ground-floor household survey; NE jamb old-house mark and dedication name recognized child Valenthia's apartment, compared with actual copied manor register and matching approach. Mara copies inscription/measurements; site identity and historically allocated apartment established, not recovered memory or modern title.",
+        "before": "Suspected seat, independent household evidence pending.",
+        "after": "Surviving outer seat identified and V's allocated room found.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 281,
+      "chunk_index": 235,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-SAFE-SURVEY-HOUSEHOLD-IDENTITY-RECORDS-001.json",
+      "source_blob": "58849fac130e67fb2039b97d41016819b4b8bb39",
+      "request_id": "PLAY-REC-D342-SEAT-SAFE-SURVEY-HOUSEHOLD-IDENTITY-RECORDS-001",
+      "source_checkpoint": "D342-1700-SEAT-UNARMED-PARTY-FORECOURT-EXPLORATION-PENDING-001",
+      "destination_checkpoint": "D342-1805-SEAT-SAFE-SURVEY-HOUSEHOLD-PROOF-RETURN-CHOICE-001",
+      "event": {
+        "event_id": "D342-SEAT-RECORD-TABLETS-COPIED-SAFE-SURVEY-001",
+        "accepted": true,
+        "evidence": "Surveyed garden return route, observed cracked floor, bypassed via sound strip/north footing, two docket tablets copied in situ with audience/household and Silverward service station evidence; no removal, collapse or unsafe gatehouse entry. No control instructions discovered. Returned to forecourt, weapons outside, next choice pending.",
+        "before": "Unarmed party forecourt, archive/garden unexplored.",
+        "after": "Accessible outer-seat survey completed; copies retained, guardians intact, actual departure/weapon retrieval pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 282,
+      "chunk_index": 236,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-ANCESTRAL-EVIDENCE-COMPARISON-NEXT-INQUIRY-001.json",
+      "source_blob": "0fe4e4f9bb64a51347c8d4597c8b6452e0b8e560",
+      "request_id": "PLAY-REC-D342-SEAT-ANCESTRAL-EVIDENCE-COMPARISON-NEXT-INQUIRY-001",
+      "source_checkpoint": "D342-1805-SEAT-SAFE-SURVEY-HOUSEHOLD-PROOF-RETURN-CHOICE-001",
+      "destination_checkpoint": "D342-1825-SEAT-FIELD-ACCOUNT-NEXT-INQUIRY-PENDING-001",
+      "event": {
+        "event_id": "D342-SEAT-ANCESTRAL-EVIDENCE-COMPARISON-NEXT-INQUIRY-001",
+        "accepted": true,
+        "evidence": "Exact player 'All this time… and now we found it. Lets get to work figuring out its mysteries' expresses V's reaction and initiates scholarly investigation of recovered evidence, not new travel, hiring, spending, removal of tablets, unsafe structural entry, weapon retrieval, contact or overnight rest. D342~18:05–18:25 Mara and Cirren compare the actual copies of the door-jamb dedication, two docket tablets, cistern rim, D334 manor register, Caul's relative sketch, and the known Silverward record evidence. They assemble a concise field account with the existing maps/copies: surviving outer-seat identity and specifically allocated childhood apartment established by independent material and register matches; Silverward was a subsidiary service station of the old household, not proof of current ownership; audience and service rooms corroborate Caul's historical description of an administered mixed household. No additional independent name, parent fate, personal memory, supernatural sword or heart function, or precise whole-seat extent recovered from copies. Previously revealed D331 refuge/confinement evidence and D334 Caul testimony remain distinct; cannot infer V was personally confined there or a particular culprit. Cirren notes the stone guardians' original entry duty remains observable, not evidence of identity-recognition or control; no accessible control instructions found, and uninspected collapsed portions need genuine structural assessment before entry. Mara proposes bringing Caul to the now-located seat since D334 Caul welcomed an invitation and has firsthand knowledge; she could explain former layout and identify whether further archives were lost or dispersed, without guarantee. Mara recalls the previously revealed Pale Chancellor (scholar/jurist, custodian of selected older legal/occult records) as plausible next documentary lead, via Caul, and Amber Exarch as sacred-rights/treaties lead, neither informed or located; no contact made, hidden knowledge disclosed, or new quest accepted. Mara prepares field account copies for party's future choice, not surrendered to Coris/other actors, no payment earned/collected. As daylight fades Fenar proposes recovering weapons and choosing a safe camp rather than entering unstable rooms after dark. Party remains unarmed in forecourt, no automatic departure, new rest, contract, owner title or spending. Existing evidence of local discovery retained, no new invented hidden dungeon. No uncertainty roll required to compare already legible material; all resource, supply and custody state unchanged.",
+        "before": "Accessible site survey completed; copies retained, V requests investigation.",
+        "after": "Comparative field account prepared, existing Caul/Chancellor leads contextualized; no new discoveries beyond evidence, next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 283,
+      "chunk_index": 237,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-DETAILED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001.json",
+      "source_blob": "c16eeb2fcddd564ddd1ae3e45c8fbc6461c99cb5",
+      "request_id": "PLAY-REC-D342-SEAT-DETAILED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001",
+      "source_checkpoint": "D342-1825-SEAT-FIELD-ACCOUNT-NEXT-INQUIRY-PENDING-001",
+      "destination_checkpoint": "D342-1935-SEAT-MEASURED-SURVEY-COMPLETE-WEAPONS-RECOVERED-001",
+      "event": {
+        "event_id": "D342-SEAT-MEASURED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001",
+        "accepted": true,
+        "evidence": "Measured fixed surviving outer footprint and facilities, examined apartment non-destructively, viewed existing cellar void safely via exterior breach, marked priorities and limits; no new portable effects, buried chamber, command method, structural certification, title or cost commitment. Mara retains sketch.",
+        "before": "Initial survey and field account complete, detailed physical survey accepted.",
+        "after": "Detailed field sketch/condition assessment complete; further work needs specialists.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 284,
+      "chunk_index": 237,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-DETAILED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001.json",
+      "source_blob": "c16eeb2fcddd564ddd1ae3e45c8fbc6461c99cb5",
+      "request_id": "PLAY-REC-D342-SEAT-DETAILED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001",
+      "source_checkpoint": "D342-1825-SEAT-FIELD-ACCOUNT-NEXT-INQUIRY-PENDING-001",
+      "destination_checkpoint": "D342-1935-SEAT-MEASURED-SURVEY-COMPLETE-WEAPONS-RECOVERED-001",
+      "event": {
+        "event_id": "D342-SEAT-EXTERIOR-CACHE-WEAPONS-RECOVERED-001",
+        "accepted": true,
+        "evidence": "Party exits unarmed and retrieves all prior cached weapons intact, no armed re-entry. V sword/Galepierce carried, F greataxe/2 handaxes/4 javelins, C dagger. No loss or resource expense. C Light cantrip shield active~20:20.",
+        "before": "Party unarmed in forecourt; weapons cached exterior.",
+        "after": "Party armed outside at cistern; next evening decision pending.",
+        "owner_paths": [
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 285,
+      "chunk_index": 238,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-VAULTED-CHAMBER-SENTRY-MAGICAL-INVESTIGATION-001.json",
+      "source_blob": "66af1648b336527add9fea36261665c57fcc5a43",
+      "request_id": "PLAY-REC-D342-SEAT-VAULTED-CHAMBER-SENTRY-MAGICAL-INVESTIGATION-001",
+      "source_checkpoint": "D342-1935-SEAT-MEASURED-SURVEY-COMPLETE-WEAPONS-RECOVERED-001",
+      "destination_checkpoint": "D342-2005-SEAT-VAULT-SENTRY-CONTROL-INQUIRY-COMPLETE-001",
+      "event": {
+        "event_id": "D342-SEAT-VAULTED-CHAMBER-SENTRY-MAGICAL-INVESTIGATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes, but before then.. I’d like to open the vault and see if we can control the sentries' requests investigating the previously described vaulted chamber and possible control of gate sentries before camping or recruiting specialists. Clarify existing survey distinction: the 30x20ft western vestibule has apparently intact stone vaulted roof, NOT an established locked treasury/vault; archive's 8ft cellar void is not an established treasure vault. No invented sealed door, treasure chamber, keys, new command console or unprepared secret room. D342~19:35–20:05 party keeps V sword/Galepierce and other actual weapons safe in their own exterior custody; no armed crossing of gate. Mara and Cirren willingly conduct further non-destructive examination of accessible vestibule walls/recesses with Cirren's dagger temporarily entrusted to Fenar; they pass the existing gate openly unarmed. Fenar examines archive cellar from stable exterior breach edge (does not enter or load cracked unsupported floor), with V covering exterior and holding weapons. No visible sealed door/locking mechanism, accessible buried chamber or obvious control inscriptions discovered; further structural excavation needs qualified assessment. Cirren independently ritual casts prepared Detect Magic (10 minutes plus casting action, no slot; concentration up to10m) and makes a focused safe scan of guardians/accessible entrance masonry, with his ordinary Light on shield. The spell provides no detectable separate control object, accessible magical command interface or identifiable ongoing control spell; a construct's animation does not establish an ongoing spell and Detect Magic cannot read instructions or transfer command. No claimed specific spell school on construct, absolute absence of magic, universal immunity to control, hidden magic detector beyond range/material restrictions, or ability to automatically reprogram. Both sentries continue to accept the visibly unarmed visitor and maintain original programmed gate duty. Cirren does not touch them for Identify or attempt potentially hostile spell or command. He proposes asking Caul about their original creators and instructions and seeking an experienced construct-maker/arcane specialist to evaluate a safe method; no guarantee one exists, no new contact or hire. All party members reunite outside by cistern at~20:05; Cirren's dagger returned, all weapons in original custody (V sword and Galepierce, F greataxe/2 handaxes/4 javelins, C dagger), no gear loss or spend, Detect Magic concentration voluntarily ended after survey, C Light shield still active to~20:20. Two guardians remain HP52 each neutral and intact, no new roll, combat, damage, resource, rations, coin, ownership, camping/rest or onward travel. V next decision on camp or future investigation; no specialist costs or other offscreen results assumed.",
+        "before": "Party armed exterior after measured survey; V requests vault and sentry-control investigation.",
+        "after": "No sealed vault or command interface established, ritual scan completed without slot, all party reunited and armed exterior; specialists and Caul suggested but not hired or contacted.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 286,
+      "chunk_index": 239,
+      "source": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
+      "source_blob": "6707dfa3fe212956de6e77f16634e89a8f90f4d6",
+      "request_id": "PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001",
+      "source_checkpoint": "D342-2005-SEAT-VAULT-SENTRY-CONTROL-INQUIRY-COMPLETE-001",
+      "destination_checkpoint": "D344-1615-SILVERWARD-SEAT-MANDATE-CORIS-PACKETS-CARRIER-CUSTODY-001",
+      "event": {
+        "event_id": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001",
+        "accepted": true,
+        "evidence": "Return24mi over2 days, D342 and D343 qualifying wilderness nights LR1→3, actual receipt 5fe8a67133ce35985154352767329b9b and 186b9965defc0e8f488940c75245e3ff; D344 unrelated nonhostile bounty hunters, no fight. Rations15→9 carried+9 stored, feed32→24; no extra recovery or charge. Coach/horses reunited.",
+        "before": "D342 20:05 seat exterior, LR1/6, carried15 stored9 feed32.",
+        "after": "D344 15:30 Silverward, LR3/6, rations18 total/feed24, all HP/features unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 287,
+      "chunk_index": 239,
+      "source": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
+      "source_blob": "6707dfa3fe212956de6e77f16634e89a8f90f4d6",
+      "request_id": "PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001",
+      "source_checkpoint": "D342-2005-SEAT-VAULT-SENTRY-CONTROL-INQUIRY-COMPLETE-001",
+      "destination_checkpoint": "D344-1615-SILVERWARD-SEAT-MANDATE-CORIS-PACKETS-CARRIER-CUSTODY-001",
+      "event": {
+        "event_id": "D344-SEAT-COORDINATED-DEVELOPMENT-MANDATE-001",
+        "accepted": true,
+        "evidence": "Hessa directly receives and accepts coordinated assessment/planning mandate; Voss written instruction prepared for ordinary dispatch, not yet received. Separate budgets, no new capital/major works/title assumed. Actual scope in source_evidence.",
+        "before": "Seat surveyed, Hessa/Voss existing separate mandates.",
+        "after": "Hessa expanded coordination and quote-seeking authority; Voss message pending receipt.",
+        "owner_paths": [
+          "data/estate/operational-checkpoint.csv",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 288,
+      "chunk_index": 239,
+      "source": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
+      "source_blob": "6707dfa3fe212956de6e77f16634e89a8f90f4d6",
+      "request_id": "PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001",
+      "source_checkpoint": "D342-2005-SEAT-VAULT-SENTRY-CONTROL-INQUIRY-COMPLETE-001",
+      "destination_checkpoint": "D344-1615-SILVERWARD-SEAT-MANDATE-CORIS-PACKETS-CARRIER-CUSTODY-001",
+      "event": {
+        "event_id": "D344-CORIS-FIELD-CLAIM-VOSS-PACKETS-CARRIER-CUSTODY-001",
+        "accepted": true,
+        "evidence": "Hessa arranges actual commercial carrier acceptance of two sealed packets; V pays actual2gp bundled postage once, purse1512gp3sp6cp→1510gp3sp6cp. Planned dispatch dawn345, no recipient receipt or payment; Coris300+800 contingent.",
+        "before": "Field evidence retained, prior documentary receipt pending, purse1512gp3sp6cp.",
+        "after": "Two packets in carrier custody; purse1510gp3sp6cp; retain original evidence and duplicate copies.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 289,
+      "chunk_index": 240,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
+      "source_blob": "08f4369c3d06b5dd06eaa08bff8a9cd1b030e5a0",
+      "request_id": "PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001",
+      "source_checkpoint": "D344-1615-SILVERWARD-SEAT-MANDATE-CORIS-PACKETS-CARRIER-CUSTODY-001",
+      "destination_checkpoint": "D347-1620-ORSAVEN-COMBINED-ESTATE-CLAIMS-FILED-001",
+      "event": {
+        "event_id": "D344-HESSA-VOSS-RESTORATION-COORDINATION-FUNDING-REQUESTS-001",
+        "accepted": true,
+        "evidence": "Hessa accepts reinforced joint mandate, future funding requests, Voss clarification included with existing carrier; no extra transfer, payment, pooled account, hire or work assumed.",
+        "before": "Existing D344 development mandate and carrier custody.",
+        "after": "Hessa directly instructed, updated Voss dispatch pending, future funding commitment contingent on actual need.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 290,
+      "chunk_index": 240,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
+      "source_blob": "08f4369c3d06b5dd06eaa08bff8a9cd1b030e5a0",
+      "request_id": "PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001",
+      "source_checkpoint": "D344-1615-SILVERWARD-SEAT-MANDATE-CORIS-PACKETS-CARRIER-CUSTODY-001",
+      "destination_checkpoint": "D347-1620-ORSAVEN-COMBINED-ESTATE-CLAIMS-FILED-001",
+      "event": {
+        "event_id": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001",
+        "accepted": true,
+        "evidence": "Three travel days60mi; rolls5/91/2 shepherds, D346 mandatory quiet, D347 roll83. D344 secure overnight2 units, D345 wilderness1 completes LR dawn346, V HD3→6 F3→6, D346 night LR1. Charges9 rations/12 feed once, rations18→9 feed24→12. Carrier departs dawn345, no delivery asserted. Routine Tamsin contacts, no extra costs.",
+        "before": "D344 Silverward LR3/6, supplies18/24, VHD3 FHD3.",
+        "after": "D347 Orsaven LR1/6, supplies9/12, VHD6 FHD6, purse unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 291,
+      "chunk_index": 240,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
+      "source_blob": "08f4369c3d06b5dd06eaa08bff8a9cd1b030e5a0",
+      "request_id": "PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001",
+      "source_checkpoint": "D344-1615-SILVERWARD-SEAT-MANDATE-CORIS-PACKETS-CARRIER-CUSTODY-001",
+      "destination_checkpoint": "D347-1620-ORSAVEN-COMBINED-ESTATE-CLAIMS-FILED-001",
+      "event": {
+        "event_id": "D347-ORSAVEN-COMBINED-ESTATE-CLAIMS-FILING-001",
+        "accepted": true,
+        "evidence": "Royal land-records office receives copies and records applications for Silverward existing grant's final deed, tower hereditary claim, ancestral seat hereditary claim and associated land/resource/access rights; originals retained, acknowledgment received, officer coordinates ordinary evidence-based inspection/title review, no legal grant/ownership/fee/new money or survey result yet.",
+        "before": "Existing conditional grant, possession and historical evidence, no combined submission.",
+        "after": "Combined applications submitted and acknowledged; actual title and substantive conditions pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 292,
+      "chunk_index": 241,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D347-CROWN-APPROVES-BOUNDED-HEREDITARY-RECOVERY-GRANTS-001.json",
+      "source_blob": "42d195e787dd5febd58f4cbd3e3c09959eebc2d4",
+      "request_id": "PLAY-REC-D347-CROWN-APPROVES-BOUNDED-HEREDITARY-RECOVERY-GRANTS-001",
+      "source_checkpoint": "D347-1620-ORSAVEN-COMBINED-ESTATE-CLAIMS-FILED-001",
+      "destination_checkpoint": "D347-1715-ORSAVEN-THREE-CROWN-RECOVERY-GRANTS-RECOGNIZED-001",
+      "event": {
+        "event_id": "D347-CROWN-TOWER-SEAT-CONDITIONAL-RECOVERY-GRANTS-001",
+        "accepted": true,
+        "evidence": "Crown competent officer/countersignature issues two actual signed conditional recovery grants, western tower and surviving ancestral-seat complex/immediate disused grounds; original Silverward grant reaffirmed. Crown recognizes lawful claimant and provisional recovery authority; zero purchase/bond/rent/deposit, ordinary law/tax, final deed only on substantive parcel/safe-isolation/access and protected existing rights evidence. No blanket ancient land or mineral rights, no payment. V originals, Mara copies.",
+        "before": "Tower and seat claims submitted, Silverward conditional grant valid.",
+        "after": "Three Crown-recognized lawful conditional recovery mandates; title conversion pending actual field verification.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 293,
+      "chunk_index": 241,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D347-CROWN-APPROVES-BOUNDED-HEREDITARY-RECOVERY-GRANTS-001.json",
+      "source_blob": "42d195e787dd5febd58f4cbd3e3c09959eebc2d4",
+      "request_id": "PLAY-REC-D347-CROWN-APPROVES-BOUNDED-HEREDITARY-RECOVERY-GRANTS-001",
+      "source_checkpoint": "D347-1620-ORSAVEN-COMBINED-ESTATE-CLAIMS-FILED-001",
+      "destination_checkpoint": "D347-1715-ORSAVEN-THREE-CROWN-RECOVERY-GRANTS-RECOGNIZED-001",
+      "event": {
+        "event_id": "D347-CROWN-WESTERN-PARCEL-INSPECTION-CIRCUIT-ASSIGNED-001",
+        "accepted": true,
+        "evidence": "Royal office assigns competent surveyor/condition inspector and plans D348 departure, earliest D350 arrival/351 Silverward inspection, tower and seat following actual access. Ordinary Crown-paid coordination with stewards, no dispatch/inspection/clearance assumed. Actual competing claims if found handled, no routine delay or repeated approval.",
+        "before": "Combined applications registered, field coordination promised.",
+        "after": "Concrete official inspection assignment and prospective schedule, not completed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 294,
+      "chunk_index": 242,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001.json",
+      "source_blob": "b2add1d329e177fa9fd6b77f886f341477b797eb",
+      "request_id": "PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001",
+      "source_checkpoint": "D347-1715-ORSAVEN-THREE-CROWN-RECOVERY-GRANTS-RECOGNIZED-001",
+      "destination_checkpoint": "D347-1815-ORSAVEN-COOPERATION-COUNTERPROPOSAL-DESEN-REFERRAL-001",
+      "event": {
+        "event_id": "D347-OSSENT-LIMITED-COOPERATION-WRITTEN-COUNTERPROPOSAL-001",
+        "accepted": true,
+        "evidence": "Council independent d20=14 predeclared6–14 counterproposal band. Actual authorized secretary communicates written reciprocal verified warning/evidence and mutually agreed inquiry counterproposal, sensitive military information protected, claims unchanged, suspensible, broader cooperation separate; sealed reply available but not collected or sent.",
+        "before": "D327 considered but undecided, confidential copies already delivered.",
+        "after": "Written conditional counterproposal, no bilateral assent or actual dispatch.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 295,
+      "chunk_index": 242,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001.json",
+      "source_blob": "b2add1d329e177fa9fd6b77f886f341477b797eb",
+      "request_id": "PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001",
+      "source_checkpoint": "D347-1715-ORSAVEN-THREE-CROWN-RECOVERY-GRANTS-RECOGNIZED-001",
+      "destination_checkpoint": "D347-1815-ORSAVEN-COOPERATION-COUNTERPROPOSAL-DESEN-REFERRAL-001",
+      "event": {
+        "event_id": "D347-DESEN-FERRY-RECORDS-SECURED-PROSECUTION-REFERRAL-001",
+        "accepted": true,
+        "evidence": "Independent record preservation/corroboration face18+4=22/DC12/18. Sornell's signed statement and discreet accommodations reported; matching fee book and Lot27 original entries lawfully secured; competent officials receive formal referral for charges regarding Harthvale/Tavosk/broker. No arrests, trial, conviction, confiscation, murder link or restitution distribution; 48gp held, Veldrake inquiry continues. No new V spend or mandatory action.",
+        "before": "D328 voluntary witness and professional handoff; custody of two earlier originals.",
+        "after": "New corroborating records secured, signed statement and referral, proceedings pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 296,
+      "chunk_index": 243,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+      "source_blob": "a6711d83deec1fa347f4304bcda6eb26712a1f3d",
+      "request_id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
+      "source_checkpoint": "D347-1815-ORSAVEN-COOPERATION-COUNTERPROPOSAL-DESEN-REFERRAL-001",
+      "destination_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "event": {
+        "event_id": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001",
+        "accepted": true,
+        "evidence": "One inclusive2gp night, LR1→3, actual mail checks per receipt; old paid Tavosk notice collected, no other new verified reply or payment, Crown reply not dispatched.",
+        "before": "Purse1510gp3sp6cp, LR1/6 at Desen office.",
+        "after": "Purse1508gp3sp6cp, LR3/6, old notice in V custody.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 297,
+      "chunk_index": 243,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+      "source_blob": "a6711d83deec1fa347f4304bcda6eb26712a1f3d",
+      "request_id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
+      "source_checkpoint": "D347-1815-ORSAVEN-COOPERATION-COUNTERPROPOSAL-DESEN-REFERRAL-001",
+      "destination_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "event": {
+        "event_id": "D348-ORSAVEN-TEN-DAY-RESUPPLY-001",
+        "accepted": true,
+        "evidence": "Buy21 ration days and28 feed at established5sp/5cp prices, total11gp9sp once. Stock9/12→30/40. No estate cash, no current day travel charge.",
+        "before": "Purse1508gp3sp6cp rations9/feed12.",
+        "after": "Purse1496gp4sp6cp rations30/feed40.",
+        "owner_paths": [
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 298,
+      "chunk_index": 243,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+      "source_blob": "a6711d83deec1fa347f4304bcda6eb26712a1f3d",
+      "request_id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
+      "source_checkpoint": "D347-1815-ORSAVEN-COOPERATION-COUNTERPROPOSAL-DESEN-REFERRAL-001",
+      "destination_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "event": {
+        "event_id": "D348-ORSAVEN-QUILL-NEEDLES-SERPENT-FOLLOWUP-001",
+        "accepted": true,
+        "evidence": "Existing accepted two orders still in progress target353, balances280/240 unchanged. Breakwater actual20+3=23 DC12 qualified Serpent specialist, conditional450gp quote150/300 and28days; no acceptance or money. Other existing terms and custody preserved.",
+        "before": "Two accepted orders, no Serpent supplier.",
+        "after": "Progress checked, third prospective quote now available.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 299,
+      "chunk_index": 243,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+      "source_blob": "a6711d83deec1fa347f4304bcda6eb26712a1f3d",
+      "request_id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
+      "source_checkpoint": "D347-1815-ORSAVEN-COOPERATION-COUNTERPROPOSAL-DESEN-REFERRAL-001",
+      "destination_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "event": {
+        "event_id": "D344-ORSAVEN-TWO-SPINDLES-CLOTHIERS-REVIEW",
+        "accepted": true,
+        "evidence": "Overdue separate original-stock due review resolved at D348 actual contact; 35%, actual d1001, outcome d3=2 withdrawal, original consigned Forecaster's Cloak quantity offered1→0, retains original custodian, historical36gp not current ask. Never duplicate or reroll; existing maker commission unaffected.",
+        "before": "Original cloak offered one at36gp.",
+        "after": "Offer withdrawn, no sale or transfer.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 300,
+      "chunk_index": 244,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+      "source_blob": "a86a68db55d7bb149459f5e84258fbb0c81caf2b",
+      "request_id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
+      "source_checkpoint": "D348-1130-ORSAVEN-MAIL-RESUPPLY-ENCHANTMENT-CHECK-COMPLETE-001",
+      "destination_checkpoint": "D356-1010-ORSELD-WAYSTATION-ARMED-REQUISITION-OBSERVED-001",
+      "event": {
+        "event_id": "D348-353-COPPER-HART-FIVE-NIGHTS-LONG-REST-001",
+        "accepted": true,
+        "evidence": "Five additional inclusive2gp nights at Copper Hart; 10gp actual, two completed full LRs at dawn350 and353 from initial3/6, V HD6→7, full pools; no packed food/feed used, no feature spend or spell changes.",
+        "before": "D348 morning LR3/6, purse1496gp4sp6cp.",
+        "after": "D353 dawn LR0/6, full HP/HD/resources, purse1486gp4sp6cp.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    }
+  ]
+}

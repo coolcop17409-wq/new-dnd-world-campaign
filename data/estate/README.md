@@ -102,3 +102,16 @@ Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi a
 ## Day 462 estate posting cutoff
 
 All seven estate accounts close through Day 461. Day 462 includes activity through 11:00. The `D462-COVERAGE-` rows in `operational-checkpoint.csv` index open orders and retention already resolved at intake. Append `-462` to an order ID for its dates and terms. `D462-EST-PORTFOLIO` and the seven `D462-LINES-` rows index continuing work. `D458-WT-INSTALLMENT-RETURNS` lists the actual Tower tenders.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D368-HESSA-SW-AS-SHARED-FUNDS-RULING-001
+
+Hessa's available Silverward and seat funds fully interchangeable under standing mandate; all actual obligations and funding gates remain.
+
+Exact user 'She can mix it, all her coin can be used for both Silverward and the ancestorial seat' overrides ringfencing for these two properties. Actual expenses/revenues separately attributed; no double-counting or authority over other funds.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0351-0400.json).

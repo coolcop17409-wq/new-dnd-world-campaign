@@ -23,3 +23,9 @@
 - `campaign/continuity/npcs-contact-register.md`
 - `automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json` · `D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-SEVERIN-MANSION-ANCHOR-KEY-PIGEON-LETTER-DISPATCHED-001.json` · `D404-SEVERIN-MANSION-KEY-REQUEST-PIGEON-DISPATCH-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D383-VAISHNAVI-SEVERIN-RETHWYN-ASSOCIATION-RATIFIED-001` — Three houses expressly ratified their limited association. Knowledge: Each retains authority over commitments. Source: `automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json`.
+- `D404-SEVERIN-MANSION-KEY-REQUEST-PIGEON-DISPATCH-001` — A sealed request left Caereth for Severin. Knowledge: Dispatch only. Recipient awareness requires delivery. Source: `automation/recovery/chunks/D404/PLAY-REC-D404-SEVERIN-MANSION-ANCHOR-KEY-PIGEON-LETTER-DISPATCHED-001.json`.

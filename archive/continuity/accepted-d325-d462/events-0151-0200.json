@@ -1,0 +1,1098 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 151,
+      "chunk_index": 141,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-OFFERED-LOCAL-STEWARDSHIP-001.json",
+      "source_blob": "25d31d868121d7d24025f9b9c5439d83eaa6c201",
+      "request_id": "PLAY-REC-D331-HESSA-OFFERED-LOCAL-STEWARDSHIP-001",
+      "source_checkpoint": "D331-1857-WESTERN-OSSENT-HESSA-CROSSING-TRADE-DISCUSSION-V-DECISION-001",
+      "destination_checkpoint": "D331-1858-WESTERN-OSSENT-HESSA-PROSPECTIVE-STEWARDSHIP-TERMS-PENDING-001",
+      "event": {
+        "event_id": "D331-HESSA-OFFERED-LOCAL-STEWARDSHIP-001",
+        "accepted": true,
+        "evidence": "Exact player 'I smile, and say: How would you like to be my steward for this area?' offers Hessa Marr prospective local stewardship of V's intended service-house holding. Hessa is surprised, consults her husband's expression, and expresses genuine interest in accepting. She cites managing the household, independent ferry accounts and merchant dealings, knowing local people and opportunities; candidly acknowledges no previous noble-estate management. She wants to preserve her family's independent ferry and home, and asks for a fair paid arrangement and clarity that her remit would include the service-house restoration, development of local trade, and coordination with the guardians. She is willing to prepare a practical initial plan and seek work proactively if appointed. This is an interested conditional acceptance of the possibility, NOT a finalized hiring, wage, authority to spend, new operating account, commercial transaction, automatic estate title or transfer of ferry rights. No roll: ordinary willing response to a credible mutually beneficial offer, not a contested concession. V chooses terms/response. Day331~18:58.",
+        "before": "Hessa describes crossing commerce and prospective opportunities.",
+        "after": "V offers stewardship, Hessa interested under terms to be agreed; no appointment or expense yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 152,
+      "chunk_index": 142,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-APPOINTED-SERVICE-HOUSE-STEWARD-001.json",
+      "source_blob": "99df6ab75229e3bbd880fa751ae4ea9ea3b0a8f8",
+      "request_id": "PLAY-REC-D331-HESSA-APPOINTED-SERVICE-HOUSE-STEWARD-001",
+      "source_checkpoint": "D331-1858-WESTERN-OSSENT-HESSA-PROSPECTIVE-STEWARDSHIP-TERMS-PENDING-001",
+      "destination_checkpoint": "D331-1900-WESTERN-OSSENT-HESSA-APPOINTED-STEWARD-RESTORATION-MANDATE-V-DECISION-001",
+      "event": {
+        "event_id": "D331-HESSA-APPOINTED-SERVICE-HOUSE-STEWARD-001",
+        "accepted": true,
+        "evidence": "Exact player 'Done. We will need to restore this place and make it profitable. I trust you will put up your best effort. Tell me what we need and you shall have it.' confirms Hessa Marr's appointment as steward of the intended Vaishnavi service-house recovery/property, subject to the already-held conditional Crown grant, without transferring her family's existing dwelling, independent ferry, landing/access/return-channel rights or revenue to V. Hessa voluntarily accepts. Apply existing campaign DAILY WAGE SCALE senior manager Wealthy5gp per actual workday, comparable to Tamsin and Meret; DM-selected standard rate consistent with player acceptance of fair terms, not a bespoke wage ruling. Hessa agrees to begin paid duties Day332 morning, common payroll cycle 201+7n, first payday Day334 for actual completed workdays, no wages earned/paid tonight. V instructs restoration and sustainable profit, active effort, report actual needs. Hessa's mandate includes proactive daily customer outreach and follow-through, realistic local market and cost assessment, obtaining qualified condition/safety and parcel verification, safe isolation/repair quotes for damaged ledge and masonry, drainage upkeep with warders, prioritizing habitation/safety, assessing shelter/meal/feed/stabling/storage opportunities and traffic/demand before committing capital. Coordinate guardian duties with Marr family and Crown law, no exploitation, detention, tribute, toll monopoly, automatically lawful undead deployment or coercion. Ordinary professional planning/outreach under standing D199/D225/D244 estate autonomy may proceed on actual eligible workdays, but no fabricated inspection or demand, no arbitrary delay, no sale or customer orders until actual lawful available services and independent assent. V promises to consider/provide needs, no specified personal capital amount, estate cash transfer, loan, hiring beyond Hessa, repair budget, purchase or expense authorized/booked. Apply ordinary standing funding and actual affordability controls, not discretionary reserves; no separate estate cash balance invented. Hessa will bring concrete itemized funding/working-capital request after obtaining information. Provisional stewardship accepted now; formal ownership, parcel extent, structural survey, Crown verification and operating status unresolved. No wage expense or personal cash movement at appointment. No roll for mutually agreed appointment. Day331~19:00. V next choice; all resources/custody unchanged.",
+        "before": "Hessa interested in stewardship, terms pending.",
+        "after": "Hessa appointed with standard 5gp/actual workday starting D332 and active restoration/profit mandate; no cash or work posted, title and costs pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/estate/"
+        ]
+      }
+    },
+    {
+      "sequence": 153,
+      "chunk_index": 143,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-SILVERWARD-CROSSING-HISTORIC-NAME-REVEALED-001.json",
+      "source_blob": "317eb7b95a039711bc4c128bee1ee0599f65daff",
+      "request_id": "PLAY-REC-D331-SILVERWARD-CROSSING-HISTORIC-NAME-REVEALED-001",
+      "source_checkpoint": "D331-1900-WESTERN-OSSENT-HESSA-APPOINTED-STEWARD-RESTORATION-MANDATE-V-DECISION-001",
+      "destination_checkpoint": "D331-1900-SILVERWARD-CROSSING-HISTORIC-NAME-V-DECISION-001",
+      "event": {
+        "event_id": "D331-SILVERWARD-CROSSING-HISTORIC-NAME-REVEALED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Well what was this place called before?' asks existing witnesses for historical name. Prior site preparation fixes Vaishnavi service-house crossing but no literal site name. Newly established live DM detail: Rhevan recalls historical name Silverward Crossing, corroborated by Ossric, both firsthand former warders. Hessa says living locals call it the Old Crossing; expresses pleasure at possibility of restoring Silverward name. This is new naming canon in play, not a recovered previously documented exact name, new settlement or official renaming/deed. Existing western Ossent placement, footprint, history, rights, grant, guardians, steward, resource and custody state unchanged; player has not chosen formal estate name. No roll or expenditure. Day331~19:00.",
+        "before": "Historic literal crossing name not established.",
+        "after": "Historical name Silverward Crossing and local Old Crossing usage revealed; official restoration naming undecided.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 154,
+      "chunk_index": 144,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-SILVERWARD-NAME-ADOPTED-STEWARDSHIP-FOLLOWTHROUGH-001.json",
+      "source_blob": "b2d5adc08aa871b29180c24dc94ef90983b25eb5",
+      "request_id": "PLAY-REC-D331-SILVERWARD-NAME-ADOPTED-STEWARDSHIP-FOLLOWTHROUGH-001",
+      "source_checkpoint": "D331-1900-SILVERWARD-CROSSING-HISTORIC-NAME-V-DECISION-001",
+      "destination_checkpoint": "D331-1901-SILVERWARD-NAME-ADOPTED-ONWARD-DESTINATION-PENDING-001",
+      "event": {
+        "event_id": "D331-SILVERWARD-NAME-ADOPTED-STEWARDSHIP-FOLLOWTHROUGH-001",
+        "accepted": true,
+        "evidence": "Exact player 'I like it. Fitting.\n\nWe will continue to explore onward but will return and when we do, I want to hear your ideas.' approves restoration of historical Silverward Crossing name and confirms Hessa's planning/report mandate for V's actual return. Hessa accepts and promises to actively contact local merchants, identify suitable craftsmen, obtain practical restoration and business assessments and bring actual proposals/results rather than passive waiting. Rhevan and Ossric continue their previously accepted voluntary guardian duties. No additional capital amount, new purchase, wage change, booking, inspection result, legal deed or commercial outcome assumed. Hessa's work starts Day332 under previous appointment5gp/actual workday, common payday334. Ordinary estate autonomy and daily proactive outreach apply during elapsed campaign time; actual results must be adjudicated, recorded, and reported at V's return, not invented in advance. V states general intent to continue exploring; specific next destination, departure time, overnight accommodation, supplies and route not chosen. No automatic travel at night, rest, new encounter or resource use. Historical name Silverward Crossing adopted for intended holding, no new geographic placement or title conveyed. Day331~19:01. V next choice regarding onward direction and departure.",
+        "before": "Historical Silverward name revealed, formal adoption/next action pending.",
+        "after": "V adopts Silverward Crossing and instructs Hessa to develop plans during absence; specific next destination/departure pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/estate/"
+        ]
+      }
+    },
+    {
+      "sequence": 155,
+      "chunk_index": 145,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json",
+      "source_blob": "1fde0be6f7be51458514488b2e515ce2657516b7",
+      "request_id": "PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001",
+      "source_checkpoint": "D331-1901-SILVERWARD-NAME-ADOPTED-ONWARD-DESTINATION-PENDING-001",
+      "destination_checkpoint": "D333-1130-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-V-DECISION-001",
+      "event": {
+        "event_id": "D331-332-SILVERWARD-WILDERNESS-REST-001",
+        "accepted": true,
+        "evidence": "Hessa hosts camp without fee; qualifying overnight, Cirren two HD rolls above heals8 to full and HD6→4, LR0→1, Fenar rage unchanged.",
+        "before": "Cirren43/51 HD6/6 LR0.",
+        "after": "Cirren51/51 HD4/6 LR1/6 at D332 dawn.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 156,
+      "chunk_index": 145,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json",
+      "source_blob": "1fde0be6f7be51458514488b2e515ce2657516b7",
+      "request_id": "PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001",
+      "source_checkpoint": "D331-1901-SILVERWARD-NAME-ADOPTED-ONWARD-DESTINATION-PENDING-001",
+      "destination_checkpoint": "D333-1130-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-V-DECISION-001",
+      "event": {
+        "event_id": "D332-333-SILVERWARD-BACKTRACK-QUIET-JOURNEY-001",
+        "accepted": true,
+        "evidence": "12 rough miles completed, mandatory quiet D332,3/4 provisions charged; peaceful qualifying night LR1→2.",
+        "before": "Silverward departure, rations12/feed16.",
+        "after": "Road junction camp to D333 dawn, rations9/feed12, LR2/6.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 157,
+      "chunk_index": 145,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json",
+      "source_blob": "1fde0be6f7be51458514488b2e515ce2657516b7",
+      "request_id": "PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001",
+      "source_checkpoint": "D331-1901-SILVERWARD-NAME-ADOPTED-ONWARD-DESTINATION-PENDING-001",
+      "destination_checkpoint": "D333-1130-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-V-DECISION-001",
+      "event": {
+        "event_id": "D333-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-APPROACH-001",
+        "accepted": true,
+        "evidence": "D333 occurrence71 quiet,12 ordinary miles traveled, preexisting authored road dispute visible; six rough miles remain to tower, V decision.",
+        "before": "Road junction dawn D333.",
+        "after": "D333~11:30 collection point, armed figures and two protesting locals, no combat or acceptance.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 158,
+      "chunk_index": 146,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-SILVERWARD-GUARDIAN-UNPAID-LABOR-001.json",
+      "source_blob": "44b2b67c1b4d5aa6d8bb30a90a1df72af04da548",
+      "request_id": "PLAY-REC-D333-SILVERWARD-GUARDIAN-UNPAID-LABOR-001",
+      "source_checkpoint": "D333-1130-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-V-DECISION-001",
+      "destination_checkpoint": "D333-1130-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-SILVERWARD-LABOR-RULING-V-DECISION-001",
+      "event": {
+        "event_id": "D333-SILVERWARD-GUARDIAN-UNPAID-LABOR-001",
+        "accepted": true,
+        "evidence": "Exact player 'Great and the guardians would be free labor' establishes the Silverward-specific estate planning instruction that Rhevan, Ossric and their four skeletal sentries furnish voluntary unpaid House service including suitable ordinary labor as well as protection. Apply from their established service/actual eligible task windows, without inventing earlier work, wages or retconning expenses. Budget zero wages and ordinary food/rest costs for these six undead retainers, subject to actual equipment, tools, materials, maintenance and other genuine costs. Hessa may coordinate routine cleanup, debris clearance, carrying, drainage maintenance, basic repair assistance and similar suitable tasks within the guardians' accepted protective/restoration purpose and capabilities. The warders retain independent judgment and actual command of their skeletons. No automatic craft proficiency, unbounded output, forced labor against their motives, creation of new undead, simultaneous guard and labor assignment, daylight immunity or guaranteed construction success. Allocate work/guard coverage and realistic capacity, and retain qualified living tradespeople for specialist engineering/masonry and certification where needed. Apply this as an estate-specific planning/management ruling, not a new encounter or played workday. No new work, repair, cash transfer, wage accrual, title, funding, equipment purchase or game time established. Hessa remains paid5gp per actual workday from D332. Full estate registration/operational accounting remains pending. Current D333 western-road scene unchanged.",
+        "before": "Silverward guardians voluntary defense service; wages unestablished.",
+        "after": "Six undead retainers available for suitable unpaid protective/restoration labor, actual work/costs pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 159,
+      "chunk_index": 147,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-V-HAILS-WESTERN-ROAD-COLLECTION-PATROL-001.json",
+      "source_blob": "8a4f85b6ece50d537d058d3ef2a7f07e41a4e810",
+      "request_id": "PLAY-REC-D333-V-HAILS-WESTERN-ROAD-COLLECTION-PATROL-001",
+      "source_checkpoint": "D333-1130-WESTERN-CUSTOMS-ROAD-GRAIN-DISPUTE-SILVERWARD-LABOR-RULING-V-DECISION-001",
+      "destination_checkpoint": "D333-1131-WESTERN-CUSTOMS-ROAD-CLAIMED-DUES-EXEMPTION-V-DECISION-001",
+      "event": {
+        "event_id": "D333-V-HAILS-WESTERN-ROAD-COLLECTION-PATROL-001",
+        "accepted": true,
+        "evidence": "Exact player 'On with the story.\n\nI say to the men: Hello men, what going on here?' resumes the paused Day333~11:30 authored western-road collection scene, hails armed party from existing coach position, no approach, attack, expenditure, promise or quest acceptance. Leader (fixed Veteran) replies he is collecting customary road dues, says residents claim exemption and claims lawful custodian now exists, road maintenance/protection costs money. These are his claims, not verified legal authority. Older male resident with flour dust on sleeves says used road twenty years without toll before these collectors started demanding one; female resident holds folded exemption paper and says they will not honor it. These are bounded witness claims and visible document, consistent with precommitted prep, no inspection or authentication yet. Grain/handcart remain residents' goods, no transfer or new actual seizure assumed. Three finite armed men and two adult residents remain present, road open on eastern verge. No faction identity, actual dues amount, new legal determination, weapon drawn, attack, initiative, surprise, or movement adjudicated. No roll for voluntary ordinary replies. V chooses further questions or action.",
+        "before": "V observes grain dispute, three armed men, two residents.",
+        "after": "Competing claims of customary road dues and resident exemption voiced; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 160,
+      "chunk_index": 148,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-COLLECTOR-NAMES-CAUL-CLAIMS-HEREDITARY-CHARTER-001.json",
+      "source_blob": "04e6c34bd5dff6ce2bd02da9b08b7904cd31e228",
+      "request_id": "PLAY-REC-D333-COLLECTOR-NAMES-CAUL-CLAIMS-HEREDITARY-CHARTER-001",
+      "source_checkpoint": "D333-1131-WESTERN-CUSTOMS-ROAD-CLAIMED-DUES-EXEMPTION-V-DECISION-001",
+      "destination_checkpoint": "D333-1132-WESTERN-CUSTOMS-ROAD-LADY-CAUL-CHARTER-CLAIM-V-DECISION-001",
+      "event": {
+        "event_id": "D333-COLLECTOR-NAMES-CAUL-CLAIMS-HEREDITARY-CHARTER-001",
+        "accepted": true,
+        "evidence": "Exact player 'A lawful custodian? And here I thought I was to be the lord of this area. Who is in charge?' asks leader whose authority he claims and states expected lordship; no explicit identity/House disclosed or actual territorial claim adjudicated. Patrol leader becomes attentive, asks which House, says they serve Lady Caul, whose representatives administer road from old customs tower, claims hereditary charter predating present Crown; refers competing claim to tower administrator. These are the patrol's asserted authority and disclosed employer surname, not verified Crown appointment, legal charter validity, noble title, bloodline recognition, knowledge of private faction or identity beyond what was actually spoken. Existing prepared tower/road operation unchanged. Cirren and Mara note relevance of ancient charter to Silverward evidence; Mara quietly reminds V that conditional Silverward grant covers service-house/immediate grounds, not this road or surrounding district. Resident exemption still uninspected, goods and five NPC positions unchanged, no dues paid, attack, initiative, movement, seizure result, quest acceptance, roll or resources spent. Day333~11:32. V next decision.",
+        "before": "Collector claims lawful custody, residents claim exemption.",
+        "after": "Collector names Lady Caul and alleged charter, asks V's House; jurisdiction and exemption unverified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 161,
+      "chunk_index": 149,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-V-DECLARES-VAISHNAVI-RETURN-TO-COLLECTOR-001.json",
+      "source_blob": "ab5a684499f992d929a2e45533b8166f47a0fd7d",
+      "request_id": "PLAY-REC-D333-V-DECLARES-VAISHNAVI-RETURN-TO-COLLECTOR-001",
+      "source_checkpoint": "D333-1132-WESTERN-CUSTOMS-ROAD-LADY-CAUL-CHARTER-CLAIM-V-DECISION-001",
+      "destination_checkpoint": "D333-1133-WESTERN-CUSTOMS-ROAD-VAISHNAVI-RETURN-DECLARED-V-DECISION-001",
+      "event": {
+        "event_id": "D333-V-DECLARES-VAISHNAVI-RETURN-TO-COLLECTOR-001",
+        "accepted": true,
+        "evidence": "Exact player 'Viscount Valenthia of House Vaishnavi. And I believe your Lady’s pending claim will be denied soon, for I am back.' V openly identifies himself to the three road collectors and states his expectation of defeating Caul's competing claim. Collector's composure briefly falters; he exchanges a glance with companion and queries the assertion of return. He becomes careful about rival noble authority, reiterates Lady Caul's old-charter claim, speculates she would be interested in meeting a superior claimant, but says he has no orders suspending collections. This is the actual local patrol's reaction and knowledge of V's stated name/title/claim, not proof of personal lineage, validated authority, knowledge of V's ancient identity, a confirmed pending Crown adjudication, an invitation from Caul herself, actual message/report, or automatic surrender. No other faction actor is informed by this dialogue. The female resident appeals to V for help getting their grain through without unlawful dues; exemption document remains available but uninspected, goods and positions unchanged. No persuasion/intimidation check because V has not requested a specific concession or command in this turn; no attack, movement, payment, seizure result, new quest acceptance or resource/time expenditure beyond immediate conversation. Day333~11:33, next V choice.",
+        "before": "Collector names Caul, asks V's House.",
+        "after": "Patrol hears V's name and rival claim; leader wary but continues asserted duty; resident appeals for help.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 162,
+      "chunk_index": 150,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-V-SECURES-RESIDENT-GRAIN-RELEASE-001.json",
+      "source_blob": "e6312b230693995198244c02950d087c65f66358",
+      "request_id": "PLAY-REC-D333-V-SECURES-RESIDENT-GRAIN-RELEASE-001",
+      "source_checkpoint": "D333-1133-WESTERN-CUSTOMS-ROAD-VAISHNAVI-RETURN-DECLARED-V-DECISION-001",
+      "destination_checkpoint": "D333-1134-WESTERN-CUSTOMS-ROAD-GRAIN-RETURNED-V-DECISION-001",
+      "event": {
+        "event_id": "D333-V-SECURES-RESIDENT-GRAIN-RELEASE-001",
+        "accepted": true,
+        "evidence": "Exact player 'I am our higher order, return their grain' asserts superior authority and directs release of the two residents' grain. Cirren independently corroborates the genuine recovered House records concerning historical authority/obligations in the region without falsely asserting current Crown recognition or settled jurisdiction. His meaningful Help grants advantage. Predeclared V Persuasion +7 advantage DC18 for release of grain and passage despite Lady Caul's orders. Actual visible Python secrets receipt batch 9bccb003cbc0e6b132fc738bc11607f9 faces6,16 keep16+7=23 succeeds. Leader judges continued detention imprudent given noble dispute and orders his two subordinates to release cart and let residents through; they comply. Both residents regain unimpeded physical control of own grain and cart and permission to pass, no dues paid, no property transferred to V. They express thanks and begin departing along open road; no automatic escort, payment, bounty earned/collected, full network closure, proven exemption or charter ruling. Leader remains in place, tells V he will need to explain the decision to his superiors and directs him toward the tower administrator, no actual messenger or report yet; no automatic allegiance or suspension of other collections. V may proceed or converse, party remains at coach, no attack, initiative, injury, movement by V, resources or expense. Day333~11:34.",
+        "before": "Two residents unable to pass freely with grain; leader asserts dues.",
+        "after": "Grain/cart released and both residents allowed passage without dues; no new cash/ownership, patrol remains active, V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 163,
+      "chunk_index": 151,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001.json",
+      "source_blob": "977c86ae0659efaaf8b4c9871e4430ac48080a80",
+      "request_id": "PLAY-REC-D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001",
+      "source_checkpoint": "D333-1134-WESTERN-CUSTOMS-ROAD-GRAIN-RETURNED-V-DECISION-001",
+      "destination_checkpoint": "D333-1535-WESTERN-CUSTOMS-TOWER-GATE-GUARD-CHALLENGE-V-DECISION-001",
+      "event": {
+        "event_id": "D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'I was already on my way' replies to collector directing him to tower, continues previously chosen tower journey. Collector permits departure, three patrol members remain at collection point at departure, residents already released with grain; no actual report sent ahead, no additional disposition or bounty collection. Day333~11:34–15:34, Mara follows established six-mile rough northwestern branch at ordinary difficult-ground pace, taking approximately four hours, after earlier twelve ordinary miles that morning. Actual traversable approach cartway, no forced march, coach and horses healthy. No additional daytime occurrence check because D333 ordinary travel check71 already resolved quiet; authored tower arrival is not random. Complete30/30 route miles from Silverward, charge full D333 day provisions once3/4, rations9→6 and feed12→8. At existing western customs tower (ashen-regency-field-operations-dm-only.md @6b58329ad8c128c24fd903edbfa0234362505e3c), party arrives at southern entrance court, healthy coach halted at outer court edge roughly60ft from tower gate, V/Cirren/Fenar with Mara; square40ft stone tower, roof parapet40ft high, occupied and maintained entrance, south iron-bar gate closed; one stationed guard at gate calls asking business, roof lookout visible, no new guards spawned. Inside fixed Spy, second Guard and antiquarian remain their existing posts, not revealed. No automatic faction knowledge of V or report delivered, no attack, initiative, payment, quest acceptance, identity disclosed at tower or entry yet. V next response to gate guard. Time Day333~15:35. All prior resources and custody unchanged except full day's provisions; LR2/6 unchanged, no rest.",
+        "before": "Road residents released, V at collection point, six rough miles remain.",
+        "after": "Party completes route to tower, daily supplies charged, gate guard asks business; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 164,
+      "chunk_index": 152,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-V-DECLARES-PROPERTY-CLAIM-AT-TOWER-GATE-001.json",
+      "source_blob": "51ea1f3d1d8c401909cd978815267cfea7684766",
+      "request_id": "PLAY-REC-D333-V-DECLARES-PROPERTY-CLAIM-AT-TOWER-GATE-001",
+      "source_checkpoint": "D333-1535-WESTERN-CUSTOMS-TOWER-GATE-GUARD-CHALLENGE-V-DECISION-001",
+      "destination_checkpoint": "D333-1536-WESTERN-CUSTOMS-TOWER-V-CLAIM-GUARD-REQUESTS-NAME-001",
+      "event": {
+        "event_id": "D333-V-DECLARES-PROPERTY-CLAIM-AT-TOWER-GATE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Thank you for keeping my property warm, I am back to claim it. :)' addresses tower gate guard and asserts a claim to the property. Guard surprised, states tower is under Lady Caul's administration and has received no notice of ownership change, requests visitor's name and offers to fetch administrator. Roof lookout leans forward to observe carriage, Mara suppresses smile. No identity supplied to tower guard yet, no prior patrol report confirmed, no recognition, title conveyed, valid claim established, entry granted, administrator summoned yet, disputed concession, movement, weapon drawn, attack or initiative. Ordinary NPC conversation no roll; Day333~15:36. V chooses reply.",
+        "before": "Gate guard asks business.",
+        "after": "V asserts property claim; guard asks name and offers to fetch administrator.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 165,
+      "chunk_index": 153,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-V-ANNOUNCES-ANCESTRAL-CLAIM-ADMINISTRATOR-OFFERS-AUDIENCE-001.json",
+      "source_blob": "45505a82795b3c629213c2896b9db2c006d31492",
+      "request_id": "PLAY-REC-D333-V-ANNOUNCES-ANCESTRAL-CLAIM-ADMINISTRATOR-OFFERS-AUDIENCE-001",
+      "source_checkpoint": "D333-1536-WESTERN-CUSTOMS-TOWER-V-CLAIM-GUARD-REQUESTS-NAME-001",
+      "destination_checkpoint": "D333-1542-WESTERN-CUSTOMS-TOWER-ADMINISTRATOR-OFFERS-AUDIENCE-V-DECISION-001",
+      "event": {
+        "event_id": "D333-V-ANNOUNCES-ANCESTRAL-CLAIM-ADMINISTRATOR-OFFERS-AUDIENCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Announce myself, state my business, and see how it goes' explicitly delegates V's announcement consistent with existing stated claim. V says 'I am Viscount Valenthia of House Vaishnavi. I have returned to reclaim my family’s ancestral holdings, and I understand this tower operates under a charter connected to my House.' Gate guard learns stated identity/title and reason, briefly goes inside to fetch existing mortal antiquarian administrator; after several minutes gate opens and administrator emerges at entrance, visible silver-haired older gentleman with embroidered burgundy coat, no visible weapon, ordinary DM appearance detail. He politely says he has encountered Vaishnavi name in studies, never expected to meet bearer, bows and offers audience inside to hear discoveries. This is ordinary willingness to meet a claimant with relevant historical name, no recognition of V's personal ancient identity, proof of genealogy, concession of modern title, admission of abuse, unrestricted archive access or transfer of possession. Administrator has only what guard just conveyed, no road patrol report confirmed, does not yet know Silverward discoveries or heart. V has not accepted invitation or entered; party/coach remain at southern approach, fixed four-retainer roster unchanged except gate guard briefly summoned administrator and returned with him; roof lookout in place, interior guard and Spy retain posts, no reinforcements. No contested request or check, no spending, no attack/initiative. Time D333~15:42. V next choice whether accept audience and what disclose.",
+        "before": "Gate guard asks name and offers to fetch administrator.",
+        "after": "V announces claim; administrator appears and offers audience; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 166,
+      "chunk_index": 154,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-V-ACCEPTS-TOWER-ADMINISTRATOR-AUDIENCE-001.json",
+      "source_blob": "2343694c5bd98d4b71a7b3d52e3f2cbbb6a6fe67",
+      "request_id": "PLAY-REC-D333-V-ACCEPTS-TOWER-ADMINISTRATOR-AUDIENCE-001",
+      "source_checkpoint": "D333-1542-WESTERN-CUSTOMS-TOWER-ADMINISTRATOR-OFFERS-AUDIENCE-V-DECISION-001",
+      "destination_checkpoint": "D333-1545-WESTERN-CUSTOMS-TOWER-ALDREN-VOSS-AUDIENCE-V-DECISION-001",
+      "event": {
+        "event_id": "D333-V-ACCEPTS-TOWER-ADMINISTRATOR-AUDIENCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Follow' accepts administrator's invitation and follows him inside the western customs tower for peaceful audience. Cirren and Fenar voluntarily accompany V; Mara remains with healthy coach/four horses in entrance court. Existing antiquarian administrator leads them through open south gate into ground-floor receiving room (fixed40ft square tower, ground hall20ft high, archive upstairs). Newly specified ordinary NPC name Master Aldren Voss and receiving room furnishings (bookshelves, hearth, desk/chairs, preserved maps and faded heraldic banners) consistent with existing prepared administrator; not an added NPC, newly discovered original charter, magical item or proof. Voss introduces himself, offers seating, says Vaishnavi appears in oldest records and asks what led V to believe this tower belongs to him. No V seating decision, disclosure of Silverward/heart, actual records inspected, legal title conceded, new faction knowledge, patrol report, payment, attack, initiative or roll. Guard at gate, second guard in ground hall, Scout roof, Spy archive, same finite roster; no reinforcements. Day333~15:45. V chooses response.",
+        "before": "Administrator invites V inside.",
+        "after": "V follows with Cirren/Fenar, Mara with coach; Master Aldren Voss asks basis of property claim.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 167,
+      "chunk_index": 155,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-HEARS-PRECONVERGENCE-CLAIM-001.json",
+      "source_blob": "f689d567d756f57086db929aaf22b86ef3146814",
+      "request_id": "PLAY-REC-D333-VOSS-HEARS-PRECONVERGENCE-CLAIM-001",
+      "source_checkpoint": "D333-1545-WESTERN-CUSTOMS-TOWER-ALDREN-VOSS-AUDIENCE-V-DECISION-001",
+      "destination_checkpoint": "D333-1546-WESTERN-CUSTOMS-TOWER-PRECONVERGENCE-CLAIM-VOSS-ASKS-EVIDENCE-LOCATION-001",
+      "event": {
+        "event_id": "D333-VOSS-HEARS-PRECONVERGENCE-CLAIM-001",
+        "accepted": true,
+        "evidence": "Exact player 'Your lady claims rights from records older then the crown. I claim rights from records older then the convergence.' V asserts older documentary basis for rival hereditary claim. Aldren Voss, established antiquarian administrator, takes the statement seriously but notes difficulty of substantiating twelve-century-old claim and observes V speaks as though he remembers the earlier world (an impression, not actual recognition or established memory). Cirren independently and truthfully corroborates that party examined surviving original inscriptions from that historical period, without revealing Silverward location, document custody, particular contents, heart, private lineage or artifacts. Voss asks where originals are; he now knows asserted pre-Convergence evidence and Cirren's corroboration, not its location or documentary details. No confirmation of present title, personal ancestry, charter validity or authenticity of any offered tower record. No inspection, concession, summons, report, attack, movement, resource use or roll. Day333~15:46, V chooses how to answer and what evidence to share.",
+        "before": "Voss asks basis of tower claim.",
+        "after": "V asserts pre-Convergence records; Cirren corroborates existence; Voss asks location, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 168,
+      "chunk_index": 156,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-SILVERWARD-EVIDENCE-COMPARED-WESTERN-OATH-BOOK-001.json",
+      "source_blob": "ab95b97678ae4f6daa30052000e432ac872d5421",
+      "request_id": "PLAY-REC-D333-SILVERWARD-EVIDENCE-COMPARED-WESTERN-OATH-BOOK-001",
+      "source_checkpoint": "D333-1546-WESTERN-CUSTOMS-TOWER-PRECONVERGENCE-CLAIM-VOSS-ASKS-EVIDENCE-LOCATION-001",
+      "destination_checkpoint": "D333-1600-WESTERN-CUSTOMS-TOWER-HISTORICAL-VAISHNAVI-AUTHORITY-CORROBORATED-V-DECISION-001",
+      "event": {
+        "event_id": "D333-SILVERWARD-EVIDENCE-COMPARED-WESTERN-OATH-BOOK-001",
+        "accepted": true,
+        "evidence": "Exact player 'Present evidence' delegates presentation of relevant historical evidence to Voss, not surrender or unrelated confidential disclosures. Cirren presents his actual working copies of Silverward's in-place Vaishnavi dedication, upkeep/refuge/protection charter and engraved route instrument's station reference from D331 lower archive comparison. Originals remain at Silverward, portable leaves/coffer and Mara's authenticated survey remain in Mara's custody outside, no original surrendered or exact directions/location, heart, private ancestry or unrelated evidence disclosed. Voss summons existing western customs oath-book from upstairs archive (existing Spy brings it to ground receiving room and returns to archive), allows supervised examination and comparison of relevant historical entry and later endorsements. Ordinary legible document comparison follows fixed dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291 and ashen-regency-field-operations-dm-only.md @6b58329ad8c128c24fd903edbfa0234362505e3c; no roll or gatekeeping. Voss acknowledges matching institutional reference and historical derivation of station authority from Vaishnavi, Cirren identifies original protection/refuge/upkeep obligation and limitation on service demands without protection; later claimed rights do not establish current title or supersede present Crown law, and historical institutional continuity does not establish identical masonry or V's personal genealogy. Voss admits old obligations qualify inherited rights, but disputes that historical connection alone conveys current possession; asks V what settlement he seeks. No current tenant exemption original or seizure tallies inspected, no modern charter validated, no title/territory conceded, handover, suspension of general tolls, quest reward, combat or payment. Voss has learned relevant historical inscription contents and their match to his oath-book, not exact Silverward location, heart or private lineage. Book remains in his custody on desk, Cirren retains copies, no copies left behind. Fixed roster unchanged, Mara with coach, V/Cirren/Fenar in receiving room. Approximately D33315:46–16:00, ordinary inspection ~10min and conversation. V chooses next demand/action.",
+        "before": "Voss asks where ancient originals are; tower records uninspected.",
+        "after": "Relevant copies and oath-book compared; historical institutional derivation acknowledged, present title and concession unresolved.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 169,
+      "chunk_index": 157,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-ACKNOWLEDGES-CHARTER-CONTRADICTION-001.json",
+      "source_blob": "c6d91dac5372d3d48e19ebd01b99951fe87b0533",
+      "request_id": "PLAY-REC-D333-VOSS-ACKNOWLEDGES-CHARTER-CONTRADICTION-001",
+      "source_checkpoint": "D333-1600-WESTERN-CUSTOMS-TOWER-HISTORICAL-VAISHNAVI-AUTHORITY-CORROBORATED-V-DECISION-001",
+      "destination_checkpoint": "D333-1602-WESTERN-CUSTOMS-TOWER-VOSS-CONCEDES-CHARTER-CONTRADICTION-V-DECISION-001",
+      "event": {
+        "event_id": "D333-VOSS-ACKNOWLEDGES-CHARTER-CONTRADICTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Well by your own lady’s claim… I actually think it does settle ownership' challenges consistency of Caul's asserted ancient-charter authority after actual documentary comparison. Voss reluctantly acknowledges that if ancient charters remain binding their originating Vaishnavi authority cannot be selectively disregarded, and if invalid their collections lack that asserted justification. His acknowledgment is the conditional logical consequence of his employer's argument, not a verified adjudication of V's genealogy, modern ownership, superior legal title or automatic transfer of authority. Cirren agrees with the argument. Voss states his delegated authority is administration, not surrendering the tower, offers to arrange a direct meeting with Lady Caul; no invitation sent, appointment agreed, messenger dispatched, response from Caul or handover. No actual cessation of collections or additional documentary inspection. Voss remains willing to discuss immediate relief for residents separately. No contested order/concession adjudicated, ordinary dialogue, no roll, combat, spending or resource use. Time D333~16:02. V chooses response.",
+        "before": "Voss acknowledges historical institutional link but asks what V seeks.",
+        "after": "Voss acknowledges contradiction in Caul's argument, offers to arrange meeting, no surrender or report.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 170,
+      "chunk_index": 158,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-ORDERS-TEMPORARY-COLLECTION-SUSPENSION-001.json",
+      "source_blob": "d9f3b26e88f5419af05091af2c0013001ad81718",
+      "request_id": "PLAY-REC-D333-VOSS-ORDERS-TEMPORARY-COLLECTION-SUSPENSION-001",
+      "source_checkpoint": "D333-1602-WESTERN-CUSTOMS-TOWER-VOSS-CONCEDES-CHARTER-CONTRADICTION-V-DECISION-001",
+      "destination_checkpoint": "D333-1605-WESTERN-CUSTOMS-TOWER-TEMPORARY-SUSPENSION-ORDER-ISSUED-V-DECISION-001",
+      "event": {
+        "event_id": "D333-VOSS-ORDERS-TEMPORARY-COLLECTION-SUSPENSION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes, what Cirren said' endorses Cirren's specific request that Voss suspend collection of dues until the rival claim is resolved. Predeclared V Persuasion +7 with advantage from Cirren's meaningful Help (argument and already corroborated records), DC15 for immediate suspension order. Actual executed visible Python secrets batch 783b63f69577cd2bd33a49fd947be3c9 faces9,6 keep9+7=16 success. Voss voluntarily agrees to suspend collections within his own station's administrative remit pending Lady Caul's resolution of claim. He writes and seals an order to that effect; directs existing hall Guard to deliver it to three-man collection patrol immediately. Hall Guard accepts and departs tower at ~16:05 D333, ordinary six rough miles on foot approximately4h toward road point, earliest arrival~20:05 if no delay and patrol remains accessible; no receipt, compliance, new report, wider suspension, permanent cessation, restitution, confiscated property returned beyond prior actual grain release, general safe passage guarantee, bounty, legal adjudication or title transfer established. Do not add courier or replacement guard: tower now has gate Guard, roof Scout, upstairs Spy, Voss; one hall Guard en route; 3 road patrol retainers last known collection point, actual future whereabouts/reaction unresolved. Voss expresses concern employer will disapprove but chooses suspension; no message or meeting with Caul arranged yet. Voss offers to arrange audience as previously stated; V chooses response. No V extra speech, spending, movement or resources. Time D333~16:05. No combat.",
+        "before": "Voss hesitates at Cirren's request for suspension.",
+        "after": "Temporary suspension order sealed, existing hall guard dispatched; delivery/compliance and broader settlement pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 171,
+      "chunk_index": 159,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-AUDIENCE-REQUEST-CURRENT-RECORDS-AND-TOWER-TOUR-001.json",
+      "source_blob": "435b1f18f0db99a3d9c6d31ae34915311a053137",
+      "request_id": "PLAY-REC-D333-VOSS-AUDIENCE-REQUEST-CURRENT-RECORDS-AND-TOWER-TOUR-001",
+      "source_checkpoint": "D333-1605-WESTERN-CUSTOMS-TOWER-TEMPORARY-SUSPENSION-ORDER-ISSUED-V-DECISION-001",
+      "destination_checkpoint": "D333-1700-WESTERN-CUSTOMS-TOWER-RECORDS-EXEMPTION-COPIED-TOUR-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D333-VOSS-AUDIENCE-REQUEST-CURRENT-RECORDS-AND-TOWER-TOUR-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes, and we will also need to inspect the record here… as well as tour my estate.' accepts Voss's offer to arrange an audience with Lady Caul, requests record inspection and tour of claimed tower. Voss corrects ownership jokingly as prospective, voluntarily grants supervised historical archive access and ordinary tower tour. He writes a request to Lady Caul describing V's stated identity/rival claim and corroborated historical station authority, requesting a personal audience; existing roof Scout is summoned and departs with message ~16:10 on established12 rough-path-mile route to manor, approximately8 hours ordinary travel, arrival no earlier than ~00:10 Day334 at uninterrupted pace, actual arrival/response/scheduled audience pending; no extra courier or replacement, no report of undisclosed Silverward location, heart or private genealogy. Existing hall Guard still en route to road patrol with prior suspension order, earliest20:05; no confirmed receipt/compliance. Tower now contains Voss, gate Guard and archive Spy, no new forces. Cirren meaningfully Helps with argument for current collection records. Predeclared V Persuasion +7 advantage DC16 to secure access to current accounts in addition to already granted historical archive/tour. Genuine visible Python secrets receipt batch b5a10b053cd46ba297b0bbd65cce0e19, d20 faces9,10 keep10+7=17 succeeds. Voss permits supervised relevant current record inspection. Actual original tenant exemption in existing cellar chest and seized-grain tallies in hall cupboard are examined and compared with current collection instructions and previously corroborated oath-book; fixed prepared evidence in ashen-regency-field-operations-dm-only.md @6b58329ad8c128c24fd903edbfa0234362505e3c. Cirren identifies documented original tenant protection omitted from current instructions and grain charges despite applicable protections. Voss cannot dispute the evidence, but no specific author, confession of personal culpability, full criminal proof, exact household identities, amounts or full restitution established. Cirren makes supervised copies of relevant historical/modern record entries (originals retained by station, no document surrendered or removed). V/Cirren/Fenar follow Voss on ordinary supervised tour of fixed square40ft tower, ground hall/administration/stores, upper archive, cellar secure storage, roof parapet and entrance court/iron gate. Only observed functions/geometry, no hidden culvert disclosed, exact estate land acreage, asset valuation, new inventory quantities, modern ownership or title certified. Roof now unstaffed while Scout away, no replacement. Mara remains with healthy coach/four horses in courtyard. No roll for routine reading or tour, no payment, fight, initiative, additional quest reward, general closure of road collection operation or title transfer. Elapsed ~55 minutes, D333~17:00, next V choice. Voss offers to continue discussions, no appointment confirmed.",
+        "before": "Voss offers audience arrangement; temporary suspension messenger away; V next choice.",
+        "after": "Audience request dispatched, supervised current records copied after successful persuasion, original exemption omission corroborated, tower tour complete; title and messages pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 172,
+      "chunk_index": 160,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-DISCUSSES-ANCESTRAL-SEAT-LEADS-001.json",
+      "source_blob": "fcc38e8fcb1ed09d9bd5036c2e79a6f488ff949b",
+      "request_id": "PLAY-REC-D333-VOSS-DISCUSSES-ANCESTRAL-SEAT-LEADS-001",
+      "source_checkpoint": "D333-1700-WESTERN-CUSTOMS-TOWER-RECORDS-EXEMPTION-COPIED-TOUR-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D333-1707-WESTERN-CUSTOMS-TOWER-ANCESTRAL-SEAT-LEADS-REVIEWED-V-DECISION-001",
+      "event": {
+        "event_id": "D333-VOSS-DISCUSSES-ANCESTRAL-SEAT-LEADS-001",
+        "accepted": true,
+        "evidence": "Exact player 'What about anything pertaining to the old seat?' asks about ancestral seat evidence in tower records. Voss returns with party from roof to archive, refers to already compared oath-book. Prepared records establish historical institutional connection/road administration, no exact ancestral seat location, new directional clue or surviving safe itinerary. Cirren identifies existing Silverward route-instrument/field-book/alignment result: main approach west-northwest FROM Silverward Crossing, no measured distance, coordinates or confirmed traversable route. In answering this question Cirren shares the crossing name and this general historical bearing with Voss, but no precise site directions, originals, heart, coffer or private parentage. Voss suggests asking Lady Caul to examine her manor's older genealogical/hereditary collection, a genuine relevant existing archive lead, not promise of seat map, proof of descent or access. Voss knows of collection as her antiquarian, no hidden register contents or location of seat disclosed. Source basis dm-estate-ancestry.md @f4b7f371448c8ef2d2b5f3c3467ac843b8b0f291 and ashen-regency-field-operations-dm-only.md @6b58329ad8c128c24fd903edbfa0234362505e3c; separate lost-seat approach still requires fixed preparation before actual expedition, not a fabricated missing clue. No new evidence transfer, check, spending, travel, rest, messenger delivery, title or outcome. Day333~17:07; party in archive with Voss, Mara remains court; V chooses next action.",
+        "before": "Tower records/tour completed; V asks about ancestral seat.",
+        "after": "No new seat route in tower records; existing Silverward bearing reiterated and older manor archive suggested.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 173,
+      "chunk_index": 161,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json",
+      "source_blob": "83df8ec52b07fd988ce4a1e8843e8396b475ffb7",
+      "request_id": "PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001",
+      "source_checkpoint": "D333-1707-WESTERN-CUSTOMS-TOWER-ANCESTRAL-SEAT-LEADS-REVIEWED-V-DECISION-001",
+      "destination_checkpoint": "D334-1540-LADY-CAUL-MANOR-GATE-INVITATION-RECEIVING-ROOM-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D333-334-TOWER-OVERNIGHT-REST-001",
+        "accepted": true,
+        "evidence": "V accepts Voss's free lodging and next morning departure; quiet qualifying wilderness overnight SR LR2→3/6; no resource refresh beyond full SR pools.",
+        "before": "Day33317:07 LR2/6.",
+        "after": "Day334 dawn LR3/6, HP/resources unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 174,
+      "chunk_index": 161,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json",
+      "source_blob": "83df8ec52b07fd988ce4a1e8843e8396b475ffb7",
+      "request_id": "PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001",
+      "source_checkpoint": "D333-1707-WESTERN-CUSTOMS-TOWER-ANCESTRAL-SEAT-LEADS-REVIEWED-V-DECISION-001",
+      "destination_checkpoint": "D334-1540-LADY-CAUL-MANOR-GATE-INVITATION-RECEIVING-ROOM-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D333-334-WESTERN-ROAD-SUSPENSION-ORDER-DELIVERED-001",
+        "accepted": true,
+        "evidence": "Existing hall Guard arrives road point20:05, patrol obeys Voss's suspension, four return next morning11:30, report actual V claim/release; no wider or permanent cessation.",
+        "before": "Suspension order dispatched, compliance pending.",
+        "after": "Order delivered and obeyed by this patrol, personnel return tower, no title or bounty.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 175,
+      "chunk_index": 161,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json",
+      "source_blob": "83df8ec52b07fd988ce4a1e8843e8396b475ffb7",
+      "request_id": "PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001",
+      "source_checkpoint": "D333-1707-WESTERN-CUSTOMS-TOWER-ANCESTRAL-SEAT-LEADS-REVIEWED-V-DECISION-001",
+      "destination_checkpoint": "D334-1540-LADY-CAUL-MANOR-GATE-INVITATION-RECEIVING-ROOM-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D334-LADY-CAUL-AUDIENCE-INVITATION-001",
+        "accepted": true,
+        "evidence": "Scout reaches manor00:10 with Voss's request, Lady Caul chooses dusk audience; signed reply delivered to V midjourney11:30, scout returns tower15:35.",
+        "before": "Audience request dispatched, no answer.",
+        "after": "Party has signed dusk invitation, no settlement or personal recognition.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 176,
+      "chunk_index": 161,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json",
+      "source_blob": "83df8ec52b07fd988ce4a1e8843e8396b475ffb7",
+      "request_id": "PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001",
+      "source_checkpoint": "D333-1707-WESTERN-CUSTOMS-TOWER-ANCESTRAL-SEAT-LEADS-REVIEWED-V-DECISION-001",
+      "destination_checkpoint": "D334-1540-LADY-CAUL-MANOR-GATE-INVITATION-RECEIVING-ROOM-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D334-TOWER-MANOR-TRAVEL-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "12 rough miles ordinary8h; actual occurrence50 quiet; supplies3 rations/4 feed charged; manor gate welcomes party with invitation and receiving room offer; V next decision.",
+        "before": "D334 departure tower, rations6/feed8.",
+        "after": "D334~15:40 manor gate, rations3/feed4, party healthy, V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 177,
+      "chunk_index": 162,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-MANOR-ENTRY-PUBLIC-INSPECTION-DUSK-AUDIENCE-001.json",
+      "source_blob": "4a3229bda1c738cabcb1d173f47c4628d3b3ae48",
+      "request_id": "PLAY-REC-D334-MANOR-ENTRY-PUBLIC-INSPECTION-DUSK-AUDIENCE-001",
+      "source_checkpoint": "D334-1540-LADY-CAUL-MANOR-GATE-INVITATION-RECEIVING-ROOM-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D334-1830-LADY-CAUL-MANOR-PUBLIC-INSPECTION-DUSK-AUDIENCE-V-DECISION-001",
+      "event": {
+        "event_id": "D334-MANOR-ENTRY-REFRESHMENTS-001",
+        "accepted": true,
+        "evidence": "Exact preceding player 'Come in' accepts invitation to enter manor. D33415:40–15:45 V/Cirren/Fenar enter western ground-floor receiving room of existing manor; Mara settles coach/four healthy horses in yard then joins. Existing elderly mortal castellan offers wine/bread/cheese/cold roasted venison as free guest refreshments, Fenar asks for meat; no extra V speech, resource use or new provisions added, no cost. Castellan says Lady Caul receives in upper gallery at dusk. Newly described mundane furnishings, not extra assets or appraisal. Same finite roster, no hidden areas searched, no combat. This was already narrated and accepted in conversation, recovered here without replay; no previous D334 folder/chunk existed at checked head.",
+        "before": "Gate invitation and offered receiving room, V outside.",
+        "after": "Guest entry and refreshments, party in manor.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 178,
+      "chunk_index": 162,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-MANOR-ENTRY-PUBLIC-INSPECTION-DUSK-AUDIENCE-001.json",
+      "source_blob": "4a3229bda1c738cabcb1d173f47c4628d3b3ae48",
+      "request_id": "PLAY-REC-D334-MANOR-ENTRY-PUBLIC-INSPECTION-DUSK-AUDIENCE-001",
+      "source_checkpoint": "D334-1540-LADY-CAUL-MANOR-GATE-INVITATION-RECEIVING-ROOM-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D334-1830-LADY-CAUL-MANOR-PUBLIC-INSPECTION-DUSK-AUDIENCE-V-DECISION-001",
+      "event": {
+        "event_id": "D334-MANOR-PUBLIC-INSPECTION-DUSK-AUDIENCE-001",
+        "accepted": true,
+        "evidence": "Exact current player 'Sure. Inspect what we can in the meanwhile' accepts ordinary guest exploration while awaiting dusk audience. Castellan permits courtyard and public reception rooms; V and companions inspect available furnishings/heraldry. Mara observes genuine older workmanship and some designs consistent with Silverward's recovered House marks; castellan identifies household display relics as Silver Court and says Lady preserves them. This is newly specified accessible ordinary evidence consistent with fixed existing appropriation of ancient iconography and relics (long-arc-two-antagonists-dm-only.md §G), not newly invented genealogy register, personal proof, new magical object or appraisal. Counting room and upper private archive remain uninspected; castellan says access requires Lady's permission, no forced entry or theft. No contest/check for ordinary permitted viewing and conversation. As dusk falls ~18:30 D334, castellan escorts party to west upper audience gallery 30x40, south windows heavily shuttered; Lady Ysendre Caul emerges for actual agreed audience, elegant dark formal attire, no automatic recognition of V's ancient identity, speaks about Voss's message and asks what he seeks. Only what she received in actual letter and observed presently; no personal ancestry disclosed, no claims accepted, no charm, attack, initiative, combat or time-based injury. V next reply. Fixed private manor geometry and roster retained: Veteran at gate and receiving room, Guards yard and stair, Spy counting room, castellan escort, two spawn still cellar unless later actual orders/movement, Ysendre now gallery at night as prepared. No new funds, rest, provisions, transfer, or resource expenditure. Manor night and dusk timing approximate narrative local time, no calendrical/seasonal rules changed.",
+        "before": "V waiting for dusk audience.",
+        "after": "Public inspection confirms Silver Court relics, Lady Caul receives party at dusk; V reply pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 179,
+      "chunk_index": 163,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-ACKNOWLEDGES-FORMER-COURT-SERVICE-001.json",
+      "source_blob": "f54cb3d2b34de912538f1e5d6d64f18a7b81c76d",
+      "request_id": "PLAY-REC-D334-CAUL-ACKNOWLEDGES-FORMER-COURT-SERVICE-001",
+      "source_checkpoint": "D334-1830-LADY-CAUL-MANOR-PUBLIC-INSPECTION-DUSK-AUDIENCE-V-DECISION-001",
+      "destination_checkpoint": "D334-1831-LADY-CAUL-CLAIMS-PRECONVERGENCE-COURT-SERVICE-V-IDENTITY-QUESTION-001",
+      "event": {
+        "event_id": "D334-CAUL-ACKNOWLEDGES-FORMER-COURT-SERVICE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Pleasure to meet you my lady. I am told you have occupied my property while I was away.  I am simply here to take what is rightfully mine.' courteously asserts right to reclaim ancestral holdings in actual audience with Lady Ysendre Caul. Caul responds with amused interest, then voluntarily reveals that she personally served House Vaishnavi's court before the Convergence, consistent with fixed former subordinate Silver Court aristocrat in long-arc-two-antagonists-dm-only.md §G. She asks whether present V claims to be a descendant or something more extraordinary. This is her firsthand assertion, not independently authenticated testimony yet, no recognition of V as the Sovereign's child, no father identity, true faction name, vampiric nature confirmed, title transfer, surrender, fealty or concession. Mara and Cirren react to claim of pre-Convergence personal memory. Caul seeks to assess rival claimant, not automatic hostility or submission. V has not answered identity question, disclosed personal ancestry, proved genealogy or requested specific contested concession with evidence in this turn. No roll, magical influence, combat, movement, expenditure, rest, or archive access. D334~18:31, V next reply.",
+        "before": "Lady Caul asks what V seeks.",
+        "after": "V asserts ancestral property claim; Caul reveals former court service and asks nature of V's claimed return.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 180,
+      "chunk_index": 164,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-REVEALS-VAMPIRIC-NATURE-001.json",
+      "source_blob": "c402c91d2d26a50d3a35774274d259655492a809",
+      "request_id": "PLAY-REC-D334-CAUL-REVEALS-VAMPIRIC-NATURE-001",
+      "source_checkpoint": "D334-1831-LADY-CAUL-CLAIMS-PRECONVERGENCE-COURT-SERVICE-V-IDENTITY-QUESTION-001",
+      "destination_checkpoint": "D334-1832-LADY-CAUL-VAMPIRE-NATURE-REVEALED-SOVEREIGN-QUESTION-001",
+      "event": {
+        "event_id": "D334-CAUL-REVEALS-VAMPIRIC-NATURE-001",
+        "accepted": true,
+        "evidence": "Exact player 'I smile. \n\nSay: You already know. But I also have a question. What are you?' V smiles, implies Caul already knows identity but does not explicitly confirm lineage or offer proof, asks her nature. Caul responds with suspicions rather than certain recognition, rises and deliberately reveals elongated fangs, identifies herself as vampire since before Convergence and says she swore allegiance to sovereign of Silver Court and preserved his legacy. This is voluntary direct disclosure consistent with fixed former sworn subordinate aristocrat/vampire, not automatic identification of V as Sovereign's child, admission of modern crimes, proof of father's fate or surrender. No magical Charm or attack; Cirren/Fenar/Mara observe revelation, remain alert and do not initiate force merely from species. Caul asks whether V remembers her sovereign, a genuine question rather than proof. V chooses response. Day334~18:32, no rolls, movement by V, resource use, expense or title change.",
+        "before": "Caul asks whether V is descendant or something extraordinary.",
+        "after": "V asks Caul's nature; she reveals vampirism and former allegiance, asks about sovereign; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 181,
+      "chunk_index": 165,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DISCUSSES-INVITATION-AND-FORMER-ALLEGIANCE-001.json",
+      "source_blob": "e3a5f8681447336b523cc4efbcb658220026fbb9",
+      "request_id": "PLAY-REC-D334-CAUL-DISCUSSES-INVITATION-AND-FORMER-ALLEGIANCE-001",
+      "source_checkpoint": "D334-1832-LADY-CAUL-VAMPIRE-NATURE-REVEALED-SOVEREIGN-QUESTION-001",
+      "destination_checkpoint": "D334-1833-LADY-CAUL-INVITATION-DISCUSSION-REGISTER-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-DISCUSSES-INVITATION-AND-FORMER-ALLEGIANCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Some.\n\nA vampire. Then  I believe you served the court. You must have received invitation to enter, otherwise you could not be here or at the watchtower.' V says he remembers some of the Sanguine Sovereign, accepts Caul's claim of former service based on her revealed nature and invitation inference. Caul affirms invitation is required to enter another's residence from an occupant entitled to admit, consistent with 2014 Vampire Forbiddance (invitation from an occupant of a residence); this restriction does not apply to every building or establish historic royal authorization, allegiance, property ownership or title. She voluntarily describes her actual sworn service, remaining after collapse and waiting for news of royal household, consistent with fixed history; no specific prior invitation by V/father, ancient ownership of present buildings, firsthand childhood memory, sovereign fate or exact court geography established. She offers to consult the older household register in her private archive to clarify the claimant's identity, without automatically recognizing V, granting unrestricted access, accepting his claim or surrendering property. V chooses whether to accept. No magical Charm, attack, initiative, expenditure, new document inspection or roll. Day334~18:33.",
+        "before": "Caul reveals vampire nature and asks whether V remembers sovereign.",
+        "after": "V acknowledges some memory; Caul clarifies invitation and offers household register comparison, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 182,
+      "chunk_index": 166,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-EXPLAINS-ANCIENT-SERVICE-AND-PRESENT-REGENCY-001.json",
+      "source_blob": "938a5fd4fe9d86e09ba21c585162a5bd1cafd68b",
+      "request_id": "PLAY-REC-D334-CAUL-EXPLAINS-ANCIENT-SERVICE-AND-PRESENT-REGENCY-001",
+      "source_checkpoint": "D334-1833-LADY-CAUL-INVITATION-DISCUSSION-REGISTER-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D334-1835-LADY-CAUL-ANCIENT-SERVICE-PRESENT-REGENCY-DISCLOSED-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-EXPLAINS-ANCIENT-SERVICE-AND-PRESENT-REGENCY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Preconvergence is a long time even for a vampire. Tell me, how long algo did you serve the Silver Court? And speak of this all in past tense. Who/What do you serve now?' asks Ysendre Caul her historical service chronology and present allegiance. Caul says she entered Silver Court service nearly thirteen centuries ago and served decades before Convergence; approximate timeframe newly established in live DM dialogue, consistent with fixed ~1200-year-old Convergence and her actual prior personal service, no exact year, age or duration independently verified. She recalls court halls with ambassadors, scholars and nobles and Sovereign receiving petitions, ordinary firsthand descriptive recollection, not V childhood recognition. She states she is a regent, serves no presently enthroned sovereign, says several former retainers undertook preservation of inheritance pending legitimate successor; reveals in broad terms alliances with other immortals as peers not masters, desire for enduring hereditary order. This bounded self-description follows fixed long-arc-two-antagonists-dm-only.md §§G,I (former sworn courtier, autonomous vampire regent and alliance of immortal peers), not a claim all current peers served the old court, their names/locations or secret organization title disclosed, or proof of present lawful jurisdiction or benevolence. Caul explains she considers present dependents bound by reciprocal protection/service, asserts regency authority rather than accepting V's claim. Asks whether V intends to inherit obligations as well as lands; identity/records still pending. Her claims do not establish moral innocence, oath to V, title transfer, surrender, proven genealogy, father's fate or actual support of other peers. No rolls, movement by V, combat, charm, spending, rest, new record inspection or other resource changes. D334~18:35.",
+        "before": "Caul offers original household register comparison; V questions chronology and allegiance.",
+        "after": "Caul discloses approximate ancient service and present autonomous regency/immortal alliances; asks about obligations, V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 183,
+      "chunk_index": 167,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DISCUSSES-POWER-RESPONSIBILITY-AND-SERVICE-001.json",
+      "source_blob": "b36c195d4050ab4099ed780e2e75494c26b57a96",
+      "request_id": "PLAY-REC-D334-CAUL-DISCUSSES-POWER-RESPONSIBILITY-AND-SERVICE-001",
+      "source_checkpoint": "D334-1835-LADY-CAUL-ANCIENT-SERVICE-PRESENT-REGENCY-DISCLOSED-V-DECISION-001",
+      "destination_checkpoint": "D334-1837-LADY-CAUL-POWER-RESPONSIBILITY-FREEDOM-QUESTION-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-DISCUSSES-POWER-RESPONSIBILITY-AND-SERVICE-001",
+        "accepted": true,
+        "evidence": "Exact player 'It depends. I don’t believe in continuing rules and traditions for its own sake. But I do think power comes with responsibility.' V states conditional acceptance of inherited traditions and principle of responsible power. Caul acknowledges principle but questions dependents' ability to refuse obligations needed to sustain protection, roads and soldiers; Cirren independently argues duties to vulnerable people who cannot reciprocate; Mara distinguishes fair taxes from denial of freedom to leave. Caul responds that departure can threaten prosperity of those remaining and tests whether V would enforce a dependent's duty against their will. Her argument reflects her established coercive hereditary worldview, not an endorsement by V, new factual admission of a particular crime, genuine reform, lawful title, voluntary allegiance, or proof of former Sovereign's specific practices. Caul offers a concrete hypothetical of a family accepting protection then choosing to depart, asking whether V would compel service or permit departure. No spell/charm, attack, contested concession, roll, movement by V, archive inspection or expenditure. D334~18:37, V next response. Existing register comparison remains offered.",
+        "before": "Caul asks whether V intends to inherit obligations.",
+        "after": "V affirms responsibility but rejects tradition for its own sake; Caul tests V's position on coercive service and freedom to leave.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 184,
+      "chunk_index": 168,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DISCLOSES-BLOOD-LEVIES-RENEWS-REGISTER-OFFER-001.json",
+      "source_blob": "ef62eafa93e226334af9c719b11fa2e39cfb16eb",
+      "request_id": "PLAY-REC-D334-CAUL-DISCLOSES-BLOOD-LEVIES-RENEWS-REGISTER-OFFER-001",
+      "source_checkpoint": "D334-1837-LADY-CAUL-POWER-RESPONSIBILITY-FREEDOM-QUESTION-V-DECISION-001",
+      "destination_checkpoint": "D334-1838-LADY-CAUL-BLOOD-LEVIES-DISCLOSED-REGISTER-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-DISCLOSES-BLOOD-LEVIES-RENEWS-REGISTER-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact player 'To an extent you are right.' expresses qualified agreement with Caul's prior argument about obligations, not consent to any specific coerced service, blood tribute, rule, contract or fealty. Caul acknowledges potential disagreement about limits. Voluntarily describes her subjects' labor, produce and sometimes blood obligations and says she enforces them in exchange for protection, comparing to mortal taxes; Cirren reacts negatively to blood dues. This is a direct bounded disclosure of her established blood/service levy policy consistent with prepared long-arc and field records, not full confession of individual abductions, killings, specific victims, wider faction details, legitimacy, innocence, or V agreement. Caul rises and renews her existing offer to show the old household register in the adjoining private archive, aiming to establish claimant identity before further succession discussions. V has not yet followed or accepted inspection, no document contents revealed. No roll, Charm, attack, movement by V, expenditure, new title or allegiance. Day334~18:38.",
+        "before": "Caul asks if V would compel dependent service.",
+        "after": "V expresses qualified agreement; Caul describes enforced blood/service dues and renews offer to examine register.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 185,
+      "chunk_index": 169,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001.json",
+      "source_blob": "59124a4ec1e2460620faa770959d68668c5cf610",
+      "request_id": "PLAY-REC-D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001",
+      "source_checkpoint": "D334-1838-LADY-CAUL-BLOOD-LEVIES-DISCLOSED-REGISTER-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D334-1855-SILVER-COURT-REGISTER-NAMED-CHILD-AND-CUSTODIAL-STEWARDSHIP-V-DECISION-001",
+      "event": {
+        "event_id": "D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Follow and examine the register' accepts Ysendre's already offered archive consultation. Day334~18:38–18:55 V, Cirren, Mara and Fenar accompany Caul into existing upper east30x20 private archive. Caul retrieves genuine bound Silver Court household volume from north-wall shelf, relevant intact indexed leaves examined together. Exact prepared document from prep/dm-only/ashen-regency-field-operations-dm-only.md @c729a15ff5f0a08a36cfe2359d6a6eaee53541f9, Offered archive consultation ADMIN-QUEST-D334-20261126-01, with LONG ARC G: original recognition entry dated sixth winter before Convergence, literal 'Valenthia, recognized child of the Sanguine Sovereign', old House/counterseal drawn beside entry, matched with existing Silverward copies/marks. Later continuation first winter following court's practical collapse records custody of preserved household records pending lawful succession, not conveyance of present lands. Entry dates concern recognition and stewardship, not birth date, exact age, or modern territorial boundaries. Mara and Cirren compare with actual Silverward/tower documentation; readable name and later custody entry accessible without roll. Observable differing hands; no optional dating/authentication check claimed, no exact birth date, full parental identity/fate, personal name of Sovereign, heart function or lost seat location revealed. Caul acknowledges original stewardship arrangement; this is her genuine acknowledgment of historical document, not present fealty or property handover. Mara requests permission to make accurate copy of relevant two entries and counterseal; Caul freely agrees, ordinary documented copying by Mara/Cirren completed in same elapsed examination, originals stay in Caul's archive, new copies retained by party. No original surrendered or transferred, no fee. Historical existence and recognized dynastic standing of ancient child now explicitly discovered, corroborated institutional seal; present claimant linkage not automatically proved merely by matching name. Caul regards V with heightened interest and asks if V has something from Sovereign personally, e.g. a possession or memory she could recognize; no invented automatic recognition or demanded blood test, no V disclosure or decision yet. No oath, agreement to endorse regency, title, combat, Charm, special powers, treasure, resource expenditure or rest. V next choice. Fixed finite manor personnel remain in established positions, Caul in archive with party; no remote peers informed.",
+        "before": "Caul renews offered register access, V has not entered private archive.",
+        "after": "V examines actual named-child and stewardship entries, party copies with consent; Caul asks for corroborating personal evidence, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 186,
+      "chunk_index": 170,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json",
+      "source_blob": "86e860da26ea4044ddb2b161de40c3d8f0b8f9ba",
+      "request_id": "PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001",
+      "source_checkpoint": "D334-1855-SILVER-COURT-REGISTER-NAMED-CHILD-AND-CUSTODIAL-STEWARDSHIP-V-DECISION-001",
+      "destination_checkpoint": "D334-1956-CAUL-RECOGNIZES-V-COURT-RECORDS-LEVIES-EXAMINED-SETTLEMENT-OFFER-001",
+      "event": {
+        "event_id": "D334-SWORD-RECOGNIZED-BY-CAUL-001",
+        "accepted": true,
+        "evidence": "Exact preceding player 'Reveal my silver sword' authorizes display of V's existing inherited floating silver sword. Previously narrated D334~18:56: V lets it drift in candlelight; Ysendre recognizes it from personal pre-Convergence court experience as a genuine blade borne in Sovereign's household, not an automatic magical identity detector or proof of its undocumented maker/function. She accepts V's claim deserves treatment as genuine, inclines head, offers to show remaining preserved Court materials and answer questions. No kneel, oath, title, transfer, spell, attack or resource use. This preceding narrated accepted play was missing from recovery at verified head; recovered here without replay.",
+        "before": "Caul asks for recognizable personal evidence.",
+        "after": "Authentic inherited sword shown, Caul recognizes Court provenance and offers fuller consultation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 187,
+      "chunk_index": 170,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json",
+      "source_blob": "86e860da26ea4044ddb2b161de40c3d8f0b8f9ba",
+      "request_id": "PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001",
+      "source_checkpoint": "D334-1855-SILVER-COURT-REGISTER-NAMED-CHILD-AND-CUSTODIAL-STEWARDSHIP-V-DECISION-001",
+      "destination_checkpoint": "D334-1956-CAUL-RECOGNIZES-V-COURT-RECORDS-LEVIES-EXAMINED-SETTLEMENT-OFFER-001",
+      "event": {
+        "event_id": "D334-CAUL-COURT-COLLECTION-REVIEW-RECOGNITION-SETTLEMENT-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact current player 'Yes I need to see everything ' accepts Caul's offered supervised examination of surviving Court collection. D334~18:56–19:56, existing castellan supplies candles and Caul personally shows ordinary preserved historical materials: existing genuine court records, old oath formulas and estate instruments from fixed LONG ARC G/ASHEN FIELD, heraldic ornaments associated with Court. This is newly narrated inspection of actual available material, not a newly invented treasure hoard, extra magic item, map or separate hidden archive. Caul explains mixed mortal/vampiric service, subordinate nobles' delegated authority and former sworn obligations, post-collapse temporary custodianship pending succession, now distributed surviving material with other custodians/peers (no names/locations disclosed or peer recognition). Mara/Cirren compare to existing register/Silverward/tower evidence and make relevant supervised copies; originals remain Caul custody. The named-child register, genuine sword recognized by Caul and independently corroborated historical evidence persuade Caul personally to recognize present V as Sovereign's child; this is actual voluntary NPC recognition, not automatic legal title, verified identity by every other actor, supernatural blood detection, fealty or allegiance. V's personal ancestry corroborated by substantial evidence, but father's personal name/fate, other parent, sword powers, heart function, exact childhood home and present seat location remain unresolved. Caul has no reliable contemporary route map to ancestral seat; existing WNW bearing from Silverward retained. Cirren requests contemporary accounts; Caul willingly has relevant pre-existing counting-room levy records brought to archive, supervised examination shows enforced labor/produce/blood obligations and confinement for refusal. Caul acknowledges enforcement, not innocence; no specific prisoner identity/location, exact counts, seized asset valuation or new crime invented. Do not treat all subjects as voluntarily bound or infer V assent. No original surrendered, no additional title, restitution, release, cash payment, estate asset ownership, or actual change in collections. No extra guards, remote peer report or force; existing castellan carries documents and leaves, existing Spy stays at counting room, Caul and party in archive. Ordinary willing evidence presentation/recognition and reading, no contested concession or roll. Caul offers to relinquish her administrative claim to western customs tower and recognize V's dynastic standing, conditional on V agreeing a settlement protecting her continued stewardship of manor and recognizing her current subjects' obligations. This is a negotiation offer, not automatic transfer or V acceptance. Caul retains her ambitions and coercive practices; V chooses response. Day334~19:56. No new expenditure/rest/consumption/resources.",
+        "before": "Caul offers to show remainder of preserved court material.",
+        "after": "Historical and current levy records reviewed; Caul personally recognizes V and offers conditional settlement, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 188,
+      "chunk_index": 171,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DESCRIBES-PROTECTION-AND-COERCIVE-TERMS-001.json",
+      "source_blob": "1654716c52a72fcb60aac94c8a5611cae5c04800",
+      "request_id": "PLAY-REC-D334-CAUL-DESCRIBES-PROTECTION-AND-COERCIVE-TERMS-001",
+      "source_checkpoint": "D334-1956-CAUL-RECOGNIZES-V-COURT-RECORDS-LEVIES-EXAMINED-SETTLEMENT-OFFER-001",
+      "destination_checkpoint": "D334-1958-CAUL-CLAIMED-PROTECTIONS-AND-ENFORCED-BLOOD-TRIBUTE-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-DESCRIBES-PROTECTION-AND-COERCIVE-TERMS-001",
+        "accepted": true,
+        "evidence": "Exact player 'What do you offer them?' asks Caul what her dependent subjects receive in exchange for imposed obligations. She claims security against marauders/creatures, road maintenance, market access, ability to distribute provisions in bad harvests, and accepts coin/labor/produce as contributions. These are her own claims about services, not an independently audited delivery history or new asset/expense. Cirren asks about blood tribute; she says blood contributors receive same protection, treats it as levy. When asked whether they may refuse, she acknowledges those already bound may not simply renounce obligations or depart without her consent, regards refusal as grounds for enforcement and argues durable protection requires enforceable allegiance. This is candid bounded disclosure of fixed coercive policy, not new individual atrocity, newly invented prisoner or verified exact rates. Cirren rejects treating a person's body as a tax obligation; Mara and Fenar observe. Caul's prior conditional offer of relinquishing customs tower in return for recognition of manor stewardship and subjects' obligations remains unaccepted. No player assent, negotiated reform, release, ownership, oath, roll, movement, combat, cost, rest or resource change. D334~19:58, V chooses reply.",
+        "before": "Caul offers conditional settlement, V asks what she offers subjects.",
+        "after": "Caul explains claimed protections and compulsory tribute, including blood and restrictions on departure; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 189,
+      "chunk_index": 172,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-EXPLAINS-LEVY-TERMS-AND-DENIAL-OF-FREE-DEPARTURE-001.json",
+      "source_blob": "e35123dbd28e5d57ac02f7972c06c5792ccc1711",
+      "request_id": "PLAY-REC-D334-CAUL-EXPLAINS-LEVY-TERMS-AND-DENIAL-OF-FREE-DEPARTURE-001",
+      "source_checkpoint": "D334-1958-CAUL-CLAIMED-PROTECTIONS-AND-ENFORCED-BLOOD-TRIBUTE-V-DECISION-001",
+      "destination_checkpoint": "D334-2003-CAUL-LEVY-TERMS-COERCION-CAPTIVES-DISCLOSED-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-EXPLAINS-LEVY-TERMS-AND-DENIAL-OF-FREE-DEPARTURE-001",
+        "accepted": true,
+        "evidence": "Exact player 'I’d argue a persons body is  the body regardless of the output. The body produces Blood the same as it produces labor.\n\nI want to know the details. What exactly you expect of your subjects… and if what you provide is good enough from them to be your subjects, why not let them choose to leave or stay?' V argues analogy between bodily outputs and asks for specific terms and explanation of denied freedom; not endorsement of compulsory blood or labor, consent to Caul's settlement, promise, or command. Caul explains her actual present regime: household obligations assessed according to holdings and capacity, not one universal tariff, including coin or harvest produce for upkeep/provisions; assigned labor for roads, estate and supply work, not employment freely terminable; selected dependents assessed personal blood tribute to sustain vampire household, not freely substitutable or voluntary; continued fealty and no unilateral departure, refusal subject to seizure/confiscation, detention and punishment. Specific numerical quotas, frequency and total subjects were not fixed in inspected records; Caul describes variable assessments and no fabricated quantities, current payroll or verified service levels. She candidly justifies compulsory retention by fear of losing labor, revenues and reliable feeding support, and dependence on continuity; admits some would leave if free. In response to challenge, she acknowledges having ordered detention of two adults at western customs tower for a refused hereditary levy, consistent with already fixed bounded case AR-D1/AR-D2, no newly fabricated detention, transfer, injury or death. Their last established custody is tower cellar, both alive; Caul's statement is her own order/knowledge, not a fresh sighting or release. She claims detention is enforcement, not a voluntary arrangement. Cirren distinguishes voluntarily offered labor/blood from imposed bodily tribute and asks for liberty of prisoners. Caul says she is willing to discuss replacement arrangements with V, but has not agreed to release, end coercion or relinquish authority. Her previous conditional settlement remains unaccepted. No action beyond dialogue, no roll because asking information, no Charm, attack, forced agreement, resource use, transfer, expenditure, rest, new messenger, or time-based harm. Day334~20:03, V chooses response.",
+        "before": "Caul claims protection and enforced obligations, V asks details and justification.",
+        "after": "Caul details compulsory variable terms, admits retention motive and existing two-person confinement order; possible negotiation remains pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 190,
+      "chunk_index": 173,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-CONSIDERS-VOLUNTARY-MARKET-REFORM-ORDERS-CAPTIVE-RELEASE-001.json",
+      "source_blob": "7833551c43c484b8211aaa966f0151572a0d80b0",
+      "request_id": "PLAY-REC-D334-CAUL-CONSIDERS-VOLUNTARY-MARKET-REFORM-ORDERS-CAPTIVE-RELEASE-001",
+      "source_checkpoint": "D334-2003-CAUL-LEVY-TERMS-COERCION-CAPTIVES-DISCLOSED-V-DECISION-001",
+      "destination_checkpoint": "D334-2007-CAUL-VOLUNTARY-REFORM-PILOT-OFFER-CAPTIVE-RELEASE-ORDER-SENT-001",
+      "event": {
+        "event_id": "D334-CAUL-CONSIDERS-VOLUNTARY-MARKET-REFORM-ORDERS-CAPTIVE-RELEASE-001",
+        "accepted": true,
+        "evidence": "Exact player 'The free market. Offer them something they can’t walk away from.' proposes competing for voluntary loyalty by providing compelling benefits, not physically preventing departure, accepting existing coercion, signing a settlement or committing House funds. Caul initially amused, then seriously considers favorable rents, reliable protection, guaranteed produce buyers, paid work and compensated genuinely willing blood contributors, and attraction of subjects by reputation instead of conquest. These are prospective examples, not agreed prices, established financial viability, actual purchases, magical effects or delivered services. Mara supports the incentive argument. Caul's self-interest in durable rule and recognition by the claimant makes her willing to test this approach in one of her existing dependent communities, with freedom to depart, no forced labor/blood tribute, voluntary paid services and meaningful economic terms; proposes that if the experiment succeeds V recognize her continued stewardship under such terms. This is an offer, no V assent, pilot started, community selected, funded budget, guaranteed success, full regime reform or waiver of accountability. Independently, as a calculated good-faith concession to the recognized heir, she writes and seals an unconditional order to Voss to release the two adults currently confined at the western customs tower for refused hereditary levy, without payment or renewed oath as a release condition. She instructs castellan to dispatch existing manor yard Guard with the order; Guard departs at approximately20:07 Day334 along existing12 rough miles to tower, ordinary foot travel about8h, earliest uninterrupted arrival04:07 Day335; no extra courier, delivery/compliance, actual release, title transfer, bounty or wider suspension established. Manor now gate/receiving Veterans, stair Guard, counting Spy, castellan, two spawn cellar, Ysendre archive; original yard Guard traveling, other tower personnel unchanged. The two prisoners remain last established alive at tower pending actual delivery/compliance. No new random roll for ordinary NPC voluntary decisions and dispatched order; no combat, Charm, costs charged to V, game rest or resource changes. D334~20:07, Caul asks if V would recognize stewardship proven by genuinely voluntary allegiance. V next choice.",
+        "before": "Caul asks V for alternative to compulsory levies; two captives still held.",
+        "after": "Caul proposes limited voluntary trial, independently dispatches unconditional release order; agreement, delivery and release pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 191,
+      "chunk_index": 174,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-V-ACCEPTS-CONDITIONAL-RECOGNITION-VOLUNTARY-REFORM-TRIAL-001.json",
+      "source_blob": "86b9749294fadfa561e51f9ac4e1d542b6b16f3a",
+      "request_id": "PLAY-REC-D334-V-ACCEPTS-CONDITIONAL-RECOGNITION-VOLUNTARY-REFORM-TRIAL-001",
+      "source_checkpoint": "D334-2007-CAUL-VOLUNTARY-REFORM-PILOT-OFFER-CAPTIVE-RELEASE-ORDER-SENT-001",
+      "destination_checkpoint": "D334-2009-CAUL-VOLUNTARY-REFORM-TRIAL-AGREED-CONDITIONAL-STEWARDSHIP-V-DECISION-001",
+      "event": {
+        "event_id": "D334-V-ACCEPTS-CONDITIONAL-RECOGNITION-VOLUNTARY-REFORM-TRIAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes that is only fair. You can’t help your hunger, and it’s better you feed off the willing then drain some unknowing bloke' accepts Caul's conditional offer of recognition as a steward of House Vaishnavi IF she demonstrates genuine voluntary prosperity and allegiance, and supports willing rather than unwilling blood contributions. This is not immediate appointment, unconditional recognition, blanket endorsement of Caul's past or present regime, forgiveness, fealty oath, funding transfer, legal title or acceptance of unrelated coercion. Caul pleased, regards opportunity to earn position as valuable and agrees to Cirren's stipulations within the proposed one-community trial: genuinely free and informed participation, no magical compulsion, no retaliation for refusal or departure, no feeding that endangers life; compensation for willing work and blood contributors, favorable commercial terms, actual protection. No universal quota, feeding method, invented biological safety threshold, new mechanics, procurement or guaranteed result. Cirren remains wary of her conduct outside trial and insists actual outcomes matter; Caul acknowledges success must be demonstrated rather than presumed. The trial is authorized in principle by both, but Caul has not selected community, issued local implementation orders, allocated actual funds, obtained residents' assent or proven success; she will independently develop practical terms and pursue implementation using her own available resources and actual elapsed campaign time; no V gold, automatic estate registration, or new result. Existing unconditional captive release order remains separately dispatched D33420:07 via existing yard Guard, earliest04:07 D335 arrival; no delivery/release yet. Caul confirms willingness to discuss tower handover independently of trial success, but no specific handover order or legal conveyance established in this exchange. V next decision on tower/other matters. D334~20:09, no rolls for ordinary mutually agreed conditional terms, no combat/Charm, expenditures, rest, movement or resource changes.",
+        "before": "Caul offers voluntary reform trial and asks for recognition if successful; captive release order already sent.",
+        "after": "Conditional recognition and voluntary reform safeguards agreed in principle; no appointment, implementation, release, title or expenditure yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 192,
+      "chunk_index": 175,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-AGREES-TOWER-ADMINISTRATIVE-HANDOVER-001.json",
+      "source_blob": "3e92d652fcfc7b19053e5d5c7444f4bd22721709",
+      "request_id": "PLAY-REC-D334-CAUL-AGREES-TOWER-ADMINISTRATIVE-HANDOVER-001",
+      "source_checkpoint": "D334-2009-CAUL-VOLUNTARY-REFORM-TRIAL-AGREED-CONDITIONAL-STEWARDSHIP-V-DECISION-001",
+      "destination_checkpoint": "D334-2013-CAUL-SIGNS-TOWER-RELINQUISHMENT-HANDOVER-PENDING-001",
+      "event": {
+        "event_id": "D334-CAUL-AGREES-TOWER-ADMINISTRATIVE-HANDOVER-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes let’s do that' accepts discussion of return of western customs tower to House Vaishnavi, not unspecified new financial obligations or military employment. Caul voluntarily agrees to relinquish her own administrative/possessory claim to tower in V's favor, preserve existing tower records, facilities and equipment in place, and permanently terminate unlawful collections under her authority at that station. Cirren insists cessation rather than transfer of coercive collection; Caul agrees. Caul signs written relinquishment and handover directive, gives V original for actual presentation at tower, retains own counterpart. Document instructs Voss to cooperate in peaceful handover and preserve records and equipment, refrain from further unauthorized exactions and account for confiscated goods for restitution to rightful owners. This is actual agreement and document issuance, not completed possession, delivery to Voss, verified implementation, transfer of current sovereign's title, ownership of third-party goods or land outside tower, or grant of toll franchise. Current modern title remains unresolved; Caul can relinquish her own interest, not convey Crown's unverified legal ownership. No additional courier dispatched; already sent D33420:07 captive release order remains in transit separately. Caul recommends Voss as potential administrator if freely willing; no recruitment, wage, appointment, staff oath, conscription, or payroll authority implied. Existing seven mortal retainers at tower remain Caul's employees/under her current orders until actual disposition; she will offer those who wish to remain the opportunity to negotiate with V, others can leave peacefully, no forced transfer. Caul's conditional future stewardship of manor after voluntary trial remains separate, no funding or title to manor conveyed. V may return with written instrument or discuss specific personnel/estate terms. No roll for mutually willing bounded agreement; D334~20:13, no expense, reward, rest, resource change, attack, Charm or movement by V.",
+        "before": "Caul offers discussion of return of tower; no handover agreement.",
+        "after": "Signed relinquishment and handover directive issued to V, permanent end to unlawful collections agreed; actual handover and legal title remain pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 193,
+      "chunk_index": 176,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-RECOUNTS-SILVER-COURT-AND-SOVEREIGN-001.json",
+      "source_blob": "8aa20007d96f8e020cb4b58d61724400f804f656",
+      "request_id": "PLAY-REC-D334-CAUL-RECOUNTS-SILVER-COURT-AND-SOVEREIGN-001",
+      "source_checkpoint": "D334-2013-CAUL-SIGNS-TOWER-RELINQUISHMENT-HANDOVER-PENDING-001",
+      "destination_checkpoint": "D334-2020-CAUL-SILVER-COURT-SOVEREIGN-RECOLLECTION-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-RECOUNTS-SILVER-COURT-AND-SOVEREIGN-001",
+        "accepted": true,
+        "evidence": "Exact player 'Tell me more about the court and my father' asks Ysendre for her firsthand historical recollections. Caul describes pre-Convergence Silver Court as influential center of scholarship, diplomacy, wealth and hereditary authority, with mixed mortal/vampiric service, subordinate sworn houses administering estates, roads and defenses; Silverward was a small outlying installation. These descriptions elaborate established LONG ARC G and actual recovered charters, not a new mapped kingdom, territorial size or institution list. She recalls father's demanding leadership, respect for capable service and reciprocal duties, describes genuine protection and predatory hierarchy, and candidly acknowledges her own respect for him, indebtedness to the old order and resentment of being subordinate. These are attributed firsthand personal impressions, consistent with established motives, not proof of any specific order, individual atrocity, benevolent nature or V childhood memory. She says loss of contact during the collapse left her without verified knowledge of his ultimate fate; she cannot attest that he is dead or alive. No birth name, precise age, new genealogy, mother identity, exact last sighting, sword maker/power, heart function/speaker or ancestral seat coordinates/route established. She explains surviving Court's property and records were scattered, and that recovering the ancestral seat may yield more direct evidence than her recollections; known WNW approach from Silverward remains. Caul's account supplies meaningful historical context and admits uncertainty, not a new quest condition, faction allegiance or exclusive control over information. V may continue questioning, request testimony, or act on existing leads. Day334~20:20. No rolls, expenditures, new evidence copies or custody, rest, movement, title, settlement beyond existing, or combat/Charm. Existing signed tower relinquishment in V custody, prisoner-release messenger in transit and conditional reform trial unchanged.",
+        "before": "Caul signed tower handover directive; V asks about father and Court.",
+        "after": "Caul shares historical structure, personal impressions and limits of knowledge, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 194,
+      "chunk_index": 177,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-ANCESTRAL-SEAT-HISTORICAL-APPROACH-SKETCH-001.json",
+      "source_blob": "6d2eadf0daefa739c19db08c43f5958fc8475280",
+      "request_id": "PLAY-REC-D334-CAUL-ANCESTRAL-SEAT-HISTORICAL-APPROACH-SKETCH-001",
+      "source_checkpoint": "D334-2020-CAUL-SILVER-COURT-SOVEREIGN-RECOLLECTION-V-DECISION-001",
+      "destination_checkpoint": "D334-2030-CAUL-ANCESTRAL-SEAT-HISTORICAL-APPROACH-SKETCH-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-ANCESTRAL-SEAT-HISTORICAL-APPROACH-SKETCH-001",
+        "accepted": true,
+        "evidence": "Exact player 'if you couldn’t tell, very little. Whatever sealed me for all this time must have affected my memory too.\n\nWhat else do you know about the ancestral seat?' V tells Ysendre that his memory of former life is very limited and attributes this tentatively to whatever sealed him; Caul learns this actual disclosure, not details of tomb location, mechanism, duration, Reborn mechanics, vulnerabilities, or proof of memory cause. V asks her firsthand knowledge of ancestral seat. Caul describes remembered pre-Convergence seat as fortified seat of government with court residences, administrative chambers, archives, gardens, soldier/servant quarters and diplomatic reception. These are newly established bounded historical layout descriptions, consistent with established Silver Court and former courtier; no precise modern footprint, surviving structures, ownership, value or other present state asserted. To make the known Silverward WNW bearing useful rather than repeat an empty lead, DM newly fixes Caul's firsthand historical approach recollection: the final main approach was a paved road climbing beside the aqueduct alignment; uphill waterworks included a substantial stone receiving cistern, while road reached a terraced outer court before a gate flanked by two square gatehouses. Historical route sketch shows relative relationships only, not cardinal modern map, coordinates, exact distances, new shortcut, safe travel or all features surviving the Convergence. Caul makes this rough annotated sketch and freely gives it to Mara with V's party present; it can be compared with actual Orsaven field-book/route-instrument/aqueduct evidence and surveyed traces to identify correct approach. No additional mandatory clue, fee, skill roll, ancestry verification or remote quest required; new prep must preserve remembered features and determine actual current survival/geography/access before chosen seat expedition, not move site after rolls. Caul honestly cannot say current condition, occupancy, distance, father's fate or what caused V's sealing. She offers practical advice to search for preserved dressed-stone watercourse, cistern and terraced approach rather than rely solely on a vanished road; Mara can guide survey from Silverward bearing. No expedition launched, no title, estate expansion, new employment, magic, expenditure, rest, combat, report to peers or resource change. Day334~20:30. Existing tower handover instrument, prisoner release order en route and conditional reform agreement unchanged.",
+        "before": "Known WNW approach bearing only; Caul asks how much V remembers.",
+        "after": "Caul learns memory limitation, provides concrete historical approach recollection and sketch; actual present seat and route not yet established.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 195,
+      "chunk_index": 178,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001.json",
+      "source_blob": "a5f557ffc96902bdfcd10ea1b8b8b90fcb798b39",
+      "request_id": "PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001",
+      "source_checkpoint": "D334-2030-CAUL-ANCESTRAL-SEAT-HISTORICAL-APPROACH-SKETCH-V-DECISION-001",
+      "destination_checkpoint": "D334-2033-CAUL-LOCAL-INTENTIONS-PEER-TITLES-DISCLOSED-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001",
+        "accepted": true,
+        "evidence": "Exact player 'And you? Will you remain here? Or is there somewhere more important to go to? someone?' asks Caul's own intentions and whether she has higher priority destinations/people. Caul says she intends to remain at her manor for now, maintain household and carry out promised voluntary reform trial to demonstrate worth rather than accompany V; would welcome invitation to recovered ancestral seat when found. No current House steward appointment, departure or travel chosen. In response to question about someone important she voluntarily identifies two actual autonomous immortal allies by existing titles, Pale Chancellor (scholar/jurist, custodian of selected older legal and occult records) and Amber Exarch (ancient priest-ruler, holds interest in old sacred rights and hereditary treaties). Explains they became associated with remnants of Silver Court after Convergence; they are neither her masters nor necessarily former sworn servants of V's father. She considers Chancellor a possible relevant source for further inheritance records, no guaranteed information, access, locations or itinerary. She states they do not yet know of V's return and prefers not to announce it prematurely because both have ambitions and an interest in his recognition. No report dispatched, binding confidentiality promise, peer allegiance, verified personal names, disclosed secret faction title, specific monstrous nature, hidden sites, occult plan, new quest acceptance or obligation to visit. V chooses whether to question further or act on existing leads. D334~20:33. Existing signed tower handover, captive release order en route and conditional pilot unchanged; no implementation result, spending, rest, combat or resource change.",
+        "before": "Caul gave historical approach sketch; V asks her intentions.",
+        "after": "Caul intends stay and pursue trial, identifies two existing autonomous peers as possible future contacts; no reports or departures.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 196,
+      "chunk_index": 179,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-EXPLAINS-PEERS-AND-MOTIVES-FOR-ACCEPTANCE-001.json",
+      "source_blob": "2cc5ce19b8fd3ddd4843ed64a09da0b4fae9a898",
+      "request_id": "PLAY-REC-D334-CAUL-EXPLAINS-PEERS-AND-MOTIVES-FOR-ACCEPTANCE-001",
+      "source_checkpoint": "D334-2033-CAUL-LOCAL-INTENTIONS-PEER-TITLES-DISCLOSED-V-DECISION-001",
+      "destination_checkpoint": "D334-2035-CAUL-EXPLAINS-PEERS-AND-PRAGMATIC-ACCEPTANCE-V-DECISION-001",
+      "event": {
+        "event_id": "D334-CAUL-EXPLAINS-PEERS-AND-MOTIVES-FOR-ACCEPTANCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Do they share the same pleasant demeanor as you? You seem exceptionally accepting of my return and interpretation of what is right.' asks Ysendre to contrast her peers and explain her own receptiveness. She describes Chancellor as intellectually courteous but transactional, Exarch as proud priest-ruler, and distinguishes their later affiliation from her actual former sworn service. These are her subjective impressions and informed firsthand relationships, not verified assurances of safety, cooperation, secret motives, their precise nature, sites or faction name. Caul candidly admits her acceptance reflects respect for Sovereign, accumulated evidence of V's identity, pragmatic value of peaceful recognition and an opportunity to earn continued stewardship rather than lose authority; she is not unconditionally obedient or convinced all V principles are correct, and wants voluntary trial to prove viable. She cautions peers may seek advantage from V's ancestry and recommends avoiding promises before understanding their interests. No new report to peers, magical influence, confession of undisclosed plots, fealty, unconditional reform, estate appointment, roll, combat, movement, rest, expenditure or other resource change. Day334~20:35. V next choice.",
+        "before": "Caul names two immortal peers and advises discretion.",
+        "after": "Caul shares subjective assessments and candid self-interest in recognition and conditional reform, no new agreement.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 197,
+      "chunk_index": 180,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-V-WARNS-CAUL-OF-DECISIVE-LEADERSHIP-001.json",
+      "source_blob": "021658f2d2cd8239ad23472c77fdd5272fb760f4",
+      "request_id": "PLAY-REC-D334-V-WARNS-CAUL-OF-DECISIVE-LEADERSHIP-001",
+      "source_checkpoint": "D334-2035-CAUL-EXPLAINS-PEERS-AND-PRAGMATIC-ACCEPTANCE-V-DECISION-001",
+      "destination_checkpoint": "D334-2036-V-WARNS-CAUL-DECISIVE-LEADERSHIP-V-DECISION-001",
+      "event": {
+        "event_id": "D334-V-WARNS-CAUL-OF-DECISIVE-LEADERSHIP-001",
+        "accepted": true,
+        "evidence": "Exact player 'I hope I prove to be an effective and fair leader. But I must warn you, I am also fast to remove obstacles.' V expresses leadership aspiration and warns Ysendre of his decisive nature; no specific threat, command, demand for concession, attack, or oath. Ysendre acknowledges the importance of strength alongside fairness, responds with restrained amusement and says she endeavors not to become an obstacle; she asks that V allow her to explain herself if they disagree. Fenar amused, reinforces V's warning in her own speech; Cirren/Mara remain observant. Caul understands the warning as evidence that the claimant expects results and will act against obstruction; her existing independent motives and boundaries remain intact, no compelled obedience, new promise, surrendered authority or changed trial terms. She proposes that V consider allowing the evening's agreements to stand and judge her by her subsequent conduct, with no obligation for V to depart or rest. No check required for voluntary reaction to a general warning absent a concrete contested demand. Day334~20:36. No expenditure, combat, movement, rest, new messenger, title transfer, captive release confirmation or resource changes. V chooses next response.",
+        "before": "Caul explains independent motives and pragmatic acceptance of V.",
+        "after": "V warns of swift removal of obstacles; Caul takes warning seriously while retaining independent judgment; asks to be judged by conduct.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 198,
+      "chunk_index": 181,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-V-CAUL-SHARED-COURT-ASPIRATION-001.json",
+      "source_blob": "78a7f666e07a8a4a97e20f2963e891ffa403b41f",
+      "request_id": "PLAY-REC-D334-V-CAUL-SHARED-COURT-ASPIRATION-001",
+      "source_checkpoint": "D334-2036-V-WARNS-CAUL-DECISIVE-LEADERSHIP-V-DECISION-001",
+      "destination_checkpoint": "D334-2038-CAUL-COURT-ASPIRATION-GUEST-LODGING-OFFER-V-DECISION-001",
+      "event": {
+        "event_id": "D334-V-CAUL-SHARED-COURT-ASPIRATION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Then I hope we are a formidable force in whatever this new court is' expresses an aspiration for future cooperation with Ysendre and a formidable restored/new court; no acceptance of unconditional fealty, establishment or naming of a new polity, military alliance, employment, funding, new obligations or surrender of existing independent judgment. Ysendre raises her goblet and warmly echoes the ambition to build something enduring. Mara expresses interest in cooperation between living and deathless through common interests, Cirren cautions that strength should protect people, Fenar cheerfully reiterates personal protective loyalty. Ysendre offers complimentary guest quarters for the night and practical hospitality, no V acceptance, expense, new provisioning or rest established. Existing signed tower relinquishment, pending actual handover and lawful title, two-captive release directive in transit and conditional one-community voluntary reform agreement remain unchanged. Caul remains autonomous, not yet appointed steward; no peers informed. Day334~20:38, V chooses next response or lodging/departure. No roll, combat, Charm, new travel, time-based harm or resource change.",
+        "before": "V warned of decisive leadership, Caul hopes to demonstrate worth.",
+        "after": "Shared aspiration voiced, guest lodging offered; no new commitments or actual outcomes.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 199,
+      "chunk_index": 182,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json",
+      "source_blob": "3692d8cd2c027c245dcb153e1dc78f632cb0606f",
+      "request_id": "PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001",
+      "source_checkpoint": "D334-2038-CAUL-COURT-ASPIRATION-GUEST-LODGING-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D335-1535-WESTERN-TOWER-HANDOVER-KEYS-RECEIVED-PROVISION-STAFFING-V-DECISION-001",
+      "event": {
+        "event_id": "D334-335-MANOR-GUEST-REST-001",
+        "accepted": true,
+        "evidence": "Player accepts rest, uninterrupted qualifying wilderness overnight, LR3→4/6, no other resources changed.",
+        "before": "LR3/6 at manor, lodging offered.",
+        "after": "Completed SR and LR4/6 at dawn335.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 200,
+      "chunk_index": 182,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json",
+      "source_blob": "3692d8cd2c027c245dcb153e1dc78f632cb0606f",
+      "request_id": "PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001",
+      "source_checkpoint": "D334-2038-CAUL-COURT-ASPIRATION-GUEST-LODGING-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D335-1535-WESTERN-TOWER-HANDOVER-KEYS-RECEIVED-PROVISION-STAFFING-V-DECISION-001",
+      "event": {
+        "event_id": "D335-TOWER-RELEASE-ORDER-DELIVERED-TWO-CAPTIVES-FREED-001",
+        "accepted": true,
+        "evidence": "Existing courier completes12 rough miles at04:07 and delivers Caul's unconditional order; Voss obeys, releases fixed two adults, alive, no charge/oath, no further harm; later reports actual release to V.",
+        "before": "Two adults held, order in transit.",
+        "after": "Two released and free of custody; further restitution pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    }
+  ]
+}

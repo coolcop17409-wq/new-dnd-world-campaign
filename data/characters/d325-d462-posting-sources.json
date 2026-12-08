@@ -1,0 +1,3875 @@
+{
+  "scope": "Accepted event endpoints in causal order; original sources retain intermediate combat effects and corrections.",
+  "postings": [
+    {
+      "index": 0,
+      "source_event": "D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001",
+      "row_id": "D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": null,
+      "after": 3,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json"
+    },
+    {
+      "index": 0,
+      "source_event": "D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001",
+      "row_id": "D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": null,
+      "after": 4,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json"
+    },
+    {
+      "index": 0,
+      "source_event": "D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001",
+      "row_id": "D325-ORSAVEN-COPPER-HART-SECOND-NIGHT-BOOKING-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 205186,
+      "after": 204986,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json"
+    },
+    {
+      "index": 13,
+      "source_event": "D326-BOATYARD-OCHRE-JELLY-ROUND1-RESOLVED-001",
+      "row_id": "D326-BOATYARD-OCHRE-JELLY-ROUND1-RESOLVED-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": null,
+      "after": 6,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-OCHRE-JELLY-ROUND1-001.json"
+    },
+    {
+      "index": 23,
+      "source_event": "D326-V-FERRY-INVOICE-PAST-LIFE-SUCCESS-001",
+      "row_id": "D326-V-FERRY-INVOICE-PAST-LIFE-SUCCESS-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": null,
+      "after": 2,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-PAST-LIFE-SUCCESS-001.json"
+    },
+    {
+      "index": 26,
+      "source_event": "D326-V-STOREHOUSE-WHISPERS-LOCK-UNLOCKED-001",
+      "row_id": "D326-V-STOREHOUSE-WHISPERS-LOCK-UNLOCKED-001-END-VALENTHIA-PSYCHIC-WHISPERS-FREE-USE",
+      "owner": "Valenthia",
+      "target": "Psychic Whispers free use",
+      "before": null,
+      "after": 0,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE-WHISPERS-REAR-LOCK-OPENED-001.json"
+    },
+    {
+      "index": 29,
+      "source_event": "D326-V-STOREHOUSE1-DISTRACTION-KNACK-SUCCESS-001",
+      "row_id": "D326-V-STOREHOUSE1-DISTRACTION-KNACK-SUCCESS-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": null,
+      "after": 5,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-DISTRACTION-KNACK-SUCCESS-001.json"
+    },
+    {
+      "index": 33,
+      "source_event": "D326-V-STOREHOUSE1-LOADING-AREA-KNACK-SUCCESS-001",
+      "row_id": "D326-V-STOREHOUSE1-LOADING-AREA-KNACK-SUCCESS-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 5,
+      "after": 4,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-LOADING-AREA-KNACK-SUCCESS-001.json"
+    },
+    {
+      "index": 36,
+      "source_event": "D326-V-TALLY-CLERK-KNACK-SUCCESS-BROKER-REFERENCE-001",
+      "row_id": "D326-V-TALLY-CLERK-KNACK-SUCCESS-BROKER-REFERENCE-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-TALLY-CLERK-KNACK-BROKER-REFERENCE-001.json"
+    },
+    {
+      "index": 46,
+      "source_event": "D326-V-L9-TACTICAL-ASSESSMENT-HOUSEHOLD-IDENTIFICATION-001",
+      "row_id": "D326-V-L9-TACTICAL-ASSESSMENT-HOUSEHOLD-IDENTIFICATION-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": null,
+      "after": 3,
+      "source": "automation/recovery/chunks/D326/PLAY-REC-D326-V-L9-TACTICAL-ASSESSMENT-HOUSE-VELDRAKE-IDENTIFIED-001.json"
+    },
+    {
+      "index": 48,
+      "source_event": "D326-327-COPPER-HART-OVERNIGHT-REST-001",
+      "row_id": "D326-327-COPPER-HART-OVERNIGHT-REST-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 7,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json"
+    },
+    {
+      "index": 48,
+      "source_event": "D326-327-COPPER-HART-OVERNIGHT-REST-001",
+      "row_id": "D326-327-COPPER-HART-OVERNIGHT-REST-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json"
+    },
+    {
+      "index": 48,
+      "source_event": "D326-327-COPPER-HART-OVERNIGHT-REST-001",
+      "row_id": "D326-327-COPPER-HART-OVERNIGHT-REST-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json"
+    },
+    {
+      "index": 48,
+      "source_event": "D326-327-COPPER-HART-OVERNIGHT-REST-001",
+      "row_id": "D326-327-COPPER-HART-OVERNIGHT-REST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 204986,
+      "after": 204786,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json"
+    },
+    {
+      "index": 56,
+      "source_event": "D327-V-HALVESSA-PROBE-ENHANCEMENTS-FAIL-001",
+      "row_id": "D327-V-HALVESSA-PROBE-ENHANCEMENTS-FAIL-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-VEILED-PROBE-FINAL-FAILURE-001.json"
+    },
+    {
+      "index": 57,
+      "source_event": "D327-V-HALVESSA-PROBE-HELP-CORRECTION-001",
+      "row_id": "D327-V-HALVESSA-PROBE-HELP-CORRECTION-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 1,
+      "after": 2,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-VEILED-PROBE-PARTY-HELP-CORRECTION-001.json"
+    },
+    {
+      "index": 69,
+      "source_event": "D327-V-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001",
+      "row_id": "D327-V-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001.json"
+    },
+    {
+      "index": 69,
+      "source_event": "D327-V-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001",
+      "row_id": "D327-V-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001.json"
+    },
+    {
+      "index": 72,
+      "source_event": "D327-V-TAVOSK-FIRST-NOTICE-6GP-PAYMENT-001",
+      "row_id": "D327-V-TAVOSK-FIRST-NOTICE-6GP-PAYMENT-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 204786,
+      "after": 204186,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-COMMISSIONS-TAVOSK-FIRST-NOTICE-6GP-001.json"
+    },
+    {
+      "index": 81,
+      "source_event": "D327-328-COPPER-HART-OVERNIGHT-REST-001",
+      "row_id": "D327-328-COPPER-HART-OVERNIGHT-REST-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json"
+    },
+    {
+      "index": 81,
+      "source_event": "D327-328-COPPER-HART-OVERNIGHT-REST-001",
+      "row_id": "D327-328-COPPER-HART-OVERNIGHT-REST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 204186,
+      "after": 203986,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json"
+    },
+    {
+      "index": 99,
+      "source_event": "D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001",
+      "row_id": "D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 4,
+      "after": 6,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 1,
+      "after": 3,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-PSYCHIC-WHISPERS-FREE-USE",
+      "owner": "Valenthia",
+      "target": "Psychic Whispers free use",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 203986,
+      "after": 203786,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 15,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 101,
+      "source_event": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001",
+      "row_id": "D328-329-V-COPPER-HART-QUALIFYING-LONGREST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 20,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json"
+    },
+    {
+      "index": 112,
+      "source_event": "D331-ABERRANT-HUNTERS-R1-CIRREN-B-D-TO-V-001",
+      "row_id": "D331-ABERRANT-HUNTERS-R1-CIRREN-B-D-TO-V-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 51,
+      "after": 43,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001.json"
+    },
+    {
+      "index": 112,
+      "source_event": "D331-ABERRANT-HUNTERS-R1-CIRREN-B-D-TO-V-001",
+      "row_id": "D331-ABERRANT-HUNTERS-R1-CIRREN-B-D-TO-V-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001.json"
+    },
+    {
+      "index": 113,
+      "source_event": "D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001",
+      "row_id": "D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001.json"
+    },
+    {
+      "index": 115,
+      "source_event": "D331-WESTERN-CROSSING-ARRIVAL-AND-INITIAL-FERRIER-CONTACT-001",
+      "row_id": "D331-WESTERN-CROSSING-ARRIVAL-AND-INITIAL-FERRIER-CONTACT-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 15,
+      "after": 12,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-WESTERN-CROSSING-ARRIVAL-FERRIER-CONTACT-001.json"
+    },
+    {
+      "index": 115,
+      "source_event": "D331-WESTERN-CROSSING-ARRIVAL-AND-INITIAL-FERRIER-CONTACT-001",
+      "row_id": "D331-WESTERN-CROSSING-ARRIVAL-AND-INITIAL-FERRIER-CONTACT-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 20,
+      "after": 16,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-WESTERN-CROSSING-ARRIVAL-FERRIER-CONTACT-001.json"
+    },
+    {
+      "index": 145,
+      "source_event": "D331-332-SILVERWARD-WILDERNESS-REST-001",
+      "row_id": "D331-332-SILVERWARD-WILDERNESS-REST-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 43,
+      "after": 51,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json"
+    },
+    {
+      "index": 145,
+      "source_event": "D331-332-SILVERWARD-WILDERNESS-REST-001",
+      "row_id": "D331-332-SILVERWARD-WILDERNESS-REST-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": null,
+      "after": 4,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json"
+    },
+    {
+      "index": 145,
+      "source_event": "D331-332-SILVERWARD-WILDERNESS-REST-001",
+      "row_id": "D331-332-SILVERWARD-WILDERNESS-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 12,
+      "after": 9,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json"
+    },
+    {
+      "index": 145,
+      "source_event": "D331-332-SILVERWARD-WILDERNESS-REST-001",
+      "row_id": "D331-332-SILVERWARD-WILDERNESS-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 16,
+      "after": 12,
+      "source": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json"
+    },
+    {
+      "index": 151,
+      "source_event": "D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001",
+      "row_id": "D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 9,
+      "after": 6,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001.json"
+    },
+    {
+      "index": 151,
+      "source_event": "D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001",
+      "row_id": "D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 12,
+      "after": 8,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001.json"
+    },
+    {
+      "index": 161,
+      "source_event": "D333-334-TOWER-OVERNIGHT-REST-001",
+      "row_id": "D333-334-TOWER-OVERNIGHT-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 6,
+      "after": 3,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json"
+    },
+    {
+      "index": 161,
+      "source_event": "D333-334-TOWER-OVERNIGHT-REST-001",
+      "row_id": "D333-334-TOWER-OVERNIGHT-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 8,
+      "after": 4,
+      "source": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json"
+    },
+    {
+      "index": 182,
+      "source_event": "D334-335-MANOR-GUEST-REST-001",
+      "row_id": "D334-335-MANOR-GUEST-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 3,
+      "after": 0,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json"
+    },
+    {
+      "index": 182,
+      "source_event": "D334-335-MANOR-GUEST-REST-001",
+      "row_id": "D334-335-MANOR-GUEST-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 4,
+      "after": 0,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json"
+    },
+    {
+      "index": 187,
+      "source_event": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+      "row_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": 4,
+      "after": 6,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json"
+    },
+    {
+      "index": 187,
+      "source_event": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+      "row_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json"
+    },
+    {
+      "index": 187,
+      "source_event": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+      "row_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json"
+    },
+    {
+      "index": 187,
+      "source_event": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+      "row_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 203786,
+      "after": 202086,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json"
+    },
+    {
+      "index": 187,
+      "source_event": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+      "row_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 0,
+      "after": 27,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json"
+    },
+    {
+      "index": 187,
+      "source_event": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+      "row_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 0,
+      "after": 36,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json"
+    },
+    {
+      "index": 189,
+      "source_event": "D337-DERRO-INITIATIVE-R1-V-TURN-001",
+      "row_id": "D337-DERRO-INITIATIVE-R1-V-TURN-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-INITIATIVE-R1-V-TURN-001.json"
+    },
+    {
+      "index": 190,
+      "source_event": "D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001",
+      "row_id": "D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 48,
+      "after": 28,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001.json"
+    },
+    {
+      "index": 190,
+      "source_event": "D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001",
+      "row_id": "D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 59,
+      "after": 39,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001.json"
+    },
+    {
+      "index": 192,
+      "source_event": "D337-R1-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R1-DERRO-CROSSBOW-VOLLEY-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 28,
+      "after": 17,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json"
+    },
+    {
+      "index": 192,
+      "source_event": "D337-R1-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R1-DERRO-CROSSBOW-VOLLEY-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": null,
+      "after": 2,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json"
+    },
+    {
+      "index": 192,
+      "source_event": "D337-R1-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R1-DERRO-CROSSBOW-VOLLEY-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 39,
+      "after": 27,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json"
+    },
+    {
+      "index": 193,
+      "source_event": "D337-R2-V-SURGE-PSYCHIC-BLADE-READY-001",
+      "row_id": "D337-R2-V-SURGE-PSYCHIC-BLADE-READY-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": null,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SURGE-BLADE-READY-001.json"
+    },
+    {
+      "index": 194,
+      "source_event": "D337-R2-V-SECOND-WIND-001",
+      "row_id": "D337-R2-V-SECOND-WIND-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 17,
+      "after": 30,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SECOND-WIND-001.json"
+    },
+    {
+      "index": 194,
+      "source_event": "D337-R2-V-SECOND-WIND-001",
+      "row_id": "D337-R2-V-SECOND-WIND-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": null,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SECOND-WIND-001.json"
+    },
+    {
+      "index": 195,
+      "source_event": "D337-R2-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R2-DERRO-CROSSBOW-VOLLEY-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 30,
+      "after": 12,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json"
+    },
+    {
+      "index": 195,
+      "source_event": "D337-R2-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R2-DERRO-CROSSBOW-VOLLEY-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json"
+    },
+    {
+      "index": 195,
+      "source_event": "D337-R2-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R2-DERRO-CROSSBOW-VOLLEY-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 27,
+      "after": 11,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json"
+    },
+    {
+      "index": 195,
+      "source_event": "D337-R2-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R2-DERRO-CROSSBOW-VOLLEY-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json"
+    },
+    {
+      "index": 195,
+      "source_event": "D337-R2-DERRO-CROSSBOW-VOLLEY-001",
+      "row_id": "D337-R2-DERRO-CROSSBOW-VOLLEY-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": null,
+      "after": 4,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json"
+    },
+    {
+      "index": 196,
+      "source_event": "D337-R3-V-QUICK-TOSS-READY-001",
+      "row_id": "D337-R3-V-QUICK-TOSS-READY-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 12,
+      "after": 8,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json"
+    },
+    {
+      "index": 196,
+      "source_event": "D337-R3-V-QUICK-TOSS-READY-001",
+      "row_id": "D337-R3-V-QUICK-TOSS-READY-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json"
+    },
+    {
+      "index": 196,
+      "source_event": "D337-R3-V-QUICK-TOSS-READY-001",
+      "row_id": "D337-R3-V-QUICK-TOSS-READY-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json"
+    },
+    {
+      "index": 196,
+      "source_event": "D337-R3-V-QUICK-TOSS-READY-001",
+      "row_id": "D337-R3-V-QUICK-TOSS-READY-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 11,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json"
+    },
+    {
+      "index": 197,
+      "source_event": "D337-R4-V-VEX-BONUS-D4-KILLED-001",
+      "row_id": "D337-R4-V-VEX-BONUS-D4-KILLED-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 7,
+      "after": 6,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R4-V-VEX-BONUS-D4-KILLED-001.json"
+    },
+    {
+      "index": 198,
+      "source_event": "D337-R5-SAVANTS-V-DOWN-001",
+      "row_id": "D337-R5-SAVANTS-V-DOWN-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 8,
+      "after": 10,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json"
+    },
+    {
+      "index": 198,
+      "source_event": "D337-R5-SAVANTS-V-DOWN-001",
+      "row_id": "D337-R5-SAVANTS-V-DOWN-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 3,
+      "after": 1,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json"
+    },
+    {
+      "index": 198,
+      "source_event": "D337-R5-SAVANTS-V-DOWN-001",
+      "row_id": "D337-R5-SAVANTS-V-DOWN-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json"
+    },
+    {
+      "index": 198,
+      "source_event": "D337-R5-SAVANTS-V-DOWN-001",
+      "row_id": "D337-R5-SAVANTS-V-DOWN-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 4,
+      "after": 2,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json"
+    },
+    {
+      "index": 199,
+      "source_event": "D337-R6-V-ADVANCE-VEX-QUICK-TOSS-001",
+      "row_id": "D337-R6-V-ADVANCE-VEX-QUICK-TOSS-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 5,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-001.json"
+    },
+    {
+      "index": 199,
+      "source_event": "D337-R6-V-ADVANCE-VEX-QUICK-TOSS-001",
+      "row_id": "D337-R6-V-ADVANCE-VEX-QUICK-TOSS-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-001.json"
+    },
+    {
+      "index": 200,
+      "source_event": "D337-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001",
+      "row_id": "D337-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 5,
+      "after": 3,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001.json"
+    },
+    {
+      "index": 201,
+      "source_event": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001",
+      "row_id": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 10,
+      "after": 6,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json"
+    },
+    {
+      "index": 201,
+      "source_event": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001",
+      "row_id": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001-END-CIRREN-SPELL-SLOTS-1ST",
+      "owner": "Cirren",
+      "target": "Spell Slots (1st)",
+      "before": null,
+      "after": 3,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json"
+    },
+    {
+      "index": 201,
+      "source_event": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001",
+      "row_id": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json"
+    },
+    {
+      "index": 201,
+      "source_event": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001",
+      "row_id": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 0,
+      "after": 10,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json"
+    },
+    {
+      "index": 202,
+      "source_event": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001",
+      "row_id": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-OFFENSIVE-CORRECTION-S1-KILLED-001.json"
+    },
+    {
+      "index": 202,
+      "source_event": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001",
+      "row_id": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 2,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-OFFENSIVE-CORRECTION-S1-KILLED-001.json"
+    },
+    {
+      "index": 202,
+      "source_event": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001",
+      "row_id": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": null,
+      "after": 2,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-OFFENSIVE-CORRECTION-S1-KILLED-001.json"
+    },
+    {
+      "index": 203,
+      "source_event": "D337-R8-V-OA-INVISIBLE-S2-KILLED-001",
+      "row_id": "D337-R8-V-OA-INVISIBLE-S2-KILLED-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 3,
+      "after": 0,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R8-V-OA-INVISIBLE-S2-KILLED-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 6,
+      "after": 43,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": null,
+      "after": 0,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 0,
+      "after": 7,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 2,
+      "after": 4,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 10,
+      "after": 59,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": null,
+      "after": 0,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 0,
+      "after": 6,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 27,
+      "after": 24,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 206,
+      "source_event": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+      "row_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 36,
+      "after": 32,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json"
+    },
+    {
+      "index": 207,
+      "source_event": "D338-V-SECOND-WIND-POST-REST-001",
+      "row_id": "D338-V-SECOND-WIND-POST-REST-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 43,
+      "after": 48,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001.json"
+    },
+    {
+      "index": 207,
+      "source_event": "D338-V-SECOND-WIND-POST-REST-001",
+      "row_id": "D338-V-SECOND-WIND-POST-REST-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001.json"
+    },
+    {
+      "index": 215,
+      "source_event": "D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001",
+      "row_id": "D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 24,
+      "after": 21,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001.json"
+    },
+    {
+      "index": 215,
+      "source_event": "D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001",
+      "row_id": "D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 32,
+      "after": 28,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": 0,
+      "after": 3,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-CIRREN-SPELL-SLOTS-1ST",
+      "owner": "Cirren",
+      "target": "Spell Slots (1st)",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 0,
+      "after": 3,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 0,
+      "after": 3,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 0,
+      "after": 3,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 0,
+      "after": 4,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 152086,
+      "after": 151236,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 30,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 218,
+      "source_event": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001",
+      "row_id": "D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 40,
+      "source": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json"
+    },
+    {
+      "index": 227,
+      "source_event": "D341-342-SEAT-FOOT-TRAVEL-REST-PROVISIONS-001",
+      "row_id": "D341-342-SEAT-FOOT-TRAVEL-REST-PROVISIONS-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 30,
+      "after": 24,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json"
+    },
+    {
+      "index": 227,
+      "source_event": "D341-342-SEAT-FOOT-TRAVEL-REST-PROVISIONS-001",
+      "row_id": "D341-342-SEAT-FOOT-TRAVEL-REST-PROVISIONS-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 40,
+      "after": 32,
+      "source": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json"
+    },
+    {
+      "index": 239,
+      "source_event": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001",
+      "row_id": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 151236,
+      "after": 151036,
+      "source": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json"
+    },
+    {
+      "index": 239,
+      "source_event": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001",
+      "row_id": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 24,
+      "after": 18,
+      "source": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json"
+    },
+    {
+      "index": 239,
+      "source_event": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001",
+      "row_id": "D342-344-SEAT-RETURN-TRAVEL-REST-PROVISIONS-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 32,
+      "after": 24,
+      "source": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json"
+    },
+    {
+      "index": 240,
+      "source_event": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001",
+      "row_id": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": 3,
+      "after": 6,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json"
+    },
+    {
+      "index": 240,
+      "source_event": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001",
+      "row_id": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 3,
+      "after": 6,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json"
+    },
+    {
+      "index": 240,
+      "source_event": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001",
+      "row_id": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 18,
+      "after": 9,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json"
+    },
+    {
+      "index": 240,
+      "source_event": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001",
+      "row_id": "D344-347-ORSAVEN-RETURN-REST-SUPPLIES-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 24,
+      "after": 12,
+      "source": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json"
+    },
+    {
+      "index": 243,
+      "source_event": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001",
+      "row_id": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 151036,
+      "after": 149646,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json"
+    },
+    {
+      "index": 243,
+      "source_event": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001",
+      "row_id": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 9,
+      "after": 30,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json"
+    },
+    {
+      "index": 243,
+      "source_event": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001",
+      "row_id": "D347-348-COPPER-HART-MAIL-COLLECTION-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 12,
+      "after": 40,
+      "source": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json"
+    },
+    {
+      "index": 244,
+      "source_event": "D348-353-COPPER-HART-FIVE-NIGHTS-LONG-REST-001",
+      "row_id": "D348-353-COPPER-HART-FIVE-NIGHTS-LONG-REST-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 7,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json"
+    },
+    {
+      "index": 244,
+      "source_event": "D348-353-COPPER-HART-FIVE-NIGHTS-LONG-REST-001",
+      "row_id": "D348-353-COPPER-HART-FIVE-NIGHTS-LONG-REST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 149646,
+      "after": 148646,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json"
+    },
+    {
+      "index": 244,
+      "source_event": "D353-ORSAVEN-HADIYA-QUILL-COMPLETED-DELIVERED-001",
+      "row_id": "D353-ORSAVEN-HADIYA-QUILL-COMPLETED-DELIVERED-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 148646,
+      "after": 120646,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json"
+    },
+    {
+      "index": 244,
+      "source_event": "D353-ORSAVEN-WASP-NEEDLES-COMPLETED-DELIVERED-001",
+      "row_id": "D353-ORSAVEN-WASP-NEEDLES-COMPLETED-DELIVERED-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 120646,
+      "after": 96646,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json"
+    },
+    {
+      "index": 244,
+      "source_event": "D353-356-ORSELD-ROUTE-TRAVEL-AND-WAYSTATION-OBSERVATION-001",
+      "row_id": "D353-356-ORSELD-ROUTE-TRAVEL-AND-WAYSTATION-OBSERVATION-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 30,
+      "after": 21,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json"
+    },
+    {
+      "index": 244,
+      "source_event": "D353-356-ORSELD-ROUTE-TRAVEL-AND-WAYSTATION-OBSERVATION-001",
+      "row_id": "D353-356-ORSELD-ROUTE-TRAVEL-AND-WAYSTATION-OBSERVATION-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 40,
+      "after": 28,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json"
+    },
+    {
+      "index": 258,
+      "source_event": "D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001",
+      "row_id": "D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 7,
+      "after": 6,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001.json"
+    },
+    {
+      "index": 259,
+      "source_event": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
+      "row_id": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 48,
+      "after": 19,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json"
+    },
+    {
+      "index": 259,
+      "source_event": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
+      "row_id": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json"
+    },
+    {
+      "index": 259,
+      "source_event": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
+      "row_id": "D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json"
+    },
+    {
+      "index": 260,
+      "source_event": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "row_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 19,
+      "after": 25,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json"
+    },
+    {
+      "index": 260,
+      "source_event": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "row_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json"
+    },
+    {
+      "index": 260,
+      "source_event": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "row_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json"
+    },
+    {
+      "index": 260,
+      "source_event": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "row_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json"
+    },
+    {
+      "index": 260,
+      "source_event": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "row_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 59,
+      "after": 48,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json"
+    },
+    {
+      "index": 260,
+      "source_event": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "row_id": "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json"
+    },
+    {
+      "index": 263,
+      "source_event": "D356-ORSELD-CAMP-R4-R5-PURSUIT-001",
+      "row_id": "D356-ORSELD-CAMP-R4-R5-PURSUIT-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 2,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json"
+    },
+    {
+      "index": 263,
+      "source_event": "D356-ORSELD-CAMP-R4-R5-PURSUIT-001",
+      "row_id": "D356-ORSELD-CAMP-R4-R5-PURSUIT-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 2,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json"
+    },
+    {
+      "index": 264,
+      "source_event": "D356-ORSELD-CAMP-PRISONERS-QUESTIONED-001",
+      "row_id": "D356-ORSELD-CAMP-PRISONERS-QUESTIONED-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001.json"
+    },
+    {
+      "index": 265,
+      "source_event": "D356-ORSELD-LOOT-CUSTODY-PLATE-TO-CIRREN-QUARTERMASTER-LOCATION-001",
+      "row_id": "D356-ORSELD-LOOT-CUSTODY-PLATE-TO-CIRREN-QUARTERMASTER-LOCATION-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 96646,
+      "after": 97626,
+      "source": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-LOOT-CUSTODY-PLATE-TO-CIRREN-QUARTERMASTER-LOCATION-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 2,
+      "after": 7,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 48,
+      "after": 59,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 5,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 2,
+      "after": 6,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 15,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 266,
+      "source_event": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "row_id": "D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 20,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 267,
+      "source_event": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001",
+      "row_id": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 25,
+      "after": 48,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001.json"
+    },
+    {
+      "index": 267,
+      "source_event": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001",
+      "row_id": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": 7,
+      "after": 4,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001.json"
+    },
+    {
+      "index": 267,
+      "source_event": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001",
+      "row_id": "D357-V-OVERNIGHT-HD-SECOND-WIND-HEAL-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D357/PLAY-REC-D357-V-HIT-DICE-SECOND-WIND-HEALING-001.json"
+    },
+    {
+      "index": 268,
+      "source_event": "D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+      "row_id": "D357-359-ORSELD-TOLL-FORT-APPROACH-001-END-VALENTHIA-SECOND-WIND",
+      "owner": "Valenthia",
+      "target": "Second Wind",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json"
+    },
+    {
+      "index": 268,
+      "source_event": "D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+      "row_id": "D357-359-ORSELD-TOLL-FORT-APPROACH-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 15,
+      "after": 12,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json"
+    },
+    {
+      "index": 268,
+      "source_event": "D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+      "row_id": "D357-359-ORSELD-TOLL-FORT-APPROACH-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 20,
+      "after": 16,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json"
+    },
+    {
+      "index": 270,
+      "source_event": "D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001",
+      "row_id": "D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001.json"
+    },
+    {
+      "index": 270,
+      "source_event": "D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001",
+      "row_id": "D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-SILENCE-REAR-SCOUT-SUBDUED-001.json"
+    },
+    {
+      "index": 273,
+      "source_event": "D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001",
+      "row_id": "D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-SILENCE-ENTRY-001.json"
+    },
+    {
+      "index": 274,
+      "source_event": "D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001",
+      "row_id": "D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001-END-VALENTHIA-PSYCHIC-WHISPERS-FREE-USE",
+      "owner": "Valenthia",
+      "target": "Psychic Whispers free use",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-PSYCHIC-WHISPERS-COOPERATION-001.json"
+    },
+    {
+      "index": 275,
+      "source_event": "D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+      "row_id": "D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 6,
+      "after": 4,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json"
+    },
+    {
+      "index": 275,
+      "source_event": "D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
+      "row_id": "D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001-END-CIRREN-CHANNEL-DIVINITY",
+      "owner": "Cirren",
+      "target": "Channel Divinity",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json"
+    },
+    {
+      "index": 278,
+      "source_event": "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+      "row_id": "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001-END-CIRREN-SPELL-SLOTS-1ST",
+      "owner": "Cirren",
+      "target": "Spell Slots (1st)",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json"
+    },
+    {
+      "index": 281,
+      "source_event": "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+      "row_id": "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001.json"
+    },
+    {
+      "index": 285,
+      "source_event": "D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+      "row_id": "D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json"
+    },
+    {
+      "index": 287,
+      "source_event": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001",
+      "row_id": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json"
+    },
+    {
+      "index": 287,
+      "source_event": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001",
+      "row_id": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 51,
+      "after": 41,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json"
+    },
+    {
+      "index": 287,
+      "source_event": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001",
+      "row_id": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001-END-CIRREN-SPELL-SLOTS-1ST",
+      "owner": "Cirren",
+      "target": "Spell Slots (1st)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json"
+    },
+    {
+      "index": 287,
+      "source_event": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001",
+      "row_id": "D359-ORSELD-COMMAND-HUT-R2-AS-ENEMY-TURNS-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 59,
+      "after": 49,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json"
+    },
+    {
+      "index": 294,
+      "source_event": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+      "row_id": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 0,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001.json"
+    },
+    {
+      "index": 294,
+      "source_event": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+      "row_id": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001.json"
+    },
+    {
+      "index": 294,
+      "source_event": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001",
+      "row_id": "D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 3,
+      "after": 0,
+      "source": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-INTERROGATIONS-FEATURE-AUGMENTATION-SPONSOR-TESTIMONY-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 0,
+      "after": 4,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 3,
+      "after": 6,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 41,
+      "after": 51,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 4,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-CIRREN-CHANNEL-DIVINITY",
+      "owner": "Cirren",
+      "target": "Channel Divinity",
+      "before": 1,
+      "after": 2,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 49,
+      "after": 59,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 5,
+      "after": 3,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 12,
+      "after": 3,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 295,
+      "source_event": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "row_id": "D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 16,
+      "after": 4,
+      "source": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": 4,
+      "after": 7,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 0,
+      "after": 3,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-VALENTHIA-PSYCHIC-WHISPERS-FREE-USE",
+      "owner": "Valenthia",
+      "target": "Psychic Whispers free use",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": 4,
+      "after": 6,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-CIRREN-SPELL-SLOTS-1ST",
+      "owner": "Cirren",
+      "target": "Spell Slots (1st)",
+      "before": 2,
+      "after": 4,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 1,
+      "after": 3,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 1,
+      "after": 3,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 3,
+      "after": 6,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 0,
+      "after": 4,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 3,
+      "after": 6,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 296,
+      "source_event": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "row_id": "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 4,
+      "after": 8,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json"
+    },
+    {
+      "index": 297,
+      "source_event": "D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001",
+      "row_id": "D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 97626,
+      "after": 284156,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-LOOT-RESALE-COPPER-HART-FRONTIER-EVIDENCE-HANDOFF-001.json"
+    },
+    {
+      "index": 298,
+      "source_event": "D367-ORSAVEN-RETAINED-PLATE-SOLD-001",
+      "row_id": "D367-ORSAVEN-RETAINED-PLATE-SOLD-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 284156,
+      "after": 367156,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-RETAINED-PLATE-SOLD-001.json"
+    },
+    {
+      "index": 299,
+      "source_event": "D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001",
+      "row_id": "D367-ORSAVEN-SERPENT-DART-ORDER-DEPOSIT-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 367156,
+      "after": 352156,
+      "source": "automation/recovery/chunks/D367/PLAY-REC-D367-ORSAVEN-SERPENT-DART-ORDER-RARE-CONSIGNMENTS-001.json"
+    },
+    {
+      "index": 302,
+      "source_event": "D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001",
+      "row_id": "D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 352156,
+      "after": 351356,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json"
+    },
+    {
+      "index": 304,
+      "source_event": "D368-SILVERWARD-ANCIENT-COINS-SALE-MARA-GIFT-001",
+      "row_id": "D368-SILVERWARD-ANCIENT-COINS-SALE-MARA-GIFT-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 351356,
+      "after": 375856,
+      "source": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-ANCIENT-COINS-SALE-MARA-KEEPSAKE-001.json"
+    },
+    {
+      "index": 314,
+      "source_event": "D370-V-TOBIN-500GP-PERSONAL-GIFT-001",
+      "row_id": "D370-V-TOBIN-500GP-PERSONAL-GIFT-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 275856,
+      "after": 225856,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-TOBIN-500GP-FAMILY-GIFT-001.json"
+    },
+    {
+      "index": 316,
+      "source_event": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001",
+      "row_id": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 225856,
+      "after": 225006,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001.json"
+    },
+    {
+      "index": 316,
+      "source_event": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001",
+      "row_id": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 6,
+      "after": 21,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001.json"
+    },
+    {
+      "index": 316,
+      "source_event": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001",
+      "row_id": "D370-V-ORSAVEN-RESUPPLY-15-RATIONS-20-FEED-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 8,
+      "after": 28,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-FENAR-WEST-COMMON-RESUPPLY-ARRIVAL-001.json"
+    },
+    {
+      "index": 318,
+      "source_event": "D370-V-PSYCHIC-WHISPERS-FREE-USE-001",
+      "row_id": "D370-V-PSYCHIC-WHISPERS-FREE-USE-001-END-VALENTHIA-PSYCHIC-WHISPERS-FREE-USE",
+      "owner": "Valenthia",
+      "target": "Psychic Whispers free use",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-PSYCHIC-WHISPERS-ACTIVATED-001.json"
+    },
+    {
+      "index": 319,
+      "source_event": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001",
+      "row_id": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json"
+    },
+    {
+      "index": 319,
+      "source_event": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001",
+      "row_id": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json"
+    },
+    {
+      "index": 319,
+      "source_event": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001",
+      "row_id": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 59,
+      "after": 51,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json"
+    },
+    {
+      "index": 319,
+      "source_event": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001",
+      "row_id": "D370-WEST-COMMON-R1-V-QUICK-TOSS-READY-DOUBLE-SNEAK-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R1-DOUBLE-SNEAK-FENAR-R2-L3-KILLED-001.json"
+    },
+    {
+      "index": 320,
+      "source_event": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001",
+      "row_id": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001.json"
+    },
+    {
+      "index": 320,
+      "source_event": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001",
+      "row_id": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 51,
+      "after": 47,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001.json"
+    },
+    {
+      "index": 320,
+      "source_event": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001",
+      "row_id": "D370-WEST-COMMON-R2-V-CRIT-DISENGAGE-ACTION-SURGE-READY-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R2-ACTION-SURGE-L2-SNEAK-FENAR-R3-KILLS-L2-001.json"
+    },
+    {
+      "index": 322,
+      "source_event": "D370-WEST-COMMON-R4-V-OA-HIDE-SNEAK-001",
+      "row_id": "D370-WEST-COMMON-R4-V-OA-HIDE-SNEAK-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 7,
+      "after": 5,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R4-ATHLETICISM-HIDE-LEUCROTTA-4HP-CHASE-001.json"
+    },
+    {
+      "index": 323,
+      "source_event": "D370-WEST-COMMON-R5-V-PURSUIT-FINAL-KILL-001",
+      "row_id": "D370-WEST-COMMON-R5-V-PURSUIT-FINAL-KILL-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 5,
+      "after": 3,
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-WEST-COMMON-R5-PURSUIT-LAST-LEUCROTTA-KILLED-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 3,
+      "after": 7,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 47,
+      "after": 59,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 4,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 15,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 327,
+      "source_event": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001",
+      "row_id": "D371-COPPER-HART-PREPAID-SHORT-REST-FENAR-HEAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 20,
+      "source": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json"
+    },
+    {
+      "index": 328,
+      "source_event": "D372-374-MIREGATE-QUIET-ROAD-ARRIVAL-001",
+      "row_id": "D372-374-MIREGATE-QUIET-ROAD-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 15,
+      "after": 9,
+      "source": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json"
+    },
+    {
+      "index": 328,
+      "source_event": "D372-374-MIREGATE-QUIET-ROAD-ARRIVAL-001",
+      "row_id": "D372-374-MIREGATE-QUIET-ROAD-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 20,
+      "after": 12,
+      "source": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-VALENTHIA-PSYCHIC-WHISPERS-FREE-USE",
+      "owner": "Valenthia",
+      "target": "Psychic Whispers free use",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 4,
+      "after": 6,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 9,
+      "after": 6,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 330,
+      "source_event": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001",
+      "row_id": "D375-MIREGATE-BARGE-QUIET-OVERNIGHT-FULL-LR-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 12,
+      "after": 8,
+      "source": "automation/recovery/chunks/D375/PLAY-REC-D375-MIREGATE-OWN-BARGE-DEPARTURE-UPRIVER-EBLIS-001.json"
+    },
+    {
+      "index": 333,
+      "source_event": "D376-UPPER-MIREGATE-QUIET-OVERNIGHT-ARRIVAL-001",
+      "row_id": "D376-UPPER-MIREGATE-QUIET-OVERNIGHT-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 6,
+      "after": 3,
+      "source": "automation/recovery/chunks/D376/PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001.json"
+    },
+    {
+      "index": 333,
+      "source_event": "D376-UPPER-MIREGATE-QUIET-OVERNIGHT-ARRIVAL-001",
+      "row_id": "D376-UPPER-MIREGATE-QUIET-OVERNIGHT-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 8,
+      "after": 4,
+      "source": "automation/recovery/chunks/D376/PLAY-REC-D376-UPPER-MIREGATE-LANDING-RETHWYN-MANOR-ARRIVAL-001.json"
+    },
+    {
+      "index": 342,
+      "source_event": "D385-CAERETH-ROAD-QUIET-OVERNIGHT-ARRIVAL-001",
+      "row_id": "D385-CAERETH-ROAD-QUIET-OVERNIGHT-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 3,
+      "after": 0,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json"
+    },
+    {
+      "index": 342,
+      "source_event": "D385-CAERETH-ROAD-QUIET-OVERNIGHT-ARRIVAL-001",
+      "row_id": "D385-CAERETH-ROAD-QUIET-OVERNIGHT-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 4,
+      "after": 0,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json"
+    },
+    {
+      "index": 343,
+      "source_event": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001",
+      "row_id": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 225006,
+      "after": 223816,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json"
+    },
+    {
+      "index": 343,
+      "source_event": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001",
+      "row_id": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 0,
+      "after": 21,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json"
+    },
+    {
+      "index": 343,
+      "source_event": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001",
+      "row_id": "D385-CAERETH-V-SEVEN-DAY-SUPPLY-PURCHASE-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 0,
+      "after": 28,
+      "source": "automation/recovery/chunks/D385/PLAY-REC-D385-CAERETH-RESUPPLY-MAGIC-BROWSE-HELM-PRIVATE-LEAD-001.json"
+    },
+    {
+      "index": 349,
+      "source_event": "D386-CROWN-FRONTIER-COMMISSION-FINAL-1600GP-PAYMENT-001",
+      "row_id": "D386-CROWN-FRONTIER-COMMISSION-FINAL-1600GP-PAYMENT-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 223816,
+      "after": 383816,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-CROWN-FRONTIER-1600GP-COLLECTED-001.json"
+    },
+    {
+      "index": 356,
+      "source_event": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001",
+      "row_id": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-FINANCING-AUGMENTED27-FOUR-YEAR-OFFER-001.json"
+    },
+    {
+      "index": 356,
+      "source_event": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001",
+      "row_id": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 6,
+      "after": 5,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-FINANCING-AUGMENTED27-FOUR-YEAR-OFFER-001.json"
+    },
+    {
+      "index": 356,
+      "source_event": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001",
+      "row_id": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-FINANCING-AUGMENTED27-FOUR-YEAR-OFFER-001.json"
+    },
+    {
+      "index": 358,
+      "source_event": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001",
+      "row_id": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json"
+    },
+    {
+      "index": 358,
+      "source_event": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001",
+      "row_id": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 5,
+      "after": 6,
+      "source": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json"
+    },
+    {
+      "index": 358,
+      "source_event": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001",
+      "row_id": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 15,
+      "source": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json"
+    },
+    {
+      "index": 358,
+      "source_event": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001",
+      "row_id": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 20,
+      "source": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json"
+    },
+    {
+      "index": 359,
+      "source_event": "D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001",
+      "row_id": "D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 15,
+      "after": 12,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json"
+    },
+    {
+      "index": 359,
+      "source_event": "D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001",
+      "row_id": "D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 20,
+      "after": 16,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json"
+    },
+    {
+      "index": 375,
+      "source_event": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001",
+      "row_id": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001.json"
+    },
+    {
+      "index": 375,
+      "source_event": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001",
+      "row_id": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 59,
+      "after": 54,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001.json"
+    },
+    {
+      "index": 375,
+      "source_event": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001",
+      "row_id": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001.json"
+    },
+    {
+      "index": 376,
+      "source_event": "D389-ARCHIVE-GUARDIAN-R2-COMBAT-RESOLVED-001",
+      "row_id": "D389-ARCHIVE-GUARDIAN-R2-COMBAT-RESOLVED-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R2-ACTION-SURGE-FENAR-VICTORY-001.json"
+    },
+    {
+      "index": 376,
+      "source_event": "D389-ARCHIVE-GUARDIAN-R2-COMBAT-RESOLVED-001",
+      "row_id": "D389-ARCHIVE-GUARDIAN-R2-COMBAT-RESOLVED-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 54,
+      "after": 49,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R2-ACTION-SURGE-FENAR-VICTORY-001.json"
+    },
+    {
+      "index": 380,
+      "source_event": "D389-FREIGHT-ROPER-INITIATIVE-FIRST-TURNS-001",
+      "row_id": "D389-FREIGHT-ROPER-INITIATIVE-FIRST-TURNS-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-LEDGE-ROPER-ROUND1-V-TURN-001.json"
+    },
+    {
+      "index": 381,
+      "source_event": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001",
+      "row_id": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 49,
+      "after": 39,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001.json"
+    },
+    {
+      "index": 381,
+      "source_event": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001",
+      "row_id": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 4,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001.json"
+    },
+    {
+      "index": 381,
+      "source_event": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001",
+      "row_id": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001.json"
+    },
+    {
+      "index": 382,
+      "source_event": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001",
+      "row_id": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001.json"
+    },
+    {
+      "index": 382,
+      "source_event": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001",
+      "row_id": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001.json"
+    },
+    {
+      "index": 382,
+      "source_event": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001",
+      "row_id": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 39,
+      "after": 35,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001.json"
+    },
+    {
+      "index": 382,
+      "source_event": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001",
+      "row_id": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001.json"
+    },
+    {
+      "index": 383,
+      "source_event": "D389-FREIGHT-ROPER-GALEPIERCE-CRITICAL-FENAR-FINISH-001",
+      "row_id": "D389-FREIGHT-ROPER-GALEPIERCE-CRITICAL-FENAR-FINISH-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R3-GALEPIERCE-CRIT-VICTORY-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 2,
+      "after": 4,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 35,
+      "after": 59,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 3,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 4,
+      "after": 6,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 12,
+      "after": 9,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 387,
+      "source_event": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+      "row_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 16,
+      "after": 12,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json"
+    },
+    {
+      "index": 393,
+      "source_event": "D390-TRAILHEAD-COMBAT-R1-V-STRIKE-ENTANGLE-FENAR-INTERCEPT-001",
+      "row_id": "D390-TRAILHEAD-COMBAT-R1-V-STRIKE-ENTANGLE-FENAR-INTERCEPT-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 4,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R1-V-STRIKE-FENAR-INTERCEPT-001.json"
+    },
+    {
+      "index": 393,
+      "source_event": "D390-TRAILHEAD-COMBAT-R1-V-STRIKE-ENTANGLE-FENAR-INTERCEPT-001",
+      "row_id": "D390-TRAILHEAD-COMBAT-R1-V-STRIKE-ENTANGLE-FENAR-INTERCEPT-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R1-V-STRIKE-FENAR-INTERCEPT-001.json"
+    },
+    {
+      "index": 394,
+      "source_event": "D390-TRAILHEAD-R2-CORRECTED-SURGE-DRUID-SLAIN-ALDREN-PURSUED-001",
+      "row_id": "D390-TRAILHEAD-R2-CORRECTED-SURGE-DRUID-SLAIN-ALDREN-PURSUED-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R2-CORRECTED-ACTION-SURGE-DRUID-SLAIN-001.json"
+    },
+    {
+      "index": 394,
+      "source_event": "D390-TRAILHEAD-R2-CORRECTED-SURGE-DRUID-SLAIN-ALDREN-PURSUED-001",
+      "row_id": "D390-TRAILHEAD-R2-CORRECTED-SURGE-DRUID-SLAIN-ALDREN-PURSUED-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R2-CORRECTED-ACTION-SURGE-DRUID-SLAIN-001.json"
+    },
+    {
+      "index": 403,
+      "source_event": "D390-392-RETURN-CAERETH-REST-TRAVEL-001",
+      "row_id": "D390-392-RETURN-CAERETH-REST-TRAVEL-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 403,
+      "source_event": "D390-392-RETURN-CAERETH-REST-TRAVEL-001",
+      "row_id": "D390-392-RETURN-CAERETH-REST-TRAVEL-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 4,
+      "after": 6,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 403,
+      "source_event": "D390-392-RETURN-CAERETH-REST-TRAVEL-001",
+      "row_id": "D390-392-RETURN-CAERETH-REST-TRAVEL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 9,
+      "after": 1,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 403,
+      "source_event": "D390-392-RETURN-CAERETH-REST-TRAVEL-001",
+      "row_id": "D390-392-RETURN-CAERETH-REST-TRAVEL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 12,
+      "after": 4,
+      "source": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json"
+    },
+    {
+      "index": 415,
+      "source_event": "D393-CORIS-DOCUMENTARY-FIELD-1100GP-PAID-001",
+      "row_id": "D393-CORIS-DOCUMENTARY-FIELD-1100GP-PAID-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 383816,
+      "after": 493816,
+      "source": "automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json"
+    },
+    {
+      "index": 417,
+      "source_event": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+      "row_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json"
+    },
+    {
+      "index": 417,
+      "source_event": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+      "row_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json"
+    },
+    {
+      "index": 417,
+      "source_event": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+      "row_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 1,
+      "after": 3,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json"
+    },
+    {
+      "index": 417,
+      "source_event": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+      "row_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 3,
+      "after": 6,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json"
+    },
+    {
+      "index": 417,
+      "source_event": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+      "row_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 1,
+      "after": 4,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json"
+    },
+    {
+      "index": 417,
+      "source_event": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001",
+      "row_id": "D393-394-RETHWYN-HOSTED-QUIET-NIGHT-LONG-REST-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 1,
+      "after": 3,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-RETHWYN-QUIET-NIGHT-LONG-REST-COMPLETE-001.json"
+    },
+    {
+      "index": 419,
+      "source_event": "D394-HALEWOOD-HELM-INSTALLMENT-01-1215GP-ADVANCE-PAID-001",
+      "row_id": "D394-HALEWOOD-HELM-INSTALLMENT-01-1215GP-ADVANCE-PAID-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 493816,
+      "after": 372316,
+      "source": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-FIRST-QUARTER-1215GP-PREPAID-001.json"
+    },
+    {
+      "index": 421,
+      "source_event": "D397-MARA-WAYFARER-EXPEDITION-MANDATE-AND-FUND-106630CP-001",
+      "row_id": "D397-MARA-WAYFARER-EXPEDITION-MANDATE-AND-FUND-106630CP-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 372316,
+      "after": 265686,
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-FUND-AUTHORIZED-001.json"
+    },
+    {
+      "index": 433,
+      "source_event": "D404-SEVERIN-MANSION-KEY-REQUEST-PIGEON-DISPATCH-001",
+      "row_id": "D404-SEVERIN-MANSION-KEY-REQUEST-PIGEON-DISPATCH-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 265686,
+      "after": 265486,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-SEVERIN-MANSION-ANCHOR-KEY-PIGEON-LETTER-DISPATCHED-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001",
+      "row_id": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001-END-CIRREN-MAX-HP",
+      "owner": "Cirren",
+      "target": "Max HP",
+      "before": 51,
+      "after": 59,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001",
+      "row_id": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 51,
+      "after": 59,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001",
+      "row_id": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 7,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001",
+      "row_id": "D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001-END-CIRREN-SPELL-SLOTS-4TH",
+      "owner": "Cirren",
+      "target": "Spell Slots (4th)",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001",
+      "row_id": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001-END-FENAR-MAX-HP",
+      "owner": "Fenar",
+      "target": "Max HP",
+      "before": 59,
+      "after": 68,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001",
+      "row_id": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 59,
+      "after": 68,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001",
+      "row_id": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 6,
+      "after": 7,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 434,
+      "source_event": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001",
+      "row_id": "D404-FENAR-BEAST-BARBARIAN7-FIXED-HP-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 7,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-LEVEL8-MILESTONE-AWARDED-V-CLASS-CHOICE-PENDING-001.json"
+    },
+    {
+      "index": 435,
+      "source_event": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001",
+      "row_id": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001-END-VALENTHIA-MAX-HP",
+      "owner": "Valenthia",
+      "target": "Max HP",
+      "before": 48,
+      "after": 54,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json"
+    },
+    {
+      "index": 435,
+      "source_event": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001",
+      "row_id": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 48,
+      "after": 54,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json"
+    },
+    {
+      "index": 435,
+      "source_event": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001",
+      "row_id": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001-END-VALENTHIA-HIT-DICE",
+      "owner": "Valenthia",
+      "target": "Hit Dice",
+      "before": 7,
+      "after": 8,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json"
+    },
+    {
+      "index": 435,
+      "source_event": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001",
+      "row_id": "D404-V-ROGUE5-FIGHTER3-LEVEL8-FIXED-HP-UNCANNY-DODGE-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 7,
+      "after": 8,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-VALENTHIA-ROGUE5-FIGHTER3-LEVEL8-COMPLETE-001.json"
+    },
+    {
+      "index": 437,
+      "source_event": "D404-CAERETH-COACH-BAG-OF-HOLDING-EXCHANGE-001",
+      "row_id": "D404-CAERETH-COACH-BAG-OF-HOLDING-EXCHANGE-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 265486,
+      "after": 237586,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-OF-HOLDING-COACH-TRADE-COMPLETE-001.json"
+    },
+    {
+      "index": 438,
+      "source_event": "D404-V-PURCHASE-TWO-RIDING-SADDLES-001",
+      "row_id": "D404-V-PURCHASE-TWO-RIDING-SADDLES-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 237586,
+      "after": 235586,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-TWO-DRAFT-HORSE-RIDING-SADDLES-PURCHASE-001.json"
+    },
+    {
+      "index": 439,
+      "source_event": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001",
+      "row_id": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 235586,
+      "after": 234066,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json"
+    },
+    {
+      "index": 439,
+      "source_event": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001",
+      "row_id": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 1,
+      "after": 21,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json"
+    },
+    {
+      "index": 439,
+      "source_event": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001",
+      "row_id": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 4,
+      "after": 28,
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json"
+    },
+    {
+      "index": 447,
+      "source_event": "D407-V-TELEPORT-WESTERN-CUSTOMS-TOWER-KEY-ROTATION-001",
+      "row_id": "D407-V-TELEPORT-WESTERN-CUSTOMS-TOWER-KEY-ROTATION-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 27,
+      "source": "automation/recovery/chunks/D407/PLAY-REC-D407-TOWER-TELEPORT-KEY-ROTATION-CAUL-ROAD-FALLEN-TREE-001.json"
+    },
+    {
+      "index": 462,
+      "source_event": "D410-V-CAUL-MANOR-THREE-NIGHT-LONG-REST-001",
+      "row_id": "D410-V-CAUL-MANOR-THREE-NIGHT-LONG-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 12,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json"
+    },
+    {
+      "index": 462,
+      "source_event": "D410-V-CAUL-MANOR-THREE-NIGHT-LONG-REST-001",
+      "row_id": "D410-V-CAUL-MANOR-THREE-NIGHT-LONG-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 27,
+      "after": 21,
+      "source": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json"
+    },
+    {
+      "index": 479,
+      "source_event": "D410-V-CAUL-MANOR-RETURN-TELEPORT-001",
+      "row_id": "D410-V-CAUL-MANOR-RETURN-TELEPORT-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 12,
+      "after": 0,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json"
+    },
+    {
+      "index": 479,
+      "source_event": "D410-V-CAUL-MANOR-RETURN-TELEPORT-001",
+      "row_id": "D410-V-CAUL-MANOR-RETURN-TELEPORT-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 21,
+      "after": 9,
+      "source": "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json"
+    },
+    {
+      "index": 483,
+      "source_event": "D414-V-CAUL-TO-WESTERN-TOWER-QUIET-RIDE-001",
+      "row_id": "D414-V-CAUL-TO-WESTERN-TOWER-QUIET-RIDE-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 9,
+      "after": 3,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-CAUL-COMMISSION-CONDITIONAL-ANCHOR-ORSAVEN-ARRIVAL-001.json"
+    },
+    {
+      "index": 485,
+      "source_event": "D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001",
+      "row_id": "D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001.json"
+    },
+    {
+      "index": 485,
+      "source_event": "D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001",
+      "row_id": "D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-ROYAL-CIRCLE-SEQUENCE-LEARNED-001.json"
+    },
+    {
+      "index": 486,
+      "source_event": "D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001",
+      "row_id": "D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 6,
+      "after": 5,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-V-CIRCLE-ACCESS-KNACK-BEFORE-PAST-LIFE-CORRECTION-001.json"
+    },
+    {
+      "index": 486,
+      "source_event": "D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001",
+      "row_id": "D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001-END-VALENTHIA-KNOWLEDGE-FROM-PAST-LIFE",
+      "owner": "Valenthia",
+      "target": "Knowledge from Past Life",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-V-CIRCLE-ACCESS-KNACK-BEFORE-PAST-LIFE-CORRECTION-001.json"
+    },
+    {
+      "index": 487,
+      "source_event": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001",
+      "row_id": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 234066,
+      "after": 232891,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json"
+    },
+    {
+      "index": 487,
+      "source_event": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001",
+      "row_id": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 0,
+      "after": 21,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json"
+    },
+    {
+      "index": 487,
+      "source_event": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001",
+      "row_id": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 3,
+      "after": 28,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json"
+    },
+    {
+      "index": 488,
+      "source_event": "D416-ORSAVEN-SERPENT-DART-COMPLETED-DELIVERED-001",
+      "row_id": "D416-ORSAVEN-SERPENT-DART-COMPLETED-DELIVERED-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 232891,
+      "after": 202891,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-V-SERPENT-DART-COLLECTED-BALANCE-300GP-001.json"
+    },
+    {
+      "index": 491,
+      "source_event": "D416-OBSERVATORY-TWO-ASSISTANTS-RESCUED-40GP-PAID-001",
+      "row_id": "D416-OBSERVATORY-TWO-ASSISTANTS-RESCUED-40GP-PAID-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 202891,
+      "after": 206891,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-OBSERVATORY-EXTERIOR-STAIR-ASSISTANTS-RESCUED-001.json"
+    },
+    {
+      "index": 492,
+      "source_event": "D416-OBSERVATORY-SAFE-CONTAINMENT-COMPLETE-80GP-PAID-001",
+      "row_id": "D416-OBSERVATORY-SAFE-CONTAINMENT-COMPLETE-80GP-PAID-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 206891,
+      "after": 214891,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-OBSERVATORY-CONTAINMENT-COMPLETE-80GP-PAID-001.json"
+    },
+    {
+      "index": 498,
+      "source_event": "D416-WAYFARER-FENAR-KILLS-SURVIVING-PHASE-SPIDER-R1-001",
+      "row_id": "D416-WAYFARER-FENAR-KILLS-SURVIVING-PHASE-SPIDER-R1-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-UPPER-BRIDGE-RECON-PHASE-SPIDER-DEFEATED-001.json"
+    },
+    {
+      "index": 500,
+      "source_event": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001",
+      "row_id": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json"
+    },
+    {
+      "index": 500,
+      "source_event": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001",
+      "row_id": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001-END-VALENTHIA-PSIONIC-ENERGY-DICE",
+      "owner": "Valenthia",
+      "target": "Psionic Energy Dice",
+      "before": 5,
+      "after": 6,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json"
+    },
+    {
+      "index": 500,
+      "source_event": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001",
+      "row_id": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json"
+    },
+    {
+      "index": 500,
+      "source_event": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001",
+      "row_id": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 16,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json"
+    },
+    {
+      "index": 515,
+      "source_event": "D429-BRIAR-LODGE-R1-INITIATIVE-AND-PRE-V-TURNS-001",
+      "row_id": "D429-BRIAR-LODGE-R1-INITIATIVE-AND-PRE-V-TURNS-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-COMBAT-R1-INITIATIVE-V-PARALYZED-001.json"
+    },
+    {
+      "index": 515,
+      "source_event": "D429-BRIAR-LODGE-R1-INITIATIVE-AND-PRE-V-TURNS-001",
+      "row_id": "D429-BRIAR-LODGE-R1-INITIATIVE-AND-PRE-V-TURNS-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-COMBAT-R1-INITIATIVE-V-PARALYZED-001.json"
+    },
+    {
+      "index": 517,
+      "source_event": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001",
+      "row_id": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 54,
+      "after": 27,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001.json"
+    },
+    {
+      "index": 517,
+      "source_event": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001",
+      "row_id": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 59,
+      "after": 46,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001.json"
+    },
+    {
+      "index": 517,
+      "source_event": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001",
+      "row_id": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001.json"
+    },
+    {
+      "index": 517,
+      "source_event": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001",
+      "row_id": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 68,
+      "after": 60,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001.json"
+    },
+    {
+      "index": 517,
+      "source_event": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001",
+      "row_id": "D429-BRIAR-LODGE-R1-B-GORSE-R2-A-F-C-V-START-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R2-V-FREED-HAG-A-DEAD-001.json"
+    },
+    {
+      "index": 518,
+      "source_event": "D429-BRIAR-LODGE-R2-V-QUICK-TOSS-READY-R3-NPC-TURNS-001",
+      "row_id": "D429-BRIAR-LODGE-R2-V-QUICK-TOSS-READY-R3-NPC-TURNS-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 4,
+      "after": 3,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-GORSE-INVISIBLE-001.json"
+    },
+    {
+      "index": 518,
+      "source_event": "D429-BRIAR-LODGE-R2-V-QUICK-TOSS-READY-R3-NPC-TURNS-001",
+      "row_id": "D429-BRIAR-LODGE-R2-V-QUICK-TOSS-READY-R3-NPC-TURNS-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-GORSE-INVISIBLE-001.json"
+    },
+    {
+      "index": 519,
+      "source_event": "D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-B-INVISIBLE-R4-SHED-BROKEN-001",
+      "row_id": "D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-B-INVISIBLE-R4-SHED-BROKEN-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 3,
+      "after": 2,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R4-V-BOTH-HAGS-INVISIBLE-SHED-OPEN-001.json"
+    },
+    {
+      "index": 519,
+      "source_event": "D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-B-INVISIBLE-R4-SHED-BROKEN-001",
+      "row_id": "D429-BRIAR-LODGE-R3-V-QUICK-TOSS-READY-B-INVISIBLE-R4-SHED-BROKEN-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 2,
+      "after": 1,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R4-V-BOTH-HAGS-INVISIBLE-SHED-OPEN-001.json"
+    },
+    {
+      "index": 521,
+      "source_event": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001",
+      "row_id": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R5-V-ACTION-SURGE-GORSE12-PURSUIT-001.json"
+    },
+    {
+      "index": 521,
+      "source_event": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001",
+      "row_id": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 8,
+      "after": 7,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R5-V-ACTION-SURGE-GORSE12-PURSUIT-001.json"
+    },
+    {
+      "index": 521,
+      "source_event": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001",
+      "row_id": "D429-BRIAR-LODGE-R4-V-THREE-ATTACKS-R5-COMPANION-PURSUIT-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 1,
+      "after": 0,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R5-V-ACTION-SURGE-GORSE12-PURSUIT-001.json"
+    },
+    {
+      "index": 523,
+      "source_event": "D429-BRIAR-LODGE-R5-V-VEX-GORSE4-R6-PURSUIT-001",
+      "row_id": "D429-BRIAR-LODGE-R5-V-VEX-GORSE4-R6-PURSUIT-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 7,
+      "after": 6,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json"
+    },
+    {
+      "index": 523,
+      "source_event": "D429-BRIAR-LODGE-R5-V-VEX-GORSE4-R6-PURSUIT-001",
+      "row_id": "D429-BRIAR-LODGE-R5-V-VEX-GORSE4-R6-PURSUIT-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 7,
+      "after": 5,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-VEX-GORSE4-COMPANION-PURSUIT-001.json"
+    },
+    {
+      "index": 524,
+      "source_event": "D429-V-R6-ATHLETICISM-VEX-BONUS-BLADE-GORSE-KILLED-001",
+      "row_id": "D429-V-R6-ATHLETICISM-VEX-BONUS-BLADE-GORSE-KILLED-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 6,
+      "after": 3,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-R6-V-ATHLETICISM-GORSE-DEAD-COMBAT-COMPLETE-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 27,
+      "after": 35,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-VALENTHIA-MARTIAL-POINTS",
+      "owner": "Valenthia",
+      "target": "Martial Points",
+      "before": 3,
+      "after": 8,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-VALENTHIA-SUPERIORITY-DICE",
+      "owner": "Valenthia",
+      "target": "Superiority Dice",
+      "before": 2,
+      "after": 4,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-VALENTHIA-ACTION-SURGE",
+      "owner": "Valenthia",
+      "target": "Action Surge",
+      "before": 0,
+      "after": 1,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-CIRREN-HP",
+      "owner": "Cirren",
+      "target": "HP",
+      "before": 46,
+      "after": 59,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": 7,
+      "after": 5,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-FENAR-HP",
+      "owner": "Fenar",
+      "target": "HP",
+      "before": 60,
+      "after": 68,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 7,
+      "after": 5,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-FENAR-MARTIAL-POINTS",
+      "owner": "Fenar",
+      "target": "Martial Points",
+      "before": 5,
+      "after": 7,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 16,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 525,
+      "source_event": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001",
+      "row_id": "D429-430-BRIAR-LODGE-PARTY-OVERNIGHT-RETURN-MANOR-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 16,
+      "after": 12,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001.json"
+    },
+    {
+      "index": 526,
+      "source_event": "D430-V-RETAINS-4140CP-BRIAR-LODGE-LOOT-001",
+      "row_id": "D430-V-RETAINS-4140CP-BRIAR-LODGE-LOOT-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 214891,
+      "after": 219031,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-V-BRIAR-LODGE-LOOSE-COIN-PERSONAL-CUSTODY-001.json"
+    },
+    {
+      "index": 527,
+      "source_event": "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001",
+      "row_id": "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 35,
+      "after": 40,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json"
+    },
+    {
+      "index": 527,
+      "source_event": "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001",
+      "row_id": "D430-CAUL-MANOR-DAYTIME-SHORT-REST-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 219031,
+      "after": 359031,
+      "source": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json"
+    },
+    {
+      "index": 530,
+      "source_event": "D430-431-CAUL-SECURE-NIGHT-CIRREN-HELM-ATTUNEMENT-001",
+      "row_id": "D430-431-CAUL-SECURE-NIGHT-CIRREN-HELM-ATTUNEMENT-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 40,
+      "after": 52,
+      "source": "automation/recovery/chunks/D431/PLAY-REC-D431-MARA-QUEST-ACCEPTED-MANOR-REST-CIRREN-ATTUNED-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-VALENTHIA-HP",
+      "owner": "Valenthia",
+      "target": "HP",
+      "before": 52,
+      "after": 54,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-CIRREN-HIT-DICE",
+      "owner": "Cirren",
+      "target": "Hit Dice",
+      "before": 5,
+      "after": 7,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-CIRREN-SPELL-SLOTS-2ND",
+      "owner": "Cirren",
+      "target": "Spell Slots (2nd)",
+      "before": 0,
+      "after": 3,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-CIRREN-SPELL-SLOTS-3RD",
+      "owner": "Cirren",
+      "target": "Spell Slots (3rd)",
+      "before": 1,
+      "after": 3,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-FENAR-HIT-DICE",
+      "owner": "Fenar",
+      "target": "Hit Dice",
+      "before": 5,
+      "after": 7,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-FENAR-RAGE",
+      "owner": "Fenar",
+      "target": "Rage",
+      "before": 3,
+      "after": 4,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-FENAR-SHIFT",
+      "owner": "Fenar",
+      "target": "Shift",
+      "before": 2,
+      "after": 3,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 359031,
+      "after": 358191,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 16,
+      "after": 21,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 534,
+      "source_event": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "row_id": "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 12,
+      "after": 28,
+      "source": "automation/recovery/chunks/D434/PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001.json"
+    },
+    {
+      "index": 535,
+      "source_event": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+      "row_id": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 18,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json"
+    },
+    {
+      "index": 535,
+      "source_event": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+      "row_id": "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 24,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json"
+    },
+    {
+      "index": 542,
+      "source_event": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+      "row_id": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 18,
+      "after": 15,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json"
+    },
+    {
+      "index": 542,
+      "source_event": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+      "row_id": "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 24,
+      "after": 20,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json"
+    },
+    {
+      "index": 544,
+      "source_event": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "row_id": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 15,
+      "after": 0,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json"
+    },
+    {
+      "index": 544,
+      "source_event": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "row_id": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 20,
+      "after": 0,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json"
+    },
+    {
+      "index": 545,
+      "source_event": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001",
+      "row_id": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 358191,
+      "after": 356451,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001.json"
+    },
+    {
+      "index": 545,
+      "source_event": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001",
+      "row_id": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 0,
+      "after": 30,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001.json"
+    },
+    {
+      "index": 545,
+      "source_event": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001",
+      "row_id": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 0,
+      "after": 40,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001.json"
+    },
+    {
+      "index": 549,
+      "source_event": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+      "row_id": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 30,
+      "after": 18,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json"
+    },
+    {
+      "index": 549,
+      "source_event": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+      "row_id": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 40,
+      "after": 24,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json"
+    },
+    {
+      "index": 552,
+      "source_event": "D445-446-NORTH-ROAD-FULL-LONG-REST-001",
+      "row_id": "D445-446-NORTH-ROAD-FULL-LONG-REST-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 18,
+      "after": 3,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json"
+    },
+    {
+      "index": 552,
+      "source_event": "D445-446-NORTH-ROAD-FULL-LONG-REST-001",
+      "row_id": "D445-446-NORTH-ROAD-FULL-LONG-REST-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 24,
+      "after": 4,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json"
+    },
+    {
+      "index": 553,
+      "source_event": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001",
+      "row_id": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 356451,
+      "after": 354751,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json"
+    },
+    {
+      "index": 553,
+      "source_event": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001",
+      "row_id": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 3,
+      "after": 21,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json"
+    },
+    {
+      "index": 553,
+      "source_event": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001",
+      "row_id": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 4,
+      "after": 28,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json"
+    },
+    {
+      "index": 556,
+      "source_event": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+      "row_id": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001-END-VALENTHIA-PURSE-CP",
+      "owner": "Valenthia",
+      "target": "purse_cp",
+      "before": 354751,
+      "after": 353901,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json"
+    },
+    {
+      "index": 556,
+      "source_event": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+      "row_id": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 21,
+      "after": 27,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json"
+    },
+    {
+      "index": 556,
+      "source_event": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+      "row_id": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 28,
+      "after": 36,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json"
+    },
+    {
+      "index": 561,
+      "source_event": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+      "row_id": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001-END-VALENTHIA-RATIONS-1-DAY",
+      "owner": "Valenthia",
+      "target": "Rations (1 day)",
+      "before": 27,
+      "after": 12,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json"
+    },
+    {
+      "index": 561,
+      "source_event": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+      "row_id": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001-END-VALENTHIA-FEED-1-DAY",
+      "owner": "Valenthia",
+      "target": "Feed (1 day)",
+      "before": 36,
+      "after": 16,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json"
+    }
+  ]
+}

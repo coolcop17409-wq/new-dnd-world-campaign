@@ -1,0 +1,1107 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 51,
+      "chunk_index": 48,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json",
+      "source_blob": "7868b94f5eb620705e2897a4c7f0574ac3e0fb88",
+      "request_id": "PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001",
+      "source_checkpoint": "D326-1835-ORSAVEN-BROKER-OFFICE-EXIT-FOLLOW-UP-PENDING-001",
+      "destination_checkpoint": "D327-0730-COPPER-HART-OVERNIGHT-DESEN-INVESTIGATION-NEXT-001",
+      "event": {
+        "event_id": "D326-327-COPPER-HART-OVERNIGHT-REST-001",
+        "accepted": true,
+        "evidence": "D327~07:30 at Copper Hart, Orsaven, V/Mara/Cirren/Fenar reunited, coach/four horses cared for and safely stabled. Exact player 'Yes lets head in for the night. we can Present evidence to Desen; investigate Tavosk and House Veldrake tomorrow' authorizes routine return to established lodging, ordinary supper and overnight under prior 2gp package (two rooms, three non-V suppers, four horses care/stabling), and establishes tomorrow's intended direction without preplaying actual report, disclosure, visit, or investigation. Party returns safely D326 evening, pays2gp once for D326→327; personal purse2049gp8sp6cp→2047gp8sp6cp, no other fee, ration/feed deduction, or new discretionary spend. Cirren voluntarily recounts actual ferry/warehouse/broker findings over supper to Mara; Mara now informed of actual evidence including Tavosk and House Veldrake, not hidden DM truths. V still has temporarily taken canvas apron/cap, no further clothing change or ownership claim. Under standing D245-246 pre-rest ruling V uses Psi Recovery once before qualifying Short Rest: Psi3/6→4/6, PsiRecovery1→0; no Second Wind because HP full. Actual peaceful secure overnight qualifies Short Rest for all and adds2 weighted LR units from0/6 to2/6; no full Long Rest, no extra repeated Short Rests or Psi uses. V MP6→7/7, Sup3→4/4, PsiRecovery0→1/1, Psi4/6, PastLife2/3 and freeWhispers0/1 unchanged; active Cirren/Fenar Psychic Whispers expired D326~23:05 normally. V48/48 AC19 HD7/7 ActionSurge1/1 SecondWind1/1 cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield, no concentration; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia, natural+9/1d6+6 base or1d6+8 raging mechanical greataxe unchanged. All other HP and resources unchanged; no HD used. Rations21/feed28 retained due inn package, LR2/6. Routine D327 Tamsin contact under standing once-per-dawn instruction; no specific estate transaction, new reported result or Meret reply asserted. Evidence: Cirren holds original lot27 invoice36gp from storehouse2 and original sealed14gp acknowledgement identified by broker as commercial petition delegate Noldren Tavosk (public Exchange district petitions office). V holds handwritten notes accurately transcribing broker ledger Lot27 inward lighter/ferry Storehouse1→2 sale36gp; D321 L-9 household agent instruction to continue consignments landed before assessment/no assessed duties on bill, D322 paid24gp receipt, agent stamp sketch, matching L-9 House Veldrake client index. V witnessed landing official purse, ferry/lighter transfer, warehouse payment and sale, read warehouse fee book D3206gp+D3238gp charged through broker reimbursement, originals left. These support concrete investigation of smuggling/paid political influence/knowing household purchases; individual patron identity, broker personal name, exact proceeds, enacted exemptions and knowledge of Quenwood's murders unproved. Quenwood conviction/life sentence upheld/assets frozen; paymaster holds48gp, notification promised not verified sent, no restitution distributed. No evidence yet presented to Sgt Rill Desen/customs, no investigation or visit to Tavosk/Veldrake actually undertaken. No unseen hostile reaction or departure asserted. Skiff freed/jelly defeated, Meret referral delivered but no hire/contract. Ossent royal councillor sponsors preliminary reciprocal intelligence talks, confidential Kestrel copies retained, actual royal decision pending; Kestrel originals retained. Crown frontier commission300+1300 contingent, Orseld lead outstanding; conditional western service-house grant signed not deed, route48road+12rough miles approx3days each way, Coris packet dispatch/receipt/300gp assessment pending, optional800 field milestone. Magic commissions balance520 due upon actual completion target353; Elara Caereth, Severin assent unconfirmed. V dice delegated. Current morning ready to undertake player-declared plan, next action to present evidence to Desen, investigate Tavosk and House Veldrake in play. No already-delivered report, extra rest or future results.",
+        "before": "D326 18:35 near broker office, purse2049gp8sp6cp, V Psi3/6, MP6/7, Sup3/4, LR0/6, Whispers active.",
+        "after": "D327~07:30 at Copper Hart, Orsaven, V/Mara/Cirren/Fenar reunited, coach/four horses cared for and safely stabled. Exact player 'Yes lets head in for the night. we can Present evidence to Desen; investigate Tavosk and House Veldrake tomorrow' authorizes routine return to established lodging, ordinary supper and overnight under prior 2gp package (two rooms, three non-V suppers, four horses care/stabling), and establishes tomorrow's intended direction without preplaying actual report, disclosure, visit, or investigation. Party returns safely D326 evening, pays2gp once for D326→327; personal purse2049gp8sp6cp→2047gp8sp6cp, no other fee, ration/feed deduction, or new discretionary spend. Cirren voluntarily recounts actual ferry/warehouse/broker findings over supper to Mara; Mara now informed of actual evidence including Tavosk and House Veldrake, not hidden DM truths. V still has temporarily taken canvas apron/cap, no further clothing change or ownership claim. Under standing D245-246 pre-rest ruling V uses Psi Recovery once before qualifying Short Rest: Psi3/6→4/6, PsiRecovery1→0; no Second Wind because HP full. Actual peaceful secure overnight qualifies Short Rest for all and adds2 weighted LR units from0/6 to2/6; no full Long Rest, no extra repeated Short Rests or Psi uses. V MP6→7/7, Sup3→4/4, PsiRecovery0→1/1, Psi4/6, PastLife2/3 and freeWhispers0/1 unchanged; active Cirren/Fenar Psychic Whispers expired D326~23:05 normally. V48/48 AC19 HD7/7 ActionSurge1/1 SecondWind1/1 cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield, no concentration; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia, natural+9/1d6+6 base or1d6+8 raging mechanical greataxe unchanged. All other HP and resources unchanged; no HD used. Rations21/feed28 retained due inn package, LR2/6. Routine D327 Tamsin contact under standing once-per-dawn instruction; no specific estate transaction, new reported result or Meret reply asserted. Evidence: Cirren holds original lot27 invoice36gp from storehouse2 and original sealed14gp acknowledgement identified by broker as commercial petition delegate Noldren Tavosk (public Exchange district petitions office). V holds handwritten notes accurately transcribing broker ledger Lot27 inward lighter/ferry Storehouse1→2 sale36gp; D321 L-9 household agent instruction to continue consignments landed before assessment/no assessed duties on bill, D322 paid24gp receipt, agent stamp sketch, matching L-9 House Veldrake client index. V witnessed landing official purse, ferry/lighter transfer, warehouse payment and sale, read warehouse fee book D3206gp+D3238gp charged through broker reimbursement, originals left. These support concrete investigation of smuggling/paid political influence/knowing household purchases; individual patron identity, broker personal name, exact proceeds, enacted exemptions and knowledge of Quenwood's murders unproved. Quenwood conviction/life sentence upheld/assets frozen; paymaster holds48gp, notification promised not verified sent, no restitution distributed. No evidence yet presented to Sgt Rill Desen/customs, no investigation or visit to Tavosk/Veldrake actually undertaken. No unseen hostile reaction or departure asserted. Skiff freed/jelly defeated, Meret referral delivered but no hire/contract. Ossent royal councillor sponsors preliminary reciprocal intelligence talks, confidential Kestrel copies retained, actual royal decision pending; Kestrel originals retained. Crown frontier commission300+1300 contingent, Orseld lead outstanding; conditional western service-house grant signed not deed, route48road+12rough miles approx3days each way, Coris packet dispatch/receipt/300gp assessment pending, optional800 field milestone. Magic commissions balance520 due upon actual completion target353; Elara Caereth, Severin assent unconfirmed. V dice delegated. Current morning ready to undertake player-declared plan, next action to present evidence to Desen, investigate Tavosk and House Veldrake in play. No already-delivered report, extra rest or future results.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/v/v-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 52,
+      "chunk_index": 49,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-DESEN-FERRY-EVIDENCE-PRESENTED-001.json",
+      "source_blob": "7a84bf979e9051a574485f630ac27fef12ca6ea6",
+      "request_id": "PLAY-REC-D327-DESEN-FERRY-EVIDENCE-PRESENTED-001",
+      "source_checkpoint": "D327-0730-COPPER-HART-OVERNIGHT-DESEN-INVESTIGATION-NEXT-001",
+      "destination_checkpoint": "D327-0825-ORSAVEN-DESEN-EVIDENCE-PRESENTED-CUSTODY-PENDING-001",
+      "event": {
+        "event_id": "D327-DESEN-FERRY-SMUGGLING-EVIDENCE-PRESENTED-INQUIRY-OPENED-001",
+        "accepted": true,
+        "evidence": "Player exact 'yes' to Cirren 'Ready to see Desen?' following explicit prior D326 plan to present evidence and investigate Tavosk and House Veldrake. Sources prior D327 rest packet, actual D326 evidence chunks, dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516, D325 Desen prior cooperation. Routine presentation and substantive legitimate investigative decision, no contested check or guarantee of results. Disclosure of origins consistent with honest evidence presentation, not invented player confession or quoted speech; no surrender or unrelated action. D327~08:25 at Western District Watch annex, Orsaven, V/Mara/Cirren/Fenar present with Sgt Rill Desen; coach/four horses at Copper Hart. Exact player 'yes' accepts Cirren's invitation to visit Desen, implementing yesterday's explicit intended plan to present evidence, investigate Tavosk/House Veldrake. Ordinary walk and private meeting, no fee/check. Cirren voluntarily displays his two original exhibits under supervision without surrender: original lot27 invoice36gp from storehouse2 with joint freight account and transfer from storehouse1, original sealed14gp acknowledgement identified by route broker as commercial petition delegate Noldren Tavosk, actual text 'Received fourteen gold pieces for information supplied concerning the forthcoming berth inspections. I shall continue to represent your interests in the matter of selective inspection exemptions.' V presents own notes and actual firsthand narrative: ferry/lighter transfer, landing official receives purse, receiver's warehouse payment and same case of lace sold, D3206gp+D3238gp fee entries charged through broker reimbursement, broker ledger lot27 cross-reference, D321 L-9 instruction to continue lace landed before assessment/no assessed duties, D322 receipt24gp and matching House Veldrake register/agent stamp. Explains originals taken during unauthorized access and invoice theft; no invented lawful seizure or fabricated provenance, no certified original Veldrake documents. Cirren corroborates observations within own knowledge, Fenar confirms what she saw, Mara knows from supper briefing not firsthand. Desen records account/provenance in case notes, independently recognizes seriousness of evidence, commits to open bounded customs/Watch inquiry and seek trusted customs examiner to independently compare actual landing declarations, freight records and Tavosk's seal/office, identify household agent and responsible individuals. May ask competent officers to secure corroborating originals through lawful powers, not accomplished yet, no warrant, arrest, raid, verified new identity or seizure promised. Distinguishes the already upheld Quenwood murders from present smuggling/paid political influence, no guilt established for others in killings or automatic liability for entire House. Paymaster48gp held for restitution identified to Desen, he intends to arrange lawful recovery through existing court process; notification/actual handover/distribution not yet verified, no funds paid. Desen requests to retain two originals with formal evidence receipt, plus faithful copy of V's notes if V consents; V/Cirren still retain all originals/notes and control next decision. Warns against alerting suspects prematurely, offers independent customs route rather than mandatory further break-in; ordinary public inquiries into Tavosk's office or Veldrake household are available if V chooses. No further V speech, expenditure, roll, consent, disclosure beyond private meeting or subsequent investigation assumed. V48/48 AC19 HD7/7 Sup4/4 Psi4/6 MP7/7 PastLife2/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers0/1 inactive cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia, natural+9/1d6+6 base or1d6+8 raging mechanical greataxe unchanged. Mara healthy. Purse2047gp8sp6cp rations21/feed28 LR2/6; no new spend/rest. Other obligations unchanged: skiff rescued and Meret referral delivered, no contract; Ossent royal recommendation pending decision, Kestrel copies confidential originals retained; Crown frontier300+1300 contingent; western conditional recovery grant not deed, Coris300 pending optional800 field; magic balance520 target353; Elara Caereth, Severin assent unconfirmed. V dice delegated. Await response on evidence custody and next inquiry.",
+        "before": "Party at Copper Hart with evidence, no report to Desen.",
+        "after": "D327~08:25 at Western District Watch annex, Orsaven, V/Mara/Cirren/Fenar present with Sgt Rill Desen; coach/four horses at Copper Hart. Exact player 'yes' accepts Cirren's invitation to visit Desen, implementing yesterday's explicit intended plan to present evidence, investigate Tavosk/House Veldrake. Ordinary walk and private meeting, no fee/check. Cirren voluntarily displays his two original exhibits under supervision without surrender: original lot27 invoice36gp from storehouse2 with joint freight account and transfer from storehouse1, original sealed14gp acknowledgement identified by route broker as commercial petition delegate Noldren Tavosk, actual text 'Received fourteen gold pieces for information supplied concerning the forthcoming berth inspections. I shall continue to represent your interests in the matter of selective inspection exemptions.' V presents own notes and actual firsthand narrative: ferry/lighter transfer, landing official receives purse, receiver's warehouse payment and same case of lace sold, D3206gp+D3238gp fee entries charged through broker reimbursement, broker ledger lot27 cross-reference, D321 L-9 instruction to continue lace landed before assessment/no assessed duties, D322 receipt24gp and matching House Veldrake register/agent stamp. Explains originals taken during unauthorized access and invoice theft; no invented lawful seizure or fabricated provenance, no certified original Veldrake documents. Cirren corroborates observations within own knowledge, Fenar confirms what she saw, Mara knows from supper briefing not firsthand. Desen records account/provenance in case notes, independently recognizes seriousness of evidence, commits to open bounded customs/Watch inquiry and seek trusted customs examiner to independently compare actual landing declarations, freight records and Tavosk's seal/office, identify household agent and responsible individuals. May ask competent officers to secure corroborating originals through lawful powers, not accomplished yet, no warrant, arrest, raid, verified new identity or seizure promised. Distinguishes the already upheld Quenwood murders from present smuggling/paid political influence, no guilt established for others in killings or automatic liability for entire House. Paymaster48gp held for restitution identified to Desen, he intends to arrange lawful recovery through existing court process; notification/actual handover/distribution not yet verified, no funds paid. Desen requests to retain two originals with formal evidence receipt, plus faithful copy of V's notes if V consents; V/Cirren still retain all originals/notes and control next decision. Warns against alerting suspects prematurely, offers independent customs route rather than mandatory further break-in; ordinary public inquiries into Tavosk's office or Veldrake household are available if V chooses. No further V speech, expenditure, roll, consent, disclosure beyond private meeting or subsequent investigation assumed. V48/48 AC19 HD7/7 Sup4/4 Psi4/6 MP7/7 PastLife2/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers0/1 inactive cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia, natural+9/1d6+6 base or1d6+8 raging mechanical greataxe unchanged. Mara healthy. Purse2047gp8sp6cp rations21/feed28 LR2/6; no new spend/rest. Other obligations unchanged: skiff rescued and Meret referral delivered, no contract; Ossent royal recommendation pending decision, Kestrel copies confidential originals retained; Crown frontier300+1300 contingent; western conditional recovery grant not deed, Coris300 pending optional800 field; magic balance520 target353; Elara Caereth, Severin assent unconfirmed. V dice delegated. Await response on evidence custody and next inquiry.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 53,
+      "chunk_index": 50,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-DESEN-EVIDENCE-RECEIPT-INVESTIGATION-ADVICE-001.json",
+      "source_blob": "7a999d0e22c49d0ee2a6e55d7e093d80eefa2041",
+      "request_id": "PLAY-REC-D327-DESEN-EVIDENCE-RECEIPT-INVESTIGATION-ADVICE-001",
+      "source_checkpoint": "D327-0825-ORSAVEN-DESEN-EVIDENCE-PRESENTED-CUSTODY-PENDING-001",
+      "destination_checkpoint": "D327-0840-ORSAVEN-DESEN-EVIDENCE-RECEIPT-NEXT-INQUIRY-PENDING-001",
+      "event": {
+        "event_id": "D327-DESEN-ORIGINAL-FERRY-EXHIBITS-CUSTODY-RECEIPT-001",
+        "accepted": true,
+        "evidence": " D327~08:40, player exact 'yes, should we look into the matter?' consents to Desen's specific request to retain both originals and copy V's notes, and asks his advice about party involvement. Cirren hands over original lot27 invoice and original Tavosk sealed acknowledgement to Desen; Watch retains both in evidence custody. Desen supervises faithful copying of V's handwritten notes, records that these are transcriptions of records observed by V rather than authenticated original Veldrake exhibits, and issues signed evidence receipt enumerating both originals and the copy; receipt retained by Cirren, V retains original handwritten notes. No fee, loss of other evidence or unsupported finding. Desen takes responsibility for coordinating actual lawful recovery of paymaster48gp and customs investigation; recovery and official corroboration not yet accomplished. He supports V making ordinary discreet public inquiries to determine Tavosk's role, affiliations and the identity of Veldrake's purchasing agent/senior patron through public Exchange/household information, advises against confronting suspects or alerting them before his examiner can secure independent corroborating evidence. No new commission, authority to search, arrest, immunity, payment, forced quest, planned suspect meeting or guarantee of outcomes. Cirren favors finding who personally authorized L-9 purchases; Mara offers to compare public household and commercial records at Exchange, not yet undertaken. Desen will handle official investigation without making party chase routine clerical approvals. Party remains at annex pending V's next action; no roll, resource change, further disclosure or departure. All other counters, obligations, provenance and knowledge boundaries unchanged.",
+        "before": "Two originals Cirren-held, handwritten notes V-held, Desen requests permission.",
+        "after": "Watch holds original lot27 invoice and sealed acknowledgement, faithful notes copy. Cirren holds signed itemized receipt; V retains handwritten notes. Desen advises discreet public inquiries while Watch handles official inquiry.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 54,
+      "chunk_index": 51,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-EXCHANGE-TAVOSK-VELDRAKE-PUBLIC-RESEARCH-001.json",
+      "source_blob": "452f2638df1bf77bb7c28a6065fd1c28e7c7c91d",
+      "request_id": "PLAY-REC-D327-EXCHANGE-TAVOSK-VELDRAKE-PUBLIC-RESEARCH-001",
+      "source_checkpoint": "D327-0840-ORSAVEN-DESEN-EVIDENCE-RECEIPT-NEXT-INQUIRY-PENDING-001",
+      "destination_checkpoint": "D327-0945-ORSAVEN-EXCHANGE-TAVOSK-VELDRAKE-IDENTIFIED-NEXT-DECISION-001",
+      "event": {
+        "event_id": "D327-EXCHANGE-TAVOSK-PETITION-VELDRAKE-PUBLIC-CONTACTS-IDENTIFIED-001",
+        "accepted": true,
+        "evidence": "Player exact 'yes lets do that' authorizes actual Exchange visit/research. Source pinned public institutional context and existing actor roles, ordinary records provide meaningful specific identities and affiliations without rolling for routine lookup. New public facts and names explicitly newly established in play, no unsupported final attribution of guilt. D327~09:45 Orsaven Exchange Hall public commercial records area, V/Mara/Cirren/Fenar together, coach/four horses at Copper Hart. Exact player 'yes lets do that' accepts Mara's suggestion to visit Exchange following Desen's advice for discreet ordinary public inquiry into Tavosk and House Veldrake, not confrontation, magic, covert entry or publication of evidence. Actual ordinary walk arrival09:15, research through09:45. Existing Exchange public commercial introductions/charter-petition context from world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96 and fixed actors from prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516. Newly DM-adjudicated public documentary details, consistent with fixed roles: Noldren Tavosk is listed as petition representative for several freight households including the joint freight account. One current public petition proposes allowing approved carriers to use simplified declaration procedures at private berths, ostensibly reducing delays; petition remains under consideration, no exemption enacted. House Veldrake is an established landed family represented commercially by Lady Halvessa Veldrake, its senior household patron, and purchasing agent Jorveth Sallow. Both given names and Sallow checked via repo search zero prior matches before introduction; Veldrake already established. Public commercial contact entry bears an agent stamp matching the visual sketch V made in broker office, supporting identification of purchasing agent; no formal authentication or proof of Lady Halvessa's personal authorization. Household maintains an Orsaven townhouse in Old Crown ward, commercial correspondence addressed to Sallow through household office. These are first-play fixed ordinary public record details, not recovered preexisting historical facts, no specific estate valuation, political faction allegiance, genealogy, investment, secret supper, petition approval or criminal verdict invented. No suspect contacted, no alert or new actor reaction asserted. Veldrake purchases and Tavosk payment remain allegations supported by actual earlier evidence, not proof of all household members' complicity or connection to Quenwood murders. Mara identifies the concrete correspondence route and recommends sharing findings with Desen before any direct approach; Cirren wants independent confirmation of Sallow's actual authority and who authorized purchases. No new compulsory errand, no expenditure, roll, rest or automatic decision. Watch retains original lot27 invoice36gp and sealed14gp Tavosk acknowledgement, faithful copy of V's notes; Cirren holds signed evidence receipt, V holds original handwritten notes. Desen opened bounded inquiry, no official corroboration, seizure or restitution yet; paymaster48gp held. V48/48 AC19 HD7/7 Sup4/4 Psi4/6 MP7/7 PastLife2/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers0/1 inactive cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia; natural attacks+9/1d6+6 or+8 raging, mechanical greataxe unchanged. Mara/animals healthy. Purse2047gp8sp6cp rations21/feed28 LR2/6. Other obligations unchanged: Meret referral delivered no contract; Ossent royal recommendation pending actual Crown decision, Kestrel copies confidential originals retained; Crown frontier300+1300 contingent; western conditional grant not deed, Coris300 pending optional800 field; magic balance520 target353; Elara Caereth Severin assent unconfirmed. V dice delegated. Await V choice to approach agent, pursue another public source, share findings with Desen or continue other plans.",
+        "before": "Tavosk and House Veldrake identified, public affiliations and responsible household contact unknown.",
+        "after": "D327~09:45 Orsaven Exchange Hall public commercial records area, V/Mara/Cirren/Fenar together, coach/four horses at Copper Hart. Exact player 'yes lets do that' accepts Mara's suggestion to visit Exchange following Desen's advice for discreet ordinary public inquiry into Tavosk and House Veldrake, not confrontation, magic, covert entry or publication of evidence. Actual ordinary walk arrival09:15, research through09:45. Existing Exchange public commercial introductions/charter-petition context from world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96 and fixed actors from prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516. Newly DM-adjudicated public documentary details, consistent with fixed roles: Noldren Tavosk is listed as petition representative for several freight households including the joint freight account. One current public petition proposes allowing approved carriers to use simplified declaration procedures at private berths, ostensibly reducing delays; petition remains under consideration, no exemption enacted. House Veldrake is an established landed family represented commercially by Lady Halvessa Veldrake, its senior household patron, and purchasing agent Jorveth Sallow. Both given names and Sallow checked via repo search zero prior matches before introduction; Veldrake already established. Public commercial contact entry bears an agent stamp matching the visual sketch V made in broker office, supporting identification of purchasing agent; no formal authentication or proof of Lady Halvessa's personal authorization. Household maintains an Orsaven townhouse in Old Crown ward, commercial correspondence addressed to Sallow through household office. These are first-play fixed ordinary public record details, not recovered preexisting historical facts, no specific estate valuation, political faction allegiance, genealogy, investment, secret supper, petition approval or criminal verdict invented. No suspect contacted, no alert or new actor reaction asserted. Veldrake purchases and Tavosk payment remain allegations supported by actual earlier evidence, not proof of all household members' complicity or connection to Quenwood murders. Mara identifies the concrete correspondence route and recommends sharing findings with Desen before any direct approach; Cirren wants independent confirmation of Sallow's actual authority and who authorized purchases. No new compulsory errand, no expenditure, roll, rest or automatic decision. Watch retains original lot27 invoice36gp and sealed14gp Tavosk acknowledgement, faithful copy of V's notes; Cirren holds signed evidence receipt, V holds original handwritten notes. Desen opened bounded inquiry, no official corroboration, seizure or restitution yet; paymaster48gp held. V48/48 AC19 HD7/7 Sup4/4 Psi4/6 MP7/7 PastLife2/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers0/1 inactive cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia; natural attacks+9/1d6+6 or+8 raging, mechanical greataxe unchanged. Mara/animals healthy. Purse2047gp8sp6cp rations21/feed28 LR2/6. Other obligations unchanged: Meret referral delivered no contract; Ossent royal recommendation pending actual Crown decision, Kestrel copies confidential originals retained; Crown frontier300+1300 contingent; western conditional grant not deed, Coris300 pending optional800 field; magic balance520 target353; Elara Caereth Severin assent unconfirmed. V dice delegated. Await V choice to approach agent, pursue another public source, share findings with Desen or continue other plans.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 55,
+      "chunk_index": 52,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-VELDRAKE-SOCIAL-VISIT-HALVESSA-INTRODUCED-001.json",
+      "source_blob": "b68b4f93fa656379cec9bd11e7f9409c20c2fc55",
+      "request_id": "PLAY-REC-D327-VELDRAKE-SOCIAL-VISIT-HALVESSA-INTRODUCED-001",
+      "source_checkpoint": "D327-0945-ORSAVEN-EXCHANGE-TAVOSK-VELDRAKE-IDENTIFIED-NEXT-DECISION-001",
+      "destination_checkpoint": "D327-1015-ORSAVEN-VELDRAKE-SOCIAL-AUDIENCE-PENDING-001",
+      "event": {
+        "event_id": "D327-VELDRAKE-RESIDENCE-SOCIAL-AUDIENCE-OPENED-001",
+        "accepted": true,
+        "evidence": "D327~10:15 at House Veldrake townhouse reception room, Old Crown Ward, Orsaven. Exact player 'Let’s do that' accepts Mara's immediately preceding suggestion of a legitimate social visit to House Veldrake, not exposure of evidence, accusations, covert search, deception check, spending or trade commitment. Ordinary public approach and routine introductions; V returns to ordinary presentation instead of wearing yesterday's temporary worker apron/cap, both remain in his belongings, no additional item acquisition or disposal. Household attendant conveys visitor introduction; Lady Halvessa Veldrake, senior patron, is actually available and elects to receive the visiting landed house for a brief social/business introduction. Newly played townhouse reception setting (tall windows, ancestral portraits, tapestries and visible fine ivory lace trim); ordinary visual detail, lace provenance unproven, no identification as specific smuggled lot. V/Mara/Cirren/Fenar present; horses/coach at Copper Hart. Mara introduces party and their actual river-holding commercial interests, no negotiated deal or private investigation disclosed. Halvessa cordial, observant, status-conscious and interested in potential trade contacts; she knows party's names and actual legitimate commercial interests from introduction, not secret ancestry, their Watch evidence, unauthorized search or Quenwood investigation. She asks what brings House Vaishnavi to her door, and whether they seek new trade connections or introductions, without confessing or volunteering hidden arrangements. Jorveth Sallow not present in this audience; no automatic agent access, patron supper, broker/Tavosk appearance or actual investment. Existing fixed truth and scope retained in prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516, world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96. New social opening and availability are first-play adjudication, not historical schedule or guarantee of further concessions. V knows public Tavosk petition, House Veldrake senior patron and agent Sallow, matching agent mark but no proven personal authorization; no suspect previously confronted. Desen holds two original exhibits (36gp Lot27 invoice, sealed 14gp acknowledgement identified as Tavosk) and copy of V's notes; Cirren holds signed evidence receipt and V retains own notes on D321 L-9 instruction, D322 24gp receipt and matching Veldrake account. No lawful corroboration, warrant, arrest, restitution or new notification verified. Paymaster recorded48gp held. Quenwood life sentence upheld/assets frozen, no proof other actors participated in murders. V48/48 AC19 HD7/7 Sup4/4 Psi4/6 MP7/7 PastLife2/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers0/1 inactive cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield no concentration; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia natural+9/1d6+6 base or1d6+8 raging mechanical greataxe unchanged. Mara/animals healthy. Purse2047gp8sp6cp rations21/feed28 LR2/6, no spend/rest/roll. Meret referral delivered no contract; Ossent royal recommendation pending actual decision, Kestrel copies confidential originals retained; Crown frontier300+1300 contingent; western conditional grant signed not deed, Coris300 pending optional800 field; magic balance520 target353; Elara Caereth, Severin assent unconfirmed. V dice delegated. Await V's own response to Halvessa.",
+        "before": "Party at Exchange, household public address known, no patron contact.",
+        "after": "D327~10:15 at House Veldrake townhouse reception room, Old Crown Ward, Orsaven. Exact player 'Let’s do that' accepts Mara's immediately preceding suggestion of a legitimate social visit to House Veldrake, not exposure of evidence, accusations, covert search, deception check, spending or trade commitment. Ordinary public approach and routine introductions; V returns to ordinary presentation instead of wearing yesterday's temporary worker apron/cap, both remain in his belongings, no additional item acquisition or disposal. Household attendant conveys visitor introduction; Lady Halvessa Veldrake, senior patron, is actually available and elects to receive the visiting landed house for a brief social/business introduction. Newly played townhouse reception setting (tall windows, ancestral portraits, tapestries and visible fine ivory lace trim); ordinary visual detail, lace provenance unproven, no identification as specific smuggled lot. V/Mara/Cirren/Fenar present; horses/coach at Copper Hart. Mara introduces party and their actual river-holding commercial interests, no negotiated deal or private investigation disclosed. Halvessa cordial, observant, status-conscious and interested in potential trade contacts; she knows party's names and actual legitimate commercial interests from introduction, not secret ancestry, their Watch evidence, unauthorized search or Quenwood investigation. She asks what brings House Vaishnavi to her door, and whether they seek new trade connections or introductions, without confessing or volunteering hidden arrangements. Jorveth Sallow not present in this audience; no automatic agent access, patron supper, broker/Tavosk appearance or actual investment. Existing fixed truth and scope retained in prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516, world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96. New social opening and availability are first-play adjudication, not historical schedule or guarantee of further concessions. V knows public Tavosk petition, House Veldrake senior patron and agent Sallow, matching agent mark but no proven personal authorization; no suspect previously confronted. Desen holds two original exhibits (36gp Lot27 invoice, sealed 14gp acknowledgement identified as Tavosk) and copy of V's notes; Cirren holds signed evidence receipt and V retains own notes on D321 L-9 instruction, D322 24gp receipt and matching Veldrake account. No lawful corroboration, warrant, arrest, restitution or new notification verified. Paymaster recorded48gp held. Quenwood life sentence upheld/assets frozen, no proof other actors participated in murders. V48/48 AC19 HD7/7 Sup4/4 Psi4/6 MP7/7 PastLife2/3 PsiRecovery1/1 ActionSurge1/1 SecondWind1/1 freeWhispers0/1 inactive cloak+Luckstone; Cirren51/51 AC19 HD6/6 slots4/3/3 CD2/2 boots +1Shield no concentration; Fenar59/59 AC16 HD6/6 Rage4/4 inactive Shift3/3 inactive MP6/6 CLIMB40 breastplate/Insignia natural+9/1d6+6 base or1d6+8 raging mechanical greataxe unchanged. Mara/animals healthy. Purse2047gp8sp6cp rations21/feed28 LR2/6, no spend/rest/roll. Meret referral delivered no contract; Ossent royal recommendation pending actual decision, Kestrel copies confidential originals retained; Crown frontier300+1300 contingent; western conditional grant signed not deed, Coris300 pending optional800 field; magic balance520 target353; Elara Caereth, Severin assent unconfirmed. V dice delegated. Await V's own response to Halvessa.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 56,
+      "chunk_index": 53,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-VELDRAKE-HALVESSA-TAVOSK-COMMERCIAL-DISCUSSION-001.json",
+      "source_blob": "13ba6a02fc83e0898d725671c7c241b634aed550",
+      "request_id": "PLAY-REC-D327-VELDRAKE-HALVESSA-TAVOSK-COMMERCIAL-DISCUSSION-001",
+      "source_checkpoint": "D327-1015-ORSAVEN-VELDRAKE-SOCIAL-AUDIENCE-PENDING-001",
+      "destination_checkpoint": "D327-1017-ORSAVEN-HALVESSA-TAVOSK-COMMERCIAL-QUESTION-PENDING-001",
+      "event": {
+        "event_id": "D327-HALVESSA-PUBLIC-TAVOSK-OPINION-001",
+        "accepted": true,
+        "evidence": " D327~10:17 V says exactly 'We’ve love to talk some local business. I been hearing a lot about Noldren Tavosk'. Halvessa voluntarily acknowledges acquaintance with Tavosk in his legitimate public capacity as commercial petition representative, praises his understanding of freight interests and supports his simplified declaration petition as a means of reducing delays. Newly played personal opinion consistent with fixed patron motives and previously seen public petition; not a confession of paid influence, admission of smuggling, proof that Veldrake formally retained Tavosk, or enacted exemption. She says Sallow handles her household's purchasing and carrier arrangements, and asks whether V seeks Tavosk's representation for his river holdings or wants to discuss freight services/terms. Mara listens, no additional V dialogue or commitment, no actual introduction arranged. Ordinary social disclosure only, no uncertain concession/check, resource expenditure, accusation, evidence exposure, or hidden knowledge. No further action or new actor arrival. Await V answer.",
+        "before": "Halvessa asks V's reason for visiting.",
+        "after": "Halvessa acknowledges legitimate acquaintance and support for petition, identifies Sallow's ordinary remit and asks V what business he seeks.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 57,
+      "chunk_index": 54,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-TAVOSK-INFLUENCE-AND-REMIT-001.json",
+      "source_blob": "901e7080dde967e3592d91c67aee09e9171c64e2",
+      "request_id": "PLAY-REC-D327-HALVESSA-TAVOSK-INFLUENCE-AND-REMIT-001",
+      "source_checkpoint": "D327-1017-ORSAVEN-HALVESSA-TAVOSK-COMMERCIAL-QUESTION-PENDING-001",
+      "destination_checkpoint": "D327-1019-ORSAVEN-HALVESSA-TAVOSK-REMIT-DISCUSSED-PENDING-001",
+      "event": {
+        "event_id": "D327-HALVESSA-DESCRIBES-TAVOSK-RELATIONSHIP-001",
+        "accepted": true,
+        "evidence": " D327~10:19 V asks exactly 'I understand he represent your house in many ways, just wanted to know how much is run by you if I am to work with him'. Halvessa describes her legitimate relationship with Tavosk: he is an independent commercial petition representative serving multiple interests, not her household employee or exclusive representative. She claims her standing and support give her influence over the commercial causes she backs, but he cannot bind another House to her wishes. She personally sets her household's broad commercial priorities and approves substantial new commitments; Sallow administers ordinary purchases and arrangements. These are her own statements of ordinary authority and public affiliation, not verified proof of particular purchases, secret payments, the 250gp prospective investment or knowing personal authorization of L-9. She offers that V could retain Tavosk independently and that cooperation on shared river interests might be mutually useful, asking what V wants him to achieve. No actual introduction, contract, proposal accepted, confession, roll, money, new suspect arrival or evidence disclosure. No independently verified exclusive control or change in public petition. All prior custody and resources unchanged. Await V reply.",
+        "before": "Halvessa praised Tavosk's petition and asked V's purpose.",
+        "after": "Halvessa describes independent representation, her claimed approval remit and Sallow's routine duties, asks V's objectives; no further commitment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 58,
+      "chunk_index": 55,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-HALVESSA-VEILED-PROBE-KNACK-PENDING-001.json",
+      "source_blob": "c076fa9b102306b88e698b2215a8fabda28bd559",
+      "request_id": "PLAY-REC-D327-V-HALVESSA-VEILED-PROBE-KNACK-PENDING-001",
+      "source_checkpoint": "D327-1019-ORSAVEN-HALVESSA-TAVOSK-REMIT-DISCUSSED-PENDING-001",
+      "destination_checkpoint": "D327-1020-ORSAVEN-HALVESSA-VEILED-PROBE-KNACK-PENDING-001",
+      "event": {
+        "event_id": "D327-V-HALVESSA-VEILED-COMMERCIAL-PROBE-INITIAL-CHECK-001",
+        "accepted": true,
+        "evidence": " D327~10:20 V says exactly 'As you know, time is money… and he seems to be a man who understands that… I just wanted to know how much he understands…' with explicit OOC intent to insinuate criminality and elicit Halvessa's knowing response under apparent commercial interest, not an actual commitment to unlawful commerce. Genuine d20 Deception face1 +10 (CHA3+expertise6+Luckstone1) =11 vs predeclared DC17 for guarded hint about nonpublic arrangements, DC22 for concrete corroborating statement and proposed introduction. Natural1 not automatic failure on a skill check; initial failure by6. No meaningful willing Help in the moment, companions listen without reinforcing insinuation. Halvessa's smile fades slightly as she considers V's implication, asks him to clarify whether he means something beyond ordinary commercial representation; no finalized refusal, hostility, recognition of investigation or disclosure of incriminating knowledge yet. Pause at eligible Knack decision, d6 needs6 to reach17, Past Life also available if V specifically authorizes; no automatic expenditure, further V speech, investigation or new commitment. V Psi4/6, PastLife2/3, Sup4/4, MP7/7, HP48/48; other counters/custody unchanged. Watch retains original exhibits, V notes, Cirren receipt. Await V choice.",
+        "before": "Halvessa asks V what he wants Tavosk to achieve.",
+        "after": "Initial Deception11/DC17; Halvessa guarded, pending authorized enhancement or clarification.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 59,
+      "chunk_index": 56,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-VEILED-PROBE-FINAL-FAILURE-001.json",
+      "source_blob": "7a048c1df9ba1805bab400305471044b18454c7d",
+      "request_id": "PLAY-REC-D327-HALVESSA-VEILED-PROBE-FINAL-FAILURE-001",
+      "source_checkpoint": "D327-1020-ORSAVEN-HALVESSA-VEILED-PROBE-KNACK-PENDING-001",
+      "destination_checkpoint": "D327-1020-ORSAVEN-HALVESSA-VEILED-PROBE-FAILED-CLARIFICATION-PENDING-001",
+      "event": {
+        "event_id": "D327-V-HALVESSA-PROBE-ENHANCEMENTS-FAIL-001",
+        "accepted": true,
+        "evidence": " D327~10:20 exact player 'Use both if needed' authorizes conditional Knack then Past Life on same pending Deception d20 face1+10=11/DC17, DC22 stronger disclosure. Actual Knack d6=2 yields13 insufficient, actual Past Life d6=1 yields14 even with both bonuses, still fails. Psi die not expended (4/6 unchanged); Past Life consumes one use2/3→1/3. No new d20, superiority or other feature. Halvessa remains guarded, does not volunteer nonpublic arrangements, declines to infer illicit service and states Tavosk's public remit is to advocate before authorities. She asks V to speak plainly about the kind of service he wants; not an accusation or proof she knows V is investigating, no alarm, abrupt ejection, secret meeting or disclosure. V has not committed to hiring anyone, revealed Watch evidence or accepted further action. All other counters and custody unchanged. Await V response.",
+        "before": "Pending failed Deception11/DC17; Psi4/6, PastLife2/3.",
+        "after": "Final failure14/DC17; Psi4/6, PastLife1/3; Halvessa guarded and seeks plain clarification, no incriminating concession.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 60,
+      "chunk_index": 57,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-VEILED-PROBE-PARTY-HELP-CORRECTION-001.json",
+      "source_blob": "c3f1044da6474033d462d2724e8cc5432bd33689",
+      "request_id": "PLAY-REC-D327-HALVESSA-VEILED-PROBE-PARTY-HELP-CORRECTION-001",
+      "source_checkpoint": "D327-1020-ORSAVEN-HALVESSA-VEILED-PROBE-FAILED-CLARIFICATION-PENDING-001",
+      "destination_checkpoint": "D327-1020-ORSAVEN-HALVESSA-PROBE-HELP-CORRECTED-INTRODUCTION-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D327-V-HALVESSA-PROBE-HELP-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Player asked 'I dont get advantage from my companions?' and explicitly accepted the DM's proposed correction with 'Yes'. Apply standing Day173 proactive party Help (campaign/continuity/rules-dm-procedures.md @6d9f223bc6e40d716ac16f5108166578f31a7c91). Mara, present, informed, having proposed the legitimate social visit and introduced the river holdings, willingly reinforces the commercial pretext without pledging illegal business: 'We have mills and berths to keep busy. Knowing when cargo can move is worth more to us than a well-written petition.' This replaces her passive participation in the original attempt; no additional V words/actions. Correct SAME Deception check, not a retry: retain original d20 face1 (PLAY-REC-D327-V-HALVESSA-VEILED-PROBE-KNACK-PENDING-001), missing advantage d20 face15 genuinely executed in user-visible Python receipt batch 316ae94ae4188a9d4e0fa169e7a24654. Higher15+10=25 vs fixed DC17 guarded hint/DC22 concrete corroborating statement and proposed introduction, both succeed. Prior conditional Knack face2 and Past Life face1 remain immutable historical evidence but are unnecessary and superseded for the corrected check; neither applies, no new feature rolls. Psi remains4/6, restore Past Life1/3→2/3, no other spend. Supersede only the failed check and resulting guarded clarification from PLAY-REC-D327-V-HALVESSA-VEILED-PROBE-KNACK-PENDING-001 and PLAY-REC-D327-HALVESSA-VEILED-PROBE-FINAL-FAILURE-001; retain original chunks for audit, apply this causal correction after them, no second conversation or duplicate recovery. Halvessa now judges the party plausible business contacts and elects to say privately in the existing reception audience: 'Sallow has standing instructions from me. Some of the goods we buy are landed before assessment. I know the duties are not included in our bills. Tavosk understands how the inspections work. If you are interested in a similar arrangement, I could have Sallow introduce you to him.' Concrete firsthand statement consistent with fixed PATRON knowing undeclared luxury purchases and her own authority over substantial commitments (dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516). Not an admission of specific delegate payment knowledge, murder complicity, proof of an enacted exemption or actual exclusivity investment; proposed introduction only, no meeting scheduled, no new attendee, no commitment or evidence disclosure by V. Cirren/Fenar and Mara hear it directly. The Watch has no new statement yet. Await V response in same moment.",
+        "before": "Final failed probe14/DC17 with missing Help, Psi4/6 PastLife1/3; guarded clarification pending.",
+        "after": "Corrected advantage25/DC17 and DC22; Psi4/6 PastLife2/3. Halvessa acknowledges knowingly buying pre-assessment goods through Sallow and proposes introduction to Tavosk; V reply pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 61,
+      "chunk_index": 58,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-ACCEPTS-HALVESSA-TAVOSK-INTRODUCTION-001.json",
+      "source_blob": "5870da25b3d609173b64c4e9baecedcf7aca6a4a",
+      "request_id": "PLAY-REC-D327-V-ACCEPTS-HALVESSA-TAVOSK-INTRODUCTION-001",
+      "source_checkpoint": "D327-1020-ORSAVEN-HALVESSA-PROBE-HELP-CORRECTED-INTRODUCTION-OFFER-PENDING-001",
+      "destination_checkpoint": "D327-1021-ORSAVEN-HALVESSA-SALLOW-APPOINTMENT-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D327-V-ACCEPTS-HALVESSA-TAVOSK-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "D327~10:21 exact player 'Yes that would be lovely' accepts Lady Halvessa's offered Sallow-mediated introduction to Noldren Tavosk after the corrected successful Deception25/DC17,22. No commitment to smuggling, investment, exclusive supply, hiring, payment, further deception or evidence disclosure. Halvessa voluntarily directs the already introduced household attendant to tell Sallow to arrange a private commercial introduction to Tavosk, and offers V a meeting with Sallow at the Veldrake townhouse at 15:00 today to discuss the introduction. This is a newly played ordinary household instruction and offered appointment with her own purchasing agent, not confirmed availability or attendance by Tavosk, actual delivery of message to Sallow, secret supper, transaction, or V commitment to the hour. Halvessa says 'Come back at three. I will have Sallow receive you here. He can arrange a proper introduction to Master Tavosk.' She remains cordial and views the party as prospective commercial contacts. V and companions still in reception, audience not automatically ended. No contested roll; prior successful concession covers acceptance. No new revelation, new attendee, expenditure, movement outside, or resource change. Watch has not yet learned Halvessa's firsthand statement. Await V's response or next action.",
+        "before": "Halvessa offers possible introduction through Sallow; V reply pending.",
+        "after": "V accepts introduction; Halvessa directs attendant to notify Sallow and offers 15:00 appointment at townhouse; V next action pending, actual Tavosk meeting unconfirmed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 62,
+      "chunk_index": 59,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-REGROUPS-COMPANIONS-HALVESSA-ADMISSION-001.json",
+      "source_blob": "b1bbd8f6d6ceb4aeb1e8984625cb005466004ca7",
+      "request_id": "PLAY-REC-D327-V-REGROUPS-COMPANIONS-HALVESSA-ADMISSION-001",
+      "source_checkpoint": "D327-1021-ORSAVEN-HALVESSA-SALLOW-APPOINTMENT-OFFER-PENDING-001",
+      "destination_checkpoint": "D327-1025-ORSAVEN-OLD-CROWN-WARD-PARTY-REGROUP-NEXT-DECISION-001",
+      "event": {
+        "event_id": "D327-V-REGROUPS-COMPANIONS-HALVESSA-ADMISSION-001",
+        "accepted": true,
+        "evidence": "D327~10:25 player exact 'Regroup.\n\nWhat do we think team?' authorizes courteous conclusion of current audience, ordinary departure together with Mara/Cirren/Fenar and private discussion in a quiet stretch of Old Crown Ward street away from the Veldrake doorway, not an automatic appointment acceptance, trip to Desen, spell, investigation, commitment or expenditure. No V speech invented, no contested exit, no observed follower or eavesdropper; not guarantee of privacy against unknown surveillance. Halvessa remains with her prior offer; Sallow actual notification and Tavosk availability unconfirmed. Cirren independently says 'We have her own words now. All four of us heard them. That ties the purchasing instructions to her personally, but it does not tell us what she knows about Tavosk's payments. I would tell Desen before we go back. Let him decide how best to preserve our testimony and the original papers.' Mara says 'I think we should keep the appointment. She believes we're potential customers, and Sallow is the man who actually handles her arrangements. Let him explain what he can offer. We needn't buy a thing.' Fenar says 'Fenar thinks Master has enough to put the lady in trouble. But if Master wants the man who sells the warnings, Fenar would like to see him. Fenar would rather Desen know where we are going first.' These are companion opinions/recommendations, not binding legal findings or chosen future actions. They know only actual observed documents, public research and Halvessa's statement; no knowledge of hidden patron proposal, actual Tavosk attendance or other crimes. V has not reported statement, agreed a time, returned, hired anyone or agreed illicit commerce. All resource/custody counters unchanged. Await V decision.",
+        "before": "V and companions at Halvessa audience with offered 15:00 Sallow introduction appointment.",
+        "after": "Group privately discusses witnessed admission in quiet street, recommends report and meeting; V next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 63,
+      "chunk_index": 60,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-REPORTS-HALVESSA-ADMISSION-DESEN-001.json",
+      "source_blob": "864341ccd0722b9c74bb0082ff9eaba420058407",
+      "request_id": "PLAY-REC-D327-V-REPORTS-HALVESSA-ADMISSION-DESEN-001",
+      "source_checkpoint": "D327-1025-ORSAVEN-OLD-CROWN-WARD-PARTY-REGROUP-NEXT-DECISION-001",
+      "destination_checkpoint": "D327-1055-ORSAVEN-DESEN-BRIEFED-SALLOW-APPOINTMENT-NEXT-DECISION-001",
+      "event": {
+        "event_id": "D327-V-REPORTS-HALVESSA-ADMISSION-DESEN-001",
+        "accepted": true,
+        "evidence": "D327~10:55 player exact 'Yes' following companions' agreed recommendation to inform Desen first and keep Halvessa's proposed 15:00 appointment. V/Mara/Cirren/Fenar walk together from Old Crown Ward to Western District Watch annex, meet Sgt Rill Desen and report the actual audience and offered Sallow introduction. Ordinary travel and report; new time estimate for ordinary city movement and conversation, no check or new expense. Companions independently confirm Halvessa's exact statement: 'Sallow has standing instructions from me. Some of the goods we buy are landed before assessment. I know the duties are not included in our bills.' They explain her offer to introduce the party through Sallow to Tavosk and proposed 15:00 appointment. Desen records the report and identities of the four firsthand witnesses as a lead to be checked alongside existing evidence, not a sworn deposition, signed V statement, independently authenticated household exhibits or conviction. He advises that if they go back, listen to what Sallow actually offers, avoid promising illegal purchases or revealing evidence, do not attempt arrest, and leave if the meeting becomes unsafe; he will continue official corroboration. No police deputization, covert surveillance, warrant, deployment, arrest, new fee, restitution or recovery of money. Desen now knows the admission and offered appointment, not hidden prep or unobserved facts. V has indicated intent to keep proposed appointment, not actually attended or confirmed Tavosk's presence, agreed to a deal, or chosen intervening activity. Meeting with Desen concluded for now; group together outside annex ~10:55; next decision before 15:00. No resource changes.",
+        "before": "Group regrouped near Veldrake townhouse; Desen not yet informed of Halvessa admission.",
+        "after": "Desen informed of firsthand statement and proposed appointment; V intends to attend later; group outside annex and next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 64,
+      "chunk_index": 61,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-PARTY-STRATEGIZES-SALLOW-MEETING-001.json",
+      "source_blob": "81dbd0ec6e4ffc37a1e714f53d7b06eaf09201d9",
+      "request_id": "PLAY-REC-D327-PARTY-STRATEGIZES-SALLOW-MEETING-001",
+      "source_checkpoint": "D327-1055-ORSAVEN-DESEN-BRIEFED-SALLOW-APPOINTMENT-NEXT-DECISION-001",
+      "destination_checkpoint": "D327-1100-ORSAVEN-PARTY-SALLOW-STRATEGY-DISCUSSED-NEXT-DECISION-001",
+      "event": {
+        "event_id": "D327-PARTY-STRATEGIZES-SALLOW-MEETING-001",
+        "accepted": true,
+        "evidence": "D327~11:00 exact player 'Yea, lets strategize on what we want to say/do/acomplish at the meeting as well' accepts companion suggestion of lunch and initiates actual party strategy discussion before the 15:00 appointment. Group pauses outside the Watch annex for discussion before buying food; no meal ordered, cost, travel to lunch venue, rest, preparation spell or expenditure assumed. Mara recommends using genuine river-holdings business interests as the cover, letting Sallow explain how his arrangements work, asking what Tavosk provides, whether warnings precede inspections and how fees are paid, seeking a direct introduction and ordinary written proposal rather than making a purchase or commitment. She will willingly reinforce genuine commercial context and provide meaningful social Help when eligible, subject to independent agency. Cirren says the important unknown is whether Tavosk personally sells inspection information and whether Sallow can independently corroborate who authorizes and pays for it; advises seeking voluntary firsthand statements or written terms, not exposing seized originals, naming Watch investigation, manufacturing evidence or risking arrest for an unnecessary confession. He offers to remember exact statements and report them later, not to cast magic or guarantee testimony. Fenar suggests keeping someone watching the mood of the room, exiting if things turn hostile, and not threatening anyone; he will remain alert. All four agree to aim for evidence or a reliable direct introduction, not to conclude any actual illicit deal; these are companion recommendations, not V speech, final approved cover wording or binding V tactical actions. V remains free to choose exact approach, whether to order food, attend the meeting or use other means. No new suspect contact, disclosure, action, roll, purchase, contract, or confirmation of Tavosk attendance. Desen remains informed and handles independent corroboration. Time advances only for this short conversation.",
+        "before": "Desen briefed; group outside annex considering lunch and afternoon meeting.",
+        "after": "Companions shared prospective meeting strategy; V next decision pending, no meal expenditure or meeting attendance.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 65,
+      "chunk_index": 62,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-SALLOW-APPOINTMENT-OPENING-001.json",
+      "source_blob": "2cc768698e09d5dd867720d98f818a4a10d31ebf",
+      "request_id": "PLAY-REC-D327-SALLOW-APPOINTMENT-OPENING-001",
+      "source_checkpoint": "D327-1100-ORSAVEN-PARTY-SALLOW-STRATEGY-DISCUSSED-NEXT-DECISION-001",
+      "destination_checkpoint": "D327-1500-ORSAVEN-VELDRAKE-SALLOW-AUDIENCE-OPENING-PENDING-001",
+      "event": {
+        "event_id": "D327-SALLOW-APPOINTMENT-OPENING-001",
+        "accepted": true,
+        "evidence": "D327 player exact 'As far as we need to' in reply to Mara's question how far V is willing to let the prospective associates believe he is interested. V permits maintaining the commercial pretext as needed, not actual illegal commerce, payment, signed undertaking, threats, unrelated V speech, spell use or other expenditure. Mara agrees to maintain the genuine business angle but leave commitments to V. Under V's prior accepted plan to keep the 15:00 appointment, carry routine intervening time and return to Veldrake townhouse; no intervening purchase, lunch charge, ration/feed use, new rest or recovery credited (lunch not resolved). D327~15:00 V/Mara/Cirren/Fenar together arrive at townhouse; routine reception at the previously offered appointment, attendant shows group to a private household business room. Jorveth Sallow, previously publicly identified purchasing agent, is actually present and willing to receive prospective client as directed by Halvessa. First-play visual details: silver-gray hair, well-cut dark coat, sober manner, desk with neatly arranged ledgers. Reference illustration https://www.dndreinkarnated.com/content/images/2023/05/Sebastian-Greycastle---Portrait.png is visual inspiration only, not identity/canon imported from another setting. His principal informed him of V's river interests and desire to meet Tavosk; he does not automatically know Watch investigation, covert office search, evidence custody or exact V knowledge. He opens: 'Her ladyship tells me you have interests upriver, and that you wish to speak with Master Tavosk. Before I arrange anything, tell me what you are looking for. Is it the cost of moving goods, or the difficulties of getting them through the berths?' No actual Tavosk appearance, introduction arranged, private payment disclosure, corroborating statement, written proposal, roll, pledge or deal yet. V controls reply; Mara willing to provide meaningful Help, Cirren listening, Fenar attentive. No active spell or new resource changes.",
+        "before": "D327~11:00 party discussed afternoon strategy; V stance pending.",
+        "after": "V authorizes maintaining pretext as needed; at 15:00 Sallow receives party and asks purpose; V reply pending, no expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 66,
+      "chunk_index": 63,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-SALLOW-COMMERCIAL-PROBE-REFERRAL-001.json",
+      "source_blob": "0b8203ff9583796843656ed632ed13ca24f9ed17",
+      "request_id": "PLAY-REC-D327-SALLOW-COMMERCIAL-PROBE-REFERRAL-001",
+      "source_checkpoint": "D327-1500-ORSAVEN-VELDRAKE-SALLOW-AUDIENCE-OPENING-PENDING-001",
+      "destination_checkpoint": "D327-1506-ORSAVEN-SALLOW-ADMISSION-REFERRAL-RECEIVED-PENDING-001",
+      "event": {
+        "event_id": "D327-SALLOW-COMMERCIAL-PROBE-REFERRAL-001",
+        "accepted": true,
+        "evidence": "D327~15:06 exact player 'Follow the plan as do the asks that Mara laid out, try to get him talking' delegates the specific agreed commercial inquiry wording, not purchase, payment, contract, accusation, arrest, exposure of Watch evidence, additional V feature expenditure or unrelated choices. V asks how Lady Halvessa's arrangements work, whether Tavosk provides advance inspection notice, how services are paid, whether directly or through Sallow, and for a proposal for his river holdings. Mara willingly provides meaningful Help by reinforcing actual Blackthorn and river property freight interests, saying 'A delayed shipment can cost us a day's work at the mills. Predictability is what we're after.' Standing Day173 proactive Help. Predeclared Deception+10, advantage d20 faces7,13 take13+10=23, DC17 candid explanation and DC22 concrete terms or direct introduction both met; user-visible Python receipt batch f796d2f21dd7e1f8e6837b2e3657c6f9, no Knack/Past Life/other feature spent. Sallow accepts genuine business context as credible and speaks within his own purchasing role: 'I tell the route broker what the household needs. He arranges the consignments so that certain goods are landed before assessment. Her ladyship approves that arrangement. I issue the purchasing instructions, and our bills do not include the assessed duties.' On Tavosk: 'His usefulness is knowing when berth inspections are likely to occur before the carriers are told, and pressing for more favorable declaration arrangements. The route broker handles the payments on our existing arrangement. If you want something of your own, you should discuss his fee with him directly. I cannot quote on his behalf.' This is newly played firsthand Sallow statement regarding own instructions, household practice and understanding of brokerage; corroborates V's existing notes and Halvessa's admission, does not prove Sallow personally witnessed a specific Tavosk payment, knows its exact amount, knows murders, or that a public exemption was enacted. Asked for terms, Sallow declines to bind Tavosk or quote his fees and instead voluntarily writes and signs a nonbinding referral on household stationery: 'Master Tavosk — Lord Vaishnavi has interests in upriver freight and would welcome a discussion of advance inspection notices and declaration arrangements. I commend him to your attention. Jorveth Sallow, for House Veldrake.' Sallow offers the original signed note to V and says 'Take this to his petition office in the Exchange district. He can discuss the terms with you himself.' V accepts custody of offered nonbinding referral within explicit agreed plan to obtain written material/direct introduction; no signature or agreement by V, payment, illegal order, actual Tavosk appointment or guaranteed availability. Sallow remains in room and expects a response; Cirren/Fenar/Mara all hear exchange. Desen not yet informed of this new statement or note. No other resource, custody, movement or clock changes beyond conversation time. Await V's next decision.",
+        "before": "15:00 Sallow asks what V is looking for; no Sallow testimony or referral.",
+        "after": "15:06 successful Deception23; Sallow firsthand purchasing admission and explanation of broker/Tavosk roles; signed nonbinding referral in V custody; no transaction or feature spent; V reply pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 67,
+      "chunk_index": 64,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-SALLOW-OTHER-TRADE-CONTACTS-HARTHVALE-001.json",
+      "source_blob": "ffbead3debb80828f60246eca7c0d7241cd5462f",
+      "request_id": "PLAY-REC-D327-SALLOW-OTHER-TRADE-CONTACTS-HARTHVALE-001",
+      "source_checkpoint": "D327-1506-ORSAVEN-SALLOW-ADMISSION-REFERRAL-RECEIVED-PENDING-001",
+      "destination_checkpoint": "D327-1509-ORSAVEN-SALLOW-HARTHVALE-CONTACT-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D327-SALLOW-OTHER-TRADE-CONTACTS-HARTHVALE-001",
+        "accepted": true,
+        "evidence": "D327~15:09 exact player 'Who else does this? I am sure there are even more opportunies available that I didnt think of before, now that is has opened my eyes' continues commercial pretext and asks a distinct sensitive question about other participants and business scope, not a pledge, payment or actual illegal transaction. Mara willingly Helps by saying 'We have more than one kind of cargo to consider. It would be useful to know who is worth speaking to.' Predeclared Deception+10 with advantage, DC18 candid information about other arrangements, DC23 concrete additional contact Sallow actually knows. Actual visible Python receipt 3ad6f2ef774d7102534de13e7f2ca86e, faces2,19; 19+10=29 meets both. No limited features or other dice. Sallow voluntarily identifies existing syndicate chair role, not new leader/faction: Demeric Harthvale, former freight factor and head of the three trading households sharing the joint freight account, whom Sallow knows in his own purchasing capacity. Name newly assigned in play after exact and component repository code searches Demeric Harthvale/Harthvale/Demeric each returned no matches. Fixed source prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516; three-household association, chair, broker, limited independent clients and legitimate trade unchanged. Sallow distinguishes commercial coordination from knowledge of each customer's unlawful conduct. He says 'There are three trading households that operate together under a joint freight account. Demeric Harthvale is the man who heads their association. The broker works on their behalf. They can offer much more than inspection notices: reliable space on cargo boats, preferred access to imported goods, and arrangements for regular customers. I deal with them for my lady's purchases. I can't tell you what every other customer knows, and I don't make a habit of discussing their accounts.' He offers a concrete next route: 'If you are interested in the supply side as well as Tavosk's services, I can ask the broker to introduce you to Harthvale. He's the man I would speak with about a larger arrangement.' No actual message, appointment, proposal, deal, second note, payment, guaranteed availability, new participant or unrelated criminal conspiracy. No named unrelated customer established as criminal. No claim of any other specific offense, murder connection or wider network beyond actual disclosure. V/Mara/Cirren/Fenar hear this; Watch not yet informed. V retains earlier Sallow signed referral to Tavosk and handwritten notes. V next choice pending in Sallow office; no resource/custody change.",
+        "before": "Sallow gave Tavosk referral; V asks who else participates and about further opportunities.",
+        "after": "Successful Deception29, Sallow identifies association head Harthvale, describes trade scope and offers mediated introduction; V decision pending, no additional resources spent.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "prep/dm-only/dm-ferry-setup.md"
+        ]
+      }
+    },
+    {
+      "sequence": 68,
+      "chunk_index": 65,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-ACCEPTS-SALLOW-HARTHVALE-INTRODUCTION-001.json",
+      "source_blob": "8e6de18910f43044779c75f67e7e373ce18a8d7f",
+      "request_id": "PLAY-REC-D327-V-ACCEPTS-SALLOW-HARTHVALE-INTRODUCTION-001",
+      "source_checkpoint": "D327-1509-ORSAVEN-SALLOW-HARTHVALE-CONTACT-OFFER-PENDING-001",
+      "destination_checkpoint": "D327-1510-ORSAVEN-SALLOW-HARTHVALE-REFERRAL-ACCEPTED-CONTACT-PENDING-001",
+      "event": {
+        "event_id": "D327-V-ACCEPTS-SALLOW-HARTHVALE-INTRODUCTION-001",
+        "accepted": true,
+        "evidence": "D327~15:10 exact player 'That would be lovely' accepts Sallow's offer to ask the route broker for an introduction to Demeric Harthvale, not an actual meeting, purchase, investment, payment, illegal contract, disclosure of evidence, or promise to use the service. Sallow willingly agrees to send word to the broker requesting a commercial introduction and asks where he should send the reply: 'Very good. I'll ask the broker to speak with Harthvale on your behalf. Where shall I send word once I have an answer?' This is an accepted ordinary NPC intention, not actual dispatch, receipt, Harthvale's agreement or verified availability. No need for another contested check because prior successful Deception29 obtained the offer. V/Mara/Cirren/Fenar remain in same business room; V controls whether and what contact address to provide. Existing Tavosk letter remains V-held. Desen has not been told of afternoon findings. No other change except brief elapsed dialogue.",
+        "before": "Sallow offers to ask broker for introduction to Harthvale.",
+        "after": "V accepts; Sallow intends to request introduction and asks reply destination; V response pending. No dispatch or confirmed appointment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 69,
+      "chunk_index": 66,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-DESIGNATES-COPPER-HART-HARTHVALE-REPLY-001.json",
+      "source_blob": "0c02f041ae7b6fb4f7f8df33cbd0696a1090d162",
+      "request_id": "PLAY-REC-D327-V-DESIGNATES-COPPER-HART-HARTHVALE-REPLY-001",
+      "source_checkpoint": "D327-1510-ORSAVEN-SALLOW-HARTHVALE-REFERRAL-ACCEPTED-CONTACT-PENDING-001",
+      "destination_checkpoint": "D327-1511-ORSAVEN-SALLOW-COPPER-HART-REPLY-ADDRESS-AUDIENCE-END-PENDING-001",
+      "event": {
+        "event_id": "D327-V-DESIGNATES-COPPER-HART-HARTHVALE-REPLY-001",
+        "accepted": true,
+        "evidence": "D327~15:11 exact player 'the copper hart' answers Sallow's question where to send word about the proposed broker-mediated introduction to Demeric Harthvale. V authorizes use of the Copper Hart as reply destination for this specific correspondence, not a purchase, fee, contract, meeting attendance, disclosure of evidence, or other activity. Sallow notes the address and says he will send word there when he has an answer; he wishes the party well and signals the ordinary conclusion of the business audience. No actual message dispatch, broker response, Harthvale agreement, meeting time, new attendee or guaranteed reply established yet. V/Mara/Cirren/Fenar remain in the business room at the end of audience, free to depart or speak further; no V movement, Watch report or other choice assumed. Existing signed Tavosk referral and handwritten notes remain V-held; no new check, feature use, resource or custody change apart from Sallow learning the reply destination.",
+        "before": "Sallow asks where to send word about possible Harthvale introduction.",
+        "after": "Copper Hart designated and acknowledged; audience concludes, V departure/next action pending, dispatch and meeting unconfirmed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 70,
+      "chunk_index": 67,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-PETITION-OFFICE-AUDIENCE-OPENING-001.json",
+      "source_blob": "96da6903432ab79412ce11fa4c9bd78ba8d79f73",
+      "request_id": "PLAY-REC-D327-V-TAVOSK-PETITION-OFFICE-AUDIENCE-OPENING-001",
+      "source_checkpoint": "D327-1511-ORSAVEN-SALLOW-COPPER-HART-REPLY-ADDRESS-AUDIENCE-END-PENDING-001",
+      "destination_checkpoint": "D327-1535-ORSAVEN-EXCHANGE-TAVOSK-AUDIENCE-OPENING-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-PETITION-OFFICE-AUDIENCE-OPENING-001",
+        "accepted": true,
+        "evidence": "D327~15:35 exact player 'Lets pay him a vist' authorizes leaving completed Sallow audience and visiting Noldren Tavosk's known public petition office in Orsaven Exchange district. Ordinary walk together V/Mara/Cirren/Fenar, no new fee, check or rest. Actual first-play office availability: Tavosk is receiving ordinary commercial callers this afternoon; party gives routine introduction and presents Sallow's signed letter for inspection without surrendering custody. Tavosk reads it and returns it to V, admits group for ordinary commercial discussion. Newly adjudicated scene: Exchange corridor busy with petitioners, office tall windows, dark wood desk, orderly folded petitions; Tavosk a well-dressed middle-aged man with swept brown hair, blue coat with copper-toned embroidery, composed practiced courtesy (visual references https://i.pinimg.com/originals/4d/09/5f/4d095f3872e08db2dae9715966501950.jpg and https://forumcontent.paradoxplaza.com/public/1189477/_d5a701e7-2ee5-4d62-9779-2fc7c23ea8c6.jpeg as inspiration only). He knows his own petition work, paid inspection-warning arrangements and relevant contacts as fixed in prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516; he sees a credible referral and knows V's stated commercial interests, not automatically the covert investigation, Watch exhibits, Halvessa/Sallow exact admissions or the earlier missing acknowledgement. Tavosk opens: 'Sallow does not often send me new clients himself. I understand you have freight interests upriver. Tell me, my lord: are you looking for a change to the rules, or something that would help your carriers in the meantime?' No actual disclosure of illicit fee, concrete advance warning arrangement, confession, agreement, payment, or new V speech beyond ordinary presentation; no disputed concession attempted yet. Mara is available to reinforce genuine commercial pretext, Cirren listening, Fenar attentive. Harthvale introduction request still pending; no actual dispatch/receipt established. Desen not yet informed of afternoon findings. V controls next reply.",
+        "before": "15:11 end of Sallow audience, V holds signed Tavosk referral, no Tavosk audience.",
+        "after": "15:35 group received in Tavosk office; referral shown and returned; Tavosk asks V's objective, reply pending. No expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 71,
+      "chunk_index": 68,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-BELOW-RULES-PROBE-KNACK-PENDING-001.json",
+      "source_blob": "c0ef5ceeda8b59a55869fd9566024de69d991770",
+      "request_id": "PLAY-REC-D327-V-TAVOSK-BELOW-RULES-PROBE-KNACK-PENDING-001",
+      "source_checkpoint": "D327-1535-ORSAVEN-EXCHANGE-TAVOSK-AUDIENCE-OPENING-PENDING-001",
+      "destination_checkpoint": "D327-1536-ORSAVEN-TAVOSK-BELOW-RULES-PROBE-KNACK-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-BELOW-RULES-PROBE-KNACK-PENDING-001",
+        "accepted": true,
+        "evidence": "D327~15:36 exact player 'I am looking to be below the rule, so under that the rules are not even there' continues the commercial pretext as a veiled inquiry about avoiding inspection requirements, not a purchase, agreement, fee, exposure of evidence or actual unlawful shipment. Mara willingly Helps by grounding the implication in genuine freight interests: 'We would rather have predictable arrangements than spend our days petitioning for exceptions.' Standing Day173 proactive Help; predeclared Deception+10 (CHA3+expertise6+Luckstone1), advantage, DC18 acknowledgement of private services and DC23 concrete offer. Actual user-visible Python secrets receipt batch 7e0a2d9b84d457fc342c3bee0c574b0a faces6,3; take6+10=16, initial failure by2. Pause before adjudicating final NPC disclosure for eligible Psi-Bolstered Knack d6 (needs2+ for18; cannot reach23 alone), Knowledge from a Past Life also available if V specifically authorizes. No feature expenditure yet, no second d20 or new check. Tavosk considers implication without yet giving an answer; no finalized refusal, confession, offer, suspicion of Watch investigation, hostility, or new commitment. V controls feature use; standing dice delegation does not authorize spending. All party counters and custody unchanged. Await V choice.",
+        "before": "Tavosk asks what V wants; no probe roll.",
+        "after": "V veiled probe with Mara Help initially16/DC18 and23; pending eligible feature choice; final answer not resolved; counters unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 72,
+      "chunk_index": 69,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001.json",
+      "source_blob": "1031a0ff434e693661dea10d98fe9ab98a845e25",
+      "request_id": "PLAY-REC-D327-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001",
+      "source_checkpoint": "D327-1536-ORSAVEN-TAVOSK-BELOW-RULES-PROBE-KNACK-PENDING-001",
+      "destination_checkpoint": "D327-1536-ORSAVEN-TAVOSK-PRIVATE-SERVICE-ADMISSION-CARGO-QUESTION-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001",
+        "accepted": true,
+        "evidence": "D327~15:36 exact player 'Knack first, past if necessary' authorizes ordered conditional feature use on same pending Deception16 (advantage6/3+10), DC18 acknowledgment of private services and DC23 concrete offer. Before rolling DM explicitly set stronger concrete offer as desired threshold for Past Life conditional use; Knack cannot alone reach23. Actual user-visible Python secrets receipt 76802df5e54a5566072503ef9d1e37c5: Knack d6 face3 raises16→19, turns failed proficient check into success at DC18, spend Psi die4/6→3/6. Past Life d6 face2 raises19→21, below DC23, consume PastLife2/3→1/3. No new d20, no additional features. Final21 meets DC18 but not DC23. Tavosk elects to acknowledge his own paid private inspection-information service in general terms: 'There are people who pay me privately for information before the berth inspections are announced. Knowing what is coming gives a carrier time to make his own arrangements.' He distinguishes this from changing the law, then declines to offer specific fees or terms until he understands V's actual cargo and commercial needs: 'But before I discuss terms with you, I would need to know what sort of business you intend to bring me.' This is a voluntary firsthand admission consistent with fixed delegate role; no specific named payer or payment amount, confirmed future inspection, illegal agreement, document, guarantee of immunity, or new appointment disclosed. V, Mara, Cirren and Fenar hear it firsthand; Desen not yet informed of afternoon statements. V has made no actual commercial commitment or revealed Watch evidence. Await V response in same office. No other resource, clock or custody changes.",
+        "before": "Pending Deception16/DC18,23; Psi4/6 PastLife2/3.",
+        "after": "Final21 meets18 not23; Psi3/6 PastLife1/3. Tavosk admits paid advance information in general terms and asks intended business before offering terms.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 73,
+      "chunk_index": 70,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-RIVER-HOLDINGS-INITIAL-FEE-OFFER-001.json",
+      "source_blob": "a04490ae46528a8f227a8f729987a780bf249c13",
+      "request_id": "PLAY-REC-D327-TAVOSK-RIVER-HOLDINGS-INITIAL-FEE-OFFER-001",
+      "source_checkpoint": "D327-1536-ORSAVEN-TAVOSK-PRIVATE-SERVICE-ADMISSION-CARGO-QUESTION-PENDING-001",
+      "destination_checkpoint": "D327-1538-ORSAVEN-TAVOSK-INITIAL-PRIVATE-FEE-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D327-TAVOSK-RIVER-HOLDINGS-INITIAL-FEE-OFFER-001",
+        "accepted": true,
+        "evidence": "D327~15:38 exact player 'I own a large part of a river’s shipping route and security… I think you can imagine the possibilites' continues V's commercial pretext, not an undertaking to commit crime, payment or quantified assertion of actual market control. Mara independently grounds the claim in genuine holdings: 'We have a mill and a private berth, and interests in a bargeyard and a fort. We are interested in what moves along the river as well as what passes through our own hands.' No assertion of monopoly, actual traffic volumes, unverified operating status or authority over public inspections. Tavosk recognizes the potential for a repeat customer and responds voluntarily within his already acknowledged private service, clarifying that he has useful contacts concerning Orsaven berth inspections, not authority over the entire river, and proposes a limited initial fee: 'For a first advance notice concerning an Orsaven berth inspection, six gold pieces. If you want a continuing arrangement, we can discuss that once I understand the traffic you expect.' This is a new prospective offer adjudicated from his own commercial incentives, grounded in the already observed D320 6gp and D323 8gp information-payment precedents; not a retroactive fee schedule, confirmed future inspection, promised immunity, receipt, agreement, specific existing client or guarantee. His earlier partial success remains intact; the offer follows V providing new business context and Mara's truthful clarification, not a reroll or retroactive DC23 success. No contested concession/check needed for the NPC to quote his own tentative terms after his prior admission; no payment, cargo order, signature, unlawful shipment, actual inspection warning or additional disclosure by V. Cirren/Fenar/Mara hear Tavosk personally offer a price. V chooses response, no additional spending or time beyond brief dialogue.",
+        "before": "Tavosk acknowledges private payments for warnings, asks business context; V reply pending.",
+        "after": "V supplies business context; Tavosk quotes tentative initial 6gp private warning fee; V reply pending, no expenditure or deal.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 74,
+      "chunk_index": 71,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-INITIAL-FEE-AGREEABLE-PAYMENT-PENDING-001.json",
+      "source_blob": "9f955d8b21eadfd1d211591126732b2552e11f75",
+      "request_id": "PLAY-REC-D327-V-TAVOSK-INITIAL-FEE-AGREEABLE-PAYMENT-PENDING-001",
+      "source_checkpoint": "D327-1538-ORSAVEN-TAVOSK-INITIAL-PRIVATE-FEE-OFFER-PENDING-001",
+      "destination_checkpoint": "D327-1539-ORSAVEN-TAVOSK-FEE-AGREEABLE-COMMISSION-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-INITIAL-FEE-AGREEABLE-PAYMENT-PENDING-001",
+        "accepted": true,
+        "evidence": "D327~15:39 exact player 'That sounds agreeable' expresses approval of Tavosk's tentative 6gp first-notice price. It does not explicitly authorize handing over coins, ordering a particular warning, actual shipment, signature, or continuing commitment. Tavosk interprets V as an interested prospective client, says 'Good. Six gold for the first notice, then. Would you like to commission it now, or shall we wait until you have a consignment in mind?' He is willing to proceed on a separate actual instruction and payment, but no payment received, service commissioned, inspection identified, warning delivered, or document created. V controls consequential spending; stop before it. Mara, Cirren and Fenar hear the exchange. No check, feature use, new disclosure of Watch evidence, new actor or Harthvale reply. All counters and custody unchanged.",
+        "before": "Tavosk quoted tentative 6gp first notice; V reply pending.",
+        "after": "V indicates price agreeable; Tavosk invites separate commission decision; no spending or service ordered.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 75,
+      "chunk_index": 72,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-COMMISSIONS-TAVOSK-FIRST-NOTICE-6GP-001.json",
+      "source_blob": "e056ae7cc2113a7ad0a02c91a770e5b4bcf3670a",
+      "request_id": "PLAY-REC-D327-V-COMMISSIONS-TAVOSK-FIRST-NOTICE-6GP-001",
+      "source_checkpoint": "D327-1539-ORSAVEN-TAVOSK-FEE-AGREEABLE-COMMISSION-PENDING-001",
+      "destination_checkpoint": "D327-1540-ORSAVEN-TAVOSK-FIRST-NOTICE-COMMISSIONED-DELIVERY-ADDRESS-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-FIRST-NOTICE-6GP-PAYMENT-001",
+        "accepted": true,
+        "evidence": "D327~15:40 exact player 'Now' answers Tavosk's explicit question whether to commission the first advance inspection notice now or wait for a consignment, following V's approval of the quoted6gp price. Authorizes this specific commission and payment only. V pays Tavosk6gp from personal purse2047gp8sp6cp→2041gp8sp6cp, no additional fees, continuing agreement, consignment, false declaration, shipment or signature. Tavosk accepts the six gold pieces and confirms he will provide the first advance notice concerning an Orsaven berth inspection when he obtains it. He voluntarily issues a brief signed receipt, 'Received six gold pieces from Lord Vaishnavi for commercial information. Noldren Tavosk.' Generic wording does not itself identify confidential inspection information; all three companions witnessed the actual context and payment. Receipt offered and V retains it as ordinary transaction custody. Tavosk asks where he should deliver the notice. No inspection date, actual warning, completed service, delivery address, new payer identity, immunity, fee schedule or future result established. Cirren's earlier advice against commitment remains his own view; he observes this transaction without endorsing it. No additional roll or feature expenditure. Desen has not yet learned the afternoon developments or payment. Await V reply.",
+        "before": "Purse2047gp8sp6cp; prospective first-notice commission6gp not yet authorized or paid.",
+        "after": "Purse2041gp8sp6cp;6gp paid to Tavosk for first advance notice, service pending; V holds signed generic receipt, delivery address pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 76,
+      "chunk_index": 73,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-NOTICE-COPPER-HART-DELIVERY-001.json",
+      "source_blob": "c390a032c6df178a3f347ac7de1c0ff64b955846",
+      "request_id": "PLAY-REC-D327-V-TAVOSK-NOTICE-COPPER-HART-DELIVERY-001",
+      "source_checkpoint": "D327-1540-ORSAVEN-TAVOSK-FIRST-NOTICE-COMMISSIONED-DELIVERY-ADDRESS-PENDING-001",
+      "destination_checkpoint": "D327-1541-ORSAVEN-TAVOSK-NOTICE-COPPER-HART-AUDIENCE-END-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-NOTICE-COPPER-HART-DELIVERY-001",
+        "accepted": true,
+        "evidence": "Day327~15:41 exact player 'The Copper Hart' specifies delivery destination for the already paid one-time Tavosk advance-notice service. Tavosk notes the inn and agrees to have word sent there when information becomes available. This is a delivery instruction only; no specific inspection identified, actual notice dispatched/received, further payment, shipment, declaration, continuing contract, or departure authorized. Tavosk courteously signals the audience can conclude. Mara, Cirren and Fenar witness the exchange. No dice or resource changes. V remains in Tavosk's office with companions; V determines next action.",
+        "before": "Paid first-notice commission; delivery destination pending.",
+        "after": "Copper Hart designated and acknowledged; service still pending; V chooses next action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 77,
+      "chunk_index": 74,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-UNDERGROUND-GOODS-INQUIRY-001.json",
+      "source_blob": "06ddca489fdb3cc58e2632247bf1ec97f782bc74",
+      "request_id": "PLAY-REC-D327-V-TAVOSK-UNDERGROUND-GOODS-INQUIRY-001",
+      "source_checkpoint": "D327-1541-ORSAVEN-TAVOSK-NOTICE-COPPER-HART-AUDIENCE-END-PENDING-001",
+      "destination_checkpoint": "D327-1542-ORSAVEN-TAVOSK-UNDERGROUND-GOODS-CLARIFICATION-PENDING-001",
+      "event": {
+        "event_id": "D327-V-TAVOSK-UNDERGROUND-GOODS-INQUIRY-001",
+        "accepted": true,
+        "evidence": "D327~15:42 exact player 'One last thing… do you have any connections that can produce or receive some more… underground goods?' asks Tavosk about potentially illicit goods beyond existing undeclared imports. No particular commodity, unlawful purchase, payment, threat, commitment, or new disclosure of Watch evidence authorized. Tavosk distinguishes his known commercial role and existing freight contacts from trade in prohibited goods; he says 'If you mean goods that have not been declared, Sallow and the freight association can put you in touch with the right people. If you mean goods that are unlawful even with the duties paid, that is a rather different question. What manner of goods did you have in mind?' He does not volunteer new names, claim knowledge of unrelated criminal operations, or guarantee any production or supply contact. Mara remains available to provide meaningful Help if a specific contested social concession is sought; no new check before clarification of the actual desired inquiry. Cirren and Fenar hear the exchange. No movement, resource, custody or commitment changes beyond brief dialogue. Prior paid advance-notice commission and Harthvale introduction request remain pending. V reply pending.",
+        "before": "Tavosk audience ready to conclude; V next action pending.",
+        "after": "V asks about underground goods; Tavosk asks whether undeclared or prohibited goods and what commodity; V reply pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 78,
+      "chunk_index": 75,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-UNDOCUMENTED-CARGO-ROLE-LIMITS-001.json",
+      "source_blob": "be3426a4cc9c9abc44dc8e512c01dc49d26fbce3",
+      "request_id": "PLAY-REC-D327-TAVOSK-UNDOCUMENTED-CARGO-ROLE-LIMITS-001",
+      "source_checkpoint": "D327-1542-ORSAVEN-TAVOSK-UNDERGROUND-GOODS-CLARIFICATION-PENDING-001",
+      "destination_checkpoint": "D327-1543-ORSAVEN-TAVOSK-UNDERGROUND-INQUIRY-ROLE-LIMITS-NEXT-ACTION-001",
+      "event": {
+        "event_id": "D327-TAVOSK-UNDOCUMENTED-CARGO-ROLE-LIMITS-001",
+        "accepted": true,
+        "evidence": "Day327~15:43 exact player 'I am looking to expand my business to much more lucretive offerings, things that may not be accepted by official routes' explains broad commercial pretext but specifies no commodity, actual purchase, payment, arrangement, or admission of wrongdoing. Tavosk considers it, then draws a boundary around his own service. 'Then you are looking for a trading partner rather than a petition representative. I sell information. I don't arrange the purchase or sale of merchandise. Harthvale and his broker deal with freight. They would be better placed to tell you what business they are prepared to accept. I cannot speak for them.' This is a voluntary response within his established knowledge and role, not a new concession, evidence of specific prohibited cargo, claim that the association trades anything beyond established undeclared imports, or an introduction to an unrelated criminal enterprise. He declines to recommend a producer or buyer of unspecified prohibited goods and does not demand further explanation. No new roll is warranted for this ordinary statement of his own limits; prior admitted service, fee and paid commission remain unchanged. Mara/Cirren/Fenar hear the answer. No new suspicion of Watch investigation established, threat, expenditure, message, appointment, movement or custody change. V controls next action in Tavosk's office.",
+        "before": "Tavosk asks what kind of underground goods V means.",
+        "after": "V supplies broad purpose; Tavosk declines to name new producers/buyers and refers to known freight association as better placed to discuss business, without guaranteeing any prohibited trade. Next V action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 79,
+      "chunk_index": 76,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-REGROUPS-AFTER-TAVOSK-ASSESSMENT-001.json",
+      "source_blob": "02f06d97546d89e7629de5344b967fdf81a04128",
+      "request_id": "PLAY-REC-D327-V-REGROUPS-AFTER-TAVOSK-ASSESSMENT-001",
+      "source_checkpoint": "D327-1543-ORSAVEN-TAVOSK-UNDERGROUND-INQUIRY-ROLE-LIMITS-NEXT-ACTION-001",
+      "destination_checkpoint": "D327-1548-ORSAVEN-EXCHANGE-PARTY-REGROUP-ASSESSMENT-PENDING-001",
+      "event": {
+        "event_id": "D327-V-REGROUPS-AFTER-TAVOSK-ASSESSMENT-001",
+        "accepted": true,
+        "evidence": "Day327~15:48 exact player 'Understood, thank you.\n\nRegroup and assess situation' thanks Tavosk, authorizes ordinary departure from completed audience and private party discussion along quieter Exchange district side street. No contested exit, no observed follower, no guarantee against unseen surveillance. No new V dialogue beyond explicit words, payment, Watch visit, appointment, magic, or further investigation. Mara independently assesses that they have corroborating personal admissions from Halvessa and Sallow about undeclared household purchases, Sallow's account of broker/Tavosk roles, Harthvale identification as freight association head, and Tavosk's own paid warning offer and accepted6gp commission. She says 'We have gone from a case of lace to an actual commercial arrangement, and the people who make it work. Harthvale is the missing conversation, not a conviction.' Cirren says 'The receipt is deliberately vague, but we all heard what the six gold bought. Desen needs to hear that, and see both papers. He told us not to commit to anything; we should be completely candid about the payment. I would rather let him decide whether we need to wait for the notice or whether he has enough to act.' Cirren distinguishes actual firsthand admissions from legal corroboration and does not promise warrant or arrest. Fenar says 'Master, Fenar wants to know whether these people are involved with the killings, or whether they just make their money off the boats. Fenar does not want us accusing the wrong people.' No new murder link or specific prohibited cargo established. Mara suggests leaving both pending correspondence channels open at Copper Hart while reporting actual afternoon evidence to Desen; no automatic return to inn, report, notice delivery, message dispatch, Harthvale appointment, or resource change. All four remain together near Exchange. V next decision pending.",
+        "before": "Tavosk concludes audience; V next action pending.",
+        "after": "V and companions regroup outside, assess afternoon evidence and recommend reporting to Desen, await V next action; no new payment or other commitment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 80,
+      "chunk_index": 77,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-PARTY-ADVISES-HARTHVALE-APPROACH-001.json",
+      "source_blob": "77f922086d1c1319a8b95ef388474f1758eeec8c",
+      "request_id": "PLAY-REC-D327-PARTY-ADVISES-HARTHVALE-APPROACH-001",
+      "source_checkpoint": "D327-1548-ORSAVEN-EXCHANGE-PARTY-REGROUP-ASSESSMENT-PENDING-001",
+      "destination_checkpoint": "D327-1549-ORSAVEN-EXCHANGE-HARTHVALE-ADVICE-NEXT-ACTION-001",
+      "event": {
+        "event_id": "D327-PARTY-ADVISES-HARTHVALE-APPROACH-001",
+        "accepted": true,
+        "evidence": "Day327~15:49 exact player 'Demeric Harthvale… what to do about him?' asks companions for advice during the ongoing regroup in the Exchange district. Mara advises accepting the already requested introduction if offered, without sending another request or promising a deal; letting Harthvale explain what the association actually offers and whether he directs the broker or authorizes payments, and seeking a written proposal if voluntarily offered. Cirren advises first briefing Desen with the afternoon evidence, allowing him to determine whether an additional meeting is necessary and whether official intervention is justified; Harthvale's leadership and commercial association alone do not establish criminal knowledge, involvement in killings, or responsibility for every member's conduct. Fenar advises finding out whether Harthvale uses threats or violence against crews and witnesses, and not confronting him without a concrete reason. These are independent companion recommendations from actual player-known information, not new discoveries or commitments. No report, invitation received, meeting scheduled, new inquiry, surveillance, agreement, payment, or dice. All party counters, pending correspondence and custody unchanged. V chooses next action.",
+        "before": "Group regrouped in Exchange side street; V next action pending.",
+        "after": "Companions discuss approach to Harthvale, recommend brief Desen and preserve pending invitation; V next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 81,
+      "chunk_index": 78,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-BRIEFS-DESEN-SALLOW-TAVOSK-HARTHVALE-001.json",
+      "source_blob": "06454e016db5835dcf63d4e12ea501ad4d587e0f",
+      "request_id": "PLAY-REC-D327-V-BRIEFS-DESEN-SALLOW-TAVOSK-HARTHVALE-001",
+      "source_checkpoint": "D327-1549-ORSAVEN-EXCHANGE-HARTHVALE-ADVICE-NEXT-ACTION-001",
+      "destination_checkpoint": "D327-1615-ORSAVEN-DESEN-AFTERNOON-BRIEF-COPIES-PENDING-001",
+      "event": {
+        "event_id": "D327-V-BRIEFS-DESEN-SALLOW-TAVOSK-HARTHVALE-001",
+        "accepted": true,
+        "evidence": "Day327~16:15 exact player 'Yeah' in response to Cirren's recommendation to brief Desen first about the afternoon findings and Harthvale approach. V/Mara/Cirren/Fenar make ordinary walk together to established Western District Watch annex, meet Sgt Rill Desen and provide candid factual report of Sallow's personal admissions, signed referral, Harthvale's identification as head of the joint freight association and pending introduction request, Tavosk's personal acknowledgment and six-gold offer, actual V payment and generic signed receipt, and pending Copper Hart delivery of a single advance inspection notice. All three companions independently confirm witnessed statements and transaction; no fabricated V quotations or sworn deposition, no new roll, spending, promise, arrest, legal immunity or transfer of original documents. V retains Sallow referral and Tavosk receipt and handwritten notes. Desen records report, acknowledges payment went beyond his earlier advice, says 'You've given me something I can take to the customs examiner. No more money changes hands without talking to me first. If the notice comes, preserve it. As for Harthvale, I want to know what he personally authorized, not simply whose name is on the account.' He will use available evidence to seek appropriate authority for securing records and corroborating the warnings, not wait idly for V or guarantee a warrant, seizure or arrest. He asks to make faithful copies of the two new papers, allowing V to retain originals because Sallow referral may still have utility. No copying or surrender yet; V decides consent. Desen now knows actual afternoon facts and paid commission, not hidden prep or any confirmed additional contraband/murder involvement. Harthvale invitation and advance warning still pending; no actual receipt of either. All resources unchanged except elapsed ordinary time. Await V response.",
+        "before": "Group regrouped in Exchange; Desen unaware of afternoon findings; V next action pending.",
+        "after": "Desen fully briefed on actual afternoon facts including6gp payment, requests permission to copy two papers; no copy or transfer yet; V next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 82,
+      "chunk_index": 79,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-ASKS-DESEN-HARTHVALE-NEXT-STEP-001.json",
+      "source_blob": "64bb54dec612cc5f40435d0ee70cbdba82bd551d",
+      "request_id": "PLAY-REC-D327-V-ASKS-DESEN-HARTHVALE-NEXT-STEP-001",
+      "source_checkpoint": "D327-1615-ORSAVEN-DESEN-AFTERNOON-BRIEF-COPIES-PENDING-001",
+      "destination_checkpoint": "D327-1616-ORSAVEN-DESEN-HARTHVALE-NEXT-STEP-ADVICE-PENDING-001",
+      "event": {
+        "event_id": "D327-V-ASKS-DESEN-HARTHVALE-NEXT-STEP-001",
+        "accepted": true,
+        "evidence": "Day327~16:16 exact player 'What the next step? How do we get Demeric Harthvale?' asks Sgt Rill Desen for practical next steps while still in the Watch annex. Desen advises using the already offered Sallow-to-broker introduction and waiting at Copper Hart for actual correspondence rather than publicly confronting Harthvale or duplicating requests. He suggests allowing until tomorrow morning for an answer; if none arrives, V can follow up with Sallow or the known route broker as a prospective customer, while Desen independently pursues legitimate corroboration of the association's records and authority to secure evidence. He advises seeking Harthvale's own explanation of his authority over the broker, the paid inspection-information arrangement and actual goods traded; if offered, preserve written terms without making further payments or commitments. Harthvale's association leadership does not establish knowing participation, coercion or murder involvement; no guarantee of arrest, warrant, meeting, dispatch, reply or new discovery. Desen says he does not need the party to solve everything before he acts on the evidence they have. These are prospective NPC recommendations, not V's acceptance, an actual waiting period, official investigation outcome or a new promise by a suspect. Desen's preceding request to copy Sallow's referral and Tavosk's receipt remains unanswered; original papers remain V-held. No roll, payment, resource or custody change, no departure. V chooses next action.",
+        "before": "Desen fully briefed; requests permission to copy two new papers.",
+        "after": "Desen advises awaiting existing introduction and pursuing firsthand corroboration if actual meeting occurs; copying consent and V next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 83,
+      "chunk_index": 80,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-CHECKS-OSSENT-CROWN-COOPERATION-REVIEW-001.json",
+      "source_blob": "4e92a8ea6604c21c16206e704a50ef05256f8808",
+      "request_id": "PLAY-REC-D327-V-CHECKS-OSSENT-CROWN-COOPERATION-REVIEW-001",
+      "source_checkpoint": "D327-1616-ORSAVEN-DESEN-HARTHVALE-NEXT-STEP-ADVICE-PENDING-001",
+      "destination_checkpoint": "D327-1645-ORSAVEN-ROYAL-CORRESPONDENCE-PROPOSAL-CONSIDERED-DECISION-PENDING-001",
+      "event": {
+        "event_id": "D327-DESEN-RECEIVES-REFERRAL-RECEIPT-COPIES-001",
+        "accepted": true,
+        "evidence": "Player's OK accepts Cirren's proposed copies. Desen makes faithful copies of Sallow referral and Tavosk receipt for case file, returns originals to V; no original transfer.",
+        "before": "Two new original papers V-held; Desen asked for permission to copy.",
+        "after": "Desen holds faithful copies; originals remain V-held.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 84,
+      "chunk_index": 80,
+      "source": "automation/recovery/chunks/D327/PLAY-REC-D327-V-CHECKS-OSSENT-CROWN-COOPERATION-REVIEW-001.json",
+      "source_blob": "4e92a8ea6604c21c16206e704a50ef05256f8808",
+      "request_id": "PLAY-REC-D327-V-CHECKS-OSSENT-CROWN-COOPERATION-REVIEW-001",
+      "source_checkpoint": "D327-1616-ORSAVEN-DESEN-HARTHVALE-NEXT-STEP-ADVICE-PENDING-001",
+      "destination_checkpoint": "D327-1645-ORSAVEN-ROYAL-CORRESPONDENCE-PROPOSAL-CONSIDERED-DECISION-PENDING-001",
+      "event": {
+        "event_id": "D327-V-CHECKS-OSSENT-CROWN-COOPERATION-REVIEW-001",
+        "accepted": true,
+        "evidence": "Day327~16:45 exact player 'OK lets see if the royal court has considered the cooperation with crownsunder' accepts Cirren's immediately preceding suggestion to give Desen his copies and directs an ordinary inquiry at the royal court about the already delivered Crownsunder cooperation proposal. Desen supervises faithful copies of V-held Sallow signed referral and Tavosk signed6gp generic receipt, retains the copies in the investigation file, and returns both originals to V; not an original surrender, sworn deposition or new legal finding. Party walks together to the previously visited royal correspondence receiving office, presents existing limited messenger credentials/receipt, and asks for status; no fee, new audience, threat or player commitment. Relevant authority verified from D326 handshake and reciprocal safeguards chunks (00e22319a5fb51731a3004072911c1328f122c93 and 0c6a35806911479aa62f8c318a689b05d987669c), prep/dm-only/dm-orsaven-framework.md @867ef9128ee431adba75e6d8b771a3b71a876107 and world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96. DM sets an independent Crown review progress d20 before rolling: 1–5 awaiting substantive review; 6–14 considered but undecided; 15–20 authority for limited exploratory talks only, never treaty or recognition. Actual user-visible Python secrets receipt 334bb876654ea4d3074bf603eb78962b d20 face6, considered but undecided. New offscreen development established in play from councillor's prior commitment, elapsed day, and actual roll: the frontier-security councillor has presented his favorable recommendation and confidential material for royal council review; the proposal has received initial substantive consideration, but no final royal instruction or authorization has been issued. Authorized correspondence staff verify status to the accredited limited messenger, stating 'The councillor's recommendation has been considered. No decision has yet been issued. We will send word to the Copper Hart when the Crown has given its instructions.' No disclosure of individual votes, secret proceedings, independent authentication of Kestrel allegations, royal assent, claim suspension/waiver, direct liaison, official timetable, signed reply, treaty, funding or troop commitment. Existing Ossent policy remains; both crowns retain their claims. No additional V check, feature expenditure, food/feed charge or rest. Party at correspondence office, V chooses next action.",
+        "before": "Councillor favorable recommendation, no verified Crown consideration or reply; party at Watch annex.",
+        "after": "Party at royal correspondence receiving office; initial consideration confirmed via genuine d20 face6, final royal decision pending, no binding commitment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 85,
+      "chunk_index": 81,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
+      "source_blob": "67ea35c880e34291661cde4f7a12cced5136e2cf",
+      "request_id": "PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001",
+      "source_checkpoint": "D327-1645-ORSAVEN-ROYAL-CORRESPONDENCE-PROPOSAL-CONSIDERED-DECISION-PENDING-001",
+      "destination_checkpoint": "D328-0730-ORSAVEN-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-PENDING-001",
+      "event": {
+        "event_id": "D327-328-COPPER-HART-OVERNIGHT-REST-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok Lets rest for another day' authorizes routine return to established Copper Hart lodging and one additional quiet overnight, not an entire extra calendar day beyond the next morning, repeated short rests, further investigation or a future meeting. D327 evening group returns together to Copper Hart, pays established2gp package (two rooms, three non-V suppers, coach/four horses care/stabling) once: personal purse2041gp8sp6cp→2039gp8sp6cp; no ration/feed deduction, extra lunch cost or discretionary spend. Under standing Day245–246 pre-SR Psi Recovery rule V regains one die3→4/6 before planned rest, Psi Recovery1→0 then returns to1/1 on actual completed peaceful overnight. Full HP so no Second Wind. Safe-city overnight adds2 weighted LR units2→4/6; not a Long Rest, no extra SRs, PastLife1/3 and freeWhispers0/1 unchanged; no other missing short-rest resources, all party HP full. D328~07:30. Independent pending correspondence timing fixed before roll in visible script: Harthvale reply by dawn d20 1–5 pending/6–20 invitation; Tavosk availability d20 1–15 no notice available/16–20 notice received. Actual user-visible Python receipt batch7c61317a2fa64f0190f68c25d8beb509 faces11 and5, respectively. Harthvale invitation arrives via ordinary Sallow/broker communication at inn this morning, consistent with their promised reply and elapsed time: Sallow's signed note says 'Master Harthvale would be pleased to meet you. The route broker will receive you at his counting shop at eleven this morning and introduce you.' Meeting at existing counting shop (200ft uphill of storehouse1), offered D328 11:00, not actual attendance or presence guarantee. Sallow's correspondence establishes Harthvale's willingness to meet, not acceptance of any trade, confirmed other cargo or admission of guilt. Innkeeper hands note to V; no additional message charge. No Tavosk notice has arrived; service remains pending. No new royal decision or dispatch established, no daily reroll of undecided Crown. Routine dawn Tamsin contact per standing instruction, no specific new estate result asserted. No new Watch authority, arrest, witness recovery, new contraband, or offscreen attack inferred. V chooses whether to attend the invitation, brief Desen, wait, or otherwise act; no meeting, message to Desen, further recovery or expenditure assumed.",
+        "before": "Day327~16:45, purse2041gp8sp6cp, LR2/6, Psi3/6, PsiRecovery1/1.",
+        "after": "Day328~07:30, completed one city overnight, purse2039gp8sp6cp, LR4/6, Psi4/6 and PsiRecovery1/1; all other counters unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 86,
+      "chunk_index": 81,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
+      "source_blob": "67ea35c880e34291661cde4f7a12cced5136e2cf",
+      "request_id": "PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001",
+      "source_checkpoint": "D327-1645-ORSAVEN-ROYAL-CORRESPONDENCE-PROPOSAL-CONSIDERED-DECISION-PENDING-001",
+      "destination_checkpoint": "D328-0730-ORSAVEN-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-PENDING-001",
+      "event": {
+        "event_id": "D328-SALLOW-HARTHVALE-INTRODUCTION-INVITATION-RECEIVED-001",
+        "accepted": true,
+        "evidence": "D328 dawn d20 Harthvale11 and Tavosk5 per receipt. Sallow signed note at Copper Hart offers11:00 meeting through broker at existing counting shop. V holds note. No Tavosk notice received; no Crown decision established.",
+        "before": "Both commercial correspondence deliveries pending.",
+        "after": "Sallow invitation delivered, V decision pending; Tavosk notice still pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 87,
+      "chunk_index": 82,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-PARTY-PREPARATION-HARTHVALE-MEETING-001.json",
+      "source_blob": "04bfa0ba26f3c16ae63693f83287c6b9ac237866",
+      "request_id": "PLAY-REC-D328-PARTY-PREPARATION-HARTHVALE-MEETING-001",
+      "source_checkpoint": "D328-0730-ORSAVEN-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-PENDING-001",
+      "destination_checkpoint": "D328-0740-ORSAVEN-COPPER-HART-HARTHVALE-PREPARATION-PENDING-001",
+      "event": {
+        "event_id": "D328-PARTY-PREPARATION-HARTHVALE-MEETING-001",
+        "accepted": true,
+        "evidence": "Day328~07:40 exact player 'Lets get ready shall we? Whats the plan?' indicates preparation for the offered11:00 Harthvale introduction and asks companions for their plan during breakfast at Copper Hart. Mara recommends presenting genuine river freight and estate interests as a possible regular commercial relationship; letting Harthvale explain his own association, whether and how he directs the broker, what categories of goods he handles and whether he personally authorizes the inspection-information arrangement; asking for nonbinding written terms only if voluntarily offered. Mara offers meaningful social Help when eligible, grounding it in real property interests without exaggerating capacity or making commitments. Cirren recommends establishing Harthvale's own knowledge rather than assuming guilt from leadership, distinguishing commercial offences from violence/coercion and preserving exact firsthand statements; keeping Desen informed of the offered meeting and avoiding further payments or contracts in accordance with Desen's advice. Fenar offers to watch the participants and atmosphere and prioritize safe departure if danger develops; wants to learn how Harthvale treats people who refuse his demands, without assuming wrongdoing. Companions propose a routine message informing Desen of the 11:00 meeting; no actual dispatch, receipt, travel, new spell, feature use, purchase, commitment, or V speech assumed. V controls specific approach and whether to send notice or depart. No uncertain check, no new facts about Harthvale or other actors. Elapsed ten minutes only for strategy discussion, all counters/custody unchanged.",
+        "before": "Day328 07:30 Copper Hart, invitation for11:00 received; V next action pending.",
+        "after": "Day328 07:40 companions discuss meeting plan and propose informing Desen; V next action pending, no meeting or message yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 88,
+      "chunk_index": 83,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-V-WAITS-HARTHVALE-INTRODUCTION-OPENING-001.json",
+      "source_blob": "b43be2907c7f25e2e08d160aacbf2d95b519e519",
+      "request_id": "PLAY-REC-D328-V-WAITS-HARTHVALE-INTRODUCTION-OPENING-001",
+      "source_checkpoint": "D328-0740-ORSAVEN-COPPER-HART-HARTHVALE-PREPARATION-PENDING-001",
+      "destination_checkpoint": "D328-1100-ORSAVEN-COUNTING-SHOP-HARTHVALE-AUDIENCE-OPENING-PENDING-001",
+      "event": {
+        "event_id": "D328-V-WAITS-HARTHVALE-INTRODUCTION-OPENING-001",
+        "accepted": true,
+        "evidence": "Day328 exact player 'Ok good plan. Now we just wait' approves the immediately preceding companion plan for the 11:00 introduction, including routine notice to Desen, and authorizes waiting until the planned appointment and ordinary attendance. Cirren independently handles the safety notification during the morning: he personally delivers the meeting time and existing counting-shop location to Desen's Watch annex and reunites with the group before departure; the Watch receives the notice, no new warrant, deployment, protection guarantee, instruction or investigative result. No fee, extra meal charge, qualifying additional rest, spell or resource use during the intervening ordinary morning. No further correspondence received before departure; Tavosk's paid notice and royal decision remain pending, not rerolled. D328~11:00 V/Mara/Cirren/Fenar arrive together at the previously known counting shop 200ft uphill of storehouse1. Broker receives the invited party and leads them to the existing rented upper office. Newly established actual Harthvale availability follows the delivered invitation and his commercial interest; Demeric Harthvale, existing syndicate-chair role identified D327, is present and voluntarily receives them. He is a broad, middle-aged former freight factor, weathered hands, neat dark wool coat, warm but deliberate voice; ordinary first-play appearance, no new powers, titles or backstory. Broker remains present. Harthvale has heard of V's river property interests and Sallow recommendation from actual introduction arrangements, not automatically the Watch inquiry, prior covert office search, evidence or V's motives. Broker has previously seen V in worker apron/cap; does not raise the prior encounter at this opening; no assertion of permanent ignorance or recognition. Harthvale says 'Sallow tells me you have an interest in the river's trade. I'd rather hear it from you. What sort of partnership did you have in mind?' No confession, new secret cargo, proposal, transaction, threat, check, feature use or additional V speech. V chooses reply; Mara available for meaningful Help, Cirren attentive, Fenar alert. Fixed roles and finite resources from prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516 preserved. No new security deployment, binding agreement or guarantee of any concession.",
+        "before": "Day328 07:40 Copper Hart; companion plan discussed, invitation for11:00, Watch notice and attendance pending.",
+        "after": "Day328 11:00 invited party received by Harthvale and broker; Watch annex informed of meeting; V reply pending, no spending or additional rest.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 89,
+      "chunk_index": 84,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-RIVER-PARTNERSHIP-PROBE-SUCCESS-001.json",
+      "source_blob": "292817db8653ee0d71308402b647c7d164008403",
+      "request_id": "PLAY-REC-D328-HARTHVALE-RIVER-PARTNERSHIP-PROBE-SUCCESS-001",
+      "source_checkpoint": "D328-1100-ORSAVEN-COUNTING-SHOP-HARTHVALE-AUDIENCE-OPENING-PENDING-001",
+      "destination_checkpoint": "D328-1105-ORSAVEN-HARTHVALE-PRIVATE-PAYMENT-ADMISSION-TRIAL-PROPOSAL-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-RIVER-PARTNERSHIP-PROBE-SUCCESS-001",
+        "accepted": true,
+        "evidence": "Day328~11:05 exact player 'Ask him what he would do if he had access to our properties' delegates this specific question, not actual access, agreement, fee, purchase, transfer of rights, cargo movement or unlawful activity. Mara willingly provides meaningful Help by explaining genuine river-property interests (mill/private berth, bargeyard and fort interests) without claiming a shipping monopoly, operational capacity, special Crown authority or promising access. Predeclared Deception+10 with advantage, DC17 candid ambitions and DC22 concrete proposal involving existing arrangements. Actual user-visible Python secrets receipt batch df6f01769352fd2608a8a25060ff584a, d20 faces3,15, take15+10=25; both thresholds met, no limited feature used. Harthvale willingly explains a prospective business arrangement in keeping with fixed chair role and known finite freight operations: 'I would start with your berth and bargeyard. Space we could reserve when it is available, a regular place to unload and store goods, and a reliable carrier farther upriver. My customers pay for certainty.' He distinguishes a private commercial arrangement from V granting control over public navigation or Crown security, says he would negotiate handling and storage charges and start with a trial consignment, not require V to turn over holdings. He voluntarily acknowledges his own involvement in the existing paid information arrangement: 'We already pay Tavosk through the broker for advance inspection information. I approve that expense for the association. Some of our imported consignments are landed without the duties being assessed.' Broker remains present and does not independently confess or deny. This establishes Harthvale's newly played firsthand statement of his own approval of payments and awareness of undeclared imports, consistent with fixed association chair/broker roles, not proof of exact historical payment authorization for each transaction, murder involvement, violence, new category of prohibited goods or other customer's knowledge. He asks whether V would consider a nonbinding proposal for a trial using available private facilities, subject to actual capacity and agreement; no price quoted, written terms issued, concession of public rights, access granted, deal, payment, shipment or specific cargo established. V/Mara/Cirren/Fenar hear his statements; no report yet to Desen. V controls reply. No resource/custody changes beyond dialogue time.",
+        "before": "Harthvale invited V to describe desired partnership; V reply pending.",
+        "after": "Successful Deception25 with Mara Help; Harthvale admits knowing undeclared imports and personally approving inspection-information expense, proposes discussing trial; V reply pending, no commitments or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 90,
+      "chunk_index": 85,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-V-HARTHVALE-PARTNERSHIP-EXCLUSIVITY-DISCUSSION-001.json",
+      "source_blob": "b9864bf629441c6a6a5c4e88ddd74a99cc3355cf",
+      "request_id": "PLAY-REC-D328-V-HARTHVALE-PARTNERSHIP-EXCLUSIVITY-DISCUSSION-001",
+      "source_checkpoint": "D328-1105-ORSAVEN-HARTHVALE-PRIVATE-PAYMENT-ADMISSION-TRIAL-PROPOSAL-PENDING-001",
+      "destination_checkpoint": "D328-1106-ORSAVEN-HARTHVALE-PARTNERSHIP-ROLE-QUESTION-PENDING-001",
+      "event": {
+        "event_id": "D328-V-HARTHVALE-PARTNERSHIP-EXCLUSIVITY-DISCUSSION-001",
+        "accepted": true,
+        "evidence": "Day328~11:06 exact player 'I want to be a partner… I can deal with the dirt' expresses interest in deeper partnership and willingness in broad terms to handle difficult matters as part of the existing commercial pretext. Not consent to specific violence, coercion, wrongdoing, expenditure, investment, access rights or partnership agreement. Harthvale responds voluntarily within the already successful Deception25/DC17&22 and his prepared commercial ambitions, distinguishing a true partner from a paid carrier. He discloses a prospective 250gp capital offer from an unnamed patron conditional on preferred exclusive supply, which he is considering rather than has accepted; this is the existing fixed prep stake in dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516, not a new fund, completed transaction or confirmation of a patron's identity. Harthvale says 'I have an offer of two hundred and fifty gold from a patron who wants an exclusive arrangement. Money is welcome. Being beholden to one household is less appealing. A partner with facilities of his own might give us a better alternative.' Broker independently says 'I prefer our customers to keep trading and the quays to stay open. Trouble is bad for both.' Harthvale responds 'Agreed. But I also expect a partner to stand by his word when business turns unpleasant.' He asks V whether he means joining as an investor with a voice in association decisions or an operating partner bringing property capacity and responsibility for difficult commercial disputes. No price, ownership fraction, trial consignment, specific threat, assignment, demanded violence, identified victim or new crime established. No new uncertain concession/check because this is voluntary exploratory response to V's stated interest following prior successful concrete proposal threshold. Mara/Cirren/Fenar hear exchange; Desen not yet informed of today's discoveries. V chooses response; no spending or change of resource or custody.",
+        "before": "Harthvale asks if V wants trial commercial proposal; V reply pending.",
+        "after": "V expresses interest in true partnership; Harthvale reveals existing conditional patron offer and asks desired partner role; no commitments, spending or dangerous action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 91,
+      "chunk_index": 86,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-PROVISIONAL-PARTNERSHIP-TERMS-001.json",
+      "source_blob": "8653fc9a9be37fd2b68ce47af69dd43f152f99dc",
+      "request_id": "PLAY-REC-D328-HARTHVALE-PROVISIONAL-PARTNERSHIP-TERMS-001",
+      "source_checkpoint": "D328-1106-ORSAVEN-HARTHVALE-PARTNERSHIP-ROLE-QUESTION-PENDING-001",
+      "destination_checkpoint": "D328-1108-ORSAVEN-HARTHVALE-PROVISIONAL-TERMS-ACCOUNTS-REVIEW-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-PROVISIONAL-PARTNERSHIP-TERMS-001",
+        "accepted": true,
+        "evidence": "Day328~11:08 exact player 'Im all in' answers Harthvale's question about investor or operating partner, expressing broad interest in both under the established commercial pretext. It does not authorize an unspecified payment, actual access to holdings, signed agreement, use of employees, violence, or particular unlawful act. Harthvale is pleased and voluntarily advances preliminary nonbinding terms following the already successful Deception25/DC17&22. He suggests V match the existing alternative patron's prospective250gp capital offer, with use of V's private facilities separately negotiated against actual availability, and V participating in decisions subject to the three existing households' assent and an agreed share; no exclusivity, actual equity fraction, capital call, facility transfer or approved capacity assumed. He writes a short signed memorandum headed 'For discussion only — Proposed capital participation: 250 gp; use of private berth and storage by separate agreement; participation in association decisions subject to assent of existing members and agreed terms. No funds or access due until final agreement. — Demeric Harthvale.' He voluntarily gives it to V for consideration; V retains offered paper, does not sign. New prospective terms derive from fixed250gp alternative patron offer and existing three-household organization in prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516; not a preexisting document or accepted deal. Harthvale proposes that before any commitment, the association's accounts custodian prepare a summary of actual business for V to review and the other households be consulted; no custodian attendance, actual account access, dispatch or assent yet. On V's reference to dirt, Harthvale says 'When a man gives us his word, I expect him to keep it. I have no use for needless trouble on the river.' No specific violence, coercion, victim, assignment or unrelated crime revealed or authorized. Cirren independently says 'We would need to see the accounts and understand the obligations before agreeing to terms.' Mara supports reviewing proposal; Fenar observes. Harthvale asks if they wish him to arrange the accounts review. All four hear conversation. Desen not yet briefed on today's discoveries. No new contested check; voluntary preliminary terms flow from prior successful concrete-proposal threshold and V's stated interest. No money spent, no other resource change, no binding partnership.",
+        "before": "Harthvale asks whether V seeks investor or operating partner role.",
+        "after": "V expresses broad interest; Harthvale issues nonbinding proposed terms and offers accounts review; V holds memorandum, no commitment or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 92,
+      "chunk_index": 87,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-ACCOUNTS-REVIEW-OPENING-001.json",
+      "source_blob": "a537ca461ad351e81ee0e490ea30bca2a3707d38",
+      "request_id": "PLAY-REC-D328-HARTHVALE-ACCOUNTS-REVIEW-OPENING-001",
+      "source_checkpoint": "D328-1108-ORSAVEN-HARTHVALE-PROVISIONAL-TERMS-ACCOUNTS-REVIEW-OFFER-PENDING-001",
+      "destination_checkpoint": "D328-1125-ORSAVEN-HARTHVALE-KEEPER-ACCOUNTS-REVIEW-OPENING-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-ACCOUNTS-REVIEW-OPENING-001",
+        "accepted": true,
+        "evidence": "Day328~11:25 exact player 'Yes' accepts Harthvale's offer to arrange preliminary accounts review, not the 250gp capital contribution, facility access, partnership, transaction, or unrelated V action. Harthvale instructs broker to fetch the existing accounts custodian from nearby storehouse1, asking him to bring the relevant business records for a prospective partner; broker departs and returns with custodian and records after ordinary walking/preparation time. This is new actual NPC movement consistent with known office200ft downhill, fixed keeper role (dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516), and Harthvale's voluntarily offered review. Keeper is the same accountant whose payment papers V read D326, not another NPC or duplicate custodian. No proper name assigned, no assumption that he recognizes V or knows about missing acknowledgement, covert office search, or Watch investigation. First-play visual detail: tired, ink-stained fingers, carefully guarded ledger. He opens a limited review in the existing upper office, retains custody of records and voluntarily shows matching joint freight account entries D320 advance inspection notice6gp paid and D323 advance inspection notice8gp paid via broker reimbursement, and Lot27 case lace transferred from storehouse1 to storehouse2 sold36gp credit joint freight account. These are previously established entries, newly displayed openly to party by authorized custodian in this meeting, not new payments or sale, and corroborate Harthvale's earlier admission. No independent authentication by authorities, duplicate proceeds, financial statement, unverified cash balance, original surrender, copy permission or blanket access to private client records. Keeper says 'These are examples of the business we have been doing. I can explain the accounts, but the individual customers' books are not mine to hand over.' Harthvale says 'If you're considering becoming a partner, what would you need to see?' Mara ready to assist, Cirren recognizes relevance to evidence and Fenar attentive. Keeper's own guarded demeanor is visible, not an automatic clue to guilt/defection or proof of an immediate threat. No other households consulted or assented yet, no deal, payment, specific violence, new contraband, arrest, or new check. V chooses what to inspect/ask; documents still custodian-held and today's admissions not yet reported to Desen. No resource changes.",
+        "before": "Harthvale offers accounts review; V response pending.",
+        "after": "V accepts review; keeper arrives with relevant records and shows known payment and sale entries under his custody; V chooses further inquiry, no expenditure or agreement.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 93,
+      "chunk_index": 88,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-DETAILED-PARTNERSHIP-DUE-DILIGENCE-001.json",
+      "source_blob": "809a1a0c2c5ecdd0f28e111a2a3061c17dac13af",
+      "request_id": "PLAY-REC-D328-HARTHVALE-DETAILED-PARTNERSHIP-DUE-DILIGENCE-001",
+      "source_checkpoint": "D328-1125-ORSAVEN-HARTHVALE-KEEPER-ACCOUNTS-REVIEW-OPENING-PENDING-001",
+      "destination_checkpoint": "D328-1140-ORSAVEN-HARTHVALE-ASSOCIATION-DISCLOSED-DUE-DILIGENCE-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-DETAILED-PARTNERSHIP-DUE-DILIGENCE-001",
+        "accepted": true,
+        "evidence": "Day328~11:40 exact player 'I need to know exactly what I am signing up for. All the details… all the product… all the people' asks for detailed due diligence before any commitment; no payment, agreement, access rights or other undertaking. Mara willingly Helps, noting a partner cannot responsibly assess liabilities or profits without knowing merchandise, operations and counterparties. Predeclared Deception+10 with advantage, DC17 actual business scope, DC22 sensitive participants and financial arrangements. Actual user-visible Python secrets receipt batch c67b47400f137c349fdc41e242efc3b3 faces11,14, keep14+10=24, both thresholds met, no limited feature used. Harthvale accepts the request as appropriate from a prospective partner and permits the keeper to explain the association's own business, not disclose every unrelated customer's private account. Fixed scope from prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516: three trading households, three shallow-draft cargo boats, two leased storehouses, one rented office, legal freight alongside knowingly undeclared luxury imports, no ownership of the river or other criminal networks. Names newly assigned in play, after repository exact-name searches returned zero matches: route broker Orren Vaskel (same broker V met previously); keeper Berric Sornell (same accountant whose books V inspected); escort captain Tavren Holtwick; three member trading households Dunmere, Rellwick and Branthor. These are naming of existing roles and three existing households, not new staff or extra faction. Chair Harthvale says he coordinates the association and approves payment expenses; Vaskel arranges cargo/customer dealings, Sornell keeps the accounts, Holtwick supervises protection of cargo/crews. The keeper describes four principals including chair, seven additional escorts and four participating boat/warehouse hands, without purporting to identify every ordinary hired porter or every individual's knowledge. No troop deployment or current whereabouts inferred. Merchandise: specifically confirmed imported lace, plus newly established in-play product categories of fine imported silk cloth/ribbons and other expensive woven fabrics, within fixed luxury-import scope; association also carries ordinary declared freight, no claimed exhaustive list of every consignment, trafficking in people, weapons, poisons or other prohibited commodities, no new conspiracy. Harthvale states the patron seeking preferred exclusivity is Lady Halvessa Veldrake acting through Sallow, consistent with fixed PATRON role and their actual prior statements. Conditional250gp proposal not paid or accepted. Keeper openly identifies existing Lot27 sale36gp and D3206gp/D3238gp warning payments through broker reimbursement as actual prior examples; no duplicate receipts, no invented turnover, margin, debt or currently verified cash balance. 250gp capital proposal is not binding; actual profit share, liabilities and member assent not settled. Harthvale does not concede violence or knowledge of murders, and no new crime established. Keeper agrees V may take notes on the information he is willingly showing but retains the ledgers, and provides no blanket access to individual customer accounts. V has not yet chosen to write/copy, sign, commit or spend; no new document custody except existing Harthvale memorandum. He offers to go through the association's income, expenses and liabilities in greater detail before negotiating any investment, rather than claiming all financial due diligence complete. Mara, Cirren and Fenar hear disclosures; Desen not yet informed of today's findings. Await V's next action.",
+        "before": "Keeper showed known payment and sale entries; V requests comprehensive due diligence.",
+        "after": "Deception24 succeeds; existing operation scope, named principals/households, luxury product categories and Veldrake conditional offer disclosed; limited notes permission and further financial review offered, no binding deal or spending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 94,
+      "chunk_index": 89,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-PROHIBITED-GOODS-SCOPE-QUESTION-001.json",
+      "source_blob": "ebfd2e5d472c704ffbc5c04550fef784361a948a",
+      "request_id": "PLAY-REC-D328-HARTHVALE-PROHIBITED-GOODS-SCOPE-QUESTION-001",
+      "source_checkpoint": "D328-1140-ORSAVEN-HARTHVALE-ASSOCIATION-DISCLOSED-DUE-DILIGENCE-PENDING-001",
+      "destination_checkpoint": "D328-1142-ORSAVEN-HARTHVALE-PROHIBITED-GOODS-SCOPE-REPLY-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-PROHIBITED-GOODS-SCOPE-QUESTION-001",
+        "accepted": true,
+        "evidence": "Day328~11:42 exact player ' Are sure thats all? With this set up… why not the more lucrative illegal things?' continues in-character due diligence about Harthvale's disclosed merchandise. No specific illegal commodity, purchase, payment, commitment, actual shipment, use of estates, or violence authorized. Harthvale voluntarily explains his commercial priorities within the previously successful Deception24 and fixed scope of prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516: 'Because I built a freight business, not an army. I have wealthy customers who want fine cloth, men who depend on their wages, and merchants who bring us perfectly lawful cargo. I am not willing to risk all of that for a trade I do not understand.' He maintains that his association's established illicit merchandise business is undeclared luxury imports and does not claim every customer or employee acts lawfully; no specific other prohibited merchandise or independent criminal connection is disclosed or established. Vaskel agrees that a more dangerous business could jeopardize the association's regular trade. Harthvale asks what particular line of business V believes is worth considering; he has made no offer to handle any new commodity. This is his own statement and motive, not omniscient verification of every consignment, moral absolution or proof of absence of coercion. No new check: open explanation of business scope already obtained, not a contested concession, and no new concrete proposal attempted. Mara/Cirren/Fenar hear the discussion. Sornell retains original ledgers, permission to take notes remains; no notes actually written or further financial review yet. No new names, actors, crime, commitment, resource or custody changes; V chooses reply.",
+        "before": "Harthvale disclosed participants and business scope, further due diligence pending.",
+        "after": "Harthvale explains commercial reasons for established scope and asks V what other business he means; no new prohibited commodity or commitment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 95,
+      "chunk_index": 90,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-BUSINESS-SCOPE-ACKNOWLEDGED-001.json",
+      "source_blob": "03c420b80fba1df8686ce69182bcf3040dd69297",
+      "request_id": "PLAY-REC-D328-HARTHVALE-BUSINESS-SCOPE-ACKNOWLEDGED-001",
+      "source_checkpoint": "D328-1142-ORSAVEN-HARTHVALE-PROHIBITED-GOODS-SCOPE-REPLY-PENDING-001",
+      "destination_checkpoint": "D328-1143-ORSAVEN-HARTHVALE-PARTNERSHIP-OBLIGATIONS-REVIEW-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-BUSINESS-SCOPE-ACKNOWLEDGED-001",
+        "accepted": true,
+        "evidence": "Day328~11:43 exact player 'Nothing I just saw an opportunity that could have been… but your reasoning makes sense' withdraws the speculative new merchandise inquiry without proposing any specific prohibited product or commitment. Harthvale accepts the explanation and says 'Nothing wrong with ambition. But I'd rather grow a business we understand than gamble away the one we've built.' He returns attention to the existing nonbinding partnership discussion, clarifying that he can recommend a new partner but cannot commit the other member households without their assent. Sornell remains available to review actual income, expenses, and liabilities, with original records in his custody; no further figures or records are assumed disclosed. Cirren asks what obligations an incoming partner would inherit, reflecting his independent caution, without committing V to anything. Harthvale acknowledges this is a fair question and offers to have Sornell explain the association's existing obligations before negotiating a share. V has not authorized an investment, signed a contract, requested further specific records, or departed. No new check, resource expenditure, custody change, cargo, new criminal contact, or offscreen outcome. Await V decision.",
+        "before": "Harthvale asks what other business V has in mind.",
+        "after": "V withdraws speculative inquiry; Harthvale reiterates member assent and offers obligations review following Cirren question; V next action pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 96,
+      "chunk_index": 91,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-OBLIGATIONS-KEEPER-EXIT-STAKE-DISCLOSED-001.json",
+      "source_blob": "9b731d665e4f3b6afa97a6c0791e97f5311cc903",
+      "request_id": "PLAY-REC-D328-HARTHVALE-OBLIGATIONS-KEEPER-EXIT-STAKE-DISCLOSED-001",
+      "source_checkpoint": "D328-1143-ORSAVEN-HARTHVALE-PARTNERSHIP-OBLIGATIONS-REVIEW-PENDING-001",
+      "destination_checkpoint": "D328-1150-ORSAVEN-HARTHVALE-KEEPER-EXIT-STAKE-DISCLOSED-NEXT-ACTION-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-OBLIGATIONS-KEEPER-EXIT-STAKE-DISCLOSED-001",
+        "accepted": true,
+        "evidence": "Day328~11:50 exact player 'Yes' accepts the offered review of existing partnership obligations, not an investment, signature, transfer of access, or separate action. Sornell voluntarily explains the association is responsible for its two storehouse leases and rented office, upkeep of its three cargo boats, ordinary wages and escort costs, outstanding freight settlements and purchases, and the inspection-information payments already described; he distinguishes association obligations from the member households' separate liabilities. These are the established business's operating categories, not newly booked expenses, quantified debts or independently verified current financial balances. Halvessa's prospective250gp exclusive-supply offer remains unsigned/unpaid, not an outstanding loan or obligation. No agreement has yet defined which existing obligations V would assume or the capital/profit share. Consistent with fixed keeper motive and promised exit stake in prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516, Sornell raises his own previously promised settlement on leaving the association: 'There is also the settlement I was promised when I leave. If a new partner comes in, I want that promise honored.' Harthvale responds that existing promises will stand, but says 'We can discuss the timing another day.' Sornell visibly stiffens and replies 'We have discussed the timing before.' This is newly played evidence of an unsettled internal obligation and friction, not a verified sum, due date, threat, resignation, defection, murder admission or evidence of coercion. Vaskel observes without promising a settlement. Cirren and Mara recognize the importance of the disagreement, Fenar attentive. Harthvale asks what V makes of the obligations. No extra check, financial figures invented, payment, agreement, recording/copying or original custody change; V chooses response. Desen not yet informed of Day328 findings.",
+        "before": "Sornell offers to explain existing obligations.",
+        "after": "Sornell explains operating obligations and raises previously promised exit settlement; timing disagreement heard by party; V next decision pending, no payment or commitment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 97,
+      "chunk_index": 92,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-PARTNERSHIP-NEGOTIATION-TERMS-PENDING-001.json",
+      "source_blob": "6a1f43501ff2a9727c7d3af457823423d7caa418",
+      "request_id": "PLAY-REC-D328-HARTHVALE-PARTNERSHIP-NEGOTIATION-TERMS-PENDING-001",
+      "source_checkpoint": "D328-1150-ORSAVEN-HARTHVALE-KEEPER-EXIT-STAKE-DISCLOSED-NEXT-ACTION-001",
+      "destination_checkpoint": "D328-1153-ORSAVEN-HARTHVALE-PARTNERSHIP-TERMS-CIRREN-PRIVATE-WORD-PENDING-001",
+      "event": {
+        "event_id": "D328-HARTHVALE-PARTNERSHIP-NEGOTIATION-TERMS-PENDING-001",
+        "accepted": true,
+        "evidence": "Day328~11:53 exact player 'I like it. Lets make a deal' expresses willingness to negotiate a prospective partnership following the obligations review. It does not authorize paying the proposed250gp, signing an agreement, granting access to estates or accepting unagreed liabilities. Harthvale voluntarily proposes concrete nonbinding negotiating terms:250gp capital contribution due only upon final agreement and assent of the three existing trading households; one vote alongside the three member households on association decisions and one-quarter of future distributable profits after actual operating costs, reserves agreed by members and existing obligations; separate negotiated commercial charges and capacity for any use of V's facilities; no personal assumption of existing association debts and no transfer of title or public river authority. The vote and proposed profit share are newly offered terms, not established historical ownership or an agreed valuation. Harthvale says he will put the proposed terms to Dunmere, Rellwick and Branthor, but their assent has not been sought or obtained in play. Sornell asks that his promised departure settlement be included among existing obligations and Harthvale agrees it must be addressed in the final terms; amount/timing remain unverified. Cirren independently requests a private word with V before any agreement is made, consistent with prior advice from Desen to avoid further commitments/payments. Harthvale permits the party a moment to confer privately; no departure from building, actual private discussion, new admission, signing, payment, further records access, note-taking or binding agreement assumed. No roll for willing prospective offer; V chooses whether to confer, counteroffer, or take another action. Desen not yet informed of today's developments.",
+        "before": "Harthvale asks V's view after obligations review.",
+        "after": "V expresses willingness to negotiate; Harthvale proposes terms conditional on assent and final agreement; Cirren requests a private word. V next action pending; no commitment or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 98,
+      "chunk_index": 93,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-CIRREN-PRIVATE-PARTNERSHIP-COUNSEL-001.json",
+      "source_blob": "350c4e0dc6a7da83e2bc68b2d453e68108c7daae",
+      "request_id": "PLAY-REC-D328-CIRREN-PRIVATE-PARTNERSHIP-COUNSEL-001",
+      "source_checkpoint": "D328-1153-ORSAVEN-HARTHVALE-PARTNERSHIP-TERMS-CIRREN-PRIVATE-WORD-PENDING-001",
+      "destination_checkpoint": "D328-1156-ORSAVEN-COUNTING-SHOP-CIRREN-PRIVATE-COUNSEL-NEXT-ACTION-001",
+      "event": {
+        "event_id": "D328-CIRREN-PRIVATE-PARTNERSHIP-COUNSEL-001",
+        "accepted": true,
+        "evidence": "Day328~11:56 exact player 'Sure' accepts Cirren's immediately preceding request for a private word before proceeding with Harthvale's proposed partnership. V/Mara/Cirren/Fenar briefly step outside the counting shop to a quiet position away from the upper office and speak softly; Harthvale and his associates remain upstairs expecting a return, no contested exit or observed surveillance, not a guarantee against unknown eavesdropping. Cirren independently advises against committing or paying250gp: the party already heard Harthvale approve payments to Tavosk and acknowledge undeclared imports, obtained a signed preliminary memorandum, identified the association's participants and heard Sornell's grievance. He says he believes further capital or a signed partnership risks implicating V and the estates in the operation and goes against Desen's advice, without claiming a legal ruling or warrant. He proposes taking the existing offer away for consideration, reporting today's evidence to Desen, and asking Desen how to approach Sornell discreetly as a potential willing witness; no promise of immunity, protection, payment of his settlement, defection, or knowledge of any unobserved violence. Mara agrees a prospective investor may reasonably review terms with advisers before committing; Fenar supports not involving the estate staff in unlawful affairs. These are companion opinions, not V's acceptance, new V speech, counteroffer, final departure, actual report or contact. V chooses what to do; the proposed partnership remains unaccepted, no expenditure, roll or new resource/custody change.",
+        "before": "Cirren requests private word, Harthvale permits conference; no partnership accepted.",
+        "after": "Group briefly confers outside; companions advise against binding agreement, recommend reporting evidence and potential witness lead; V next decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 99,
+      "chunk_index": 94,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-V-DEFERS-HARTHVALE-PARTNERSHIP-FOR-ADVISERS-001.json",
+      "source_blob": "c7dc2a4f63a5cef72e4bf037025806cfacc9007c",
+      "request_id": "PLAY-REC-D328-V-DEFERS-HARTHVALE-PARTNERSHIP-FOR-ADVISERS-001",
+      "source_checkpoint": "D328-1156-ORSAVEN-COUNTING-SHOP-CIRREN-PRIVATE-COUNSEL-NEXT-ACTION-001",
+      "destination_checkpoint": "D328-1200-ORSAVEN-HARTHVALE-PARTNERSHIP-DEFERRED-AUDIENCE-END-PENDING-001",
+      "event": {
+        "event_id": "D328-V-DEFERS-HARTHVALE-PARTNERSHIP-FOR-ADVISERS-001",
+        "accepted": true,
+        "evidence": "Day328~12:00 exact player 'understand \n\nsay: we need to review the terms with our advisers' acknowledges Cirren's private counsel and authorizes return to the upper office and the exact statement 'we need to review the terms with our advisers' to Harthvale. V/Mara/Cirren/Fenar return together without contested access. Harthvale willingly accepts the reasonable delay, saying 'Naturally. I would expect nothing less. Take your proposal with you; I will sound out the other households. We can speak again once you have had a chance to review it.' This is an intended future consultation, not actual dispatch, member assent, new deadline or appointment, acceptance of partnership, or guarantee of subsequent agreement. Sornell retains ledgers; his own settlement remains unresolved. Harthvale signals the audience may conclude, no new V speech or departure beyond return to office assumed. V holds previously signed preliminary memorandum, no newly signed terms or copied notes. No new roll, expenditure, resource change, property access, employee involvement, criminal activity or report to Desen. V chooses next action.",
+        "before": "Party privately conferring outside shop; V next decision pending.",
+        "after": "V states need for advisers' review; Harthvale accepts delay, audience ready to conclude; no partnership or payment.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 100,
+      "chunk_index": 95,
+      "source": "automation/recovery/chunks/D328/PLAY-REC-D328-V-BRIEFS-DESEN-HARTHVALE-ASSOCIATION-001.json",
+      "source_blob": "4a88a77e005f246b56f2b4fdf083594de8125240",
+      "request_id": "PLAY-REC-D328-V-BRIEFS-DESEN-HARTHVALE-ASSOCIATION-001",
+      "source_checkpoint": "D328-1200-ORSAVEN-HARTHVALE-PARTNERSHIP-DEFERRED-AUDIENCE-END-PENDING-001",
+      "destination_checkpoint": "D328-1230-ORSAVEN-DESEN-HARTHVALE-BRIEFED-SORNELL-CONTACT-CHOICE-001",
+      "event": {
+        "event_id": "D328-V-BRIEFS-DESEN-HARTHVALE-ASSOCIATION-001",
+        "accepted": true,
+        "evidence": "Day328~12:30 exact player 'Let’s go to desen' authorizes ordinary conclusion of Harthvale audience, departure together and visit to established Sgt Rill Desen at Western District Watch annex to report today's findings, consistent with prior explicit companion plan. V/Mara/Cirren/Fenar leave without obstruction; no new V speech or handshake invented, no observed following. Desen receives full factual briefing: Harthvale personally admitted approving association payments through broker to Tavosk and knowing some imports landed without assessed duties; association member households Dunmere/Rellwick/Branthor, Orren Vaskel broker, Berric Sornell accountant, Tavren Holtwick escort captain, disclosed seven other escorts/four participating hands, three boats/two leased storehouses/rented office, lawful freight and undeclared luxury textiles, Halvessa's conditional250gp exclusivity offer, the keeper openly showing matching D3206gp/D3238gp warning payments and Lot27 sale36gp, the nonbinding250gp prospective capital proposal and oral one-of-four votes/25% future distributable profit terms, and Sornell's unresolved promised exit settlement. Companions voluntarily confirm their firsthand observations; no claim of exhaustive verification, other prohibited goods, murder link, actual partnership or member assent. V shows signed preliminary Harthvale memorandum without surrender; retains original, no copying permission assumed for this paper. Desen explains that since yesterday's report he has actually consulted a customs examiner willing to act on the firsthand cargo and payment evidence; they are coordinating lawful inspection and preservation of records. This is newly played routine professional coordination consistent with prior stated intention and fixed honest examiner role in prep/dm-only/dm-ferry-setup.md @72d5bde0ab9d84d89fdc63f20cf9c7bfb63b1516; no warrant, seizure, deployment or arrest yet, no guaranteed judicial approval or recovery. Desen says today's direct admission provides a concrete basis for pursuing Harthvale himself and he will act through competent authorities, not require V to repeat undercover inquiries. On Sornell, he wants a voluntary firsthand interview before records can be lost if practicable; he can approach the accountant discreetly himself and arrange a safe place to speak, without promising immunity, payment of settlement or witness cooperation. He asks whether V would prefer to approach Sornell first through the already established relationship, or leave that contact to the Watch; V need not undertake either to preserve progress. No contact with Sornell yet, no new threat or clock beyond elapsed routine city travel and briefing. No dice, expenditure, resource use or new document transfer. Await V decision.",
+        "before": "Harthvale accepts delay; party at counting shop, Desen unaware of Day328 discoveries.",
+        "after": "Party briefs Desen, he confirms routine customs coordination and offers to handle potential accountant interview; V next decision pending, no payment or arrest.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    }
+  ]
+}

@@ -25,3 +25,10 @@
 - `campaign/continuity/npcs.md`
 - `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json` · `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001`
 - `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json` · `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D334-CAUL-COURT-COLLECTION-REVIEW-RECOGNITION-SETTLEMENT-OFFER-001` — Caul personally recognized V during the supervised archive review. Knowledge: Individual recognition. Other peers received no report. Source: `automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json`.
+- `D370-CIRREN-TOBIN-FIRST-PRIVATE-MEETING-COMPLETE-001` — Tobin and Cirren chose continued correspondence after meeting. Knowledge: Private conversation. Only their limited account can travel. Source: `automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json`.
+- `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001` — Mara leads the survey. Cirren and Fenar volunteered. Huw accepted the scoped advance assignment. Knowledge: Civilian field phase awaits actual clearance. Source: `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json`.

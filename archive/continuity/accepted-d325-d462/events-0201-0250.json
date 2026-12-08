@@ -1,0 +1,1063 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 201,
+      "chunk_index": 182,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json",
+      "source_blob": "3692d8cd2c027c245dcb153e1dc78f632cb0606f",
+      "request_id": "PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001",
+      "source_checkpoint": "D334-2038-CAUL-COURT-ASPIRATION-GUEST-LODGING-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D335-1535-WESTERN-TOWER-HANDOVER-KEYS-RECEIVED-PROVISION-STAFFING-V-DECISION-001",
+      "event": {
+        "event_id": "D335-MANOR-TO-WESTERN-TOWER-QUIET-RETURN-001",
+        "accepted": true,
+        "evidence": "D335 actual occurrence92 quiet, twelve rough miles completed, daily rations3→0 and horse feed4→0.",
+        "before": "Manor, rations3/feed4.",
+        "after": "Tower, rations0/feed0.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 202,
+      "chunk_index": 182,
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json",
+      "source_blob": "3692d8cd2c027c245dcb153e1dc78f632cb0606f",
+      "request_id": "PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001",
+      "source_checkpoint": "D334-2038-CAUL-COURT-ASPIRATION-GUEST-LODGING-OFFER-V-DECISION-001",
+      "destination_checkpoint": "D335-1535-WESTERN-TOWER-HANDOVER-KEYS-RECEIVED-PROVISION-STAFFING-V-DECISION-001",
+      "event": {
+        "event_id": "D335-WESTERN-TOWER-POSSESSION-KEYS-HANDED-TO-V-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets rest and return to the watchtower tomorrow, then to the seat' accepts complimentary overnight manor hospitality, return to tower to exercise existing signed handover, and states intention to subsequently seek ancestral seat. Day334~20:38 to D335 morning: complimentary guest rooms, existing guarded manor lodging; predeclared wilderness-weight 1 unit rather than secure friendly estate (no general immunity or established secure-household classification). Uninterrupted qualifying overnight SR, LR3→4/6. No missing HP/Psi, no HD, Second Wind or Psi Recovery expenditure, no LR-only recovery. All resources remain as before. Routine standing Tamsin dawn communication, no invented reply. No new accommodation cost or extra provisions added. Independent NPC chronology: D335~04:07 existing yard Guard arrives western customs tower after actual uninterrupted12 rough miles/8h, delivers Caul's previously signed unconditional release order to Voss. Voss reads/accepts as valid, orders existing tower guard to release the two actual detained adults AR-D1/AR-D2 from cellar immediately. Both alive, able to walk; released without payment/oath, leave custody voluntarily and freely at early morning; no new prisoner count, injury, restitution or transfer of property, no bounty assumed. Existing patrol had already returned and temporary collection suspension obeyed D334. Manor courier stays at tower to rest after journey; no return trip or new report assumed. Tower retainers remain originally4 plus road patrol3, plus visiting manor courier; no new hire or forced service. Caul remains at manor, trial agreed in principle and implementation/results pending; no new offscreen financial or program outcome invented. D335~07:30 departure from manor, ordinary twelve rough miles/8h return route, predeclared remote day occurrence01–40, single-day leg cap1, reused regional table. Actual Python secrets receipt batch981eead06e7f677030d9835bfd178c45 d10092 quiet, no further type/severity. Arrive tower~15:30, healthy coach/four horses, all companions full HP. Charge D335 full-day consumption once, rations3→0 and horse feed4→0. No automatic new supplies or purchases. Voss reports actual released prisoners and returned patrol to party, sees actual original signed relinquishment directive already held by V, willingly implements peaceful administrative/physical handover of western customs station, gives V the existing keys, preserves records/facilities/equipment in place. V now takes practical possession/control pursuant to Caul's relinquishment; no Crown title, parcel boundary, toll franchise, arbitrary additional assets, third-party goods or confiscated-property ownership conveyed. No formal registration or asset count/appraisal yet. Voss understands unlawful dues permanently terminated under handover; existing levy claims no longer enforced on this road; actual broader restitution/accounting and permanent independent safe-passage verification pending, no payment/quest reward assumed. Voss recommended as potential steward but no appointment, wage or employment agreement yet. Seven tower retainers remain existing Caul employees pending freely chosen disposition; visiting manor courier not a tower asset. Voss offers to coordinate transition and asks whether V wishes to retain him and any personnel, and notes actual supplies must be obtained before further travel. V chooses terms and provisioning, then ancestral-seat expedition; current seat route still needs fixed prepared geography using Silverward WNW bearing, historical aqueduct/cistern/twin gatehouses sketch, no exact site or travel time invented. No additional travel, roll, resources, personal spending, restitution, legal title or new hiring. D335~15:35. Important milestone full estate/owner-ledger sync remains pending; accepted recovery records exact.",
+        "before": "Caul relinquishment signed, V has not taken physical possession.",
+        "after": "Voss cooperates, practical possession and keys delivered, no legal title or hires; V chooses provisioning and personnel.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 203,
+      "chunk_index": 183,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-APPOINTED-TOWER-TAXATION-SETTLEMENT-PROPOSAL-001.json",
+      "source_blob": "5d8c13059cad2ba5bd457c620a64daf58c51be9c",
+      "request_id": "PLAY-REC-D335-VOSS-APPOINTED-TOWER-TAXATION-SETTLEMENT-PROPOSAL-001",
+      "source_checkpoint": "D335-1535-WESTERN-TOWER-HANDOVER-KEYS-RECEIVED-PROVISION-STAFFING-V-DECISION-001",
+      "destination_checkpoint": "D335-1540-WESTERN-TOWER-VOSS-APPOINTED-POLICY-PROPOSALS-V-DECISION-001",
+      "event": {
+        "event_id": "D335-VOSS-APPOINTED-TOWER-STEWARD-POLICY-PROPOSAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes, we need to revise the taxation and the migration policies' accepts Aldren Voss's immediately preceding offer to remain as administrator, and directs revision of the tower's former coercive taxation and migration/settlement policies. Voss voluntarily accepts appointment as steward/administrator of western customs tower, separate from Hessa Marr's Silverward stewardship, at standard senior-manager5gp per actual working day (DM application of existing wage scale to player acceptance, not a player-specified special rate), paid work begins D336, common payday341 for recorded completed work, no wage earned or paid by this appointment. Voss is to manage peaceful transition, preserve existing records/assets, complete inventory and restitution accounting, verify Crown title/rights with appropriate institutions, pursue lawful business/settlement opportunities proactively, coordinate Hessa as appropriate without pooled accounts, and report actual funding and staffing needs. Existing seven retainers are NOT automatically hired or wage-charged; their independent choice/terms pending. No owner funding transfer, expense or business income. Voss puts forward PROPOSED local economic policy: free road passage, no unauthorized tolls, no additional House levy on wages, 5% of positive net profits of independent businesses only where lawfully and voluntarily agreed; first-year exemption from such House business levies for new enterprises, agreed fair agricultural rents adjusted for poor harvest, first-year House land-rent waiver for newly settled households where actually affordable and lawfully available land exists; public protection/infrastructure financed through actual estate revenue and lawful contributions. PROPOSED migration/settlement policy: peaceful newcomers of all species welcomed subject to applicable Crown law and legitimate residence/land rights, voluntary favorable leases/housing where actually available, proactive recruitment of craftspeople/merchants/agricultural workers, equal House protection for newcomers/current residents, free departure with rightful possessions, no compulsory labor/hereditary bondage/blood tribute. User has not approved proposed numeric rates, exemptions, additional authority or specific policy scope beyond requesting revision. These proposals do not create sovereign taxation, citizenship or immigration control, grant land, override existing rights, grant title or authority over surrounding district, waive Crown taxes, change other estate tax rules or impose new charges. Caul's previous unlawful dues have already been terminated; no replay or reimposition. No newly executed leases, sales, service, migrants, payroll, restitution or capital spending. Voss may prepare actual available parcel and cost/demand assessment; policy choices remain V's. Sources checked world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96, institutions-wardens.md @7f50bf59e3b49c01cdb9d622a9238a1d33560d57, rules-estate-economy.md @619a568396bdef38ecfe7910227a3f61d2d677b9. Day335~15:40; all party resources unchanged, rations/feed remain zero, provisioning needed before travel. No roll for voluntary appointment and prospective policy discussion.",
+        "before": "Tower possessed, Voss offers continued service, old levies ended.",
+        "after": "Voss appointed and directed to revise policy; proposals drafted, specific adoption pending; no new expenses or taxes.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 204,
+      "chunk_index": 184,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-PROGRESSIVE-COIN-LABOR-BLOOD-TAX-DRAFT-001.json",
+      "source_blob": "0bfae7b377425c3d4fbe26835eaf21aaa48d185b",
+      "request_id": "PLAY-REC-D335-VOSS-PROGRESSIVE-COIN-LABOR-BLOOD-TAX-DRAFT-001",
+      "source_checkpoint": "D335-1540-WESTERN-TOWER-VOSS-APPOINTED-POLICY-PROPOSALS-V-DECISION-001",
+      "destination_checkpoint": "D335-1542-WESTERN-TOWER-PROGRESSIVE-CONTRIBUTION-DRAFT-V-DECISION-001",
+      "event": {
+        "event_id": "D335-VOSS-PROGRESSIVE-COIN-LABOR-BLOOD-TAX-DRAFT-001",
+        "accepted": true,
+        "evidence": "Exact player 'we need a progressive tax system in coin, body, and blood' directs Voss to develop a progressive contribution system rather than prior flat business-levy draft. Voss proposes ONE household annual assessment on positive assessable surplus after essential living and productive expenses, with marginal House bands: first50gp0%, next100gp5%, next250gp10%, next600gp15%, excess above1000gp20%; aggregate net business income once, no double charge on same earnings. Coin or agreed equivalent goods, freely selected labor credited at actual campaign wage for skill (poor0.6gp, modest1gp, comfortable2gp, wealthy5gp, aristocratic12gp per actual workday as applicable), or genuinely voluntary informed blood contribution credited at a fair agreed value with independent healer oversight and revocable consent. No blood quota, involuntary feeding, compelled bodily service, magical coercion, punitive departure restriction or technical feeding prescription; ordinary affordable coin and labor alternatives and hardship relief preserve genuine choice. Blood credit value and arrangements remain unestablished; tower has no established vampire recipient, Caul's independent one-community trial remains separate, any involvement would require lawful voluntary terms and actual recipient arrangements. Proposed progressive assessment replaces earlier flat5% House profit levy in this draft only; proposed migration incentives including first-year relief/fair rents remain separate options. Crown taxes and rights not altered; practical tower possession is not sovereign jurisdiction over district, land title or authority to tax unrelated households. Numeric bands, assessment base, exemption scope and specific territory remain PROPOSALS pending V approval and legal authority; no actual levy enacted or collected, no appointment/wage change, new labor performed, residence, trade, funding, new agreement with Caul, title or resources. Voss asks V whether to adopt proposed marginal bands and choice-of-contribution principle. D335~15:42 western tower; provisions still zero, onward journey pending. No roll for ordinary drafting and discussion.",
+        "before": "Prior proposed flat tax and migration package awaiting approval.",
+        "after": "Progressive three-form single assessment drafted; rates, authority, actual adoption remain pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 205,
+      "chunk_index": 185,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-OBJECTIVE-TAXABLE-INCOME-CODE-REVISION-001.json",
+      "source_blob": "c2333b6c1a888bf4fe2c82162b86b5cded4339f3",
+      "request_id": "PLAY-REC-D335-VOSS-OBJECTIVE-TAXABLE-INCOME-CODE-REVISION-001",
+      "source_checkpoint": "D335-1542-WESTERN-TOWER-PROGRESSIVE-CONTRIBUTION-DRAFT-V-DECISION-001",
+      "destination_checkpoint": "D335-1544-WESTERN-TOWER-OBJECTIVE-PROGRESSIVE-TAX-CODE-DRAFT-V-DECISION-001",
+      "event": {
+        "event_id": "D335-VOSS-OBJECTIVE-TAXABLE-INCOME-CODE-REVISION-001",
+        "accepted": true,
+        "evidence": "Exact player 'after essential live make no sense, we need solid laws' rejects the previous subjective deduction for essential living expenses and requests clear enforceable proposed tax laws. Voss removes discretionary living-expense deductions. Revised DRAFT Vaishnavi Tax Code: Article I annual taxable household income consists of wages/salaries, commercial profits, rental income and earned compensation (including in-kind compensation at agreed documented coin value). Businesses may deduct documented direct operating costs of earning revenue (materials, employee wages, freight, commercial rent, ordinary business upkeep), no personal food/housing/clothing/entertainment/living deduction, no loans, owner capital or own-account transfers treated as income, no double count. Household = jointly maintained family economic unit including dependents, separate independent earners/lodgers not aggregated merely by co-residence; each taxpayer's income appears once. Article II retains proposed marginal rates first50gp exempt, 50–150gp 5%, 150–400gp 10%, 400–1000gp 15%, above1000gp20%. Example taxable200gp owes10gp; taxable600gp owes60gp. Article III single coin-denominated liability may be discharged with coin/equivalent agreed goods, freely chosen actual performed labor credited at established wage (0.6/1/2/5/12gp per appropriate day), or voluntary lawful compensated blood contributions credited at actual agreed coin compensation under a written, published contract; no established blood rate or recipient, no compulsory feeding, no magical compulsion, consent freely revocable, independent healer oversight, no tax penalty for choosing another method. Article IV proposed fiscal period360 campaign days, four 90-day cumulative settlements with amounts previously paid/credited deducted, final annual reconciliation; no retroactive levy, itemized receipts and review, no arbitrary collector adjustments, no imprisonment or forced bodily service for inability to pay; documented payment plan available. First50gp fixed exemption supersedes subjective living-cost deduction; any future relief must be separately defined in law, not personal collector preference. These are draft legal terms, including DM-proposed fiscal period and examples, not enacted tax authority, rates approved by player, policy applied, blood tariff, new revenue or expense. Crown taxes/estate tax commitments and legal limits remain intact; no power over ungranted district or unrelated inhabitants. Earlier migration incentives remain unapproved; Voss appointed as before. No movement/rest/resource changes; Day335~15:44, zero supplies, V next choice. No RNG for drafting and voluntary discussion.",
+        "before": "Draft assesses surplus after essential living expenses.",
+        "after": "Draft defines taxable income and limited business deductions with fixed exemption and administration rules; pending adoption.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 206,
+      "chunk_index": 186,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-CAUL-REGIONAL-OVERSIGHT-FREE-MARKET-MANDATE-DISPATCHED-001.json",
+      "source_blob": "b68c35b20c402920f9a737ab193b56c0283014c4",
+      "request_id": "PLAY-REC-D335-CAUL-REGIONAL-OVERSIGHT-FREE-MARKET-MANDATE-DISPATCHED-001",
+      "source_checkpoint": "D335-1544-WESTERN-TOWER-OBJECTIVE-PROGRESSIVE-TAX-CODE-DRAFT-V-DECISION-001",
+      "destination_checkpoint": "D335-1550-WESTERN-TOWER-FREE-MARKET-OVERSIGHT-PROPOSAL-DISPATCHED-V-DECISION-001",
+      "event": {
+        "event_id": "D335-CAUL-REGIONAL-OVERSIGHT-FREE-MARKET-MANDATE-DISPATCHED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Good, run this by lady Ysendre. She will run the place while I am gone, under the understanding we operate inder a free market' approves revised objective progressive tax draft as basis for submission to Caul and directs interim management during V absence under free-market principles. Interpret 'the place' as coordinating V's western regional interests (tower and liaison with Silverward, plus Caul's own existing manor administration), not displacement of actual Hessa/Voss stewardship, unrestricted sovereignty or transfer of other estates. Caul's acceptance of this interim remit still pending actual receipt/response; prior conditional future recognition of her as House steward on proven voluntary reform remains, not silently superseded by unconditional fealty or absolution. Voss prepares copy of revised draft (annual household taxable earned income/net business profits/rents; documented direct business costs only; no subjective personal living deductions; first50gp0%, next100gp5%, next250gp10%, next600gp15%, excess1000gp20%; proposed360-day fiscal period,90-day cumulative settlement; single liability settled in coin/agreed goods or voluntarily chosen fair-value labor/blood under consent/safety safeguards; no fixed blood price or recipient); accompanies with V's instruction of free-market economic development, voluntary residence/departure, lawful open trade/competition, property rights, fair contracted wages/leases, no arbitrary changes, coerced labor/blood, magical compulsion or punitive exit restrictions. Voss retains local tower duties and Hessa retains Silverward duties; separate accounts and actual funds, Caul proposed regional coordination, no new wage, appointment accepted by Caul, pooled funds, additional transfer or compulsory authority. Approved draft for consultation/implementation only where actual lawful authority exists; no Crown tax change, current territorial jurisdiction, compulsory levy, numeric blood valuation, enacted tax assessment, new settlement or revenue. Voss hands copy and letter to existing manor yard Guard courier who delivered release order earlier and has rested at tower since dawn; courier willingly departs for manor at D335~15:50,12 rough miles/8h, earliest uninterrupted arrival23:50, actual delivery/acceptance/reply pending; no extra courier or replacement guard, no new V cost. Voss keeps counterpart. Caul trial remains conditional and no actual implementation/results established. Existing tower possession and signed handover, freed captives and outstanding restitution unaffected. V next action; rations/feed remain zero, provisioning required before travel. Day335~15:50. No roll for ordinary delegated preparation, voluntary courier return, or drafting; no resource use/rest/expenditure.",
+        "before": "Revised code draft awaiting V approval, Caul at manor and courier resting at tower.",
+        "after": "V approves draft for consultation and directs interim oversight, existing courier departs carrying copy/mandate; delivery and acceptance pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/estate/operational-checkpoint.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 207,
+      "chunk_index": 187,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json",
+      "source_blob": "8f4a2923ad1c082e2cd8423acd358bd66a8e5a81",
+      "request_id": "PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001",
+      "source_checkpoint": "D335-1550-WESTERN-TOWER-FREE-MARKET-OVERSIGHT-PROPOSAL-DISPATCHED-V-DECISION-001",
+      "destination_checkpoint": "D337-1130-SILVERWARD-RETURN-TRACK-GNOLL-HUNTING-BAND-SIGHTED-V-DECISION-001",
+      "event": {
+        "event_id": "D335-WESTERN-TOWER-EXPEDITION-PROVISIONS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes let’s do so' accepts Mara's explicit proposal to replenish supplies and seek ancestral home via Silverward. D335~15:50–17:00 Voss arranges willing local ordinary supplier sale at established campaign prices (inventory.md D228/314: ration person-day5sp and feed animal-day5cp), not seized or confiscated goods. Purchase30 ration-days and40 feed-days, cost15gp+2gp=17gp actual paid from V personal purse2037gp8sp6cp→2020gp8sp6cp; rations0→30 feed0→40, loaded in healthy coach. DM chooses customary ten-day load under user's ordinary provisioning delegation, no extra hire or estate transfer. Spend D335 evening at occupied tower with offered ordinary hospitality, no extra charge or provisions consumed (D335 already allocated). No new staffing/title, full owner sync remains pending. D335→336 uninterrupted wilderness-weight qualifying short rest/LR unit (same tower classification as previous stay, not newly established secure friendly household), LR4→5/6. Caul's courier independently reaches manor23:50 D335 after12 rough miles8h, delivers Voss's policy copy and V's mandate; Caul receives and considers agreed free-market/voluntary constraints. No actual reply delivered to V, new enacted levy, wider legal authority, new funded trial, or implementation outcome. No new peer notified. Existing Hessa/Voss daily management requires actual workday and financial reconciliation; no fabricated receipts or expenditure. D336 ordinary dawn Tamsin contact exempt, no new response inferred.",
+        "before": "0 rations/feed, purse2037gp8sp6cp, no rest.",
+        "after": "30/40, purse2020gp8sp6cp, night LR5/6, letter received by Caul, no reply delivered.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 208,
+      "chunk_index": 187,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json",
+      "source_blob": "8f4a2923ad1c082e2cd8423acd358bd66a8e5a81",
+      "request_id": "PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001",
+      "source_checkpoint": "D335-1550-WESTERN-TOWER-FREE-MARKET-OVERSIGHT-PROPOSAL-DISPATCHED-V-DECISION-001",
+      "destination_checkpoint": "D337-1130-SILVERWARD-RETURN-TRACK-GNOLL-HUNTING-BAND-SIGHTED-V-DECISION-001",
+      "event": {
+        "event_id": "D336-337-SILVERWARD-RETURN-LONGREST-TRAVEL-001",
+        "accepted": true,
+        "evidence": "D336~07:30 depart tower on existing reverse30-mile route: first day6 rough miles/4h then12 ordinary miles/4h to Silverward track junction, second day12 rough miles/8h to crossing. Two-day leg cap1 random encounter day; predeclared remote upland occurrence threshold40. Genuine visible Python secrets receipt batchfc4cf0ac0e3c7c84ebe79e3aef0d993f d10074 quiet. D336~15:30 camp on firm ground by ordinary western-road junction. Day336 full daily supplies charged3/4 once rations30→27/feed40→36. Predeclared ordinary-road exposed night threshold7 and next remote track day40. Genuine batch57de5a5c8bdcbe2cfdedd2ee0d9cb0bd night d10082 quiet. D336→337 qualifying uninterrupted wilderness night LR5→6/6 completes LONG REST dawn337, resets0/6. V48/48 and all pools already full; Cirren51/51, HD4→6/6 (half maximum cap), L1/2/3 slots4/2/3→4/3/3, CD2/2; Fenar59/59 HD6/6 Rage3→4/4, Shift3/3, MP6/6, chooses retained climb adaptation per established preference, no active Rage/Shift; all other actual counters full. No double recovery or second LR unit. D337 routine dawn Tamsin contact exempt, no invented response. Depart~07:30 on rough track; by11:30 traverse6 of12 difficult miles, 24/30 total miles. Day337 charge pending until completion; actual d10028 triggers, type57 dangerous humanoid/organized predator. Reuse D333 pre-existing weighted27-row dangerous humanoid table unchanged, total79, gnoll hunting band row3 range10–15, actual identity d79=13 and hostile severity d10089 deadly, batcha6dbeb1b187006d19c4aae40f7eac44a. No redraw. This consumes cap1/1 on return leg, no more random encounter days on this leg. New seat expedition still not begun; remaining actual current route and site preflight before departure beyond Silverward.",
+        "before": "Tower departure, full supplies LR5/6.",
+        "after": "24/30mi, 27/36 supplies, completed LR and reset0/6, encounter trigger.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 209,
+      "chunk_index": 187,
+      "source": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json",
+      "source_blob": "8f4a2923ad1c082e2cd8423acd358bd66a8e5a81",
+      "request_id": "PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001",
+      "source_checkpoint": "D335-1550-WESTERN-TOWER-FREE-MARKET-OVERSIGHT-PROPOSAL-DISPATCHED-V-DECISION-001",
+      "destination_checkpoint": "D337-1130-SILVERWARD-RETURN-TRACK-GNOLL-HUNTING-BAND-SIGHTED-V-DECISION-001",
+      "event": {
+        "event_id": "D337-SILVERWARD-TRACK-GNOLL-HUNTING-BAND-SIGHTED-001",
+        "accepted": true,
+        "evidence": "D337~11:30 encounter fixed before any initiative/action: 1 Gnoll Fang of Yeenoghu (MM2014 p163, AC14 HP65 speed30 Dex+2 Con+4 Wis+2 Cha+3 saves, passive10 darkvision60, Rampage, Multiattack bite+5 1d6+3 and CON12 else2d6 poison, two claws+5 1d8+3), 4 Gnoll Flesh Gnawers (VGM p154 AC14 HP22 speed30 Dex+2 save+4, passive10 darkvision60, Rampage, multiattack bite+4 1d4+2 and two shortswords+4 1d6+2; action Sudden Rush speed+60 no opportunity attacks through turn), 3 Gnoll Hunters (VGM p154 AC13 HP22 speed30 Dex+2 Perception+3 Stealth+4 passive13 darkvision60, Rampage, multiattack two spear+4 1d6+2 [two-handed melee1d8+2] or two longbow+4 1d8+2 each reduces speed10 until end next target turn; range150/600). VGM source verified GitHub 5etools-mirror-3/5etools-src/data/bestiary/bestiary-vgm.json blob096692c78697e6eb42fa2133565afca0a2a40baf; MM mirror full file inaccessible, verified 2014 legacy MM p163 via turn631992search0 and turn631992search1, no 2024 mechanics. Fixed group XP1100+4*200+3*100=2200 base, 5500 adjusted (8 enemies x2.5), Deadly for three level7 benchmark5100, no secret replacements. Motive hunting wounded wild stag through woodland, redirects toward party on sight; predatory band not linked to V ancestry, nearby residents or prior aberration. Stag crosses track and flees, no separate creature fight or obligation. Track 15ft wide, direction travel north in local tactical grid, coach center(0,0) with Mara reins and V/Cirren/Fenar aboard, four horses ahead; healthy, no forced dismount or resource spending. Gnawers G1(-20,90), G2(20,90), G3(-10,110), G4(10,110), Fang(0,125), Hunters H1(-40,140), H2(0,150), H3(40,140). Hunters at scattered trunks/boulders providing half cover from party front; brush off track difficult terrain, road traversable and retreat south unobstructed; late morning clear light, no surprise since visible and aware both sides. Front gnawers roughly90ft away, hunters140–155ft, Fang125ft. Fenar notices scent, stag runs across then eight creatures emerge and spot coach, Fang calls, hunters raise bows. No attacks, damage, initiative, conditions, pre-cast effects or V choices yet; V next response before combat. No additional resources, costs, quest acceptance or estate progress inferred.",
+        "before": "Random encounter occurrence/type triggered.",
+        "after": "Actual fixed 8-creature hostile band visible, no combat actions, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 210,
+      "chunk_index": 188,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-PLAYER-AUTHORIZED-BROAD-SELECTION-DERRO-PROSPECTING-BAND-001.json",
+      "source_blob": "dce1aebec05275842f1d7efa121369e00b9341af",
+      "request_id": "PLAY-REC-D337-PLAYER-AUTHORIZED-BROAD-SELECTION-DERRO-PROSPECTING-BAND-001",
+      "source_checkpoint": "D337-1130-SILVERWARD-RETURN-TRACK-GNOLL-HUNTING-BAND-SIGHTED-V-DECISION-001",
+      "destination_checkpoint": "D337-1130-SILVERWARD-TRACK-DERRO-PROSPECTING-WARBAND-V-DECISION-001",
+      "event": {
+        "event_id": "D337-PLAYER-AUTHORIZED-REPLACEMENT-DERRO-PROSPECTING-WARBAND-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' accepts the immediately preceding recommendation to redo ONLY the still-unengaged Day337 encounter selection and improve the selection pool. Preserve D335 provisioning, all D336 travel/rest, actual D337 occurrence28/type57/severity89, Long Rest and resources, time11:30, route24/30mi, cap1/1; no encounter replay, extra frequency check or difficulty downgrade. Supersede the eight-gnoll roster/sighting only; its earlier genuine identity roll13/79 remains auditable, not current. New pre-draw table37 group/activity/composition candidates, weighted82, based on full source index @53a02f9c87d250ce3a89bd6b9af7038839095b52, seed catalogue @cc07d27238d415112b8f8fa52dafc700d81438d6 and scoped source-metadata review of VGM, MTF, BGG, GGR, MOT, WBtW, ERLW, IDRotF, FTD, PotA, SKT, EGW, DSotDQ, JttRC, MPMM, VRGR, CM, TftYP, GoS, WDMM, ToA, BGDIA, CRCotN and OotA. Not exhaustive ingestion/verification of every monster in the index; candidate table estimates are preselection, only selected composition mechanically activated. Ecology: temperate western Ossent wooded hills and sheltered rocky cuts, eligible hostile organized predators/armed groups, plausible inherited/transplanted communities, no imported named setting factions, fresh portal or automatic regional settlement. Reduce recent gnoll and Dolgaunt-family weights to1, other recent aberrants downweighted, keep repeats possible. Actual visible Python secrets batch6cb4ca9704baa988f233fa74c34f42da d82=30 maps row11 range30–31 DERRO prospecting warband, three Derro Savants and four Derro, hostile extraction from shaded hillside mine entrance. Full selected MTF pp158–159 records read @acfdc49a791dda52bbc4907e66aae370406f6f94, PHB spells read @18629ea6f73589442ca0ccade54105fb581e9ec8. CR3x3 (700XP each)+CR1/4x4 (50XP each)=2300 base×2.5=5750 adjusted, Deadly under three level7 thresholds; actual threat especially high due to multiple spellcasters and group clustered in coach. No concealed extra forces or legendary actions. Derro (Small humanoid, AC13 HP13 speed30 STR10 DEX14 CON12 INT11 WIS5 CHA9, Stealth+4 passive7 darkvision120, Dwarvish/Undercommon, Magic Resistance adv against spells and magical effects, Sunlight Sensitivity disadvantage attack rolls/sight Perception in sunlight, Hooked Spear +2 reach5 1d6 piercing OR choose no damage and prone Medium/smaller, light crossbow+4 80/320 1d8+2). Savant (Small humanoid AC13 HP36 speed30 STR9 DEX14 CON12 INT11 WIS5 CHA14, Stealth+4 passive7 darkvision120, same languages/traits, staff+1 reach5 1d6-1; 5th-level CHA caster DC12 +4, cantrips Acid Splash/Mage Hand/Message/Prestidigitation/Ray of Frost; L1 4 Burning Hands/Chromatic Orb/Sleep, L2 3 Invisibility/Spider Climb, L3 2 Lightning Bolt EACH, no precasts. Genuine normal material components assumed for listed monster casting via ordinary spell component supplies, no special diamond added; Chromatic Orb only if required 50gp diamond actually established, otherwise unavailable. No campaign banned spells. Lightning Bolt 100ft×5ft Dex12 8d6 half on success, cannot through total cover; sunlight does not impose disadvantage on save-based spells. Magic Resistance only actual applicable saves, no damage resistance. Spell details verified PHB.) New local situation fixed before player action: distinct narrow shaded stone cut with small natural fissure/rough excavation at east side of road, about6 rough miles short of Silverward, finite underground prospecting group working stones and tools, not new estate, ancient seat, Vaishnavi tie, confirmed valuable ore, rescue hook or larger faction. They have armed guards and sorcerers, protect their extraction and seek supplies/pack cargo, hostile to passing group when sighted; two guards level crossbows, one savant shouts harsh command; no attack, spell, automatic surrender or initiative. Road direction +y, 15ft width, coach center(0,0) Mara reins, four horses ahead; V/Cirren/Fenar aboard, no dismount. Road clear south and north; D1(35,45) and D2(35,65) z0 near rock barriers half cover from coach, D3(55,45) and D4(55,65) z+5, S1(65,60) and S2(75,65) z+10 on shaded shelf, S3(70,80) z+10 at fissure mouth, half cover from low rocks for S1/S3, S2 exposed from road. Nearest~55–60ft, farthest~105–110ft; off-road rocky slope/scrub difficult terrain, not road; actual deep rock shade where foes stand, open direct daylight track; light/cover adjust by actual movement. Both sides visibly aware, no surprise, no assumed hidden foes. Threat may be avoided or confronted; no auto-attack or forced choice. No V resource/custody/time change, D337 daily supply charge still pending, same exact scene timing. Fixed replacement only; source/owner sync pending.",
+        "before": "Unengaged eight-gnoll sighting on Day337; V decision pending.",
+        "after": "Gnoll roster/sighting superseded by genuinely selected seven-derro extraction group; prior travel and original occurrence/type/severity unchanged, no combat yet.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 211,
+      "chunk_index": 189,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-INITIATIVE-R1-V-TURN-001.json",
+      "source_blob": "99c0fda12d5e93a4b19126387dfe73d141af946a",
+      "request_id": "PLAY-REC-D337-DERRO-INITIATIVE-R1-V-TURN-001",
+      "source_checkpoint": "D337-1130-SILVERWARD-TRACK-DERRO-PROSPECTING-WARBAND-V-DECISION-001",
+      "destination_checkpoint": "D337-1130-DERRO-COMBAT-R1-V-TURN-INIT6-001",
+      "event": {
+        "event_id": "D337-DERRO-INITIATIVE-R1-V-TURN-001",
+        "accepted": true,
+        "evidence": "Exact player 'Mara get the cart back, team get ready for an attack' directs Mara to withdraw vehicle and companions to prepare combat, no specific V attack, movement or resource expenditure authorized yet. Both sides aware, no surprise/free preparation round. Actual executed RNG receipt batch70665934d28247b1b2f0e3964b4ae9b7: Savants15+2=17, Mara/coach15+0=15 (temporary noncombat vehicle-handling order modifier, not asserted Mara character Dex), Cirren11+2=13, Fenar9+2=11, V1+5=6, Derro3+2=5; identical enemy groups share initiative per 2014. Existing enclosed coach verified inventory.md D262/D264, so no automatic line of effect to enclosed passengers. Temporary geometry for execution from established coach center(0,0): solid coach body approx5ft wide/10ft long, no window line assumed to seated targets; coach west exit at(-5,0), dismount costs5ft movement. Horse team harnessed north ahead, Mara at reins. No damage to coach/horses, no unseen reinforcement. R1 savants initiative17: S1(65,60,z10) and S2(75,65,z10) each take Ready action, cast Lightning Bolt (one L3 slot each2→1, concentration holding spell, reaction available), S1 trigger first exposed hostile defender within100ft on clear line avoiding coach/horses; S2 trigger visible enemy spellcaster within100ft or two exposed defenders on clear line avoiding coach/horses. Their choice avoids damaging desired cargo, no line attack on occupants behind solid coach; if triggers not met before respective next turns, held spell expires with slot spent. S3 starts(70,80,z10), casts Invisibility on self (L2 3→2, concentration, invisible) and moves to(60,75,z10) along shaded rocky shelf, difficult terrain movement cost within30ft. V observes two casters gathering electrical energy and third disappears; exact ready triggers/hidden position DM-only. All seven enemies HP full; no roll for casting without target or self Invisibility. Mara initiative15 takes prepared controlled vehicle withdrawal when V and companions clear; holds reins, waits to avoid carrying party away; no actual vehicle movement yet. Temporary vehicle ruling: when all three dismounted, prepared withdrawal reaction begins cautious 10ft backing along open track (actual coach relocation only upon trigger; further turning/retreat on her turn), no full speed reverse dash or guaranteed safety. Cirren initiative13 dismounts west to(-10,0,z0), behind enclosed coach, shield, readies Toll the Dead on first hostile visible within60ft (concentration while holding cantrip, reaction available, no slot spent). No trigger during own or Fenar turn. Fenar initiative11 dismounts west to(-10,-5,z0), activates Rage (4→3/4), chooses Beast Claws, readies one claw attack if hostile enters5ft reach (action and reaction pending); no Shift/MP, no attack yet. Both behind coach with actual line blocked by solid body; no savant trigger yet. V initiative6 current turn, still inside coach, no action/BA/movement/reaction used, full stats, sword/Galepierce available; V chooses dismount/action. Four Derro D1(35,45,0), D2(35,65,0), D3(55,45,5), D4(55,65,5) initiative5 not yet acted. Enemy cover/light as previous: shade, D1/D2 half cover from coach, S1/S3 half cover from road (S3 invisible), S2 exposed, off-road difficult terrain. R1 elapsed within same 11:30; no rest, no expense, no supply use, no HP damage, no V resource expenditure.",
+        "before": "Seven derro sighted, no initiative, all party aboard coach.",
+        "after": "Initiative rolled, two savants hold lightning, one invisible; Mara waits ready withdrawal, Cirren readies cantrip, Fenar rages and readies claw; V R1 turn, no damage.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 212,
+      "chunk_index": 190,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001.json",
+      "source_blob": "e07dfab0010464ec8cfdbe166154e46575385c13",
+      "request_id": "PLAY-REC-D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001",
+      "source_checkpoint": "D337-1130-DERRO-COMBAT-R1-V-TURN-INIT6-001",
+      "destination_checkpoint": "D337-1130-DERRO-R1-V-REACTION-SPENT-MOVEMENT-REMAINS-001",
+      "event": {
+        "event_id": "D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Hide and prepare to attack after the first shot is fired' directs V Cunning Action Hide and Ready counterattack after first hostile shot; prior order to withdraw Mara's coach remains. Resolve on R1 V initiative6. V uses BA Hide in enclosed coach, actual d20 face1 + base Stealth10 + attuned Luckstone1 =12 vs Derro passive7, succeeds (natural1 not automatic failure on ability check). Uses action Ready one Galepierce physical dart attack against first firing visible enemy if legal range/line; trigger includes hostile spell discharge. Latest D308 Ready-main-Psychic-Blade exception exists, but Galepierce chosen for target beyond60ft, legal physical range40/120, no limited resource expenditure. V dismounts west to(-5,0,0), cost5ft movement; remaining25ft. Mara's previously held reaction triggers when all dismounted: controlled coach withdrawal10ft south center(0,-10), team intact. Moving solid coach exposes V and companions; V's hiding ends when visibly exposed, no free second Hide. S1(65,60,10) already held Lightning Bolt, its existing first-exposed-defender trigger met; releases as reaction, fixed 5ft-wide 100ft line through exposed V(-5,0,0) also catches F(-10,-5,0) by actual line geometry, C(-10,0,0) outside line, coach/horses not hit. S1 concentration ends, R1 reaction spent, no further slot deduction (L3 already1/2). Actual executed Python secrets receipt9bbd541c50b0a06e4f243d43e58d89ff: V Dex save d20=11+8=19/DC12; Fenar visible-effect Danger Sense advantage11/9 keep11+2=13/DC12; both succeed, shared8d6 faces1,5,6,4,6,6,6,6 sum40 lightning half20 each. V48→28/48, F59→39/59 (Rage no lightning resistance), LR already0/6, no concentration on either. V releases Ready reaction immediately after bolt, S1 ~93ft from V in long range, half cover AC15, no hidden advantage or adjacent ally; disadvantage5/19 keep5+9=14 MISS, no damage/Sneak Attack, physical Galepierce no longer carried, lands among rocks near S1's position, exact recovery location to determine when retrieved, not destroyed/auto-returned. V action/BA/reaction spent, 25ft movement remains; pause at same V turn before D5, no further movement/actions chosen. C and F hold prior Ready actions/reactions, C concentration Toll the Dead remains no damage; D1 currently >60ft in prior consistent Euclidean distance convention, no trigger yet. S2 remains holding Lightning Bolt, targets not within100ft with qualifying line/trigger; S3 remains invisible and concentration. D1–D4 unchanged, have not acted. No other damage/resource/coin change or encounter roll. Disclosure: tactical choice was preparing aboard before dismount, not a safe concealed firing position; moved coach revealed V as previously specified. No re-roll or undo of actual damage without player correction.",
+        "before": "R1 V unacted inside stationary coach, full HP, S1/S2 hold Lightning Bolt.",
+        "after": "V hides/readies/dismounts, coach backs10ft, S1 bolt deals20 each V/F, readied Galepierce misses, V movement25ft remains.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 213,
+      "chunk_index": 191,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-V-READY-TARGET-CORRECTION-PSYCHIC-BLADE-001.json",
+      "source_blob": "b9f7af932ee17c833318eb565b92d42559fbee13",
+      "request_id": "PLAY-REC-D337-DERRO-R1-V-READY-TARGET-CORRECTION-PSYCHIC-BLADE-001",
+      "source_checkpoint": "D337-1130-DERRO-R1-V-REACTION-SPENT-MOVEMENT-REMAINS-001",
+      "destination_checkpoint": "D337-1130-DERRO-R1-V-CORRECTED-REACTION-D1-WOUNDED-MOVEMENT-REMAINS-001",
+      "event": {
+        "event_id": "D337-R1-V-READY-TARGET-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'yea attack and get in position where there no disadvantage' accepts the immediately preceding DM proposal to retract only the unnecessarily restricted readied Galepierce attack and instead reposition and use a legal normal-range readied Psychic Blade against a suitable enemy after the first hostile shot. Original R1 Hide12, dismount5ft, Mara coach withdrawal10ft, S1 Lightning Bolt damage40, V/F successful Dex saves and actual20 lightning damage each all retained exactly once; S1 spell/reaction expenditure retained. Supersede only prior Galepierce miss (old faces5/19 remain audit-only), weapon custody loss and associated reaction discharge. V's single original Galepierce remains physically carried, never thrown under corrected outcome. Original Ready action and Hide BA remain spent; corrected trigger first legal normal-range visible hostile target after first hostile shot, not necessarily shooter. V moves 5ft north on ordinary road from(-5,0,0) to(-5,5,0), total turn movement10ft,20ft remains. D1(35,45,0) distance56.57ft within60ft Psychic Blade range, half cover AC15. S2 existing held spell trigger not met (no qualifying two defenders or visible spellcaster within line/range), no other reaction triggers. V uses restored readied reaction, accepted D308 exception for main Psychic Blade, on own turn after shot/entering legal range. Visible, no eligible adjacent ally, no advantage/disadvantage or Sneak Attack, no extra bonus blade. Actual executed Python secrets batch8af0de4df48aaa3702d1a0ab41b950a3 d20 face10+9=19 hits AC15, d6 face6+DEX4=10 psychic, D1 HP13→3. No additional action, BA, Psi, MP, superiority, Action Surge, other resource, cash or time change. V remains28/48, F39/59, C51/51. V action/BA/reaction now spent, remaining20ft movement; pause before Derro initiative5. No additional NPC actions or rolls. Other conditions, enemies and previous evidence unchanged.",
+        "before": "V at(-5,0), Galepierce missed and on ground, D1 full,25ft movement.",
+        "after": "Only prior dart throw superseded, V at(-5,5), Galepierce carried, D1 3/13, V reaction spent on valid blade,20ft movement.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 214,
+      "chunk_index": 192,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json",
+      "source_blob": "8e1060678e320c4d72f5a1287e177cd2abdb16af",
+      "request_id": "PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001",
+      "source_checkpoint": "D337-1130-DERRO-R1-V-CORRECTED-REACTION-D1-WOUNDED-MOVEMENT-REMAINS-001",
+      "destination_checkpoint": "D337-1130-DERRO-R2-V-TURN-PLAN-BLOCKED-001",
+      "event": {
+        "event_id": "D337-R1-V-ADVANCE-AND-END-TURN-001",
+        "accepted": true,
+        "evidence": "Player 'Get within 30 feet, Bonus hide, action surge attack, hold regular action to attack when an ally is in melee' treated as advance using remaining R1 movement and conditional intended next-turn sequence, since R1 action/BA/reaction already spent and original D1 56.57ft away, impossible within30 using remaining20. Disclosed interpretation before resolving. V moves20ft north on clear road from(-5,5,0) to(-5,25,0); D1 44.72ft, no fresh hide/attack/Surge or resource expenditure. No S2 existing trigger met during movement, no eligible C/F reaction. V ends R1 movement/turn, R2 plan not executed.",
+        "before": "V(-5,5), movement20, action/BA/reaction spent",
+        "after": "V(-5,25), movement0, R1 end, R2 plan conditional",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 215,
+      "chunk_index": 192,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json",
+      "source_blob": "8e1060678e320c4d72f5a1287e177cd2abdb16af",
+      "request_id": "PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001",
+      "source_checkpoint": "D337-1130-DERRO-R1-V-CORRECTED-REACTION-D1-WOUNDED-MOVEMENT-REMAINS-001",
+      "destination_checkpoint": "D337-1130-DERRO-R2-V-TURN-PLAN-BLOCKED-001",
+      "event": {
+        "event_id": "D337-R1-DERRO-CROSSBOW-VOLLEY-001",
+        "accepted": true,
+        "evidence": "R1 D5: four shaded Derro use light crossbows (+4, normal80ft range, no sunlight disadvantage, no intervening cover for targets). D1 attacks V d20=12+4=16 miss AC19; D2 attacks C d20=8+4=12 miss AC19; D3 attacks V d20=3+4=7 miss; D4 attacks V d20=15+4=19 hit, d8=5+2=7 piercing V28→21. D1 retreats10ft north on rocky ground (cost20) from(35,45,0) to(35,55,0); no new cover assumed; D2/D3/D4 hold original positions. No new C/F readied trigger. Actual batch edffafe4954d7f62250f17237ddab8d0. R1 ends.",
+        "before": "V28/48; D1 at35,45",
+        "after": "V21/48; D1 at35,55; other foes unchanged",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 216,
+      "chunk_index": 192,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json",
+      "source_blob": "8e1060678e320c4d72f5a1287e177cd2abdb16af",
+      "request_id": "PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001",
+      "source_checkpoint": "D337-1130-DERRO-R1-V-CORRECTED-REACTION-D1-WOUNDED-MOVEMENT-REMAINS-001",
+      "destination_checkpoint": "D337-1130-DERRO-R2-V-TURN-PLAN-BLOCKED-001",
+      "event": {
+        "event_id": "D337-R2-SAVANTS-COACH-001",
+        "accepted": true,
+        "evidence": "R2 S17: S1 fires its last L3 Lightning Bolt directly at advancing V, clear 100ft line from(65,60,10) avoiding coach and other defenders. V Dex d20=11+8=19 vs DC12 success; shared 8d6=6,3,1,6,5,6,2,5 total34, half17 lightning, V21→4/48. S1 L3 1→0/2, action spent. S2 prior held Lightning Bolt expires at start of its turn untriggered, slot already spent R1, L3 stays1/2; moves from(75,65,10) to(65,65,10) costing20 in rocky shade, readies Ray of Frost on first visible hostile within60ft, concentrating while held, reaction available. S3 stays invisible/concentrating, moves from(60,75,10) to(50,65,10) cost28.28 rough terrain and Dodges; no spell/attack or new slot. Actual batch e2e4bb657b4fccdb21f9fe4c0e95589e. Mara initiative15 continues cautious10ft backing on clear road to coach center(0,-20), no attack or injury to coach/four horses. No V action taken.",
+        "before": "V21; S1 L3 1/2; S2 L3 1/2 holds bolt; coach0,-10",
+        "after": "V4; S1 L3 0/2; S2 held Ray; S3 invisible Dodge; coach0,-20",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 217,
+      "chunk_index": 192,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json",
+      "source_blob": "8e1060678e320c4d72f5a1287e177cd2abdb16af",
+      "request_id": "PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001",
+      "source_checkpoint": "D337-1130-DERRO-R1-V-CORRECTED-REACTION-D1-WOUNDED-MOVEMENT-REMAINS-001",
+      "destination_checkpoint": "D337-1130-DERRO-R2-V-TURN-PLAN-BLOCKED-001",
+      "event": {
+        "event_id": "D337-R2-CIRREN-HEALING-FENAR-ADVANCE-001",
+        "accepted": true,
+        "evidence": "R2 C13: prior held Toll the Dead expires untriggered at turn start. Cirren chooses prepared third-level Healing Word BA on critically injured V, within60ft, actual3d4=4,3,1 +WIS5=13, V4→17/48, C L3 3→2/3; L1/L2 unchanged. Moves from(-10,0,0) via(-5,0,0) to(-5,20,0), movement cost27.5 with initial2.5ft difficult; casts action Toll the Dead on visible wounded D1 at(35,55,0) range53.15ft, no remaining concentration, WIS save Magic Resistance adv actual12/1 keep12−3=9 vs DC16 fails, 2d12=6,3 total9 necrotic, D1 HP3→0 dead. C HP51/51 AC19, action/BA spent reaction available. Healing Word + action cantrip legal. R2 F11: original Ready claw expires untriggered; unable to reach melee this turn using normal movement or OA70ft/50ft running jump through actual difficult terrain, independently Dashes (80ft movement allowance), from(-10,-5,0) via(-5,0,0), north to(-5,45,0), east to(10,45,0), movement cost~73.1; at first reachable5ft position within60ft of S2, its readied Ray of Frost triggers against F (no cover/adv/disadv, shaded caster), d20=19+4=23 vs AC16 hits; caster level5 2d8=5,7 total12 cold, no Rage resistance, F39→27/59, speed40→30 until start of S2 R3 turn; reduced Dash allowance60 already exceeded by actual movement to trigger so stop there, no retroactive movement or extra move. S2 reaction spent, held concentration ends, no slot spent. Fenar remains raging/claws, no MP, no Shift activation or attack; no other rolls. Actual batch 2a8bbf90d9fcb043f5bbd07ac11a1596. R2 V6 next, action BA reaction movement all available. No allies within5ft of a live enemy, nearest visible D2 56.57ft from V behind half cover, 30ft movement through road/rough slope cannot bring V within30ft of a visible enemy, no established concealment in reachable road position for Hide. Pause before any R2 V movement/action/spending to let V revise or authorize alternative. Intended combination not executed.",
+        "before": "V4, F39, C L3 3/3, D1 HP3",
+        "after": "V17, F27 speed30 until R3 S2, C L3 2/3, D1 dead, R2 V pending; no V ability spent",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 218,
+      "chunk_index": 193,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SURGE-BLADE-READY-001.json",
+      "source_blob": "3c53bed7d925f6f8162ac1f33756cf9464eafc9c",
+      "request_id": "PLAY-REC-D337-DERRO-R2-V-SURGE-BLADE-READY-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-TURN-PLAN-BLOCKED-001",
+      "destination_checkpoint": "D337-1130-DERRO-R2-V-SURGE-D2-WOUNDED-READY-BA-MOVEMENT-PENDING-001",
+      "event": {
+        "event_id": "D337-R2-V-SURGE-PSYCHIC-BLADE-READY-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' accepts the immediately preceding adjusted plan to attack with a normal-range Psychic Blade and Ready a second attack when an ally engages, despite no reachable established hiding cover or opening Sneak Attack. On R2 V initiative6, at(-5,25,0), V spends Action Surge1→0/1 for one Attack action against D2(35,65,0), distance56.57ft within60ft, half cover AC15, no advantage/disadvantage or adjacent ally. Actual visible Python secrets batch6527d7abeabc720ea55dcb7d424fa3a3 attack d20=12+9=21 hits; damage d6=1+DEX4=5 psychic, D2 HP13→8. No Sneak Attack, no Psi expenditure or bonus blade. V uses regular action Ready one main Psychic Blade (accepted D308 exception) on first perceivable opportunity when Fenar is within5ft of a visible hostile within60ft of V, legal line of effect and no disadvantage; reaction remains available, Sneak Attack assessed at trigger, held action expires at start of V's next turn if untriggered. No enemy/ally turns advance. V movement30ft and bonus action remain; no legal Hide assumed, no Second Wind or other resource spent, no movement newly chosen in adjusted plan. Pause before V ends turn to preserve these options. No other changes.",
+        "before": "V17/48, Action Surge1/1, action BA reaction movement30 available, D2 13/13.",
+        "after": "V17/48, Action Surge0/1, D2 8/13, both actions spent, readied Psychic Blade, BA reaction and movement30 available.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 219,
+      "chunk_index": 194,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SECOND-WIND-001.json",
+      "source_blob": "b195aa34d8eadd44767e641c0e629f39f509689b",
+      "request_id": "PLAY-REC-D337-DERRO-R2-V-SECOND-WIND-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-SURGE-D2-WOUNDED-READY-BA-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R2-V-SECOND-WIND-MOVEMENT-PENDING-001",
+      "event": {
+        "event_id": "D337-R2-V-SECOND-WIND-001",
+        "accepted": true,
+        "evidence": "Exact player 'second wind' authorizes V's available Fighter3 Second Wind as bonus action during R2 initiative6. Genuine user-visible Python secrets batch007f3976e8c354303baa004936117057 d10=10 + Fighter3=13 HP healing, V17→30/48, SecondWind1→0/1, BA spent. Action and Action Surge spent as prior; Ready main Psychic Blade trigger unchanged, reaction available, movement30ft still available, V position(-5,25,0) unchanged. No turn end, enemy action, extra roll or movement assumed; pause for remaining movement or end turn. No other resources, time or custody change.",
+        "before": "V17/48 HP, SecondWind1/1, BA available",
+        "after": "V30/48 HP, SecondWind0/1, BA spent; movement30ft, reaction Ready unchanged",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 220,
+      "chunk_index": 195,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json",
+      "source_blob": "d350b4585ed72f4ada94938b842db0bc817ce762",
+      "request_id": "PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-SECOND-WIND-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "event": {
+        "event_id": "D337-R2-V-REPOSITION-END-TURN-001",
+        "accepted": true,
+        "evidence": "Exact player 'Reposition to a favorable spot' delegates remaining movement placement; DM discloses intent to continue round with Ready intact. V moves diagonally on clear 15ft-wide road from(-5,25,0) to(5,50,0), distance26.93ft of30, ends R2 with unused ~3.07ft, no additional action or spending. D2 at33.54ft, D3 at50.50ft, D4 at52.44ft, all normal Psychic Blade range. V/F separated by7.07ft and distinct lines from known caster positions, no established new hiding cover; no new Hide. Readied Psychic Blade remains armed on first eligible Fenar melee contact, V reaction available.",
+        "before": "V(-5,25),30/48, movement30, action/BA spent, ready armed.",
+        "after": "V(5,50),30/48, R2 ended, reaction reserved.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 221,
+      "chunk_index": 195,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json",
+      "source_blob": "d350b4585ed72f4ada94938b842db0bc817ce762",
+      "request_id": "PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-SECOND-WIND-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "event": {
+        "event_id": "D337-R2-DERRO-CROSSBOW-VOLLEY-001",
+        "accepted": true,
+        "evidence": "D2/D3 independently focus advancing Fenar, D4 fires at V, all remain fixed shaded locations, normal range and no new cover against defenders. Genuine visible batch32eebf1255d8cd6924faec8cbdcf4523. D2 natural20, 2d8=5,8 +2=15 piercing, Rage halves7; F27→20. D3 d20=19+4=23 vsAC16, d8=8+2=10 half5, F20→15. D4 d20=16+4=20 vsAC19, d8=1+2=3 piercing, V30→27. D2 remains8/13, other positions unchanged; no eligible Ready trigger.",
+        "before": "F27/59 raging; V30/48.",
+        "after": "F15/59; V27/48, all three live Derro R2 done.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 222,
+      "chunk_index": 195,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json",
+      "source_blob": "d350b4585ed72f4ada94938b842db0bc817ce762",
+      "request_id": "PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-SECOND-WIND-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "event": {
+        "event_id": "D337-R3-SAVANTS-LIGHTNING-FENAR-DOWN-001",
+        "accepted": true,
+        "evidence": "S1 uses Ray of Frost on nearest advancing Fenar (57.88ft) actual natural1 miss; previous S2 cold speed penalty expires at start S2 R3, F speed40. S2 uses last L3 Lightning Bolt (1→0/2), clear line to Fenar alone. Actual Danger Sense advantage d20=6,1 keep6+2=8 vsDC12 FAIL; shared8d6=3,2,5,5,4,5,1,2 total27 lightning (no Rage resistance), F15→0, falls unconscious/prone, Rage and Beast Claws end, no instant death (excess12 <59). S3 casts Lightning Bolt at V alone from(50,65,10), ends own Invisibility, L3 2→1/2, L2 remains2/3; d20=16+8=24 vsDC12 success, 8d6=4,3,4,2,5,6,1,6 total31 half15, V27→12. Both clear lines avoid other defenders and coach, no other damage. Actual visible batch39efadb9444345b6b6c63ff964aa3eb0. All three savants R3 actions spent, reactions available, no active concentration. Mara continues controlled 10ft backing on clear road to coach center(0,-30), intact healthy horses, no attack or resource use.",
+        "before": "F15 raging; V27; S2 L3 1/2; S3 invisible L3 2/2; coach(0,-20).",
+        "after": "F0 unconscious/prone Rage inactive, V12, S1/S2 L3 0/2, S3 visible L3 1/2, coach(0,-30).",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 223,
+      "chunk_index": 195,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json",
+      "source_blob": "d350b4585ed72f4ada94938b842db0bc817ce762",
+      "request_id": "PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-SECOND-WIND-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "event": {
+        "event_id": "D337-R3-CIRREN-HEALS-FENAR-TOLL-D2-SAVE-001",
+        "accepted": true,
+        "evidence": "Cirren independently advances on clear road from(-5,20,0) to(0,45,0), distance25.50ft; casts confirmed prepared third-level Healing Word BA on unconscious Fenar within60ft. Actual 3d4=1,1,4+WIS5=11 HP, F0→11 conscious/prone, resets death saves (none rolled before C initiative), Rage not restored. C L3 2→1/3, L1 4/4 and L2 3/3 unchanged. Action Toll the Dead on wounded D2 within60ft: Magic Resistance WIS save adv19,16 keep19−3=16 vsDC16 success, no damage; D2 stays8/13. Actual visible batch0853496dfd9c3f6b82204001c578bc7f. C action and BA spent, no concentration, reaction available, HP51/51.",
+        "before": "F0 prone unconscious, C L3 2/3 and position(-5,20).",
+        "after": "F11 conscious prone; C L3 1/3 at(0,45); D2 unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 224,
+      "chunk_index": 195,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json",
+      "source_blob": "d350b4585ed72f4ada94938b842db0bc817ce762",
+      "request_id": "PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R2-V-SECOND-WIND-MOVEMENT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "event": {
+        "event_id": "D337-R3-FENAR-LEAP-V-REACTION-D2-KILLED-001",
+        "accepted": true,
+        "evidence": "Fenar independently stands (20ft at base40), activates fresh Rage BA (3→2/4) choosing Beast Claws, uses adopted Outrageous Athleticism 2MP (6→4/6) to raise current turn speed40→70 and jump distance+30. Runs10ft along direct route from(10,45) toward D2 across rough ground (20ft movement cost), leaps remaining ~17.02ft to(31,62,0) within5ft of D2(35,65,0), movement cost ~57.02ft total including stand; difficult-terrain landing Acrobatics actual8+5=13/DC10 success, upright. V's existing Ready trigger met, visible D2 within60ft (33.54), no disadvantage and eligible conscious Fenar within5ft, half cover AC15; genuine d20=5+9=14 misses, no damage or Sneak Attack dice, V reaction spent before R3 own turn. Fenar chooses Reckless Attack, Double-Claw Rend (mechanical greataxe) advantage d20=2,11 keep11+8=19 vsAC15 hit, d12=6+7=13 slashing, D2 8→0 dead; remaining Attack action strikes have no adjacent live target; no attack rolls for unused attacks, no extra movement, no Shift. Actual batchc830e1605045c1e32a173eca0ec34df2. Fenar HP11/59, standing at(31,62), active Rage Claws, MP4, Shift3 inactive, no THP; Reckless grants advantage to attacks against her until next turn, R3 BA/action spent, reaction available. OA ends at her turn end; speed40. Start V R3 initiative6, fresh action/BA/reaction and30ft movement, V12/48. No V further resource expenditure or movement. No game-time advance beyond same combat minute.",
+        "before": "F11 prone at(10,45), Rage3/4 inactive, MP6/6; D2 HP8; V readied reaction armed.",
+        "after": "F11 upright at(31,62), Rage2/4 active Claws, MP4/6, Reckless exposure; D2 dead; V R3 ready to act.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 225,
+      "chunk_index": 196,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json",
+      "source_blob": "52ee58230cee7369ba5ca53f3d760a7040d6c423",
+      "request_id": "PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001",
+      "source_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "destination_checkpoint": "D337-1130-DERRO-R4-V-PRONE-FENAR-DOWN-DECISION-001",
+      "event": {
+        "event_id": "D337-R3-V-QUICK-TOSS-READY-001",
+        "accepted": true,
+        "evidence": "Exact player 'reposition, Bonus quick toss, hold attach for sneak attack' authorizes movement, one Quick Toss and Ready attack. From(5,50,0) V moves east to(20,50,0), 2.5ft road+12.5ft difficult terrain=27.5ft of30; no new cover or Hide. Standard dart would be long range, so DM selects carried single physical Galepierce (40/120, +9, 1d4+4), within35.71ft of D3(55,45,5), AC13, no advantage or eligible ally within5ft. BA Quick Toss uses one superiority die 4→3; actual d20=17+9=26 hits, d4=3+4+d8=3=10 piercing, D3 HP13→3. No Sneak Attack. Unique Galepierce thrown, physically not carried, at D3's position/on or by target pending safe retrieval; no auto-return or duplication. Regular action Readies main Psychic Blade on first conscious ally within5ft of a visible hostile within60ft, legal line and no disadvantage, for Sneak Attack; reaction available. End R3 turn, unused2.5ft movement. Actual visible batch3cd1aaba67a80419519023013c661668.",
+        "before": "V(5,50)12HP, Sup4, Galepierce carried, D3 HP13",
+        "after": "V(20,50), Sup3, Galepierce thrown, D3 HP3, Ready armed",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 226,
+      "chunk_index": 196,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json",
+      "source_blob": "52ee58230cee7369ba5ca53f3d760a7040d6c423",
+      "request_id": "PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001",
+      "source_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "destination_checkpoint": "D337-1130-DERRO-R4-V-PRONE-FENAR-DOWN-DECISION-001",
+      "event": {
+        "event_id": "D337-R3-DERRO-VOLLEY-001",
+        "accepted": true,
+        "evidence": "R3 D3/D4 hold shaded positions and fire at nearby Reckless Fenar. Advantage D3 2/4 keep4+4=8, D4 1/4 keep4+4=8 vs AC16, both miss. No eligible Ready trigger; no damage or movement. Actual batch5ec9d874521d00d7afce1836961a8582.",
+        "before": "F11HP",
+        "after": "Both attacks miss; F11HP",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 227,
+      "chunk_index": 196,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json",
+      "source_blob": "52ee58230cee7369ba5ca53f3d760a7040d6c423",
+      "request_id": "PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001",
+      "source_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "destination_checkpoint": "D337-1130-DERRO-R4-V-PRONE-FENAR-DOWN-DECISION-001",
+      "event": {
+        "event_id": "D337-R4-SAVANTS-DOWN-V-FENAR-001",
+        "accepted": true,
+        "evidence": "R4 S1 and S2 target Fenar with Ray of Frost while Reckless exposure remains. S1 adv9/9+4=13 misses AC16; S2 adv20/9 crit, 4d8=4,7,8,1=20 cold, F11→0/59 unconscious prone, no instant death, Rage and Beast Claws end, speed penalty10 until S2 R5. S3 uses last L3 slot1→0 on Lightning Bolt against V alone, clear line from(50,65,10) to(20,50,0), no other targets/coach. V Dex2+8=10 vsDC12 fail, 8d6=6,5,2,2,5,6,5,6=37 lightning, V12→0/48 unconscious prone, excess25<48 no instant death. V's readied attack ends without trigger because incapacitated. All savants L3 0/2, no concentration, remain at previous positions. Actual batch3974b771531d25e8890181c4d1d7006d. Mara continues previously directed cautious backing on open track 10ft to coach center(0,-40), intact four horses, no attack or damage.",
+        "before": "F11 V12, S3 L3 1, coach0,-30",
+        "after": "F0 V0 prone/unconscious, F Rage ended, V Ready lost, S3 L3 0, coach0,-40",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 228,
+      "chunk_index": 196,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json",
+      "source_blob": "52ee58230cee7369ba5ca53f3d760a7040d6c423",
+      "request_id": "PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001",
+      "source_checkpoint": "D337-1130-DERRO-R3-V-TURN-TWO-DERRO-DEAD-001",
+      "destination_checkpoint": "D337-1130-DERRO-R4-V-PRONE-FENAR-DOWN-DECISION-001",
+      "event": {
+        "event_id": "D337-R4-CIRREN-REVIVES-V-FENAR-DEATH-SAVE-001",
+        "accepted": true,
+        "evidence": "R4 C13 independently prioritizes reviving V first to regain an active defender, moves from(0,45,0) to(15,45,0), 7.5ft road+7.5ft difficult=22.5ft, final L3 Healing Word BA on V, 3d4=1,1,1+5=8 HP, V0→8 conscious prone, no death saves taken; C L3 1→0, L1/L2 unchanged. Action Toll the Dead against wounded D3 within60ft, Magic Resistance WIS save adv5/12 keep12−3=9 fails DC16, 2d12=1,3=4 necrotic, D3 3→0 dead. F11 starts turn unconscious at0, death save d20=8 fails, now 0 successes/1 failure, no action/movement, no Rage, speed penalty remains. Actual batchbab77de8536fa48d76dd0f3a8ebbfd59. R4 V6 begins conscious prone, full action, BA, reaction, movement30ft (standing normally15ft), HP8/48. No further V action, new resource use or time advance. D4 has yet to act. All earlier accepted events unchanged.",
+        "before": "V0 F0 C L3 1 D3 HP3",
+        "after": "V8 prone, F0 one failed death save, C L3 0, D3 dead, V R4 turn",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 229,
+      "chunk_index": 197,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R4-V-VEX-BONUS-D4-KILLED-001.json",
+      "source_blob": "02ba690b4bfe0f3b28a7f63292184d1e96e2391c",
+      "request_id": "PLAY-REC-D337-DERRO-R4-V-VEX-BONUS-D4-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R4-V-PRONE-FENAR-DOWN-DECISION-001",
+      "destination_checkpoint": "D337-1130-DERRO-R4-V-VEX-BONUS-D4-DEAD-R5-PENDING-001",
+      "event": {
+        "event_id": "D337-R4-V-VEX-BONUS-D4-KILLED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Cirren get Fenar up… Move, Hide, and attack Derro.' followed by immediate correction 'What no if I can’t hide then attack vex bonus attack' before any recovery write for the interrupted response. V calls for Cirren to heal Fenar; Cirren has already acted R4, acknowledges intended aid on his next legal turn, no spell cast/slot spent now. V stands from prone (15ft), moves from(20,50,0) to(15,55,0) through difficult ground (14.14ft movement cost), ~0.86ft remaining. No reachable adequate concealment; no Hide attempt or BA spent on Hide. Main Psychic Blade D4(55,65,5), ~41.53ft normal range, +9 vs AC13; genuine visible batch1d594da1ec7d976db58a0fcb08a42996 d20=15+9=24 hit, d6=2+4=6 psychic, D4 HP13→7. No initial Sneak Attack. Explicit immediate correction preserves this hit and applies adopted Weapon Mastery Vex for1MP (7→6), granting advantage on next attack against D4. Soulknife bonus Psychic Blade after actual Attack action, no other BA used; genuine visible batch700fec9455b9a1177fbe1f3b8bd137e2 advantage d20=7,6 keep7+9=16 vsAC13 hit, d4=4+4=8 psychic plus eligible 2d6 Sneak Attack=3,2=5, total13 psychic, D4 7→0 dead. V BA and action spent; reaction available, no remaining meaningful movement. No further V resources spent. Interrupted premature branch after original main blade is expressly superseded and never accepted: actual visible audit-only batches 1bff71c89f56b81e056da1f17e84aaef (D4 crossbow then R5 savants), 0c14a2c1e7835854bff7d7a221d12cfe (R5 Cirren), 1909c52b61db69b268df169894e33b8f (R5 Fenar/V death save), 328fff9c447230d6b640b20003134300 (R6 savants). Do NOT apply any of their proposed damage, healing, death saves, spells, movement, Rage/MP expenditure, or time progression. Last crossbowman is dead before D5, so its prematurely rolled attack cannot occur. R4 V8/48 conscious upright, C51/51, F0/59 unconscious with one failed death save. R5 savants not yet acted, no healing yet or new NPC action; stop at corrected end of V R4 turn before R5. No duplicate prior event, no new inventory/cash/time advance beyond same combat minute.",
+        "before": "V prone8/48 at(20,50), F0/59 one failed death save, C51/51, D4 13/13, MP7/7, all V actions available.",
+        "after": "V upright8/48 at(15,55), D4 dead, MP6/7, action/BA spent, reaction available; C/F unchanged, R5 not started.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 230,
+      "chunk_index": 198,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json",
+      "source_blob": "d06141aecd3caf68f9875eff1a61079fb2fda160",
+      "request_id": "PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R4-V-VEX-BONUS-D4-DEAD-R5-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R6-V-PRONE-TWO-SAVANTS-FENAR-DOWN-001",
+      "event": {
+        "event_id": "D337-R5-SAVANTS-V-DOWN-001",
+        "accepted": true,
+        "evidence": "Player 'continue' authorizes resuming corrected end R4; D4 dead so no D5 action. R5 S1 Ray of Frost at Cirren d20 13+4=17 miss AC19; S2 Ray at V 6+4=10 miss; S3 Ray at V 16+4=20 hits AC19, 2d8=6,3 total9 cold, V8→0 unconscious/prone, no instant death. No other damage. All savants stay shaded at fixed positions, L3 exhausted, no slots for cantrips. Mara continues previously authorized controlled backing 10ft to coach(0,-50), intact four horses. Batch23331b513a207898520089384390b664.",
+        "before": "V8/48, C51/51, coach0,-40",
+        "after": "V0 prone, C51, coach0,-50",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 231,
+      "chunk_index": 198,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json",
+      "source_blob": "d06141aecd3caf68f9875eff1a61079fb2fda160",
+      "request_id": "PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R4-V-VEX-BONUS-D4-DEAD-R5-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R6-V-PRONE-TWO-SAVANTS-FENAR-DOWN-001",
+      "event": {
+        "event_id": "D337-R5-CIRREN-HEALS-FENAR-SAVANT3-DEAD-001",
+        "accepted": true,
+        "evidence": "R5 C13 independently honors V's earlier request and uses L2 Healing Word BA on Fenar within60ft, 2d4=3,4+5=12 HP, F0→12 conscious prone, prior death failure cleared. C L2 3→2/3. C moves 5ft to(15,50,0) costing10ft rough ground, adjacent to V, attempts action Medicine stabilization d20=1+8=9/DC10 FAIL. V remains dying. F11 stands (20ft), activates Rage Beast Claws BA (Rage2→1/4), uses adopted Outrageous Athleticism 2MP (4→2/6) for speed70 this turn. Climbs across rough slope to(46,65,10), using CLIMB adaptation and conservative double rough movement cost ~36.6ft, total ~56.6ft with standing; no ability check. Within4ft of S3(50,65,10). Avoids Reckless due low HP and multiple casters. Attack action: Double-Claw Rend d20 9+8=17 hit AC13, d12=11+7=18; Beast Claw17+8=25 hit d6=3+7=10; extra Beast Claw14+8=22 hit d6=1+7=8. S3 36→18→8→0 dead, F12/59, no other target in reach with remaining movement. V R5 turn at0HP rolls Reborn death save advantage7,12 keep12 (+2 attuned cloak/Luckstone)=14 vs10, one success, no failures; no action. OA ends at F turn end. Actual batcha3d138b824c1d6d0092220b2e1ae66f6.",
+        "before": "F0 one failure, Rage2 MP4; C L2 3; S3 36",
+        "after": "F12 Rage1 active MP2 at46,65,10; C L2 2; S3 dead; V one death save success",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 232,
+      "chunk_index": 198,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json",
+      "source_blob": "d06141aecd3caf68f9875eff1a61079fb2fda160",
+      "request_id": "PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R4-V-VEX-BONUS-D4-DEAD-R5-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R6-V-PRONE-TWO-SAVANTS-FENAR-DOWN-001",
+      "event": {
+        "event_id": "D337-R6-SAVANTS-FENAR-DOWN-001",
+        "accepted": true,
+        "evidence": "R6 S1 moves5ft west to(60,60,10) costing10ft difficult, casts Burning Hands L2 on Fenar alone, range14.87ft, F Danger Sense Dex advantage20,4 keep20+2=22/DC12 succeeds; 4d6=6,6,6,2 total20 half10 fire, F12→2. S2 moves5ft west to(60,65,10), casts Burning Hands L2 at Fenar alone distance14ft; Dex adv12,6 keep12+2=14/DC12 success; 4d6=6,1,3,3=13 half6 fire, F2→0 unconscious/prone, Rage/Beast Claws end, no instant death. Each S1/S2 L2 3→2/3, L3 0, no concentration. Mara continues cautious 10ft withdrawal coach center(0,-60), intact four horses. Actual batch2a871f2022d02a41f55546a86ac96d8d.",
+        "before": "F12 active Rage; S1/S2 L2 3; coach0,-50",
+        "after": "F0 prone no Rage; both L2 2; coach0,-60",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 233,
+      "chunk_index": 198,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json",
+      "source_blob": "d06141aecd3caf68f9875eff1a61079fb2fda160",
+      "request_id": "PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R4-V-VEX-BONUS-D4-DEAD-R5-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R6-V-PRONE-TWO-SAVANTS-FENAR-DOWN-001",
+      "event": {
+        "event_id": "D337-R6-CIRREN-HEALS-V-FENAR-DEATH-SAVE-001",
+        "accepted": true,
+        "evidence": "R6 C13 holds(15,50,0), uses L2 Healing Word BA on V: 2d4=3,2+5=10 HP, V0→10 conscious prone, death save counters reset, C L2 2→1/3, L1 4 and L3 0 unchanged. Action Toll the Dead vs full HP S2 within60ft, Magic Resistance WIS save adv5,16 keep16−3=13/DC16 fail, 2d8=7,1=8 necrotic, S2 36→28. F11 at0 rolls death save7 fail; new death cycle 0 success/1 failure. No further movement/spending/actions, now R6 V initiative6 fresh turn. V Ray of Frost speed penalty expired at S3 would-be next turn R6 (temporary duration ruling after caster death); V speed30. Actual batchb856297747e18ce31d2cd3d0a1a00839.",
+        "before": "V0 one success, C L2 2, S2 36",
+        "after": "V10 prone reset death saves; C L2 1; S2 28; F0 one failure; V next",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 234,
+      "chunk_index": 199,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-001.json",
+      "source_blob": "2444b541f7afa1676d4186fa51d675db2e4a6211",
+      "request_id": "PLAY-REC-D337-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-001",
+      "source_checkpoint": "D337-1130-DERRO-R6-V-PRONE-TWO-SAVANTS-FENAR-DOWN-001",
+      "destination_checkpoint": "D337-1130-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-R7-PENDING-001",
+      "event": {
+        "event_id": "D337-R6-V-ADVANCE-VEX-QUICK-TOSS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Get up, attack vex, then if it hits quick toss' followed by immediate correction 'Get closer obviously' before accepted narration or save. Honor movement first: V stands from prone (15ft), then advances from(15,55,0) to(22,57,0), 7.28ft actual displacement across difficult rocky slope costing14.56ft, ~0.44ft movement remains. S2 at(60,65,10), distance~40.10ft, exposed AC13. Ordinary movement cannot reach20ft normal dart range; original physical Galepierce remains uncollected at/by D3(55,45,5), not conjured or copied. No authorization to spend additional 2MP Outrageous Athleticism, so do not spend it. Reposition does not change either attack's range category, cover, advantage/disadvantage, target, or modifiers; retain exact already executed receipt (no rerolls). Main Psychic Blade d20=12+9=21 vsAC13 HIT; d6=2+4=6 psychic, S2 28→22. Apply authorized Weapon Mastery Vex 1MP (6→5/7). BA Quick Toss ordinary unlimited physical dart at long range (20/60), Vex advantage cancels range disadvantage, one normal d20=15+9=24 vsAC13 HIT; no conscious eligible adjacent ally or remaining advantage, no Sneak Attack. d4=3+DEX4+superiority d8=4=11 piercing, S2 22→11/36. Superiority3→2/4. Main and BA spent, reaction available, no meaningful movement remaining. V10/48 upright; no other V resource or custody change. No enemy/companion turn, additional roll or other game progression; next R7 S17. Actual user-visible batch a6832ebd7dafe324269dfb9de5b36b13 retained exactly; no alternative rolls. Player may issue next decision without replay.",
+        "before": "V prone10/48 at(15,55), MP6/7 Sup3/4, S2 28/36, fresh actions.",
+        "after": "V upright10/48 at(22,57), MP5/7 Sup2/4, S2 11/36, action/BA spent, reaction ready; R7 pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 235,
+      "chunk_index": 200,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001.json",
+      "source_blob": "db7876dc6c53e85e1b541c8f95821d3098b51c6f",
+      "request_id": "PLAY-REC-D337-DERRO-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001",
+      "source_checkpoint": "D337-1130-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-R7-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R6-V-OA-QUICK-TOSS-S2-2HP-R7-PENDING-001",
+      "event": {
+        "event_id": "D337-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'use outrageous athleticism' immediately follows saved R6 stand/advance/Vex/Quick Toss and authorizes 2MP to close into normal dart range before the same Quick Toss. Explicitly disclosed correction before rolling. No R7 enemy or ally action had occurred. Preserve original R6 stand15ft, movement from(15,55,0) to(22,57,0) costing14.56ft, main Psychic Blade actual d20 12+9=21 hit and d6 2+4=6 psychic against S2, S2 28→22, original Vex 1MP expenditure and original Quick Toss one superiority die expenditure. Supersede only final position and long-range cancellation/no-Sneak interpretation of same bonus attack, not the original hit, damage dice, or spent features. Activate adopted Outrageous Athleticism AFTER standing during R6, 2MP (5→3/7), speed30→60 this turn, jump distance+30. Complete running approach by moving3ft east to(25,57,0) costing6ft across difficult ground (total actual run10.28ft); jump ~21.95ft to(46,61,5) on rough lower slope, within normal dart range ~15.39ft of S2(60,65,10), ~15.68ft from S1(60,60,10). Temporary terrain adjudication: rise5ft across ~21.38ft horizontal leap on established rocky slope, no newly assumed concealment or separate intervening obstacle; ordinary jump distance cost, difficult-terrain landing check DC10 Acrobatics. Total movement spent~57.51ft of60, remaining~2.49ft, no opportunity attack. Actual new visible batch93bef7fe19e11d2d4e670557d02eb8ed: landing d20=12 +8 (proficient Acrobatics7 plus Luckstone1)=20 succeeds, upright. At normal range Vex grants advantage, preserve original Quick Toss d20 face15 from batcha6832ebd7dafe324269dfb9de5b36b13, add genuine second d20 face16, keep16+9=25 vsAC13 hit, no critical. Preserve original dart d4=3+4 and superiority d8=4, add newly eligible Sneak Attack2d6=6,3=9, total Quick Toss20 piercing, S2 corrected 22→2/36 (previously posted11→2, not a third attack). No further MP beyond two OA, no extra superiority, no additional action or BA, no new weapon custody. V HP10/48, reaction ready, end R6 before R7 savants. Original receipts remain immutable; new receipt records only actual additional dice.",
+        "before": "V upright(22,57,0),10/48, MP5/7, Sup2/4, S2 11/36, R6 action/BA spent, R7 pending.",
+        "after": "V upright(46,61,5),10/48, MP3/7 Sup2/4, S2 2/36, same action/BA spent, reaction ready, R7 pending; original attack corrected, not duplicated.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 236,
+      "chunk_index": 201,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json",
+      "source_blob": "03a19980ba8359e3355fac7eb78af8b3eca411d0",
+      "request_id": "PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R6-V-OA-QUICK-TOSS-S2-2HP-R7-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R8-V-REVIVED-SAVANTS-WITHDRAW-PURSUIT-PENDING-001",
+      "event": {
+        "event_id": "D337-R7-SAVANTS-WITHDRAW-BURNING-HANDS-001",
+        "accepted": true,
+        "evidence": "Player 'Continue' resumes the corrected end R6. S2, wounded at2/36, independently prioritizes survival, casts Invisibility L2 2→1/3 (concentration) and retreats from(60,65,10) to(70,75,10), rough movement28.28ft, toward established fissure at(70,80,10). S1 casts L2 Burning Hands from(60,60,10), cone encompassing V(46,61,5) and unconscious F(46,65,10), both within15ft and cone width; V Dex d20=3+8=11/DC12 fails, F automatically fails Dex due unconsciousness, shared 4d6=1,1,6,2 total10 fire. V10→0/48 unconscious prone, no instant death, F remains0/59 and takes one death save failure (1→2 failures), no instant death. S1 L2 2→1/3; then moves to(65,70,10) along rough shelf, cost22.36ft. Actual batchcd2fde732c6a0665c5da2b814c6cc55e. Mara continues controlled backing to coach(0,-70), intact four horses. No V reaction triggered or resource expenditure.",
+        "before": "V10/48, F0 two foes visible, F1 failed save, S2 2HP.",
+        "after": "V0 unconscious, F0 two failures, S2 invisible retreat, S1 withdraws, coach -70.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 237,
+      "chunk_index": 201,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json",
+      "source_blob": "03a19980ba8359e3355fac7eb78af8b3eca411d0",
+      "request_id": "PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R6-V-OA-QUICK-TOSS-S2-2HP-R7-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R8-V-REVIVED-SAVANTS-WITHDRAW-PURSUIT-PENDING-001",
+      "event": {
+        "event_id": "D337-R7-CIRREN-HEALS-FENAR-STABILIZES-V-001",
+        "accepted": true,
+        "evidence": "R7 C13 recognizes F is at two failed death saves, uses final L2 Healing Word BA on F within60ft, actual2d4=4,1+5=10, F0→10/59 conscious prone and both failures clear. C L2 1→0/3. Action Dash to V's side, from(15,50,0) to(42,59,5) across rough slope, conservative cost~57.8ft of60, within4.47ft of V. F11 stands (20ft), moves to(46,63,7) on lower ledge within5ft of V, cost~7.22ft, independently prioritizes V's survival over pursuit; action Medicine d20=13+2=15/DC10 success, V stabilized at0HP, death saves reset, no V death save on own R7 turn. F10/59 upright, no additional Rage/Shift/MP. C HP51/51 unchanged. Actual batch7cb1bffdd40e915abf87695e1512c856.",
+        "before": "V0 dying, F0 two failures, C L2 1/3.",
+        "after": "F10 conscious upright, V stable0, C L2 0/3, C/F adjacent V.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 238,
+      "chunk_index": 201,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json",
+      "source_blob": "03a19980ba8359e3355fac7eb78af8b3eca411d0",
+      "request_id": "PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001",
+      "source_checkpoint": "D337-1130-DERRO-R6-V-OA-QUICK-TOSS-S2-2HP-R7-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R8-V-REVIVED-SAVANTS-WITHDRAW-PURSUIT-PENDING-001",
+      "event": {
+        "event_id": "D337-R8-SAVANTS-RETREAT-CIRREN-REVIVES-V-001",
+        "accepted": true,
+        "evidence": "R8 S1 and S2 continue their coordinated withdrawal instead of remaining exposed after loss of five members. S2 already invisible moves to fissure threshold and inward within movement allowance, S1 casts L2 Invisibility (1→0/3, concentration) and moves to threshold from(65,70,10) along shaded shelf (22.36ft movement), follows toward fissure. Both are now unseen, no confirmed safe escape, no exact unverified interior geometry or extra forces asserted; possible pursuit requires actual reconnaissance. No further enemy attack or damage. Mara continues cautious backing to coach(0,-80), healthy four horses intact. C13 at(42,59,5) casts L1 Healing Word BA on stable V within5ft, actual d4=1+5=6 HP, V0→6/48 conscious prone, no death failures, C L1 4→3/4 and L2/L3 0. C action Dodge, no movement, reaction available. F11 guards V/C at(46,63,7) with Ready one Double-Claw Rend if a visible hostile enters5ft and attacks party, reaction available, no roll or resource spend. Actual batch28293536e1cdd62459f389b7f28a8c80. R8 V6 now fresh turn, conscious prone. No V decision beyond 'Continue' assumed, no further healing, chase, retreat, loot or conclusion. Encounter not closed; pause for V choice.",
+        "before": "V stable0, F10, C L1 4/4, S1 visible S2 unseen.",
+        "after": "V6 conscious prone, C L1 3/4, both living savants invisible withdrawing into fissure, V next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 239,
+      "chunk_index": 202,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-OFFENSIVE-CORRECTION-S1-KILLED-001.json",
+      "source_blob": "a72d68c7de9d353f7dddd4e24b2f3307c5613e27",
+      "request_id": "PLAY-REC-D337-DERRO-R7-R8-OFFENSIVE-CORRECTION-S1-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R8-V-REVIVED-SAVANTS-WITHDRAW-PURSUIT-PENDING-001",
+      "destination_checkpoint": "D337-1130-DERRO-R8-V-REVIVED-S1-KILLED-S2-INVISIBLE-001",
+      "event": {
+        "event_id": "D337-R7-R8-COMPANION-OFFENSIVE-CORRECTION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Wait hell no, Fenar would have tried to kill these two and Cirren would have rolled the dead, I am fine' immediately corrects companion tactics in saved R7–R8. Preserve R7 S1/S2 actions, actual Burning Hands damage10, V10→0 unconscious, F second failed death save, Mara withdrawal, and C's final L2 Healing Word on F actual4,1+5=10. No claim V remained conscious. Supersede only prior R7 C Dash, F Medicine stabilization, resulting omitted V death save, and R8 passive C/F tactics; preserve original R8 enemy withdrawal and invisibility, Mara movement, and same C L1 Healing Word on V actual1+5=6, with revised intervening V state. Prior Medicine face13 is audit-only, no use. R7 C moves from(15,50,0) to(26,57,0) rough cost26.08ft, action Toll the Dead at visible full-health S1(65,70,10), within60ft. Magic Resistance Wis advantage9,9 keep9−3=6/DC16 fails; 2d8=6,6=12 necrotic, S1 36→24. C L2 1→0 via preserved BA heal. F stands20ft before activating final Rage BA (1→0/4), Beast Claws, and spends2MP OA (2→0/6), speed70 this turn; moves from(46,65,10) to(61,68,10) cost30.59ft rough terrain, within4.47ft of S1, total50.59ft. Reckless Attack: paired Double-Claw Rend adv1,3 keep3+8=11 vsAC13 misses; Beast Claw adv2,13 keep13+8=21 hit, d6=3+7=10; extra Beast Claw adv9,9 keep9+8=17 hit, d6=5+7=12. S1 24→2/36. F10/59 upright, OA ends at turn end. V dying R7 turn, Reborn death save advantage6,15 keep15+2=17 succeeds, 1 success0 failures. Actual new visible batchc652c01e0d53d8c57374258db41d1b2c. R8 S2 continues beyond threshold invisible; S1 still alive casts L2 Invisibility (1→0), moves to fissure threshold(70,80,10), no Hide, no visible OA target; original retreat remains legal. Mara coach to(0,-80) intact. C moves toward V from(26,57,0) to(39,59,5) rough cost~28.14ft; casts same preserved L1 Healing Word on V, actual old batch28293536e1cdd62459f389b7f28a8c80 d4=1+5=6, V0→6/48 conscious prone, death save reset. C slots3/0/0. Toll the Dead requires sight so C cannot directly target either invisible savant; instead Ready Toll the Dead for first visible hostile within60ft, concentration and reaction available, no slot. F follows S1's audible retreat footsteps (no Hide by S1, not automatic vision) from(61,68,10) to(67,76,10), rough cost20ft, 5ft from S1 at threshold. Reckless advantage cancels invisibility disadvantage; normal d20=15+8=23 vsAC13 hit, d12=3+7=10 slashing, S1 2→0 dead, Invisibility ends. No further melee attack on dead target; S2 remains unseen beyond threshold with no established precise location. F independently activates Shift BA to gain6 temporary HP (Shift3→2/3), no eligible fang target, remains active Rage Beast Claws and upright, no additional MP. Actual visible batch8f1ee008f31b838e8d10f50656d47950. No V action, resource spending, movement, additional enemy or chase beyond verified entrance. R8 V fresh turn, one surviving enemy S2 at2/36 invisible withdrawing. Original chunk retained immutable; corrected companion actions and dependent states supersede original exact events D337-R7-CIRREN-HEALS-FENAR-STABILIZES-V-001 and D337-R8-SAVANTS-RETREAT-CIRREN-REVIVES-V-001 to specified extent only.",
+        "before": "Prior R8 V6 prone C51 F10, both savants invisible retreating, F Rage1 MP2 Shift3 inactive, C Dodge.",
+        "after": "Corrected R8 V6 prone C51 F10+6THP, S1 dead, S2 invisible withdrawing, F Rage0 MP0 Shift2 active; C Ready Toll the Dead.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 240,
+      "chunk_index": 203,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R8-V-OA-INVISIBLE-S2-KILLED-001.json",
+      "source_blob": "6ae58db6b978e71523ee9629254830cca15f845e",
+      "request_id": "PLAY-REC-D337-DERRO-R8-V-OA-INVISIBLE-S2-KILLED-001",
+      "source_checkpoint": "D337-1130-DERRO-R8-V-REVIVED-S1-KILLED-S2-INVISIBLE-001",
+      "destination_checkpoint": "D337-1130-DERRO-COMBAT-CLOSED-AFTERMATH-V-DECISION-001",
+      "event": {
+        "event_id": "D337-R8-V-OA-INVISIBLE-S2-KILLED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Move, outrageous athleticism if needed, attack vex, quick toss' authorizes movement, OA if necessary, Vex main attack and conditional follow-up against surviving S2. V stands from prone at(46,61,5) costing15ft before activating adopted Outrageous Athleticism for2MP (3→1/7), speed30→60, jump distance+30. DM adjudicates initial straight rough fissure passage at threshold(70,80,10): S2 used R8 ordinary move from(70,75,10) 5ft to threshold then 10ft inward on rough ground, total30ft movement; invisible, no Hide, audible footsteps from entrance, clear weapon line to(70,90,10), no further interior exploration or new enemies asserted. V runs 10ft along direct rising rough slope toward threshold, movement cost20ft, jumps remaining~21ft to threshold near S1 corpse (cost~21ft), total~56ft incl standing; max running jump37ft from STR7+30. Difficult landing Acrobatics DC10 actual15+8=23 success; V upright. No opportunity attack. S2 audible at10ft, AC13, invisible disadvantage on thrown main Psychic Blade, no eligible conscious adjacent ally, no Sneak Attack. V explicitly applies Weapon Mastery Vex costing1MP (1→0/7), actual disadvantage d20 7,4 keep4+9=13 hits AC13, d6=6+4=10 psychic, S2 HP2→0 dead, invisibility/concentration ends. No Quick Toss because sole living hostile killed, no bonus action or superiority die spent, no extra attack or NPC reaction. V6/48, Sup2/4, Psi6/6, action spent, BA/reaction available. Combat hostile roster exhausted (D1-D4/S1-S3 dead), no more combat turn or new exploration assumed. Cirren's readied Toll the Dead does not trigger on dead creature, held cantrip concentration released upon combat closure, no slot. Fenar remains 10/59+6 THP, Rage active Beast Claws (0 uses left), Shift active2/3, MP0/6, no new resource spend. Mara and coach/four horses healthy. No loot or Galepierce retrieval, healing, rest, time advance beyond combat, payment or further pursuit authorized. Actual visible RNG batch84b26c3e2e359be18a9dffcd366e229f.",
+        "before": "V prone6/48 at(46,61,5), MP3/7 Sup2/4, S2 invisible2/36 retreating, all V actions fresh.",
+        "after": "V upright6/48 at(70,80,10), MP0/7 Sup2/4; S2 dead, all seven foes defeated, combat closed, aftermath V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 241,
+      "chunk_index": 204,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-AFTERMATH-SEARCH-PROSPECTING-EVIDENCE-001.json",
+      "source_blob": "81a29b3fab75fc397f7c576ae00446acb28dc5a7",
+      "request_id": "PLAY-REC-D337-DERRO-AFTERMATH-SEARCH-PROSPECTING-EVIDENCE-001",
+      "source_checkpoint": "D337-1130-DERRO-COMBAT-CLOSED-AFTERMATH-V-DECISION-001",
+      "destination_checkpoint": "D337-1150-DERRO-AFTERMATH-PROSPECTING-EVIDENCE-LOOT-PENDING-001",
+      "event": {
+        "event_id": "D337-DERRO-AFTERMATH-SEARCH-PROSPECTING-EVIDENCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Search these strong fuckers. 3 mages… What where they doing here… what are these creatures…' authorizes search of seven dead Derro and examination of the immediate known worksite, not entering deeper excavation, sale, new rest or spending. Day337~11:30–11:50, V/Cirren/Fenar examine S1/S2 and the other five bodies, clear immediate slope and first already-established 10ft of fissure; no deeper exploration or new hostile group asserted. Standing safe postcombat retrieval directive: recover single original Galepierce physically from by dead D3, V carried qty1 again, no duplication or expense. Newly adjudicated mundane equipment present: four light crossbows with partly used bolt cases, four hooked spears, three ordinary quarterstaffs, three component pouches (no visible diamond), worn clothing, ordinary prospecting tools at work face (two picks, hammer/chisels, small wedges, sample sacks); all discovered/unclaimed except V's own dart. No magical item identified, no Detect Magic cast or guarantee of absence, no sale or appraisal. Modest carried coin only: four guards each 2d6 sp, three savants each 1d6 gp plus 1d6 sp, predeclared economy-scaled distribution; actual D1 5+5=10sp, D2 5+6=11sp, D3 5+6=11sp, D4 1+2=3sp, S1 1gp+3sp, S2 5gp+4sp, S3 4gp+4sp; total10gp46sp, counted and offered for collection, not credited to V or shared custody yet. No hoard rolled. Cirren self-Guidance and History d20=9+7+d4=3=19 vsDC14 success: identifies Derro as subterranean dwarfkin, sorcerous leaders called savants, natural magic resistance and sensitivity to sunlight; three were innate arcane casters (2014 MTF pp158–159, bestiary and fluff from 5etools-mirror-3/5etools-src), not proof of local ancestry, named gods, or imported setting history. Investigation with Fenar's Undercommon translation as meaningful Help and separate Guidance: adv18,15 keep18+7+d4=3=28 vsDC13 success. New immediate physical evidence DM-adjudicated consistent with previously fixed prospecting group: chipped pale/gray mineral samples in numbered cloth wraps, a charcoal-marked rough Undercommon working tally on folded scrap with sample marks, short marked lengths and repeated crossed-out trial sections, fresh chisel/pick scars on exposed stone and sorted rubble; clear systematic sampling of the natural rock seam, no proven ore identity/value, employer, destination, wider operation, ancestral link, captive or hidden settlement. Evidence indicates they were conducting an extraction/prospecting operation, not simply waiting to ambush V; their exact ultimate objective and source unknown, deeper passage not examined. The scrap and samples are found, examined and left available for V to take; no forced pickup, no promise or unchosen spell. Both Guidance cantrips expire after their checks, no slots spent, all original dice genuine visible receipt46c6e14e542556184a0615131b56c32d. No damage or healing; Fenar's active Rage/Beast Claws and Shift expire during 20-minute search, 6 unspent temporary HP remain under normal 2014 THP until depleted or long rest, no regeneration; no new rage/shift/MP. Mara remains with healthy coach/four horses on road. V6/48 C51/51 F10/59+6THP, no rest or daily supply charge. No boundary manifest created here because prior unresolved owner boundary remains and no overlapping sync is authorized; combat closure already durably saved; this new search checkpoint is immutable recovery only.",
+        "before": "D337~11:30 after combat; Galepierce uncollected, no search/loot/identity assessment, Fenar active Rage/Shift.",
+        "after": "D337~11:50 search completed, Galepierce recovered, counted coins and evidence unclaimed, identity and prospecting established, Fenar Rage/Shift inactive with 6THP retained, HP/slots unchanged, V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 242,
+      "chunk_index": 205,
+      "source": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-EXCAVATION-MOTIVE-DISCUSSION-001.json",
+      "source_blob": "d51235aaa8e658d716d332665c5c208026e2da62",
+      "request_id": "PLAY-REC-D337-DERRO-EXCAVATION-MOTIVE-DISCUSSION-001",
+      "source_checkpoint": "D337-1150-DERRO-AFTERMATH-PROSPECTING-EVIDENCE-LOOT-PENDING-001",
+      "destination_checkpoint": "D337-1150-DERRO-EXCAVATION-MOTIVE-DISCUSSED-V-DECISION-001",
+      "event": {
+        "event_id": "D337-DERRO-EXCAVATION-MOTIVE-DISCUSSION-001",
+        "accepted": true,
+        "evidence": "V observes 'They attacked us immediately… whatever is here, they did not want us to find'. Cirren agrees the resistance is consistent with protecting the excavation, but distinguishes that inference from established motive: the band may also have wanted supplies/cargo or to eliminate passing witnesses, and the mineral samples/work tally alone do not prove a valuable secret. Fenar points out that the wounded savant retreated into the fissure rather than along the exposed road. Both support investigating the immediate excavation further if V chooses. No new physical evidence, mineral identification, hidden settlement, treasure, foe, or ultimate motive established. No movement beyond prior examined 10ft, no spell, roll, loot collection, elapsed time, healing, or other resource change; V's next choice remains whether to explore, claim loot, heal/rest or leave.",
+        "before": "Prospecting evidence found; V considering motive.",
+        "after": "V and companions discuss possible secrecy; motive remains unverified; deeper exploration pending V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 243,
+      "chunk_index": 206,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json",
+      "source_blob": "ed0348e3922f27329343124f13ce6a9e790a38d4",
+      "request_id": "PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001",
+      "source_checkpoint": "D337-1150-DERRO-EXCAVATION-MOTIVE-DISCUSSED-V-DECISION-001",
+      "destination_checkpoint": "D338-0600-DERRO-EXCAVATION-RETURN-RESTED-V-DECISION-001",
+      "event": {
+        "event_id": "D337-338-DERRO-EXCAVATION-CAMP-REST-RECOVERY-001",
+        "accepted": true,
+        "evidence": "Exact player 'We should rest first, then go at first light / Use all my hit dice needed to heal fully' authorizes disengaging from defeated Derro excavation, camping nearby, a qualifying rest and returning to the entrance at first light; sequential V Hit Dice expenditure until full or exhausted. Party withdraws together to a nearby sheltered roadside campsite out of direct sight of fissure, intact coach/four horses reunited, no further scouting, loot transfer, travel-leg distance, new expense or local adversary asserted. All seven established Derro dead; no independently established pursuers. Day337 already contained its permitted random travel encounter, and return leg cap1/1 reached, so per rules-travel-communication no night random occurrence roll; quiet rest, not an invented d100. Wilderness classification, one qualifying overnight SR for party and one weighted LR unit0→1/6 at Day338 dawn; V's four-hour motionless requirement met, no duplicate SR/LR credit. Before rest Second Wind already0/1, Psi dice full6/6 so neither pre-rest limited feature can/should be used. D337 daily rations3 and horse feed4 charged once, rations27→24 feed36→32; Day338 charge pending. V Rogue4/Fighter3 CON+1, begins6/48, actual3d10 faces7,7,3 plus1 each =20 healing; 4d8 faces2,4,4,3 plus1 each=17, total37, V43/48; HD7→0, none further available. No refreshed Second Wind or other additional V feature automatically spent outside specific standing pre-rest authorization. Fenar independently spends d12 HD until full, CON+2, faces12,4,3,6,6,9, raw14+6+5+8+8+11=52, actual49 capped59/59, HD6→0; 6 existing THP remain, Rage0/4 and Shift2/3 do not restore on SR, inactive, CLIMB adaptation retained. C51/51 full, HD6/6 unchanged, slots3/0/0 unchanged, CD2/2. SR V MP0→7, Sup2→4, ActionSurge0→1, SecondWind0→1, PsiRecovery1/1 unchanged, Psi6, PastLife3, freeWhispers1 unchanged; F MP0→6. Genuine visible RNG batch acff9f04e41a3111318ef120d4e7d8f5. Day338 dawn routine Tamsin contact under standing daily instruction, no particular reply/outcome invented. Party returns together to established fissure entrance at first light, no deeper entry, new discoveries, spells, purchases, item claim or new encounter. Original Galepierce still carried; counted loot and samples/tally remain unclaimed at excavation, no loss or new custody asserted. V has 43/48; refreshed Second Wind available if explicitly chosen, not auto-spent after rest. No overlapping sync boundary submitted because earlier unresolved owner boundary remains; this recovery chunk preserves actual accepted overnight/return.",
+        "before": "D337~11:50 V6/48 HD7/7 MP0 Sup2 AS0 SW0; F10/59+6THP HD6 MP0 Rage0 Shift2; C51/51 slots3/0/0; LR0/6, supplies27/36.",
+        "after": "D338~06:00 V43/48 HD0 MP7 Sup4 AS1 SW1; F59/59+6THP HD0 MP6 Rage0 Shift2; C51/51 slots3/0/0; LR1/6 supplies24/32; entrance returned to, no deeper entry.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 244,
+      "chunk_index": 207,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001.json",
+      "source_blob": "9d50fc9349de4c0c9e5103f975f8b802e2deda5b",
+      "request_id": "PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001",
+      "source_checkpoint": "D338-0600-DERRO-EXCAVATION-RETURN-RESTED-V-DECISION-001",
+      "destination_checkpoint": "D338-0610-DERRO-ENTRANCE-DETECT-MAGIC-V-FULL-HP-001",
+      "event": {
+        "event_id": "D338-V-SECOND-WIND-POST-REST-001",
+        "accepted": true,
+        "evidence": "Authorized Second Wind actual d10 10+3=13 potential, capped5 HP; V43→48, SecondWind1→0, LR1→0 under wilderness significant feature expenditure.",
+        "before": "V43/48, SecondWind1/1, LR1/6",
+        "after": "V48/48, SecondWind0/1, LR0/6",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 245,
+      "chunk_index": 207,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001.json",
+      "source_blob": "9d50fc9349de4c0c9e5103f975f8b802e2deda5b",
+      "request_id": "PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001",
+      "source_checkpoint": "D338-0600-DERRO-EXCAVATION-RETURN-RESTED-V-DECISION-001",
+      "destination_checkpoint": "D338-0610-DERRO-ENTRANCE-DETECT-MAGIC-V-FULL-HP-001",
+      "event": {
+        "event_id": "D338-CIRREN-DETECT-MAGIC-ENTRANCE-001",
+        "accepted": true,
+        "evidence": "Cirren ritual Detect Magic at established entrance, no slot spent; no additional magical presence on exposed immediate worksite, only known party carried magic. No deeper entry or proof of absence beyond effective spell reach.",
+        "before": "06:00, no concentration",
+        "after": "~06:10, Detect Magic concentration active ~10 minutes, V decision pending",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 246,
+      "chunk_index": 208,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-LIGHT-EXCAVATION-WORK-CHAMBER-001.json",
+      "source_blob": "75dceaac7f8994740cb995eaab98036b79b1f425",
+      "request_id": "PLAY-REC-D338-DERRO-LIGHT-EXCAVATION-WORK-CHAMBER-001",
+      "source_checkpoint": "D338-0610-DERRO-ENTRANCE-DETECT-MAGIC-V-FULL-HP-001",
+      "destination_checkpoint": "D338-0613-DERRO-WORK-CHAMBER-SILVER-PROSPECTING-DESCENT-PENDING-001",
+      "event": {
+        "event_id": "D338-DERRO-WORK-CHAMBER-SILVER-PROSPECTING-001",
+        "accepted": true,
+        "evidence": "Exact player 'enter with light' authorizes entering the existing fissure with illumination, not taking property or entering a new hazardous descent. At D338~06:10 Cirren casts prepared-known Light cantrip on his own shield (2014 bright light20ft/dim additional20ft, 1h until~07:10, nonconcentration, no slot); retains Detect Magic concentration until~06:20. V, Cirren and Fenar enter together; Mara independently stays with the intact coach/four horses nearby on road. Proceed cautiously through the established initial10ft straight fissure and another roughly35ft of rough gently descending natural passage, reaching a small worked chamber about45ft from entrance by~06:13. DM establishes finite initial explored geometry: chamber roughly25ft long by20ft wide, ceiling6–9ft, rough floor, accessible return passage, no forced squeeze/climb/fall, no additional creature observed or encounter triggered. Seven crude bedding places, ordinary water/food remnants, sorted rock piles, three tied ore sacks at wall, and a newly exposed dense dull silver-gray metallic-looking vein in pale stone are directly visible; short chalk Undercommon marks by sorted piles translate literally via Fenar as 'poor stone' and 'silver stone'. Evidence establishes Derro identified and separated material they believed silver-bearing; no assay, exact composition, weight, market value, commercially viable deposit, ownership, wider faction or ultimate motive confirmed. These mundane objects remain where found, no custody transfer. A narrow natural passage opens at chamber's far side and descends out of sight; old rope secured to rock at its lip and repeated scrape/boot marks indicate prior use, no surveyed depth, safe route, further occupants or destination verified. Detect Magic detects no new nonparty magical presence within effective range from explored chamber and accessible passage; Light shield and existing carried magic are expected, no claim about farther or blocked areas. No hidden door/trap conclusively ruled out, no search/assay or hazardous descent undertaken. No dice warranted for visible features or Fenar reading straightforward known language; no new damage, limited resources, supplies, purchases, loot or quest progress beyond discovery. Pause at chamber before V chooses further examination or descent. No connection to V ancestry asserted.",
+        "before": "At entrance; Detect Magic active, only first10ft examined.",
+        "after": "Light shield; explored first chamber and visible silver prospecting evidence; deeper descent pending V choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 247,
+      "chunk_index": 209,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-ORE-SACKS-EXAMINED-001.json",
+      "source_blob": "9734d92fe956cdc329c6e53c30343e9a7c342e38",
+      "request_id": "PLAY-REC-D338-DERRO-ORE-SACKS-EXAMINED-001",
+      "source_checkpoint": "D338-0613-DERRO-WORK-CHAMBER-SILVER-PROSPECTING-DESCENT-PENDING-001",
+      "destination_checkpoint": "D338-0616-DERRO-ORE-SACKS-EXAMINED-DESCENT-PENDING-001",
+      "event": {
+        "event_id": "D338-DERRO-ORE-SACKS-EXAMINED-001",
+        "accepted": true,
+        "evidence": "Exact player 'look through the sacks' authorizes opening and examining all three tied sacks in first worked chamber, not removing or transporting their contents. Day338~06:13–06:16 V and companions open and visually compare them. DM establishes mundane contents consistent with previously fixed silver-prospecting operation: first sack mostly coarse pale freshly broken host rock with sparse dark metallic-looking flecks, second sack denser hand-selected gray metallic-looking ore fragments, third sack smaller crushed and sorted pieces of similar metallic-looking material, more carefully separated from waste rock, no refined ingots or coins. Sacks marked with charcoal sorting symbols; Fenar matches the same Undercommon 'silver stone' label on the latter two, and 'poor stone' on the first. This supports a deliberate trial extraction and sorting process, not verified ore assay, grade, yield, weight, sale value, commercially viable deposit or proof of silver. All contents mundane as far as currently active Detect Magic can determine; no unfamiliar magic, documents, hidden compartment, magic item or creature discovered by this ordinary visual examination. No check needed for directly visible contents and straightforward known-language markings; no assay attempted. Contents stay in sacks in chamber, no loot or sample custody changed. No deeper passage entry, spell/feature expenditure, new damage, supplies consumed or other resource change. V chooses next action.",
+        "before": "Three tied sacks in first chamber, contents not examined.",
+        "after": "Three opened sacks of sorted rock/metallic-looking ore examined, unclaimed; deeper descent pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 248,
+      "chunk_index": 210,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-LOWER-GALLERY-EXPLORATION-001.json",
+      "source_blob": "12020f8af9c166b568020cd18270917d29c6dee5",
+      "request_id": "PLAY-REC-D338-DERRO-LOWER-GALLERY-EXPLORATION-001",
+      "source_checkpoint": "D338-0616-DERRO-ORE-SACKS-EXAMINED-DESCENT-PENDING-001",
+      "destination_checkpoint": "D338-0619-DERRO-LOWER-GALLERY-OBSTRUCTED-CRACK-PENDING-001",
+      "event": {
+        "event_id": "D338-DERRO-LOWER-GALLERY-EXPLORED-001",
+        "accepted": true,
+        "evidence": "Exact player 'keep descending' authorizes following the established rope passage to its next accessible chamber. Fenar independently checks visible anchor and rope condition and uses her retained climb adaptation to lead; passage is a steep but ordinary rough 25ft descent with reliable footholds, intact rope and anchor, not a free-hanging shaft or hazardous failed check. V and Cirren follow with rope and footholds, shield Light maintained, no ability check needed for ordinary assisted climbing, no feature or consumable spent. D338~06:16–06:19: reach lower working gallery approximately 70ft of passage from entrance, about25ft below upper chamber, 35ft long x15ft wide, 7–10ft high, two rough timber roof props near widened excavation, ore vein visibly continues through wall at this level; three short blind trial cuts end in solid worked stone and a deeper descending natural crack at the far end has rubble tightly packed across its opening. A simple rope basket and small wooden hand-winch for lifting ore sit near foot of descent. Approximately six filled baskets of unassayed gray metallic-looking rock arranged next to winch, no custody or value assigned. No additional creature observed, no sound of activity, no evidence of another occupied camp, ancient seat, magical object or hidden treasure. Cirren Detect Magic senses no unfamiliar magic within effective range; concentration expires naturally at~06:20 if no further extension. Fenar notes the packed rubble might be deliberate or a response to unstable rock; cannot tell without examination; no digging or moving props authorized. This is end of readily accessible worked mine, not proof of no deeper void or concealed path. Existing 7 dead Derro, prospecting evidence and unknown mineral/assay/title unchanged. No new roll, damage, loot transfer, feature use, supplies, healing or expenditure. Pause before disturbing rubble or conducting further search.",
+        "before": "Upper work chamber sacks inspected; rope descent pending.",
+        "after": "Lower working gallery reached; ore workings and obstructed crack observed; deeper access unverified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 249,
+      "chunk_index": 211,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-RUBBLE-PACKING-INVESTIGATED-001.json",
+      "source_blob": "2aa9a6c1dbcac0202a938da19905db12677e7ab0",
+      "request_id": "PLAY-REC-D338-DERRO-RUBBLE-PACKING-INVESTIGATED-001",
+      "source_checkpoint": "D338-0619-DERRO-LOWER-GALLERY-OBSTRUCTED-CRACK-PENDING-001",
+      "destination_checkpoint": "D338-0624-DERRO-DELIBERATE-RUBBLE-PACKING-EXAMINED-001",
+      "event": {
+        "event_id": "D338-DERRO-RUBBLE-PACKING-INVESTIGATED-001",
+        "accepted": true,
+        "evidence": "Exact player 'investigate' authorizes examining the lower-gallery obstruction with companions, not disturbing it. D338~06:19–06:24; Cirren's earlier Detect Magic expires naturally at06:20, then he self-casts Guidance and makes Investigation with V's routine feasible Help (V holds light/helps compare tool marks and stone placement, no dangerous commitment). Predetermined DC14 distinguishes deliberately packed dry-stone rubble from natural collapse; DC18 identifies the supported lip and a plausible safe removal approach. Actual visible Python secrets batch411dfcf8f3ce70fe5f5fb6d076f6a51b, advantage d20 faces12,7 keep12+7 Investigation + Guidance d4=4=23, both thresholds met. Physical evidence: smaller stones deliberately wedged between larger stones, repeated fresh tool marks and a roughly level face; loose fall debris was deliberately packed into the descending natural crack, rather than entirely random collapse. Above the packing, a fractured overhanging slab rests on one side of the rock lip; pulling lower stones or the supporting wedge could destabilize it. A faint cool draft passes through a small gap; suggests connected airspace but no verified chamber, depth, exit, occupant, ore value or purpose. Cirren identifies a cautious method: leave load-bearing wedges and existing timber props untouched, first brace the fractured lip and remove loose top stones in a controlled sequence. Existing picks, rope, wedges and local timber props are visible but suitability of additional bracing and actual clearing remain to resolve; no guaranteed safe removal, no digging, no new trap or monster established. Fenar can help with physical work if V authorizes. No unfamiliar magic observed before Detect Magic expiry; Guidance expires on check; Light shield remains until~07:10. No loot transfer, spell slot/limited resource expenditure, damage, consumption or further descent.",
+        "before": "Obstructed descending crack observed, cause unknown.",
+        "after": "Deliberate packing and fractured slab identified, cautious removal method proposed, no disturbance; V decides.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 250,
+      "chunk_index": 212,
+      "source": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-RUBBLE-CLEARED-NATURAL-CAVERN-REVEALED-001.json",
+      "source_blob": "e80403578d90faf8acf8ca3b6320c628b42a0ec0",
+      "request_id": "PLAY-REC-D338-DERRO-RUBBLE-CLEARED-NATURAL-CAVERN-REVEALED-001",
+      "source_checkpoint": "D338-0624-DERRO-DELIBERATE-RUBBLE-PACKING-EXAMINED-001",
+      "destination_checkpoint": "D338-0649-DERRO-RUBBLE-CLEARED-CAVERN-SHELF-PENDING-001",
+      "event": {
+        "event_id": "D338-DERRO-RUBBLE-CLEARED-NATURAL-CAVERN-REVEALED-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' accepts Cirren's proposed cautious bracing and clearing of deliberately packed rubble. D338~06:24–06:49, Fenar selects sound spare mining timber/offcuts and wedges from the existing abandoned worksite (new mundane physical detail), not the two installed gallery props; Cirren checks placement according to the prior successful Investigation23 and casts Guidance on Fenar. V provides routine feasible Help by steadying pieces while Fenar positions the brace; no new limited feature or personal equipment spent. Predetermined Athletics DC13 for controlled bracing/removal; on failure stop with original supporting stones intact. Actual visible Python secrets batch d2a1dff42a44140ae7898bdbaf6b3f22: advantage d20 faces8,7 keep8 +8 Athletics + Guidance d4=4 =20/DC13 success. Brace seated against fractured lip, loose upper packing removed in controlled sequence, existing supporting wedges and installed props left in place; creates a roughly 3ft-wide, 4ft-high accessible opening without collapse or damage. Local temporary brace supports the cleared lip, not a professional mine-wide safety certification. Cleared stones set aside, not taken; spare timber/wedges now installed, no personal cost or asset claim. New visible geometry beyond cleared packing: about10ft gently descending natural throat leads to a narrow rock shelf overlooking a natural cavern; from the opening/approach Cirren's Light reveals the nearby shelf and portions of cavern wall, with a roughly30ft drop below the shelf and a continuing metallic-looking seam exposed on the near wall. Distant dripping/running water and cool airflow, no sound of voices or creatures, no worked steps or fresh extraction beyond this point visible, no established safe descent, no verified deeper route, new foe, hoard, magical effect, ancient connection or reason for sealing proven. The opening and near view are discovered without traversing the exposed shelf or descending the drop; those consequential choices remain pending. Mineral identity, amount, purity, value and legal ownership unverified. Detect Magic already expired, Light on shield until~07:10, Guidance consumed by check. All previous unclaimed loot and ore remain on site. No new damage, spell slot, MP, supplies consumed, other limited feature, expenditure, rest or travel progress.",
+        "before": "Deliberate rubble packing examined, unstable lip, clearing proposal pending.",
+        "after": "Temporary brace installed, top packing cleared, view of natural cavern/shelf and continuing seam; descent pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    }
+  ]
+}

@@ -88,3 +88,16 @@ Starting point. Imani’s disease was cured. Ulric is coherent, with intermitten
 Prepare. If Ulric requests it, a modern reviewer can take a statement at Thornmere or receive it by courier. If an injured person’s record can be authenticated, compare what it says to Ulric’s own account. He can acknowledge harm even when his borrowed recollections are too uncertain to identify a victim. Let the physician speak to Ulric’s present ability to participate. A reasoned decision can permit written consultation or supervised travel, impose a restriction, or refer a documented offense for a hearing. The party can move on while it is considered.
 At the table. If Elias and A-02 independently welcome contact, give A-02 the first question. A workable request is to test whether an empty vessel holds a stable pattern, using an inert model. Elias has the means to observe it. Ulric knows which sign predicted failure in his early work. If a test rig is needed, obtaining it intact from a decommissioned treatment room can be the expedition. The risk is to a replaceable model before anyone asks A-02 to decide about transfer.
 Possible endings. Rule out an incompatible vessel and leave A-02 stable, establish a reproducible result for a separate voluntary transfer decision, or close the inquiry because A-02 prefers continued care with Elias. Imani may visit Blackthorn independently. Tamsin can offer a short stay if space and funds allow. A-01/Aven was located, arrived and welcomed245; do not repeat that search. A-03 still has no verified address/reply. Tamsin will need guest terms and safeguards before offering research access, especially given A-03’s history of nonconsensual experiments. Mara can pursue the promised library on its own merits.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D430-OREN-SEPARATES-OBSERVATION-FROM-RECONSTRUCTION-001
+
+Comparison notes prepared, no external result.
+
+Oren uses his actual two gauges and existing comparison invitation to mark observed instrument features separately from his interpretation of the missing crew; he prepares a comparison sheet which visiting researchers may challenge. No visit, external witness, new measurements at the bridge or retraction established. Existing means; next check on actual comparison/contact rather than repeated idle reviews.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0701-0750.json).

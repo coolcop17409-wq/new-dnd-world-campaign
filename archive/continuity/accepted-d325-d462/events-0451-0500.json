@@ -1,0 +1,1095 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 451,
+      "chunk_index": 346,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-ASSOCIATION-SUBMITTED-COVERT-TALKS-001.json",
+      "source_blob": "11be1ac7dc0047cf3e8653c6053a96bbcfcbbc91",
+      "request_id": "PLAY-REC-D386-CAERETH-ASSOCIATION-SUBMITTED-COVERT-TALKS-001",
+      "source_checkpoint": "D386-1005-CAERETH-ASSOCIATION-RECOGNITION-TERMS-PENDING-001",
+      "destination_checkpoint": "D386-1020-CAERETH-CONFIDENTIAL-OPERATIONS-JURISDICTION-PENDING-001",
+      "event": {
+        "event_id": "D386-CAERETH-COUNCILLOR-ACCEPTS-PRELIMINARY-CONFIDENTIAL-TALKS-001",
+        "accepted": true,
+        "evidence": "Exact player 'yes' answers the councillor's two linked questions at D386~10:05: permits examination/submission of authenticated association counterpart and accepts the proposed political-standing scope as meeting V's ambitions. V presents authenticated counterpart of all three assents; councillor examines the written private terms (D383 actual ratification), confirms they preserve separate titles, estates, finances, authority and explicit affected-House consent. Returning V's counterpart, councillor directs secretary to make and lodge a certified transcription for the recognition file; actual copy completed/accepted by secretary during ordinary discussion, originals remain Elara household, V retains own counterpart, no additional fee or disclosure of unrelated private evidence. Councillor follows through on promised sponsorship: endorses and signs recommendation for formal recognition before proper Crown/Assembly authority and for regular relevant security/trade/foreign-relations consultation invitations to V or Elara, acknowledging local representation within agreed mandate. Recommendation lodged in court's outgoing internal file, not enactment, monarch approval, Assembly vote/seat, merged titles, foreign grant, new military/financial obligation or automatic sovereignty. No new signatures by V beyond previously ratified association. Councillor then independently accepts arranging confidential EXPLORATORY talks with authorized Ossent counterparts in response to already received D369 invitation/annex, within his existing demonstrated remit to organize preliminary correspondence/consultation (D316). Directs secretary to draft limited confidential reply accepting preliminary discussion and proposing nominated representatives; no finished dispatch, confirmed venue/date, Ossent acceptance, treaty or joint field mandate yet. Keeps House recognition separate from secret operations; acknowledges V's already stated commission-by-commission compensation, explicit objectives and right to decline, supports that as negotiating basis, not approved funds or operation. Crownsunder has not conceded throne claim; Ossent's previous condition and its officials' exploratory invitation remain distinct from final Crown assent. Councillor raises concrete unresolved jurisdiction question: whether future individually authorized covert missions should be limited to Crownsunder/Ossent territory or may include operations inside Veyr when both governments explicitly authorize and actual risks/means allow. No blanket extraterritorial permission, assassination authority or V commitment. He awaits V's view. ~15 minutes for review/copy/discussion, D386~10:20. Approved1600gp treasury preparation retained but no physical collection. No rolls, HP/features, purse, supplies, custody beyond court's new certified association copy, new mission or travel. Existing owner reconciliation backlog; no overlapping boundary.",
+        "before": "Ossent proposal received and under review.",
+        "after": "Councillor directs preparation of affirmative exploratory reply; no dispatch or agreement; asks V about proposed future jurisdiction.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 452,
+      "chunk_index": 347,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-CASE-BY-CASE-MANDATE-REPLY-PREPARED-001.json",
+      "source_blob": "33d7e3727f451a12336871f8ac072d1fcd270368",
+      "request_id": "PLAY-REC-D386-CAERETH-CASE-BY-CASE-MANDATE-REPLY-PREPARED-001",
+      "source_checkpoint": "D386-1020-CAERETH-CONFIDENTIAL-OPERATIONS-JURISDICTION-PENDING-001",
+      "destination_checkpoint": "D386-1030-CAERETH-CASE-BY-CASE-REPLY-TREASURY-READY-001",
+      "event": {
+        "event_id": "D386-V-CASE-BY-CASE-COVERT-OPERATIONS-TERMS-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'I am open to the ask, but the I will take them on a case by case basis' answers jurisdiction question: V willing to consider independently offered operations including inside Veyr, but not a standing commitment or blanket consent. Councillor independently agrees to use this as Crownsunder's preliminary negotiation position: each operation separately proposed with specific objectives, authority/jurisdiction, available intelligence, risks, costs, negotiated compensation, and explicit acceptance; V may refuse, no standing payroll, compulsory service, automatic joint authorization or personal underwriting. No promise that Ossent or Crown will approve future mission, payment or extraterritorial action. Elara independently supports retaining right to decline and no open-ended obligation on the three Houses. Councillor completes and signs limited confidential affirmative reply to Ossent's previously received D369 exploratory invitation, authorizes royal secretary to lodge sealed reply in ordinary official outgoing correspondence for onward dispatch through established Caereth–Orsaven route. Actual sealed reply accepted into secretary's official outgoing custody during meeting; no actual departure, recipient receipt, confirmed meeting time/venue, Ossent agreement, treaty, suspension of throne claim, new intelligence source, covert unit or commission enacted. Reply includes willingness for confidential preliminary talks and case-specific mutually authorized operations as negotiating basis, without disclosing private association terms or binding V; councillor intends to invite V to talks subject actual scheduling and counterpart consent. Secretary returns with confirmation approved1600gp is ready at treasury; collection can occur immediately after audience via ordinary procedure, but no tender, V receipt, deposit or purse increase yet. Councillor offers V opportunity to raise any remaining matters before departing; no further V action assumed. D386~10:30 same private chamber; no checks required for expression of V's limits and voluntary NPC acceptance of proposed basis, routine internal correspondence preparation, or confirmed previously approved payment availability. No resource expenditure, rest, title recognition, troop pledge or new mission. Existing owner reconciliation backlog; no overlapping boundary.",
+        "before": "Councillor asks if potential future missions can extend into Veyr.",
+        "after": "V open to individual requests only; councillor supports case-by-case terms and lodges signed exploratory reply for forwarding; treasury ready, no payment or mission, V next decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 453,
+      "chunk_index": 348,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-CROWN-ARRIVAL-CIRCLE-SEQUENCE-LEARNED-001.json",
+      "source_blob": "5c985086583e6adfc9d40d2888e1bb637dd6eef4",
+      "request_id": "PLAY-REC-D386-CAERETH-CROWN-ARRIVAL-CIRCLE-SEQUENCE-LEARNED-001",
+      "source_checkpoint": "D386-1030-CAERETH-CASE-BY-CASE-REPLY-TREASURY-READY-001",
+      "destination_checkpoint": "D386-1050-CAERETH-CROWN-ARRIVAL-CIRCLE-INSPECTED-001",
+      "event": {
+        "event_id": "D386-CAERETH-CROWN-PERMANENT-CIRCLE-V-INSPECTION-SEQUENCE-001",
+        "accepted": true,
+        "evidence": "Exact player: 'One other thing... if I can get ahead of it while I can... I am looking into teleportation, and if it is possible I would like to see a Permanent Circle of Crownsunder'. Interpreted as requesting actual escorted access to an existing permanent destination circle for future transport planning, not commissioning construction, purchasing a casting, divulging the private Helm lead or teleporting. D386~10:30 Caereth private council chamber. New DM-established specific world fact, not retroactive claim of prior player knowledge: the Crownsunder Crown maintains one completed, functioning permanent Teleportation Circle at its guarded arrival chamber off the outer royal receiving courtyard in Caereth, separated from the private council/royal residential rooms; built and maintained by past Crown-funded qualified practitioners. This is credible exceptional state infrastructure in an established capital under world/politics/languages-magic-trade.md @084883c06830bcf597655f526841bbfd88baa794 and institutions/court canon; no exact construction date, network census, present qualified casting staff capacity or other city's circle assumed. Circle is an inbound destination, not an automatically usable outbound portal; ordinary finite NPC spell capacity applies. Existing D368 failed Orsaven access stands (no known Orsaven circle), D342 ancestral site lacks confirmed circle; no new universal teleport service. Security councillor has authority over ordinary palace security access and permits supervised inspection on legitimate existing ally/commission relationship; before check set DC12 introduction to keeper, DC18 escorted inspection and permission to study actual sequence, no unlimited arrival permission. Elara independently provides meaningful Help by explaining plausible diplomatic/rapid response travel purpose; Cirren in adjacent reception, no Guidance, no limited V resource. V delegated Persuasion +6 plus Luckstone+1; genuine visible receipt f8c819ca9a8ca4b27fc85fbcd80a03ec d20(12,15) keep15+7=22, both thresholds met. Councillor grants V supervised viewing and learning of the sequence, advises future planned arrivals be arranged/announced with palace security in advance, no carte blanche for others or diplomatic immunity; security controls actual arrival room and subsequent access. Royal attendant escorts V and willing Elara to arrival chamber; no new named NPC required. Actual circle is ten-foot-diameter ring of inscribed sigils inset into stone floor; the duty keeper confirms it is a completed permanent destination, no active portal or spell effect demonstrated. V actually studies its unique sequence for at least one minute as part of requested visit; under 2014 Teleportation Circle rule learns sequence (logical destination ID CIRCLE-CAERETH-CROWN-ARRIVAL-001, not a new physical map or invented magical writing syntax). Private V knowledge only, no public circulation, no assumption companions learn sequence merely by presence. Duty keeper explains for future Teleport this qualifies as known permanent circle on target under 2014 spell when able to cast; no casting, charge, attunement, circle construction, fee, or guarantee of access when security conditions materially change. No new spellcasting services/fees or ward mechanics inferred; no Helm terms revealed or purchase. Time ~D38610:50, V/Elara at outer royal arrival chamber with attendant, Mara/Cirren/Fenar remain in reception, coach/horses at house; approved1600gp treasury payment ready but not collected, no automatic subsequent action. Prior association and exploratory reply remain unchanged. Existing owner reconciliation backlog; no overlapping boundary.",
+        "before": "V in palace council, no confirmed permanent teleport destination known; treasury payment ready but not collected.",
+        "after": "V learned Caereth Crown permanent circle sequence with supervised permission; at arrival chamber, no teleport or payment, next V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "world/politics/languages-magic-trade.md",
+          "world/politics/geography-seats.md"
+        ]
+      }
+    },
+    {
+      "sequence": 454,
+      "chunk_index": 349,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-CROWN-FRONTIER-1600GP-COLLECTED-001.json",
+      "source_blob": "e1a7bf529b4856d6d463bf7d1465e0af08809ee9",
+      "request_id": "PLAY-REC-D386-CAERETH-CROWN-FRONTIER-1600GP-COLLECTED-001",
+      "source_checkpoint": "D386-1050-CAERETH-CROWN-ARRIVAL-CIRCLE-INSPECTED-001",
+      "destination_checkpoint": "D386-1105-CAERETH-FRONTIER-COMMISSION-PAID-001",
+      "event": {
+        "event_id": "D386-CROWN-FRONTIER-COMMISSION-FINAL-1600GP-PAYMENT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Great, lets collect' authorizes physical collection of the already approved remaining1600gp Crownsunder frontier intelligence commission, not spending, depositing or reallocating it. D386~10:50–11:05 V and Elara proceed with palace attendant from outer royal arrival chamber to treasury's ordinary receiving counter, present existing commission credentials and verified payment authorization. Treasurer checks the existing order and payee, tenders full1600gp in gold; V receives and acknowledges payment, treasury marks this one order discharged. No fee, deduction, additional reward or duplicate payment; total1800gp commission now paid in full including earlier D315 200gp advance. Personal purse2238gp1sp6cp +1600gp =3838gp1sp6cp, custody V/party personal funds, no bank/estate transfer or new storage promise. Prior lawful remittance alternative is superseded by actual local collection; never also remit the same order. No contested check, no new V oath or contract, no political recognition or mission accepted. V and Elara rejoin companions in palace reception after collection, D386~11:05, coach and horses remain at Rethwyn residence. Other current matters unchanged, including confirmed private Caereth permanent circle sequence knowledge, association recommendation pending, confidential reply in outgoing custody, Coris1100 outstanding, Ossent three deeds pending. No additional expenditure, rest or travel provisions. Existing owner reconciliation backlog; durable immutable receipt for later idempotent financial/quest/state posting, no overlapping boundary.",
+        "before": "Approved1600gp unpaid, prior200 paid, V2238gp1sp6cp.",
+        "after": "Actual1600gp collected once; total1800/1800 paid, remaining0, V3838gp1sp6cp.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 455,
+      "chunk_index": 350,
+      "source": "automation/recovery/chunks/D386/PLAY-REC-D386-CAERETH-FAMILY-LEISURE-DAY-001.json",
+      "source_blob": "bd08042a4e93708925b1a8bba5c06552aa96147e",
+      "request_id": "PLAY-REC-D386-CAERETH-FAMILY-LEISURE-DAY-001",
+      "source_checkpoint": "D386-1105-CAERETH-FRONTIER-COMMISSION-PAID-001",
+      "destination_checkpoint": "D386-2030-CAERETH-FAMILY-LEISURE-DINNER-COMPLETE-001",
+      "event": {
+        "event_id": "D386-CAERETH-RETHWYN-FAMILY-DAY-001",
+        "accepted": true,
+        "evidence": "Exact player 'Spend the day having fun with the fam' directs ordinary shared leisure for remainder of D386 with Elara, Mara, Cirren and Fenar; no delegated purchase, challenge with consequences, magical item visit, new political commitment, business transaction or specific V dialogue. From palace reception D386~11:05 party returns together to familiar Rethwyn city residence; Elara voluntarily hosts customary household luncheon and evening meal, ordinary horse/coach care already under her hospitality. Afternoon together in Caereth: leisurely walk through public streets, then return to the residence's courtyard for friendly practice footwork with Elara and Fenar, lighthearted stories and ordinary games; Cirren joins conversation and Mara enjoys time away from her papers. No actual contested bout, wagers, skill contest or dangerous exertion adjudicated; no player speech, precise combat actions, or limited features assumed. Elara independently chooses to set court papers aside for the day. Fenar speaks in third person and calls V Master. In evening the five share dinner at home with warmth and ordinary companionship; no new romantic commitment, private intimate event or consequential choice assumed. No separate purchase/admission fee, personal expense, estate charge, adventuring ration/feed draw, injury, exhaustion, new quest, letter arrival, rumor, Crown recognition, diplomatic dispatch/delivery, property decision or teleportation. No actual visit or appointment with Halewood; Nera's introduction retained, no expiry or promised timing established. D386~20:30 at Rethwyn residence after dinner, next action open; no overnight elapsed yet, LR progress remains0/6, all resources full. Routine dawn Tamsin already accounted, no new sending use. No RNG needed for ordinary voluntary leisure without a consequential uncertain outcome; preserve full agency over future actions. Existing owner reconciliation backlog, no overlapping owner boundary.",
+        "before": "D386~11:05 palace reception after collection, party resources full.",
+        "after": "D386~20:30 residence after shared leisure/dinner, no overnight, money/resources unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 456,
+      "chunk_index": 351,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001.json",
+      "source_blob": "e23e068fc9bccd9c14970b305eb9d965200f4bc6",
+      "request_id": "PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001",
+      "source_checkpoint": "D386-2030-CAERETH-FAMILY-LEISURE-DINNER-COMPLETE-001",
+      "destination_checkpoint": "D387-0800-CAERETH-RETHWYN-BREAKFAST-DECISION-001",
+      "event": {
+        "event_id": "D387-CAERETH-SECURE-HOSTED-NIGHT-001",
+        "accepted": true,
+        "evidence": "Exact player 'Next day' authorizes ordinary overnight and morning following accepted D386 20:30 family dinner at Rethwyn city residence, not choosing a new quest, item purchase, meeting or political action. Actual quiet secure hosted night D386→387 completes qualifying safe-city Short Rest and adds2 weighted Long Rest units0→2/6; not full Long Rest. All party HP/HD/class pools already full, no optional Second Wind/Psi Recovery use, no spent resources restored or fabricated. Elara household voluntarily provides customary breakfast and horse care; no personal fee, no packed ration/feed consumption. D387 dawn routine Tamsin exchange per standing order accounted, both Sending Stone pairs recharge, no specific business report or additional remote outcome asserted. D387~08:00 party together at breakfast, Mara and Elara interested in visiting Halewood if V chooses; Nera's earned letter still in V custody, no booked appointment, arrival, condition disclosure, price, acquisition/quest acceptance. No Crown recognition decision, confidential reply actual dispatch/delivery/meeting date, Coris reply or Ossent estate deed inferred from mere passage of one night. No roll required for routine safe household night; no random town encounter. No extra spending, magical cast, travel or other change. Existing owner reconciliation pending; no overlapping boundary.",
+        "before": "D386~20:30 family dinner complete, LR0/6.",
+        "after": "D387~08:00 breakfast, LR2/6, no other resource change, next V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 457,
+      "chunk_index": 352,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-CAERETH-HALEWOOD-HELM-RESTORATION-OFFER-001.json",
+      "source_blob": "b66f976023138279517d7d3c7e4f40bc5f957216",
+      "request_id": "PLAY-REC-D387-CAERETH-HALEWOOD-HELM-RESTORATION-OFFER-001",
+      "source_checkpoint": "D387-0800-CAERETH-RETHWYN-BREAKFAST-DECISION-001",
+      "destination_checkpoint": "D387-0900-CAERETH-HALEWOOD-HELM-OFFER-PENDING-001",
+      "event": {
+        "event_id": "D387-HALEWOOD-DORMANT-HELM-RESTORATION-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact player 'Go' follows D387 breakfast prompt to visit Rennic Halewood and authorizes ordinary local visit using earned Nera introduction, not purchase, commission acceptance, expedition departure, spell or expenditure. D387~08:00–09:00 V, willing Elara, Mara, Cirren and Fenar proceed on foot within familiar Caereth to Halewood's residence; coach and horses remain at Rethwyn house. Nera letter shown to Halewood, remains V-held; he voluntarily receives interested visitors. Actual private owner and authentic object preserved from D385 successful30/DC22 lead. Source private outline prep/dm-only/dm-helm-teleportation.md @4fe7b180735c34d17da8c5b534168f3a369925e7, G1 and ordinary interview G2/G3 passed; dangerous field departure remains conditional. Rennic personally explains genuine Helm of Teleportation is dormant: during an old expedition to an abandoned early post-Convergence wayfinding station in Crownsunder uplands, floor collapsed during evacuation and detachable integral focusing band separated. Colleague secured the band in an emergency equipment locker before retreat through service passage. One colleague later died of injuries; surviving colleague gave locker sketch. Halewood retired and wishes their survey records recovered/credited, not another reckless expedition. Helm owned by him, displayed on table, visible incomplete band seating; he permits examination, no touch/Identify/attunement or activation presumed. He has route sketch and repair folio; says probable route roughly three days each way, precise departure itinerary/access/supplies/field mechanics still to be prepared/verified before commitment to travel, not a public atlas pin or surveyed route. Shows relevant sketch and explains locker and records; he will supply copies if terms agreed, originals and helm remain his. Nera appraised authenticity/incomplete assembly, not working condition. No current rescue timer. Actual offers by independent owner from fixed private prep: 3600gp outright for dormant as-is helm and available repair/route notes, no promise of independent restoration; alternative 1200gp plus personally agreed retrieval of intact integral band and expedition survey records (or equivalent record he accepts), Halewood restores/inspects using original part if undamaged, keeps returned records, transfers functioning helm upon successful agreed restoration and payment of 1200gp at handover, no upfront deposit. Approx1–2 days careful workshop restoration if recovered undamaged, not guarantee in case of damage. Other proposals possible. No actual guaranteed sale or promise of successful recovery. Current dormant item zero usable charges, once properly restored PC-attuned published 2014 DMG normal mechanics (3 charges, 1 charge Teleport as action, 1d3 dawn recharge under existing PC exception; same-plane caster + up to8 willing creatures, destination familiarity constraints). No new global restriction or cost. V chooses response; no cash, custody, time beyond local visit and ordinary conversation, HP/feature/food change. No roll for routine informed visit and voluntary disclosure, bargaining if chosen will be separately adjudicated. No new unrelated quest, court/estate outcome or departure. Existing owner reconciliation backlog; no overlapping boundary.",
+        "before": "Earned introduction, no owner visit or condition/terms known.",
+        "after": "Owner met, dormant authentic helm displayed, condition and recovery opportunity disclosed, two unaccepted offers stated; V next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 458,
+      "chunk_index": 353,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-EXPLAINS-EXPEDITION-BARGAIN-001.json",
+      "source_blob": "3c74764dd4b8768a8af441507c34f5e67ab208d1",
+      "request_id": "PLAY-REC-D387-HALEWOOD-EXPLAINS-EXPEDITION-BARGAIN-001",
+      "source_checkpoint": "D387-0900-CAERETH-HALEWOOD-HELM-OFFER-PENDING-001",
+      "destination_checkpoint": "D387-0905-CAERETH-HALEWOOD-FAIRNESS-DISCUSSION-PENDING-001",
+      "event": {
+        "event_id": "D387-HALEWOOD-EXPLAINS-VOLUNTARY-RESTORATION-CREDIT-001",
+        "accepted": true,
+        "evidence": "Exact player speech 'Unless this expedition is outrageously dangerous I fear we may be ripping you off' expresses concern for fairness, not acceptance or counteroffer. Halewood responds voluntarily: he values his lost colleagues' research and wants it preserved, has retired and cannot personally undertake another expedition, and an inert helm is not the same as a liquid sum or a working item. He acknowledges the last collapse killed one colleague through injuries; he cannot guarantee the station's present condition or safety, does not claim overwhelming danger, and does not want anyone risking their life merely for papers. He knowingly maintains both original offers: 3600gp as-is dormant with notes, or recovery of intact focusing band and survey records/equivalent mutually accepted evidence plus 1200gp on successful restoration/working handover, no advance. The 2400gp difference is his voluntarily offered in-kind service credit, not a cash bounty or objectively realized valuation. No revised terms, extra enemies, concealed costs or guarantee created in response to V's concern. Offers remain negotiable; V has not accepted either. D387~09:05 same study. The intervening clarification of the two payment arrangements repeated already disclosed terms and made no separate change; no duplicate event or charge. No roll, purchase, expense, custody transfer, new commitment or expedition departure. Owner reconciliation pending.",
+        "before": "Two offers pending; V questions fairness.",
+        "after": "Owner explains personal value and unknown site safety, original offers unchanged; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 459,
+      "chunk_index": 354,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-ECONOMIC-INTERACTION-REDO-001.json",
+      "source_blob": "a81eb5cc530eb0f65c77a4ee20242f9f83b817af",
+      "request_id": "PLAY-REC-D387-HALEWOOD-ECONOMIC-INTERACTION-REDO-001",
+      "source_checkpoint": "D387-0905-CAERETH-HALEWOOD-FAIRNESS-DISCUSSION-PENDING-001",
+      "destination_checkpoint": "D387-0900-CAERETH-HALEWOOD-REVISED-STRATEGIC-HELM-OFFER-001",
+      "event": {
+        "event_id": "D387-HALEWOOD-OLD-PRICES-SUPERSEDED-STRATEGIC-ARTIFACT-TERMS-001",
+        "accepted": true,
+        "evidence": "Explicit player 'let’s redo this whole interaction' after objecting to underpricing the strategically exceptional Helm of Teleportation, noting permanent circle materials alone18000gp. Player-authorized targeted retcon of D387 Halewood interview economic terms and subsequent clarification/fairness dialogue. Preserve immutable earlier chunks as audit; supersede old 3600gp dormant/1200gp restored quotes and dependent offer discussion in PLAY-REC-D387-CAERETH-HALEWOOD-HELM-RESTORATION-OFFER-001 @b66f976023138279517d7d3c7e4f40bc5f957216 (event D387-HALEWOOD-DORMANT-HELM-RESTORATION-OFFER-001, economic terms only, preserve chosen visit, informed introductions, authentic helm, physical condition, history, missing band and records) and PLAY-REC-D387-HALEWOOD-EXPLAINS-EXPEDITION-BARGAIN-001 @3c74764dd4b8768a8af441507c34f5e67ab208d1 (event D387-HALEWOOD-EXPLAINS-VOLUNTARY-RESTORATION-CREDIT-001, superseded bargain explanation and 5min conversation). No earlier accepted purchase, contract, cash, resource, custody or expedition commitment to undo. Rewind to D387~09:00 inside Halewood's study, not previous breakfast or D385 sourcing; same chosen visit and all prior campaign facts remain. Updated private owner prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e, verified main b04a364b204ec222102881706ab4e3bc46640199. Halewood reveals original genuine dormant helm, integral band lost during collapse, colleague died and expedition records remain; no new opposition, altered map/roster or urgency. He acknowledges economic baseline and gives his own indicative restored valuation30,000gp (not proven market sale/appraisal or objective guaranteed buyer). As-is offer12,000gp dormant helm plus route/repair notes without restoration guarantee. Alternative recovery partnership: V undertakes mutually agreed expedition to recover original band and survey records or agreed equivalent, Halewood contributes existing helm, knowledge, workshop restoration and inspection and retains records; if restored working helm, V has first purchase right at18,000gp, 12,000gp below owner's own restored valuation, owner's residual exceeds as-is ask by6,000gp. No deposit or commitment, no cash reward or guaranteed financing; seller open to negotiating staged payment or genuinely valuable other consideration, secured terms and custody/use only if expressly agreed; no assumption V can pay full amount or pledges estates. Actual field travel approx3 days each way preliminary, detailed route/mechanical preflight still needed before departure; no acceptance. Existing dormant restriction ends on successful restoration; PC-attuned item retains normal 2014 effects. V controls exact next choice and any counteroffer; owner independently willing to discuss. No new RNG, travel, purchase, compensation, title, finance agreement, cost, HP/resource or unrelated scene; original five-minute dependent dialogue superseded by explicit rewind. Prior owner checkpoint and reconciliation backlog unchanged, no overlapping boundary.",
+        "before": "D387~09:05 previous unaccepted 3600/1200gp bargain and explanatory dialogue pending.",
+        "after": "D387~09:00 revised meeting: owner's indicative restored30,000gp, dormant12,000gp or restoration partnership18,000gp first purchase right; terms negotiable, no purchase/commitment or state change except explicit dialogue/time rewind.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 460,
+      "chunk_index": 355,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-FINANCING-NEGOTIATION-16-INITIAL-OFFER-001.json",
+      "source_blob": "66c3a624f05f66385a296d800a8ce36d591d4455",
+      "request_id": "PLAY-REC-D387-HALEWOOD-FINANCING-NEGOTIATION-16-INITIAL-OFFER-001",
+      "source_checkpoint": "D387-0900-CAERETH-HALEWOOD-REVISED-STRATEGIC-HELM-OFFER-001",
+      "destination_checkpoint": "D387-0910-CAERETH-HALEWOOD-FINANCING-INITIAL16-PENDING-001",
+      "event": {
+        "event_id": "D387-HALEWOOD-LONG-TERM-FINANCE-INITIAL-PERSUASION16-001",
+        "accepted": true,
+        "evidence": "Exact player: 'I will be honest Master Halewood. We will not be able to afford this helm even after restoration for at least 2 years. But I want to offer you a way we can repay this debt. If you allow those terms. And try to convince him for a long term payment at the best rate/deal.' Authorizes negotiation, not acceptance, credit signature, pledge, down payment or limited V resource use. Halewood considers financing the 18000gp restored acquisition under existing recovery partnership. Elara independently provides meaningful negotiation Help (credible explanation of staged noble-house revenues without unverified estate forecast, pledge or guarantee); Cirren voluntarily gives legal Guidance before discussion, no spell slot, consumed on check; V delegated dice, proficient Persuasion+6 +Luckstone1. Fixed before RNG: total<15 no firm financing;15–19 3000gp at successful restored handover, 15000gp balance over2 campaign years,6% annual simple interest on outstanding principal;20–23 zero down,3 years,4% annual outstanding;24–27 zero down,4 years,2% annual outstanding;28+ zero down,4 years,0%. All tiers equal principal installments every90 campaign days, first due90 days after actual functioning handover, conditional on mutually accepted restoration and sale agreement, helm alone security, no lien on other property. Genuine visible Python secrets receipt655fee124282d17c2debd3b5b425a758: adv d20 faces5,2 keep5 +7 +Guidance4=16. Initial result meets DC15, not20/24/28. Initial offered terms: no pre-expedition deposit, 3000gp only at successful restoration/handover, then eight quarterly principal installments1875gp plus1.5% per quarter on opening principal (first interest225gp, first total2100gp; declining interest, total interest approximately1012.50gp before any copper rounding). Debt does not arise before accepted contract and actual restored delivery. Upon separately agreed handover/payment terms V may possess/use/attune; retained title/security interest in helm alone pending payoff, ordinary agreed default notice and cure/settlement, no seizure of estates, no magical revocation, no other commitments. Precise credit documentation and default provisions would be settled before acceptance, no new fee. Halewood acknowledges V's existing resources and is reluctant to extend more generous unsecured credit; does not demand guarantee or make repayment certainty claim. This is a provisional initial result, player may elect Commanding Presence (Battle Master4/4, d8) on same original check before final acceptance, or other legally eligible augmentation under current campaign rules; no new d20, no automatic limited resource expenditure. Higher-tier initial thresholds not met; no automatic Psi-Bolstered Knack for a successful baseline check. All V resources remain full, Guidance resolved. D387~09:10 same study, V decision pending. Previous 12000gp as-is and 18000gp conditional outright partnership offer remain; no accepted financing, purchase, expedition departure, gold, title, resource, supplies or other state changes. Existing owner reconciliation pending; no overlapping boundary.",
+        "before": "18000gp restored partnership price, no credit terms.",
+        "after": "Initial persuasion16/DC15; conditional two-year financing at6%,3000 down on working handover, other tiers not met, same-check augmentation or decision pending, no actual obligation.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 461,
+      "chunk_index": 356,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-FINANCING-AUGMENTED27-FOUR-YEAR-OFFER-001.json",
+      "source_blob": "71dbda0da7a8c3980f5caac0a56f8a69c4ad3d34",
+      "request_id": "PLAY-REC-D387-HALEWOOD-FINANCING-AUGMENTED27-FOUR-YEAR-OFFER-001",
+      "source_checkpoint": "D387-0910-CAERETH-HALEWOOD-FINANCING-INITIAL16-PENDING-001",
+      "destination_checkpoint": "D387-0915-CAERETH-HALEWOOD-FINANCING-FINAL27-PENDING-001",
+      "event": {
+        "event_id": "D387-HALEWOOD-FINANCING-27-FOUR-YEAR-ZERO-DOWN-OFFER-001",
+        "accepted": true,
+        "evidence": "Exact player 'Use superiority dice, knack, and past' explicitly authorizes eligible feature augmentation of the same pending financing Persuasion check, not a new check, further bargaining, acceptance, purchase or debt. Original genuine total16 (adv5,2+7+Guidance4) and receipt655fee124282d17c2debd3b5b425a758 retained, not re-executed/copied. Before new RNG temporary scoped adjudication for this graduated concession check: apply one Commanding Presence d8 and one Knowledge from a Past Life d6; if next higher concession DC is still unmet, Psi-Bolstered Knack d6 may attempt that failed target and spends one Psi die only if it actually reaches a higher tier; not a general RAW change or automatic improvement of a successful ordinary check. Genuine visible Python secrets receipt aaa3a4d43c0d44b066f883ecd75f6c5d: d8 FACE4, Past Life d6 FACE1, subtotal21 meets20 but misses next24; Knack d6 FACE6 improves to27 meeting24 but missing28, so ONE Psi die spent. One Superiority Die4→3/4, PastLife3→2/3, Psi6→5/6, no other feature or spell slot spent; no new d20. Final27/DC24 success, DC28 not met. Under frozen initial concession tiers, Halewood offers zero down, 4 campaign years, 2% annual simple interest on opening outstanding principal, quarterly payments every90 campaign days, first due90 days after actual restored working helm handover. Principal18000gp, 16 equal principal installments1125gp, each plus0.5% interest on opening balance; first1215gp, last1130.625gp before copper rounding, total interest765gp and total repayment18765gp before copper rounding. No new fee, estate pledge or pre-expedition deposit. Helm alone security; V can possess/use/attune once restored and handed over subject to accepted contract and agreed title/default/cure provisions. No financing agreement, quest acceptance, possession, payment, principal obligation, new expenditure, departure or guarantee of repair yet. Initial tier15 quote superseded by successful augmentation, no other rewind. D387~09:15 Halewood study. Town LR2/6 unchanged per town activity rules; all other counters unchanged. Owner reconciliation pending.",
+        "before": "Provisional16; two year6% financing; V Sup4 Psi6 PastLife3.",
+        "after": "27, DC24 tier: four year2%, zero down; V Sup3 Psi5 PastLife2, no agreement or debt.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 462,
+      "chunk_index": 357,
+      "source": "automation/recovery/chunks/D387/PLAY-REC-D387-HALEWOOD-HELM-RECOVERY-PARTNERSHIP-FINANCING-ACCEPTED-001.json",
+      "source_blob": "5e410baa7078f1f538cd0278cbea35a334556c97",
+      "request_id": "PLAY-REC-D387-HALEWOOD-HELM-RECOVERY-PARTNERSHIP-FINANCING-ACCEPTED-001",
+      "source_checkpoint": "D387-0915-CAERETH-HALEWOOD-FINANCING-FINAL27-PENDING-001",
+      "destination_checkpoint": "D387-0935-CAERETH-HELM-RECOVERY-AGREEMENT-PREPARATIONS-PENDING-001",
+      "event": {
+        "event_id": "D387-HALEWOOD-HELM-RECOVERY-PARTNERSHIP-CONDITIONAL-CREDIT-AGREEMENT-001",
+        "accepted": true,
+        "evidence": "Exact V speech 'We have a deal. It will be put to noble use.' expressly accepts Halewood's pending final27/DC24 recovery partnership and seller-financing offer, not immediate purchase payment, departure, separate estate collateral, unagreed fees or new limitations on functioning magic. D387~09:15–09:35 Halewood voluntarily accepts, shakes V's hand; parties record their existing agreed recovery and conditional acquisition terms in a written memorandum, one signed counterpart for V and one owner-held. Halewood retains title and custody of dormant genuine helm; V agrees to attempt recovery of its original missing integral focusing band and former expedition survey records (or equivalent record mutually accepted), not guarantee success or risk lives regardless of conditions. Halewood contributes route intelligence, existing item, restoration expertise/workbench labor and inspection, keeps recovered research records. Upon successful restoration, inspection and actual delivery of functioning helm, agreed 18000gp sale financed by Halewood: zero down payment; 4 campaign years (1440 days); 16 equal principal payments1125gp every90 days plus 0.5% per quarter (2% annual simple interest on opening outstanding principal); first due90 days after actual working handover, first1215gp, declining to1130.625gp exact before copper rounding; total interest765gp, total scheduled repayment18765gp. No pre-expedition or restoration payment, no interest accrual or actual loan balance/due dates until actual working handover; no unrelated estate, family, House, income or property pledge. Helm alone security; V may possess, use and attune upon actual functioning delivery under accepted arrangement, Halewood's security retained until paid. Ordinary good-faith written notice/opportunity to resolve any missed payment before any agreed lawful enforcement against helm alone; no accelerated debt, automatic confiscation, magical revocation, penalty or additional exact default terms invented/assumed; any material additional condition needs explicit V consent. No new price change or contingent guarantee. V and Halewood voluntarily sign memorialization of expressly accepted deal, no additional binding promise; Nera introduction remains V-held. Halewood supplies copies of expedition route sketch, emergency locker sketch and relevant repair/survey notes for agreed recovery (originals remain his); V holds packet, Mara examines it with permission. Rough preliminary journey from Caereth northwest uplands approx3 days each direction, field route/access/supplies/site mechanical readiness still conditional before departure; no new location pin or guaranteed travel arrangement. No expedition departure, confrontation, new RNG, gold debit, actual receivable/debt posting, attunement or resources change. No new unrelated court/estate outcome. D387~09:35 same study, V next decision on preparations/visit/departure; complete applicable preflight before material departure or danger. Prior augmented Persuasion receipt aaa3a4d43c0d44b066f883ecd75f6c5d and resource deductions stand exactly, not rerolled or double spent. Owner reconciliation pending; retain conditional commitment separately from future delivery and debt event; no overlapping boundary.",
+        "before": "Final negotiated offer27/DC24 pending, no contract.",
+        "after": "Recovery and conditional credit terms accepted and recorded; copied expedition notes received; no outstanding debt/payment until actual functioning handover, expedition departure not yet chosen.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/magic-shops/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 463,
+      "chunk_index": 358,
+      "source": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json",
+      "source_blob": "8ea055e55f25cfa9782180ba65b474f22955b04a",
+      "request_id": "PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001",
+      "source_checkpoint": "D387-0935-CAERETH-HELM-RECOVERY-AGREEMENT-PREPARATIONS-PENDING-001",
+      "destination_checkpoint": "D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001",
+      "event": {
+        "event_id": "D387-388-V-DEPARTS-CAERETH-QUIET-ROAD-TRAILHEAD-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Then this is our next stop' authorizes proceeding to accepted Lost Wayfarer's Station expedition, ordinary preparation and travel, not unrelated spending, entering unseen hazard, pledging estate collateral or accepting an altered contract. Scoped approach preflight: prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e, accepted recovery agreement @5e410baa7078f1f538cd0278cbea35a334556c97, world/politics/geography-seats.md @ab5f705608f582688cc3073a535bc5b16fdadefb (Crownsunder/Ossent fertile lowlands, Orseld Hills and wooded uplands; Caereth northwestern separate approach consistent), assets/README.md @993e5d4c405b29dbe0ba70e08f5bfd99c8b9ef42 current atlas v64 route register, rules-travel-communication.md including active v3. Adopt Halewood's actual route sketch as approximate local route: 48 normal trade-road miles northwest from Caereth to an inhabited upland pathhead, then about12 rough-path miles to station, a full walking day in difficult terrain; distinct from northern stronghold, western hamlet and southwest Rethwyn/Miregate route. Local pathhead is newly established by this played approach; no exact surveyed coordinates or verified atlas pin claimed, atlas exact placement remains a follow-up. Site G3 mechanical preflight remains necessary before entering any hazardous area; routine route G2/G3 only. Plan outward3 travel days, cap floor(.7*3)=2 encounter days, return separately actual itinerary, seven carried provision days sufficient for six travel days plus one exploration day; recommend resupply before longer delay, no extra purchases authorized or inferred. Elara independently chooses to remain in Caereth for acknowledged House representation and ongoing political matters; warm farewell, not a change of relationship or new pledge. V/Mara/Cirren/Fenar depart ~10:00 D387 with coach and four healthy V horses, ordinary existing packed gear/provisions, Halewood papers; Elara own horse stays Rethwyn residence. D387 ordinary trade-road daytime threshold15%, exposed night7%; actual visible RNG batch1ec4cda37bcd7d50a90ee5f82e6b5dc4 faces100 day and77 night, both quiet. ~24 road miles by18:00, camp on ordinary firm roadside ground. D387 standard ration3/feed4 allocation21/28→18/24. Before intended qualifying wilderness Short Rest, V standing Day245–246 Psi Recovery priority triggers on missing die: bonus action PsiRecovery1→0, Psi5→6/6, no roll; V full HP, no Second Wind or HD. Quiet full wilderness night D387→388 qualifies V four-hour motionless Short Rest and companions ordinary Short Rest, Sup3→4/4, PsiRecovery0→1/1; PastLife remains2/3, no long rest. Recovery use is ordinary pre-rest recovery per standing mandate not significant adventuring expenditure, town negotiation had not reset city rest; wilderness night LR2→3/6. D388 routine Tamsin dawn accounted, both pairs recharge, no specific new remote report. D388 second ordinary 24-mile trade-road leg, predeclared daytime threshold15%, actual visible batch411d6c2203ccf0bce82f26992fac1d4f d10042 quiet, no category/severity or night roll yet. Arrive late afternoon~16:30 at inhabited wooded upland trailhead, last practical coach-access point on Halewood sketch, ~48 total approximate road miles from city, party/four V horses/coach healthy. D388 standard ration3/feed4 allocation18/24→15/20 (five packed days). A local path keeper knows old wayhouse and confirms two approach options from the trailhead: stepped ridge about12 rough path miles (one walking day), sheltered lower drainage cut longer and less exposed; no current site occupancy/danger knowledge inferred. No hire, toll, lodging, stable fee, secured coach arrangement, Mara separation, overnight or D389 occurrence yet. Need choose actual coach/horse care and approach before walking; Mara can volunteer to remain with coach or join subject to safe arrangements, no decision assumed. No new threat or altered fixed roster. All other contract, Crown, estate and custody facts unchanged; no extra cash or debt accrued. Owner reconciliation pending; no overlapping boundary.",
+        "before": "D387~09:35 signed partnership in Caereth, no travel, LR2/6, supplies21/28, Sup3/4 Psi5/6 PastLife2/3.",
+        "after": "D388~16:30 upland trailhead, two quiet road days, one quiet wilderness night, LR3/6, supplies15/20, Sup4/4 Psi6/6 PastLife2/3, no expenditure, Elara stays Caereth, approach decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 464,
+      "chunk_index": 359,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json",
+      "source_blob": "70a6cdd5506837f443800cfbadd11064bc341850",
+      "request_id": "PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001",
+      "source_checkpoint": "D388-1630-LOST-WAYFARER-TRAILHEAD-APPROACH-DECISION-001",
+      "destination_checkpoint": "D389-1630-LOST-WAYFARER-WAYHOUSE-EXTERIOR-APPROACH-DECISION-001",
+      "event": {
+        "event_id": "D389-LOST-WAYFARER-MARA-COACH-RIDGE-WALK-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'Hmm I think Mara should stay with the carriage when we continue. We can get her once we confirm the dangers are cleared if we need. Let go the quicker route.' authorizes Mara staying at the inhabited trailhead to safeguard coach and four horses, and V/Cirren/Fenar taking the 12-mile ridge approach. Mara voluntarily agrees; local path keeper permits ordinary use of a fenced yard adjacent to inhabited trailhead, no charged lodging/stable/hire or guarantee of absolute safety. Party uses own provisions and ordinary camp arrangements; D388 evening road-edge camp is treated as wilderness, not secured town. D388 night occurrence predeclared ordinary exposed road7%; genuine visible batch485a7052f99a3e4db55d96fba8ff12df d10066>7 quiet. Qualifying wilderness night D388→389 LR3→4/6; Short Rest all pools already full, no Second Wind/Psi Recovery/HD needed. D389 routine Tamsin contact accounted, both stone pairs recharge, no specific new estate news. At D389 morning departure Mara remains with coach/four V horses in pathkeeper-permitted yard, holding7 person-day rations and20 animal-feed days of existing stocks; V/Cirren/Fenar carry8 ration-person-days for Cirren and Fenar (V Reborn no food), established expedition papers, normal carried adventuring gear; no invented extra hire, purchase, supplies or psychic link. D389 daytime remote wooded upland ridge trail risk40% predeclared, actual same batch d10093>40 quiet; no category/roster/severity rolls. Outward3-day journey completes with zero random encounter days, cap2 never reached. Approximately12 difficult trail miles over full walking day, following Halewood sketch via old stone steps and wooded ridge; ordinary navigation no uncertain check, no injury. D389 standard food allocation3 total (Mara1, Cirren/Fenar2), feed4 for horses at trailhead; stocks15/20→12/16 aggregate, separated carry group6 ration-person-days (3 days for2), Mara6 ration-person-days and16 feed animal-days (4 horse days). No fee/purchase/forage or other expense; purse3838gp1sp6cp. Return requires roughly one path day plus two coach days, with only one full exploration day in combined provisions before resupply/alternate food/feed arrangements are needed; no invented consumption or forced spending. D389~16:30 actual party reaches exterior of abandoned old survey wayhouse at station approach, from safe exterior sees broken ridge architecture among trees and route's old stone arrows toward station; no entry, technical inspection, monster observation, initiative, hazard test, camp/night check, or objective retrieval yet. Physical relation: wayhouse on last ridge approach, visible ruined main station upslope beyond a short exposed stone approach; exact tactical distances/entry map not yet fixed, do not enter dangerous gallery or reveal hidden opposition until scoped site G3 preflight from prep/dm-only/dm-helm-teleportation.md @8eca580ad4fc99612c99431a543ab49dae9dce1e. V can inspect exterior/wayhouse, observe route or choose camp; Mara not within immediate Help range or guaranteed magically reachable. No new event at coach beyond Mara's actual stay, no extra time or expense. All prior contract/Crown/estate facts preserved. Owner reconciliation pending; no overlapping boundary.",
+        "before": "D388~16:30 trailhead, party together, LR3/6, food15/feed20, approach decision.",
+        "after": "D389~16:30 wayhouse exterior, V/C/F present, Mara remains coach trailhead, LR4/6, separated provisions6+6/feed16, all healthy, no entry.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 465,
+      "chunk_index": 360,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-LOST-WAYFARER-WAYHOUSE-SURVEY-ROUTE-DISCOVERY-001.json",
+      "source_blob": "a3ccd7e142103302d02ad33e4bffee184c77da6f",
+      "request_id": "PLAY-REC-D389-LOST-WAYFARER-WAYHOUSE-SURVEY-ROUTE-DISCOVERY-001",
+      "source_checkpoint": "D389-1630-LOST-WAYFARER-WAYHOUSE-EXTERIOR-APPROACH-DECISION-001",
+      "destination_checkpoint": "D389-1650-LOST-WAYFARER-RIDGE-ENTRANCE-SERVICE-ROUTE-DISCOVERED-001",
+      "event": {
+        "event_id": "D389-LOST-WAYFARER-WAYHOUSE-MAINTENANCE-ROUTE-DISCOVERY-001",
+        "accepted": true,
+        "evidence": "Exact V 'lets explore' at D38916:30 wayhouse exterior authorizes ordinary investigation of immediately accessible wayhouse and exterior approach, not crossing the damaged gallery, automatic combat, spending or choosing the longer route. Current prep private owner @95589f27eef2ee10d0d99ca6af62cd9c83faad6b includes ADMIN-QUEST-D388-20261202-01 keyed field packet, source-pinned finite two Phase Spiders MM334 and optional Helmed Horror MM183, exact mechanics, terrain and warning. G3 now available for keyed site; actual entry positions/light/initiative still dependent on V's approach. V/Cirren/Fenar inspect the open abandoned survey wayhouse: weathered stone benches, open roof in parts, old incised survey board with ground bearings, old service passage arrows; accessible surviving maintenance plan matches Halewood sketch and establishes equipment locker in eastern end of main station, adjacent to dry maintenance chamber, emergency release connected by ordinary counterweight (maintenance lever opens locker; direct service route exists). Cirren interprets the ordinary functional diagram and inscriptions using the matching expedition notes; no hidden revelation requiring check, no new magic circle, portal or identified new artifact. Party observes from exterior of main ridge entrance after walking approximately60ft upslope from wayhouse; local distance newly fixed before further hazard; V/C/F just outside doorway near x=-10,y=15 (gallery ridge doorway0,15, west lip15,15, east lip25,15; no one enters or crosses lip). Fading natural daylight, visible 10ft missing walkway and rubble floor10ft below, west anchoring ring and service stair on north wall; visible patches of old/fresh tangled web and stripped animal remains in broken gallery, warning of actual creature activity, no precise creature count or identification, attack, Hide attempt, surprise or initiative. No spider has yet gained actual detection/contact through exterior observation, one under east lip and one in north alcove remain in fixed locations, no change to roster. Exterior service path marked around south wall leads to sheltered lower entrance; can approach without using collapsed walkway. V may select ridge entrance crossing/rope/stair or inspect service route, or remain outside/camp. No direct sight into locker or guardian room, no band/folio acquired, no new arbitrary gate. Time ~16:50 (20min safe inspection/walk), no check because obvious accessible evidence and ordinary terrain, no resource/food/coin change. D389 daytime travel quiet already, no night elapsed/roll. Mara remains at trailhead, no link/contact, no presumed events. Owner reconciliation pending.",
+        "before": "D38916:30 outside wayhouse, no survey/entry.",
+        "after": "D38916:50 outside ridge doorway; maintenance route and counterweight understood, visible gap and web/bones, no hostile contact, V approach decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 466,
+      "chunk_index": 361,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-LOST-WAYFARER-SERVICE-CHAMBER-LOCKER-FOUND-001.json",
+      "source_blob": "117fb3bab9077995a20465f68e0a0bd43aced17b",
+      "request_id": "PLAY-REC-D389-LOST-WAYFARER-SERVICE-CHAMBER-LOCKER-FOUND-001",
+      "source_checkpoint": "D389-1650-LOST-WAYFARER-RIDGE-ENTRANCE-SERVICE-ROUTE-DISCOVERED-001",
+      "destination_checkpoint": "D389-1710-LOST-WAYFARER-SERVICE-LOCKER-OBJECTIVES-FOUND-001",
+      "event": {
+        "event_id": "D389-LOST-WAYFARER-SERVICE-ROUTE-LOCKER-BAND-FOLIO-DISCOVERED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Mara will love this place... Keep exploring' authorizes continuing ordinary exploration from D389~16:50 exterior after discovered service route. V expresses interest in later showing Mara; no summons or hazardous return authorized. Use the discovered sheltered exterior route around south wall instead of implicitly committing V to cross known collapsed gallery; V/Cirren/Fenar proceed around exterior to intact service entry, open ordinary accessible door and enter dry maintenance room (40,0), taking reasonable quiet care due to visible webs. Fading exterior daylight enters open service doorway, sufficient to inspect nearby accessible board/controls and locker shelf with ordinary close observation; no invented torch/light spell, charge or vision beyond actual light. Solid masonry hides party from main gallery, no active Hide contest or automatic detected sound: spiders remain at fixed material positions beneath east lip (25,15) and high north alcove (40,25), no line of sight to maintenance room, no banging/shouting, neither knows party's presence; no phase move, combat, initiative or new roster. Keyed packet prep/dm-only/dm-helm-teleportation.md @95589f27eef2ee10d0d99ca6af62cd9c83faad6b. Cirren compares plainly visible maintenance diagram, duplicate locker index and Halewood notes: old paired daytime/nighttime survey sights and ground bearings when weather obscured celestial observations; practical evidence of early route measurement, not active permanent circle or teleport system. Ordinary known release lever operates counterweight once; no jam, check or hazardous action. Cirren willingly operates it and opens ordinary direct east service door/recess (55,0), allowing close visual examination of unlocked emergency equipment locker. Inside on same dry shelf: actual original integral focusing band (appears intact on visual examination, recognizable from Halewood's sketches; no magical function or full repair certification yet) and actual former expedition survey folio (leather-bound, dusty but sheltered, pages apparently preserved); no additional treasure, new magical item or unrelated plot inferred. V/Cirren/Fenar remain at maintenance-to-locker doorway; neither item removed or transferred yet, no reading of complete folio, V chooses recovery, further exploration or retreat. Maintenance doorway toward gallery remains closed; no exploration of guardian chamber or claim threats cleared. Time advances approximately20 minutes to D38917:10. No roll required for safe ordinary accessible alternate route, intact mechanical release and observable evidence; no damage, expenditure, rest, supplies, gold or changes elsewhere. Mara remains with coach at trailhead12 rough miles away, not present, no magical link or contact. All prior contract terms intact; no loan yet. Owner reconciliation pending; no overlapping boundary.",
+        "before": "D38916:50 ridge exterior, known service route and web signs, objectives unrecovered.",
+        "after": "D38917:10 maintenance room and unlocked locker reached; band and folio found on shelf, not collected; finite gallery dangers still present, V next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 467,
+      "chunk_index": 362,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-LOST-WAYFARER-PLAYER-AUTHORIZED-MILESTONE-REDESIGN-001.json",
+      "source_blob": "4a5802628e6696fc83f459caf20a811f13a88ddd",
+      "request_id": "PLAY-REC-D389-LOST-WAYFARER-PLAYER-AUTHORIZED-MILESTONE-REDESIGN-001",
+      "source_checkpoint": "D389-1710-LOST-WAYFARER-SERVICE-LOCKER-OBJECTIVES-FOUND-001",
+      "destination_checkpoint": "D389-1630-LOST-WAYFARER-REVISED-MILESTONE-EXTERIOR-DECISION-001",
+      "event": {
+        "event_id": "D389-PLAYER-AUTHORIZED-LOST-WAYFARER-MILESTONE-EXPEDITION-REDESIGN-001",
+        "accepted": true,
+        "evidence": "Exact player instruction 'Redo it. Implement the standard quests design procedure for this major campaign milestone.' Explicit authorization to replace the failed Lost Wayfarer's Station field expedition from D389 initial wayhouse arrival onward, following player's objection to trivial access to both objectives. Retain the entire valid D385–389 history through initial arrival, particularly signed D387 Halewood recovery partnership/conditional 18000gp financing, original genuine dormant helm and owner, successful Nera inquiry, D387–389 travel receipts/rest/food/feed, Mara's accepted decision to stay with carriage at trailhead. Supersede only two subsequent no-roll field survey/discovery entries: PLAY-REC-D389-LOST-WAYFARER-WAYHOUSE-SURVEY-ROUTE-DISCOVERY-001 @a3ccd7e142103302d02ad33e4bffee184c77da6f event D389-LOST-WAYFARER-WAYHOUSE-MAINTENANCE-ROUTE-DISCOVERY-001 and PLAY-REC-D389-LOST-WAYFARER-SERVICE-CHAMBER-LOCKER-FOUND-001 @117fb3bab9077995a20465f68e0a0bd43aced17b event D389-LOST-WAYFARER-SERVICE-ROUTE-LOCKER-BAND-FOLIO-DISCOVERED-001. Original files retained immutable audit only for these superseded field facts; no old map, accessible direct locker, found band/folio, opened latch or old party positions remain live. Neither objective had entered custody and no damage, dice, expenditure or other resources changed; no reversal of unrelated events. Rewind D389~17:10 to D389~16:30 at actual prior arrival (PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001 @70a6cdd5506837f443800cfbadd11064bc341850), with redesigned private site fixed at verified main901b648d3a36d3d74392c90f259a48fbdf3db7fb: prep/dm-only/dm-helm-teleportation.md @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, private index @f9eea44cee08e570f4f5450a5980b05e41747035, rules-quest-design.md @e7bdc30290ef27d4a76cf0fc443cb22cd26db5de. Standard U1–7/P1–8/Q1–10/S1–9/E1–12 and G1/G2/G3 applied with scoped review, economic and rest/party preflight, verified exact legacy MM profiles, finite keyed terrain/positions and actual consequence rules. Ordinary progression graph consistency check succeeded with independent upper/lower routes, meaningful distinct locations for two contractual objectives and blocked-route alternatives; tests were design reasoning, not play or proof of guaranteed success. Updated existing quest rules with explicit shortest straightforward route test before certifying major milestones; not forced encounters or retrospective gate. G3 future actual functioning handover/first teleport conditional, live tactical details governed by actual choices. New exterior scene disclosed only visible facts: at wayhouse the ancient station extends across a natural fault as a much larger complex of terraces and stone arcades linking to separate tower, collapsed masonry along eastern ridge, lower stone water channel and service path around southern cliff, with weathered survey carvings and sound of water/wind. Prior Halewood sketch shows old upper/service routes, not present condition. No examination beyond safe exterior, no exact hidden locations/foes disclosed, no new hostile detection, initiative, check, loot, action or time beyond corrected arrival. V may inspect wayhouse, choose upper/lower approach, prepare/camp or withdraw. Mara remains at pathkeeper's permitted fenced yard with coach/four horses twelve rough miles away; no new link or travel. No new roll for explicit design correction. Preserve original rolled travel outcomes, quest contract, other politics, funds, all counters. Owner reconciliation backlog retained; do not open overlapping boundary.",
+        "before": "D389~17:10 prior trivial service-locker discovery, neither objective collected.",
+        "after": "D389~16:30 actual initial wayhouse arrival restored; old survey/locker discovery superseded, new substantial authored site fixed and visible exterior framed; all earlier valid travel, NPC, finance, custody and resource facts unchanged, V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 468,
+      "chunk_index": 363,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-UPPER-ARCADES-FENAR-CLIMB-CORRECTION-SPIDER-INITIATIVE-001.json",
+      "source_blob": "d978eded697378a245b735ae14970b3e7bba509e",
+      "request_id": "PLAY-REC-D389-UPPER-ARCADES-FENAR-CLIMB-CORRECTION-SPIDER-INITIATIVE-001",
+      "source_checkpoint": "D389-1630-LOST-WAYFARER-REVISED-MILESTONE-EXTERIOR-DECISION-001",
+      "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R1-V-001",
+      "event": {
+        "event_id": "D389-UPPER-ARCADES-APPROACH-FENAR-CLIMB-CORRECTION-PHASE-SPIDER-INITIATIVE-001",
+        "accepted": true,
+        "evidence": "Prior two accepted post-rewind replies were not durably saved: V observed 'This place seems like it came from somewhere much further advanced than now... plucked out of time and place 1200 years into our past to crumble into what it is now. It must have been a marvel when it worked... Mara would love this.' This is V's speculation, not established pre-Convergence provenance. Cirren discussed surveyors' organized work, Fenar and Cirren affectionately considered Mara's interest, no new fact/time/resource change. Next player 'Lets start with [the upper arcades] ... It may give us a clearer view of where everything is.' authorized actual A→B approach (~120ft path), party V/C/F reached western stable elevated platform at D389~16:40, saw archive tower, lower hydraulic section, shelf route, deeper fault works, actual 10ft gap x30–40 z20 above rubble z0 and old webbing/bones/tremor; no hazard crossing or enemy contact yet. This entry catches up those exact previously accepted changes once, without replay, on last verified corrected exterior checkpoint. Current exact player 'Fenar should have climb speed. She can safely test the bridge'. Treat as player correction of Fenar's current Bestial Soul adaptation selected at last qualifying D388→389 rest: CLIMB40, including difficult surfaces/ceilings without check, replaces previous SWIM40 and underwater breathing (not both), no new rest, rage, MP or resource charge. Verified trackers/csv/fenar/fenar-features.csv states one adaptation at qualifying rest; prior actual newer recovery had SWIM40; explicit player correction governs. Fenar voluntarily scouts cautiously with her climbing ability rather than leaping blind into occupied gap; V and C stay west deck (20,20,z20) and (15,20,z20), Fenar climbs down a stable exposed western stone lip to (30,20,z15), still clinging to west support, no check for difficult stone climb or instability, confirms west support sturdy and sees the gap/east underside. Her exposed position gives clear mutual sight of P1 Large phase spider beneath east lip (45,20,z15),15ft horizontally distant; no actual Hide attempt or automatic surprise; she warns V/C aloud, spider turns toward her as accessible prey and starts stalking/attack intent, no free attack or movement. P2 remains at (75,30,z30) in high alcove separated by deck/columns, unalerted/not yet participating, no invented move/roll; may join only on actual detection. V and C hear warning but from atop west deck cannot yet see P1 below deck without changing angle, no targeting through solid floor. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, P1/P2 MM334 AC13 HP32 speed30 climb30 Dex+2 Bite+4 reach5 1d10+2 piercing then DC11 Con4d8 poison half on success, special stable poisoned/paralyzed if poison knocks out; BA Ethereal Jaunt, no extra BA/reaction/hidden attack. Initiative triggered before attack, neither side surprised: actual visible batch ef1e81cfff83548ada072d1a7c418813 d20 V16+5=21 (Dex4+Luckstone1), Cirren2+2=4, Fenar10+2=12, P1 13+2=15. Order V21 P1 15 Fenar12 C4. Round1 V turn pending; no action, damage, rage, shift, slot or other resource spent. D389~16:40, no additional time beyond approach and scout; stable daylight fading, underdeck dim, actual sightlines apply. No Mara contact or rest, no consumption. No extra danger beyond fixed authored roster. Prior owner checkpoint stale; catchup and current event saved together, no overlapping sync boundary.",
+        "before": "D38916:30 corrected exterior, prior unsaved upper approach/dialogue and prior SWIM adaptation.",
+        "after": "D38916:40 western bridge; Fenar CLIMB40, first spider mutual detection, genuine R1 initiative V first, no attacks or resource spend.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/fenar/fenar-features.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 469,
+      "chunk_index": 364,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-BRIDGE-R1-V-HIDE-PSYCHIC-STRIKE-SPIDER-ETHEREAL-001.json",
+      "source_blob": "ace5093911409382fa51b4bda087316ad2b56f99",
+      "request_id": "PLAY-REC-D389-BRIDGE-R1-V-HIDE-PSYCHIC-STRIKE-SPIDER-ETHEREAL-001",
+      "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R1-V-001",
+      "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R2-V-001",
+      "event": {
+        "event_id": "D389-BRIDGE-R1-V-PSYCHIC-SNEAK-16-SPIDER-ETHEREAL-001",
+        "accepted": true,
+        "evidence": "Exact player 'hide, move to get line of sight, attack' at R1 V21 authorizes Cunning Action Hide, safe repositioning and main ranged psychic sword Attack; no bonus blade/limited features. From V(20,20,z20) use west stone lip/deck total visual concealment from P1 as legal hiding place; move to firing angle at (30,25,z20), within30ft normal move, no gap crossing, fall or hazardous footing. P1 attention on Fenar; V remains unseen behind lip until moment of attack, direct ray into gap below east deck clears solid stone, no cover to P1 from this angle, normal range60. Predeclared Stealth+11 (expertise10 incl Dex, +1 Luckstone) vs P1 PP10; if hidden attack advantage, +9 (Dex4 PB3 approved Archery2) vsAC13, Sneak2d6. Genuine visible Python receipt f1b2c8b8d2f741aae74e36cf2b2e21d0: Hide14+11=25 success; ranged psychic blade adv12,10 keep12+9=21 hit; d6 face4+4=8 plus sneak d6(3,5)=8 total16 psychic, P1 HP32→16/32. Attack exposes V, no longer hidden from P1, one BA and action used, movement within limit; no reaction used, no other resource. P1 initiative15 wounded and facing multiple foes, independently abandons exposed prey rather than attacking through unsupported air gap; uses Ethereal Jaunt BA Material→Ethereal, moves30ft east along corresponding underdeck route to (75,20,z15) and takes Dodge action while retreating into shelter. Still alive, no damage/attack, no second BA or planar pursuit; cannot be seen or normally attacked by material party. Its intent avoid this contested prey, may react if actually threatened/opportunity later; not removed from combat or declared site clear. P2 at (75,30,z30) high alcove not in contact/participating, no invented new detection, no extra roll or action. Fenar initiative12 independently uses her corrected climb40 to ascend5ft to stable deck then move5ft west to (25,20,z20); chooses Ready one Double-Claw Rend [greataxe mechanics] against a spider that becomes visible within melee reach, reaction available, no Rage/Shift/MP or attack yet. Cirren initiative4 at (15,20,z20) holds position behind cover, readies Toll the Dead on hostile spider becoming visible and within60ft with clear line of effect; cantrip held with concentration per 2014 Ready spell, no spell slot, reaction available, spell/trigger expires at next C turn if unused. No attack roll/save/extra resource unless actual trigger. Advance to R2 V21 immediately; D389~16:40 +1 combat round (6s), no other travel or time. No party damage or adventuring limited resources spent, LR4/6 unchanged. No new objective custody, no random encounter or other plot effect. Same authored site @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 and P1/P2 finite roster. Owner reconciliation pending, no overlapping boundary.",
+        "before": "R1 V at west platform, P1 material HP32, F on west lip, no attacks.",
+        "after": "R2 V at west edge, P1 HP16 Ethereal retreat, F returned/Ready melee, C Ready cantrip; no party damage/limited resource use; next V turn.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 470,
+      "chunk_index": 365,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-BRIDGE-R2-V-HIDE-READY-SPIDER-RETREATS-001.json",
+      "source_blob": "760962a3c1537bfadaafe1fb28cc0622ce12e801",
+      "request_id": "PLAY-REC-D389-BRIDGE-R2-V-HIDE-READY-SPIDER-RETREATS-001",
+      "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R2-V-001",
+      "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R3-V-001",
+      "event": {
+        "event_id": "D389-BRIDGE-R2-HIDE-READY-NO-REAPPEARANCE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Hide and ready an attack when the spider reappears' at R2 V21. V uses Cunning Action Hide behind existing west stone lip at(30,25,z20), no move/crossing. Stealth +11, genuine visible Python secrets batch43197c9a752d2c21d8d7edf583b33a5b d20 FACE3=14; beats P1 PP10 if P1 reappears and concealment remains legal; no omniscient check against absent observer or guarantee hiding from all enemies. V Readies one main ranged psychic sword attack on a spider's perceptible reappearance within60ft with clear line/effect; D308 accepted explicit Ready main Psychic Blade exception in rules-combat-recovery.md supersedes older prohibition, no extra blade, surge, maneuver or automatic reaction use. P1 initiative15 wounded16/32 and previously retreated Ethereal; chooses to continue withdrawing beneath east deck, 25ft east from(75,20,z15) to(100,20,z15), stays Ethereal, Dodge action, no visible reappearance or attack; no trigger for any readied action. P1 not slain or site cleared, no attack roll, save or damage. P2 Material at(75,30,z30) high alcove unchanged, no fresh audible disturbance or actual detection/contact; still not participating, no initiative roll. Fenar12 at(25,20,z20) maintains cover and re-Readies one Double-Claw Rend against visible hostile spider within melee reach, no Rage/Shift/MP; previous untriggered Ready expires. Cirren4 at(15,20,z20) lets prior untriggered held Toll the Dead expire and re-Readies same cantrip against visible hostile spider within60ft and clear effect, concentration maintained for newly readied casting, no slot. V R2 Ready expires untriggered at start R3; reaction/action/BA refreshed, Hide14 remains subject actual perception/cover. End R2 and stop at R3 V21, approx12s since initiative. No damage/limited resources spent; LR4/6 unchanged. V may decide to continue waiting or move/inspect. No new hidden foe or forced spider reappearance, no new clock advance beyond one round.",
+        "before": "R2 V turn, P1 Ethereal wounded at75,20,15.",
+        "after": "R3 V turn; Hide14, P1 Ethereal at100,20,15, all readied actions untriggered, resources unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 471,
+      "chunk_index": 366,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-BRIDGE-R3-ROPE-SECURED-SECOND-SPIDER-REVEALED-001.json",
+      "source_blob": "76770fa25657d79da6f8239b935165219a7cfd67",
+      "request_id": "PLAY-REC-D389-BRIDGE-R3-ROPE-SECURED-SECOND-SPIDER-REVEALED-001",
+      "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-PHASE-SPIDER-R3-V-001",
+      "destination_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-ROPE-SECURED-P2-R4-V-001",
+      "event": {
+        "event_id": "D389-BRIDGE-R3-SECURED-ROPE-FENAR-CROSSES-SECOND-SPIDER-CIRREN-28-DAMAGE-001",
+        "accepted": true,
+        "evidence": "Exact player 'ok... lets try to get over to the other side with a rope and we can get over safely' at R3 V21 authorizes ordinary rope crossing preparations and crossing when safe, not unassisted jump or limited resource spend. Scoped actual gear check: V inventory @b7ac8f24412e9860a9e3b770dffdafdeb4034ce1 confirms intact V-owned 50ft hemp rope recovered from harness D228, freely available in coach stores; other old Day44 and Fenar coils have unresolved custody and are NOT used. Interpret requested expedition rope use and previous ordinary carried adventuring gear as player-authorized packing of that existing intact D130 coil at departure from pathhead, a bounded mundane equipment-custody clarification, not new purchase, extra coil, or return to Mara; disclose assumption. V uses R3 action to secure near end to stable western stone pier (25,20,z20), moves from(30,25,z20) to(25,20,z20); no longer assume Hidden from newly revealed P2 after working openly. No check for sound accessible stone anchor and ordinary knot tying. P1 initiative15 stays Ethereal and withdraws30ft east to corresponding(130,20,z15) beyond east deck, avoiding party, Dodge; remove from current immediate combat as withdrawing, still alive16/32 and no declared future encounter/clearance. F initiative12 uses STR20 running long jump over actual 10ft horizontal gap, clear 10ft run-up along sound west deck, starts(25,20,z20), moves back5 to20, runs10 to30, jumps10 to40 and advances5 to stable east pier(45,20,z20), total30 movement <=40; climbing adaptation retained, no check/MP/Rage/Shift. Carries remaining rope and uses action to fasten it at east pier, rope now secured between two sound anchors across 10ft gap, no cut or consumed item; near/far anchors about20ft apart, line not a new walkable bridge, V/C can use assisted hand-over-hand/safety tether or safer alternate shelf; neither crosses while hostile approach unresolved. Existing P2 (75,30,z30), Material AC13 HP32, notices Fenar on east deck and reveals movement, ordinary mutual sight, no surprise or automatic attack, joins actual encounter. Genuine batch9e619059ef249e654b76cfb5fee28395 P2 initiative d20face5+2=7; joins R3 after F, before C. P2 climbs down from high alcove to east deck and advances toward Fenar, vertical10ft and horizontal20ft, ends (55,20,z20), ten feet from F under established center-distance geometry, cannot bite with remaining movement. As P2 enters clear sight/effect within60ft of C, C's prior held Toll the Dead triggers; genuine batch4e16cf7868dadcb79e5fd717926224c5 WIS+0 face15/DC16 fail, full-health2d8 faces5,6=11 necrotic, HP32→21, C reaction used and held concentration ends. P2 still above half HP on own turn, continues stalking rather than retreat, no phase shift; uses Ready action one Bite when accessible living prey enters within5ft of it, reaction available, no attack or damage yet. C initiative4 reaction refreshes, casts Toll the Dead again on visible injured P2, no spell slot; same genuine batch WIS+0 face15/DC16 fail, 2d12 faces8,9=17 necrotic, P2 HP21→4/32. P2 currently Material and critically wounded, may choose retreat on next own turn, no free phase shift or unrolled movement on C turn. No additional unlisted monster or hazard. End R3 at R4 V21. Order V21 F12 P2 7 C4; P1 alive withdrawn Ethereal outside immediate contact. V action/BA/movement/reaction refreshed, not hidden from P2; F east deck with line secured and no readied attack, C west deck no concentration. No party damage or adventuring limited resources spent, LR4/6 unchanged, no rest or money/provisions change. V chooses next action; safe crossing paused while P2 remains near Fenar. Existing owner reconciliation pending, no overlapping boundary.",
+        "before": "R3 V21, all three west side, P1 ethereal withdrawing16hp, P2 unengaged.",
+        "after": "R4 V21, Fenar east, V/C west, rope securely anchored; P1 withdraws, P2 enters at7, 28 necrotic from C reduces it to4/32, no party damage/resources; pending V.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 472,
+      "chunk_index": 367,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-BRIDGE-R4-V-HIDE-PSYCHIC-KILL-ROPE-CROSSING-001.json",
+      "source_blob": "1c0a73ed3d3d94deb6f2b21ca6da97f95a7d9f29",
+      "request_id": "PLAY-REC-D389-BRIDGE-R4-V-HIDE-PSYCHIC-KILL-ROPE-CROSSING-001",
+      "source_checkpoint": "D389-1640-BRIDGE-OF-HORIZONS-ROPE-SECURED-P2-R4-V-001",
+      "destination_checkpoint": "D389-1642-BRIDGE-OF-HORIZONS-COMBAT-END-EAST-DECK-001",
+      "event": {
+        "event_id": "D389-BRIDGE-R4-V-PSYCHIC-STRIKE-P2-KILLED-SAFE-ROPE-CROSSING-001",
+        "accepted": true,
+        "evidence": "Exact player 'hide and attack' at R4 V21. V at(25,20,z20) uses Cunning Action Hide behind west stone pier, then peeks from cover while visible P2 watches Fenar. Legal actual concealment, clear line of effect at moment of attack, P2 approximately30ft distant, no cover from firing angle. Stealth expertise10+Luckstone1 vs P2 passive10; ranged psychic sword +9 (Dex4 PB3 Archery2) vsAC13, Sneak2d6 when hidden. Genuine visible Python receipt460d97d2a3f147cbf18208f7163fa4cc: Hide d20face7+11=18 succeeds, advantage attack faces16,7 keep16+9=25 hit, psychic damage d6face4+4=8 plus sneak faces5,3=8 total16. P2 HP4→0, killed, no readied bite triggered and no further turn, reaction expired. V BA/action used and revealed from Hide on hit; no bonus blade or other resource. P1 remains alive HP16/32, previously withdrew Ethereal to(130,20,z15) beyond immediate area, no new attack/return or magical reappearance. Immediate Bridge of Horizons encounter ends after V's R4 strike, no new enemies/rolls, no claim whole site cleared. Resume player's prior explicitly authorized safe rope crossing, paused only for hostile contact: Fenar remains east and assists at anchor, V and Cirren individually use already secured sound 50ft hemp line to cross by ordinary unhurried hand-over-hand climbing across actual10ft gap (normal climbing movement, no jump or hazardous footing; Fenar helps pull onto solid east lip, no new rope or limited feature). No need for ability check on secure ordinary line with assistance absent actual adverse condition; no combat action economy after immediate encounter ended. Both V/C reach east deck near pier; rope remains anchored for retreat, not cut/recovered or expended. Approx D38916:42. V(45,20,z20), C(45,25,z20), F(50,20,z20), dead P2(55,20,z20), tower entrance(100,20,z20) about55ft farther east. No automatic further exploration or looting, no attack on other creature. All party HP and limited resources unchanged, LR4/6 unchanged (only at-will attacks/cantrips, no damage or significant limited use); no rest, supplies, cash, XP/milestone or unrelated effects. Signed Halewood contract unchanged, both objectives pending. Existing owner reconciliation backlog, retain completed encounter and crossing in immutable recovery, no overlapping boundary.",
+        "before": "R4 V turn west deck, P2 HP4, F across, secured rope.",
+        "after": "P2 killed, P1 previously fled alive, immediate combat ended, V/C/F east deck via prior authorized rope crossing, no party damage or expenditures, next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 473,
+      "chunk_index": 368,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-ENTRANCE-WARNING-PICTOGRAMS-INSPECTED-001.json",
+      "source_blob": "0629cf0a69a0734d788121eeeecf5d13ae7edc00",
+      "request_id": "PLAY-REC-D389-ARCHIVE-ENTRANCE-WARNING-PICTOGRAMS-INSPECTED-001",
+      "source_checkpoint": "D389-1642-BRIDGE-OF-HORIZONS-COMBAT-END-EAST-DECK-001",
+      "destination_checkpoint": "D389-1647-ARCHIVE-THRESHOLD-PICTOGRAMS-READ-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-ENTRANCE-PICTOGRAMS-INTERPRETED-001",
+        "accepted": true,
+        "evidence": "Catch up immediately preceding accepted in-character response to player 'ok lets cross... and see whats up with that spider... a phasing spider in an out of place marvel ruins containing a powerfull teleportation helm... something seems to be connecting these together'. Rope crossing already occurred in R4 accepted chunk; do NOT cross or count it twice. V/C/F inspect dead P2 on east platform externally: Cirren observes ordinary organic body, no obvious visible constructs/grafts/handler marks; phase spider is mechanically a monstrosity, his 'beasts' remark was colloquial predator description. He considers natural lair vs possible unusual local magical conditions as hypotheses only, no actual proof of teleportation connection, provenance or new magical effect. No specimen collected, check, dissection or corpse moved. Party walks remaining ~55ft east to archive tower open threshold, stops outside; observes broad archive chamber, tables/shelves and screened separate instrument alcove. Exact current player 'inspect the entrance carvings and warning pictograms more closely' authorizes close examination from threshold and Cirren's ordinary interpretation, not entering the chamber or crossing any marked line. Source fixed revised field owner prep/dm-only/dm-helm-teleportation.md @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 area D. Visible pictograms show surveyors carrying tablets and records outside marked protected area, instruments remaining on their stands inside, and an open warning hand beside marked boundary. Cirren distinguishes ordinary access to archive records from restricted instrument zone and advises leave instruments alone unless prepared to investigate; this is inference from visible signs, not guarantee of current safety, no actual guardian identified/activated or hidden device discovered. Weathered paired survey symbols consistent with old surveying work; no definitive construction date, pre-Convergence origin, teleportation linkage, working circle or divine claim deduced. No uncertain check necessary for plain pictograms and ordinary corroboration; no spells, limited resource, enemy action, roll, transfer or extra expense. Party at archive entrance (D local x0,y20,z20), V/C/F adjacent outside, fading daylight reveals accessible carvings, interior unsearched. Approx D38916:47 after short examination and walk; no duplicate crossing or new encounter. P1 fled alive Ethereal16/32 last known outside immediate contact; P2 dead at B(55,20,z20), no further movement presumed. Rope remains anchored. Fixed revised site and threats unchanged; no hidden locations revealed. Owner reconciliation pending, no overlapping boundary.",
+        "before": "East platform after confirmed crossing and combat closure, archive not entered.",
+        "after": "Outside archive threshold; external spider examination and ordinary warning pictograms understood; no protected area entered or objective retrieved.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 474,
+      "chunk_index": 369,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-CHAMBER-ENTERED-FOLIO-IN-SIGHT-001.json",
+      "source_blob": "009bf8fe6dcd60d1570f5760a8af61c2063cbd3c",
+      "request_id": "PLAY-REC-D389-ARCHIVE-CHAMBER-ENTERED-FOLIO-IN-SIGHT-001",
+      "source_checkpoint": "D389-1647-ARCHIVE-THRESHOLD-PICTOGRAMS-READ-001",
+      "destination_checkpoint": "D389-1650-ARCHIVE-SOUTH-TABLES-FOLIO-IN-SIGHT-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-ORDINARY-AREA-ENTERED-FIELD-FOLIO-OBSERVED-001",
+        "accepted": true,
+        "evidence": "Exact player 'enter the archive chamber' authorizes entering the ordinary archive area following interpretation of warning pictograms, not crossing the protected instrument boundary, collecting any object, opening another access or casting a spell. From archive threshold D local(0,20,z20), V/Cirren/Fenar move cautiously among south archive tables to V(35,15,z20), Cirren(35,10,z20), Fenar(30,20,z20), all south of bronze marked boundary y30. Fixed revised site prep/dm-only/dm-helm-teleportation.md @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 area D: chamber55×45ft, ordinary entrance B(0,20), C stair(10,0), south archive tables x15–50/y5–20, folio on field desk(40,10), freight service grate(45,5), protected north instrument alcove x20–55/y30–45. Fading daylight from open entrance permits dim close observation, no new illumination resource assumed. Observed broad archive room with weathered maps, engraved horizon bearings and abandoned desks, brass paired survey sights glimpsed in protected alcove, a motionless armored figure partly visible beyond boundary at(40,40) beside instrument pedestal; no positive identification as construct or threat yet. H remains original fixed Helmed Horror HP60 AC20 at(40,40) protecting alcove only, no party boundary crossing, weapon drawn, alarm or activation/initiative. Cirren recognizes an old expedition-style leather folio on desk(40,10) matching Halewood description/sketch, clearly distinct from ancient archive furniture; likely the sought records, not yet opened, confirmed by contents, touched or collected. Unlocked service grate visible near far south wall at(45,5) and stair mouth at(10,0); no inspection of their mechanisms/destination or undisclosed clues. No band sight or acquisition, no proof of pre-Convergence origin, teleportation connection or working circle. No roll required for ordinary entry along safe path and obvious observations. Approx D38916:50, no damage, new limited resources, rest, cost or ration/feed consumption. V next decision: inspect/recover expedition folio, study archive/visible routes, approach restricted zone or another action. Prior spider/crossing state unchanged; no new opponent movement. Owner reconciliation pending.",
+        "before": "Outside archive entrance, warnings read, no entry.",
+        "after": "Party enters accessible south archive; probable expedition folio and other features in sight, no collection or protected zone contact, V next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 475,
+      "chunk_index": 370,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-EXPEDITION-FOLIO-RECOVERED-001.json",
+      "source_blob": "c85d36dfd70c77793e8489656a9619adac826adb",
+      "request_id": "PLAY-REC-D389-ARCHIVE-EXPEDITION-FOLIO-RECOVERED-001",
+      "source_checkpoint": "D389-1650-ARCHIVE-SOUTH-TABLES-FOLIO-IN-SIGHT-001",
+      "destination_checkpoint": "D389-1655-ARCHIVE-FOLIO-RECOVERED-LOWER-FREIGHT-LEAD-001",
+      "event": {
+        "event_id": "D389-LOST-WAYFARER-EXPEDITION-RESEARCH-FOLIO-RECOVERED-001",
+        "accepted": true,
+        "evidence": "Exact player 'move to get the folio' authorizes approaching field desk and recovering the apparent expedition folio, including ordinary close confirmation that it is Halewood's lost research. V moves from(35,15,z20) to field desk(40,10,z20), entirely outside protected northern instrument zone y30 and without touching ancient instruments. Cirren at(35,10,z20) willingly assists in comparing the folio with Halewood's copied expedition notes, Fenar at(30,20,z20) keeps watch. The original leather-bound expedition survey folio is genuinely recovered, identifiable by the expedition's handwritten survey observations, route drawings and account of the evacuation, consistent with fixed revised owner prep/dm-only/dm-helm-teleportation.md @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 area D. V takes custody, pages apparently dry/preserved; no extensive transcription, independent appraisal or delivery to Halewood yet. Brief examination with Cirren reveals the documented emergency freight-rail release and placement of the integral focusing band in the expedition locker during evacuation. Comparing the original rail profile in the archive and visible structural subsidence supports the conclusion that the locker may have descended into the lower fault cavern; not a confirmed current visual location or technical condition of band, no magical link to spiders or proof of pre-Convergence provenance. Cirren identifies the nearby service grate(45,5) as the old freight maintenance shaft from the plan; actual descent not undertaken, another route through the lower waterworks remains possible. No check for obvious accessible records or ordinary physical pickup; no roll, spell, limited feature, enemy activation, boundary crossing or damage. H remains motionless in protected instrument alcove(40,40) and does not pursue lawful archive access. Approx D38916:55 after brief identification/comparison. V next choice inspect service shaft, further study archive, pursue another route or other action. First contractual field objective recovered, band still outstanding. No actual restoration, handover, loan, payment, new rest, expense, ration or feed use. All prior state preserved; existing owner reconciliation backlog, no overlapping boundary.",
+        "before": "Folio in sight on accessible field desk; neither objective held.",
+        "after": "Original expedition folio in V custody, lower freight-cavern lead identified, band outstanding; protected zone undisturbed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 476,
+      "chunk_index": 371,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-FOLIO-HISTORICAL-STUDY-001.json",
+      "source_blob": "9c2af4d13dbd0472e4744ffe43b86b2632ad90dc",
+      "request_id": "PLAY-REC-D389-ARCHIVE-FOLIO-HISTORICAL-STUDY-001",
+      "source_checkpoint": "D389-1655-ARCHIVE-FOLIO-RECOVERED-LOWER-FREIGHT-LEAD-001",
+      "destination_checkpoint": "D389-1710-ARCHIVE-FOLIO-HISTORICAL-INTERPRETATION-001",
+      "event": {
+        "event_id": "D389-LOST-WAYFARER-FOLIO-HISTORY-STUDIED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Lets actually look through the folio, and see if we can figure what the hell is this place' authorizes studying the already recovered expedition folio with Cirren, comparing accessible public archive carvings/maps from outside the protected alcove. Read scoped fixed truth and D archive packet in prep/dm-only/dm-helm-teleportation.md @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Player-facing findings newly narrated as actual folio contents consistent with fixed authored history, not additional secret plot: the folio is the relatively recent Halewood expedition's survey notebook, not an original ancient manuscript. Their copied inscriptions and comparisons of old charts, terrestrial bearings and paired day/night instruments support that secular surveyors and craftsmen BUILT the complex generations AFTER Convergence to chart altered geography and reconcile inherited descriptions with observable terrain. No exact construction year, founder nation or origin of Convergence established. Original work measured landmark bearings and distances on ground, compared observations of sun/stars when possible, and recorded reliable routes; weather/cloud made ground surveys essential. The terrace's survey sights, archive's compiled observations and lower waterworks/freight system served complementary practical functions, not a confirmed teleportation engine. The expedition brought its own helm to the station; missing band derives from their equipment locker. Helm manufacture/original source unknown. No evidence from this folio establishing station itself was transported at Convergence, that helm originated there, that phase spiders were created/summoned by the site, or working permanent circle; distinguish earlier V's hypothesis from actual evidence. The folio documents a historic coordinated surveying effort after changed world geography, useful scholarly interest for Mara; no automatic connection to her separate Convergence arc or V lineage. Halewood's colleague's careful observations survive and V may voluntarily share them before handing over original under accepted contract; no copying, transfer, new claim or permission implied. Cirren offers interpretation of plainly readable diagrams/annotations using existing knowledge; no check for ordinary recorded facts, no spell or limited use. V retains original folio; briefly studies in surviving entrance light with companions, moves only within safe public archive as needed, no instrument boundary crossed, no shaft entry, no enemy activation/contact. Advance approx 15 minutes D38916:55→17:10. V next choice, focusing band outstanding. No HP, gear, money, resource, rest or supply change; Mara still at trailhead. Owner reconciliation pending, no overlapping boundary.",
+        "before": "Folio recovered, preliminary freight lead, historical purpose uncertain.",
+        "after": "Supported post-Convergence surveying history and limits of evidence understood; original folio retained, band unrecovered, safe archive position, V next choice.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 477,
+      "chunk_index": 372,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-BOUNDARY-WARNING-001.json",
+      "source_blob": "c91e6270f20c5a0d3ab58b46496483ee6e9f2985",
+      "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-BOUNDARY-WARNING-001",
+      "source_checkpoint": "D389-1710-ARCHIVE-FOLIO-HISTORICAL-INTERPRETATION-001",
+      "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-WARNING-V-DECISION-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-GUARDIAN-WARNS-AT-BOUNDARY-001",
+        "accepted": true,
+        "evidence": "Catch up prior accepted dialogue: V asked why this place was abandoned. Cirren explained Halewood found it already abandoned, proposed completion/dispersal of surveying work as conjecture, and suggested original archive records; no established reason, date of abandonment or exact centuries gap, no search or check performed. Exact current player 'approach the guardian' authorizes movement toward armored figure. V moves from ordinary desk(40,10,z20) north past bronze boundary y30 to (40,35,z20), first step inside protected instrument zone. Following fixed area D prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5, H at(40,40,z20) activates on crossing, turns to face V, raises shield and sword defensively and interposes itself between V and instrument; warning only, no attack or initiative until player persists or strikes. V stops in response to warning, no contact with instrument, no attack or resource expenditure. Fenar moves to(40,25,z20) ready but not attacking, Cirren(35,25,z20), both outside boundary. No creature identification check, no spoken warning. H retains HP60 AC20, exact stats fixed in prep. Time approx D38917:11. No rolls required, no new enemy or pursuit. V next action. Original folio remains V-held; band not recovered. Existing reconciliation backlog pending.",
+        "before": "Party in ordinary archive, guardian motionless.",
+        "after": "V at guardian warning point, companions outside boundary, no initiative or damage, awaiting V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 478,
+      "chunk_index": 373,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-COMBAT-INITIATIVE-001.json",
+      "source_blob": "07cb9c44fa64f6e752f4e57278da290989319ceb",
+      "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-COMBAT-INITIATIVE-001",
+      "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-WARNING-V-DECISION-001",
+      "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R1-V-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-GUARDIAN-HOSTILITIES-INITIATIVE-001",
+        "accepted": true,
+        "evidence": "Prior accepted dialogue after guardian warning: V observed it was clearly guarding something; companions described visible paired bronze armillary/sighting instruments and noted protection appears specific. V challenged folio inference of post-Convergence construction and suggested scholars may have sought a way home. Cirren conceded field evidence of post-Convergence work does not conclusively establish foundation date or ultimate motives; return-home possibility remains a hypothesis, not a change to fixed underlying prep truth or confirmed new plot. Fenar speculated about departure, Cirren failure; no new item, discovery, roll, movement, or verified abandonment explanation. Exact current player 'We need to take that down and see what its guarding' establishes commitment to fight guardian rather than obey warning. No specific attack/action/spending delegated. Initiative begins before any attack; no surprise, all participants aware. H fixed Helmed Horror AC20 HP60, speed30 fly30, blindsight60, Dex+1, at(40,40,z20), shield/longsword, defending instrument; V(40,35,z20) 5ft away already within boundary, F(40,25,z20), C(35,25,z20) outside. Visible genuine Python secrets receipt batch65e55e3f819b67dce6f779575cdce28a: V d20 16+5=21, H20+1=21, F9+2=11, C3+2=5. DM resolves PC/monster initiative tie V before H; order V21 H21 F11 C5. No attack, movement beyond prior confirmed positions, action, reaction, bonus action or resource spent; no damage. Fenar ready to fight, Cirren agrees while urging protection of instruments. D389~17:11, first V turn pending. Fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Prior owner reconciliation backlog remains.",
+        "before": "Guardian warning, no combat",
+        "after": "R1 initiative V21 H21 F11 C5; V next action, no attack or resource change",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 479,
+      "chunk_index": 374,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-STARTING-POSITION-CORRECTION-001.json",
+      "source_blob": "407686d5ab7c9be8b388f77380501d9a4e209df1",
+      "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-STARTING-POSITION-CORRECTION-001",
+      "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R1-V-001",
+      "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R1-V-CORRECTED-START-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-GUARDIAN-R1-START-POSITION-CORRECTED-001",
+        "accepted": true,
+        "evidence": "Exact player 'why am I in melee...' objects to DM's interpretation of earlier 'approach the guardian' as crossing bronze warning boundary and walking within5ft. DM accepts correction: approach stops outside marked protected area, consistent with established V ranged tactics; do not impose melee or movement expenditure. Correct preinitiative positions V(35,25,z20), F(40,25,z20), C(30,20,z20), H(40,40,z20). Fenar is foremost, 15ft from H; V 15ft from H under standard grid measurement, outside boundary y30, can seek concealment or firing angle using actual half wall/stonework. Prior guardian physical activation explicitly predicated on crossing is corrected: H remains motionless on guard at its station until a legitimate intrusion or hostile act, no free attack or movement; prior conversation describing visible guarded instruments and V's hypotheses retained. Player's declared intent to take it down stands; genuine initiative rolls from prior accepted receipt batch65e55e3f819b67dce6f779575cdce28a retained V21 H21 F11 C5, no reroll or new surprise. Combat starts at V R1 turn with all actions/reactions/movement and resources available, no enemy or party action yet. H follows fixed guard-only directive; no automatic access to instruments or attack through solid wall. This entry corrects only unauthorized starting geometry and consequent warning activation in two earlier chunks; preserve their independent dialogue, initiative, elapsed time and all other accepted facts. No new time, rolls or expenditure.",
+        "before": "V incorrectly positioned inside protected alcove within melee reach; guardian warning erroneously triggered.",
+        "after": "V, Fenar and Cirren outside marked area; guardian at station; same initiative and all resources, V turn pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 480,
+      "chunk_index": 375,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001.json",
+      "source_blob": "0192507283e897764efb323faf4e125c49ae2ff9",
+      "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-R1-PSYCHIC-FENAR-CLAW-ENGAGEMENT-001",
+      "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R1-V-CORRECTED-START-001",
+      "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R2-V-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-GUARDIAN-R1-RESOLVED-001",
+        "accepted": true,
+        "evidence": "Exact player 'hide and attack' R1 V21 from corrected starting positions outside protected zone. V uses Cunning Action Hide behind opaque stone partition, safe short ordinary movement to actual clear firing angle (35,25,z20), remains outside protected boundary. Hide d20 8+11=19 vs guardian PP14 succeeds while solid cover conceals; per predeclared situational ruling alert guardian's blindsight60 detects V when he exposes himself to shoot through clear path, no unseen-attacker advantage, no ally within5ft yet, hence no Sneak Attack. Main ranged psychic sword attack +9 face11=20 vs AC20 hit, d6 3+4=7 psychic, H60→53. Psychic not among H immunities; no V limited resources. H becomes hostile but holds guard station(40,40,z20) rather than pursue ranged attacker outside protected zone; Ready single longsword attack at first intruder within5ft, not multiattack as reaction. Fenar independently BA Rage claws, 4→3, moves from(40,25) to(40,35,z20); H readied strike triggers before her first attack/announcement of Reckless; natural20 critical, 2d8(5,2)+4=11 slashing, rage resistance floor5, F59→54. H reaction spent, no more attacks this turn. F uses Attack action, Reckless on first STR melee attack, legal two attacks plus extra claw: axe adv20,16 nat20 crit 2d12(4,2)+7=13 resisted nonmagical floor6; claw1 adv3,11 keep11+9=20 hit d6(4)+8=12 magical; claw2 adv20,19 nat20 crit 2d6(2,1)+8=11 magical. Total29, H53→24. F rage active rounds1 elapsed, reckless grants attack advantage against F until start next F turn, Shift3 MP6 unchanged. Cirren chooses radiant Spirit Guardians instead of default force/necrotic options given ineffective damage types against this guardian; moves from(30,20) to(35,25,z20), south of bronze boundary with clear line to H at distance15ft, casts action level3, slots4/3/3→4/3/2, concentration1min? correction: 10 minutes, allies excluded, radiant 3d8 WIS DC16 half, H magic resistance advantage. No damage merely casting aura onto stationary H; first save when H starts next turn within area, speed halved in area, no concentration check yet. C reaction remains available. No additional spell or attack. R2 V first, H24/60, Fenar54/59, V48/48 C51/51. V no longer hidden; F now within5ft guardian, available Sneak Attack if no disadvantage, V action/BA/move/reaction refreshed. Significant combat damage and companion rage/L3 spend break party peaceful wilderness long rest progression 4/6→0/6; no rest. Same D389~17:11+6s. No damage to instrument, loot, new enemies or other events. All rolls exact receipts, no invented dice.",
+        "before": "R1 V, H60/60, all party full HP, outside line, no actions used.",
+        "after": "R2 V, H24/60, F54/59 Rage3 active, C L3 slots2 concentration SG, LR reset, V unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "trackers/csv/fenar/fenar-character.csv",
+          "trackers/csv/cirren/cirren-character.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 481,
+      "chunk_index": 376,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-GUARDIAN-R2-ACTION-SURGE-FENAR-VICTORY-001.json",
+      "source_blob": "47ae00e973d00a97ef971f90b4985a93ce78df0b",
+      "request_id": "PLAY-REC-D389-ARCHIVE-GUARDIAN-R2-ACTION-SURGE-FENAR-VICTORY-001",
+      "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-R2-V-001",
+      "destination_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-DEFEATED-INSTRUMENTS-ACCESSIBLE-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-GUARDIAN-R2-COMBAT-RESOLVED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Attack, action surge hold attack to hit the next turn'. R2 V ranged main Psychic Blade +9, Fenar adjacent enables Sneak Attack 2d6, no disadvantage, guardian AC20. Genuine 19+9=28 hit, damage6+4+3+1=14, H24→10. Explicitly spend AS1→0, additional action Ready main Psychic Blade under approved D308 exception, perceptible trigger guardian raises sword to strike Fenar on H turn, no bonus attack/spend. H begins turn in radiant Spirit Guardians, WIS+0 advantage Magic Resistance faces7,20 success DC16, 3d8(7,3,2)=12 halved6, H10→4. H raises sword at adjacent Fenar, V reaction triggers: d20 2+9=11 miss, no damage/SA; reaction spent. H uses multiattack two longsword attacks +6 with advantage against previously reckless Fenar AC16: faces13,1→19 hit, d8 2+4=6 halved3 by Rage; faces16,4→22 hit d8 1+4=5 halved2, F54→49. Fenar R2 maintains Rage, reckless Double-Claw Rend greataxe +8, faces16,17→25 hit, d12 3+STR5+Rage2=10, H nonmagical resistance halves5, H4→0 destroyed, no subsequent attacks or Shift. Combat ends; no further hostility or guardian revival assumed. Fenar independently ends Rage with available BA; Cirren voluntarily ends concentration to facilitate safe instrument study, no extra spell/slot. All guardian equipment remains on floor, not acquired or identified; protected instruments undamaged, now accessible for V's chosen inspection. No automatic search, new discovery, crossing, loot or restoration. Preserve actual rounds and clock ~17:11:12 D389, LR already reset0/6, no rest or supply change. All other resources unchanged. Owner reconciliation pending.",
+        "before": "H24/60, V AS1/1, F54/59 raging, C concentrating Spirit Guardians.",
+        "after": "H destroyed, V AS0/1, F49/59 Rage3/4 inactive, C slots4/3/2 no concentration, protected instruments intact and accessible. No additional objective acquired.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 482,
+      "chunk_index": 377,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-ARCHIVE-PROTECTED-SURVEY-INSTRUMENTS-INVESTIGATED-001.json",
+      "source_blob": "3562c09c9501ac840bba6a1f069aed4f613a8fd1",
+      "request_id": "PLAY-REC-D389-ARCHIVE-PROTECTED-SURVEY-INSTRUMENTS-INVESTIGATED-001",
+      "source_checkpoint": "D389-1711-ARCHIVE-GUARDIAN-DEFEATED-INSTRUMENTS-ACCESSIBLE-001",
+      "destination_checkpoint": "D389-1723-ARCHIVE-PROTECTED-INSTRUMENTS-STUDIED-001",
+      "event": {
+        "event_id": "D389-ARCHIVE-PROTECTED-INSTRUMENTS-STUDIED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Investigage' interpreted as investigate the now accessible protected survey instruments, following guardian defeat. V moves into alcove near pedestal with Cirren, Fenar keeps watch near destroyed guardian. Cirren examines graduated bronze rings and gently rotates an intact outer ring, compares day/night and terrestrial sighting scales against accessible expedition diagrams. Ordinary study reveals two complementary astronomical and landmark-bearing measuring devices, precisely aligned stone mountings and a repeatable coordinate/reference framework for comparing measurements at different places in the changed world. Practical relevance to reliable maps and destination knowledge for magical travel; not demonstrated as spellcasting apparatus, planar gate, teleportation circle, source of helm, or a method of returning to original worlds. Physical arrangement and post-Convergence geographical references support prior post-Convergence surveying interpretation; foundation date and original founders' broader ambitions not conclusively proven to V. No direct evidence for reason/date of abandonment or return-home success/failure. This is grounded ordinary study authorized by fixed revised prep area D @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5; no additional secret conspiracy, treasure, code or power introduced. No magical detection attempted, item removed, guardian wreck looted, damage or expenditure. V retains expedition folio. Approx D38917:23 (about 12 minutes investigation after combat). H remains destroyed, survey instruments undamaged, no other enemy contact. V next decision. Owner reconciliation pending.",
+        "before": "Guardian defeated, paired instruments intact but not investigated.",
+        "after": "V and companions examine intact instruments and understand shared geographical reference purpose; no confirmed additional power, motive or item recovery.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 483,
+      "chunk_index": 378,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-SHAFT-DESCENT-NORTH-LEDGE-001.json",
+      "source_blob": "cbf52ebb04fdc258e446d4398b9cbc9f27f9f963",
+      "request_id": "PLAY-REC-D389-FREIGHT-SHAFT-DESCENT-NORTH-LEDGE-001",
+      "source_checkpoint": "D389-1723-ARCHIVE-PROTECTED-INSTRUMENTS-STUDIED-001",
+      "destination_checkpoint": "D389-1729-FREIGHT-CAVERN-NORTH-LEDGE-SCOUT-DECISION-001",
+      "event": {
+        "event_id": "D389-FREIGHT-SHAFT-NORTH-LEDGE-REACHED-001",
+        "accepted": true,
+        "evidence": "Catch up prior two accepted conversations after instrument study: V proposed that departing scholars deliberately protected their knowledge to prevent others following them; Cirren noted accessible archive vs guarded measuring instruments and proposed studying final observations/missing equipment and magical examination; Fenar offered hypothesis. No proof of motive, departure destination, gate, hidden record or new task discovered. V said 'yes mara will help uncover whats here'; companions agreed on later voluntary involvement after assessing safety, Mara remains at trailhead, no contact, recruitment movement or automatic safety clearance. Exact current player 'Lets continue exploring' interpreted as continue via the nearby previously identified maintenance shaft toward outstanding band, consistent with companions' stated lead. Group returns from alcove to unlocked service grate D(45,5), Fenar opens it and voluntarily descends first via intact iron rungs, using CLIMB40, confirms sound landing, no roll or hazardous jump. Cirren independently casts known Light cantrip on own shield, verified trackers/csv/cirren/cirren-spells.csv row 0 Light Known 2014; one hour duration, bright20ft/dim additional20, no concentration or slot, no torch consumed. V/C follow ordinary fixed rungs without check, remain near shaft opening and solid north ledge E(25,65,z15), approx 30ft shaft descent then 20ft corridor as fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Time approx D38917:29. Fenar at(30,65,z15), V(25,65,z15), C(25,70,z15), stable landing near shaft, no movement deeper along ledge or down stairs. Observe accessible cavern/nearby rubble, scraped bent freight rail, bones and suspicious drag grooves from visible ledge/light; exact cargo locker not yet identified or accessed, no claim all cavern illuminated. D northern protected instruments intact, H destroyed. E finite threats remain at fixed positions, no free ambush, no identification of camouflaged creatures, no enemy attack, initiative, or new creature roll. Party stays near shaft opening, at distance/screen, no established close prey contact; actual sightlines, reach and light govern later detection. Player next chooses approach/scouting; no unapproved attack/spell by V, no money, resource, HP, rest or supply change beyond prior known fight and C at-will Light. Existing owner reconciliation pending.",
+        "before": "Protected archive instruments studied, band outstanding.",
+        "after": "Party descends maintenance shaft to stable north ledge in freight cavern; Light active, signs of predator observed, next approach pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 484,
+      "chunk_index": 379,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-CAVERN-LIGHT-STONE-DROPPED-001.json",
+      "source_blob": "1aa0d738070f61279d02cc24b882c6c50defce05",
+      "request_id": "PLAY-REC-D389-FREIGHT-CAVERN-LIGHT-STONE-DROPPED-001",
+      "source_checkpoint": "D389-1729-FREIGHT-CAVERN-NORTH-LEDGE-SCOUT-DECISION-001",
+      "destination_checkpoint": "D389-1730-FREIGHT-CAVERN-LIGHT-STONE-FLOOR-OBSERVED-001",
+      "event": {
+        "event_id": "D389-FREIGHT-CAVERN-LIGHT-PEBBLE-DROPPED-001",
+        "accepted": true,
+        "evidence": "Exact player 'can you drop a stone with light on it down cirren?' Cirren voluntarily fulfills request: picks up mundane loose pebble at north ledge, casts his known 2014 Light cantrip (touch, 1h, bright20ft/dim20ft beyond, no concentration/slot); previous Light on his shield ends immediately because spell recast. Drops glowing pebble over ledge near (30,60,z0), 15ft below ledge; settles on rubble, no attack, no target or check for ordinary drop. Light originates at pebble, near floor lit, further cavern still dim/dark and occluded by stone. Reveals scattered animal skeletons, drag grooves trending east between natural rock formations, hanging pointed formations; no automatic identification of false-appearance creatures or locker. Audible clatter ordinary, no free monster attack, creature movement, initiative, or unwarranted guarantee of safety. Party remains on north ledge near shaft opening. Time D389~17:30, Light expires~18:30 unless recast/dismissed; no slots or limited resources spent. Fixed site and resources unchanged.",
+        "before": "Light on Cirren shield; party on ledge.",
+        "after": "Light on pebble at floor; shield dark; near floor observed, party remains on ledge.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 485,
+      "chunk_index": 380,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-LEDGE-ROPER-ROUND1-V-TURN-001.json",
+      "source_blob": "1ec269166bbc6aa9ea5d9cb83d4db7254922833b",
+      "request_id": "PLAY-REC-D389-FREIGHT-LEDGE-ROPER-ROUND1-V-TURN-001",
+      "source_checkpoint": "D389-1730-FREIGHT-CAVERN-LIGHT-STONE-FLOOR-OBSERVED-001",
+      "destination_checkpoint": "D389-1731-FREIGHT-ROPER-R1-V-TURN-001",
+      "event": {
+        "event_id": "D389-FREIGHT-ROPER-INITIATIVE-FIRST-TURNS-001",
+        "accepted": true,
+        "evidence": "Exact player 'well lets light the shield again and go futherinto the darkness'. Cirren voluntarily recasts known Light on his shield (~17:30, bright20 dim additional20, lasts1h, no slot or concentration); previous pebble light ends. V/C/F cautiously advance east along north ledge, not descend. F leads to(55,65,z15) gap between screens, V(45,65,z15) and C(40,65,z15) screened from R by broken stone screen x40–50 at y60. No preselected V combat action or limited resource. Roper at fixed (75,35,z0) reveals living tendrils to attack accessible Fenar; darkvision60, line from R to F clears screen, distance within50ft. Fenar notices motion and warns companions; they are alert to predator signs, no surprise/free attack. Actual initiative receipt 6b4f292cf9c5eedec0a9874d4c68e5b7 V5+5=10 F3+2=5 C11+2=13 R15-1=14; order R14 C13 V10 F5. R turn targets only exposed F (AC16) with four tendrils +7; genuine batch84d42bad3d10e8756f60db82506c6f8a faces6,2,5,7 totals13,9,12,14 all miss; none grappled/restrained, Reel has no target, Bite unavailable at distance, R remains stationary. No fall, damage or movement. C moves along ledge to(60,65,z15) within30ft including passing ally square; Light exposes R in dim illumination (distance ~37ft), unobstructed spell line. C elects Toll the Dead against uninjured R, then BA Spiritual Weapon at level2, legitimate bonus-action spell + action cantrip; genuine batch39f61afbfb8ee15a34bdf72ce84f72c0 R WIS7+3=10 fails DC16, 2d8 faces2,1=3 necrotic; Spiritual Weapon attack10+8=18 misses AC20, weapon adjacent R at(75,40,z0), duration1min, no concentration. C slots4/3/2→4/2/2, no other spend. R HP93→90, F49/59 unchanged, V48/48 C51/51. Stop R1 V10 turn. Neither ceiling piercer moved, revealed or participates; fixed positions remain. No band/locker acquisition or confirmed sight of locker; no new enemy. Prior prep pinned @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Time ~17:31. No rest or provisions change.",
+        "before": "Party near shaft, Light pebble on floor, no encounter.",
+        "after": "Party moves along ledge, Light on shield, Roper revealed and R/C turns resolved; V turn pending, one C level2 slot used.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "trackers/csv/cirren/cirren-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 486,
+      "chunk_index": 381,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001.json",
+      "source_blob": "e67d9c26e6063b6c4936d8a2279c89faf9fd93db",
+      "request_id": "PLAY-REC-D389-FREIGHT-ROPER-R1-V-STRIKE-R2-FENAR-GRAPPLED-001",
+      "source_checkpoint": "D389-1731-FREIGHT-ROPER-R1-V-TURN-001",
+      "destination_checkpoint": "D389-1731-FREIGHT-ROPER-R2-V-FENAR-GRAPPLED-001",
+      "event": {
+        "event_id": "D389-FREIGHT-ROPER-R1-V-R2-COMBAT-EXCHANGE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Oo fuck... thats what was feeding\n\nHide, attack, move' at R1 V10. V at(45,65,15) uses Cunning Action Hide behind opaque screen x40–50/y60; genuine Stealth8+11=19 vs R passive16, peeks from open edge firing angle(50,65,15) while R occupied by exposed allies, direct clear line, no cover bonus to R from this angle; normal psychic blade range60, adv18,6+9=27 vs20 hit, d6(3)+4+SA2d6(4,5)=16 psychic, R90→74. Attack exposes V, moves west to(35,65,15) behind same stone screening, total20ft movement; total cover along R→V ray, not automatically Hidden after attack; no limited use, no fall or crossing. F R1: standing DM tactic and actual adopted feature Outrageous Athleticism 2 MP grants speed+30 until end turn, consulted fenar-features.csv and rules-combat-recovery; F MP6→4; BA Rage claws Rage3→2, uses climb40 and augmented movement to descend intact north ledge 15ft then take clear west-side path around pillar and rubble to (70,40,0) within5ft of R, approx45ft movement including rubble, no fall/check; no ceiling piercer directly above route. Reckless greataxe adv5,14+8=22 hit d12(3)+7=10 slashing; claws adv8,8+9=17 miss,4,8+9=17 miss. R74→64. R2 R14: four tendril attacks, target F first at melee reach (adv due Reckless)15,7+7=22 vs16 hit, one tendril HP10 AC20 grapples/restrains F, disadv STR checks/saves, escapeDC15; three normal attacks on exposed C AC19 faces10,6,8 totals17,13,15 all miss. Reel does not need to move already adjacent F; no forced damage. Bite against F with adv17,4+7=24 hit, 4d8(5,6,4,2)+4=21 piercing halved by Rage floor10, F49→39. C R2: BA ongoing Spiritual Weapon at(75,40,0), attacks restraining tendril AC20, d20face3+8=11 miss; action Toll the Dead on R, WIS13+3=16 meets DC16 succeeds, zero damage. No extra spell slots. R HP64, tendril HP10, F grappled/restrained within5ft and conscious, C and V unhurt; V turn R2. No other foe movement/identification or initiative; fixed Piercers await actual prey opportunity, no scripted extra drops. Genuine four batches included. No unapproved limited feature for V, no quest custody change. Time~D38917:31+12s. Owner reconciliation pending.",
+        "before": "R1 V turn, R90HP, F49HP, no grapple; F Rage3 MP6.",
+        "after": "R2 V turn, R64HP, F39HP grappled/restrained Rage2 active MP4; V behind total cover, C at ledge Light/SW; V resources unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 487,
+      "chunk_index": 382,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001.json",
+      "source_blob": "48cb3fba0a2c040dd9772952d6615b69c6640397",
+      "request_id": "PLAY-REC-D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-V-TURN-001",
+      "source_checkpoint": "D389-1731-FREIGHT-ROPER-R2-V-FENAR-GRAPPLED-001",
+      "destination_checkpoint": "D389-1731-FREIGHT-ROPER-R3-V-FENAR-GRAPPLED-CIRREN-FREED-001",
+      "event": {
+        "event_id": "D389-FREIGHT-ROPER-R2-QUICK-TOSS-R3-CIRREN-FREES-SELF-001",
+        "accepted": true,
+        "evidence": "Exact player 'Quick Toss, hold action to attack next turn' at R2 V10. Interpret Quick Toss target as physical restraining tendril to rescue Fenar, since prior prompt distinguished it from psychic-immune tendril and body; disclose target choice and actual dart range. V moves20ft from(35,65,15) to open firing angle(55,65,15) between screens, remains elevated, no other spending or movement. BA Quick Toss uses one d8 superiority die4→3, physical dart +9, 20/60 range; target beyond normal20ft, disadvantage, no SA. Genuine ff277775f483ece755bc2f226835c584 d20(10,10)+9=19 misses AC20; tendril remains10HP, no damage. V uses action Ready one main psychic blade against roper body when Fenar next visibly attacks, within60ft and line of effect, authorized D308 Ready exception; no additional AS, no new attack before trigger. Fenar R2 activates Longtooth Shift3→2 (+6THP), remains raging claws; Reckless first STR melee attack cancels restraint disadvantage. BA fangs to tendril8+9=17 misses. V readied psychic blade triggers after Fenar's attack on her turn; 7+9=16 misses AC20, eligible SA had hit, reaction spent. F greataxe against tendril15+8=23 hit d12(11)+7=18 destroys 10HP tendril, frees F, no body damage; F claw1 adv(12,8)+9=21 hit d6(1)+8=9; claw2 adv(10,17)+9=26 hit d6(5)+8=13. R HP64→42, no restraint after F turn, Shift and Rage active. Genuine 385a048c29c9c2cd38857d91a6bc0c7d. R3 R14 replaces severed tendril, attacks F then C: F adv(17,19)+7=26 hit AC16, grapple/restraint; C faces10,5,18 +7=17,12,25, first two miss, third hits AC19. Four total tendril attacks, no V target. Reel: F already within5ft, held in place; pulls C from(60,65,15) toward R(75,35,0) up to25ft along direct line, ending at nearest nonoverlapping floor-adjacent grid space(75,40,0) within5ft; C is supported by tendril during pull, no unsupported fall damage. Bite F adv(10,16)+7=23 hit, 4d8(4,4,3,5)+4=20 piercing, Rage halves10; 6THP lost and 4 actual HP39→35. Genuine 8366a26ed0670a9ee1e37466e5d5f77f. C R3 uses existing SW BA attack own restraining tendril, disadvantage while restrained, (17,17)+8=25 hit, d8(7)+5=12 force destroys tendril, C freed at stable adjacent floor square, no fall or movement/OA, R HP42 unchanged. C action casts radiant Spirit Guardians at level3, slots4/2/2→4/2/1, concentration,15ft aura WIS DC16 3d8 radiant half, allies excluded, no immediate damage from casting. Genuine e8ed3db5977e2478b6d8253a37bd0d0e. R3 V10 pending, full action/BA/move/reaction refreshed. No ceiling creature contact: party not directly below either piercer under current geometry, fixed motionless positions. No new corpse/loot or band recovery. Time approx17:31+18s, no rest/provision changes.",
+        "before": "R2 V turn R64, F39 restrained, C51 ledge, V48 Sup4.",
+        "after": "R3 V turn R42, F35 restrained shifted/raging, C51 freed adjacent concentrating SG, V48 Sup3 exposed upper ledge.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/fenar/fenar-character.csv",
+          "trackers/csv/cirren/cirren-character.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 488,
+      "chunk_index": 383,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-ROPER-R3-GALEPIERCE-CRIT-VICTORY-001.json",
+      "source_blob": "560a3f6e2525cb67efeee097430852eeda01d7ff",
+      "request_id": "PLAY-REC-D389-FREIGHT-ROPER-R3-GALEPIERCE-CRIT-VICTORY-001",
+      "source_checkpoint": "D389-1731-FREIGHT-ROPER-R3-V-FENAR-GRAPPLED-CIRREN-FREED-001",
+      "destination_checkpoint": "D389-1731-FREIGHT-ROPER-SLAIN-GALEPIERCE-DEPLOYED-001",
+      "event": {
+        "event_id": "D389-FREIGHT-ROPER-GALEPIERCE-CRITICAL-FENAR-FINISH-001",
+        "accepted": true,
+        "evidence": "Exact player 'get within 40 feet, quicktoss galepeice dart, hold attack on next turn'. At current V(55,65,z15) clear ledge opening, R(75,35,z0) is ~39ft spatial/~30–35ft grid; already inside Galepierce normal40ft range, no need to descend, no extra movement beyond maintaining firing angle. Verified single physical Galepierce Dart row in V inventory: doubles normal throwing ranges (40/120), no stated +1, no infinite ammo or returning trait. Interpret target as Roper body (both conscious adjacent allies permit Sneak Attack); disclose target, no extra unapproved resource. Quick Toss BA spends one d8 superiority die3→2; ranged dart +9 vs AC20 no disadvantage, genuine batch173cee1407284e65caf1b83517247859 natural20 critical, weapon2d4(4,4)+4=12, superiority2d8(1,4)=5, SA4d6(6,4,6,4)=20, total37 piercing, R42→5. Single magical dart now deployed lodged in Roper body, recoverable but not yet retrieved, no duplicate mundane dart or inferred magic return. V uses action to Ready one main Psychic Blade per approved D308 exception on Fenar's next visible attack; no Action Surge. F turn independently prioritizes cutting her attached tendril, Reckless first greataxe attack advantage cancels restraint disadvantage; genuine batch5911befb3e524f497474fc9ebc8286d1 natural20, 2d12(7,11)+7=25 damage destroys attached tendril HP10→0, no body damage; F freed. V reaction triggers after Fenar's strike, d20face7+9=16 miss AC20, no damage or SA; consumes reaction. F follows with Reckless magical claw advantage16,17 keep17+9=26 hits, d6face1+8=9 damage R5→0, destroyed before further attacks or R4 Spirit Guardians save. Roper dead, all tendrils release, encounter ended; no auto new enemy, neither fixed piercer identified/engaged, no forced drop, no claim whole cavern safe. F HP35/59 THP0 unchanged from previous turn, rage and shift still active immediately after combat (end on their own actual timing or voluntarily as authorized by F), C HP51/51 concentration Spirit Guardians and SW/Light remain active, V48/48. No further slot/MP/Psi expenditure. Roper corpse at(75,35,z0), Galepierce embedded, V still upper ledge, no retrieval, no locker recovery, no new move or time beyond combat. D389~17:31, immediate encounter ended, V next decision. Owner reconciliation pending.",
+        "before": "Roper42/93, Fenar restrained35/59, V superiority3/4, Galepierce carried.",
+        "after": "Roper dead, Fenar freed35/59, superiority2/4, Galepierce lodged in corpse pending retrieval, companions' spells and temporary effects still active; no objective recovery.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/v/v-inventory.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 489,
+      "chunk_index": 384,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-FREIGHT-CAVERN-BAND-GALEPIERCE-RECOVERED-001.json",
+      "source_blob": "e10c59eaa23abcea220d492d14a54038f05119be",
+      "request_id": "PLAY-REC-D389-FREIGHT-CAVERN-BAND-GALEPIERCE-RECOVERED-001",
+      "source_checkpoint": "D389-1731-FREIGHT-ROPER-SLAIN-GALEPIERCE-DEPLOYED-001",
+      "destination_checkpoint": "D389-1736-FREIGHT-BAND-AND-GALEPIERCE-IN-V-CUSTODY-001",
+      "event": {
+        "event_id": "D389-FREIGHT-GALEPIERCE-AND-FOCUSING-BAND-RECOVERED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Well... can you two investigate and grab anything of value down there?' delegates Fenar/Cirren ordinary investigation and recovery of relevant valuables, including known contractual band and deployed Galepierce, without V descending or authorizing unrelated expenses. From Roper defeated checkpoint, Fenar recovers the single V-owned magical Galepierce Dart intact from corpse, not new item. Cirren and Fenar inspect visible nearby prey remains and freight rail; mundane animal bones, no additional valuable treasure under fixed E prep. They identify wedged original expedition iron-bound emergency locker on freight cradle(90,40,0) by Halewood sketch and slide gouges. Use stable southern/eastern approach around fractured slab and rubble, never directly underneath fixed motionless ceiling Piercers at(55,20,30)/(80,50,30); no new initiative or attack, no guarantee entire cavern/site cleared. With unhurried time, Fenar uses existing loose rail as physical leverage at retaining bracket, Cirren assists and opens ordinary locker; approx2min, no roll per fixed prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Recover original integral focusing band, wrapped in old protective cloth, visually matches Halewood repair notes, apparently intact/no obvious fracture or missing part, actual restoration and functionality only on Halewood's workshop examination, no magical activation. Cirren carries recovered band and Fenar Galepierce back via stable eastern stairs(95,65) and north ledge to V(55,65,15), transferring both to V's immediate custody. V remains on elevated ledge throughout. Locker/cradle/rail left in place, no new treasure or coin. Approx D38917:36, 5min postcombat ordinary search/recovery/regroup. Fenar Rage and Shift and Cirren Spiritual Weapon have expired normally by elapsed minutes, no new use or healing; Cirren voluntarily dismisses Spirit Guardians upon regroup, Light on shield still active until~18:30. All party HP and limited-use counts unchanged since combat end. No new dice or damage, no additional enemy movements, resource expenditure, cost, rest or ration use. Both field objectives now V-held; no delivery, restoration, helm handover or financing debt. Other fixed surviving hazards not cleared, Mara still trailhead. Player next decision. Owner reconciliation backlog pending, no overlapping owner sync boundary.",
+        "before": "Roper slain, Galepierce deployed, band in wedged locker, V on ledge, C/F below.",
+        "after": "Both original research and recovered focusing band plus intact Galepierce in V custody; party regrouped on ledge, resources and HP unchanged except effects expired/dismissed.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 490,
+      "chunk_index": 385,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-WATERWORKS-EAST-STAIR-APPROACH-001.json",
+      "source_blob": "d73dea328ba41b3d230aac8f62d7667a0d4431a8",
+      "request_id": "PLAY-REC-D389-WATERWORKS-EAST-STAIR-APPROACH-001",
+      "source_checkpoint": "D389-1736-FREIGHT-BAND-AND-GALEPIERCE-IN-V-CUSTODY-001",
+      "destination_checkpoint": "D389-1742-LOWER-WATERWORKS-EAST-STAIR-OBSERVATION-001",
+      "event": {
+        "event_id": "D389-LOWER-WATERWORKS-DRY-EAST-LANDING-REACHED-001",
+        "accepted": true,
+        "evidence": "Exact player 'I think we should explore the rest of this station before returning...' authorizes continuing ordinary exploration after both field objectives recovered. DM chooses the known safer route back from E north ledge via intact maintenance shaft to D and down D's waterworks staircase, rather than crossing the predator cavern again; no unapproved limited resource expenditure, independent consequential V choice or hazardous crossing. All three traverse ledge west behind screening to shaft(25,65,z15), ascend fixed rungs and corridor into ordinary archive D, then follow enclosed stair from D(10,0) to C east stair landing(85,45) behind solid return wall x75–85/y35–45, remaining on dry accessible east/north walkway outside pool. Local C coordinates independent of upper archive elevation. V(85,45), C(90,45), F(85,50), all safe on dry stone; peek around end of return wall toward waterworks, do not enter water, approach sluice lever, or descend into E again. Cirren's existing Light on shield continues, bright20/dim20, expires~18:30; no recast or slot. Fixed area C prep @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5: 90×50ft room, pool x20–65/y10–40 depth8ft; dry ledges, lever(70,45), E exit(90,10), west entrance(0,25). Descriptive observations visible from safe east position/light include bronze pipework, spring-fed cistern, sluice mechanism, water continuing to flow through gravity channels; suspicious ripple and remains of small drowned animal near brink as visible warning, no identification of invisible bound creature, no entry into water or actual threat contact. No claim that mechanical pumps still powered, exact flow or historical abandonment reason established. No initiative, roll, damage, resource change or fresh enemy movement. PRIVATE Water Weird HP58 AC13 at(43,25,z-4), bound to pool, invisible submerged, blindsight30, not within attack reach of any party member, no hostility/trigger. Approx D38917:42 after six minutes unhurried movement and observation. Prior recovered folio, focusing band and Galepierce remain V-held; H and Roper destroyed, remaining foes not cleared, Mara future visit not yet authorized safe or undertaken. Owner reconciliation pending.",
+        "before": "Both field objectives recovered, party together on E north ledge.",
+        "after": "Party takes safer route through archive to C dry east stair; cistern and visible environmental warnings observed, awaiting V next action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 491,
+      "chunk_index": 386,
+      "source": "automation/recovery/chunks/D389/PLAY-REC-D389-WATERWORKS-DRAINED-WAYHOUSE-SURVEY-001.json",
+      "source_blob": "d71a15e1eb3716d82d62e23af2a87fe67fe51182",
+      "request_id": "PLAY-REC-D389-WATERWORKS-DRAINED-WAYHOUSE-SURVEY-001",
+      "source_checkpoint": "D389-1742-LOWER-WATERWORKS-EAST-STAIR-OBSERVATION-001",
+      "destination_checkpoint": "D389-1758-WAYHOUSE-REMAINING-SECTIONS-EXPLORED-001",
+      "event": {
+        "event_id": "D389-WATERWORKS-DRAINED-AND-WAYHOUSE-REACHED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Make way through all of it' authorizes continuing exploration through remaining accessible station sections. Fixed C/A prep re-read @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5. Party uses dry east/north service access from C landing; Cirren independently reads plainly engraved drain control and operates lever(70,45) as ordinary one-action reversible drainage to permit safe traversal, then withdraws behind solid east return wall with V/F. No party member enters pool, stands lingering at brink, or undertakes hazardous maneuver. Existing bound Water Weird W1 chooses to follow retreating water into isolated lower sump as water drops rather than leave its bound water or pursue retreating intruders; fixed three-round/18-second drain, no attack, initiative or roll. Visible unusual disturbance/ripples during drain, no positive creature identification, no claim killed. W1 alive HP58/58 in lower sump, isolated below ledge reach, outlet left open, no downstream harm or invented magical effect. Party walks dry north/south/east/west ledges and inspects ordinary visible hydraulic mechanisms and freight diagram/counterweight, confirming collapsed freight cradle route toward recovered band; no pump restart, sealed spillway forced, or new item. Inspect lower freight stair entrance C(90,10) and follow to covered mouth of known E cavern (0,20) briefly, return to C without approaching other ceiling formations or descending into unexplored fissures; no new creature contact, no direct-under piercer position. Then traverse dry west passage C(0,25) and fixed southern service path ~180ft to wayhouse A. Ordinary interior inspection of accessible wall plan, carved horizon marks, practical survey inscriptions and evacuation chalk arrow toward freight rail; corroborates known layout and survey function but yields no confirmed departure cause, homeward portal, new location coordinates or additional valuables. All five principal station areas visited, not exhaustive clearing or guaranteed Mara safety; surviving creatures remain, no replay, no new quest requirement. Party ends on intact western sheltered apron of A, exterior daylight fading, C Light remains active until ~18:30, no recast or limited resource. Approx D38917:58 after 16 minutes movement and inspection including drain. V original folio, band, Galepierce retained; original rope remains anchored at B, not recovered. No damage, expense, ration/feed use, rest, XP, financing, handover or unrelated changes. Mara remains at trailhead12 rough miles away. V next decision, including return route or further study/camp; owner reconciliation backlog pending.",
+        "before": "Party on C safe east landing, unexplored waterworks/wayhouse.",
+        "after": "Pool lowered, water creature alive in isolated sump, accessible remaining passages surveyed, party at A sheltered apron; all principal areas visited but not full hazard clearance.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 492,
+      "chunk_index": 387,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json",
+      "source_blob": "134f2328d900b3553ccd7ee4d3ab8caf0782c2c2",
+      "request_id": "PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001",
+      "source_checkpoint": "D389-1758-WAYHOUSE-REMAINING-SECTIONS-EXPLORED-001",
+      "destination_checkpoint": "D390-0600-WAYHOUSE-REST-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D390-WAYHOUSE-WILDERNESS-SHORT-REST-COMPLETED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes, lets rest... Its like whoever was here just disappeared suddenly and unexpectedly... maybethey actualy were successful at returning to their home... and just couldnt prepare for it' authorizes overnight rest on intact western sheltered wayhouse apron A. Cirren and Fenar discuss sudden opportunity to return home as hypothesis, not established cause of abandonment or new hidden plot. C/F rest ordinary full night, V spends required four consecutive motionless hours, then keeps watch as able; camp away from occupied habitats. Fixed prep A @7c9367a8b1ec51513c311fb9d3fd53749dd6efc5 permits camp on intact west apron and explicitly no encounter rolls simply for staying at quest site; apply finite resident ecology: no surviving creature has an actual reason or approach to camp this night, no encounter or invented random roll, night completes peacefully. Time D389~18:00 to D390~06:00. Wilderness Short Rest for all, 1 weighted Long Rest unit (0→1/6), NOT a Long Rest. Verified rules-combat-recovery.md: V HP48/48 and Psi6/6 full before rest so no standing pre-rest Second Wind or Psi Recovery expenditure, AS0→1/1, Sup2→4/4, MP7 unchanged, SW1 and PsiRecovery1 unchanged, PastLife2/3 and freeWhispers1 unchanged. Fenar independently spends 3 available d12 Hit Dice sequentially while injured, genuine visible Python secrets batch8418e648e6dbe450f1d63323a557550c: faces7,6,8 +CON2 each=9+8+10, capped healing 24, HP35→59/59, HD6→3/6; MP4→6/6; Rage2/4 and Shift2/3 unchanged per D246 rule, CLIMB40 retained as independent choice at qualifying rest, no other active features or THP. C HP51/51 HD6/6 CD2/2 already full, slots4/2/1 unchanged, Light on shield expires ~18:30 previous evening, no concentration. No automatic slot recharge or HD restoration. D390 dawn both sending stones refresh; Tamsin daily routine may be handled under established standing instruction but no specific new message or report is invented or claimed sent in this rest entry; Meret ready1/1. D389 daily ration/feed allocation already charged during approach; do not charge twice. D390 dawn daily allocation set aside for new day from existing stocks (2 group ration-person-days and 1 Mara ration-person-day, 4 horse-feed animal-days), aggregate available unallocated 12→9 ration and16→12 feed, group6→4, Mara6→5 and16→12; remote Mara allocation ordinary planned care not proof of observed new events at trailhead. D390 allocation covers the day and is not charged again at later travel, actual separate custody remains. No new purchases, fees, expenses, or transfer. V still at wayhouse with C/F, both field objectives V-held, original rope anchored B. Mara remains at trailhead12 rough miles away, no actual contact or return. No claim whole site cleared. Owner reconciliation backlog pending, no overlapping owner sync boundary.",
+        "before": "D389 evening A, LR0/6, V AS0 Sup2, F35/59 HD6 MP4, C slots4/2/1; unallocated rations12 feed16 after D389.",
+        "after": "D390 dawn A, LR1/6, V AS1 Sup4, F59/59 HD3 MP6, C slots unchanged; D390 allocation reserved once, unallocated rations9 feed12; all other facts unchanged.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv",
+          "trackers/csv/v/v-character.csv",
+          "trackers/csv/fenar/fenar-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 493,
+      "chunk_index": 388,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-STATION-ANCHOR-RECOVERED-MARA-TRAILHEAD-REUNION-ENCOUNTER-001.json",
+      "source_blob": "8cb8ea9ad7fd87d0ab1adbed943bba9605f8c995",
+      "request_id": "PLAY-REC-D390-STATION-ANCHOR-RECOVERED-MARA-TRAILHEAD-REUNION-ENCOUNTER-001",
+      "source_checkpoint": "D390-0600-WAYHOUSE-REST-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D390-1700-TRAILHEAD-MARA-REUNITED-ARMED-COMPANY-DISPUTE-DECISION-001",
+      "event": {
+        "event_id": "D390-STATION-STUDY-ASSOCIATED-OBJECT-RETURN-MARA-001",
+        "accepted": true,
+        "evidence": "Exact player 'Yes... lets finish and head back to Mara. And take something of importance that belongs here so we can teleport back eventually'. Prior two conversations: V questioned Halewood's provenance and hypothesized helm was discovered at station; Cirren and Fenar considered possible origins and proposed comparing focusing band to instruments. D385/D387 accepted sources confirm Halewood described damage, ownership and expedition but no established original acquisition history; don't promote V hypothesis to truth. Current ordinary comparison uses accessible archive via drained C route; V meaningfully helps Cirren align band and diagrams; Cirren self-casts known Guidance, eligible safe check, Investigation expertise+7 DC14, genuine advantage7,19 keep19 +7 +Guidance1=27. Outcome: band and sighting devices designed for different functions; no unique maker evidence establishes common origin, no proof of Halewood lying, no claim exact alloy or spell effect measured; need actual helm and provenance account. No magical activation or damage. V explicitly authorizes taking a site-associated object; selects one original detached engraved bronze sighting tube from damaged wayhouse's known bronze tubes, not removed from intact functional instrument, mundane historical artifact no sale/extra monetary valuation, no new quest. V physical custody on D390~06:30, origin intact western wayhouse apron, appropriate associated-object anchor for 2014 Teleport within preceding six months (~180 campaign days, refresh before ~D570; not a permanent circle or automatic transport, future cast requires functioning attuned helm and exact spell mechanics). Leave main instruments intact. Recover original V-owned D130 50ft hemp rope by untying both ends via safe access from C/D to B, no jump, loss, extra coil or duplicate purchase; P1 not encountered, no new claim fully cleared. Daily routine Tamsin exchange accounted D390 under standing rule, shared charge used, no new specific report/approval invented; Meret independent ready. Departure after early study, full ~12 rough miles on known return path, actual D390 allocation already reserved (unallocated stocks9/12; group4+Mara5 ration-person-days), no double consumption. Return planned 3 travel days (ridge1+trade-road2), cap2 encounter days. Remote wilderness occurrence d10022<=40, category44 dangerous humanoids; no night encounter check on triggered day. Active pinned v3 engine actually executed via connector, audit 3809 profiles. Initial isolated ridge facts remote/woodland/trail/open_flight yielded zero eligible humanoid families; not rerolled, substituted or treated quiet. Scoped correction grounded in actual D388 arrival and D389 itinerary: return day terminates at inhabited last coach-access point on 48mi normal trade road, so place triggered event on real trailhead trade-road approach rather than ungrounded isolated-ridge armed group. Disclosed to player; same occurrence/type retained. Context country Crownsunder, continent Orath, region Crownsunder-northwest-upland-trade-road-trailhead-approach, habitats hill/forest, temperate/day/water none, facts settled,trade,wilderness,open_flight, admissions/population/recentFamilies empty. Audit 51 eligible exact profiles, 51 reachable; family d5 range1 coercive escort,2 criminal robbery,3–5 independent armed company, face3 selects company; situation d4 1 pursuit rival conditional,2 retreat dispute conditional,3–4 violent confrontation after broken independent contract hostile, face4. Before severity freeze grouping basis 'Small independent locally hired road-clearance/security company at trade-road terminus in dispute with its civilian contracting paymaster; 1–6 armed personnel, same company roles cooperate, no unsupported foreign/species pairings', maxIndividuals6,minIndividuals1,sameFamilyMix true,pairings[]; actual hostile dispute not V-targeted, V/C/F baseline level7×3, severity d10073 serious. Actual pinned selectionPlan variant d82 face4 Acolyte|MM group2–7; source singleton1; topology d4 2 mixed (1–3), composition d30 face3 mixed:acolyte|mm*1+bandit captain|mm*3, supporting exact-version singleton1; roster Acolyte|MM×1, Bandit Captain|MM×3, count4 raw1400 adjusted2800, Medium2250 Hard3300 Deadly5100, serious. Engine pins v3 engine8dcb9d839200636ce629f49a545b25217129ef15; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30; exact MM legacy source verified 5etools-mirror-3/5etools-src commit59e39dfbedd660ddaa044eed05972fe52c1b1f0c blob ea2a16def25116746411fa1de80c346444228759. Actual local company: three experienced armed independent company officers (Bandit Captain mechanics, not assertion of bandit criminal identity) and their junior chaplain (Acolyte mechanics); separate civilian paymaster contracted them for road security/clearance, payment dispute escalated before party arrival. Visible one officer holding drawn blade by toppled crate, paymaster on ground with bruised mouth, two armed associates standing around, chaplain urging restraint; no rolled attack by or against V, no initiative, no actual party hostility or demand, player may ignore/observe/intervene. Reunite with Mara at fenced pathhead yard ~17:00 after one path day, four horses/coach safe and accounted, no new hire/cost or automatic dispatch. Mara sees sighting tube but has not yet been briefed. Party safe at yard gate ~60ft from dispute, weapons stowed, potential bypass, no forced response. D390 event day 1/2 cap and consecutive streak1; no night/rest yet. No damage/significant adventuring limited-use spend; LR1/6 unchanged. All objectives/gear/purse and rest resources retained. No full owner sync claimed; recovery verified, owner reconciliation pending.",
+        "before": "Rest complete at station wayhouse, V/C/F separated from Mara, band/folio recovered, rope anchored, no associated object.",
+        "after": "Comparison performed, original sighting tube and rope in V custody, party reunified at trailhead, selected independent company dispute visible, V next action.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/inventory.md",
+          "trackers/csv/v/v-inventory.csv",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 494,
+      "chunk_index": 389,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-PLAYER-AUTHORIZED-ENCOUNTER-REPLACEMENT-PENDING-001.json",
+      "source_blob": "bffde61de1e07f8586fbda2c4dba765ba5beeba9",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-PLAYER-AUTHORIZED-ENCOUNTER-REPLACEMENT-PENDING-001",
+      "source_checkpoint": "D390-1700-TRAILHEAD-MARA-REUNITED-ARMED-COMPANY-DISPUTE-DECISION-001",
+      "destination_checkpoint": "D390-1700-TRAILHEAD-MARA-REUNITED-REPLACEMENT-ENCOUNTER-PENDING-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-CONTRACT-DISPUTE-WITHDRAWN-REPLACEMENT-PENDING-001",
+        "accepted": true,
+        "evidence": "Catch up preceding explicit player correction 'ok good redo that encounter' after the D390 scenario-variety rule update. Prior assistant accepted replacement, retaining D390 field comparison, recovered associated object, rope retrieval, travel time, resources, reunion, original d100 occurrence22/40, category44 dangerous humanoid, severity73 serious, and encounter-day count. Withdraw only the repetitive independent company/paymaster wage-dispute situation and its dependent roster/narration from the live scene. Original RNG receipts and chunk remain immutable audit evidence; no new selection draw has occurred. The replacement must be generated using active updated v3 engine and six recent actual encounter themes, excluding recent contract-payment theme where alternatives exist; choose compatible family/situation/roster before reveal with same preserved category/severity. Pending replacement, no actual new antagonist, event or combat established. V/C/F and Mara together at trailhead D390~17:00, no extra elapsed time, supplies, action, injury, spending, rest or night roll. Current user request concerns Halewood private background only; separate private owner design update does not advance scene, reveal provenance, change agreement, create debt or alter any prior played fact.",
+        "before": "D390 trailhead reunion with repetitive contract-dispute premise revealed.",
+        "after": "Same time and reunion, original trigger/type/severity retained, only dispute/roster withdrawn; revised encounter remains pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 495,
+      "chunk_index": 390,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-REDO-OCCUPIED-CAMP-MAGES-001.json",
+      "source_blob": "6a3bfaeabd0cb5f426db40477daaec14d909520b",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-REDO-OCCUPIED-CAMP-MAGES-001",
+      "source_checkpoint": "D390-1700-TRAILHEAD-MARA-REUNITED-REPLACEMENT-ENCOUNTER-PENDING-001",
+      "destination_checkpoint": "D390-1700-TRAILHEAD-OCCUPIED-CAMP-ATTACK-V-DECISION-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-REPLACEMENT-CAMP-ATTACK-REVEALED-001",
+        "accepted": true,
+        "evidence": "Exact player 'Ok continue the campaign' resumes previous explicitly authorized encounter replacement at D390 17:00 after private Halewood preparation, no spoiler or new in-world provenance fact. Preserve occurrence22/40, type44 humanoid, severity73 serious from original immutable chunk, day cap/streak, completed expedition, associated object, recovered rope, resources, reunion and travel time. Reviewed six most recent open-design travel encounters: D384 resolved mercenary contract dispute, D375 deceptive Eblis luring isolated prey, D372 overflow across road, D366 elk herd crossing pasture and D364 goblin hunters (both in D367 return chunk), D354 traveling family (D356 outbound chunk). No contract dispute in revised eligible situations. Actual pinned v3 engine executed; reproducible inputs {\"manifest_blob\":\"29b9c990756265550cddcbc9258c3fe5596cc5e2\",\"input_blobs\":[\"54aba765b4de1345922f7bd5cb47dce0222f40c1\",\"338e874ebd05813a0ed4e8b0887260436ceed319\",\"e8fa2e59aeddb548d02b28434ca6f47766693f30\",\"f64380b3d286138358a22557f8cebd8d064677d0\"],\"context\":{\"region\":\"Crownsunder-northwest-upland-trade-road-trailhead-approach\",\"country\":\"Crownsunder\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/human-states.md @77333e27aa5946858c824352e71af893aa6e1b96\",\"PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001\",\"PLAY-REC-D390-TRAILHEAD-PLAYER-AUTHORIZED-ENCOUNTER-REPLACEMENT-PENDING-001\"],\"habitats\":[\"hill\",\"forest\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"settled\",\"trade\",\"wilderness\",\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"role:independent_armed_company\",\"fauna:eblis\",\"people:goblin\"],\"recentSituations\":[\"violent confrontation after a broken independent contract\",\"Eblis deceptive invitation to isolated prey\",\"overflow across road\",\"elk herd crossing pasture\",\"goblin hunters crossing trail pursuing small game\",\"local family traveling between settlements\"],\"recentThemes\":[\"contract_payment_dispute\"]},\"category\":\"humanoid\",\"audit\":{\"profilesAccounted\":3809,\"eligibleExactProfiles\":51,\"reachableExactProfiles\":51,\"reachability\":1},\"familyFace\":3,\"situationFace\":9,\"severityFace\":73,\"options\":{\"hostile\":true,\"severity\":\"serious\",\"party\":{\"vLevel\":7,\"participants\":3},\"grouping\":{\"basis\":\"Small independent local armed company conducting a deliberate hostile reprisal against an occupied roadside travelers' camp whose occupants sheltered people fleeing the company's earlier violent coercion; finite attacking unit of 2–6 individuals, compatible local roles, no foreign/state affiliation or unsupported species, no reinforcement. Victims are civilians, not additional combat PCs.\",\"minIndividuals\":2,\"maxIndividuals\":6,\"sameFamilyMix\":true}},\"faces\":{\"group\":27,\"source\":1,\"topology\":3,\"composition\":12,\"version\":2},\"roster\":{\"family\":\"role:independent_armed_company\",\"situation\":{\"id\":\"deliberate attack on an occupied roadside camp [hostile]\",\"weight\":1,\"hostility\":\"hostile\",\"requires\":[\"settled\"],\"theme\":\"territorial_assault\",\"label\":\"deliberate attack on an occupied roadside camp\",\"from\":9,\"to\":9},\"anchor\":\"Druid|MM\",\"variantGroup\":\"druid|mm\",\"topology\":\"mixed\",\"composition\":\"mixed:druid|mm*1+enchanter wizard|mpmm*1\",\"roster\":[{\"ref\":\"Druid|MM\",\"group\":\"druid|mm\",\"cr\":\"2\",\"role\":\"caster\",\"count\":1},{\"ref\":\"Enchanter|VGM\",\"group\":\"enchanter wizard|mpmm\",\"cr\":\"5\",\"role\":\"caster\",\"count\":1}],\"budget\":{\"xp\":2250,\"adjustedXP\":3375,\"count\":2,\"multiplier\":1.5,\"easy\":1050,\"medium\":2250,\"hard\":3300,\"deadly\":5100,\"band\":\"serious\"},\"screenBand\":\"serious\",\"bases\":[\"Small independent local armed company conducting a deliberate hostile reprisal against an occupied roadside travelers' camp whose occupants sheltered people fleeing the company's earlier violent coercion; finite attacking unit of 2–6 individuals, compatible local roles, no foreign/state affiliation or unsupported species, no reinforcement. Victims are civilians, not additional combat PCs.\",\"Small independent local armed company conducting a deliberate hostile reprisal against an occupied roadside travelers' camp whose occupants sheltered people fleeing the company's earlier violent coercion; finite attacking unit of 2–6 individuals, compatible local roles, no foreign/state affiliation or unsupported species, no reinforcement. Victims are civilians, not additional combat PCs.\"],\"mechanicsPending\":true}}. First planning pass omitted D366 label because history was being retrieved; verified complete six-situation context before selectionPlan, same exact family/situation ranges for all eligible trailhead humanoid families and same prior draws. Family d3=3 independent armed company (recent family weighting 3→1; ranges1 coercive escort,2 criminal robbery,3 company). Company d10 situation9 deliberate attack on occupied roadside camp, hostility explicitly hostile. Freeze small independent local armed reprisal company 2–6, same family mix, V7×3 participants, original serious severity unchanged. Variant d77 face27 Druid MM range26–28; exact source singleton1; topology d7 face3 mixed range1–3; composition d22 face12 mixed:druid|mm*1+enchanter wizard|mpmm*1; supporting version d2 face2 VGM Enchanter. Exact selectRoster verified: Druid MM×1 CR2 450XP, Enchanter VGM×1 CR5 1800XP; raw2250 adjusted3375, between Hard3300 and Deadly5100; serious. No arbitrary substitution or fresh severity. Verified exact full legacy direct profiles from upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c, MM blob ea2a16def25116746411fa1de80c346444228759 (Druid p346), VGM blob096692c78697e6eb42fa2133565afca0a2a40baf (Enchanter p213); no banned prepared spells, no copy dependency, no 2024 rules. Authored new independent local situation: two-person coercive armed company of local human spell practitioners; no known national affiliation, no hidden third party/reinforcement. They had forcibly held two adult travelers for coerced labor, who escaped and were given shelter by an unrelated occupied roadside travelers' camp. The two attackers deliberately seek recapture and punish shelterers, not unpaid wages, debt, V's artifact, Halewood or global plot. Their intentions are DM-private until discovered; audible demand 'You hid them from us. Bring them out!' and threats visible. One attacker deliberately knocked burning embers from campsite cooking brazier into outer canvas shelter before observation; canvas burning, no damage/roll/casualty yet, actual environmental risk grows with time, not automatic collapse. Druid cast at-will Produce Flame (held, duration10min, no concentration) as intimidation before V notices; Enchanter prepared for attack by casting Mage Armor on self earlier (1 level1 slot spent, AC15, 8h, no concentration). No other pre-casts, hostile spell targeting, rolled damage, victim injury, initiative, surprise or V action. Both actively threatening civilians; not automatically aware of V or guaranteed surprised. Local grid feet: road east-west along x axis y±10, fenced yard gate V(0,0), C(0,5), F(5,-5), Mara(-5,0) near coach/four healthy horses inside yard west of gate. Camp south/east across road, Druid(60,-5), Enchanter(75,10), burning canvas edge at(80,-20), five frightened adult travelers clustered/partly sheltered near(85,-10) including two escaped adults; no active grapple/restraint or damage. Canvas not solid cover; stout wagons near(85,-15) and(95,5) provide half/full cover depending line, fence posts/yard gate partial cover, north wooded slope rough terrain, retreat west clear. Distances nearest ~60ft from V, Enchanter~75ft. Fenar voices willingness to confront them, Mara stays by coach, C alert, V next decision. No additional time advance from 17:00, no expense, rest, resources or supply changes. Halewood private truth remains unrevealed. Owner reconciliation pending.",
+        "before": "D390 trailhead reunion, withdrawn dispute, replacement pending.",
+        "after": "Same reunion and time, new serious hostile mage attack on unrelated camp visible, no initiative or party action, V decision.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 496,
+      "chunk_index": 391,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-V-INTIMIDATES-CAMP-ATTACKERS-WITHDRAWAL-001.json",
+      "source_blob": "23e41ada005c8236ebc2e462fe21babdd97de72d",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-V-INTIMIDATES-CAMP-ATTACKERS-WITHDRAWAL-001",
+      "source_checkpoint": "D390-1700-TRAILHEAD-OCCUPIED-CAMP-ATTACK-V-DECISION-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-CAMP-ATTACKERS-BACKING-AWAY-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-V-THREAT-INTERRUPTS-CAMP-REPRISAL-001",
+        "accepted": true,
+        "evidence": "Exact player speech 'What the hells is going on here! Stop immediately. Or we will put you down permanently' directed at two attackers from V's current yard-gate position. Fenar independently steps up beside V and visibly supports threat with weapon and teeth, meaningful eligible Help; Cirren has not cast Guidance prior to spontaneous shouted demand, no retroactive augmentation. Predeclared Intimidation+7 with advantage, DC15 interrupt and reassess, DC20 abandon immediate reprisal and attempt withdrawal; lower failure prepares hostile response. Genuine visible Python secrets receipt batch55817d1ce1fe952291e8c62f99c27a77, d20faces14,20 keep20+7=27 succeeds DC20. Green-cloaked Druid dismisses held Produce Flame, judges unexpected capable opposition not worth dying for, urges dark-robed enchanter (newly spoken name Aldren, heard by V) to leave. Enchanter angry but chooses to abandon this immediate attack, lowers staff, spits and says 'Fine. Keep them.' Both back away east along road, still alive and armed, no forced surrender, magical compulsion, guarantee of future conduct or confession. No initiative, hostile spell, attack roll, damage or limited resource expenditure. Party stays at gate V(0,0), F(5,-5) visibly near V, C(0,5), Mara(-5,0) tending horses. Attackers begin retreat from previous positions, approximately Druid(70,-5), Enchanter(85,10) after backing10ft, no longer threatening civilians directly, not yet gone; V can allow departure, question, pursue, or prioritize fire and victims. Camp occupants remain five adults, actual burning canvas continues, one traveler still attempting to extinguish it, no invented casualty or extinguishment. Civilian woman calls that attackers wanted two people they sheltered; actual escaped coerced laborers remain among group, no definitive identity/claim beyond witnessed conduct and her testimony. D390~17:01, no extra encounter or night check. All prior objective custody, travel and resource counts unchanged. No forced combat/loot or V speech beyond exact user words.",
+        "before": "Two mages actively threatening roadside civilians; canvas burning.",
+        "after": "V's threat succeeds; both cease reprisal and begin withdrawal; camp fire and civilian testimony remain actionable; no combat or expenditure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 497,
+      "chunk_index": 392,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-V-DEMANDS-RESTITUTION-ATTACKERS-REFUSE-001.json",
+      "source_blob": "bd9e2ac8bf32f151885d17b11b0ba8e295ffefdb",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-V-DEMANDS-RESTITUTION-ATTACKERS-REFUSE-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-CAMP-ATTACKERS-BACKING-AWAY-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-RESTITUTION-REFUSED-V-DECISION-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-RESTITUTION-DEMAND-FAILED-001",
+        "accepted": true,
+        "evidence": "Exact player speech 'No... the damage has been done. You need to answer why you did this and repay for your damage!' rejects allowing the two retreating attackers to depart without explanation/restitution. New demand distinct from the earlier successful stop/withdraw threat; Fenar still visibly backs V, meaningful Help. Predeclared Intimidation+7 advantage DC18 stop briefly and offer reasonable restitution, DC23 more substantive answer, below DC18 continue retreat rather than automatic attack. Genuine visible Python receipt c95830890f894325191c4ab49b1756e6 faces10,4 keep10+7=17 fails DC18. No Guidance or extra limited feature spent. Aldren replies 'Those people fled our work camp. We came to retrieve them. What business is that of yours?' One male civilian calls 'You kept us in chains!' These are actual spoken claims, not independently authenticated by V; private fixed coerced-labor motive unchanged. Druid urges departure; both refuse compensation/further questioning and continue retreating, not surrendered, not departed beyond actionable distance, no initiative or attack. Positions remain Druid(70,-5), Aldren(85,10) at brief exchange, facing east and ready to leave; no additional movement presumed before V's immediate decision. Cirren independently moves toward camp to help extinguish burning shelter, starts along roadside to (30,5), not reached fire, no resolution, spell or resource expenditure. Fenar stays beside V, ready to confront them; Mara remains with coach/healthy horses. Five civilians still alive/uninjured as observed, outer canvas fire continues; no invented damage or victim death. Time D390~17:01, no additional travel day or encounter. Player may intervene/pursue, augment the failed check if eligible under rules, or attend fire; no automatic spending, V movement or attack. Prior successful Intimidation27 result remains, both have abandoned direct assault, no forced combat. Preserve current item/quest resources and all unrelated facts; owner reconciliation pending.",
+        "before": "Attackers backing away after successful demand to stop; fire continues.",
+        "after": "Further demand fails DC18; attackers refuse payment and questioning; work-camp claim and chains accusation heard; C begins moving to assist fire; V decision pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 498,
+      "chunk_index": 393,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R1-V-STRIKE-FENAR-INTERCEPT-001.json",
+      "source_blob": "39891cbaf5255b8dd747847aec480bff43294b64",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-R1-V-STRIKE-FENAR-INTERCEPT-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-RESTITUTION-REFUSED-V-DECISION-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-R2-V-FENAR-INTERCEPTED-DRUID-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-COMBAT-R1-V-STRIKE-ENTANGLE-FENAR-INTERCEPT-001",
+        "accepted": true,
+        "evidence": "Exact player 'No you are not. move hide attack' addresses departing attackers, authorizes V normal movement, Cunning Action Hide and attack, no augmentation or other V limited resource. Hostile commitment starts initiative before movement, all aware/no surprise. Genuine batch35ec450838260304ea2d06e8f1222d71 V18+5=23, Aldren17+2=19, C16+2=18, Druid4+1=5, F1+2=3. V moves from(0,0) through open road to(20,10) then 5ft difficult verge to(25,15) within30ft movement, behind tree/brush, hides with BA. Target nearest green-cloaked Druid(70,-5), PP14, AC11, within60ft normal psychic blade range and clear peek firing angle. Genuine batch132058475bdbc1c1ccc7de930e2ce1b0 Stealth14+11=25, adv attack13,11 keep13+9=22 hit, psychic6+4 and Sneak3+1 total14, Druid27→13 HP; V revealed, no other spend. Aldren at(85,10) retaliates to stop pursuer while covering retreat, casts L2 Hold Person on visible V within60ft using one slot; genuine batch2a278f5e61b0aca237b7424d24a0b86e V WIS16+2=18 vsDC14 succeeds, no paralyzed, no target/concentration retained. Aldren moves20ft east to(105,10) behind north side of wagon(95,5); actual cover line governs. Cirren independently prioritizes civilians and fire, Dashes from(30,5) to(75,-15) by safe roadside path, within5ft of burning canvas edge at(80,-20); no action left for spell or extinguish this turn; nearby adults continue containing fire with blanket, no casualty/new damage or guaranteed complete extinction. Druid wounded chooses Entangle from(70,-5) covering V/F in 20ft square x5–25/y-5–15, L1 slot1, concentration, DC12 STR. Same genuine batch V face1-1=0 fails restrained, F6+8=14 succeeds, no restraint on F. Druid moves30ft east to(100,-5) to join Aldren; no attack. Fenar independently prioritizes intercepting perpetrators, use verified Outrageous Athleticism2MP speed40→70 this turn, Dash action, route around southern edge of entangled ground via y-10 to(100,0) adjacent Druid, within140 movement even allowing detour, no other terrain hazard. Uses Shift BA (2/3→1/3), gains6THP, Longtooth activation fang attack with Reckless advantage Strength +9 vsAC11. Genuine batch4b0a3cd14340b2fd831b0c0a231c813c adv13,7 keep13+9=22 hit, d6face1+6=7 piercing, Druid13→6 HP. Druid CON concentration face4+1=5 fails DC10, Entangle ends immediately, V freed and ground normal. Fenar does not Rage this turn; Reckless exposure persists until next turn, OA speed boost expires. Stop at start R2 V23, all V action/BA/reaction/move ready; no V limited resource or injury, F no actual injury, C no spell. LR1→0/6 because F significant adventuring limited resources, no rest. Original fire still being contained, C beside it, five civilians alive and unharmed as observed, no claim extinguished. No additional travel time beyond ~6sec, no extra rolls, no new opposition or unapproved V resource. Mara protects coach/horses. Prior encounter selection/withdrawal/accountability demands retained. Current user choices target/move, etc.",
+        "before": "Attackers refusing accountability, no combat.",
+        "after": "Round1 completed; Druid wounded6/27, Aldren40/40, V freed from Entangle, Fenar adjacent Druid, C at fire; R2 V turn.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "trackers/csv/fenar/fenar-character.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 499,
+      "chunk_index": 394,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R2-CORRECTED-ACTION-SURGE-DRUID-SLAIN-001.json",
+      "source_blob": "98486bbe1eaef730f17989e9fc09740ad474ab3e",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-R2-CORRECTED-ACTION-SURGE-DRUID-SLAIN-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-R2-V-FENAR-INTERCEPTED-DRUID-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-R3-V-DRUID-SLAIN-ALDREN-VISIBLE-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-R2-CORRECTED-SURGE-DRUID-SLAIN-ALDREN-PURSUED-001",
+        "accepted": true,
+        "evidence": "Player correction 'if I missed I would have used action surge to attack green again' replaces only the uncompleted R2 Ready choice after the first attack missed. Preserve prior exact player 'move forward, action surge attack green, hold action to attack aldren when fenar is in melee' and actual normal move from V(25,15) to (50,0) via road, within30ft including first difficult step. Green-cloaked Druid at(100,-5) HP6/27 AC11 within60ft, F adjacent enables Sneak Attack. Original genuine batch0a0f4ad0a2021009ac5dbf9b789ec6d2 d20face1 first Psychic Blade natural1 miss stands. Explicit correction changes subsequent Action Surge additional action from Ready to second Attack against green mage; AS1→0/1. Previous uncompleted readied shot against Aldren (genuine batch f1d8bc9652aeccddddb97a7571072760 faces16, damage5, Sneak3/4 total16) and its triggering dependent Aldren move toward Fenar are voided, audit only, no reaction spent, no damage to Aldren from that sequence, no reroll of first attack. No R2 chunk was saved before interruption; record corrected causal sequence here. Genuine new batch75e755ad6e983efb0caa7bf1b92a73c2 second psychic d20face16+9=25 hits AC11, damage6+4 + Sneak5,3=18; Druid6→0, slain (lethal ranged attack), no concentration or new Druid action. V has no further selected BA, reaction unused. Aldren sees ally killed; independently abandons further assault and attempts escape, L2 Invisibility on self, slots3/2/3/3/2→3/1/3/3/2, concentration, moves30ft east from(105,10) to(135,10); no Hide action, audible running footsteps on dirt/gravel reveal approximate position. Fenar not in reach at start, no OA, no free escape. C at(75,-15) spends action with willing nearby civilian help to pull localized burning outer canvas free and smother it using available blanket and loose earth, fire extinguished, damaged canvas remains, no casualty or new expense, no spell. Druid dead skips turn. Fenar follows Aldren's footsteps, moves35ft by open roadside to(130,10), within40, no extra MP. Uses Rage BA (2/4→1/4), claws form, retained Shift1/3 active THP6, no fang BA this turn. Reckless first STR melee attack cancels disadvantage against invisible known-position target. No other creature within melee reach for legal Instinctive Charm redirect; no reaction assumed. Genuine batch5a4843db7f276c23042811b714f63088: Double-Claw Rend5+8=13 misses AC15; claw1 face11+9=20 hits d6face3+8=11, Aldren40→29, CON18+0 succeeds DC10; claw2 face11+9=20 hits d6face4+8=12, Aldren29→17, CON3+0 fails DC10, invisibility ends. No body injury to party. Aldren alive visible, no automatic surrender or further action. End R2, R3 V23. Current independent retreat intent remains, no extra foes. All prior testimony, damage to shelter, expedition and resources except described unchanged. Time D390~17:01+12s, LR0/6 already. No overlapping owner sync boundary.",
+        "before": "R2 V turn, green mage6/27 and Aldren40/40, original miss, player corrects surge choice.",
+        "after": "Corrected R2 complete; green mage slain, Aldren17/40 visible beside raging Fenar, camp fire extinguished, V surge spent, R3 V turn.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 500,
+      "chunk_index": 395,
+      "source": "automation/recovery/chunks/D390/PLAY-REC-D390-TRAILHEAD-R3-V-PSYCHIC-BLADE-MISS-BA-PENDING-001.json",
+      "source_blob": "de7bcc9bc3a669610a59130da78687082764db5d",
+      "request_id": "PLAY-REC-D390-TRAILHEAD-R3-V-PSYCHIC-BLADE-MISS-BA-PENDING-001",
+      "source_checkpoint": "D390-1701-TRAILHEAD-R3-V-DRUID-SLAIN-ALDREN-VISIBLE-001",
+      "destination_checkpoint": "D390-1701-TRAILHEAD-R3-V-FIRST-BLADE-MISSED-BA-PENDING-001",
+      "event": {
+        "event_id": "D390-TRAILHEAD-R3-V-ADVANCE-FIRST-PSYCHIC-BLADE-MISS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Do exactly that' accepts previous offered ordinary 30ft advance and Psychic Blade attack against visible Aldren, with adjacent Fenar enabling Sneak Attack on hit. V moves 30ft by open road from(50,0) to(80,-5), choosing southern clear line past wagon at(95,5); Aldren(135,10) within60ft, outside 30ft Instinctive Charm range. No cover penalty along chosen clear angle, AC15 Mage Armor. Genuine visible Python secrets receipt a21156b671b10e43fc6a8976f0d16d1d d20face5+9=14 misses AC15, no damage, no Sneak Attack triggered. AS0/1 already, no limited expenditure. V retains unused BA and reaction; movement and Attack action used. Pause before further V choices or NPC turns to preserve opportunity for bonus Psychic Blade after miss, or another legal BA, or end turn. No opponent/companion/civilian moves, spells or time advances beyond current R3 V turn. All other state unchanged.",
+        "before": "R3 start V(50,0), action/BA/movement ready, Aldren17/40",
+        "after": "V(80,-5), Attack and movement used, first attack missed, Aldren17/40 unchanged, BA/reaction ready; V decision",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    }
+  ]
+}

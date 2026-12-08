@@ -1,0 +1,923 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 751,
+      "chunk_index": 542,
+      "source": "automation/recovery/chunks/D435/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json",
+      "source_blob": "d4f923fa6a5d25c5447ad25cb421a2ff0431f73e",
+      "request_id": "PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001",
+      "source_checkpoint": "D435-1240-FARM-CAMP-TWO-FARMERS-UNTIED-FREE-V-DECISION-001",
+      "destination_checkpoint": "D436-0700-THORNMERE-ROAD-RESCUE-CLOSED-MARA-COMPARISON-V-DECISION-001",
+      "event": {
+        "event_id": "D436-MARA-THORNMERE-COMPARISON-QUESTION-001",
+        "accepted": true,
+        "evidence": "D436~07:00 camp breakfast before resuming normal road travel. Mara independently takes out her existing notes on the two Orsaven depictions, compares the shared ridge and missing pier with their different skies, and asks what feature in the Thornmere quarry-gauge rubbing would establish whether both artists had actually measured the same structure rather than copied a depiction. She proposes comparing actual spacing and relative placement, not merely outline. This is a substantive research-method conversation using already witnessed evidence, not a new recovered rubbing, conclusion, discovery, expedition commitment or guaranteed access. V may answer naturally or continue riding; next travel-day occurrence not yet rolled. No resource/time beyond the morning pause.",
+        "before": "Mara has two depictions and planned Thornmere inquiry.",
+        "after": "Comparison-method question discussed; V response or onward travel pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 752,
+      "chunk_index": 543,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-MARA-MIRROR-WORLDS-RESEARCH-CONVERSATION-001.json",
+      "source_blob": "3f285f24d33bc01ef4b8efe47e8f7af27656e6a4",
+      "request_id": "PLAY-REC-D436-MARA-MIRROR-WORLDS-RESEARCH-CONVERSATION-001",
+      "source_checkpoint": "D436-0700-THORNMERE-ROAD-RESCUE-CLOSED-MARA-COMPARISON-V-DECISION-001",
+      "destination_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "event": {
+        "event_id": "D436-MARA-DISCUSSES-TESTING-MIRRORED-WORLDS-HYPOTHESIS-001",
+        "accepted": true,
+        "evidence": "Exact V 'Yeah, it would really give us an understanding of why the world is the way it is' agrees with the significance of Mara's research, not with a proved theory, new expedition, funding or resource use. At D436~07:01 breakfast camp Mara responds warmly that if the measured structures match, she wants to distinguish whether the worlds were originally alike or had an older relationship; neither hypothesis is proven, and a single match would be a starting point not explanation of the Convergence. She folds her existing drawings/notes and prepares for the already agreed Thornmere journey, expresses gratitude for V taking her question seriously. No actual departure or additional travel occurrence yet, no new discovery, document, promise, fee or roll. Existing chaplains, horses, companions and counters remain unchanged, including supplies15/20, purse3581gp9sp1cp, LR2/6, all full party HP/resources except helm2/3. Next timed NPC review D43609, no new signal. Retain current Thornmere and later family visit plan, Arden deferred. Prior rescue closed; current recovery parent verified; no new owner boundary because historical backlog remains blocked.",
+        "before": "Mara asked about what measurable comparison could establish.",
+        "after": "V acknowledges significance; Mara articulates limits and prepares to depart; next travel pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md"
+        ]
+      }
+    },
+    {
+      "sequence": 753,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D436-KORR-REQUESTS-STAFFING-REVIEW-ACKNOWLEDGMENT-001",
+        "accepted": true,
+        "evidence": "PRIVATE D436T12:00: Uses his established field command channel to send a narrow status request referring to his actual D417 staffing-review memorandum and directs retention of existing duty rosters for review. Continues existing emergency coverage, no additional officer allocation, fresh independent counterpart, recipient receipt, reinstatement, spending, or wider authority assumed.",
+        "before": "Prior accepted PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001/1; independent review due.",
+        "after": "Uses his established field command channel to send a narrow status request referring to his actual D417 staffing-review memorandum and directs retention of existing duty rosters for review. Continues existing emergency coverage, no additional officer allocation, fresh independent counterpart, recipient receipt, reinstatement, spending, or wider authority assumed.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 754,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D436-SOUD-WESTERN-LINE-ARCHIVED-PENDING-NEW-AUTHORITY-001",
+        "accepted": true,
+        "evidence": "PRIVATE D436T12:00: Soud directs her established reviewing clerk to preserve the closed accounting cycle as suspended, and removes it from regular proposed discretionary issues until documented authorization and a corroborating return actually arrive. Her own existing office action, no destroyed or revived cell, new route, quantified money, independent report, or knowledge of V.",
+        "before": "Prior accepted PLAY-REC-D429-BRIAR-LODGE-WOODLAND-RECON-DETECTED-001/2; independent review due.",
+        "after": "Soud directs her established reviewing clerk to preserve the closed accounting cycle as suspended, and removes it from regular proposed discretionary issues until documented authorization and a corroborating return actually arrive. Her own existing office action, no destroyed or revived cell, new route, quantified money, independent report, or knowledge of V.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 755,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D436-SURGEON-RETURNS-APPRENTICES-TO-ROUTINE-PRESERVATION-001",
+        "accepted": true,
+        "evidence": "PRIVATE D436T15:00: No actual available patron. Surgeon elects not to occupy both existing apprentices indefinitely on a demonstration; one returns to ordinary inventory care, other preserves existing apparatus and proposal. No new supply, subject, coercion, experiment, sponsor, money, or result; hold solicitation until real contact.",
+        "before": "Prior accepted PLAY-REC-D430-BRIAR-LODGE-SEARCH-RESCUE-RETURN-CAUL-MANOR-001/1; independent review due.",
+        "after": "No actual available patron. Surgeon elects not to occupy both existing apprentices indefinitely on a demonstration; one returns to ordinary inventory care, other preserves existing apparatus and proposal. No new supply, subject, coercion, experiment, sponsor, money, or result; hold solicitation until real contact.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 756,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D437-VEYT-RETAINS-NARROW-COUNTERPART-REQUEST-001",
+        "accepted": true,
+        "evidence": "PRIVATE D437T10:00: Veyt chooses to keep the narrow unresolved D423 counterpart request as a standing evidentiary requirement rather than expand screening on uncorroborated files. Existing staff resume ordinary office duties while retaining the file. No receipt of Korr's D436 request, named accused, arrest, broader power, additional budget, or finding established.",
+        "before": "Prior accepted PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/2; independent review due.",
+        "after": "Veyt chooses to keep the narrow unresolved D423 counterpart request as a standing evidentiary requirement rather than expand screening on uncorroborated files. Existing staff resume ordinary office duties while retaining the file. No receipt of Korr's D436 request, named accused, arrest, broader power, additional budget, or finding established.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 757,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D437-CHANCELLOR-SUSPENDS-ACTIVE-ATTESTATION-SEARCH-001",
+        "accepted": true,
+        "evidence": "PRIVATE D437T14:00: With no actual directly accessible corroborator, the Chancellor decides to retain the existing unsent request and archive uncorroborated references separately; suspends repeated internal reviews until new corroboration, still withholding endorsement. No binding, patron contact, oath, subject, admission, discovery, funding, or knowledge of V.",
+        "before": "Prior accepted PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/3; independent review due.",
+        "after": "With no actual directly accessible corroborator, the Chancellor decides to retain the existing unsent request and archive uncorroborated references separately; suspends repeated internal reviews until new corroboration, still withholding endorsement. No binding, patron contact, oath, subject, admission, discovery, funding, or knowledge of V.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 758,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D438-STORMHOLD-NEGOTIATOR-LODGES-DISPUTED-DRAFT-001",
+        "accepted": true,
+        "evidence": "PRIVATE D438T09:00: The negotiator chooses the exclusivity risk rather than retreat to own-house mandate. Personally brings the existing D431 draft to the accessible civilian harbor-house receiving room and lodges it for consideration through routine reception; actual draft is now available for comparison, no hearing, official assent, successful forgery finding, custodian intervention, change in dragon custody, expenditure or message to V. Other houses retain independent copies, not yet assumed to know or respond. Next D44209 actual receiving-room comparison/house action opportunity.",
+        "before": "Prior accepted PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001/1; independent review due.",
+        "after": "The negotiator chooses the exclusivity risk rather than retreat to own-house mandate. Personally brings the existing D431 draft to the accessible civilian harbor-house receiving room and lodges it for consideration through routine reception; actual draft is now available for comparison, no hearing, official assent, successful forgery finding, custodian intervention, change in dragon custody, expenditure or message to V. Other houses retain independent copies, not yet assumed to know or respond. Next D44209 actual receiving-room comparison/house action opportunity.",
+        "owner_paths": [
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/npcs/events.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 759,
+      "chunk_index": 544,
+      "source": "automation/recovery/chunks/D436/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json",
+      "source_blob": "4d1c8ca43650ed3bacf92018b7c1aaa133794733",
+      "request_id": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "source_checkpoint": "D436-0701-THORNMERE-ROAD-MARA-RESEARCH-CONVERSATION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "event": {
+        "event_id": "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact V 'Lets go' authorizes resuming the already chosen Thornmere journey after D436 breakfast. Follow the known reverse Orsaven–Thornmere western trade route, 10-day planning scale plus approximately half-day D435 rescue detour. Four party riders and four willing self-provisioning chaplains, at practical shared pace, ordinary roads, normal traveling day no forced march. D436–440 five full days, no random encounter: executed day/night d100 80/9,42/93,41/12,99/8,50/66 versus ordinary day<=15/night<=7, cap remains 1/7 encounter days from D435, no new creature. D441 remaining partial morning day57 quiet. No invented weather checks or extra night checks; travel time reaches Thornmere approx D441 noon, no exact surveyed distance. Five completed day consumption 3 companion ration-days and 4 horse feed each: 15→0 and20→0. Reborn needs no food; chaplains use own supplies. No sixth full-day debit, starvation penalty or invented purchase. D436–439 four qualifying quiet wilderness nights increase LR2→6/6, complete LR D440 dawn, reset; D440 night adds1/6. Existing HP and all ordinary party slots/features already full. Attuned Cirren Helm2→3/3 at D440 long rest, genuine d3=1; no charge used. Four chaplains' two earlier Cure Wounds expenses preserved; after at least a complete six-unit restful wilderness interval their standard spell slots recover to3/3 each, no new spells or party use. Purse3581gp9sp1cp unchanged; no incoming messages presumed, no Wayfarer refund, estate or diplomatic receipts magically delivered to V. D441~12:00 reach Thornmere; old Sixth Seat is separate from Mara's intended later town survey collection. Four grateful chaplains voluntarily separate to make their own local arrangements; no further escort, hire, fee, formal complaint, report, donation or undertaking imposed. Mara wants to find the separate survey collection referred to by Sella and request supervised access to quarry-gauge rubbing. No keeper contact, permission, physical rubbing, conclusion, new discovery, purchase, room, or archive visit established. Party needs ordinary food/feed resupply before further journey; no unchosen payment. Exact pending decision V whether to go to collection, attend another matter, or resupply; all established route and relationships intact. Offscreen checks folded through D44112:00 per attached private review; no new secret revealed. Next scheduled review Caul D44120:30. Existing owner backlog remains blocked.",
+        "before": "D436 departure pending, 15 rations,20 feed, LR2/6, helm2/3.",
+        "after": "Thornmere D441 noon, supplies0/0, LR1/6, helm3/3, all party healthy, four chaplains departed, V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 760,
+      "chunk_index": 545,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001.json",
+      "source_blob": "856545e6308e7aee45b580afae6b05d4bd989932",
+      "request_id": "PLAY-REC-D441-THORNMERE-LUNCH-TEN-DAY-RESUPPLY-001",
+      "source_checkpoint": "D441-1200-THORNMERE-ARRIVAL-COLLECTION-RESUPPLY-V-DECISION-001",
+      "destination_checkpoint": "D441-1300-THORNMERE-LUNCH-RESUPPLIED-SURVEY-COLLECTION-PENDING-001",
+      "event": {
+        "event_id": "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001",
+        "accepted": true,
+        "evidence": "Exact V 'Eat and resupply' authorizes ordinary meal for the four party members and necessary portable journey supplies. D441~12:00–13:00 in Thornmere market town. DM selects a modest tavern lunch at 1sp per person (2014 modest meals 3sp per day divided across three ordinary meals; this is a declared local ordinary meal adjudication, not an established named inn's historical price), four meals 4sp. Buy ten traveling days of supplies for the established four riders: 30 companion ration-person-days (Mara/Cirren/Fenar ×10, V Reborn needs no rations) at established 5sp each =15gp; 40 horse feed animal-days (four ×10) at established 5cp =2gp. Total17gp4sp=1740cp. Purse3581gp9sp1cp (358191cp)→3564gp5sp1cp (356451cp). Stock0/0→30/40 packed, today's purchased lunch separate; no completed travel day or overnight consumption in this hour. No lodging, hired animal, other equipment, payment for departed chaplains, limited-use feature, spell, HP or rest change. Horses healthy, ordinary watering; no stabling contract. All four enjoy a simple meal; Mara asks about continuing toward the separate survey collection afterwards. No keeper contact, permission, archive entry or physical evidence yet. D44113:00 in market town, V chooses next action. No new roll, no due review before D44120:30, no remote news/receipt or owner posting. Preserve earlier accepted route (Thornmere research then Raukhar's Rest, Arden deferred) and obligations.",
+        "before": "Arrived Thornmere, purse3581gp9sp1cp, stocks0/0, meal and supplies pending.",
+        "after": "Four fed, supplies30/40 purchased, purse3564gp5sp1cp, research visit pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 761,
+      "chunk_index": 546,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json",
+      "source_blob": "56e727e70141fcb9c98cd88067b506a849f94494",
+      "request_id": "PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001",
+      "source_checkpoint": "D441-1300-THORNMERE-LUNCH-RESUPPLIED-SURVEY-COLLECTION-PENDING-001",
+      "destination_checkpoint": "D441-1430-THORNMERE-GAUGE-NOTCHES-MATCH-HARROWDELVE-V-DECISION-001",
+      "event": {
+        "event_id": "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+        "accepted": true,
+        "evidence": "Exact V 'Yes lets investigate the town's collection and see what we can find' authorizes the previously chosen scholarly visit, ordinary examination and copying with consent, not payment, ownership transfer, new intercontinental travel or binding commitments. D441~13:00–14:30. V/Mara/Cirren proceed to the separate later commercial survey collection in Thornmere referred to by Sella Vey in D431; Fenar voluntarily tends the party's four horses at the collection's ordinary exterior approach, no paid stable or new custody. The unnamed collection keeper hears Mara's precise catalogue reference and scholarly purpose, willingly permits a supervised reading at the table without a fee, and brings out the existing rubbing of an exported quarry gauge plus its accession entry. The keeper wishes to preserve the fragile impression and its provenance; no authority over the original gauge or access in Arden. By placing the rubbing in raking daylight and aligning Mara's existing two diagram readings in the appropriate orientation, Mara identifies the fixed paired notches matching both readings; the accession date and maker's mark independently trace the gauge to Harrowdelve, Kheldorn, Ironspine on Arden. This is the pre-established evidence in prep/dm-only/dm-covenant-aftercare.md @5b892eb8ce379c5d0b641011b720df975cd5313a, section II. She notes the distinction between carved working marks, wear, and a later commemorative inscription as a method for testing the original's sequence at source; no invented precise measurements or inference of actual anchor sequence, date of original operation, known cause of Convergence, proved mirror-worlds, coordinated crossing, or new magical effect. Keeper consents to Mara transcribing accession details and sketching paired notches and their alignment in her existing notebook; rubbing/entry remain at collection, original gauge not in party custody. No claimed physical duplicate rubbing, loan, commissioned expedition, or automatic agreement from Harrowdelve researchers. Cirren independently points out that shared marks support a stronger documentary link but do not alone prove why or when the underlying sites joined. Mara is delighted and proposes eventually comparing original instruments and source traditions at Harrowdelve when feasible; Arden remains explicitly deferred, Fenar's Raukhar's Rest visit remains next accepted itinerary after Thornmere. Stop with Mara asking what V thinks now that the evidence has an independent instrumental source. No dice for willing ordinary access and fixed visible match, no new skill-check result. D44114:30 before Caul D44120:30 review; no new qualifying offscreen trigger or reported correspondence. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR1/6 all, purse3564gp5sp1cp rations30 feed40, horses healthy, no cost or resource spend. No separate Seventh Seat archive visit, no new rumor or accepted new expedition. Owner sync remains blocked by historical backlog.",
+        "before": "Resupplied at Thornmere, independent collection visit pending.",
+        "after": "Supervised comparison completed with matching paired notches and Harrowdelve provenance; Mara retains notes; further plans pending V.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 762,
+      "chunk_index": 547,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001.json",
+      "source_blob": "793b638cc4016ea9d3e4219259280c76269734b5",
+      "request_id": "PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001",
+      "source_checkpoint": "D441-1430-THORNMERE-GAUGE-NOTCHES-MATCH-HARROWDELVE-V-DECISION-001",
+      "destination_checkpoint": "D441-1440-THORNMERE-FENAR-HOME-ROUTE-FAMILY-QUESTION-DEPARTURE-PENDING-001",
+      "event": {
+        "event_id": "D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001",
+        "accepted": true,
+        "evidence": "Exact V 'I agree. Now if we are done in this town, Fenar? Do you want to lead the way?' agrees Harrowdelve should be the first destination on a later Arden visit, not an immediate intercontinental commitment, and invites Fenar to lead the already agreed next visit to her home. D441~14:30–14:40, Mara happily finishes the present collection inquiry, thanks keeper and retains her working notes; original rubbing/entry remain in collection. V/Mara/Cirren reunite with Fenar and four healthy horses outside. Fenar accepts leadership excitedly; familiar with her own route from earlier independent travel, describes taking northern roads toward Ilvaran's outer basins and then familiar wooded ridge paths to Raukhar's Rest rather than assuming capital or restricted inner-sanctuary access. Based on atlas approximate regional locations Thornmere(1089,227), Raukhar's Rest(1139,173), Orsaven(1129,241), and established Thornmere–Orsaven ten-day ordinary road leg, DM estimates roughly 18–24 traveling days with winding mountain paths and ordinary permissions; this is provisional planning, not surveyed distance or promised arrival. Ten days of current stocks require routine replenishment along the inhabited road before shortage; no fixed toll, secured accommodation or passage permission invented, no purchases or resource expenditure. Fenar volunteers to introduce her family and asks what V would like her to tell Hedra about the House they are building, with affection and pride, not an oath or binding promise. She leads party toward northern road exit within town; stop before actual overland travel occurrence draw, no mileage or travel day consumed. V may answer naturally, then continue the chosen journey without requiring repeated acceptance. No new family news, hazard, advance contact or compulsory service. Existing source basis Fenar roleplay family canon, world/politics/geography-seats.md, elves-underdark.md, atlas approximate regional pins, prep/dm-only/dm-standing-story-directions.md 'The people who answer' and hook fenar-signals. All full party counters unchanged, purse3564gp5sp1cp, rations30/feed40, LR1/6, helm3/3, four horses healthy. Next timed scheme Caul D44120:30; no eligible new signal or elapsed review before 14:40. Owner sync backlog remains; no overlapping boundary.",
+        "before": "Thornmere collection match, V next choice.",
+        "after": "Harrowdelve later priority confirmed, Fenar takes lead in onward route planning, family conversation and departure pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 763,
+      "chunk_index": 548,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001.json",
+      "source_blob": "403e8aad6bb1a5450fad6645446f4788bcae4add",
+      "request_id": "PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001",
+      "source_checkpoint": "D441-1440-THORNMERE-FENAR-HOME-ROUTE-FAMILY-QUESTION-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+      "event": {
+        "event_id": "D441-V-INVITES-HEDRA-TO-VISIT-OTHER-VAISHNAVI-HOMES-001",
+        "accepted": true,
+        "evidence": "Exact V 'tell her she has many other homes she can visit how. In fact we can take here to a few and back if she'd like' understood in context as an invitation for Hedra to visit other Vaishnavi homes now and an offer of accompanied return visits if she wants. D441~14:40–14:41 at Thornmere northern road approach. Fenar gladly agrees to convey the invitation in person on reaching Raukhar's Rest, affectionately jokes that her grandmother will want to inspect everything herself, and looks forward to showing her the places the group has been. No acceptance by Hedra, actual message delivery, transfer of ownership, oath, lodging arrangement, specific destination, teleportation, expenditure or future travel commitment beyond the previously agreed visit to Raukhar's Rest. Hedra remains free to decide. All party counters, purse3564gp5sp1cp, stocks30/40, four healthy horses and LR1/6 unchanged; no actual overland departure or occurrence roll in this brief exchange. Next action is the already chosen Fenar-led journey, provisional18–24 days with resupply. Next due scheme Caul D44120:30, Stormhold D44209. Arden remains deferred with Harrowdelve agreed as first destination when eventual travel is chosen. No roll. Owner posting remains blocked by existing historical backlog; no new boundary.",
+        "before": "Fenar asks what to tell Hedra about House Vaishnavi.",
+        "after": "Invitation entrusted to Fenar for future personal delivery; departure pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 764,
+      "chunk_index": 549,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
+      "source_blob": "8c3da2eb0eff0f913413a8ccb2a7aca88b33de94",
+      "request_id": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001",
+      "source_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+      "event": {
+        "event_id": "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+        "accepted": true,
+        "evidence": "Exact V 'Then guide us safely to your home Fenar' authorizes Fenar to lead the agreed overland trip to Raukhar's Rest, using ordinary safe route decisions without guaranteeing no encounters or authorizing new limited-use resources, special costs or compulsory detours. D441~14:41 leave Thornmere northward on familiar ordinary trade roads toward Ilvaran's outer basins; actual border not reached. Planning midpoint 21 travel dates within previously disclosed 18–24 day estimate; cap floor(21×0.70)=14 encounter days across whole leg, adjust only for real changed itinerary. D441 morning occurrence57 already resolved before Thornmere, no repeated daytime check; ~3h further northern travel, no forced march, exposed camp. D441 night23 quiet; D442 day86/night74 quiet; D443 day42/night25 quiet; D444 day61 quiet and night7 triggers, all from genuine visible Python batch13281bd6547bb3d12b9a68d6a674cd6a. Ordinary trade road day1–15 night1–7 fixed; first encounter day of new leg, streak1. No further encounter roll or night completion. Four travel dates, first partly spent on approach to Thornmere and research; ordinary food and feed consumption 4×3 ration-days/4×4 feed-days, stocks30→18 and40→24; all four healthy horses, purse unchanged. Three completed qualifying quiet wilderness nights D441–443 LR1→4/6, D444 rest not completed. No spell, feature, item or HP change; V dice delegated. Fenar chooses familiar public route and sheltered camps, not an automatic monster-free route. No actual border clearance, home arrival, message to Hedra or known response, or exact surveyed distance.",
+        "before": "D441 departure pending; supplies30/40, LR1.",
+        "after": "D444 camp reached, quiet3 nights, LR4, supplies18/24, night encounter occurs.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 765,
+      "chunk_index": 549,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
+      "source_blob": "8c3da2eb0eff0f913413a8ccb2a7aca88b33de94",
+      "request_id": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001",
+      "source_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+      "event": {
+        "event_id": "D441-CAUL-INVITES-INDEPENDENT-HEALER-OVERSIGHT-001",
+        "accepted": true,
+        "evidence": "PRIVATE D44120:30 Caul acts within her own household means on the prior failed healer inquiry and D434 voluntary-terms hold. She directs her existing castellan to place a written invitation in the manor's ordinary receiving area for qualified independent healers willing to discuss oversight, rather than recruiting donors without safeguards. A notice within her own premises is feasible with ordinary stationery and existing staff. No external receipt, healer assent, actual payment, donor recruitment, blood collection, changed custody, coercion or message to V. The project remains contingent on a willing independent healer, donor choice and actual costs. Next D44820:30 or actual manor-accounts/donor-contact.",
+        "before": "Voluntary trial awaits independent healer.",
+        "after": "Household invitation posted; no consent or recruitment.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "data/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 766,
+      "chunk_index": 549,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
+      "source_blob": "8c3da2eb0eff0f913413a8ccb2a7aca88b33de94",
+      "request_id": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001",
+      "source_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+      "event": {
+        "event_id": "D442-STORMHOLD-HOUSE-MINUTES-CONTRADICT-LODGED-DRAFT-001",
+        "accepted": true,
+        "evidence": "PRIVATE D44209:00 after actual D438 lodgment in public harbor-house receiving room, junior custodian approaches an excluded house through the existing receiving process, requests comparison of its own minutes. A representative brings the house's independent counterpart for supervised comparison with the lodged draft; minutes do not authorize the claimed joint instruction, and a discrepant seal is visible. This is a voluntary comparison of fixed independent records and established discrepancy, no uncertain check required; establishes the representative and custodian know the contradiction, no assumption that other houses or clerk have heard it, no compelled testimony, adjudicated forgery, binding concession, council assent, dragon bargain, custody change, payment or report to V. Custodian requests limited review and keeps the counterpart with its house; next D44609:00 or actual house-business/concession-challenge.",
+        "before": "Draft lodged, counterpart not compared.",
+        "after": "Excluded house and custodian know visible contradiction, limited review requested.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 767,
+      "chunk_index": 549,
+      "source": "automation/recovery/chunks/D441/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json",
+      "source_blob": "8c3da2eb0eff0f913413a8ccb2a7aca88b33de94",
+      "request_id": "PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001",
+      "source_checkpoint": "D441-1441-THORNMERE-HEDRA-INVITATION-ENTRUSTED-FENAR-DEPARTURE-PENDING-001",
+      "destination_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+      "event": {
+        "event_id": "D444-NORTH-ROAD-MAGE-ESCORT-WOUNDED-COMPANION-CALLS-001",
+        "accepted": true,
+        "evidence": "D444~22:00 exposed roadside camp northern Ossent hills/woodland, near an old eroded road embankment, 120ft away audible call for help and lantern light. Occurrence7 night1–7; category d10051 dangerous humanoid from actual receipt83a173285508f08771b9eafd39046840. Exact dynamic v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 engine338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Actual context region 'Northern Ossent road from Thornmere toward Ilvaran, fourth travel date', country Ossent continent Orath, worldRefs ['world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e','D441 Fenar-led route'], habitats grassland/hill/forest, temperate night, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population [], recentFamilies ['role:rogue_soldiers'], recentSituations ['fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow','armed fugitives seeking escape through terrain'], recentThemes ['contract_payment_dispute','pursuit_escape']. Audit3809 accounted,51/51 reachable. Frozen d12 family ranges1 coercive escort,2 criminal robbery,3–5 fugitives,6–8 independent armed company,9 rogue soldiers,10–12 sworn household conflict. Genuine batchfeb4afb08f4188b6cead38c7315c0476 face8 independent armed company, d10 situation4 'an escort fights to extract its wounded from a dangerous approach' conditional, theme rescue_recovery (ranges1 camp defense,2 forcible recruitment,3 hunts witness,4 wounded extraction,5 missing member,6–7 supply raid,8 disputed object,9 occupied camp attack,10 traveler seizure). Before profile draw frozen grouping basis 'Small independent road escort; members assisting their own injured companion from a collapsed roadside embankment at night; same employer, credible cooperation, no declared hostility toward travelers, at least one escort and one injured company member.', min2 max5 sameFamilyMix true pairings[]. Conditional nonhostile to party, no severity roll. Engine d85 variant group face43 (43–45 illusionist wizard|mpmm); original visible output {'D444 exact eligible profile group, d85': 43}, separate visible receipt tagging the prior actual face, not reroll, batch15d9c9ce34c1f3480d8a04e4575cee48. Group exact source d2 1 Illusionist Wizard|MPMM 2 Illusionist|VGM, topology d7 1–3 mixed 4 mixed_three 5–7 uniform, uniform form d4 face2 three members. Actual source/topology/form batch8612b2ff26303c8e891978345c528287 faces2,6,2. Final supporting version deterministic1 exact Illusionist|VGM ×3. Verified upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c data/bestiary/bestiary-vgm.json blob096692c78697e6eb42fa2133565afca0a2a40baf, VGM214. Three local traveling mage-escorts, independent small company, no established noble patron or larger faction; two at road lip with lantern, third alive conscious at base of slipped embankment with one leg trapped under a fallen branch and loose soil. The road remains passable on opposite shoulder. They have no hostile intent toward party and are trying to retrieve companion after accidental collapse, not magical trap or additional attacker; approach danger unstable loose footing. Fixed initial HP38/38 each for two, injured mage14/38 conscious (initial scenario condition, not a played damage roll); AC12 without Mage Armor, speed30; STR9 DEX14 CON13 INT16 WIS11 CHA12, Int save+5 Wis+2, PP10, Arcana/History+5, Common and other languages not yet material; spellcasting7th Int DC13 +5, slots4/3/3/1 each no already-established expenditures; cantrips Dancing Lights Mage Hand Minor Illusion Poison Spray; level1 Color Spray Disguise Self Mage Armor Magic Missile; level2 Invisibility Mirror Image Phantasmal Force; level3 Major Image Phantom Steed; level4 Phantasmal Killer. BA Displacement disadvantages attacks against illusionist until damaged, incapacitated or speed0; recharges after illusion spell level1+, currently not active. Quarterstaff +1 hit 1d6−1 or two-handed1d8−1. No spell effects or initiative yet. Finite site: camp120ft south of road lip, party within camp, horses tethered safely; two conscious escorts at lip about 10ft apart, wounded companion 12ft down steep earthen bank, fallen branch pinning leg; dry side path 30ft east slopes to lower ground, no direct access guarantee, no additional enemy. Calls audible from camp, see lantern and two silhouettes from there; full injury/terrain details not yet revealed to V except call for help and visible roadside activity. Fenar alerts party, Cirren notes someone may be hurt; await V decision approach or continue/ignore. No V movement toward hazard, HP change, feature use, assistance check or forced detour. No D444 long rest credited.",
+        "before": "Ordinary night camp, occurrence triggered.",
+        "after": "Call for aid revealed, choice pending; fixed private finite roster and geometry.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 768,
+      "chunk_index": 550,
+      "source": "automation/recovery/chunks/D444/PLAY-REC-D444-ESCORT-EXPLAINS-TRAPPED-COMPANION-001.json",
+      "source_blob": "c46051eb72e72a7bc5c8d57ba9084f49d83852d4",
+      "request_id": "PLAY-REC-D444-ESCORT-EXPLAINS-TRAPPED-COMPANION-001",
+      "source_checkpoint": "D444-2200-NORTH-ROAD-CAMP-ESCORT-CALLS-FOR-HELP-V-DECISION-001",
+      "destination_checkpoint": "D444-2201-NORTH-ROAD-ESCORT-REPORTS-PINNED-COMPANION-V-DECISION-001",
+      "event": {
+        "event_id": "D444-ESCORT-REPORTS-COMPANION-PINNED-BELOW-BANK-001",
+        "accepted": true,
+        "evidence": "Exact V 'Hello? Are you hurt? How can we help?' calls out to the two visible lantern-bearing figures from the established camp, approximately120ft from road lip; asks what aid is needed, no chosen hazardous movement or limited expenditure. D444~22:01. One of the existing two uninjured escorts answers audibly that the roadside bank gave way, their companion is alive below with a leg trapped under a fallen branch, and they could use help lifting it. Warns against approaching directly over the loose edge; points toward the safer sloping side path to the east, without certifying the bank safe. Other escort remains at lip calling to injured companion; no spell, attack, hidden additional actor or change of fixed injury/site. Fenar offers to help move the branch; Cirren suggests checking the injured man first. No movement by V or companions from camp, no assumed climb, extraction, roll, spell, treatment or completed rest. Exact established finite site and three Illusionist VGM profiles retained from parent; two HP38/38, third HP14/38 conscious 12ft below lip, ordinary pin under branch and loose soil, two escorts not hostile. V now knows the stated accident and aid requested; no independent certainty of claim until actual observation. V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR4/6; purse3564gp5sp1cp stocks18/24, four horses tethered camp, Mara present. D444 random encounter already triggered, no repeat. Next timed NPC review D44609. Existing owner synchronization backlog remains; no further elapsed time or new signal.",
+        "before": "Two figures call from roadside; V chooses response.",
+        "after": "Escort reports trapped companion and requests aid, approach still pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 769,
+      "chunk_index": 551,
+      "source": "automation/recovery/chunks/D444/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json",
+      "source_blob": "cd5f77e3e8885ec6ba6a90a6a0b0bc4e1b8475e3",
+      "request_id": "PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001",
+      "source_checkpoint": "D444-2201-NORTH-ROAD-ESCORT-REPORTS-PINNED-COMPANION-V-DECISION-001",
+      "destination_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "event": {
+        "event_id": "D444-FENAR-LIFTS-BRANCH-CIRREN-SAFE-EXTRACTION-001",
+        "accepted": true,
+        "evidence": "Exact V 'Yes lets do that' accepts the proposed approach via the safer east slope, Cirren assessing the injury and Fenar lifting the branch with assistance. D444~22:01–22:15. V/Cirren/Fenar walk from camp to roadside lip, take the existing dry sloping path 30ft east to the base rather than traversing the loose 12ft bank. Mara willingly remains with four healthy tethered horses. One uninjured escort brings lantern down and assists Fenar; the other keeps watch from firm road shoulder then helps receive their companion. Cirren examines the conscious trapped escort's leg. Fixed before RNG: Medicine +8 DC12 to determine safe handling, no qualified medical helper engaged in assessment (escort holds lantern and prepares to lift). Actual user-visible Python secrets batch cdd46d55ebd1dcbcfaf543e946066be2 d20 17+8=25 success; Cirren supports the leg and tells Fenar where to lift and stop. With escort's meaningful physical Help, Athletics +8 advantage DC14, Cirren casts known Guidance before the lift (ordinary touch/action, within one minute, no spell slot). Actual d20 faces1,18 keep18 +8 + Guidance d4 face1 =27 vs14 SUCCESS. Fenar and helper lift branch clear while Cirren and V provide routine assistance to slide wounded man free under medical direction, no further injury, movement of unstable bank, extra ability check or finite resource use. Escort helps injured man up the sloping path onto firm roadside shoulder; wounded escort remains conscious HP14/38, no invented HP healing, Cirren offers practical advice and recommends resting rather than continuing at night, no limited spell or medical consumable spent. Guidance ends on check. The three independent mage escorts are grateful, choose to make their own sheltered camp on firm ground and attend their injured companion; no new hire, payment, treasure, quest, oath, additional danger, or V commitment. No new NPC name or exact employer established. ",
+        "before": "Wounded mage escort pinned beneath branch.",
+        "after": "Freed and on firm roadside shoulder, still conscious14/38, other escorts caring for him.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 770,
+      "chunk_index": 551,
+      "source": "automation/recovery/chunks/D444/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json",
+      "source_blob": "cd5f77e3e8885ec6ba6a90a6a0b0bc4e1b8475e3",
+      "request_id": "PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001",
+      "source_checkpoint": "D444-2201-NORTH-ROAD-ESCORT-REPORTS-PINNED-COMPANION-V-DECISION-001",
+      "destination_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "event": {
+        "event_id": "D444-445-NORTH-ROAD-RESUMED-QUIET-WILDERNESS-REST-001",
+        "accepted": true,
+        "evidence": "D444–445 return to camp and actual quiet remaining night; qualifying SR, LR4→5/6; no new supply debit or resources. No other due scheme or new signal; next travel decision D44507:00.",
+        "before": "LR4/6, rest not completed; rescue resolved.",
+        "after": "LR5/6, all HP/resources unchanged; ready at dawn.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/campaign-state.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 771,
+      "chunk_index": 552,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
+      "source_blob": "d4342af2e6269e220d5def9fde7371b43171e9fa",
+      "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+      "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "event": {
+        "event_id": "D445-ESCORT-FAREWELL-NORTH-ROAD-HOUSEHOLD-CUSTOM-001",
+        "accepted": true,
+        "evidence": "Exact V 'Great, hopefully you get to where ever you are going saely. And we continue' wishes the three rescued escorts safe onward travel and authorizes ordinary continuation of Fenar's previously selected route. At D445 dawn the escorts thank V and remain with their wounded companion, stable14/38; no actual onward arrival or recovery assumed. D445 ordinary trade road day13 triggers, category82 social; executed actual dynamic v3 engine with all four matching manifest pins, audit3809 profiles, no exact combat profiles required for this nonhostile scenario family. Context northern Ossent day5, country Ossent continent Orath, grassland/hill/forest temperate day, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population empty, recentFamilies role:rogue_soldiers and role:independent_armed_company, recentSituations contract payment dispute, mercenary confrontation, deceptive eblis, road overflow, armed fugitives seeking escape through terrain, an escort fights to extract its wounded from a dangerous approach; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery. Frozen d25 ranges household travelers1–6, patrol/veterans7–9, pilgrims10–12, scholars13, seasonal herd14–16, trade caravan17–22,wildlife observation23–25. Face4 household travelers; d3 family visits relatives1, procession2, travelers share local custom3; face3. At roadside encounter with ordinary Ossent household traveling by cart (one older woman and two adult relatives, no combat or new institutional claim), a woman shows Fenar her family's woven band and explains the personal practice of tying it to a traveling relative's luggage as a reminder of home. Fenar shows her existing silver oath pendant and volunteers that her family has its own reminders of home; no oath, transfer, new magical item, binding commitment, or claimed universal custom. Friendly goodbye and onward travel under V's authorization, no assumed V speech/food acceptance/cost. No additional random night draw on D445. Second consecutive encounter day (D444–445), D446 mandatory quiet.",
+        "before": "Escorts resting, V next travel.",
+        "after": "Farewell and friendly household encounter resolved.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 772,
+      "chunk_index": 552,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
+      "source_blob": "d4342af2e6269e220d5def9fde7371b43171e9fa",
+      "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+      "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "event": {
+        "event_id": "D445-446-NORTH-ROAD-FULL-LONG-REST-001",
+        "accepted": true,
+        "evidence": "D445 ordinary full day completed: stock18/24→15/20. Quiet wilderness night, sufficient normal rest, LR5→6/6 at D446 dawn, genuine full LR resets0. All V/C/F HP, HD and resource pools already full, Cirren's attuned Helm already3/3 so no recharge roll required or charge gained beyond cap. Sending stones ready.",
+        "before": "LR5/6 stocks18/24",
+        "after": "Full LR, stocks15/20.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 773,
+      "chunk_index": 552,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
+      "source_blob": "d4342af2e6269e220d5def9fde7371b43171e9fa",
+      "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+      "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "event": {
+        "event_id": "D446-STORMHOLD-EXCLUDED-HOUSE-LODGES-DISSENT-001",
+        "accepted": true,
+        "evidence": "PRIVATE D44609 after D442 actual comparison, excluded house representative elects to lodge its own written dissent and request that the existing harbor-house receiving room withhold treatment of the disputed draft as a joint mandate until competent review, referencing own independently held minutes. Junior custodian supports the request through actual accessible receiving process. The representation of this one house's own position is within its authority; no assumed receipt by other houses/negotiator, official adjudication, suspension, new meeting, clerk coercion, forgery confession, approval, dragon bargain or message to V. Next review D45309 or actual house-business/concession-challenge signal.",
+        "before": "D442 minutes contradict lodged draft.",
+        "after": "Written dissent lodged, review pending.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 774,
+      "chunk_index": 552,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
+      "source_blob": "d4342af2e6269e220d5def9fde7371b43171e9fa",
+      "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+      "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "event": {
+        "event_id": "D448-CAUL-REQUESTS-INDEPENDENT-HEALER-REFERRAL-001",
+        "accepted": true,
+        "evidence": "PRIVATE D44820:30 Caul reviews existing D441 invitation, no established willing independent healer or response. Rather than begin donor recruitment, she directs her existing castellan to make a renewed ordinary outward inquiry through the previously used independent healer referral route, explicitly seeking an initial consultation at the practitioner's chosen location and independent terms. Feasible ordinary household communication within own means; no newly established named healer, receipt, positive reply, actual consultation or payment, donor registration, collection, binding agreement, new cost or report to V. Next D45520:30 or actual manor-accounts/donor-contact.",
+        "before": "Independent healer invitation pending.",
+        "after": "Renewed referral inquiry, no response.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 775,
+      "chunk_index": 552,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
+      "source_blob": "d4342af2e6269e220d5def9fde7371b43171e9fa",
+      "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+      "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "event": {
+        "event_id": "D449-NORTH-ROAD-NATURAL-STONE-ARCH-OBSERVED-001",
+        "accepted": true,
+        "evidence": "D449 daytime occurrence10, category97 discovery. Actual dynamic v3 engine rerun against identical pinned inputs and grounded northern Ossent route context day9, same physical and social facts as D445, recentFamilies adds social:household_travelers, recentSituations mercenary confrontation,deceptive eblis,road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery,travelers share local custom. Frozen d12 ranges local custom1–3, natural formation4–6, old route trace7–9,wildlife trace10–12. Face4 natural formation, d2 geological exposure1/unusual natural formation2, face2. Audit3809 profiles, nonhostile scenario-only. On a high wooded stretch in northern Ossent a naturally weathered stone arch stands above a forested valley, visible safely from road. Fenar recognizes the landmark from her earlier journeys and enjoys the view; Mara notes interesting shape, no proof of Convergence or magic, no new archaeological clue, no climbing or hazardous detour. Brief observation and onward normal travel; no roll or new action beyond accepted journey. No additional night roll D449.",
+        "before": "D449 encounter triggered.",
+        "after": "Natural arch observed, no detour.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 776,
+      "chunk_index": 552,
+      "source": "automation/recovery/chunks/D445/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json",
+      "source_blob": "d4342af2e6269e220d5def9fde7371b43171e9fa",
+      "request_id": "PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001",
+      "source_checkpoint": "D445-0700-NORTH-ROAD-ESCORT-RESCUED-QUIET-REST-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "event": {
+        "event_id": "D446-450-NORTH-ROAD-TRAVEL-QUIET-CAMPS-001",
+        "accepted": true,
+        "evidence": "D446 forced quiet random-encounter day after consecutive D444/445, D447 day64/night13 quiet, D448 day59/night69 quiet, D449 day10 discovery resolved peacefully, skip night draw. D446–449 four complete travel days and qualifying exposed wilderness nights without damage, limited feature use, or forced march. Stocks15/20→3/4; LR0→4/6 all. By D45007 ordinary morning roadside camp in northern Ossent approaching Ilvaran, actual border clearance or home arrival not established. One traveling day's packed supplies remain; route still approximately10–16 traveling days, Fenar will lead toward next inhabited resupply point, no purchase yet. All four horses healthy, party resources unchanged/full, purse3564gp5sp1cp. Three encounter days D444/445/449 of14 cap, latest streak1. No message to Hedra, Arden deferred. Next scheme D45309, then D45520:30 absent signals. Existing historical synchronization backlog blocks overlapping owner sync.",
+        "before": "D446 dawn departure, stocks15/20.",
+        "after": "D450 dawn LR4/6 stocks3/4.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 777,
+      "chunk_index": 553,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
+      "source_blob": "7dd4326cdecb81e57951bb0783a1342860e2492f",
+      "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+      "source_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "destination_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001",
+        "accepted": true,
+        "evidence": "Exact V 'continue' authorizes previously selected Fenar-led homeward journey and ordinary necessary resupply. D450 at a small inhabited northern Ossent market settlement on the established public trade road, Fenar obtains usual portable supplies: 30 companion ration-person-days ×5sp=15gp and40 horse-feed days ×5cp=2gp, ten travel days at earlier adopted rates, total17gp. Purse3564gp5sp1cp→3547gp5sp1cp; packed stocks3/4→33/44 before D450 completed day consumption. No incidental room, extra meal, hire or discretionary purchase, no named geographic pin established. V Reborn requires no ration.",
+        "before": "Purse3564gp5sp1cp stocks3/4.",
+        "after": "Purse3547gp5sp1cp stocks33/44 before travel consumption.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 778,
+      "chunk_index": 553,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
+      "source_blob": "7dd4326cdecb81e57951bb0783a1342860e2492f",
+      "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+      "source_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "destination_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D451-NORTH-ROAD-CARRIERS-EXCHANGE-ROUTE-NEWS-001",
+        "accepted": true,
+        "evidence": "D451 daytime occurrence5 vs ordinary trade road day1–15, category77 nonhostile social. Executed actual manifest-pinned dynamic-v3 engine via connector and validated four exact blobs: v3 54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 helper338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context region Northern Ossent trade road toward Ilvaran, D451, country Ossent, continent Orath, worldRefs geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e and D450 recovery d4342af2e6269e220d5def9fde7371b43171e9fa, grassland/hill/forest, temperate day, water none, facts settled farmland trade household_retainers local_watch open_flight, admissions/population empty; recentFamilies role:rogue_soldiers,role:independent_armed_company,social:household_travelers,discovery:natural_formation; recentSituations deceptive eblis,road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom,unusual natural formation; recentThemes contract_payment_dispute,pursuit_escape,rescue_recovery,travelers share local custom,unusual natural formation. Audit3809 accounted, scenario-only. Frozen d25 ranges household1–6, patrol7–9,pilgrims10–12,scholars13,herd14–16,trade17–22,wildlife23–25. Family face19 trade caravan; d3 1 carriers pause to exchange news,2 craftsperson carrying goods,3 merchant traffic; face1. Fenar exchanges ordinary road news with southbound carriers who have themselves recently traversed the open outer-valley trade road and report it passable when they came through. No privileged political intelligence, distant report, specific family news, fee, reward or mandatory detour. V's onward journey continues; skip random night check.",
+        "before": "D451 social occurrence.",
+        "after": "Friendly route news, journey continued.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 779,
+      "chunk_index": 553,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
+      "source_blob": "7dd4326cdecb81e57951bb0783a1342860e2492f",
+      "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+      "source_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "destination_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D453-STORMHOLD-NEGOTIATOR-WITHDRAWS-CLAIMED-JOINT-INSTRUCTION-001",
+        "accepted": true,
+        "evidence": "PRIVATE D45309:00 Stormhold review after D446 actual excluded-house dissent lodged in harbor-house receiving room. Negotiator personally returns to check progress of the already lodged D438 draft, is shown the actual dissent concerning the claimed unanimity through the existing receiving process. Knows forged assent and sees that maintaining the claim risks documentary contradiction and loss of a legitimate place at negotiations. Independently chooses the established alternative: withdraws the particular claimed joint instruction in writing, asks that any future representation be considered solely as a request from the faction's own house rather than purported common assent. Existing accessible process and own draft suffice; withdrawal lodged, no acceptance of narrower mandate, other houses' new assent, clerk testimony or official forgery finding, coercion, custodial change, new dragon bargain, expense, or report to V. Particular monopolizing concession scheme ends by withdrawal; broader harbor politics and any distinct future goal remain open. No mandatory quest or replacement crisis. End next_check closed for this specific scheme.",
+        "before": "PRIVATE dissent lodged, joint claim unresolved.",
+        "after": "PRIVATE joint instruction withdrawn; specific scheme closed.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv",
+          "prep/dm-only/dm-orath-regional-arcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 780,
+      "chunk_index": 553,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
+      "source_blob": "7dd4326cdecb81e57951bb0783a1342860e2492f",
+      "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+      "source_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "destination_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D453-ILVARAN-PUBLIC-ROAD-ENTRY-AND-LOCAL-ESCORT-001",
+        "accepted": true,
+        "evidence": "D453 daytime occurrence14 vs ordinary day1–15, category89 nonhostile social. Same four exact manifest pins executed anew with context Northern Ossent trade road toward Ilvaran, D453, same geography/world refs/habitats/climate/light/water/facts, recentFamilies add social:trade_caravan, recentSituations road overflow,armed fugitives seeking escape through terrain,an escort fights to extract its wounded from a dangerous approach,travelers share local custom,unusual natural formation,carriers pause to exchange news; recentThemes pursuit_escape,rescue_recovery,travelers share local custom,unusual natural formation,carriers pause to exchange news. Audit3809, scenario-only. Same d25 family ranges as D451; family7 social:patrol_or_veterans; situation d3 local escort1,returning veterans2,watch patrol3; face1. On final northern Ossent road approaches two ordinary local armed road escorts accompany a merchant wagon toward the public valley crossing; Fenar rides alongside briefly and asks about the established crossing, they share the safe public approach, no combat, pay, hire or special rights. Later D453 afternoon the party reaches an ordinary Ilvaran outer-valley public trade-road entry consistent with known controlled valleys and foreign approaches. Fenar identifies her home and intended destination to local gate attendants and explains their peaceful visit; routine travelers admitted to public road, not to restricted inner sanctuaries or royal circle. No invented V statement, payment, toll, named border town, exceptional pass, route survey or capital visit; this is actual local transition adjudicated for existing chosen itinerary. No contact with separate OR-IL-O market/healer or family. D453 one social occurrence consumes night check.",
+        "before": "Northern Ossent approach.",
+        "after": "Local escort encounter; entered Ilvaran public trade route.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "world/politics/geography-seats.md"
+        ]
+      }
+    },
+    {
+      "sequence": 781,
+      "chunk_index": 553,
+      "source": "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json",
+      "source_blob": "7dd4326cdecb81e57951bb0783a1342860e2492f",
+      "request_id": "PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001",
+      "source_checkpoint": "D450-0700-NORTH-ROAD-STONE-ARCH-QUIET-CAMP-RESUPPLY-AHEAD-001",
+      "destination_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D450-454-RAUKHAR-JOURNEY-FOUR-DAYS-REST-001",
+        "accepted": true,
+        "evidence": "D450 day90/night34 quiet; D451 day5 social resolved nonhostile, no night check; D452 day42/night77 quiet; D453 day14 social resolved nonhostile, no night check. Four full travel days at ordinary pace, no forced march, no additional occurrence after crossing D453. Four qualifying wilderness roadside nights D450–453, party no injuries or limited expenditures. At D452 dawn long rest completes 4→6/6 then resets0, all HP/slots/charges/HD already full; helm cap3/3, no needless recharge draw. D452/453 nights +2/6. Stocks33/44→21/28 after four days at3/4 daily. D45407:00 roadside camp just inside Ilvaran's outer wooded valley, Fenar intends follow known public valley roads before narrower family ridge trails; estimated6–12 travel days remaining, not surveyed, no home arrival or family contact. Encounter days5/14, streak1 (D453), next D454 occurrence unrolled. No incoming report, Wayfarer refund or estate/diplomatic news. Next timed scheme Caul D45520:30 absent real signals, stormhold-concession closed. No owner sync claimed.",
+        "before": "D450 dawn LR4/6 stocks3/4 before resupply.",
+        "after": "D454 dawn LR2/6 stocks21/28 full HP/resources; public road in Ilvaran.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 782,
+      "chunk_index": 554,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json",
+      "source_blob": "464c596feff5a36809d06d9c83a16829f40ef6e2",
+      "request_id": "PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001",
+      "source_checkpoint": "D454-0700-ILVARAN-OUTER-VALLEY-FENAR-RAUKHAR-ROAD-PENDING-001",
+      "destination_checkpoint": "D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001",
+        "accepted": true,
+        "evidence": "Exact V 'We are almost home Fenar, how are you feeling' invites a personal conversation at D454~07:00–07:02 outer-valley camp in Ilvaran. Fenar independently expresses excitement about seeing Hedra, her parents and sisters, and a little nervousness about how much she herself has changed since leaving to find V. She remembers the family's support after the mountain injury and Nobanion's death; hopes they will see that she has found a life she chose, not simply fulfilled a duty. She is pleased to bring V and companions home and wants to share a family meal and hear what has happened while she was away. Warm and playful in third person, addressing V as Master. No new claims about family's present circumstances, reaction, safety, letter, illness, obligation, divine secret, relationship escalation, or arrival; no new V words/actions assumed. Fenar remains ready to lead the already selected route. No actual travel departure or occurrence roll yet, no resource/time advance beyond brief conversation. Next due Caul D45520:30, earlier stormhold specific scheme closed. Hedra invitation remains undelivered. All counters retained from verified parent, V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR2/6, purse3547gp5sp1cp, stocks21/28, four horses healthy, encounter days5/14 streak1. ~6–12 travel days remaining. Owner synchronization backlog remains; no new boundary.",
+        "before": "Fenar ready to lead onward from Ilvaran camp.",
+        "after": "Fenar shares personal hopes and nerves; route unchanged and departure pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 783,
+      "chunk_index": 555,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001.json",
+      "source_blob": "7250cd14f0213c7929fd9fcabde356e4451ee0ad",
+      "request_id": "PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001",
+      "source_checkpoint": "D454-0702-ILVARAN-OUTER-VALLEY-FENAR-HOMECOMING-FEELINGS-ROAD-PENDING-001",
+      "destination_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+      "event": {
+        "event_id": "D454-FENAR-RECEIVES-V-HOMECOMING-REASSURANCE-001",
+        "accepted": true,
+        "evidence": "Exact V 'Me too, wouldn’t be anywhere else' responds affectionately to Fenar's expressed happiness that V will be present for her homecoming. D454~07:02–07:03 Ilvaran outer-valley road camp. Fenar smiles, squeezes V's hand and expresses that she is glad to share home with V; she remains excited to see her family and returns her attention to preparing to lead the chosen journey. No further V speech or action, family contact, new promise, relationship commitment, oath, actual travel or departure adjudicated. No uncertain check, resource expenditure or material elapsed interval. All counters unchanged from parent: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. All LR2/6, purse3547gp5sp1cp stocks21/28 four healthy horses. D454 occurrence pending, encounter days5/14 streak1, estimated6–12 travel days left. Next Caul D45520:30 or signal. Hedra invitation not yet delivered, Arden deferred, V dice delegated. No overlapping owner sync.",
+        "before": "Fenar shared excitement and nervousness about homecoming.",
+        "after": "V reassures Fenar and she responds warmly; departure remains pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 784,
+      "chunk_index": 556,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
+      "source_blob": "9410ab05775982dab191439b8e6f65a25dffd074",
+      "request_id": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001",
+      "source_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+      "destination_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+      "event": {
+        "event_id": "D455-FOUNDRY-CLAIMANT-PREPARES-NARROW-VALUATION-OFFER-001",
+        "accepted": true,
+        "evidence": "PRIVATE D45509:00 first working morning per newly active scheme. Northern Veyran claimant marks identifiable fixed machinery on the existing claim papers and prepares the narrower offer: reserve widow's family pattern and dead to her custody, seek an independent valuation of remaining fixed machinery. Chooses preserving lawful salvage value and avoiding unsafe restart before inspection. Own papers and time suffice; no delivery, widow assent, valuator, crew agreement, entry, payment, sale or actual restart. Next local contact/eligible review D46209:00 or foundry-access/claimant-contact signal.",
+        "before": "Claimant has lawful claim, unsafe foundry, no prepared offer.",
+        "after": "Narrow written offer prepared, undelivered; no third-party commitment.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 785,
+      "chunk_index": 556,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
+      "source_blob": "9410ab05775982dab191439b8e6f65a25dffd074",
+      "request_id": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001",
+      "source_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+      "destination_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+      "event": {
+        "event_id": "D455-CAUL-HOLDS-ACTIVE-RECRUITMENT-FOR-ACTUAL-HEALER-001",
+        "accepted": true,
+        "evidence": "PRIVATE D45520:30 following actual D448 outward request for independent healer referral. No accepted evidence of willing independent healer or delivered reply available. Caul chooses to keep the existing invitation open but suspend repetitive active solicitation and any donor recruitment until actual independent healer contact or a material account/consent change. Ordinary internal instruction to castellan, no rejection assumed, no coercion, payment, trial, blood collection or message to V. Next check signal-dependent manor-accounts/donor-contact.",
+        "before": "Independent referral requested D448; no verified willing healer.",
+        "after": "Active solicitation suspended pending real contact, existing safeguards retained.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "data/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 786,
+      "chunk_index": 556,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
+      "source_blob": "9410ab05775982dab191439b8e6f65a25dffd074",
+      "request_id": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001",
+      "source_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+      "destination_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+      "event": {
+        "event_id": "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+        "accepted": true,
+        "evidence": "Exact V 'Lets go' authorizes continuation of established Fenar-led homeward route. D454–456 three completed normal days through Ilvaran's inhabited public outer valleys, ordinary road daytime01–15/exposed night01–07. Genuine Python receipts day49/night89, day40/night58, day53/night32, all quiet. No further occurrence or forced march. Three companion ration-days/four horse-feed-days per full day:21/28→12/16. At ordinary inhabited valley supply point on D456 before leaving public trade road, routine necessary replenishment of five travel days, 15 rations at5sp=7gp5sp and20 feed at5cp=1gp, total8gp5sp, purse3547gp5sp1cp→3539gp0sp1cp, supplies12/16→27/36. This is a DM-selected ordinary logistical purchase incidental to authorized journey, not a special fee, named settlement, contract, new equipment, toll or privileged admission. Three qualifying wilderness nights LR2→5/6; no LR or other recovery beyond already-full short-rest pools; all HP/features remain full. D457 morning follow familiar secluded ridge paths, risk remote wilderness day01–40/night01–30 predeclared. Daytime occurrence26 triggered, category11 monster. Leg 21-day midpoint/cap14; now 6 encounter days of14, previous streak reset by three quiet days. No night roll D457; stop around11:00 before completed-day consumption or rest. Estimated approximately3–9 traveling days remaining from start D457; no guaranteed arrival.",
+        "before": "D45407:03 camp, LR2/6, purse3547gp5sp1cp stocks21/28.",
+        "after": "D457 morning ridge approach, LR5/6, purse3539gp1cp stocks27/36; current day encounter pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 787,
+      "chunk_index": 556,
+      "source": "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json",
+      "source_blob": "9410ab05775982dab191439b8e6f65a25dffd074",
+      "request_id": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001",
+      "source_checkpoint": "D454-0703-ILVARAN-FENAR-REASSURED-HOMEWARD-ROAD-PENDING-001",
+      "destination_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+      "event": {
+        "event_id": "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001",
+        "accepted": true,
+        "evidence": "Executed pinned dynamic v3 engine against verified blobs v3 54aba765b4de1345922f7bd5cb47dce0222f40c1, v2 338e874ebd05813a0ed4e8b0887260436ceed319, catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30. Context {\"region\":\"Ilvaran Silareth Ridges homeward trail D457\",\"country\":\"Ilvaran\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e\",\"D450–454 accepted Ilvaran entry\",\"Fenar-led familiar mountain path to Raukhar's Rest\"],\"habitats\":[\"forest\",\"hill\",\"mountain\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"open_flight\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"role:independent_armed_company\",\"social:household_travelers\",\"discovery:natural_formation\",\"social:trade_caravan\",\"social:patrol_veterans\"],\"recentSituations\":[\"armed fugitives seeking escape through terrain\",\"an escort fights to extract its wounded from a dangerous approach\",\"travelers share local custom\",\"unusual natural formation\",\"traveling merchants exchange route information\",\"routine patrol\"],\"recentThemes\":[\"pursuit_escape\",\"rescue_recovery\",\"travelers share local custom\",\"natural_formation\",\"trade information\",\"routine patrol\"]}. Audit3809 accounted,196/196 eligible exact reachable; family d281 face80 range80 draconian mage|ftd; frozen situation d11 crossing1–2, defending3–4, feeding5–6, foraging7–10, moving away11; face7 nonhostile foraging. No severity roll. Before further draws frozen grouping min1 max3 sameFamilyMix true pairings[] basis 'A small independently traveling same-kind group foraging for wild food in a wooded mountain valley; ordinary local cooperation, no established other-species alliance, army, patron, or larger colony. Solitary or up to three individuals supported by a small dispersed foraging group.' Group/source singleton exact Draconian Mage|FTD, topology d6 solo1–3/uniform4–6 face4, uniform forms d2 count2=1/count3=2 face1, version singleton exact FTD×2. Exact 2014-era FTD179 statblock verified upstream 59e39dfbedd660ddaa044eed05972fe52c1b1f0c bestiary-ftd.json blob1fb07fc0be62c676ce9ca3bfc962c2bfa8a39155. Both Medium monstrosities AC15 HP40 each speed30 STR14 DEX10 CON11 INT11 WIS10 CHA14 saves Int+2 Wis+2 Cha+4 PP10 darkvision60 Common/Draconic CR2; Multiattack two Trident or Necrotic Ray attacks; Trident+4 reach5/range20/60 1d6+2 or 1d8+2 two-hand melee; Ray+4 range60 3d6 necrotic; Enlarge/Reduce, Invisibility, Stinking Cloud 1/day each DC12 no M; Death Throes DexDC10 2d8 force within10ft on failed save, Glide reduces fall by up to100ft and horizontal2:1, not flight. No spent spell or effect. Finite site two winged scaled humanoid-shaped draconian foragers about70ft ahead at side of wooded ridge track, spaced15ft, gathering wild plants/roots with mundane sacks, tridents carried or within reach. No additional foes, faction, army, origin, connection to dragonborn state or bloodline established. One notices ordinary audible approach of mounted party, raises empty hand and calls in Common 'Easy, travelers. We're only gathering food.' Other remains near their sack watching. Road passable; no attack, hidden ambush, initiative, surprise, forced interaction, or detection check. Fenar slows her own horse and notes they are unusual, not asserting identity/origin or hostility. V chooses whether to pass or speak; no further V movement or response assumed.",
+        "before": "D457 ridge occurrence pending.",
+        "after": "D457~11 two nonhostile foragers visible, V decision pending, no initiative.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 788,
+      "chunk_index": 557,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001.json",
+      "source_blob": "cb83be35ac8be30ad5cc4a88f17390e19e5e8bf2",
+      "request_id": "PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001",
+      "source_checkpoint": "D457-1100-SILARETH-RIDGE-TWO-DRACONIAN-FORAGERS-V-DECISION-001",
+      "destination_checkpoint": "D457-1101-SILARETH-RIDGE-DRACONIANS-SELF-IDENTIFY-V-DECISION-001",
+      "event": {
+        "event_id": "D457-V-REMARKS-ON-WINGS-DRACONIAN-SELF-IDENTIFICATION-001",
+        "accepted": true,
+        "evidence": "Exact V 'A dragonborn all the out here? and winged ones at that... rare mutation' is treated as an in-character observation directed toward the visible peaceful foragers, not a canon correction establishing winged dragonborn. D457~11:01, same ridge trail. The previously speaking forager voluntarily clarifies that they call themselves draconians, not dragonborn, and that wings are ordinary for their kind, useful for gliding downhill rather than sustained powered flight (consistent with fixed Draconian Mage FTD Glide). No claim of particular creation myth, origin world, clan, settlement, political affiliation, bloodline or additional population established. Second forager remains peacefully watchful. Neither approaches or attacks. No movement by V/party or new introduction of person/object, no check or spell, no new quest, expense or meaningful time passage. V controls next dialogue or departure. Exact fixed site and roster from D454–457 parent retained: two nonhostile Draconian Mage FTD each AC15 HP40, ~70ft away spaced15ft, road passable. All party counters unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; LR5/6 all, purse3539gp0sp1cp, stocks27/36, four healthy horses; encounter day6/14 streak1, D457 debit/rest pending, no repeat occurrence. Next timed review D46209 foundry or signal; no changed trigger. Hedra invitation undelivered, Arden deferred, V dice delegated. Existing owner posting backlog remains.",
+        "before": "Foragers greet approaching party; V decision.",
+        "after": "V comments on wings; forager states draconian identity and ordinary gliding ability; further response pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 789,
+      "chunk_index": 558,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001.json",
+      "source_blob": "e174d8eab5adb9f706ddd5569780f24be7fc671b",
+      "request_id": "PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001",
+      "source_checkpoint": "D457-1101-SILARETH-RIDGE-DRACONIANS-SELF-IDENTIFY-V-DECISION-001",
+      "destination_checkpoint": "D457-1102-SILARETH-RIDGE-DRACONIAN-DIFFERENCE-EXPLAINED-V-DECISION-001",
+      "event": {
+        "event_id": "D457-DRACONIAN-FORAGER-DESCRIBES-KIND-AND-GLIDING-001",
+        "accepted": true,
+        "evidence": "Exact V 'Oo what is the difference?' asks the two visible foragers to explain their distinction from dragonborn. D457~11:02 Silareth ridge trail. The speaking draconian explains in Common that they are a distinct kind, not simply dragonborn with an unusual pair of wings; while their scales and draconic features are similar, wings are ordinary among their own kind and used to glide, not for sustained flight. He distinguishes his own people from the dragonborn clans without asserting ancestry or faction affiliation, and says he cannot answer whether their distant origins are connected. Second forager remains relaxed. This is voluntary self-description consistent with prior identification and fixed FTD Draconian Mage glide mechanics; no assertion of imported Dragonlance creation history, no universal claims about other draconians or dragonborn mutations, no new origin, named settlement, political allegiance, or secret discovered. Cirren listens with interest. No further V speech/action, no uncertain task, roll, spell, resource use, movement, or material elapsed time. Two peaceful draconian mages remain ~70ft ahead, road passable. All counters unchanged: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36, four healthy horses. D457 encounter day6/14 streak1, full day debit/rest pending; no second occurrence. Approx3–9 travel days remaining. Next timed scheme D46209 or signal, no changed trigger. Hedra invitation undelivered, Arden deferred, dice delegated, owner posting backlog remains.",
+        "before": "Forager identified as draconian; V asks distinction.",
+        "after": "Forager explains distinction and knowledge limits; next V action pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 790,
+      "chunk_index": 559,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001.json",
+      "source_blob": "33812d88c3616425a6ba1da5662cf1c4728a9572",
+      "request_id": "PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001",
+      "source_checkpoint": "D457-1102-SILARETH-RIDGE-DRACONIAN-DIFFERENCE-EXPLAINED-V-DECISION-001",
+      "destination_checkpoint": "D457-1103-SILARETH-RIDGE-DRACONIAN-TRAVEL-PURPOSE-EXPLAINED-V-DECISION-001",
+      "event": {
+        "event_id": "D457-DRACONIANS-SHARE-FORAGING-AND-TRAVEL-PURPOSE-001",
+        "accepted": true,
+        "evidence": "Exact V 'I see, what are you doing around these parts?' asks the two existing peaceful draconian foragers about their purpose in the Silareth Ridges. D457~11:03. The speaking draconian voluntarily explains they are traveling independently through the hills toward the inhabited lower valleys, hoping to find paid work, and supplementing their provisions with edible roots and plants rather than exhausting their packed food. His companion jokes about the advantages of descending steep terrain with wings and the inconvenience of climbing back up. They have no current employer, do not request aid or work from V, and have not identified a particular destination, homeland, clan, wider settlement, ancestry or affiliation. These are ordinary DM-established personal intentions consistent with the already fixed nonhostile foraging scene, not new evidence of wider draconian population or politics. No unchosen V action, movement, payment, spell, check, attack or meaningful time advance. Both remain ~70ft ahead, road clear. Fixed roster, HP, gear and conditions unchanged. Party counters: V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36 four healthy horses; D457 encounter day6/14 streak1, daily consumption/rest pending, no additional occurrence. Next timed review foundry D46209 or actual signal; Hedra invitation undelivered, Arden deferred, dice delegated. Existing owner synchronization backlog remains.",
+        "before": "V has heard distinction between draconians and dragonborn.",
+        "after": "Foragers describe independent travel and food gathering; V's response pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 791,
+      "chunk_index": 560,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001.json",
+      "source_blob": "8f870efc97543d847c00e2b8ec879e68bd951601",
+      "request_id": "PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001",
+      "source_checkpoint": "D457-1103-SILARETH-RIDGE-DRACONIAN-TRAVEL-PURPOSE-EXPLAINED-V-DECISION-001",
+      "destination_checkpoint": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
+      "event": {
+        "event_id": "D457-V-MENTIONS-FAMILY-VISIT-FORAGERS-OFFER-FAREWELL-001",
+        "accepted": true,
+        "evidence": "Exact V 'He are going to see some family' understood in dialogue as 'We are going to see some family.' D457~11:04 Silareth ridge path. V discloses general purpose of family visit, not family identity, location, House or private history. Fenar warmly adds that it has been a long time since she saw her family. The speaking draconian smiles, wishes the party safe travels and a happy reunion; his companion returns to gathering food. The road remains unobstructed and the peaceful conversation reaches a natural farewell; no actual V departure, travel distance, new promise, invitation, employment, money, information about the family, or knowledge of a particular destination assumed. No uncertain check or dice, no spells, damage, resources or material time advance. Both peaceful foragers remain about70ft ahead beside road, fixed roster and conditions unchanged. Party mounted; V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40. LR5/6 all, purse3539gp0sp1cp stocks27/36 four healthy horses. D457 encounter day6/14 streak1, full day debit/rest pending, no further random occurrence. Approx3–9 traveling days remaining to Raukhar's Rest. Next due foundry D46209 or actual signal; Hedra invitation undelivered, Arden deferred; V dice delegated. Owner synchronization backlog remains.",
+        "before": "Foragers ask party's destination.",
+        "after": "V shares general family visit purpose, friendly farewell; onward movement pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 792,
+      "chunk_index": 561,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+      "source_blob": "5f53f74d71971cdbe6afa64948a016187ced554d",
+      "request_id": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+      "source_checkpoint": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "event": {
+        "event_id": "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+        "accepted": true,
+        "evidence": "Exact V 'Continue' authorizes continuing the already agreed Fenar-led safe homeward route, after peaceful draconian farewell. D45711:04 onward: ride past the two peaceful foragers without further engagement; full D457 day and quiet qualifying wilderness night, skip additional occurrence because D457 already had one. LR5→6 at D458 dawn, completed LR resets0, all full HP/HD/features/slots/helm3/3 and stones ready, no excess recharge. D458 day79/night55 quiet under remote ridge thresholds day1–40/night1–30. D459 day37 triggers, category67 environment. Engine actually executed against verified pins dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319; catalogue f64380b3d286138358a22557f8cebd8d064677d0; policy e8fa2e59aeddb548d02b28434ca6f47766693f30; initial generic context lacked any environment fact and returned zero eligible families, no family die drawn. Grounded the actual steep wooded mountain trail's loose scree and unstable slopes before drawing any identity; same category and occurrence retained, no reroll. Frozen D459 context country Ilvaran continent Orath region 'Ilvaran Silareth Ridges homeward trail D459', worldRefs geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e, D450–454 entry, Fenar-led path; forest/hill/mountain, temperate day, water none, facts open_flight/unstable_slope, admissions/population empty, recentFamilies role:independent_armed_company/social:household_travelers/discovery:natural_formation/social:trade_caravan/social:patrol_veterans/draconian mage|ftd; recentSituations escort fights to extract wounded, travelers share local custom, unusual natural formation, traveling merchants exchange route information, routine patrol, foraging; recentThemes rescue_recovery,travelers share local custom,natural_formation,trade information,routine patrol,foraging. Re-executed engine, audit3809 profiles accounted, zero exact profiles appropriate for scenario-only environment, single family slope_or_rock range1–3 deterministic; d3 situation failed slope1/rockfall2/unstable earthwork3, genuine face2. D459 late morning a short section of exposed ridge track ahead is struck and blocked by natural loose rock falling from uphill; party sees/hears it from safe firm ground before approaching, no attack or damage roll. Fenar recognizes an older wooded lower trail around the affected stretch, accessible with horses led where needed. Uses already delegated safe ordinary navigation to take this alternative rather than risk an active rockfall; approximately half a day's extra route time, no forced march, fee, damage, uncertain task or additional roll. This is a different locality from the prepared family refuge, no frost or known Raukhar household emergency signal. D459 quiet camp, skip night occurrence. D460 day93/night100, D461 day46/night82 all quiet. Five full days D457–461 consume 15 rations/20 feed (27→12,36→16). Four completed wilderness rest nights after D458 full LR, LR4/6 D462 dawn; all ordinary full resource counters unchanged. Purse3539gp0sp1cp, four healthy horses; no further purchases or expenses. Encounter day7/14 after D459; D460/461 quiet reset streak. Original route estimate remains bounded, D462 final familiar approach within 18–24 travel-date planning range plus detour; no exact surveyed mileage.",
+        "before": "D457 farewell, LR5/6 stocks27/36.",
+        "after": "D462 dawn after safe detour, LR4/6 stocks12/16, full resources.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 793,
+      "chunk_index": 561,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+      "source_blob": "5f53f74d71971cdbe6afa64948a016187ced554d",
+      "request_id": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+      "source_checkpoint": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "event": {
+        "event_id": "D462-FOUNDRY-CLAIMANT-PRESENTS-NARROW-VALUATION-OFFER-001",
+        "accepted": true,
+        "evidence": "PRIVATE D46209:00, after D455 prepared narrow valuation offer, claimant independently elects to deliver it rather than leave it indefinitely at desk. Uses ordinary local professional contact in the established northern Veyran remount-market locality, approaches widowed founder and actually shows the existing written terms: family pattern and remains reserved to her, independent valuation of identifiable fixed machinery. Founder willingly reads the proposed terms, retains her own decisions, says she wants caretaker's advice on safe exterior inspection before agreeing to a valuation or access; no accepted contract, valuator hire, price, expenditure, inspection, entrance, warder action, restart or disposition of remains/pattern. Claimant leaves a copy with her by consent, holds own counterpart. This is a bounded new private contact between established local actors, no contested check, no report reaches V, no magical knowledge. Next check D46909 or actual foundry-access/claimant-contact.",
+        "before": "D455 narrow offer prepared, undelivered.",
+        "after": "Offer delivered to widow, no agreement or inspection; next review.",
+        "owner_paths": [
+          "prep/dm-only/npcs/events.csv",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 794,
+      "chunk_index": 561,
+      "source": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+      "source_blob": "5f53f74d71971cdbe6afa64948a016187ced554d",
+      "request_id": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+      "source_checkpoint": "D457-1104-SILARETH-RIDGE-FORAGERS-FAREWELL-ONWARD-TRAVEL-PENDING-001",
+      "destination_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "event": {
+        "event_id": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+        "accepted": true,
+        "evidence": "D462 day13 triggers remote day1–40, category19 monster. Actual pinned engine execution dynamic-v3 engine54aba765b4de1345922f7bd5cb47dce0222f40c1; v2 engine338e874ebd05813a0ed4e8b0887260436ceed319; catalogue f64380b3d286138358a22557f8cebd8d064677d0; policy e8fa2e59aeddb548d02b28434ca6f47766693f30, context {\"region\":\"Ilvaran Silareth Ridges final homeward approach D462\",\"country\":\"Ilvaran\",\"continent\":\"Orath\",\"worldRefs\":[\"world/politics/geography-seats.md@8c0bbd4ff10f4a4a53a37f42ff73e4941915b30e\",\"D450–454 accepted Ilvaran entry\",\"Fenar-led familiar mountain path to Raukhar's Rest\"],\"habitats\":[\"forest\",\"hill\",\"mountain\"],\"climate\":\"temperate\",\"light\":\"day\",\"water\":\"none\",\"facts\":[\"open_flight\",\"unstable_slope\"],\"admissions\":[],\"population\":[],\"recentFamilies\":[\"social:household_travelers\",\"discovery:natural_formation\",\"social:trade_caravan\",\"social:patrol_veterans\",\"draconian mage|ftd\",\"environment:slope_or_rock\"],\"recentSituations\":[\"travelers share local custom\",\"unusual natural formation\",\"traveling merchants exchange route information\",\"routine patrol\",\"foraging for suitable food\",\"rockfall\"],\"recentThemes\":[\"travelers share local custom\",\"natural_formation\",\"trade information\",\"routine patrol\",\"foraging\",\"rockfall\"]}, audit3809 accounted,196/196 exact eligible reachable. Frozen d281 family face132 range132–134 Giant Spider|MM; situation d12 1–3 stalking/feeding conditional,4–5 hostile attack,6–7 contest feeding territory conditional,8–9 crossing conditional,10–11 defending resting place/young conditional,12 moving away conditional. Actual face10. Fix conditional defensive behavior (not yet hostile), no severity. Grouping fixed before topology: solitary or small cluster of adult giant spiders defending adjacent webs and an egg sac in sheltered wooded mountain ravine; room for at most3 adults, min1/max3 sameFamilyMix=true pairings=[], no other species or colony. Exact variant and source singleton deterministic, topology d6 solo1–3/uniform4–6 face5, uniform form d2 two=1/three=2 face2, support version singleton Giant Spider|MM ×3. Verified exact 2014 MM328 profile upstream ref59e39dfbedd660ddaa044eed05972fe52c1b1f0c blob ea2a16def25116746411fa1de80c346444228759. All Large beasts AC14 HP26 each speed30 climb30 STR14 DEX16 CON12 INT2 WIS11 CHA4 Stealth+7 PP10 blindsight10 darkvision60, spider climb, web sense, web walker; Bite +5 reach5 1d8+3 piercing plus DC11 Con save 2d8 poison (half success; poison reducing to0 stable poisoned1h and paralyzed while so poisoned). Web ranged+5 30/60 restraint, action DC12 Strength check or destroy AC10 HP5 vulnerable fire immune bludgeoning/poison/psychic, recharge5–6. All webs ready, no spent reaction/conditions or surprise. Site fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event. Offscreen review through D46211 includes actual foundry review; residual historical seat/Wayfarer handoff holds remain, no new estate signal assumed. All resources V54/54 AC19 HD8 MP8 Sup4 Psi6 PastLife3 AS/SW/PsiRecovery/Whispers1 each, both stones1/1; C59/59 AC19 HD7 slots4/3/3/1 CD2 helm3/3 attuned; F68/68 AC16 HD7 MP7 Rage4 Shift3 inactive CLIMB40; all LR4/6; purse3539gp0sp1cp, stocks12/16. Four horses. Arden deferred Harrowdelve first; V dice delegated. Owner synchronization backlog prevents overlapping boundary.",
+        "before": "Final approach, daytime encounter pending.",
+        "after": "Three spiders and defensive nest visible, approach decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    }
+  ]
+}

@@ -129,3 +129,16 @@ Two pens each need physical gate lifting (action after latch unlocked); beast ke
 **Threat/rest.** Mage2300 XP+Horror1100=3400base/5100adjusted (Deadly at three-L7 design baseline); do not stage them together by default. Mage alone2300 Medium, Horror1100 Easy, Displacer Beast700 below Easy, Ankheg450 below Easy; security full six975base/1950adjusted if actually assembled, not default. Ward Guard25+Apprentice50+Armor200=275/550; fixed local challenge remains modest. Severe burst, paralysis/poison immunities, construct resistances and concentration matter beyond totals. No forced fight/rest chain; food/rest actual logistics. Spell slots and Fenar adaptation use actual active sheets at encounter, not hypothetical full-resource success. Maintain ledger of every deployment and spent slot after activation.
 
 **Endpoint/reward/knowledge.** Any patients safely returned is partial rescue; all eleven free with agreed care and disabled coercive detention is full station closure even if vault untouched/Corven escapes. Destroying one laboratory without freeing subjects is disruption, not full rescue. Evidence/copies go only to consenting trustee or chosen actual recipient; guarded storage until agreed, no automatic public exposure. Trust1800 gp terms live in OR-VY-W and road packet; no second station bounty or seized research magic item. No shared guilt for every employee. After closure, surviving officials have only actual reports, finite means and real travel; no immediate replacement lab or revenge arc. Regression: direct question yields exact rescue scope; service/window routes work; refusal leaves unaccepted offer; failed check adds disclosed time/risk but paper/witness paths persist; dead Corven preserves originals; early ward evacuation earns milestone; leaving after local victory is final.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D415-SOUD-WESTERN-ALLOCATION-REVIEW-001
+
+Existing internal staff tasked with reconciliation, no new field allocation.
+
+PRIVATE: at her existing logistics command Rhelka reviews the previously withheld discretionary allocation. No corroborating western return has been established to her. Instead of launching a new operation she assigns an existing office staff member to reconcile outstanding internal entries before any new western allocation; keeps the unsupported line closed to further discretionary issue. No named courier, enemy identification, external report receipt, new deployment, quantified expenditure or new authority. This is an actual internal priority decision within her means, not automatic knowledge of V. Next review D42212:00 or actual relevant signal.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0601-0650.json).

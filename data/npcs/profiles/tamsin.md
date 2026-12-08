@@ -26,3 +26,9 @@
 - `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-INVITED-HOUSEHOLDS-AND-WORKERS-ELIGIBILITY-001.json` · `D404-BT-RESIDENT-ELIGIBILITY-CLARIFICATION-001`
 - `data/estate/operational-checkpoint.csv` · `D404-ESTATE-DM-POINTER`
 - `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json` · `D401-BT-NORTH-QUAY-SEASONING-INSPECTION-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D397-404-BLACKTHORN-WEEK-TOUR-INTRODUCTIONS-AND-HOUSEHOLD-001` — Tamsin showed the works. Consenting guests and former companions met during the visit. Knowledge: Only actual attendees have firsthand knowledge. Source: `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json`.
+- `D404-BLACKTHORN-LORDS-CHAMBERS-RESTORATION-PRIORITY-001` — Blackthorn upper-east chambers restoration given priority. Tamsin received the brief including Elara’s preferences. Knowledge: Tamsin, Elara and V know the commission. Later bids and progress require actual reports. Source: `automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-MASTER-CHAMBERS-RESTORATION-PRIORITY-001.json`.

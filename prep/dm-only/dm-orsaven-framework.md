@@ -189,3 +189,16 @@ HISTORICAL INTRODUCTION PREPARATION (Ophira subsequently introduced Day172; do n
 Recurring Warden delivery — ADMIN-WARDEN-20261116-01
 Use DM WARDEN OF TYR t.d8we6otw4l0t for Ruzena Talvik, a recurring character across the overall campaign (ADMIN-WARDEN-SCOPE-20261116-01). UNINTRODUCED. Orsaven offers possible report/referral contacts, not a required debut or permanent home for her story. Independent cases, credible regional travel and later personal meetings can bring her back without tying every case together. Choose one eligible first meeting with actual source, receipt, local recognition and travel; no interruption of the current scene. No fixed Quenwood/syndicate connection or broker-parcel offer. Quiet meetings can contain no quest; maintain her candidate across region changes without forced appearances or automatic pursuit of V.
 Orsaven magic market: prepared dealers, opening lots and future candidates are owned by Magic Shops. Use Dealers and Stock on first market inquiry: https://docs.google.com/spreadsheets/d/1lkUMaoPNaIkSVNbE89i8MzbmbBSOufABrAmXNgEyqnY/edit
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D416-ORSAVEN-ASTRONOMERS-FALL-OFFER-001
+
+Actual assistant reports jam and offers 120gp rescue/containment job; V has not accepted.
+
+At same contract inquiry V meets the informed observatory assistant who seeks outside help after an optical apparatus jam earlier this afternoon D416, not a retrospectively inserted D367/368 incident. Two adult assistants are trapped by loaded safety tethers, conscious with room to talk and water; a protective stone guardian obstructs unsafe manipulation of the apparatus. Assistant knows the observed jam, people, access sketch and authorized patron terms, not the private mechanical resolution/creature stats. Offer 120gp from the two established design-funded research accounts (40gp rescue both,80gp safe containment), two uphill city miles from commercial district; caretaker knows the apparatus. V receives ordinary directions/available safe maintenance stair approach information, not a physical map transfer. They keep bystanders out, can seek other aid; no tightening death clock, forced acceptance or promised rescue. Actual fee and means per prep/dm-only/dm-orsaven-framework.md OR-OS-OR-B and regional reward card. Independent short adventure, no ancestry connection. V uncommitted, no roll, new spend or departure.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0651-0700.json).

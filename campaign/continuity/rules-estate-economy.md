@@ -235,3 +235,16 @@ Opening control: the accepted Day 360 assessment is 36.16 gp income/business plu
 ## D388 estate reconciliation of the Day368 shared-fund order
 
 Hessa Marr administers a shared fund for Silverward Crossing and the Vaishnavi ancestral seat. From receipt of V’s instructions on Day373 she may use available capital and realized receipts for either site, after actual obligations. Record site-specific expenses, assets, earnings and balanced internal allocations. Other estates and third-party assets stay separate. The Exchange accepted V’s 1,000 gp on Day368 and paid Hessa on Day373. The D383 steward report confirms receipt and the three submitted Crown field inspections. See data/estate/operational-checkpoint.csv under D373-HESSA-1000GP-DRAFT-SETTLED-NEWS-D383-001 and D383-PRIORITY-ESTATE-CIRCUIT-THREE-INSPECTIONS-REPORTED-001.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D368-HESSA-SW-AS-SHARED-FUNDS-RULING-001
+
+Hessa's available Silverward and seat funds fully interchangeable under standing mandate; all actual obligations and funding gates remain.
+
+Exact user 'She can mix it, all her coin can be used for both Silverward and the ancestorial seat' overrides ringfencing for these two properties. Actual expenses/revenues separately attributed; no double-counting or authority over other funds.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0351-0400.json).

@@ -1,5 +1,5 @@
 CIRREN — SPELLS & PREPARATION (2014)
-"As of Day229 dawn completed Long Rest (D228-229-CAERETH-FULL-LONG-REST-001): ELEVEN chosen Cleric6 prepared spells (original ten plus Gentle Repose level2 ritual), plus SIX always-prepared Knowledge domain spells. All spell slots restored first4/4, second3/3, third3/3; no Gentle Repose cast. Standing 2014 campaign bans remain."
+Accepted D404 Knowledge Cleric7: 11 existing chosen preparations retained; cap12 after qualifying rest. Eight always-prepared domain spells including Arcane Eye and Confusion. No unchosen twelfth spell. Current slots from Character and event journal: latest D462 4/3/3/1.
 
 SPELL SAVE DC,16,SPELL ATTACK,8
 1ST SLOTS REMAINING,4,2ND SLOTS REMAINING,3,,,3RD SLOTS REMAINING,3
@@ -58,8 +58,8 @@ NOT USABLE / SOURCE DUPLICATES
 Create or Destroy Water,BANNED by campaign setting
 Purify Food and Drink,BANNED by campaign setting
 2024 spells,"Not counted; exported PDF repeats spells in PHB-2024 versions, and lists Searing Orb (DDBD)."
-Preparation limit,"Cleric6 + WIS5 =11 chosen preparations after next qualifying Long Rest, plus six Knowledge Domain spells always prepared; TEN currently selected until changed on rest."
-Spell slots,"Cleric6 (2014): spell slots 4 first,3 second,3 third; current L3 2/3 from Day225 level-up with original Speak with Dead spend preserved. Slots restore on qualifying Long Rest."
+Preparation limit,"Cleric7+WIS5 =12 chosen maximum; eleven actually chosen, eight Knowledge domain spells always prepared. No automatic additional preparation."
+Spell slots,Cleric7 (2014) capacities4/3/3/1; current counters in character event journal.
 Casting timing,2014 bonus-action spell limits apply. Spiritual Weapon is nonconcentration and lasts 1 minute.
 Source note,Cirren.pdf lists many spells with 'O' (not selected prepared); explicitly marked 'P' only for Knowledge Domain.
 3RD-LEVEL SPELLS (CLERIC 5)
@@ -71,3 +71,6 @@ Source note,Cirren.pdf lists many spells with 'O' (not selected prepared); expli
 3,Water Walk,Candidate — first situational preparation swap for water-based travel; not currently prepared,"2014; action, touch up to ten willing creatures, 1 hour; ritual; V/S/M","Standing player preference Day216, not enough chosen-preparation slots to keep all 11 non-domain spells at Cleric5."
 3,Sending,Candidate — NOT prepared; explicitly replaced by Revivify per latest player correction,"2014; action, unlimited distance same plane; V/S/M",Not a prepared priority until player revises or cleric gains further preparation capacity.
 STANDING PRIORITY PREPARATION — DAY216 PLAYER CORRECTION,"11 chosen at Cleric6: Detect Magic, Healing Word, Enhance Ability, Locate Object, Silence, Spiritual Weapon, Zone of Truth, Dispel Magic, Spirit Guardians, Revivify, Gentle Repose. Domain always: Command, Identify, Augury, Suggestion, Nondetection, Speak with Dead. Cantrips: Guidance, Light, Thaumaturgy, Toll the Dead.","Confirmed 11/11 chosen at the Day228→229 full Long Rest, plus six domain spells always prepared. Gentle Repose is prepared in row47; no casting or slot expenditure.",Preparation changes require a qualifying Long Rest; current eleven are already chosen. Water Walk and Sending remain Candidates; no automatic swap or casting.,"No slot expenditure, casting or time advance from spell-preparation record correction; latest user ruling controls."
+4TH-LEVEL DOMAIN SPELLS
+4,Arcane Eye,Always prepared — Knowledge domain,D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001; no cast recorded here
+4,Confusion,Always prepared — Knowledge domain,D404-CIRREN-KNOWLEDGE-CLERIC7-FIXED-HP-001; no cast recorded here

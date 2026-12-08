@@ -28,3 +28,11 @@
 - `automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json` · `D394-MARA-HALEWOOD-SCHOLARLY-COLLABORATION-INTRODUCTION-001`
 - `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json` · `D394-396-MARA-WAYFARER-RESEARCH-PREPARATION-TEAM-QUOTES-001`
 - `automation/recovery/chunks/D390/PLAY-REC-D390-STATION-ANCHOR-RECOVERED-MARA-TRAILHEAD-REUNION-ENCOUNTER-001.json` · `D390-STATION-STUDY-ASSOCIATED-OBJECT-RETURN-MARA-001`
+
+
+## Reconciled accepted developments through Day462
+
+- `D334-CAUL-COURT-COLLECTION-REVIEW-RECOGNITION-SETTLEMENT-OFFER-001` — Caul personally recognized V during the supervised archive review. Knowledge: Individual recognition. Other peers received no report. Source: `automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json`.
+- `D394-MARA-HALEWOOD-SCHOLARLY-COLLABORATION-INTRODUCTION-001` — Mara and Halewood established a scholarly collaboration. Knowledge: Originals remain with Halewood. Source: `automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json`.
+- `D397-MARA-CIRREN-FENAR-FIELD-EXPEDITION-COMMITMENT-001` — Mara leads the survey. Cirren and Fenar volunteered. Huw accepted the scoped advance assignment. Knowledge: Civilian field phase awaits actual clearance. Source: `automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json`.
+- `D405-MARA-SCOPE-DESK-PREPARATION-001` — PRIVATE: during actual D404–407 Caereth stay, Mara reviews her authorized folio copy against the route account she already holds, makes the provisional distinction between exterior documentation and interior work, and chooses not to send civilian crew before Huw's actual return. No novel finding, dispatched crew, new spend or safety certification. Knowledge: Only actual participants/recipients named in exact evidence; no automatic remote delivery. Source: `automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001.json`.

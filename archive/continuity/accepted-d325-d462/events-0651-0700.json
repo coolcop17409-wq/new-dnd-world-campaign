@@ -1,0 +1,1101 @@
+{
+  "scope": "Reconciled accepted-play owning annex. Exact original event IDs/evidence; later explicit corrections supersede only their stated effects. DM-only owner paths remain unrevealed in play.",
+  "events": [
+    {
+      "sequence": 651,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-ASTRONOMERS-FALL-OFFER-001",
+        "accepted": true,
+        "evidence": "At same contract inquiry V meets the informed observatory assistant who seeks outside help after an optical apparatus jam earlier this afternoon D416, not a retrospectively inserted D367/368 incident. Two adult assistants are trapped by loaded safety tethers, conscious with room to talk and water; a protective stone guardian obstructs unsafe manipulation of the apparatus. Assistant knows the observed jam, people, access sketch and authorized patron terms, not the private mechanical resolution/creature stats. Offer 120gp from the two established design-funded research accounts (40gp rescue both,80gp safe containment), two uphill city miles from commercial district; caretaker knows the apparatus. V receives ordinary directions/available safe maintenance stair approach information, not a physical map transfer. They keep bystanders out, can seek other aid; no tightening death clock, forced acceptance or promised rescue. Actual fee and means per prep/dm-only/dm-orsaven-framework.md OR-OS-OR-B and regional reward card. Independent short adventure, no ancestry connection. V uncommitted, no roll, new spend or departure.",
+        "before": "Observatory lead prepared and unintroduced.",
+        "after": "Actual assistant reports jam and offers 120gp rescue/containment job; V has not accepted.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-orsaven-framework.md"
+        ]
+      }
+    },
+    {
+      "sequence": 652,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D416-V-ORSAVEN-WEEK-PARTY-TRAVEL-RESUPPLY-001",
+        "accepted": true,
+        "evidence": "D416~17:15–17:40, explicit resupply order construed as usual ordinary one-week travel reserve for planned reunion with three mortal companions and four horses, not additional project spending or purchase of magical items. V holds zero remaining separate packed mortal-party rations and 3 horse-feed animal-days; companions' separate packed stock exhausted, existing project food/feed stays untouched and independently accountable. Buy 21 ration-person-days ×5sp=10gp5sp and 25 horse-feed animal-days ×5cp=1gp2sp5cp, total11gp7sp5cp=1175cp paid from V personal purse234066cp→232891cp (2328gp9sp1cp). Actual goods received, packed stock 21 ration-days/28 feed-days in V custody, distributed in Bag of Holding and ordinary horse packs within normal carrying limits; no arbitrary precise bag fullness or separate horse supplies transferred to Mara yet. Healthy horse, no extra day's feed allocation (already D416 paid from stock), V Reborn needs no food, no lodging, taxi, horse fee or new purchase. D348/404 accepted 5sp/5cp rates. HP/features unchanged, no rest.",
+        "before": "Purse2340gp6sp6cp, separate rations0, feed3.",
+        "after": "Purse2328gp9sp1cp, separate personal/party reserve rations21 feed28, carried with V; no project stock transfer.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 653,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-SERPENT-DART-BENCH-COMPLETE-INSPECTED-OFFER-001",
+        "accepted": true,
+        "evidence": "After supplies V revisits Breakwater Smithy ~17:55 during ordinary trade; referring smith confirms actual original D367 commission bench-complete D395 as posted D395-ORSAVEN-SERPENT-DART-COMPLETION-REVIEW-001. Due409 retained custody check deterministic: protected customer order, no expiry, no release or adverse cause, no duplicate completion or fresh uncertainty. Original physically retained by specialist via Breakwater, shown for V's inspection; completed piece is ready for actual handover against agreed300gp outstanding, 150gp deposit already paid, total450gp. No new fee or payment authorized by browse, no title transfer or recharge/use. Source The Griffon's Saddlebag Book One p111 and original D216/D367 scope: action primes next hit for up to1min; DC13 CON or +2d8 poison and poisoned1min, once per dawn per source subject to campaign applicable item recharge rules; unique physical dart, no automatic inherited sword/Psychic Blades effect or attunement. No claimed other maker output. V learns readiness now; no automatic delivery. Next actual approval/balance and handover.",
+        "before": "Original reserved order completed D395; V had not learned completion or paid balance.",
+        "after": "V personally learns and inspects ready original, may collect for300gp; no custody/purse change.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "trackers/csv/magic-shops/stock.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 654,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D409-ORSAVEN-MARGIN-SEAL-REVIEW-CLOAK-DISPLACEMENT",
+        "accepted": true,
+        "evidence": "Scoped live resolution of one overdue independent owner review within already elapsed D409, not discovered by V until D416 counter visit. Last verified D388 no change, next409, no prior D409 receipt in stock/events. Existing original owner-authorized open consignment, no hold/order, no actual identified funded buyer, no specific relocation or supplier; no traced local disruption or pressure, exclude unsupported sale/move/replacement. Predeclared 35% change, weights withdrawal2/revised terms1, 5% nearest whole gp; actual visible receipt1ee6611017f8d20534823518bd3bf9a5 d10026 triggers, d3=3 price reduction. Same original cloak, 1 available, 3400→3230gp; no transfer/title change. Next430. D416 actual ordinary Margin & Seal visit about18:15 reconfirms revised quote. Rare attunement, disadvantage on attacks against wearer until damaged (suppressed until start next turn, also if incapacitated/restrained/unable to move), existing cloak layering/attunement separate. No V buy or hold. Actual receipt recorded here pending independent shop posting; no repeat draw by specialist.",
+        "before": "Original cloak lot 1 at3400gp, review due409.",
+        "after": "Original cloak1 at3230gp, next430, current quote told to V.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 655,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D409-ORSAVEN-MARGIN-SEAL-REVIEW-RING-EVASION",
+        "accepted": true,
+        "evidence": "Distinct original Ring of Evasion due409 after unchanged388, same scoped conditions/no existing D409 receipt, open offer/no hold, no identified funded buyer or relocation/supplier. Predeclared 35% and d3 weights as above. Genuine visible batch1ee6611017f8d20534823518bd3bf9a5 d10019 triggers, d3=2 withdrawal; original owner reclaims offer/retains title, same original broker/custodian premises for safekeeping, available1→0; no sale, payout or other transfer. Former3000gp historical only, next444. Broker tells V on D416 contact it is withdrawn. No replacement, V hold or payment. Original roll preserved for later owner reconciliation; no repeat review.",
+        "before": "Original ring available1 at3000gp, due409.",
+        "after": "Withdrawn, available0, next444, V informed.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 656,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D409-ORSAVEN-COMMERCIAL-DISTRICT-ARMS-DEALER-REVIEW",
+        "accepted": true,
+        "evidence": "Separate original Dagger of Venom due409 after unchanged388; verified no D409 receipt, open offer/no hold, no identified funded buyer/receiving dealer/supplier, no local causal modifier. Same predeclared d100≤35, d3 1–2 withdrawal/3 reduction. Actual visible batch1ee6611017f8d20534823518bd3bf9a5 d10015 triggers, d3=3 price reduction 2850×0.95=2707.5 rounded nearest whole gp to2708. Same original, available1, title/custody unchanged, next430. Arms dealer reconfirms current quote D416~18:30. 2014 rare no attunement, +1 to weapon attacks/damage, once per dawn action poison coat up to1min/until hit, DC15 CON or 2d10 poison and poisoned1min. Applies only to physical dagger, not automatic effect transfer. No purchase or hold. Actual review receipt held here pending owner posting.",
+        "before": "Original dagger1 at2850gp due409.",
+        "after": "Original dagger1 at2708gp, next430, quoted to V.",
+        "owner_paths": [
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/dealers.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 657,
+      "chunk_index": 487,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json",
+      "source_blob": "d61183c7a99a439131dca0899f31996a8f3d8d0d",
+      "request_id": "PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001",
+      "source_checkpoint": "D416-1640-ORSAVEN-ROYAL-ARRIVAL-CIRCLE-KNACK-ORDER-CORRECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-OLD-ARCH-IMMOVABLE-ROD-CONDITIONAL-OFFER-001",
+        "accepted": true,
+        "evidence": "During ordinary commercial browse ~18:50 V asks at established prepared Old Arch Scaffold Yard before workmen finish. Forewoman owns a single working Immovable Rod, last review399 unchanged next436; offers conditional sale for300gp plus a tested replacement brace capable of the yard's narrow-span work. No new outright stock or accepted replacement, price not a ready cash-only sale. 2014 DMG Immovable Rod, action button locks in place, supports up to8000lb, no attunement; no use, test, quote for brace, purchase, hold or commitment. V hears this condition in actual contact. All ordinary checks complete ~19:00 D416; no night or material time past Caul's next D41620:30. No claimed additional market reviews or rest. All other scene/quest/NPC/character state unchanged.",
+        "before": "Prepared working tool/conditional sale not yet shown to V.",
+        "after": "V learns conditional300gp+replacement offer; no commitment.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/dealers.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 658,
+      "chunk_index": 488,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-V-SERPENT-DART-COLLECTED-BALANCE-300GP-001.json",
+      "source_blob": "48c2596e079db0ebcb6466c2a58cf96a9517f6d5",
+      "request_id": "PLAY-REC-D416-V-SERPENT-DART-COLLECTED-BALANCE-300GP-001",
+      "source_checkpoint": "D416-1900-ORSAVEN-QUESTS-RESUPPLY-MAGIC-OFFERS-V-DECISION-001",
+      "destination_checkpoint": "D416-1915-ORSAVEN-SERPENT-DART-FULLY-PAID-COLLECTED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-SERPENT-DART-COMPLETED-DELIVERED-001",
+        "accepted": true,
+        "evidence": "Exact V response 'yes' to the immediately preceding explicit question 'Would you like to collect your Serpent Dart for the remaining 300 gp?' authorizes only agreed original commission balance and collection. D416~19:00–19:15 Orsaven commercial district, V returns to the established Breakwater Smithy from nearby trade counters; existing referring smith honors the earlier same-evening inspected original and completes ordinary agreed handover without additional fee. Same unique original lot ORS-D367-SERPENT-DART-COMMISSION-01, accepted D367 450gp total, 150gp deposit already paid, completed D395 and physically inspected D416; V pays remaining300gp once from personal purse232891cp→202891cp=2028gp9sp1cp. Original maker-held reserved quantity1→0, title and physical custody pass to V, total450gp fully paid, outstanding0, commission closed. No new piece, replacement order, duplicate deposit, market hold, test consuming charge, poison activation, attunement change, equipment swap or automatic transfer of its enchantment to inherited sword/Psychic Blades. Existing source Saddlebag Book One p111 and prior accepted inquiry control item mechanics; no new property invented. Healthy horse and 21 ration-days/28 feed-days retained, helm3/3, V HP54/54 AC19 Sup3/4 Psi5/6 PastLife3/3 MP8/8 HD8/8 other features unchanged, LR2/6, Tamsin0/1 Meret1/1. D416~19:15 V at Breakwater counter, next action open; both new local contracts unaccepted and Briar Lodge conditional undertaking unchanged. No material time advance beyond next due Caul D41620:30 scheme review. Existing earlier owner sync backlog remains; do not claim owner posting or submit an overlapping boundary.",
+        "before": "Original reserved maker lot1, outstanding300gp, V purse2328gp9sp1cp, V not in possession.",
+        "after": "Original maker lot0, outstanding0, V holds dart, purse2028gp9sp1cp, fully paid and closed.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "trackers/csv/magic-shops/stock.csv",
+          "trackers/csv/magic-shops/events.csv",
+          "trackers/csv/magic-shops/dealers.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 659,
+      "chunk_index": 489,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-ASTRONOMERS-FALL-RESCUE-ARRIVAL-001.json",
+      "source_blob": "bc068fc24dbd76f94de7aedf7a8d9f132a9aeccd",
+      "request_id": "PLAY-REC-D416-ORSAVEN-ASTRONOMERS-FALL-RESCUE-ARRIVAL-001",
+      "source_checkpoint": "D416-1915-ORSAVEN-SERPENT-DART-FULLY-PAID-COLLECTED-V-DECISION-001",
+      "destination_checkpoint": "D416-2000-ORSAVEN-OBSERVATORY-EXTERIOR-RESCUE-APPROACH-V-DECISION-001",
+      "event": {
+        "event_id": "D416-ORSAVEN-ASTRONOMERS-FALL-RESCUE-UNDERTAKEN-ARRIVAL-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Let’s try to save the assistants from the stone guardian'. V chooses to pursue the already offered Astronomer's Fall rescue, accepting the rescue objective and existing 40gp milestone for safely freeing both assistants within the offered120gp (remaining80gp for safe containment remains available, not a compulsory repair). Leaves Breakwater at D416~19:15, travels ordinary two city miles uphill about40min, arrives observatory ~19:55; ordinary city movement no random travel check, no fee or other purchase. Familiar healthy horse led on ordinary city streets and secured at exterior entrance by staff with V's routine travel authority; no new feed or paid stabling. B-S seeking-help assistant and B-W caretaker actually meet V at safe public exterior entry/stair foot; show existing site sketch and report two colleagues caught in loaded safety tethers after afternoon optical carriage jam, both alive conscious and uninjured on sound archive-side floor, able to speak, no automatic worsening. Guardian is between main entry and sealed lens box, reacts to attempted movement of box (witnessed warning arm), has not attacked those leaving. Caretaker knows maintenance routine: both archive-side bypass levers must be pulled together to take tension off belts, then belts can be released; offers willing assistance, states exterior intact maintenance stairs reach the archive without entering guardian's chamber. Staff kept apparatus untouched rather than risk moving live load; no new hazard or artificial obstacle. He can explain the authorized halt instruction if relevant, no action on apparatus taken yet. V can choose safe stair with caretaker and coordinated levers, go by public entry, inspect, or another method; no forced combat or specific V approach, no new clue beyond informed staff observations/instructions, no automatic treasure. Current time ~20:00 before Caul D41620:30 review, no rest/clock cross requiring NPC review. Pinned prep dm-orsaven-framework.md @8c3d4253bab924cabf0cab105e21be1f02a9c1cd OR-OS-OR-B. DM PRIVATE tactical packet: one Stone Defender MTF126 AC16 HP52 speed30 at (0,55) before lens carriage(0,60); entrance20x20(0,0), north corridor30ft, chamber40x40(0,50), pillars at ±10,50, archive20x30(0,100), closed intervening wood door total cover, external intact stair enters west(-30,100), ground30ft below archive; two assistants at ±5,95, two levers ±5,85. Evening lanterns30ft bright/30dim as existing rooms; actual darkness beyond; no automatic surprise. Guardian guards lens, not bystanders; ordinary paired lever operation with two willing actors or secured rope needs no roll outside combat; actual ten-minute inspection optional shorten Investigation13; forcing live drive DEX13/2d6 bludgeoning half, no action yet. Rescue is feasible without fight; no alteration to roster or hazards. No paid reward, spending, rest, initiative, attack, item use, spell, teleport, resources or other quest change. V alone, companions still Wayfarer. Await chosen approach at observatory exterior.",
+        "before": "D416 19:15 Breakwater, offered rescue unaccepted.",
+        "after": "D416 20:00 observatory exterior, rescue undertaken, concrete safe approach offered; no rescue or earned payment yet.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 660,
+      "chunk_index": 490,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-OBSERVATORY-CARETAKER-CONTAINMENT-INSTRUCTION-001.json",
+      "source_blob": "67a90e52a4479954a3bb812dcab0dd18ca062ca0",
+      "request_id": "PLAY-REC-D416-OBSERVATORY-CARETAKER-CONTAINMENT-INSTRUCTION-001",
+      "source_checkpoint": "D416-2000-ORSAVEN-OBSERVATORY-EXTERIOR-RESCUE-APPROACH-V-DECISION-001",
+      "destination_checkpoint": "D416-2000-ORSAVEN-OBSERVATORY-CONTAINMENT-PROCEDURE-KNOWN-V-DECISION-001",
+      "event": {
+        "event_id": "D416-OBSERVATORY-CARETAKER-CONTAINMENT-INSTRUCTION-001",
+        "accepted": true,
+        "evidence": "Exact V asks 'How do we contain the apparatus?' At D416~20:00 observatory exterior, caretaker explains ordinary maintenance procedure within his established knowledge: reach archive-side brake via intact exterior maintenance stairs, coordinate both bypass levers together to unload the safety tethers, release both assistants, immobilize stationary carriage by securing the mechanical drive/brake in its pinned safe position and isolate the drive so the lens box cannot move inadvertently. With both bypass indicators closed and carriage stationary, audible authorized maintenance instruction in Common is 'Lens at rest; maintenance witnessed.' Guardian pauses its box-protection intervention when those conditions are satisfied, but does not cease functioning permanently; moving the box without authorization or attacking it may resume defense. Caretaker offers to operate one lever and assist ordinary safe shutdown; no need to destroy guardian or fix experiment. Mark safe access and have authorized caretaker/patrons verify isolated apparatus for additional80gp; rescue40gp separate. This discloses practical maintenance knowledge from existing source dm-orsaven-framework.md @8c3d4253bab924cabf0cab105e21be1f02a9c1cd OR-OS-OR-B, no secret stat block or unearned diagnosis of exact bent linkage. No specific V approach, movement, check, combat, order, expenditure, payment, rescue, time advance, resource change or completed shutdown; remain exterior with staff and healthy horse. Await player method.",
+        "before": "V knows rescue route and paired levers, asks how containment works.",
+        "after": "Maintenance shutdown steps and guardian pause instruction known; V has not attempted them.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 661,
+      "chunk_index": 491,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-OBSERVATORY-EXTERIOR-STAIR-ASSISTANTS-RESCUED-001.json",
+      "source_blob": "0552a5ffb851ebf896d0ece39fac58b38291b562",
+      "request_id": "PLAY-REC-D416-OBSERVATORY-EXTERIOR-STAIR-ASSISTANTS-RESCUED-001",
+      "source_checkpoint": "D416-2000-ORSAVEN-OBSERVATORY-CONTAINMENT-PROCEDURE-KNOWN-V-DECISION-001",
+      "destination_checkpoint": "D416-2012-ORSAVEN-OBSERVATORY-ASSISTANTS-RESCUED-PAID-CONTAINMENT-DECISION-001",
+      "event": {
+        "event_id": "D416-OBSERVATORY-GUARDIAN-PRESERVATION-DIALOGUE-001",
+        "accepted": true,
+        "evidence": "Preserve intervening played dialogue since prior recovery: V asked 'What is this guardian?' and caretaker identified the existing Stone Defender, explained commissioned protection of valuable instruments, no hostility unless its assigned objective threatened. V then asked 'I am assuming you want it in tact'; caretaker said preserving the expensive faithful guardian was strongly preferred but human lives take precedence. No new action, roll, expenditure, feature use or time skip from those exchanges.",
+        "before": "Caretaker has explained containment.",
+        "after": "Guardian identity and caretaker preference for preservation clarified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 662,
+      "chunk_index": 491,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-OBSERVATORY-EXTERIOR-STAIR-ASSISTANTS-RESCUED-001.json",
+      "source_blob": "0552a5ffb851ebf896d0ece39fac58b38291b562",
+      "request_id": "PLAY-REC-D416-OBSERVATORY-EXTERIOR-STAIR-ASSISTANTS-RESCUED-001",
+      "source_checkpoint": "D416-2000-ORSAVEN-OBSERVATORY-CONTAINMENT-PROCEDURE-KNOWN-V-DECISION-001",
+      "destination_checkpoint": "D416-2012-ORSAVEN-OBSERVATORY-ASSISTANTS-RESCUED-PAID-CONTAINMENT-DECISION-001",
+      "event": {
+        "event_id": "D416-OBSERVATORY-TWO-ASSISTANTS-RESCUED-40GP-PAID-001",
+        "accepted": true,
+        "evidence": "Exact V action 'Sigh ok let’s go up the stairs to release your assistants'. D416~20:00–20:12, V and willing caretaker take the intact exterior maintenance stairs, reaching archive without traversing guardian chamber. Existing closed intervening door affords separation. Both trapped adults alive, conscious and on sound floor; lantern illumination adequate. Caretaker points out marked bypass levers, takes one, V operates the other simultaneously on his count; outside combat ordinary deliberate coordinated actions unload both safety tethers without roll under pinned OR-OS-OR-B procedure. Both adults release their own buckles and willingly withdraw down intact exterior stairs, assisted by staff. Both now physically safe outside, uninjured, no damage to guardian or lens, no initiative, item/limited feature spent or unauthorized V speech. Stone Defender remains uninjured on its original lens-protection duty; no new opposition. Caretaker secures access to archive/entry against casual interference, verifies both staff rescued under research patrons' actual authorized milestone arrangement and pays V 40gp from the already fixed 120gp research account pool; 20gp charged to each of two 60gp authorized contributions, remaining80gp reserved for actual safe containment. V personal purse202891cp→206891cp (2068gp9sp1cp), no separate party split yet. Rescue milestone completed and paid once, no retroactive extra fee. Bypass has taken tension off belts; carriage/drive still requires final safe pinning and isolation/verification, so additional80gp not earned or paid. Caretaker asks if V will assist with final shutdown rather than leave now; explains no combat needed, may decline. V at exterior stair foot with caretaker, freed assistants and healthy horse; no rest, HP/resources/custody changes besides 40gp. Time ~D41620:12, before D41620:30 Caul review; no other offscreen time or player choices asserted. Pinned prep dm-orsaven-framework.md @8c3d4253bab924cabf0cab105e21be1f02a9c1cd OR-OS-OR-B.",
+        "before": "Two assistants trapped but alive; rescue40gp unpaid, V purse2028gp9sp1cp.",
+        "after": "Both assistants safely freed, 40gp paid once, purse2068gp9sp1cp; guardian intact, containment80gp pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 663,
+      "chunk_index": 492,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-OBSERVATORY-CONTAINMENT-COMPLETE-80GP-PAID-001.json",
+      "source_blob": "0e451e75e549a3b7bcf4b2423f303b04d9b22253",
+      "request_id": "PLAY-REC-D416-OBSERVATORY-CONTAINMENT-COMPLETE-80GP-PAID-001",
+      "source_checkpoint": "D416-2012-ORSAVEN-OBSERVATORY-ASSISTANTS-RESCUED-PAID-CONTAINMENT-DECISION-001",
+      "destination_checkpoint": "D416-2024-ORSAVEN-OBSERVATORY-CONTAINMENT-COMPLETE-PAID-V-DECISION-001",
+      "event": {
+        "event_id": "D416-OBSERVATORY-SAFE-CONTAINMENT-COMPLETE-80GP-PAID-001",
+        "accepted": true,
+        "evidence": "Exact V instruction 'Go and do it' accepts caretaker's immediately preceding explained final containment procedure and remaining 80gp milestone, not any repair/recommission, acquisition or unrelated task. D416~20:12–20:24 V and willing caretaker return by intact exterior stair to archive-side brake, verify paired bypass indicators remain closed and carriage stationary; following established safe shutdown method they insert locking pin and mechanically disengage/isolate drive, without shifting lens box or restoring tension. Caretaker audibly issues authorized ordinary Common instruction 'Lens at rest; maintenance witnessed' while stationary and both indicators closed, Stone Defender pauses intervention as established; remains intact, active for future assigned protection, not transferred or disabled forever. Caretaker checks secured pin and isolated drive, marks access and accepts verified safe shutdown on behalf of existing patrons. No damage or uncertain task, no attack, extra guardian, item/feature/charge use, or roll. Both assistants remain safely outside uninjured. Pays remaining80gp from reserved two research accounts (40gp each, prior20gp each for rescue), full120gp earned and received once, balance0; V purse206891cp→214891cp=2148gp9sp1cp. Astronomer's Fall complete with independent local closure; no obligatory sequel or repair contract, ownership transfer or further reward. V returns to exterior with healthy horse, ~D41620:24 before next D41620:30 Caul review. All other resources unchanged HP54/54 AC19 HD8/8 MP8/8 Sup3/4 Psi5/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1/1 helm3/3 LR2/6, rations21/feed28, Tamsin0/1 Meret1/1, known anchors unchanged. Wychstone unaccepted, conditional Briar Lodge undertaking pending funding; companions at Wayfarer. DM recognizes rescue and final containment were an exceptionally easy technical task given existing safe procedure; preserve success and agreed reward, do not manufacture further difficulty. Existing owner synchronization backlog prevents safe overlapping boundary submission until reconciled; immutable recovery records exact completed quest and financial delta.",
+        "before": "Rescue complete40gp paid, apparatus final isolation pending, purse2068gp9sp1cp.",
+        "after": "Safe containment verified, 80gp final payment, full120gp earned, quest closed, purse2148gp9sp1cp.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 664,
+      "chunk_index": 493,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-V-WAYFARER-STATION-TELEPORT-REUNION-001.json",
+      "source_blob": "d0de7217e369cb75be825dc69f13545d5904987b",
+      "request_id": "PLAY-REC-D416-V-WAYFARER-STATION-TELEPORT-REUNION-001",
+      "source_checkpoint": "D416-2024-ORSAVEN-OBSERVATORY-CONTAINMENT-COMPLETE-PAID-V-DECISION-001",
+      "destination_checkpoint": "D416-2026-WAYFARER-STATION-EXTERIOR-PARTY-REUNION-V-DECISION-001",
+      "event": {
+        "event_id": "D416-V-WAYFARER-STATION-TELEPORT-REUNION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Teleport to Waystation' elects a return to the Lost Wayfarer's Station exterior, where Mara, Cirren and Fenar are known to be undertaking the actual project. D416~20:24–20:26 from safe observatory exterior, V gathers familiar willing riding horse within10ft and carries existing portable belongings/supplies, no carriage or extra object target; routine transport of his own horse is consistent with prior actual D407/D410 casts. V uses attuned Helm of Teleportation one charge and the genuine detached bronze sighting tube removed D390 from Station western wayhouse apron (expiry D570, still valid), targeting previously visited intact west apron beside exterior wayhouse A, not an unverified chamber. Actual user-visible Python secrets batch 336a2f8f60053b57e2763a1722101c50, d100 face65, 01–100 associated-object on target. V and horse arrive safely; helm3→2/3. The existing expedition's ordinary exterior watch recognizes V from prior actual work and directs him to companions' camp; no hostile contact, new access, combat or automatic transfer of supplies. Mara, Cirren and Fenar all physically present, healthy and independently welcome V. Actual local Mara report: 13 hired personnel have been present since D410; Gethin's D414 bounded assessment allowed placement of light survey equipment on the previously cleared dry work surface; Mara and crew are recording accessible rooms, bearings and physical features, not opening dangerous excluded deeper areas or claiming a historical breakthrough. She says existing project provisioning sustained companions as their separate packed ration/feed stock ran out and additional supplies have been requested through established roadhead channels; no supplier assent or delivery as yet. D416 ordinary daytime shift finishes by actual evening reunion, 25gp already contracted duty wage accrues once, unpaid200→225gp; existing gross project cash745.30, delivered supplies153.30 payable, project rations168/feed66 as previously allocated for D416, requisition24 ration-days/42 feed-days still pending; no second daily consumption or debit. No material project change other than ordinary shift closure; next scoped check D41709:00. V's three other horses already delivered D410 and remain healthy at site; four own horses now reunited, six hired animals remain separate. Standing anchor exchange: V retains existing valid bronze tube until a genuinely detached suitable alternate is identified and exchanged by authorized site custodian; Mara can check available detached/spare tubes during this visit, no invented alternate or dismantling intact instruments; no refresh until actual physical departure with verified replacement. No new V decision about supplies transfer, party departure, separate adventure, expenditure, or rest. V HP54/54 AC19 HD8/8 MP8/8 Sup3/4 Psi5/6 PastLife3/3 AS/SW/PsiRecovery/Whispers1/1, helm2/3, LR2/6 (no additional night and no wilderness-day activity prior to this evening arrival), purse2148gp9sp1cp, separate packed ration21/feed28 with V, horse healthy, stones Tamsin0/1 Meret1/1. C Cleric7 HP59/59 AC19 HD7/7 slots4/3/3/1 CD2/2, F Beast Barbarian7 HP68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 THP0, both wilderness LR3/6, no extra rest. Exact pending action at exterior camp, D416~20:26 before D41620:30 Caul review. No remote news of Caul funding, additional offscreen scheme review due time not crossed. Existing owner sync backlog remains.",
+        "before": "D416 20:24 Orsaven observatory exterior, helm3/3, one horse with V, party at Station.",
+        "after": "D416 20:26 Station west apron camp, V+horse safe, helm2/3, companions reunited and local survey report heard; current tube retained, no other V expenditure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/inventory.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 665,
+      "chunk_index": 494,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-COMPANIONS-ORSAVEN-WITCH-COMMISSION-BRIEF-001.json",
+      "source_blob": "441b3cfb18f51d5ca594c38a9d82b316315223fc",
+      "request_id": "PLAY-REC-D416-WAYFARER-COMPANIONS-ORSAVEN-WITCH-COMMISSION-BRIEF-001",
+      "source_checkpoint": "D416-2026-WAYFARER-STATION-EXTERIOR-PARTY-REUNION-V-DECISION-001",
+      "destination_checkpoint": "D416-2028-WAYFARER-CAMP-ORSAVEN-WITCH-JOB-BRIEF-V-DECISION-001",
+      "event": {
+        "event_id": "D416-WAYFARER-COMPANIONS-ORSAVEN-WITCH-JOB-BRIEF-001",
+        "accepted": true,
+        "evidence": "Exact V tells companions 'Well I have the anchor teleportation circle for Orsaven, saved some assistants, and got us a job clearing out some witches for Lady Caul. Once we are done here of course'. At existing camp reunion D416~20:26–20:28, Mara welcomes the news of the permanent Orsaven destination and appreciates V intends to let her existing field phase finish; notes the planned D428 end of current field phase, not a guarantee of final research or deed. Fenar is independently enthusiastic about facing dangerous witches after the survey and expresses willingness in principle, not a completed trip or unqualified dangerous commitment. Cirren is interested but asks what Lady Caul actually knows about the witches and why they need to be dealt with; he knows only V's brief, not Mother Gorse's name, location, captive allegations, coven composition, negotiations or 1400gp conditional quote until V shares them. Mara remains director of the independent project, no new assignment or supply transfer. No roll, expenditure, new arrival, rest, significant time skip, new contract or departure. V next speech/decision at same camp. Caul D41620:30 review not yet crossed; next Wayfarer review D41709:00. All counters unchanged.",
+        "before": "Mara asks what V has been doing; companions unaware of these recent actions.",
+        "after": "Companions informed of limited facts V chose to share; ask about witches; no itinerary commitment or new action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 666,
+      "chunk_index": 495,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-COMPANIONS-BRIAR-LODGE-EXPLANATION-001.json",
+      "source_blob": "94bc5b7a9568ea00c43af876a89ddeee8149f41c",
+      "request_id": "PLAY-REC-D416-WAYFARER-COMPANIONS-BRIAR-LODGE-EXPLANATION-001",
+      "source_checkpoint": "D416-2028-WAYFARER-CAMP-ORSAVEN-WITCH-JOB-BRIEF-V-DECISION-001",
+      "destination_checkpoint": "D416-2029-WAYFARER-CAMP-BRIAR-LODGE-TERMS-EXPLAINED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-WAYFARER-BRIAR-LODGE-DETAILS-COMPANION-DISCUSSION-001",
+        "accepted": true,
+        "evidence": "Exact player 'Explain' in response to Cirren's question authorizes V to relay the actual known Briar Lodge facts and commission terms, not hidden DM truth or unrelated intimate confidences. V recounts Ysendre's account of Mother Gorse and two other witches at an old hunting lodge approximately eight rough hill-path miles from Caul manor; former noninterference bargain, Caul's firsthand past observation of one man held against his will for unpaid demands, her admission of tolerating it, and uncertainty about present conditions or victims. V explains the intended investigation, liberation of actual unwilling captives and durable end to predatory practices, not assassination for rivalry or transfer of people to Caul. Negotiated provisional whole-party 1400gp fee (350 investigation/liberation or verified absence, 1050 durable resolution), subject to Caul's verification of private lawful discretionary funds after obligations/restitution; no advance or guarantee. Companions learn only this attributed testimony, terms and intended timing after current survey. Cirren distinguishes Caul's testimony from current proof, is willing in principle to investigate and help free any captives; Fenar independently agrees in principle to confront the threat, prefers not to give witches time to work their magic, no tactical action yet. Mara supports finishing current field phase and agrees they should assess actual circumstances on arrival; no forced travel or fixed future individual attendance, no binding payment split, new contract, disclosure to enemies, advancement of project, rest, resources or expenses. Brief fireside explanation at ~D41620:29; next decision open, Caul D41620:30 review not yet crossed. All existing counters unchanged, V HP54/54 AC19 MP8/8 HD8/8 Sup3/4 Psi5/6 PastLife3/3 helm2/3 LR2/6 purse2148gp9sp1cp; C/F full LR3/6, rations21/feed28 separately held by V, project unchanged. No new roll. Existing recovery backlog remains.",
+        "before": "Companions know only V has a prospective witch job; Cirren asks details.",
+        "after": "Companions know actual attributed facts, provisional terms and intent; no new commitment or departure.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 667,
+      "chunk_index": 496,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-MARA-UPPER-SURVEY-REQUEST-001.json",
+      "source_blob": "92736b1f6d324fdc051a510d4b9814b2d4f5cf96",
+      "request_id": "PLAY-REC-D416-WAYFARER-MARA-UPPER-SURVEY-REQUEST-001",
+      "source_checkpoint": "D416-2029-WAYFARER-CAMP-BRIAR-LODGE-TERMS-EXPLAINED-V-DECISION-001",
+      "destination_checkpoint": "D416-2029-WAYFARER-MARA-UPPER-SURVEY-REQUEST-V-DECISION-001",
+      "event": {
+        "event_id": "D416-MARA-REQUESTS-UPPER-COLONNADE-RECONNAISSANCE-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Whatever I can help with Mara. Tell me.' Mara receives the voluntary offer warmly, then raises a concrete optional field objective within existing independent survey interests: the upper Bridge of Horizons/colonnade B remains excluded from civilian use despite safe lower access to D; a gap of ten feet in the deck, a lower shelf with two stairs, and the earlier phase-spider encounter are established physical facts. One spider was killed, the other escaped in actual earlier play; its current presence or location is unknown to Mara/V, no returned monster or new roster inferred. Mara and Dagna want a firsthand defensible survey of the upper colonnade, horizon marks, old rail alignment and intact sightlines across the fault to complement accessible archive documentation, not a repeat of the recovered band/folio or a guaranteed major discovery. Existing lower path permits access from D's east-side connecting corridor if inspected and feasible; existing west approach and lower shelf remain alternative routes. Gethin wants to know whether an upper observation point and retreat/access route can actually be used safely before sending surveyors, not a promise to rebuild or cross damaged bridge. Mara asks V to accompany willing Cirren/Fenar in an initial reconnaissance of upper approach/colonnade in daylight tomorrow if V chooses; check for residual actual dangers and inspect useful observation points, then decide how to make access usable or keep excluded. She will not send civilian crew into uncleared ground, nor ask V to perform routine surveying or automatically spend money. V can choose approach, negotiate different help or defer; no departure, actual assessment, new discovery, route clearance, anchor exchange, hazard, encounter, rest or advance across D41620:30 due scheme review in this brief exchange (~20:29). G1/G2 for a bounded genuine optional reconnaissance/scientific-access objective grounded in original fixed geometry, unknown surviving creature whereabouts and actual needs, not a new full adventure; G3 needs actual light, positions and surviving-condition source at approach. No guarantee of combat, final deed, ancestral clue, extra reward or new enemy. All resources, project finances and pending D41709:00 work check unchanged. Source prep/dm-only/dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8 section4 B/D and D407 bounded clearance handoff. Prior party knowledge and V agency preserved.",
+        "before": "V offers to assist ongoing expedition, no new task selected.",
+        "after": "Mara offers concrete upper survey access objective for next daylight; V choice pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 668,
+      "chunk_index": 497,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-NIGHT-UPPER-COLONNADE-APPROACH-001.json",
+      "source_blob": "320214efad9a98ea30534626001769575026982f",
+      "request_id": "PLAY-REC-D416-WAYFARER-NIGHT-UPPER-COLONNADE-APPROACH-001",
+      "source_checkpoint": "D416-2029-WAYFARER-MARA-UPPER-SURVEY-REQUEST-V-DECISION-001",
+      "destination_checkpoint": "D416-2038-WAYFARER-UPPER-COLONNADE-EAST-DOOR-NIGHT-V-DECISION-001",
+      "event": {
+        "event_id": "D416-CAUL-ACCOUNTABILITY-FUNDING-REVIEW-001",
+        "accepted": true,
+        "evidence": "PRIVATE D41620:30: Ysendre and her castellan independently review the existing household/accountability instructions and her provisional 1400gp Briar Lodge commission. She directs that any proposed commission funds be separated from disputed tribute/property, required household obligations and restitution liabilities; castellan is to substantiate a genuinely available discretionary amount before confirming the agreed quote. This is a real prioritization/record-review decision within her own household, not a claim that a specified reserve exists, a new payment, treasury transfer, exact captive count, completed release, signed healer agreement, or a reply from either peer. No news transmitted to V; no additional V cost. Next review D42020:30 or actual manor-accounts/donor-contact signal. Existing lawful funding verification remains open.",
+        "before": "Previous accountability directives and contingent commission funding unverified.",
+        "after": "Household directed to verify lawful unencumbered means, no confirmed amount or new transfer.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "data/npcs/schemes.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 669,
+      "chunk_index": 497,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-NIGHT-UPPER-COLONNADE-APPROACH-001.json",
+      "source_blob": "320214efad9a98ea30534626001769575026982f",
+      "request_id": "PLAY-REC-D416-WAYFARER-NIGHT-UPPER-COLONNADE-APPROACH-001",
+      "source_checkpoint": "D416-2029-WAYFARER-MARA-UPPER-SURVEY-REQUEST-V-DECISION-001",
+      "destination_checkpoint": "D416-2038-WAYFARER-UPPER-COLONNADE-EAST-DOOR-NIGHT-V-DECISION-001",
+      "event": {
+        "event_id": "D416-WAYFARER-UPPER-COLONNADE-NIGHT-APPROACH-001",
+        "accepted": true,
+        "evidence": "Exact V 'Great, we can do it now! More time for you to do your smart things.' V accepts Mara's bounded upper reconnaissance, specifically tonight rather than proposed daylight tomorrow. Mara appreciates the gesture but cautions that nighttime won't supply distant daylight bearings; stays exterior with crew, notes, and healthy horses under current protection. Cirren and Fenar willingly accompany V. Use Cirren's immediately preceding proposed archive-side approach as ordinary companion-led route to the safe threshold; no forced dangerous entry or player speech. Cirren uses known Light cantrip on his shield (20ft bright+20ft dim, 1h, no slot/concentration; current D416~20:32 cast, expires ~21:32), the party traverses established marked 180ft southern path A→C, dry ledges above isolated sump, enclosed60ft C→D stair and cleared archive workroom, then the previously known30ft covered B-D corridor to the east end of Bridge B. No entry into sump/freight or change to cleared/uncleared areas; actual guardian destroyed, no resurrection. Reach B archive door threshold ~D41620:38; door opened carefully for observation, V at(100,20,z20), Cirren(105,20,z20) corridor edge with light, Fenar(100,25,z20) adjacent at entrance; no exposed lip, new roll, damage, hostile contact or combat initiative. Night darkness, shield light gives near 20ft bright and next20ft dim subject to walls/angles; cannot certify distant deck, support masonry below or far observation points from threshold. Original B layout x40–100 east deck, gap x30–40 across walkway, west x0–30, z20 over rubble; east stair(85,5) to southern shelf y0–5, west stair(15,5); buttress(65,30), existing partial parapets, visible old weathered webs in reachable light, old rail/stonework and prior sightline markings, no novel clue. P2 dead, P1 last recorded retreat D389 Ethereal to(130,20,z15), exact present location unknown to party; no new automatic encounter, attack, respawn, fresh evidence of spider occupation or forced discovery. Private scope decision before further approach: no P1 contact in corridor or immediate lit threshold, retain unresolved location beyond current observation; no guarantee no creature in unobserved area. Actual known hazards/terrain from prep/dm-only/dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8, D389 R4 and D407 clearance. Fenar volunteers to examine the underside from the existing east stair while Cirren can support careful structural/sign inspection from deck; V can choose how to deploy, pursue evidence of escaped spider, inspect deck/markings, or direct different plan; neither ally starts hazardous separation before V's plan. Gethin can assess any documented access later; no full structural certification from casual glance or invented shortcut. No further movement, probe or action by V beyond approach; no new limited resource, rest, expense, research result, anchor refresh, transfer or supplies consumption. All existing counters unchanged including V LR2/6 (at-will cantrip, no damage/significant expenditure on this reconnaissance yet), C/F LR3/6, V54/54 AC19 HD8/8 MP8/8 Sup3/4 Psi5/6 PastLife3/3 helm2/3 purse2148gp9sp1cp, C59/59 full slots4/3/3/1 CD2/2, F68/68 full Rage4/4 Shift3/3 MP7/7, four horses healthy camp, project cash745.30, unpaid wages225 and supplies153.30, rations168/feed66, separate V21/28. Next V choice at threshold. Caul review due20:30 resolved privately in same chunk.",
+        "before": "D41620:29 camp, optional reconnaissance not yet undertaken.",
+        "after": "D41620:38 three PCs at east doorway, actual Light active, no danger engaged; method pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 670,
+      "chunk_index": 498,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-UPPER-BRIDGE-RECON-PHASE-SPIDER-DEFEATED-001.json",
+      "source_blob": "5250d43199ba2867f1d977286cc697cd8df326b3",
+      "request_id": "PLAY-REC-D416-WAYFARER-UPPER-BRIDGE-RECON-PHASE-SPIDER-DEFEATED-001",
+      "source_checkpoint": "D416-2038-WAYFARER-UPPER-COLONNADE-EAST-DOOR-NIGHT-V-DECISION-001",
+      "destination_checkpoint": "D416-2045-WAYFARER-UPPER-EAST-DECK-SPIDER-DEFEATED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-WAYFARER-BOUND-EAST-DECK-OBSERVATION-RECON-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Fenar go ahead, Cirren and I can inspect in the meantime'. D416~20:38–20:44, V authorizes Fenar's offered underside inspection and works with Cirren on upper masonry/sightline assessment. No invented V speech, limited feature expenditure or split beyond exact order. V and Cirren examine visible east deck from near archive access at (90,20,z20)/(95,20,z20). Cirren leads with V's meaningful Help and his own at-will Guidance (ends after check); predeclared Investigation DC14, adv+7+d4. Genuine visible receipt 66cc1115a832a9450e31b2123c9d6ebb faces1,9 keep9 +7+4=20 success. They identify a promising bounded observation point on intact east deck nearest archive door, surviving sightline markings, apparently sound visible support masonry in that limited portion, and a practical direct archive-side approach avoiding missing span. No engineer load certification, complete bridge clearance, restoration, new historical breakthrough, new title or heavy equipment authorization. Existing 10ft missing span, 20ft drop and lower shelf alternative persist. Fenar independently uses Bestial Soul CLIMB40 to descend around east stair and inspect underside at (85,10,z15). Her Survival+5/DC13, actual9+5=14 succeeds; recent silk/animal spoor confirms present spider use. Before drawing, fixed independent disposition of original surviving P1 after 27 elapsed days: d10001–30 returned sheltered east underside at (78,20,z15),31–70 adjacent eastern ridge beyond immediate area,71–100 dispersed; actual face2 places same P1 on material underside. It is recovered to normal32HP after long interval of natural recovery, no second monster, respawn or altered roster. Original P2 remains dead; other site threats unchanged. Fenar detects P1 in time; spider aware of close intruder, scuttles toward her with hostile intent; no free movement/attack or surprise. Both are below deck, V/C cannot see through solid stone from upper deck. Roll initiative.",
+        "before": "V/C/F at east threshold; P1 whereabouts unknown; upper section excluded.",
+        "after": "Useful bounded east-deck finding, P1 detected and hostile, initiative imminent.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 671,
+      "chunk_index": 498,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-UPPER-BRIDGE-RECON-PHASE-SPIDER-DEFEATED-001.json",
+      "source_blob": "5250d43199ba2867f1d977286cc697cd8df326b3",
+      "request_id": "PLAY-REC-D416-WAYFARER-UPPER-BRIDGE-RECON-PHASE-SPIDER-DEFEATED-001",
+      "source_checkpoint": "D416-2038-WAYFARER-UPPER-COLONNADE-EAST-DOOR-NIGHT-V-DECISION-001",
+      "destination_checkpoint": "D416-2045-WAYFARER-UPPER-EAST-DECK-SPIDER-DEFEATED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-WAYFARER-FENAR-KILLS-SURVIVING-PHASE-SPIDER-R1-001",
+        "accepted": true,
+        "evidence": "Initiative genuine receipt d1fd708e41c9215c209f0eb5282b5bff: V3+5=8 (DEX4+Luckstone1), F Feral Instinct adv7,16 keep16+2=18, C18+2=20, P1 7+2=9. R1 C20, F18, P1 9, V8. Cirren moves his 30ft to east stair (85,5,z15) via actual open deck/stair, gains clear line of sight/effect beneath deck and shield Light illuminates P1 (within20ft bright). Casts known Toll the Dead, DC16 Wis+0, target unwounded32HP; genuine receipt 08ac0bff6d43dd991a11ff127dc10f4e d20=19 success, zero damage, no slot, no further action. F independently chooses quick decisive assault to avoid escape: closes to (80,20,z15) via legal climbing, enters Rage BA, 4→3/4, Beast Claws, uses Reckless Attack and Extra Attack plus one Beast claw attack; three attacks advantage+9 vs AC13, damage1d6+8 (STR5, Rage2, Insignia1), no MP or Shift. Genuine receipt f59b22c6e2735cd1b1b88049cdd61f7a: attack adv2,16 keep16+9=25 hit, d6=5+8=13, P1 HP32→19; adv4,3 keep4+9=13 hit d6=4+8=12, HP19→7; adv10,14 keep14+9=23 hit d6=6+8=14, HP7→0. P1 killed before it gets its turn; no V turn or attack, no reaction or further foe. Both original B phase spiders now dead, no returned/fabricated reinforcements; corpse drops to rubble below. F independently ends rage after combat when legally able, climbs back by existing route, C returns to deck; by ~D41620:45 V near (90,20,z20), C(95,20,z20), F(85,10,z20) east deck. No damage to anyone, no spell slot, other limited feature or item use. F HP68/68 AC16 HD7/7 MP7/7 Rage3/4 Shift3/3 THP0 inactive, her wilderness LR3→0/6 because significant rage use; C HP59/59 AC19 HD7/7 slots4/3/3/1 CD2/2 LR3/6, Light on shield active until21:32. V HP54/54 AC19 HD8/8 MP8/8 Sup3/4 Psi5/6 PastLife3/3 other features unchanged helm2/3 LR2/6 purse2148gp9sp1cp; own rations21/feed28, project counters unchanged, Mara/crew/horses at exterior. All existing independent NPC reviews prior D41620:30 stand, no further due clock crossed. Cirren reports eastern observation point can be proposed to Gethin and no need to cross damaged span for first measurements; Fenar reports no further evidence of new spider beyond the two now dead. No invented full site safety, west-deck assessment, structural approval, research result, loot, XP/milestone, new quest, return to camp or new V action. Player may continue across lower shelf to inspect west section or bring useful findings back. Fixed prep source dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8; original P1 retreat D389 and R4 source; D407 bounded access remains until qualified update.",
+        "before": "P1 alive32HP, F full Rage4/4, all unhurt.",
+        "after": "Both original B spiders dead, F Rage3/4 LR0/6, no damage, regroup east deck.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "data/characters/events.csv",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 672,
+      "chunk_index": 499,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-UPPER-COLONNADE-INSPECTION-REPORT-001.json",
+      "source_blob": "c05f8b47513e715b16fe00999892e259917046c4",
+      "request_id": "PLAY-REC-D416-WAYFARER-UPPER-COLONNADE-INSPECTION-REPORT-001",
+      "source_checkpoint": "D416-2045-WAYFARER-UPPER-EAST-DECK-SPIDER-DEFEATED-V-DECISION-001",
+      "destination_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-WAYFARER-WEST-COLONNADE-RECON-COMPLETE-001",
+        "accepted": true,
+        "evidence": "Exact player 'Didn’t even need us. Lets finish inspecting' authorizes completing the bounded upper survey reconnaissance, not spending money, repairing the span or opening further excluded areas. D416~20:45–21:06: F jokes proudly at V's remark, then joins V/C; they use the existing east stair and stable southern lower shelf to reach the west stair and deck, avoiding the 10ft gap, with Cirren's already active Light on shield. No new foe or hazardous jump, no automatic skill gate on established ordinary stone route. Both original spiders remain dead. Fenar uses her existing CLIMB40 to look at visible underside/supports while V assists Cirren in comparing accessible markings, deck edges and access points. Predeclared Investigation DC14 with V meaningful Help and C's own at-will Guidance: actual user-visible Python secrets receipt 2fb296fb9a48a612a5876d6186f3ace4 d20 faces16,6 keep16 +7 +4(d4) =27 success. At the accessible west deck they identify surviving horizon/bearing marks and a second plausible observation point, compare relative alignment with the east-deck observations, and sketch both approaches plus the missing span and lower-shelf alternative. This is useful local reconnaissance, not the completion of Dagna's precise daylight measurements, engineering load test or proof that ancient instruments yield a new historical answer. Existing gap, exposed brink and excluded freight/sump remain, no new damage or repaired bridge. No additional monster check or new clue beyond fixed source. The west approach is reachable separately from the exterior and the east approach via cleared archive corridor; crew may avoid using the damaged span altogether if Gethin's actual assessment supports their planned work. V/C/F return to exterior camp by the existing west path about21:10. Mara and survey staff receive their actual oral/sketched field report, including defeated remaining spider and two candidate observation points and routes, not a completed survey or whole site clearance. No resources expended beyond at-will cantrip, Guidance ended after check; Light still active until21:32. V HP54/54 AC19 HD8/8 MP8/8 Sup3/4 Psi5/6 PastLife3/3 other features unchanged, helm2/3 LR2/6 purse2148gp9sp1cp, C59/59 full LR3/6, F68/68 Rage3/4 Shift3/3 MP7/7 LR0/6 inactive, V reserve21 rations/28 feed, four healthy horses camp; project745.30 cash, unpaid wage225 and supply153.30, ration168/feed66, extra supply requisition pending. No roll for ordinary return, no fee, new reward, rest, expenditure, departure or transfer. Earlier source prep dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8 areas A/B/D, D389 and D407 actual routes, latest prior recovery. Player next choice at camp.",
+        "before": "D41620:45 east deck, spider defeated; west inspection pending.",
+        "after": "D41621:10 camp, both candidate survey locations inspected and report delivered, no new expense or injury.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 673,
+      "chunk_index": 499,
+      "source": "automation/recovery/chunks/D416/PLAY-REC-D416-WAYFARER-UPPER-COLONNADE-INSPECTION-REPORT-001.json",
+      "source_blob": "c05f8b47513e715b16fe00999892e259917046c4",
+      "request_id": "PLAY-REC-D416-WAYFARER-UPPER-COLONNADE-INSPECTION-REPORT-001",
+      "source_checkpoint": "D416-2045-WAYFARER-UPPER-EAST-DECK-SPIDER-DEFEATED-V-DECISION-001",
+      "destination_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "event": {
+        "event_id": "D416-MARA-UPPER-SURVEY-REPORT-RECEIVED-001",
+        "accepted": true,
+        "evidence": "D416~21:10 actual new field-report signal: Mara reviews V/C/F's completed reconnaissance, acknowledges that both original bridge spiders are dead, and marks the east and west observation points as candidates for her next daylight work. She independently directs Gethin and Dagna to check the intended light equipment placement and access at the next scheduled D41709:00 work review, keeping workers off the damaged span and out of unverified areas until that qualified assessment. She can plan work with the report tonight without inventing any daylight measurement, heavy-load certification, completed boundary survey, completed deed, renewed expenditure, changed wages, new crew, or final project result. Existing independent supply requisition still pending. No transfer of personal provisions or new funding requested.",
+        "before": "Upper colonnade excluded, Mara awaits reconnaissance.",
+        "after": "Mara has actual report, daylight engineering and measurement review planned; no new certification.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 674,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D416-428-V-DELEGATED-MARA-EXPEDITION-SUPPORT-001",
+        "accepted": true,
+        "evidence": "Exact V 'Literally do whatever Mara needs for the next 12 days' delegates routine expedition support within existing funded scope from D41621:10 to D42821:10. Does not authorize new dangerous expedition, additional personal coin, full restoration, unrelated teleport, compulsory NPC choice, or arbitrary V speech. Mara leads, V helps with measuring lines, ordinary carrying and documentation, Fenar assists with climbing/rigging, Cirren with interpretation and known at-will Guidance. Existing 13 hires, ordinary camp and bounded cleared routes; no entry into excluded sump/freight/piercer habitat or use of damaged span. Existing six-day duty contract governs 18 paid days including 6 transit; actual D408–416 nine duties already225gp, remaining site work D417–425 six duty equivalents per hire plus three rotating rest equivalents, planned return D426–428 three duties per hire. Stagger watch/guard rest within existing paid duties; no extra unpaid work. V and companions choose support and ordinary camp rest, no significant combat or damage.",
+        "before": "V offered help, report delivered D416.",
+        "after": "Routine support authorized, no new personal spending or travel commitment.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 675,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D417-418-WAYFARER-TWO-LIGHT-SURVEY-POINTS-PROVISIONS-001",
+        "accepted": true,
+        "evidence": "D41709:00 Gethin and Dagna inspect the two independently accessed upper-deck points identified in actual D416 report. Predeclared Gethin +3 advantage/DC13 each (meaningful qualified Dagna and V support, no limited feature). Genuine visible receipt 7d695ccb5881616dfd38e7c95ac8fe7b: east20,14→23, west1,12→15, both success. Gethin accepts the specifically measured intact positions and approaches for portable light instruments/ordinary foot access, documents edge restrictions and existing alternate paths; no bridging, heavy-load approval, access to damaged span, sump or freight chamber. Mara releases only bounded work, retains guard and exclusion plan. Supplier existing Halden/roadhead contact readiness d20=15+3=18/DC10, accepts already requested 24 ration-days at5sp and42 feed-days at5cp, total14.10gp within authorized80 contingency. Existing scheduled pack shuttle brings goods D418 before shortage; actual receipt and accepted payable14.10, no additional hire or V cash. Project food168→192, feed66→108; actual consumption separately closed below. No original artifact dismantled. Next D41809:00 bearing comparison.",
+        "before": "Two candidate points, pending supply requisition.",
+        "after": "Both bounded points accepted for light use; 24/42 additional supplies actually received,14.10gp payable.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-helm-teleportation.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 676,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D417-KORR-INTERIM-COVERAGE-REVIEW-REQUEST-001",
+        "accepted": true,
+        "evidence": "PRIVATE D41712:00 Korr's existing supply officer returns a bounded duty-coverage reconstruction requested D409, identifies tasks left uncovered by removed officers, not proof of guilt/innocence or exact shortages. Korr assigns existing available officer coverage to the most urgent duties and submits a narrow staffing-review memorandum through his existing army command correspondence channel. Actual internal reallocation and outgoing request only, no new officer, release, Vask receipt, authority or unverified money. Next D42912:00 or actual field-return/army-staffing signal.",
+        "before": "D409 request, no actual response.",
+        "after": "Bounded duty list, temporary coverage, review requested; no release.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 677,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D418-WAYFARER-HISTORICAL-BEARING-COMPARISON-SUCCESS-001",
+        "accepted": true,
+        "evidence": "D41809:00 Dagna compares actual daylight measurements at the east and west approved survey stations with surviving paired sight markings and Mara's annotated folio. Predeclared advantage +3/DC14 with Mara/V meaningful line/record assistance and Cirren Guidance. Actual receipt 7d695ccb5881616dfd38e7c95ac8fe7b faces20,17 keep20+3+2=25 success. Produces a reproducible local bearing comparison and identifies original practice of referencing fixed observation points/paired sights to establish angles against known terrain; distinguishes original cut markings from reconstructed alignments. This is a substantive local scholarly result within fixed D/wayhouse history, not proof of pre-Convergence geography, cause of Convergence, helm provenance beyond existing evidence, new teleportation circle, working arcane mechanism or new magical item. Mara retains authorship and notes, no automatic publication. Next D42009:00 conservation review.",
+        "before": "Candidate points and folio comparison incomplete.",
+        "after": "Measured comparative local method recorded.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 678,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D418-OREN-OFFERS-SUPERVISED-GAUGE-COMPARISON-001",
+        "accepted": true,
+        "evidence": "PRIVATE D41810:00 Oren uses his custody of paired gauges and existing working notes to prepare a genuine supervised comparison invitation available to qualified local surveyors at his normal archive contact. He elects to allow measurements without requiring endorsement of his published crew-desertion claim. No visitor, agreement, Dena contact, fresh measurements, access to hazardous gallery, retraction or message to Mara assumed. Next D43010:00 or actual quarry-gauges/bridge-access.",
+        "before": "Private limited review and uncorroborated claim.",
+        "after": "Actual local supervised access offered within custody, no new witness.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 679,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D419-CIRREN-TOBIN-LETTER-PREPARED-FOR-RETURNING-CREW-001",
+        "accepted": true,
+        "evidence": "D419 during ordinary rotating rest, Cirren independently writes a personal letter to Tobin, describes his own ordinary expedition life without revealing project secrets or V's confidences. With actual departing crew D426 he entrusts sealed letter for delivery to Elara's established Caereth residence and ordinary forwarding via Sabine, as part of routine voluntary cooperation, not V-funded magical contact. No arrival, forwarding, receipt, reply or cost to V asserted; returning crew's journey result is unresolved. Letter remains in courier custody, next actual family-letter delivery signal. No forced reconciliation.",
+        "before": "Correspondence voluntary; no new letter.",
+        "after": "Sealed personal letter prepared, carried by returning crew D426; delivery pending.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "data/npcs/schemes.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 680,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D419-FENAR-SURVEY-ROUTE-SIGNAL-PRACTICE-001",
+        "accepted": true,
+        "evidence": "D419 Fenar voluntarily uses ordinary project downtime to practice visible hand signals for stop/withdraw/help with Dagna and willing crew. This is actual safe route communication training consistent with her independent interest in protection and shelter; no family crisis, new emergency, magical ability or statistic, message home, expenditure, or quest promise. Next actual relevant signal.",
+        "before": "No recorded current survey signal practice.",
+        "after": "Willing local group rehearsed ordinary hand signals.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv",
+          "campaign/continuity/session-log.md"
+        ]
+      }
+    },
+    {
+      "sequence": 681,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D420-WAYFARER-CONSERVATION-DOCUMENTATION-COMPLETE-001",
+        "accepted": true,
+        "evidence": "D42009:00 Amabel and willing assistants document vulnerable instruments and mark preservation needs; predeclared Conservation +4 adv/DC13, actual14,10 keep14+4=18 success receipt 7d695ccb5881616dfd38e7c95ac8fe7b. Protect/label accessible surfaces with previously funded wrapping, boards, wedges and ordinary reversible measures; no destruction, removal of intact instruments, permanent reconstruction, new art object or new purchase. Produce condition inventory and practical conservation plan. Work on D421 and D423 ordinary measured observations and map drawing within released routes, no extra skill roll for routine follow-through. D424 boundary dossier review next.",
+        "before": "Accessible equipment not yet catalogued and protected.",
+        "after": "Bounded inventory and conservation plan, no complete restoration.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 682,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D420-CAUL-INDEPENDENT-HEALER-REFERRAL-FAILS-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42020:30 Caul's castellan pursues actual local independent healer referral under D411 directions; predeclared +2/DC12 for willing qualified independent review only, actual visible receipt7d695ccb5881616dfd38e7c95ac8fe7b face7+2=9 failure. No independent healer assent, donor enrollment, blood collection or new fee. Caul declines to start donor scheme without safeguard and retains instructions ending compulsory blood/labor, reviews account classification. Still no verified free private 1400gp reserve or actual completed restitution. No communication to V. Next D42720:30 or actual manor-accounts/donor-contact.",
+        "before": "Healer inquiry pending.",
+        "after": "Local referral unsuccessful; voluntary donor program not launched.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "data/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 683,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D422-SOUD-SUSPENDS-UNSUPPORTED-WESTERN-ISSUE-LINE-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42212:00 Commissioner Soud receives internal staff accounting of unresolved western return gaps, not a report identifying V. She formally removes the unsupported discretionary line from her next issuance plan and requires any future restart to have a new documented authorization; preserves existing returns and redirects the existing reviewing clerk to working lines. No fresh foreign operation, restored asset, named target, quantified expenditure or knowledge of field events not actually received. Next D42912:00.",
+        "before": "Discretionary issue previously withheld.",
+        "after": "Actual administrative suspension pending documented restart.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 684,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D422-SURGEON-BOUNDED-PATRON-PROPOSAL-COMPLETE-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42215:00 Surgeon completes the limited written patron proposal prepared D415, directs existing apprentices to prepare a demonstration of the apparatus's observable ordinary operation without new subjects, retains existing supplies rather than claiming proof of immortality. No available patron contact evidenced, so no dispatch, payment, captive, experiment result, magical success or escalation. Next D42915:00 or actual patron-contact/chapel-supplies.",
+        "before": "Proposal being prepared.",
+        "after": "Completed internal proposal, no sponsor/experiment.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 685,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D422-GORSE-COERCIVE-LABOR-DECISION-001",
+        "accepted": true,
+        "evidence": "PRIVATE D422 evening existing D413 fixed Briar Lodge coven premise: Mother Gorse elects to use one of the two already held adult debtors for supervised ordinary lodge work during daylight before returning them to the same locked detached shed. Sister maintains custody; both existing captives remain confined at evening, no new subject, injury, victim count, death, ward, move of site, new enemy, spell, or knowledge of V. No uncertain escape adjudicated; actual coercive labor demand demonstrates independent continuation without contrived escalation. Next D429 evening or actual trigger. This is the unregistered existing Gorse scheme carried in accepted recovery; owner registration still pending.",
+        "before": "Two existing captives confined, D415 retention.",
+        "after": "Existing confinement used for coercive labor; both still held; no new victim.",
+        "owner_paths": [
+          "prep/dm-only/dm-orath-regional-arcs.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 686,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D423-VEYT-NARROW-COUNTERPART-REQUEST-DISPATCHED-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42310:00 Veyt's office gap list is available from the internal direction D416, no independently corroborated field return. She sends a narrow request for one actual counterpart through her established official Directorate-to-army correspondence channel, keeps any proposed extension of screening contingent on a documented discrepancy and the competent authority. Actual outgoing request, no recipient receipt, accusation, finding, Vask briefing or arrest. Next D43010:00 or actual supply-account/directorate-brief.",
+        "before": "Internal comparison gap identified.",
+        "after": "Specific request sent, no returned counterpart.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 687,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D423-CHANCELLOR-WITHHOLDS-UNCORROBORATED-ENDORSEMENTS-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42314:00 Pale Chancellor formalizes his internal standard for endorsing a disputed oath: corroboration by a directly knowledgeable source, not solely a copied attestation. He sets aside the claims in his existing records that lack such support, retains his prepared request until real patron access. No specific named oath, ritual, subject, patron receipt, Caul letter receipt, contemporary V knowledge, or actual binding effect. Next D43014:00 or actual court-attestation/archive-access.",
+        "before": "Prior index and narrow request prepared.",
+        "after": "Concrete internal endorsement restriction, no new rite.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 688,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D424-425-WAYFARER-BOUNDARY-ACCESS-DOSSIER-COMPLETE-001",
+        "accepted": true,
+        "evidence": "D42409:00 Dagna prepares measured boundary/access dossier with V and Mara's meaningful practical assistance plus Cirren Guidance; predeclared advantage+3/DC14, actual18,5 keep18+3+3=24 success from receipt7d695ccb5881616dfd38e7c95ac8fe7b. Survey of existing chartered complex/immediate disused grounds, accessible paths and separated observation stations, records exact physical markings in working plan and explicit unresolved boundary limits where ground inaccessible; no invented acreage, broader rights or final title. Gethin countersigns limited light-load and safe-access/exclusion record; damaged span, isolated sump and deeper freight cavern remain excluded, mark barriers with already available portable means, no claim all hazards removed. D425 Mara completes final synthesis and packages authenticated field drawings/condition notes and safety documentation; retains working copy. Plan ordinary return of hired crew D426–428 with documented dossier copy to Elara for competent Crown confirmation; actual return/adjudication separate. No new permanent construction, grant or registry filing. Next D42821:10 close scope.",
+        "before": "Field comparison and inventory completed; final dossier pending.",
+        "after": "Bounded survey and safety dossier complete, official confirmation pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-helm-teleportation.md"
+        ]
+      }
+    },
+    {
+      "sequence": 689,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D427-CAUL-HOLDS-DONOR-AND-COMMISSION-FUNDING-UNTIL-VERIFIED-001",
+        "accepted": true,
+        "evidence": "PRIVATE D42720:30 Caul reviews actual failed D420 healer inquiry and maintains no donor enrollment until independent review. She sets the outstanding commission verification as a separate condition and elects not to pledge disputed or necessary household funds. Existing 1400gp quote remains contingent, no verified unencumbered private amount, advance, cancellation, new captive count, payment, healer acceptance, peer reply or message to V. Next D43420:30 or relevant actual contact.",
+        "before": "Failed healer referral and provisional commission.",
+        "after": "Accountability and provisional funding conditions retained, no proven funds.",
+        "owner_paths": [
+          "campaign/continuity/npcs.md",
+          "data/npcs/schemes.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 690,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D426-WAYFARER-HIRED-CREW-RETURN-DEPARTURE-ENCOUNTER-GATE-HOLD-001",
+        "accepted": true,
+        "evidence": "D426 morning Mara authorizes contracted hired crew return with Gethin carrying a duplicate bounded dossier intended for Elara in Caereth and Cirren's voluntarily entrusted sealed family letter. Mara remains with V/C/F and four owned horses at the exterior camp to finish consolidation through D428; no new journey or teleport for V. Six hired animals/wagon staging and original return contract apply. Prior route12 rough+48 trade miles, expected three days, cap2. Actual visible receipt bb4373e952ef79a23788d258ed2f0a94 D426 d10031 triggers remote40%; category actual7d78753ad2a04d5fb65179e0f81afd46 face26 creature. Pinned v3 inputs catalogue f64380b3d286138358a22557f8cebd8d064677d0, policy e8fa2e59aeddb548d02b28434ca6f47766693f30, v2 code338e874ebd05813a0ed4e8b0887260436ceed319, v3 code54aba765b4de1345922f7bd5cb47dce0222f40c1; engine.plan for monster with context {region:'Wayfarer Station to Caereth trailhead',country:'Crownsunder',continent:'Orath',worldRefs:['D408-410-WAYFARER-MAIN-EXPEDITION-DEPARTS-REACHES-ROADHEAD-001','prep/dm-only/dm-helm-teleportation.md @a17a86fda9c189460ff95c80bc192fed3b7567b8'],habitats:['hill','forest','mountain'],climate:'temperate',light:'day',water:'none',facts:['remote','trade','open_flight'],admissions:[],population:[],recentFamilies:[],recentSituations:['routine road patrol','fallen tree','contract payment dispute','mercenary confrontation','deceptive eblis','road overflow'],recentThemes:['contract_payment_dispute']}; 3809 profiles, 183 eligible families, d281, genuine receipt a7c6038d00957c0d56319b069729b5aa face248 = Traag Draconian|MCV2DC (one family range248–248). Source 5etools-mirror-3/5etools-src pinned59e39dfbedd660ddaa044eed05972fe52c1b1f0c, exact profile data/bestiary/bestiary-mcv2dc.json @2ecf7f801fc12b54f5f2863bc0d118dfb5d0d32b and fluff data/bestiary/fluff-bestiary-mcv2dc.json @c279f10d560b0be011fe4cc63017089f53945451 establish specific Dragon Armies corrupted-dragon-egg experimental origin not supported by current world/location admission, engine erroneously used low-inference provisional ecology. Source gate HOLD before situation/roster/reveal/hostility, preserve genuine occurrence/category/family receipts, no reroll, substitution, invented encounter, casualties, safe arrival, further travel rolls or subsequent duty claims. This is an independent hired expedition, no established news route/receipt to V; does not force V into the remote event or prevent time elapsing at the camp. Preserve departure and dispatched dossier/letter custody, crew's actual return and contract settlement unverified. Later scoped engine compatibility repair/adjudication must preserve original draw and explicit owner authority; no claimed completed return. No further user choice assumed.",
+        "before": "Site work done; hired return planned.",
+        "after": "Crew departed with supplies and documents; original route draw held at lore gate; arrival unverified.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "prep/dm-only/dm-helm-teleportation.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/bestiary-index/dynamic-v3/README.md"
+        ]
+      }
+    },
+    {
+      "sequence": 691,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D417-428-WAYFARER-CAMP-REST-RECOVERY-001",
+        "accepted": true,
+        "evidence": "D41621:10→D42821:10 twelve actual protected-by-watch ordinary wilderness camp nights, not safe-town classification: routine nonhazardous delegated work, no damage or significant adventuring limited-use expenditure, no travel random at stationary quest camp, exclusions maintained. Standing pre-SR V Psi Recovery restores one missing die5→6 and consumes readiness prior to first qualifying night D416→417; fullHP no Second Wind. First qualifying overnight restores V superiority3→4/4 and PsiRecovery1/1, all other SR pools full. V starts LR2/6, completes D420 dawn (four nights), actual visible d3=2 recharge helm2→3 capped; completes D426 dawn (six more nights), helm already full no expended charge/draw; ends D428 LR2/6. Cirren starts LR3/6, completes D419 and D425 dawn, ends3/6; all spell slots4/3/3/1, CD2/2, HD7/7, HP59/59, AC19. Fenar starts0/6 following previous Rage, completes D422 and D428 dawn, Rage3→4/4 on D422 and all full D428, Shift3/3, MP7/7, HD7/7, HP68/68 AC16, THP0, retains CLIMB40; ends LR0/6. No invented extra heal or combat. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/freeWhispers1/1 helm3/3, both applicable item dawn uses follow LR; Tamsin stones refresh D420,D426 and routine authorized administrative check-in spends Tamsin each time (0/1), Meret1/1, no material distant report fabricated. Prior unspent Serpent Dart and attuned gear unchanged. No additional personal purse expenditure, no new teleport, V remains camp.",
+        "before": "V LR2 C3 F0, partial features.",
+        "after": "V full, helm3/3, LR2; C full LR3; F full LR0; no damage.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 692,
+      "chunk_index": 500,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001.json",
+      "source_blob": "f91bb87c91ce8b078b6531891dfa3437c71baa01",
+      "request_id": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001",
+      "source_checkpoint": "D416-2110-WAYFARER-CAMP-UPPER-SURVEY-REPORT-DELIVERED-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "event": {
+        "event_id": "D428-WAYFARER-LOCAL-FIELD-PHASE-CLOSED-ACCOUNTS-AND-NEXT-DECISION-001",
+        "accepted": true,
+        "evidence": "D417–425 nine calendar site days, actual six duty equivalents per each of 13 hires and three rest equivalents, existing 25gp combined duty rate and guard schedule. Prior unpaid225gp for nine actual duties +150gp for six =375gp for 15 duties completed. D425 actual authorized settlement of 375gp earned wages and previously delivered153.30gp supplies plus actual new14.10gp supplies; 745.30−375−153.30−14.10=202.90gp restricted project cash after verified local payments. No additional V purse debit (2148gp9sp1cp unchanged). Original remaining planned return wage75gp and hire54gp/roadhead care8gp (137gp together) retained/earmarked, actual final performance/settlement unverified due remote return gate; projected final unused contingency65.90gp only if contract completes at original terms; NOT credited to V or treated as presently free. No double-post earlier mobilization160 or gear161. Supplies: project168 ration-days+24=192, 66 feed+42=108. D417–425 actual local 16 persons×9=144 ration-days and 9 project-fed animals×9=81 feed, leaving48 ration/27 feed. D426 departing13 hires receive existing packed39 ration and six hired animals18 feed for three intended days, remote consumption not asserted; camp retains9 ration/9 feed, all consumed by Mara/C/F and three companion horses D426–428. V Reborn no ration; V's own horse consumes one packed feed/day for12 days, personal28→16, personal21 ration-days remain unused. All four party horses healthy at camp; local project supplies0/0, offsite return packs not certified consumed. No new personal supplies transfer or spend. D425 actual preparation of report and signed field notes, D426 duplicate entrusted to departing Gethin for Elara/land-office route, no actual receipt or final deed. D42821:10 Mara closes local fieldwork and final synthesis: two measured light-access survey positions, reconstruction of local historical bearing practice, condition inventory, bounded parcel/access dossier, intact protected equipment; no full site safety, reconstruction, proof of cause of Convergence, new treasure, title, or extra charges. She wishes to take the next steps through Elara and competent office after actual delivery; can leave local site secured by marked exclusions with portable records in her custody. No new permanent guards or standing expense. V's original D390 bronze tube valid through570: no verified suitable distinct detached spare in accessible inventory, so no invented physical exchange or refresh; Mara's actual catalogued instruments remain intact. No further dangerous expedition or departure selected. User-facing local report is complete; remote hired return gate and authoritative owner synchronization backlog explicit. Current checkpoint D42821:10, camp, V next decision. No other private scheme news magically delivered.",
+        "before": "Field scope funded and underway; 745.30 cash and225 wages unpaid.",
+        "after": "Local work complete; actual paid375 wages+167.40 supplies;202.90 cash with137 return obligations reserved; report copy held for delivery, no deed.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md",
+          "prep/dm-only/dm-helm-teleportation.md",
+          "data/characters/events.csv",
+          "campaign/continuity/inventory.md"
+        ]
+      }
+    },
+    {
+      "sequence": 693,
+      "chunk_index": 501,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-WAYFARER-BRIAR-LODGE-PARTY-READINESS-001.json",
+      "source_blob": "263be0e781e9284c7280a7ba013cc87c22444b28",
+      "request_id": "PLAY-REC-D428-WAYFARER-BRIAR-LODGE-PARTY-READINESS-001",
+      "source_checkpoint": "D428-2110-WAYFARER-LOCAL-FIELDWORK-COMPLETE-V-DECISION-001",
+      "destination_checkpoint": "D428-2110-WAYFARER-BRIAR-LODGE-PARTY-READY-V-TRANSPORT-DECISION-001",
+      "event": {
+        "event_id": "D428-WAYFARER-BRIAR-LODGE-PARTY-READINESS-AGREED-001",
+        "accepted": true,
+        "evidence": "Exact V asks 'Ok then are we all ready to dispatch some witches?' at the completed Wayfarer fieldwork camp D42821:10. Fenar independently and enthusiastically agrees to join the planned Briar Lodge investigation, Cirren agrees to accompany and aid against actual coercion, recommends checking Caul's current information and confirming previously provisional fee before hazardous work; Mara agrees to travel with the party now her local field phase is complete, will support documentation and camp/horse care rather than assume a PC combat role. Actual informed companions know V's prior description and 1400gp conditional quote (D416); no private Gorse/Caul developments revealed. The group can travel together by V's valid Caul bronze rose anchor (removed D413, valid through D593), V plus three companions and four willing horses within 2014 Teleport maximum eight additional creatures, portable supplies only. Readiness/assent only: V has not yet directed teleportation or departure; no helm charge, resource expenditure, final payment, new contract, elapsed time, anchor exchange, horse movement, camp abandonment or risky action. Original tube D570 retained pending verified alternate. Hired crew's remote return and 65.90gp projected refund remain unresolved, not a blocker to party readiness but no invented report. V54/54, C59/59, F68/68, all class resources full, V helm3/3, purse2148gp9sp1cp, ration21/feed16, four healthy horses. Caul's promised funding confirmation has not been received by V. Await V transport or other choice, same D42821:10, no additional scheduled NPC review crossed.",
+        "before": "Fieldwork complete; companions previously willing in principle, V asks readiness.",
+        "after": "Companions willing to travel for planned commission; next V transport decision pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 694,
+      "chunk_index": 502,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-V-PARTY-CAUL-MANOR-TELEPORT-ARRIVAL-001.json",
+      "source_blob": "a70ee95dc3c485e9359d600d00dc5386ecf26914",
+      "request_id": "PLAY-REC-D428-V-PARTY-CAUL-MANOR-TELEPORT-ARRIVAL-001",
+      "source_checkpoint": "D428-2110-WAYFARER-BRIAR-LODGE-PARTY-READY-V-TRANSPORT-DECISION-001",
+      "destination_checkpoint": "D428-2115-CAUL-MANOR-PARTY-REUNION-V-DECISION-001",
+      "event": {
+        "event_id": "D428-V-PARTY-HORSES-TELEPORT-CAUL-MANOR-001",
+        "accepted": true,
+        "evidence": "Exact player 'Say our goodbyes to the rest of the crew and teleport our party and horses to Lady Caul'. Existing all 13 hired field workers actually departed D426, their return encounter/arrival remains unresolved; no additional crew or actual farewell to absent persons invented. Party completes ordinary packing of portable personal belongings and Mara's own working notes/project records, leaves archaeological fabric undisturbed, and takes leave of the site together. Existing excluded damaged span, sump and freight cavern remain excluded; no new guard contract, unattended expensive gear, property/title/custody change or remote crew receipt asserted. No verified alternate detached tube available; retain D390 bronze tube (expiry D570) under standing exchange rule rather than claim a fake refresh. D428~21:10–21:15, V and willing Mara, Cirren, Fenar, and four familiar willing party horses gather within10ft, portable belongings and current supplies carried. One 2014 Teleport cast through attuned helm, using actual Caul bronze rose removed D413, valid through D593, familiar safe manor courtyard destination. Genuine user-visible Python secrets receipt cef5d1673a45be5b76f2daa55e267e84 d100=75 on associated object table 01–100 on target. Helm3→2/3. All four people and four horses arrive intact, no wagon/extra object target/extra cast. Household nighttime watch receives recognizable V and announces his arrival through ordinary manor channels; Ysendre comes to welcome the party, no automatic new disclosure of detailed mission finances or confirmation of terms, and no payment/fee/rest/attack. She offers ordinary stable care and hospitality, with no extra charges asserted and no further V action; retain existing packed supplies21 ration/16 feed at arrival. V HP54/54 AC19 HD8/8 MP8/8 Sup4/4 Psi6/6 PastLife3/3 AS/SW/PsiRecovery/freeWhispers1/1, helm2/3 LR2/6, purse2148gp9sp1cp, Tamsin0/1 Meret1/1; C59/59 full slots4/3/3/1 CD2/2 LR3/6, F68/68 MP7/7 Rage4/4 Shift3/3 LR0/6 CLIMB40. V all four horses healthy. Mara project gross cash202.90gp restricted, return liabilities137gp and projected refund65.90gp remain unposted/unsettled; no new known crew outcome. D427 review of Caul lawful funds remains private; next meeting may establish facts, not assume payment. No new due NPC time review crossed between prior D42821:10 and new D42821:15. Arrival in known manor courtyard, await V's next actual conversation/action, before any Briar Lodge departure. Existing owner reconciliation backlog remains.",
+        "before": "D42821:10 group ready at Wayfarer, helm3/3; hired crew already departed.",
+        "after": "D42821:15 entire party and four horses safely at Caul manor courtyard, helm2/3; welcome, V next decision.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/inventory.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 695,
+      "chunk_index": 503,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-CAUL-MANOR-PARTY-SUPPER-001.json",
+      "source_blob": "68e73f5d855b8ac2ed6ee92e0d0a012b78db27ce",
+      "request_id": "PLAY-REC-D428-CAUL-MANOR-PARTY-SUPPER-001",
+      "source_checkpoint": "D428-2115-CAUL-MANOR-PARTY-REUNION-V-DECISION-001",
+      "destination_checkpoint": "D428-2140-CAUL-MANOR-SUPPER-BRIAR-LODGE-DISCUSSION-V-DECISION-001",
+      "event": {
+        "event_id": "D428-CAUL-MANOR-SUPPER-HOSPITALITY-001",
+        "accepted": true,
+        "evidence": "Exact V 'That would be lovely' accepts Ysendre's ordinary supper hospitality at the courtyard arrival. D42821:15–21:40 household staff take the four willing healthy horses to the existing manor stable, water/feed them at host expense and retain party tack/belongings accessible; party packed rations21/feed16 unchanged (no double daily allocation or personal fee). Ysendre receives V, Mara, Cirren and Fenar in the manor dining room; ordinary supper and conversation, companions eat, Reborn V may partake or not without food requirement, no assumed consumption of alcohol or blood, no V speech supplied beyond acceptance. Mara volunteers a brief general account of completed Wayfarer survey and her pleasure in its findings, without handing over notes, details of V's powers or secret provenance. Cirren listens and Fenar enjoys meal. Ysendre independently asks if V wishes to discuss the Briar Lodge commission over supper; no verified funding confirmation, new intelligence, advance or obligation conveyed yet. Actual scene seated together after supper served, next V response; no rest, travel, combat, roll, charge, fee or new contract. All prior counters unchanged: V54/54 all resources full except helm2/3 and Tamsin stone0/1, purse2148gp9sp1cp, LR2/6, C59/59 LR3/6 and F68/68 LR0/6 full. No due independent review crossed. D429 Gorse next private check; prior crew return unresolved and owner synchronization pending.",
+        "before": "Party in courtyard, supper offered.",
+        "after": "Party seated at hosted supper, horses cared for, discussion invitation pending.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 696,
+      "chunk_index": 504,
+      "source": "automation/recovery/chunks/D428/PLAY-REC-D428-CAUL-MANOR-CIRREN-BRIAR-LODGE-BRIEF-001.json",
+      "source_blob": "35de42da76ff99ec24d70270c3d52da428b73eb4",
+      "request_id": "PLAY-REC-D428-CAUL-MANOR-CIRREN-BRIAR-LODGE-BRIEF-001",
+      "source_checkpoint": "D428-2140-CAUL-MANOR-SUPPER-BRIAR-LODGE-DISCUSSION-V-DECISION-001",
+      "destination_checkpoint": "D428-2150-CAUL-MANOR-BRIAR-LODGE-BRIEF-FUNDING-UNCONFIRMED-V-DECISION-001",
+      "event": {
+        "event_id": "D428-CAUL-CIRREN-BRIAR-LODGE-QUEST-BRIEF-001",
+        "accepted": true,
+        "evidence": "Exact V: 'Yes, we have, my dear. Cirren would like to know more. He has a very thorough mind'. V authorizes conversation, not a fee change, hazardous work, spell, new pact or departure. D42821:40–21:50 Caul manor dining room. Ysendre responds warmly, gives Cirren and other present companions directly attributed prior knowledge from her D413 account: Mother Gorse and two women occupy the old hunting lodge on a separate wooded ridge approximately eight rough path miles from the manor; an old reciprocal noninterference arrangement allowed their coercive bargains outside her protected dependents; Ysendre personally witnessed an adult debtor held against his will on a past visit and acknowledges choosing not to intervene. She describes Gorse as the one with whom she dealt, and does not claim current identities of captives, current numbers, spell capabilities, precise creature type, complete site layout or fresh surveillance. At Cirren's request she repeats ordinary route directions for daylight approach; a rough route indication is not a new exact site map, new witness report, known hidden shed or tactical revelation. Cirren asks about evidence, payment and the intended end state; Ysendre confirms liberation of any actually unwilling captives and durable end to coercive predation, not delivery of prisoners to her or an assassination solely for rivalry. She candidly states her castellan has not yet substantiated the entire provisional 1400gp as lawful unencumbered private discretionary money after obligations and restitution; no tower or V funds, no advance, guaranteed payment, exact lesser affordable amount or changed negotiated quote. She retains responsibility for checking her own resources; cannot represent unverified cash as guaranteed. Cirren advises not treating compensation as secured, and remains willing to investigate if V freely elects; Fenar eager to deal with any genuine threat, Mara listens. No new acceptance of unfunded risk, spending or party departure. Caul has no verified current victim intelligence or message from peers to report; do not reveal private D422 Gorse event. All counters unchanged; no elapsed due NPC check crossed, next V decision at supper. Existing funded-commission verification is the only material unresolved condition to hazardous work as previously agreed, not a required bureaucracy quest; player may choose to waive/defer/renegotiate or await legitimate confirmation, but cannot silently be committed. No change in current fixed prep, no roll, no new knowledge beyond reported prior facts and admitted lack of funding confirmation.",
+        "before": "V and companions at supper; Caul asks whether Briar Lodge is purpose of visit.",
+        "after": "Direct briefing delivered to present party; original funding condition explicitly unresolved; V next decision.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    },
+    {
+      "sequence": 697,
+      "chunk_index": 505,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001.json",
+      "source_blob": "64106c3d2178027997860d19f8ccaf8afdee3834",
+      "request_id": "PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001",
+      "source_checkpoint": "D428-2150-CAUL-MANOR-BRIAR-LODGE-BRIEF-FUNDING-UNCONFIRMED-V-DECISION-001",
+      "destination_checkpoint": "D429-0700-CAUL-MANOR-RESTED-PARTY-BRIAR-LODGE-V-DECISION-001",
+      "event": {
+        "event_id": "D428-CAUL-SILVER-COURT-PERSONAL-RECOLLECTIONS-001",
+        "accepted": true,
+        "evidence": "Exact V 'Agreed, we can rest here and we can pick Ysendre’s mind on all her experiences' accepts hosted overnight rest and voluntary historical conversation, concurs with daylight reconnaissance concept but does not waive the still-provisional fee condition or issue actual departure/attack order. D42821:50–22:40 Caul's dining room. Ysendre shares first-person recollection of the Silver Court before Convergence: she served as sworn subordinate noble under the Sanguine Sovereign, remembers mixed mortal and vampiric household, mortal stewards entrusted with petitions and account books, oath observances and distinctions between service and dynastic authority. She explains that after Convergence she and other survivors tried to maintain practical custodianship of dispersed obligations while waiting for legitimate succession, and centuries of treating continuity as entitlement shaped her own later governance; her perspective is testimony rather than objective vindication. She recalls the old receiving cistern and road to V's ancestral seat, now confirmed recognizable from her actual D410 return; tells mundane atmospheric personal recollections of arriving at the old estate and hearing running water, not a new route, artifact, remembered V childhood episode or historical proof. Mara asks about comparing living recollections with maps; Ysendre welcomes future discussion and is willing to let Mara consult already examined historical materials again by consent, no new copies, records transfer or research result tonight. Cirren distinguishes what she saw from what she learned later; Ysendre cannot attest to cause of Convergence, fate/personal name of V's father, origins of heart or current peer locations beyond previously established evidence. Fenar asks what court feasts were like; warm banter. No new formal oath, romance escalation, fee promise, new intelligence, peer reply, or hidden truth revelation. V's companions remain informed of known caveats and independently willing. No checks required for willing testimony.",
+        "before": "V and companions discussing commission at supper.",
+        "after": "Voluntary historical conversation, no new historical proof or commitments.",
+        "owner_paths": [
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 698,
+      "chunk_index": 505,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001.json",
+      "source_blob": "64106c3d2178027997860d19f8ccaf8afdee3834",
+      "request_id": "PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001",
+      "source_checkpoint": "D428-2150-CAUL-MANOR-BRIAR-LODGE-BRIEF-FUNDING-UNCONFIRMED-V-DECISION-001",
+      "destination_checkpoint": "D429-0700-CAUL-MANOR-RESTED-PARTY-BRIAR-LODGE-V-DECISION-001",
+      "event": {
+        "event_id": "D428-429-CAUL-MANOR-PARTY-SECURE-OVERNIGHT-001",
+        "accepted": true,
+        "evidence": "D428~22:40 to D42907:00 one actual quiet hosted night in already qualifying protected Caul manor (same secure-household classification as actual D410–413, 2 weighted units per night). V motionless >=2h, ordinary companions >=4h/overnight, no damage/interruption or limited resource expenditure; qualifying Short Rest, all SR pools already full and no missing HP or Psi die so no pre-rest feature spent, no HD used. LR V2→4/6, Cirren3→5/6, Fenar0→2/6; none complete LR, no helm/item/dawn recharge. V helm2/3, HP54/54 HD8/8 AC19 MP8/8 Sup4/4 Psi6/6 PastLife3/3 other class pools full, Tamsin0/1 Meret1/1, purse2148gp9sp1cp, C59/59 AC19 HD7/7 slots4/3/3/1 CD2/2, F68/68 AC16 HD7/7 Rage4/4 Shift3/3 MP7/7 THP0 CLIMB40. All four horses healthy, fed/stabled under existing hospitality; ordinary breakfast hosted, no additional personal cost, packed ration21/feed16 unchanged. Party ready to prepare daylight departure, Ysendre retires out of daylight, normal household attendant available. No new confirmation of 1400gp funds, no waiver, no movement to lodge. No timed scheme due before D42909:00 seat restoration, D429 noon western/Korr, D42915 surgeon and evening Gorse. NPC review through D42907:00 no checks due, no new external signals. Existing remote crew return and projected refund remain unresolved; owner sync backlog unchanged.",
+        "before": "V LR2/6 C3/6 F0/6, evening supper.",
+        "after": "V LR4/6 C5/6 F2/6, D42907:00 breakfast, all resources otherwise unchanged.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "data/characters/events.csv"
+        ]
+      }
+    },
+    {
+      "sequence": 699,
+      "chunk_index": 506,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-RIDGE-WOODCUTTER-CONTACT-001.json",
+      "source_blob": "483319891bc185ea84f5359f5abb0e46dfbdaec4",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-RIDGE-WOODCUTTER-CONTACT-001",
+      "source_checkpoint": "D429-0700-CAUL-MANOR-RESTED-PARTY-BRIAR-LODGE-V-DECISION-001",
+      "destination_checkpoint": "D429-1110-BRIAR-LODGE-RIDGE-WOODCUTTER-V-DECISION-001",
+      "event": {
+        "event_id": "D429-V-PARTY-BRIAR-LODGE-RIDGE-APPROACH-WITNESS-001",
+        "accepted": true,
+        "evidence": "Exact player 'Then we go' accepts proposed daylight departure for reconnaissance and inquiry; does not automatically waive conditional payment or consent to unverified destructive action. D42907:00–07:10 breakfast completed and ordinary saddling; V, Cirren, Fenar, Mara and four healthy horses leave manor together under existing route directions, Mara willing to remain in safe rear position with horses when needed, no forced exposure. Follow first six of eight rough hill-path miles at normal difficult terrain pace1.5mph on foot/leading mounts where necessary, ~4h to D42911:10, approximately two miles from lodge. This is active fixed adventure approach to existing witness, not a new ordinary random travel leg; no incidental encounter roll. No hazard, spell, spending, injury or completed rest. Day food/feed reserved and not yet consumed from packed stocks, breakfast and horse feed hosted before departure, ration21/feed16 remain physically held until later actual consumption. In woods near a small existing work area they encounter the established local woodcutter, a civilian engaged in cutting fallen branches who notices mounted/leading group on path. He is nervous about the destination and asks whether they are bound for the old lodge; he voluntarily mentions having seen people taken there toward an outbuilding, not current confirmed captive count, exact dates, secret route, hag species or tactical omniscience. Stops at actual conversation before nearer approach. No revealed new monster, forced initiative, hag detection, commitment to hazardous work, new payment or waiver. V HP54/54 AC19 full class pools helm2/3 LR4/6 purse2148gp9sp1cp; C59/59 full LR5/6, F68/68 full LR2/6, four healthy horses, Mara healthy. Existing D42909:00 estate review completed blocked on unchanged source; no claim new action/payment or failure. Next V response to woodcutter. PRIVATE scoped preflight, unplayed site facts fixed before further approach: preserve D413 established three green hags, active coven, two adult debtors detained in detached locked shed, independent local predation, no ancestry or larger-faction link, no new captives/monsters/minions. D422 existing actual coerced daylight labor and return to shed; no further change yet. Legacy Green Hag MM177 source 5etools-mirror-3/5etools-src data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759: each AC17 HP82 speed30 Str18 Dex12 Con16 Int13 Wis14 Cha14, Perception+4 PP14 Stealth+3 Deception+4 Arcana+3, darkvision60, Common/Draconic/Sylvan, claws+6 reach5 2d8+4, innate DC12 dancing lights/minor illusion/vicious mockery at will, Amphibious, Mimicry Insight14, Illusory Appearance action visual Investigation20, physical inspection exposes, Invisible Passage action concentration until attack/cast/end, leaves no physical trace. Coven only while all three within30ft of one another, shared slots 4/3/3/3/2/1, DC13 spell attacks+5, spells L1 identify/ray of sickness; L2 hold person/locate object; L3 bestow curse/counterspell/lightning bolt; L4 phantasmal killer/polymorph; L5 contact other plane/scrying; L6 eyebite; separate concentration each, normal action economy/components, verify exact used spell record before resolution. No hag eye established or added, no magic lock/ward/reinforcements/secret hostage clock. Three CR5 coven hags (raw5400 adjusted10800) dangerous against actual 3 PC combat team; Mara not counted. Fixed local layout in feet (x east,y north): wooded clearing about140x120, main lodge x40..90 y40..75 single storey, south entrance(65,40), back door(80,75), main common room south, two side rooms north, windows west/east providing actual visibility when approached; detached shed x100..120 y85..100, ordinary barred timber door south(110,85) and shuttered small east window, two existing adults inside unless actual later movement; lock ordinary thieves tools DC15, door AC15 HP18, no magical lock, ordinary keys on Gorse. Tree line at clearing edges, west trail entrance (0,55), dense woods offer concealment/cover, north slope descends to small nonmagical creek, no deep water hazard on cleared path. A timber workpile near(95,75). At initial no-alert approach Gorse inside common room, sister A in north room, sister B at workpile keeping an eye on shed, based on fixed local schedule and existing guard assignment; advance positions from actual elapsed activity and senses, no fixed automatic awareness. Gorse seeks continued control of bargains and preservation of coven, A wants retain power and will negotiate only credible advantage, B is wary of outsiders and may retreat or protect access; they know no V plan. Capture or rescue, separation or defeat of coven, negotiation with enforceable release/end of coercion, withdrawal all possible; no mandatory fight/step or recipe offered. Prior captive count and threat fixed, no extra reward or mandatory sequel. Witness ordinary woodcutter previously saw people led toward shed; knows trail/visible surroundings not stat blocks, motives, exact present prisoners or secret route. Do not claim G1/G2 of a huge epic; bounded substantial tactical rescue/end-threat quest has independent reconnaissance, prisoner objective, deadly opposition and noncombat approaches. G3 for actual combat requires current positions, lighting, exact selected spells. This is precommitted preparation, not played events or V knowledge.",
+        "before": "D42907:00 Caul manor breakfast, daylight departure pending.",
+        "after": "D42911:10 ridge witness contact, V decides next action.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/quests.md",
+          "campaign/continuity/npcs.md"
+        ]
+      }
+    },
+    {
+      "sequence": 700,
+      "chunk_index": 507,
+      "source": "automation/recovery/chunks/D429/PLAY-REC-D429-BRIAR-LODGE-WOODCUTTER-APPROACH-ADVICE-001.json",
+      "source_blob": "a343f50b4168e873dc35e06d57531ff5ba187fda",
+      "request_id": "PLAY-REC-D429-BRIAR-LODGE-WOODCUTTER-APPROACH-ADVICE-001",
+      "source_checkpoint": "D429-1110-BRIAR-LODGE-RIDGE-WOODCUTTER-V-DECISION-001",
+      "destination_checkpoint": "D429-1113-BRIAR-LODGE-WOODCUTTER-ADVICE-V-DECISION-001",
+      "event": {
+        "event_id": "D429-BRIAR-LODGE-WOODCUTTER-LIMITED-DIRECTIONS-001",
+        "accepted": true,
+        "evidence": "Exact V 'We wanted to see what all the fuss is about. You?' Woodcutter replies he is here for ordinary woodcutting, has no business with the lodge women, and avoids their property. He volunteers limited useful firsthand topography: the hill path comes out at the west side of the lodge clearing, surrounding trees provide places to look without walking into the open, and the little outbuilding he previously saw people led toward is behind the lodge toward the right/east when approached from that path. He cannot say whether anyone is still inside, whether they went willingly, or what happens behind closed doors. He declines to go nearer or act as guide, wishes the party well and returns to his work. Cirren suggests observing from the trees before making contact. No new witness, secret passage, present occupant identification, magical knowledge, guaranteed safe approach, fee, check, hostility or travel. D429~11:13 at woodcutter's work area two rough miles short of lodge; await V approach choice. All previous party resources, horses, provisions, purse, LR progress, conditional fee and NPC review clocks unchanged.",
+        "before": "Woodcutter asks party's business.",
+        "after": "Woodcutter shares limited topography and returns to work; V chooses approach.",
+        "owner_paths": [
+          "campaign/continuity/campaign-state.md",
+          "campaign/continuity/session-log.md",
+          "campaign/continuity/npcs.md",
+          "campaign/continuity/quests.md"
+        ]
+      }
+    }
+  ]
+}

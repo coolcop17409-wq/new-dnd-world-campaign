@@ -74,3 +74,40 @@ D281-V-FIGURE-IT-OUT-7MP-ARCANA-SUCCESS-001 — Same check augmented by player-a
 D281-V-REVOKES-FIGURE-IT-OUT-7MP-RETCON-001 — Latest explicit player instruction retroactively declines that spend. MP7/7, original Arcana8/DC15 FAIL and no Arcana-only identification; prior Perception spell-warning inscriptions remain. Same scene time/location/gear/party, no new action.
 
 Standing player correction: Figure It Out grants **+1 per Martial Point**, replacing the stale +2/MP description. The seven-point use and Arcana-only identification were explicitly revoked, not healed in fiction; no seven-point debit/refund is posted. Original Arcana8/DC15 remains failed, MP7/7 unchanged, and the previously read spell-warning plate remains known. Exact instruction: User directly reverses previous seven-Martial-Point Figure It Out expenditure: 'Apologies i changed my mind on spending MP'. 7MP use and resulting Arcana15/DC15 success plus only its gained identification knowledge are superseded; original Arcana d20FACE8+0=8/DC15 FAIL remains, MP7/7 unchanged. Latest standing rule +1/MP remains, earlier successful PastLife inscription observation retained. No new roll/rest/movement/time/quest/resource acquisition. Supersedes prior event D281-V-FIGURE-IT-OUT-7MP-ARCANA-SUCCESS-001, not an in-fiction MP healing.
+
+
+## Reconciled accepted play through Day462
+
+Later explicit corrections below govern their stated scope; no unplayed preparation is promoted to an outcome.
+
+### D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001
+
+MP6/7, Vex consumed on corrected neutral BA natural1 miss, guard6/11, LR0/6
+
+Exact player 'Wait no i would’ve have vex on the first attack if I didn’t have sneak attack' explicitly retroactively chooses adopted Weapon Mastery Vex on successful main melee Psychic Blade attack, costing 1 Martial Point. Preserve main attack13+7=20 vs16, damage5 psychic, P8 HP11→6, no Sneak Attack. V MP7→6/7. Vex grants advantage on next attack against P8; crawling/prone disadvantage cancels, so previously adjudicated BA disadvantage roll (6,14) is superseded, not selected for favorable outcome. Explicitly announced fresh neutral single d20 for corrected dice mode, executed genuine Python secrets batch ba8b20935de0928f38c271069deb8195 face1+7=8 natural1 miss, no damage or Sneak Attack. Vex benefit used, P8 stays6/11, all other turns/positions unchanged, V action/BA spent movement/reaction available. Significant combat MP expenditure breaks ongoing qualifying wilderness LR sequence 3→0/6 under standing rest rule. No other expenditure. Player tactical priority is Vex when main hit did not qualify for Sneak Attack, proactively account for it and prompt before other limited feature use; no blanket delegation of unrelated resource spends.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0301-0350.json).
+
+### D356-ORSELD-CAMP-NPC-DEATH-SAVES-CORRECTION-001
+
+Player explicit correction; nonmassive 0HP opponents use death saves, P4 massive damage death, P8/P5 stabilized by Cirren. SG corrected independent targeting/concentration only, no altered attack rolls.
+
+Player explicit correction; nonmassive 0HP opponents use death saves, P4 massive damage death, P8/P5 stabilized by Cirren. SG corrected independent targeting/concentration only, no altered attack rolls.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0301-0350.json).
+
+### D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001
+
+Sup3/4, Psi5/6, PastLife3/3; same total22 and circle knowledge; corrected ordering for future authorized combined augmentations.
+
+Exact player correction: 'I would have used knack first before past. same dice so same result.' Player expressly corrects ordering of the already authorized augmentation, retaining the actual existing die faces and final success. Supersedes only resource attribution and ordering in D416-V-ORSAVEN-CIRCLE-ACCESS-COMMANDING-PRESENCE-PAST-LIFE-001 and corresponding resource captions in D416-ORSAVEN-CROWN-PERMANENT-CIRCLE-SEQUENCE-LEARNED-001. Original Persuasion13/DC18 (d20=6,+7) and original visible batch d540a63fb16e249ffb7786562493d118 remain immutable: Commanding Presence d8 face4 →17, then by explicit player-directed correction reuse the already executed d6 face5 originally labeled Past Life as the Knack contribution (not a fresh tool execution or duplicate RNG receipt), →22/DC18 success. Exactly one Superiority Die remains spent (3/4), one Psi die is expended because Knack converts failure into success (6→5/6), restore the mistakenly charged Past Life use (2→3/3). No new roll, rest, feature activation or passage of time. For future checks where the player has authorized both resources, use Knack before Past Life when eligible, stopping upon success; no new general delegation to spend either resource unasked. Circle sequence learned, palace permission, knowledge, horse custody and all other events/counters unchanged. V at Orsaven outer arrival chamber D416~16:40, next action open.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0601-0650.json).
+
+### D429-BRIAR-LODGE-INVISIBILITY-NOT-AUTOMATIC-HIDE-CORRECTION-001
+
+Immediate location awareness corrected; both remain invisible, localized, alive, no additional combat action.
+
+Exact player correction: 'Woohwoohwooh, being invisible just make them have disadvantage. Cirren and Fenar and I should still be about to get perception against their stealth to know where they are'. At unchanged R4 V6 start, correct prior narration/awareness, not actual movements or rolls. 2014 invisible condition and unseen-target rules do not automatically make a creature Hidden. Green Hag MM177 Invisible Passage verified exact source data/bestiary/bestiary-mm.json @ea2a16def25116746411fa1de80c346444228759 prevents physical passage evidence and mundane trail tracking; table interpretation consistent with player correction: it does not grant a free Hide action or magical silence, and immediate audible movement during combat can reveal approximate position without following a residual trail. Both hags used actions to become invisible, Gorse subsequently Dashed; neither took Hide or made a Stealth check. No invented opposed roll or Search action. In the still-close active combat, party can hear/locate B's retreat south, B(130,50) ~45ft south of V; Gorse's retreat east ~60ft from V at(185,85) is consistent with audible movement plus Cirren's already active necklace-direction spell. Their positions are currently localized for choosing attacks, not visible or magically outlined. No claim anyone can follow their trail indefinitely once out of immediate sensory contact; if genuine Hide/uncertainty occurs use Stealth vs passive Perception or actual Search as appropriate. Attack rolls against invisible targets at disadvantage unless legally canceled, respect actual range/cover/line of effect; spells/Opportunity Attacks requiring sight still cannot target them; Sneak Attack requires no disadvantage and otherwise qualifies. Area effects do not require sight of each target unless specified. Fenar's legal prisoner rescue and Cirren's valid Locate Object stand as independently chosen actions; no retcon of valid attacks or costs, no new free action/movement, time or spell use. V retains full R4 action/BA/move/reaction; no next action assumed. All HP/resources/positions/effects unchanged from prior chunk, neither witch escaped. A future player-authorized rewind if specifically requested may address earlier choices but this correction alone does not void actual rolls. Preserve actual enemy endpoints and current declared knowledge, not arbitrary free invisibility escape. This is a live mechanical adjudication correction, not a new spell or feature.
+
+[Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0701-0750.json).

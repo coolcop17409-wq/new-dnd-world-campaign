@@ -1,3 +1,11 @@
+## Current accepted custody — Day462
+
+V personal purse **3,539gp 0sp 1cp**; packed party reserve **12 rations / 16 feed**, before Day462 consumption. Four healthy horses; coach sold D404, original Bag of Holding received. Quill, Weaving Wasp Needles pair and Serpent Dart collected and paid; their original mechanics/attunement limits remain. Cirren holds and is attuned to the original Helm of Teleportation for party use, **3/3 charges**; V retains title and financing. V is attuned to cloak and Luckstone. Both Sending Stone pairs are ready1/1.
+
+Helm financing: original18,000gp principal, first1,215gp installment actually prepaid D394 (1,125 principal +90 interest); principal16,875gp, first dueD484 satisfied, nextD574. No new payment assumed. Wayfarer returned-project refund65.90gp remains unreceived, not included in V purse. Existing private/shared custody, claims and original evidence are preserved in the chronological annex below; neither a proposed reward nor restricted project cash is personal money.
+
+> Reconciled through accepted Day462: [chronological inventory changes](../../archive/continuity/accepted-d325-d462/inventory.md). This owning annex supplies the post-Day325 changes; later explicit corrections take precedence over older entries below.
+
 ## Current Sending Stones recharge correction (OOC-D394-SENDING-STONES-LONG-REST-001)
 
 The two matched pairs remain in existing custody with independent shared charges. Per the player's explicit Day394 ruling in rules-combat-recovery.md, each pair restores one shared use only at completion of a qualifying Long Rest. Older once-per-dawn descriptions below apply to past accepted play only. D394 current accepted availability: V/Tamsin 0/1, V/Meret 1/1. No new item, call, charge, custody or expenditure.
