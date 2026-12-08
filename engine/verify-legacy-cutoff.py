@@ -1,7 +1,9 @@
 """Verify exact historical cutoff preservation, without replaying or authenticating old dice."""
-import json, hashlib, subprocess
+import json, hashlib, subprocess, sys
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT))
+from automation.recovery_format import normalized_view
 def require(value,msg):
     if not value: raise ValueError(msg)
 def read(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
@@ -39,6 +41,9 @@ def main():
             require(note and note["source"]==p and note["source_blob"]==row["source_blob"] and note["archive"]==a and note["archive_blob"]==blob(a),"Unclassified archive difference: "+row["event_id"])
             added=set(arch["event"])-set(ev)
             require(added==set(note["added_keys"])=={"before","after"} and all(k in arch["event"] and arch["event"][k]==v for k,v in ev.items()),"Archive annotation may not overwrite original evidence")
+            view=normalized_view(p,(ROOT/p).read_text(encoding="utf-8"))
+            normalized=[x for x in view["events"] if x["event_id"]==row["event_id"]]
+            require(len(normalized)==1 and normalized[0]==arch["event"],"Annotated view must be exact reviewed source-quotation repair")
             observed_annotations.add(row["event_id"])
         require(ev["event_id"]==row["event_id"] and ev["owner_paths"]==row["owner_paths"],"Original event identity or owner mismatch")
         require(arch["source"]==p and arch["source_blob"]==row["source_blob"] and arch["request_id"]==original["request_id"] and arch["source_checkpoint"]==original["source_checkpoint"] and arch["destination_checkpoint"]==original["destination_checkpoint"],"Archived provenance mismatch")

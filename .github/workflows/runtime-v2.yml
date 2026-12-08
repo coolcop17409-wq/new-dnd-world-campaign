@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify candidate journal bridge against actual legacy consumer
+        run: python3 engine/test-owner-bridge.py
       - name: Execute all runtime module regressions
         run: node engine/test-runtime.mjs
       - name: Verify current shadow source projection
