@@ -1,0 +1,17 @@
+{
+  "advances_gameplay": false,
+  "created_at": "2026-12-08T21:34:07.019887+00:00",
+  "definition_pins": {
+    "atlas": "df5c1b570dc620ce10d86a364feae7dbbf887e9d",
+    "estates": "cacede63ab9c817c217338ea4077162856048ee5",
+    "maintenance": "3d108e04be9e0f655b5ed819b3ed3faa45de3e71",
+    "quests": "5e7c391dff781797bd4867de1a84b4fad72ff711",
+    "shops": "8e0bc822e96ce6fd399bc2cd32d24b8e2d4ffb70"
+  },
+  "lane": "smoke",
+  "mode": "smoke",
+  "request_id": "JOB-SMOKE-20261208-01",
+  "retry_of": null,
+  "schema_version": 1,
+  "source_commit": "48f77b198ec80e174b7d9144373a89f09af56590"
+}
