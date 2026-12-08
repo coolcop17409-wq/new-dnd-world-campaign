@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "mode": "shadow",
+  "authority": "legacy_github_owners_and_immutable_chunks",
+  "baseline_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "baseline_source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
+  "entrypoint": "campaigns/valenthia/live/head.json",
+  "new_event_writes_on_main": false,
+  "activation_gates": {
+    "baseline_verified": true,
+    "synthetic_unit_tests_passed": true,
+    "isolated_atomic_transaction_verified": true,
+    "source_index_valid": true,
+    "actual_main_turn_adapter_verified": false,
+    "complete_typed_domain_state": false,
+    "rule_parity": false,
+    "full_legacy_event_migration_or_verified_cutoff_and_downstream_consumer_parity": false,
+    "job_and_writer_cutover": false,
+    "rollback_drill_on_full_state": false
+  },
+  "note": "No shadow packet may override accepted play. No authority cutover until every gate is independently evidenced and user-authorized scope preserved. Do not add new recurring tasks."
+}

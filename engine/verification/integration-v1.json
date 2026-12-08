@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "mode": "shadow",
+  "unit_tests": {
+    "count": 33,
+    "readback_runtime_blob": "27cf7f8b277d0e8d77acaa86c809959829d06188",
+    "workflow_run": 48183698754
+  },
+  "adapter_tests": {
+    "count": 4,
+    "executed_in": "V8 Code Mode"
+  },
+  "baseline": {
+    "commit": "f9a3c6536ec81fd6aec9f033f1b71b364b367548",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "source_pins": 23,
+    "workflow_run": 48184181408
+  },
+  "index": {
+    "count": 298,
+    "unresolved": 0
+  },
+  "queue": {
+    "scheme_count": 27,
+    "pending": 25,
+    "due_at_baseline": 0
+  },
+  "git_transaction": {
+    "branch": "runtime-v2/synthetic-smoke-20261208",
+    "fixture_commit": "3313dc323ddc477a8c17790742a53b82e397fd7f",
+    "transaction_commit": "95ef17f035d389b500955d8d3b3a2bbab0b45553",
+    "exact_two_file_readback": true,
+    "duplicate_retry": "idempotent",
+    "workflow_run": 48184273200,
+    "never_merge": true
+  },
+  "preflight": {
+    "status": "fresh_read_only",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
+    "source_pins_changed": [],
+    "historical_pins_changed": [],
+    "recovery_inventory_unchanged": true,
+    "originals": 681,
+    "index_registry_pins_changed": [],
+    "index_entity_pins_changed": [],
+    "queue_pins_changed": [],
+    "live_authority": false
+  },
+  "synthetic_new_chunk_rejected": true,
+  "gameplay_events": 0,
+  "notes": "CI runs verified success for earlier engine version and baseline. New preflight workflow run still to be checked separately. No full mechanical implementation or live cutover."
+}

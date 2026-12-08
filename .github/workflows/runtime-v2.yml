@@ -13,5 +13,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Execute runtime unit tests (no campaign mutation)
         run: node engine/test-runtime.mjs
+      - name: Verify shadow baseline freshness and source projection (read only)
+        run: node engine/verify-shadow.mjs

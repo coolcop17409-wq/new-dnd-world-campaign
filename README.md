@@ -4,6 +4,8 @@
 
 **Functional system map:** [Integrated campaign architecture](campaign/continuity/system-architecture.md) routes world, simulation, economy, adventure, character, gameplay direction, rules and persistence through the current owners and five existing jobs. Operational live play still uses the fast path.
 
+**Runtime rebuild (shadow only):** [Engine implementation](engine/README.md) · [migration status](engine/MIGRATION.md). Current live authority and mandatory fast-play routing remain unchanged until verified cutover.
+
 ## Authority and game
 Owner-directed cutover 2026-11-20: GitHub owns live text/structured records, Drive Docs/workbooks are historical, art/maps remain Drive/Library. Public DM-only prep is private **in-game**, not access-controlled. Authority: latest explicit player corrections/accepted play → owning GitHub sources → adopted homebrew → 2014 D&D where silent. Check RULES before other 2014 references. Open `migration/TEST_REPORT.md` items remain unverified, never infer a pass.
 

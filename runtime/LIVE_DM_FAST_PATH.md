@@ -9,6 +9,9 @@
 4. Consult `runtime/SCOPED_RULES_INDEX.md` **only when a mechanic needs a fresh source**; retrieve its relevant RULES subsection and the current-region quest/NPC/DM preparation sections actually necessary for this scene, preserving unrevealed truth. Capture source path + revision/section once. Keep the verified scene packet **in conversation** until the actual scene changes.
 5. Use `dashboard/dashboard.json` for resource gaps and owning character CSV/event overlays only when disputed, missing or mechanically critical. The full world/estate/market archives are not startup prerequisites.
 
+## Optional runtime v2 read-only trial (not active)
+The owner-authorized shadow engine is described in engine/MIGRATION.md. Only use its compiled packet as a convenience if exact owner and accepted recovery pins, relevant source/index/queue pins and the recovery inventory are freshly verified with engine/preflight.js. It does not replace the mandatory startup chain, actual source ownership, any roll or the current immutable save procedure. Do not add extra per-turn fetches, use it if stale, or write a v2 live event on main. Continue existing play normally until all activation gates pass.
+
 ## Automatic quest delivery at a scene trigger
 
 At startup read `runtime/QUEST_DELIVERY.md` once alongside the exact accepted recovery suffix. Retain 2–4 fitting openings with their source, motive, condition, player status and miss priority. The rest of the regional queue stays available. Verify its checkpoint; merge later quest receipts or select matching rows from `prep/dm-only/quest-delivery/hooks.csv` if stale. Preserve refusals across regions and chats.
