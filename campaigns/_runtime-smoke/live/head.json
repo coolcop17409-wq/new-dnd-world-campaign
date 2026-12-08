@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "campaign_id": "runtime-smoke",
+  "revision": 0,
+  "last_event_id": "SYNTHETIC-BASE",
+  "checkpoint": "SYNTHETIC-BASE",
+  "applied_ids": [],
+  "rng_batch_ids": [],
+  "state": {
+    "clock": {
+      "day": 1,
+      "minute": 0
+    },
+    "actors": {
+      "fixture": {
+        "name": "Test fixture (not campaign)",
+        "controller": "dm",
+        "hp": {
+          "current": 10,
+          "max": 10
+        },
+        "purse_cp": null,
+        "resources": {}
+      }
+    },
+    "supplies": {
+      "food": 2
+    },
+    "positions": {
+      "fixture": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    "scene": {
+      "id": "synthetic",
+      "location": "test only",
+      "description": "No campaign entity or event",
+      "pending": "Synthetic test only",
+      "present": [
+        "fixture"
+      ]
+    },
+    "queue": []
+  }
+}
