@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "id": "JOB-SMOKE-20261208-01",
+  "lane": "smoke",
+  "advances_gameplay": false
+}
