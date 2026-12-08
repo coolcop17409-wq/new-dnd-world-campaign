@@ -1,11 +1,12 @@
 {
   "applied_ids": [
-    "EVT-V2-FULL-STATE-SMOKE-001"
+    "EVT-V2-FULL-STATE-SMOKE-001",
+    "EVT-V2-FULL-STATE-ROLLBACK-001"
   ],
   "baseline_context": {
     "active_npcs": "# Active NPCs · live DM lookup\n\nGenerated from the scene focus and disclosed profiles. Verify the accepted pause and newer recovery before use.\n\n**Scene pin** · `D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001`\nEvidence · `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`\n\n## Present\n\n- [Fenar Raukhar](../data/npcs/profiles/fenar.md) · On the final ridge approach Fenar knows a possible lower way around the webs. She can see the descent; the rest needs checking. V knows she wants her family to see the life she chose and that she hopes for a meal together. She retains the invitation for Hedra. Source automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json. Profile `b1d90649d3af`.\n- [Mara Venn](../data/npcs/profiles/mara.md) · Travels with Fenar’s party after the two Orsaven drawings and supervised Thornmere gauge comparison. The maker’s mark points toward Harrowdelve. She has her own notes. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json. Profile `3f6766dc7255`.\n- [Cirren Seventh](../data/npcs/profiles/cirren.md) · On the Ilvaran road after safely extracting the injured escort with Fenar. Holds and is attuned to V’s helm for party use. His sealed family letter went with the Wayfarer crew. Receipt is unconfirmed. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json. Profile `870f2dfb95a6`.\n\n## Reachable after actual contact\n\nNo actor pinned in this group.\n\nApply the seven-question gate before a significant interaction. A route, expected letter or promised consultation establishes no arrival.\n",
     "checkpoint_text": "CAMPAIGN_STATE — DAY 462 ~11:00 — SILARETH RIDGES, FINAL HOMEWARD APPROACH\n\nCURRENT EXACT PLAYED CHECKPOINT — D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001; latest event D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001.\n\nEXACT PENDING ACTION:\nSite fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event. \n\nPARTY COUNTERS:\nV Rogue5/Fighter3 level8, HP54/54 AC19 HD8/8 (5d8+3d10), MP8/8 Sup4/4 Psi6/6 PastLife3/3; AS/SW/PsiRecovery/freeWhispers1/1 each, cloak+Luckstone attuned, both stones1/1. Cirren Knowledge Cleric7 HP59/59 AC19 HD7/7 slots4/3/3/1 CD2/2, party-use helm attuned3/3. Fenar Beast Barbarian7 HP68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive, CLIMB40. Mara and all four horses healthy. Purse3539gp0sp1cp. Packed reserve12 ration-days/16 feed-days before today’s debit. Last full Long RestD458, wilderness progress4/6 all; no further rest or resource use at this pause.\n\nCONTINUITY:\nPeaceful draconian foragers left behind. Fenar led the accepted safe D459 rockfall detour; current lower route has not been scouted. Home contact and Hedra’s invitation delivery remain ahead. Arden voyage deferred. No spider attack, initiative, further movement, household arrival or V choice has happened. Preserve existing relationships and independently known NPC facts; private developments stay in their owning records. Dice remain delegated.\n\nSource: PLAY-D325-462-ACCEPTED-RECONCILIATION-001; exact immutable original `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`. Full causal history and explicit corrections are indexed in `archive/continuity/accepted-d325-d462/index.json`. No new event or roll was created by synchronization.\n",
-    "current": false,
+    "current": true,
     "history": {
       "original_files": 681,
       "path": "archive/continuity/accepted-d325-d462/index.json",
@@ -26,7 +27,7 @@
     }
   },
   "campaign_id": "runtime-smoke",
-  "checkpoint": "SYNTHETIC-NEXT",
+  "checkpoint": "SYNTHETIC-RESTORED",
   "coverage": {
     "activation": false,
     "source_referenced": [
@@ -51,10 +52,10 @@
       "fictional clock representation"
     ]
   },
-  "last_event_id": "EVT-V2-FULL-STATE-SMOKE-001",
+  "last_event_id": "EVT-V2-FULL-STATE-ROLLBACK-001",
   "legacy_authority": "campaign/continuity/campaign-state.md and existing owning records; immutable recovery unchanged",
   "mode": "synthetic",
-  "revision": 1,
+  "revision": 2,
   "rng_batch_ids": [],
   "schema_version": 1,
   "source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
@@ -246,7 +247,7 @@
         "initiative": 4,
         "level": 8,
         "name": "Valenthia",
-        "purse_cp": 353801,
+        "purse_cp": 353901,
         "resources": {
           "Action Surge": {
             "current": 1,
@@ -347,7 +348,7 @@
     },
     "supplies": {
       "feed_days": 16,
-      "ration_days": 11
+      "ration_days": 12
     }
   }
 }

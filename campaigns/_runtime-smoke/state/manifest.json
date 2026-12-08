@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "mode": "shadow_sharded_projection",
-  "checkpoint": "SYNTHETIC-NEXT",
+  "checkpoint": "SYNTHETIC-RESTORED",
   "meta": {
-    "checkpoint": "SYNTHETIC-NEXT",
+    "checkpoint": "SYNTHETIC-RESTORED",
     "mode": "shadow_domain_projection",
     "notes": [
       "No imported quantity is presumed physical, transferable or owned from sheet location alone.",
@@ -115,7 +115,7 @@
       "field": "inventory",
       "bucket": "v",
       "path": "campaigns/_runtime-smoke/state/shards/inventory/v-4c94485e0c21.json",
-      "sha256": "c77294fdb665215f3f82268bb2dae5e4a86a1c8517015cfb9471652518b6d648",
+      "sha256": "7acc3fe3dd487f074a40292f5a8d24a1248a82654a0ef0cb2494123ae33f5ce9",
       "count": 147
     },
     {
