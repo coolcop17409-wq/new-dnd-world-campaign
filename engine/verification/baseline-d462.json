@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "mode": "shadow",
+  "status": "pass",
+  "source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "latest_event": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+  "verified_source_pins": 23,
+  "checks": {
+    "owner_and_recovery_agree": true,
+    "generated_party_and_archived_counters_agree": true,
+    "compatibility_empty": true,
+    "original_count_matches_verified_receipt": true,
+    "pending_choice_preserved": true,
+    "pure_runtime_head_valid": true,
+    "source_pins_match": true
+  },
+  "prior_reconciliation": {
+    "originals": 562,
+    "events": 794,
+    "originals_preserved": 681,
+    "prior_regression_tests": 183
+  },
+  "coverage": {
+    "typed": [
+      "positive HP arithmetic",
+      "bounded numeric resources",
+      "purse in cp",
+      "packed supplies",
+      "positions",
+      "fictional clock representation"
+    ],
+    "source_referenced": [
+      "2014 mechanics",
+      "conditions",
+      "action economy",
+      "rest progress",
+      "inventory",
+      "NPC knowledge",
+      "quests",
+      "world schemes",
+      "estates",
+      "markets",
+      "special charges"
+    ],
+    "activation": false
+  },
+  "advances_gameplay": false,
+  "notes": "Imported verified cutoff, not replay of all historical prose into typed operations. Existing authority unchanged; no live v2 events."
+}
