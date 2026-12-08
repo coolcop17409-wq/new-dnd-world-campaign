@@ -2,6 +2,8 @@
 
 **Single operational fast-play contract:** [runtime/LIVE_DM_FAST_PATH.md](runtime/LIVE_DM_FAST_PATH.md). Read this after the mandatory repository startup chain. This supersedes contradictory older *procedural* advice; no accepted gameplay, RPG ruling, NPC relationship, DM secret, or owned record is overwritten by a fast-play routing guide.
 
+**Functional system map:** [Integrated campaign architecture](campaign/continuity/system-architecture.md) routes world, simulation, economy, adventure, character, gameplay direction, rules and persistence through the current owners and five existing jobs. Operational live play still uses the fast path.
+
 ## Authority and game
 Owner-directed cutover 2026-11-20: GitHub owns live text/structured records, Drive Docs/workbooks are historical, art/maps remain Drive/Library. Public DM-only prep is private **in-game**, not access-controlled. Authority: latest explicit player corrections/accepted play → owning GitHub sources → adopted homebrew → 2014 D&D where silent. Check RULES before other 2014 references. Open `migration/TEST_REPORT.md` items remain unverified, never infer a pass.
 
