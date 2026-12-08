@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "sera-veyt",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"sera-veyt\",\"deren-korr\"]": {
+      "from_id": "sera-veyt",
+      "to_id": "deren-korr",
+      "trust": "",
+      "respect": "",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "Disputed authority over military supply staffing.",
+      "basis": "Veyt suspects wrongdoing. The allegation and her request for wider screening are distinct from proof.",
+      "source": "world/politics/veyr-regional-security.md",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"sera-veyt\",\"deren-korr\"]",
+      "visibility": "dm",
+      "owner_path": "prep/dm-only/npcs/relationships.csv"
+    }
+  }
+}

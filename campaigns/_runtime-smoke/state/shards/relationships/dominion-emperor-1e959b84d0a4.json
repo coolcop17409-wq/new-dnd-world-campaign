@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "dominion-emperor",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"dominion-emperor\",\"gruumsh\"]": {
+      "from_id": "dominion-emperor",
+      "to_id": "gruumsh",
+      "trust": "",
+      "respect": "",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "Continued expansion under delegated authority.",
+      "basis": "Emperor’s office and empowerment depend on Gruumsh. The emperor pursues lasting indispensability.",
+      "source": "world/politics/iron-dominion.md",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"dominion-emperor\",\"gruumsh\"]",
+      "visibility": "dm",
+      "owner_path": "prep/dm-only/npcs/relationships.csv"
+    }
+  }
+}

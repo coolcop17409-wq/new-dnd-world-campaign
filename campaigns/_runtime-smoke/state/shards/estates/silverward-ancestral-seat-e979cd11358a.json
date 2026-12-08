@@ -1,0 +1,33 @@
+{
+  "field": "estates",
+  "bucket": "Silverward Ancestral Seat",
+  "data": {
+    "Silverward Ancestral Seat": {
+      "actual_expense_after_snapshot_gp": "156.00",
+      "actual_income_after_snapshot_gp": "0.00",
+      "available_gp": "0.00",
+      "cash_after_snapshot_events_gp": "0.00",
+      "cash_gp": "0.00",
+      "inventory_book_quantity": "0.0000",
+      "inventory_eligible_to_ship_quantity": "0.0000",
+      "inventory_in_transit_cost_basis_gp": "0.00",
+      "inventory_in_transit_quantity": "0.0000",
+      "inventory_items": {},
+      "inventory_on_site_cost_basis_gp": "0.00",
+      "inventory_quantity_delta_after_snapshot": "0.0000",
+      "inventory_reserved_delta_after_snapshot": "0.0000",
+      "inventory_transit_quantity_delta_after_snapshot": "0.0000",
+      "liabilities_gp": "0.00",
+      "projected_available_gp": "0.00",
+      "projected_cash_gp": "0.00",
+      "projected_liabilities_gp": "0.00",
+      "projected_receivables_gp": "0.00",
+      "receivable_events_after_snapshot_gp": "0.00",
+      "receivables_gp": "0.00",
+      "snapshot_available_gp": "0.00",
+      "snapshot_cash_gp": "0.00",
+      "snapshot_liabilities_gp": "0.00",
+      "snapshot_receivables_gp": "0.00"
+    }
+  }
+}

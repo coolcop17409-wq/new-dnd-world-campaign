@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "deren-korr",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"deren-korr\",\"sera-veyt\"]": {
+      "from_id": "deren-korr",
+      "to_id": "sera-veyt",
+      "trust": "",
+      "respect": "",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "Review of arrests and restoration of supply competence.",
+      "basis": "Korr contests the effects on his army and need not share her suspicions.",
+      "source": "world/politics/veyr-regional-security.md",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"deren-korr\",\"sera-veyt\"]",
+      "visibility": "dm",
+      "owner_path": "prep/dm-only/npcs/relationships.csv"
+    }
+  }
+}

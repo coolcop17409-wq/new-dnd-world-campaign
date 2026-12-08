@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "caul",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"caul\",\"v\"]": {
+      "from_id": "caul",
+      "to_id": "v",
+      "trust": "",
+      "respect": "Recognizes V as the Sovereign’s child on evidence",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "Future service conditional",
+      "shared_interests": "An enduring court and a trial of voluntary terms",
+      "basis": "Personally opened her collection. The terms preserve independent judgment.",
+      "source": "automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json",
+      "id": "[\"data/npcs/relationships.csv\",\"caul\",\"v\"]",
+      "visibility": "mixed",
+      "owner_path": "data/npcs/relationships.csv"
+    }
+  }
+}

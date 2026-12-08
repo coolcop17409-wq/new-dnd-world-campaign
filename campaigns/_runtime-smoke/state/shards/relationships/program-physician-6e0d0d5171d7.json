@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "program-physician",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"program-physician\",\"western-commissioner\"]": {
+      "from_id": "program-physician",
+      "to_id": "western-commissioner",
+      "trust": "",
+      "respect": "",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "Institutional chain of command",
+      "shared_interests": "Preserving the Western Program",
+      "basis": "Knowledge travels through the actual command chain.",
+      "source": "prep/dm-only/long-arc-two-antagonists-dm-only.md",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"program-physician\",\"western-commissioner\"]",
+      "visibility": "dm",
+      "owner_path": "prep/dm-only/npcs/relationships.csv"
+    }
+  }
+}

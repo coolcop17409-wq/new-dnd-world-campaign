@@ -1,0 +1,81 @@
+{
+  "field": "market",
+  "bucket": "Tarnford",
+  "data": {
+    "[\"Tarnford\",\"Mill Winch Ropeworks\",\"R02 — Rope of Mending\"]": {
+      "id": "[\"Tarnford\",\"Mill Winch Ropeworks\",\"R02 — Rope of Mending\"]",
+      "settlement": "Tarnford",
+      "dealer": "Mill Winch Ropeworks",
+      "lot": "R02 — Rope of Mending",
+      "quantity": 0,
+      "price_gp": "28",
+      "status": "Sold Day265 to Valenthia · consignment settled, out of stock",
+      "reference": "Xanathar's Guide to Everything (2017), p. 138",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "raw": {
+        "Settlement": "Tarnford",
+        "Dealer": "Mill Winch Ropeworks",
+        "Lot": "R02 — Rope of Mending",
+        "Units on hand": "0",
+        "GP per unit": "28",
+        "Item reference": "Xanathar's Guide to Everything (2017), p. 138",
+        "Status": "Sold Day265 to Valenthia · consignment settled, out of stock",
+        "Why the dealer carries it": "Retired millwright shortened a haul route and left a spare complete coil to be sold via Kevar Senn.",
+        "Party use or purchase tradeoff": "50-ft enchanted hemp rope that can be cut and later knit back together by action and command word, when loose cut sections touch and aren't in use. Lost rope length isn't replaced; modest exploration/rigging aid.",
+        "Supply type": "Consignment",
+        "Primary effect": "Mends cut touching rope",
+        "How ownership can change · DM preparation": "Day265 exact sale to Valenthia for28gp paid once; original single coil left Kevar Senn and is now in V coach custody. No restock nor hold; sale event D265-TARNFORD-ROPE-MENDING-PURCHASE-001."
+      }
+    },
+    "[\"Tarnford\",\"Carrier's Counter Apothecary\",\"R26 — Potion of Comprehension\"]": {
+      "id": "[\"Tarnford\",\"Carrier's Counter Apothecary\",\"R26 — Potion of Comprehension\"]",
+      "settlement": "Tarnford",
+      "dealer": "Carrier's Counter Apothecary",
+      "lot": "R26 — Potion of Comprehension",
+      "quantity": 0,
+      "price_gp": "40",
+      "status": "Withdrawn Day284 · original custodian retains lot",
+      "reference": "Waterdeep: Dungeon of the Mad Mage (2018), p. 62 (2014 rules-family)",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "raw": {
+        "Settlement": "Tarnford",
+        "Dealer": "Carrier's Counter Apothecary",
+        "Lot": "R26 — Potion of Comprehension",
+        "Units on hand": "0",
+        "GP per unit": "40",
+        "Item reference": "Waterdeep: Dungeon of the Mad Mage (2018), p. 62 (2014 rules-family)",
+        "Status": "Withdrawn Day284 · original custodian retains lot",
+        "Why the dealer carries it": "Retiring caravan interpreter left one unused language-translation draught with Aldis Sere.",
+        "Party use or purchase tradeoff": "Drink for Comprehend Languages 1 hour: understands literal meaning of heard spoken languages and touched written language, not speech production, secret codes or magical sigil decoding. Consumed when used; not a healing potion.",
+        "Supply type": "Consignment",
+        "Primary effect": "One-hour language comprehension",
+        "How ownership can change · DM preparation": "One sealed potion for 40 gp, cash sale on acceptance. No extra potion created, no V hold or purchase. D284-TARNFORD-CARRIER-S-COUNTER-APOTHECARY-REVIEW: owner withdraws all1 remaining units from offer, retaining title and the same original custodian at original counter/working location; former ask40gp is historical only. No sale, move, replacement or V knowledge."
+      }
+    },
+    "[\"Tarnford\",\"Petition & Ink\",\"R14 — Orator's Quill\"]": {
+      "id": "[\"Tarnford\",\"Petition & Ink\",\"R14 — Orator's Quill\"]",
+      "settlement": "Tarnford",
+      "dealer": "Petition & Ink",
+      "lot": "R14 — Orator's Quill",
+      "quantity": 1,
+      "price_gp": "",
+      "status": "Working property · NOT offered for sale",
+      "reference": "The Griffon's Saddlebag, Book One p. 93",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "raw": {
+        "Settlement": "Tarnford",
+        "Dealer": "Petition & Ink",
+        "Lot": "R14 — Orator's Quill",
+        "Units on hand": "1",
+        "GP per unit": "",
+        "Item reference": "The Griffon's Saddlebag, Book One p. 93",
+        "Status": "Working property · NOT offered for sale",
+        "Why the dealer carries it": "Lina inherited red-feather transcription quill and relies on it to earn normal letter-writing service fees.",
+        "Party use or purchase tradeoff": "Upon bonus-action activation, quill writes owner's dictated words on stationary nonliving surface within 15ft voice range, subject to source's total-cover and inactivity limits. Not sale stock; hire copying at 2sp per dictated page.",
+        "Supply type": "Working heirloom",
+        "Primary effect": "Voice transcription service",
+        "How ownership can change · DM preparation": "2sp per dictated page service, no item purchase. Ask for next binder's visit/referral; no quoted maker price or guaranteed date. Never treat this piece as available to buy."
+      }
+    }
+  }
+}
