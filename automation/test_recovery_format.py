@@ -60,7 +60,8 @@ class HistoricalFormatTests(unittest.TestCase):
         path=f'automation/recovery/chunks/D356/{name}.json'
         raw=(ROOT/path).read_text();e=normalized_view(path,raw)
         self.assertEqual(e,json.loads(raw))
-        with self.assertRaises(ValueError):validate_rng(e,path,raw,self.policy,set())
+        validate_rng(e,path,raw,self.policy,set())
+        self.assertEqual(e['rng_evidence'],json.loads(raw)['rng_evidence'])
         fake=[dict(request_id=name,path=path,blob=blob_sha(raw),kind='rng_shape')]
         with self.assertRaises(ValueError):normalized_view(path,raw,fake)
 

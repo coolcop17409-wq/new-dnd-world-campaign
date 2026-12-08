@@ -29,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Test synthetic transactions, deduplication and concurrent writes
-        run: python3 -m unittest automation.test_recovery_format automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_rng_gate automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -v
+        run: python3 -m unittest automation.test_historical_dice automation.test_recovery_format automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_rng_gate automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -v
       - name: Validate optional isolated integration fixture
         run: python3 automation/handoffs/sync-repair/check_fixture.py
       - name: Preserve failure diagnostics

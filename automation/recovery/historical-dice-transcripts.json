@@ -1,0 +1,417 @@
+[
+  {
+    "request_id": "PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+    "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json",
+    "blob": "3d711dca62b05ab92fb4061db54a010a3d29a5f3",
+    "source_evidence": "Exact player 'ok Action surge attack the one in melee, move and hold action to attack the next closest one when an ally gets in melee, bonus second wind' authorizes normal main melee Psychic Blade vs P5 captain, BA Second Wind, movement staying within existing hostile reach, Action Surge Ready main melee Psychic Blade under accepted D308 exception triggered by ally engaging closest other target P4 Guard. R2 V initiative15 from(65,-35), P7 Dodge already completed. Genuine batch893098c0fa81bba19cc9fd1781918f30: attack2+7=9 miss AC18, no SA damage; Second Wind d10 face3+Fighter3=6, HP19→25, SecondWind1→0. V moves 5ft diagonally to(60,-30), stays within reach P4/P5, no OA; spends ActionSurge1→0 to Ready one melee Psychic Blade targeting adjacent P4 when companion enters melee. No Vex on miss or extra spend. R2 P2/P3 exploit Fenar Reckless, half cover effective AC18; P4 attacks V AC19; P5 defends against Fenar AC16; P6 shoots Fenar effective AC18. Genuine batch91afcfe2dd306dd2ce61ceeea11180a6: P2 bow adv(11,10)+4=15 miss,(13,1)+4=17 miss; P3 bow adv(13,16)+4=20 hit d8(5)+2=7 pierce halved3 Fenar59→56,(9,2)+4=13 miss; P4 spear8+3=11 miss V; P5 greatsword adv(8,20) critical 4d6(6,1,4,2)+3=16 slashing halved8 Fenar56→48; adv(10,5)+5=15 miss; P6 bow adv(8,13)+4=17 miss,(8,5)+4=12 miss. R2 C stands 15ft, moves from(75,-30) to(65,-35) 10ft actual, enters adjacency to P4 (60,-35), V authorized Ready trigger met. Genuine batch4c27722cabcb752f6b89695e8a77fe65: V reaction melee psychic15+7=22 vs16 hits, d6(2)+4 plus SA2d6(2,1)=9 psychic, P4 11→2HP, V reaction spent, no new MP; Cirren casts 3rd level Spirit Guardians (slots4/3/2→4/3/1), concentration active 15ft radius centered C; designates allies/unarmed laborers unaffected, hostile entering/starting turn DC16 Wis, 3d8 radiant half on success; appearance itself not immediate damage. P1 stays(65,-5) outside radius and shoots concentrating Cirren through melee half cover AC21, same batch d20 nat1+3=4 miss. Fenar R2 activates Longtooth Shift BA Shift3→2/3, 8 temporary HP (level6+Con2), one minute; no separate fang BA on same turn, Rage active. Reckless attacks captain: genuine batch6f25ca9e64484cdc1759a531f050d59d adv(14,6)+8=22 hit d12(4)+7=11 P5 20→9; claw adv(17,11)+9=26 hit d6(3)+8=11 P5 9→0 dead; steps to now vacant captain square(65,-30) adjacent wounded P4, extra claw adv(19,3)+9=28 hit d6(5)+8=13 P4 2→0 dead. R2 ends, P5/P4/P8 dead. Existing fixed morale trigger captain disabled applies: R3 P7 sees captain fall from gate across clearing, drops spear and calls surrender, remains at gate no Dodge/hostile attack, other survivors have not yet had R3 turns and may surrender/retreat on their own choices, no instant mass capitulation, no V attack on surrendered foe. No distant signal/extra troops or civilian injury. Actual D356 camp time ~15:13; V R3 active. R3 action/BA/reaction/movement refreshed; SA available when eligible, action surge and Second Wind spent. No party coin/custody changes. All prior facts preserved.",
+    "rng_evidence": {
+      "status": "rolled",
+      "generator": "python.secrets.randbelow",
+      "receipts": [
+        "893098c0fa81bba19cc9fd1781918f30",
+        "91afcfe2dd306dd2ce61ceeea11180a6",
+        "4c27722cabcb752f6b89695e8a77fe65",
+        "6f25ca9e64484cdc1759a531f050d59d"
+      ],
+      "faces_and_results": "Exact player 'ok Action surge attack the one in melee, move and hold action to attack the next closest one when an ally gets in melee, bonus second wind' authorizes normal main melee Psychic Blade vs P5 captain, BA Second Wind, movement staying within existing hostile reach, Action Surge Ready main melee Psychic Blade under accepted D308 exception triggered by ally engaging closest other target P4 Guard. R2 V initiative15 from(65,-35), P7 Dodge already completed. Genuine batch893098c0fa81bba19cc9fd1781918f30: attack2+7=9 miss AC18, no SA damage; Second Wind d10 face3+Fighter3=6, HP19→25, SecondWind1→0. V moves 5ft diagonally to(60,-30), stays within reach P4/P5, no OA; spends ActionSurge1→0 to Ready one melee Psychic Blade targeting adjacent P4 when companion enters melee. No Vex on miss or extra spend. R2 P2/P3 exploit Fenar Reckless, half cover effective AC18; P4 attacks V AC19; P5 defends against Fenar AC16; P6 shoots Fenar effective AC18. Genuine batch91afcfe2dd306dd2ce61ceeea11180a6: P2 bow adv(11,10)+4=15 miss,(13,1)+4=17 miss; P3 bow adv(13,16)+4=20 hit d8(5)+2=7 pierce halved3 Fenar59→56,(9,2)+4=13 miss; P4 spear8+3=11 miss V; P5 greatsword adv(8,20) critical 4d6(6,1,4,2)+3=16 slashing halved8 Fenar56→48; adv(10,5)+5=15 miss; P6 bow adv(8,13)+4=17 miss,(8,5)+4=12 miss. R2 C stands 15ft, moves from(75,-30) to(65,-35) 10ft actual, enters adjacency to P4 (60,-35), V authorized Ready trigger met. Genuine batch4c27722cabcb752f6b89695e8a77fe65: V reaction melee psychic15+7=22 vs16 hits, d6(2)+4 plus SA2d6(2,1)=9 psychic, P4 11→2HP, V reaction spent, no new MP; Cirren casts 3rd level Spirit Guardians (slots4/3/2→4/3/1), concentration active 15ft radius centered C; designates allies/unarmed laborers unaffected, hostile entering/starting turn DC16 Wis, 3d8 radiant half on success; appearance itself not immediate damage. P1 stays(65,-5) outside radius and shoots concentrating Cirren through melee half cover AC21, same batch d20 nat1+3=4 miss. Fenar R2 activates Longtooth Shift BA Shift3→2/3, 8 temporary HP (level6+Con2), one minute; no separate fang BA on same turn, Rage active. Reckless attacks captain: genuine batch6f25ca9e64484cdc1759a531f050d59d adv(14,6)+8=22 hit d12(4)+7=11 P5 20→9; claw adv(17,11)+9=26 hit d6(3)+8=11 P5 9→0 dead; steps to now vacant captain square(65,-30) adjacent wounded P4, extra claw adv(19,3)+9=28 hit d6(5)+8=13 P4 2→0 dead. R2 ends, P5/P4/P8 dead. Existing fixed morale trigger captain disabled applies: R3 P7 sees captain fall from gate across clearing, drops spear and calls surrender, remains at gate no Dodge/hostile attack, other survivors have not yet had R3 turns and may surrender/retreat on their own choices, no instant mass capitulation, no V attack on surrendered foe. No distant signal/extra troops or civilian injury. Actual D356 camp time ~15:13; V R3 active. R3 action/BA/reaction/movement refreshed; SA available when eligible, action surge and Second Wind spent. No party coin/custody changes. All prior facts preserved."
+    },
+    "batch_ids": [
+      "893098c0fa81bba19cc9fd1781918f30",
+      "91afcfe2dd306dd2ce61ceeea11180a6",
+      "4c27722cabcb752f6b89695e8a77fe65",
+      "6f25ca9e64484cdc1759a531f050d59d"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
+    "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
+    "blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+    "source_evidence": "Player 'Cirren stabilize the enemy, Fenar and I will pursue. Pursue and attack to get steak attack with the best of our ability, use vex or outrageous athleticism' delegates pursuit movement/attacks, SA setups and Vex/OA MP spending only. Player correction 'Why would they be already dead??? they would be making death saves' overrides automatic NPC death narration for all applicable 0HP enemies, preserves every original damage/attack roll, uses 2014 massive-damage exception (P4 had 2/11 and took13, excess11 equals maxHP, dies). P8 and P5 were unconscious dying, not dead. Cirren's corrected independent intent excludes already-downed P8 from R2 Spirit Guardians and releases concentration after R2 captain/guard fall and no fighting foes in radius, rather than harm dying captives; no previously rolled spell damage, spell slot or attacks changed. Genuine death saves batch7155c2561a82334e60330228afc3aeb1: P8 R2=5 fail,R3=8 fail,R4=12 success; P5 R3=16 success,R4=12 success. Cirren R4 Medicine+8 DC10 d20 15=23 stabilizes P8; no slot. P4 dead, cannot stabilize. R4 V advances30ft to(20,-10), P2 Scout AC13 HP16: main thrown Psychic Blade nat1 miss, bonus d20 15+9=24 hit d4(3)+4=7, P2 9/16; no SA. Vex1MP V6→5 on BA hit; OA2MP V5→3 speed60, advances20ft to(0,-5). Genuine batch299456d162592be9122cd7dbb2633a7c. P2 disengages to(-20,0), P3 HP9 dashes to(-70,0), P6 HP16 dashes to(-35,0) through west gate. Fenar R4 OA2MP F6→4, Dash speed70, intercepts P3 from(-65,0). No OA attacks as fleeing scouts choose escape. R5 V advances10ft to(-10,-5), prior Vex advantage main P2 4,14 keep14+9=23, d6(4)+4=8 + SA2d6(3,1)=4, total12 P2 9→0 unconscious dying, no massive damage. BA thrown P6 8+9=17 hit d4(3)+4=7 P6 16→9, Vex1MP V3→2, V advances20ft to(-30,-5). Genuine batch6bd9ab19c4806126ed4874380acf6e90. P2 R5 death save12 success; P3 yields to Fenar's interception on own turn, HP9 unchanged, drops weapon, no strike; P6 dashes along trail into scrub approx(-95,0). P5 R5 save4 failure (2 successes1 failure); Cirren R5 Medicine7+8=15 DC10 stabilizes P5. Genuine correction batch e75219db48ac9501cd5be375f3bf2f34. P7/P1 remain surrendered and unbound under supervision near gate/camp. Fenar R5 spends OA2MP F4→2 to pursue P6 in rough scrub, reaches adjacent(-90,0); Rage/Reckless attack with double-claw rend adv13,13 keep13+8=21 vsAC13, d12(8)+7=15 P6 9→0 unconscious dying, excess6<16, no subsequent attacks, no massive damage. Genuine batchf12cd82d5b63a8923bbd28bc44eb8165. P6 already took R5 turn, first death save due R6 init8; P2 R6 init14 next. No scout escaped; no new injury to PCs, no new ranged signal, no reinforcements or further resource spending. Preserve all original R1–3 attack rolls, surrender events, actual HP. Prior interrupted attempted pursuit record did not create a file, this single correction incorporates actual previously executed pursuit rolls plus corrected death saves and Medicine. Hostile action ends but casualty-care timing still live. No automatic tying, looting, interrogation, rewards, time advance beyond R5 or resurrection. Standing prospective NPC death saves rule: all applicable downed enemies roll 2014 saves with massive-damage exception; record new explicit player correction for RULES at owner sync. Prior erroneous 'dead' flags superseded only for nonmassive casualties. Owner reconciliation pending.",
+    "rng_evidence": {
+      "status": "rolled",
+      "receipts": [
+        {
+          "batch_id": "299456d162592be9122cd7dbb2633a7c",
+          "faces": [
+            1,
+            15,
+            3
+          ],
+          "description": "R4 V attacks/damage"
+        },
+        {
+          "batch_id": "6bd9ab19c4806126ed4874380acf6e90",
+          "faces": [
+            4,
+            14,
+            4,
+            3,
+            1,
+            8,
+            3
+          ],
+          "description": "R5 V attacks/damage"
+        },
+        {
+          "batch_id": "f12cd82d5b63a8923bbd28bc44eb8165",
+          "faces": [
+            13,
+            13,
+            8
+          ],
+          "description": "R5 Fenar attack/damage"
+        },
+        {
+          "batch_id": "7155c2561a82334e60330228afc3aeb1",
+          "faces": [
+            5,
+            16,
+            8,
+            12,
+            12,
+            15
+          ],
+          "description": "Missed death saves, R4 Medicine correction"
+        },
+        {
+          "batch_id": "e75219db48ac9501cd5be375f3bf2f34",
+          "faces": [
+            12,
+            4,
+            7
+          ],
+          "description": "R5 P2 and P5 saves, Medicine"
+        }
+      ],
+      "generator": "python.secrets.randbelow"
+    },
+    "batch_ids": [
+      "299456d162592be9122cd7dbb2633a7c",
+      "6bd9ab19c4806126ed4874380acf6e90",
+      "f12cd82d5b63a8923bbd28bc44eb8165",
+      "7155c2561a82334e60330228afc3aeb1",
+      "e75219db48ac9501cd5be375f3bf2f34"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
+    "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
+    "blob": "aa7b00e5de5a3171e03991a8cba8747532fac136",
+    "source_evidence": "Exact player 'Get the evidence, knack these two out and leave.' interpreted in context as take recovered evidence, knock both captive men unconscious nonlethally, and withdraw, not kill, spend Knack/MP, attack other occupants, free workers, or clear the depot. D359~10:27, V secures existing original rehearsal map, paired issue tallies and shipment paperwork in pack; no invented new documents, sponsor seal or warehouse search. Q and P10 already disarmed, wrists tied, not mechanically restrained/paralyzed simply by wrist binding; both protect themselves with Dodge on their turns, no unarmed attack or escape attempted while exit controlled by Cirren. Initiative genuine batch a1475e9a1d0a892daa4431cd884b6b74 Q19+2=21,V11+5=16,P10 7+2=9,C5+2=7,F3+2=5. V uses melee Psychic Blades and declared nonlethal intent, Fenar independently accepts limited nonlethal incapacitation to prevent immediate alarm, Cirren guards doorway and maintains Silence, does not strike. Allies adjacent to target when required; no SA with uncanceled disadvantage. R1 V P10 main13+7=20 vs12, d6(4)+4+SA2d6(1,1)=10, HP27→17; BA2+7=9 miss. F Q Reckless advantage canceled by Dodge: greataxe-flavored double claw2+8=10 miss; beast claw3+9=12 hits d6(5)+8=13 Q27→14, extra claw8+9=17 hits d6(3)+8=11 Q14→3. R2 V P10 Dodge disadvantage main19,6 keep6+7=13 hit d6(4)+4=8 P10 17→9; BA14,13 keep13+7=20 hit d4(4)+4=8 P10 9→1; no SA. F Q double claw5+8=13 hits d12(10)+7=17, Q3→0 nonlethal stable; F moves adjacent P10, claw17+9=26 hits d6(6)+8=14 P10 1→0 nonlethal stable. No massive damage (excess14/13<27). All attacks original genuine receipt, total V26 against P10, F41 against Q and14 against P10. No new V limited resource or HP change. Q/P10 remain bound and stable in office, disarmed weapons separated in room, no new gear or coin taken. D359 natural recovery timer batch7deac1b7f2c5fc26145310c84ec82242 P12 d4=1h (from10:20 ~11:20), Q d4=4h (~14:27), P10 d4=1h (~11:27); do not advance to those times yet. Office Silence maintained during encounter and initial withdrawal. Party leaves office under already accepted recruit cover, records concealed in pack, crosses supply hall and exits via cistern stair. No new hall attack or speech by V, four civilian workers unharmed and still present; no seizure/destruction of uniforms stored at depot, no crate corroboration or laborer testimony obtained. Exterior withdrawal group Stealth DC15 genuine same batch V16+11=27, C boots adv9,6 keep9+2=11, F3+5=8; only one succeeds, group failure. As party skirts around outer slope toward west-side guide, front elevated scout catches glimpses of C/F in exposed gap and calls attention to movement near outer track; V individually remains concealed. Other sentries do not yet know office attack or recognize party as proven enemies; they remain on watch and one gate guard looks toward the reported movement, no pursuit or attack observed, no distant signal/confirmed report. Party gains intervening woodland cover without new encounter and rejoins willing guide at screened exterior location, ~10:40, withdraws beyond direct sight; no guaranteed undetected escape or claim no alarm at all. No observed discovery of captives yet; local suspicion may cause independent investigation with actual elapsed time. Cirren ends Silence once safely out, no replacement slot; Read Thoughts duration expires, F Rage expires around10:30, no Shift, reckless expires. Psychic Whispers still active V-to-Q,P10,C until~11:24, within mile where applicable, targets unconscious cannot reply or hear as conscious interlocutors. Seven active fighters remain at depot, P12/Q/P10 stable bound, command7+C intact. No final wayhouse attack clock, no remote reinforcement, no reward payment. Next decision outside fort with guide, physical evidence sufficient for route and corroboration; actual sponsor authentication unresolved, command route 8 trail miles per Q/map.",
+    "rng_evidence": {
+      "status": "rolled",
+      "batches": [
+        "a1475e9a1d0a892daa4431cd884b6b74",
+        "7deac1b7f2c5fc26145310c84ec82242"
+      ],
+      "reason": "Actual user-visible Python secrets rolls, faces and totals preserved in evidence."
+    },
+    "batch_ids": [
+      "a1475e9a1d0a892daa4431cd884b6b74",
+      "7deac1b7f2c5fc26145310c84ec82242"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+    "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json",
+    "blob": "a723d8aeb90f67628106f7521920bbc403e49333",
+    "source_evidence": "Player exact 'We need to intercept and take him out' authorizes ambushing the actual approaching scout and incapacitating him, not a new remote attack or killing unconscious prisoners. Subsequent exact 'Search and tie em up' authorizes searching, disarming and binding him. D359~14:05–14:10 on wooded switchback about4.9 trail miles beyond depot,3.1 miles short of field command. V/C/F wait until P11 within15ft of V/F and20ft of C. Group Stealth DC15 genuine Python batch559ab05a47e77ad0e0b4cf6f27d20685 V3+11=14,C boots adv6,17 keep17+2=19,F1+5=6, failure; P11 notices approach before ambush, not surprised. Initiative same genuine batch C13+2=15,F12+2=14,P11 5+2=7,V1+5=6. C independently casts Command 'Halt' first-level slot, P11 Wisdom13+1=14 vsDC16 fails, C slots1st4→3. F moves into melee, two Reckless greataxe attacks narrated double-claw rend, no Rage or Shift, genuine batchff13162ab6fd7edf856727f62f14c255: adv4,9 keep9+8=17 hits AC13, d12(4)+5=9 P11 16→7; adv3,3 +8=11 miss. P11 obeys Halt on his turn, no movement/action. V moves into melee beside F, genuine batchd44d397135ead8971e627c73dd411d15 d20 9+7=16 hit; psychic d6(3)+4=7 plus Sneak Attack2d6(1,5)=6 total13 P11 7→0, nonlethal melee knockout stable; excess6<16, no death save. No bonus attack or additional damage rolled. Same genuine batch d4=3h natural recovery at approximately17:06; no actual awakening yet. No party injury or V/F limited feature spend. F moves scout into shaded undergrowth off trail; on player's subsequent instruction searches and uses ordinary scout belt/pack cord to bind wrists/ankles, no personal rope expenditure or contested check; stable unconscious alive, not abandoned or handed off yet. Recover standard Scout leather armor1, shortsword1, longbow1, quiver1 with uncounted ordinary arrows, 1sp personal coin from genuine minor coin roll batchda902f3beff1bbfd052fb25f79af2daa d6=1; held as seized property separate from V purse, no sale. No written dispatch or orders recovered; newly adjudicated messenger intended verbal warning, does not prove sponsor. No interrogation, forced awakening, automatic permanent incapacitation, new enemy or signal. All other custody and travel facts unchanged. P11 existing depot fighter detached, warning intercepted before reaching command; command still no report from him, no omniscient response. V next choice whether continue, arrange custody, or await recovery.",
+    "rng_evidence": {
+      "status": "rolled",
+      "receipts": [
+        {
+          "batch_id": "559ab05a47e77ad0e0b4cf6f27d20685",
+          "generator": "python.secrets.randbelow",
+          "rolls": "Stealth V3 C6,17 F1; initiative C13 F12 P11 5 V1"
+        },
+        {
+          "batch_id": "ff13162ab6fd7edf856727f62f14c255",
+          "generator": "python.secrets.randbelow",
+          "rolls": "Command WIS13; Fenar attacks advantage4,9 damage d12=4; advantage3,3 miss"
+        },
+        {
+          "batch_id": "d44d397135ead8971e627c73dd411d15",
+          "generator": "python.secrets.randbelow",
+          "rolls": "V melee d20=9, d6 damage3, SA1,5; recovery d4=3h"
+        },
+        {
+          "batch_id": "da902f3beff1bbfd052fb25f79af2daa",
+          "generator": "python.secrets.randbelow",
+          "rolls": "Scout coin d6=1sp"
+        }
+      ]
+    },
+    "batch_ids": [
+      "559ab05a47e77ad0e0b4cf6f27d20685",
+      "ff13162ab6fd7edf856727f62f14c255",
+      "d44d397135ead8971e627c73dd411d15",
+      "da902f3beff1bbfd052fb25f79af2daa"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+    "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001.json",
+    "blob": "5e591e8bf126964b43b5fd163880884b656026ec",
+    "source_evidence": "Exact player 'cirren silence ritual from afar, fenar and i will coordinate moving close to take him out together' authorizes ritual casting, coordinated covered approach and attacks on western sentry P20, no additional V limited-use expenditure or attack on surrendered target. D359~16:35–16:50 V/C/F move through screened western slopes using prior recon. Cirren independently chooses concealed sheltered casting point approximately(-150,5) within ~97ft of P20 at(-60,40), clear path to spell point, terrain/wind screens ordinary audible verbal components from local watch at this distance. Ritual Silence prepared (2014 10 additional minutes plus normal action, no slot), maintains concentration through casting, completes before attack near16:50, sphere20ft radius centered(-60,40,0), duration up to10min until~17:00. V/F close to separate screened positions~15ft from P20 as ritual completes. Local passive Perception12 (Veteran; distant scouts lack direct sightline on screened west slope). Genuine batch f4877617262ac9128ea5d42693f2cf27: V Stealth13+11=24, F20+5=25, both succeed. Initiative P20 19+1=20,F10+2=12,V5+5=10,C5+2=7. No automatic surprise: P20 notices abrupt silence, uses Search on first turn, genuine batch1eb6e4d13e01d0bf1712c1308737fc6e d20 2+2=4 vs24/25, neither detected before attacks, no move or alarm. F moves into melee, BA Rage claws2→1/4, Reckless Attack. Same batch vs P20 AC17 HP58: double-claw rend adv9,2 keep9+8=17 hit d12(10)+7=17, HP41; Beast Claw adv16,6 keep16+9=25 hit d6(2)+8=10 HP31; extra claw adv16,13 keep16+9=25 hit d6(1)+8=9 HP22. V advances from concealed position into melee, hidden first strike advantage; main psychic blade adv18,11 keep18+7=25 hit d6(6)+4 plus SA2d6(5,5)=20 psychic HP22→2, Fenar adjacent additionally enables SA. V BA melee psychic blade normal8+7=15 miss. Both intended nonlethal if target reduced to0; no V MP, Psi, superiority, Action Surge or Second Wind used; no extra attack. P20 cannot audibly shout within sphere. C uses movement and Dash to close via screened route to approximate(-95,25) outside Silence, maintaining concentration, no new spell slot. R2 P20 at2/58, two attackers adjacent; predeclared morale DC10 WIS+0, failure surrender, success disengage30ft toward bay and try warn beyond sphere; actual Python secrets batchb8b2f7555963196924e78260f2d64cf6 nat1+0=1 fails, P20 voluntarily drops weapons and raises hands, conscious wounded2/58, no attack/flight or audible alarm. V/F halt attacks on surrender; no binding or search yet, next player choice. Local skirmish over, no damage to party. Other seven command occupants P18/C hut,P19/P22 overlook,P21 mast,P23/P24 bay remain fixed and no observed response; no general alarm, no supply/attack deployment or reinforcement. F Rage active until~17:00, Reckless exposure until next own turn. P11 remains stable bound unguarded until expected17:06; courier not yet delivered, no Mara response. No loot/coin/food or other resource change. User may secure sentry and decide further infiltration; owner reconciliation pending.",
+    "rng_evidence": {
+      "status": "rolled",
+      "receipts": [
+        {
+          "batch_id": "f4877617262ac9128ea5d42693f2cf27",
+          "generator": "python.secrets.randbelow",
+          "rolls": [
+            [
+              "V stealth",
+              13
+            ],
+            [
+              "F stealth",
+              20
+            ],
+            [
+              "V initiative",
+              5
+            ],
+            [
+              "F initiative",
+              10
+            ],
+            [
+              "C initiative",
+              5
+            ],
+            [
+              "P20 initiative",
+              19
+            ]
+          ]
+        },
+        {
+          "batch_id": "1eb6e4d13e01d0bf1712c1308737fc6e",
+          "generator": "python.secrets.randbelow",
+          "rolls": [
+            [
+              "P20 search",
+              2
+            ],
+            [
+              "F rend attack",
+              9,
+              2
+            ],
+            [
+              "rend damage",
+              10
+            ],
+            [
+              "F claw attack",
+              16,
+              6
+            ],
+            [
+              "claw damage",
+              2
+            ],
+            [
+              "F extra claw attack",
+              16,
+              13
+            ],
+            [
+              "extra claw damage",
+              1
+            ],
+            [
+              "V main attack",
+              18,
+              11
+            ],
+            [
+              "psychic damage",
+              6
+            ],
+            [
+              "SA damage",
+              5,
+              5
+            ],
+            [
+              "V bonus attack",
+              8
+            ]
+          ]
+        },
+        {
+          "batch_id": "b8b2f7555963196924e78260f2d64cf6",
+          "generator": "python.secrets.randbelow",
+          "rolls": [
+            [
+              "P20 morale WIS",
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "batch_ids": [
+      "f4877617262ac9128ea5d42693f2cf27",
+      "1eb6e4d13e01d0bf1712c1308737fc6e",
+      "b8b2f7555963196924e78260f2d64cf6"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
+    "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
+    "blob": "c5ea8730ef3f8629632498064eaf13d3fac1e6d6",
+    "source_evidence": "Exact player 'Same thing Cirren ritual silence the barracks Fenar and I go in to take out the soldiers, Cirren makes sure no one escapes outside' authorizes coordinated ritual, quiet entry, melee incapacitation, and Cirren blocking escape. D359~16:51–17:02. V/F/C leave P20 bound/gagged conscious2HP in western concealed recess(-85,35), unguarded during operation, no escape established. Cirren moves to screened western casting vantage with clear spell path to existing sleeping bay's entrance and completes Silence as prepared ritual (10min plus one-action casting time, ~11min with positioning); old western spell ends and F's previous Rage expires~17:00. New fixed Silence centered at approximate bay western doorway(-45,40,0) radius20ft covers both guards inside bay and their doorway; exterior beyond sphere not silent. Bay door position local tactical ruling consistent with fixed bay centered(-30,40), no invented additional exits. No spell slot expended. V/F approach through western concealment; actual Stealth DC12 batch563fb8b748742691dc6d1eebdfdfa314 V1+11=12 and F12+5=17 both succeed; natural1 is not automatic failure on ability check. Guards notice loss of sound and then intruders, no automatic surprise. Initiative same actual batch: C6+2=8; V1+5=6,F4+2=6,P23 5+1=6 (tie DM resolves V,F,P23); P24 2+1=3. C moves to block doorway and Readies grapple if guard flees, concentration retained, no spell or actual reaction used. V/F enter side by side within melee of P23, F adjacent qualifies SA, no hidden advantage assumed once in view. Both declare nonlethal melee finishing blows. F conserves final Rage, uses Reckless double-claw rend mechanically ordinary greataxe. Actual batch359ed9a8db6826b858e2d439f00556f8: V main P23 19+7=26 vs16, d6(2)+4=6 + SA2d6(1,3)=4, P23 11→1; BA12+7=19 hit d4(1)+4=5, P23 1→0 stable unconscious (excess4<11). F P24 adv14,11 keep14+8=22 hit d12(1)+5=6, 11→5; second adv3,2 keep3+8=11 miss. P24 on own turn sees comrade down and doorway covered, actual morale d20 5+0=5 vs DC12 fails, drops spear and surrenders; no attempt to run past C. No enemy attack/damage/escape/signal, no other defenders visibly alerted. F independently binds/disarms the two in keeping with the same quiet capture procedure, keeping them together within barracks out of other defenders' view and supervised currently, ordinary kit lashings, no new costs or gear seizure. P23 natural recovery d4=4h actual batch932034a07505025af9da0edb18a52023 due~21:02, alive stable; P24 conscious5/11. No search or remittance acquired. D359~17:03. Five remaining active enemies retain positions, no warning or deployment observed. P11 expected natural recovery17:06 not elapsed yet, P20 unguarded bound, no automatic lasting detention. C Silence concentration up to~17:12, no Rage active, no V limited use or HP change. Owner reconciliation pending.",
+    "rng_evidence": {
+      "status": "rolled",
+      "receipts": [
+        {
+          "batch_id": "563fb8b748742691dc6d1eebdfdfa314",
+          "rolls": [
+            1,
+            12,
+            1,
+            4,
+            6,
+            5,
+            2
+          ]
+        },
+        {
+          "batch_id": "359ed9a8db6826b858e2d439f00556f8",
+          "rolls": [
+            19,
+            2,
+            [
+              1,
+              3
+            ],
+            12,
+            1,
+            [
+              14,
+              11
+            ],
+            1,
+            [
+              3,
+              2
+            ],
+            5
+          ]
+        },
+        {
+          "batch_id": "932034a07505025af9da0edb18a52023",
+          "rolls": [
+            4
+          ]
+        }
+      ]
+    },
+    "batch_ids": [
+      "563fb8b748742691dc6d1eebdfdfa314",
+      "359ed9a8db6826b858e2d439f00556f8",
+      "932034a07505025af9da0edb18a52023"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+    "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
+    "blob": "aca87d7c18bd5872f65db2316435a1ea480aff9c",
+    "source_evidence": "Exact player 'Same thing to the scout near the mast, then we move to the command hut with the same strategy' authorizes the same coordinated ritual Silence, quiet approach, nonlethal attacks and securing captives, Cirren controlling exits, not an automatic kill or destruction of evidence. D359~17:05–17:16 Cirren ritual Silence from screened vantage, original barracks effect ends as concentration switches; new sphere radius20 centered on mast base(20,55,0), no slot. V/F approach via bay/hut cover, Stealth DC15 actual batch2b2fc8d6da6823689f1c1382a8e7a477: V11+11=22 F19+5=24, both success. Initiative V16+5=21,C9+2=11,P21 5+2=7,F2+2=4. V closes to P21 Scout AC13 HP16, hidden first melee nonlethal attack, genuine batch d044805dfcafc61de2efbabe4d997349: adv18,6 keep18+7=25, d6(1)+4=5 plus SA2d6(4,4)=8, total13, P21 16→3; BA15+7=22 hit d4(2)+4=6, 3→0 stable unconscious. Natural recovery d4=2h due~19:16. Fenar binds and moves him behind barracks in sheltered western cover, airway clear, weapons removed from reach; consolidates at existing western recess with P20/P23/P24 during preparatory movement, no guaranteed supervision once party departs. No visual response by southern pair, no mast sabotage, no new V resource spend, no F Rage or spell slot. P11 previously bound scout awakens at1HP~17:06, genuine first escape check batch588bb31a703576ced3d7511341b78d06 face7+2=9 vsDC15 fails, remains bound without warning delivery. D359~17:18–17:29 Cirren prepares new ritual Silence with clear spell path through ordinary western entrance of command hut, centered approx(15,35,0), radius20, no slot; previous mast spell ends when new ritual concentration begins. Local doorway near(0,35), hut existing footprint x0..40 y15..45. C guards doorway; V/F use cover and approach. Same batch V Stealth13+11=24 F19+5=24 vsDC12 both succeed, initiative V19+5=24, controller17+2=19,F14+2=16,C10+2=12,P18 4+0=4. Occupants aware of silence as it settles, no surprised condition assumed. R1 V approaches less-armored controller, melee nonlethal, actual batch ed4addb64b7fd4cdd1283db9c18a7891: main adv11,8 keep11+7=18 hit AC12, base d6(3)+4=7 SA2d6(3,5)=8 total15, controller27→12; BA11+7=18 hit d4(1)+4=5, 12→7. V ends near(15,30), no limited feature spend. Controller uses BA Cunning Action Disengage, moves around desk toward west doorway and attempts shove of Cirren, genuine batch78b4349ac3d1ad430a93af19dd249aa0 Athletics10+0=10 vs C Acrobatics2+2=4, succeeds, pushes C5ft west, exits toward(-5,40) beyond new Silence boundary and cries for help; no OA due Disengage. Existing P19 veteran and P22 scout hear and turn toward disturbance; genuine batch3444960b10c7a7c474c2c112368f2da0 initiative P19 5+1=6,P22 16+2=18; P22 uses Dash from raised overlook around west side of hut toward(-10,20), no attack, line blocked before closing. F R1 at16 uses final Rage BA1→0, claws active 10min, moves to controller adjacent and attacks Recklessly with declared nonlethal finishing blows. Same batch F double-claw rend adv19,4 keep19+8=27 vsAC12, d12(1)+7=8, controller7→0 stable unconscious, recovery d4=1h ~18:29. F moves remaining lawful distance into hut to(20,30) adjacent P18 at(25,25), Beast Claw adv3,14 keep14+9=23 vs18 hit d6(1)+8=9, Knight52→43; extra claw adv20,9 nat20 hit 2d6(6,2)+8=16, Knight43→27. C at initiative12 secures unconscious controller wrists with available cord and guards him at west door/exterior, concentration retained, no new slot or attack. P19 initiative6 dashes from raised overlook along same western approach to approx(-10,30), near C, no attack. Knight initiative4 remains in melee with Reckless Fenar and attacks twice, actual batch37b9167934a7c5aeece6e601d5c38950: adv7,19 keep19+5=24 hit 2d6(1,4)+3=8 halved by Rage to4 absorbed by THP8→4; adv12,1 keep12+5=17 hit 2d6(1,4)+3=8 halved4 absorbed THP4→0, F HP59 unchanged. No further attacks, no evidence taken from hut, no mast disabled, no distant warning assumed. R2 V next at init24; controller down, Knight and two southern guards active, party in active combat. No unchosen pursuit or use of V limited features. Prior depot originals in transit, Mara not yet received, no remote raid completion.",
+    "rng_evidence": {
+      "status": "rolled",
+      "batch_ids": [
+        "2b2fc8d6da6823689f1c1382a8e7a477",
+        "d044805dfcafc61de2efbabe4d997349",
+        "588bb31a703576ced3d7511341b78d06",
+        "ed4addb64b7fd4cdd1283db9c18a7891",
+        "78b4349ac3d1ad430a93af19dd249aa0",
+        "3444960b10c7a7c474c2c112368f2da0",
+        "37b9167934a7c5aeece6e601d5c38950"
+      ]
+    },
+    "batch_ids": [
+      "2b2fc8d6da6823689f1c1382a8e7a477",
+      "d044805dfcafc61de2efbabe4d997349",
+      "588bb31a703576ced3d7511341b78d06",
+      "ed4addb64b7fd4cdd1283db9c18a7891",
+      "78b4349ac3d1ad430a93af19dd249aa0",
+      "3444960b10c7a7c474c2c112368f2da0",
+      "37b9167934a7c5aeece6e601d5c38950"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  },
+  {
+    "request_id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+    "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
+    "blob": "0dc371f0ca6e2c2b4074860bdc92845e3fb543c6",
+    "source_evidence": "Exact player 'They can handle it let’s head back to orsaven' declines further direct involvement with the ongoing Ossent watch toll-fort containment and authorizes loading recovered gear and returning to Orsaven. D362~11:50–12:30 at captured command post, all previously transferred captives remain under lawful escort custody, V/C/F/Mara load the existing command recovered gear plus P11 seized armor, longbow, shortsword, quiver/uncounted ammunition and coin onto two healthy riding horses as pack animals, distribute loads within ordinary capacity, do not ride laden horses or invent wagon access to command. Command gear exactly plate1 splint2 leather2 chain shirt2 greatsword1 longsword2 shortsword5 heavy crossbow3 longbow2 hand crossbow1 spear2 shield2 ammo uncounted; 16gp12sp plus prior scout1sp retained separate seized coins under V/Mara supervision, no sale or automatic purse posting. Remaining camp supplies/title unresolved, mast intact unmanned. C holds original command instructions/brief/seal/remittance and earlier livery/chit/statements/receipts, Mara holds original depot map/issue/shipment documents available to watch for review/copy; no new transfer to authority or invented certified assessment. Escort returns along established8 trail miles from command to toll-fort vicinity, ~5h20 plus loading/halts, D362 evening. Twelve watch personnel still containing fort, no new battle/surrender observed; four escort retain actual eight captives, P11 already in watch custody. V explicitly leaves operation to authorities; no authority fee, commission payment or guaranteed future raid result. Watch provides routine basic food/water and horse forage for D363 return under existing cooperation; no coin cost or unclaimed loot appropriation, newly adjudicated incidental support. D362 daily charge3 ration/4 feed takes party3/4→0/0 once; D363 day supported by watch in kind, no stock deficit or cash. D362→363 quiet guarded wilderness overnight LR3→4/6. D363 ordinary 12 road miles+6 rough trail miles to waystation (~8h movement), arrive afternoon, Mara loads ALL command and P11 recovered gear onto coach with earlier seized camp loot, two riding horses rejoin two draft horses, all healthy. Eight prisoners remain under escort custody, not V responsibility, watch proceeds toward own post, no later prison admission asserted. Proprietor voluntarily offers fifteen ration-days and twenty animal-days feed as modest gratitude for saved livelihood and ordinary overnight hospitality, accepted as incidental travel support; no prior 80gp promise, cash, new contract, inflated reward or legal condition. D363→364 quiet wilderness overnight LR4→5/6. D364 departure 4 rough miles and16 road miles, D365 24 road miles, D366 24 road miles, D367 final8 road miles, 72 road+4 rough miles total as actual outbound route. Four ordinary travel days, cap2 encounter days. D364 frontier day30/night20; D365–367 ordinary trade road day15/night7. Genuine Python secrets receipt10f5a5303cdbb1fdab92e680b290a078: D364 day97 quiet, night6 triggers, type59 dangerous humanoid group. Fixed regional weighted identity rows prior to draw: 1–20 armed deserters bandits/veteran,21–38 hobgoblin patrol,39–54 goblin hunting party,55–69 gnoll hunters,70–81 independent brigand scouts,82–91 orc hunters,92–100 armed smugglers. Receipt6c9e38cbdd7d2e61321876c6cc1e480f identity47 goblin hunters, actual count d4=1+2=3 from receipt efafdef2b61da26083ad1bfcec4d5152. Three goblin hunters cross a distant trail while pursuing small game; watch detects them and they avoid occupied coach camp, no hostile contact, no initiative, no damage, no pursuit or spend; no lengthy interruption to rest. D364→365 qualifying wilderness overnight LR5→6/6 completes Long Rest dawn365, no double count. V recovers3 fighter d10 HD to7/7 (4d8+3d10), PastLife0→3, freeWhispers0→1, HP48/full other pools remain; C slots2/1/1→4/3/3 HD4→6, CD2; F Rage0→4 Shift2→3 HD3→6, THP0, HP59/full. No pre-rest feature needed. Receipt efafdef2b61da26083ad1bfcec4d5152 D365 day50 night81 quiet, D366 day8 triggers, type1 monster/beast. Context eligible table predeclared: 1–8 giant boar;9–16 ankheg;17–22 giant eagle;23–27 bulette;28–33 aurochs;34–38 deinonychus;39–42 flail snail;43–46 girallon;47–49 giant strider;50–52 gray render;53–55 howler;56–60 giant dragonfly;61–64 giant lynx;65–69 giant ram;70–74 fastieth;75–78 clawfoot;79–82 spotted lion;83–87 giant ox;88–92 owlbear;93–95 displacer beast;96–100 elk herd. Genuine receipt5220fe13614bf27f65745a35b0338086 identity97 elk herd (legacy MM), predeclared herd crossing pasture, coach slows briefly and passes when clear, no hostility or roll of severity/initiative, no damage. Two encounter days meet cap; D366 night check skipped and D367 quiet by cap, no fabricated draws. D365→366 and D366→367 qualifying peaceful wilderness nights LR0→2/6 after previous completion. D364/365/366 consume three rations/four feed each once, 15/20→6/8; D367 daily charge pending at arrival. Routine dawn Tamsin contacts D363–367 per established instruction, no invented specific financial outcomes. D367 late morning (~09:40 based on6:30 departure+2h40 travel+ordinary stops) party and coach/four healthy horses arrive Orsaven. No city expense, sale, translation, commission presentation, Coris reply, diplomatic delivery, or further scene chosen. V retains previous personal purse976gp2sp6cp and separately seized16gp13sp total; consolidated command+messenger gear loaded once, prior forward camp loot unchanged, no new item value. Two earlier commission milestones300+1300 contingent; Coris1100 conditional. Ossent containment still last verified D362 evening; no claim fort captured. V next actionable choice in Orsaven with evidence, gear and all companions. Owner reconciliation pending.",
+    "rng_evidence": {
+      "status": "rolled",
+      "receipts": [
+        {
+          "batch_id": "10f5a5303cdbb1fdab92e680b290a078",
+          "rolls": [
+            97,
+            6,
+            59
+          ]
+        },
+        {
+          "batch_id": "6c9e38cbdd7d2e61321876c6cc1e480f",
+          "rolls": [
+            47
+          ]
+        },
+        {
+          "batch_id": "efafdef2b61da26083ad1bfcec4d5152",
+          "rolls": [
+            1,
+            50,
+            81,
+            8,
+            1
+          ]
+        },
+        {
+          "batch_id": "5220fe13614bf27f65745a35b0338086",
+          "rolls": [
+            97
+          ]
+        }
+      ]
+    },
+    "batch_ids": [
+      "10f5a5303cdbb1fdab92e680b290a078",
+      "6c9e38cbdd7d2e61321876c6cc1e480f",
+      "efafdef2b61da26083ad1bfcec4d5152",
+      "5220fe13614bf27f65745a35b0338086"
+    ],
+    "evidence_kind": "accepted_historical_transcript",
+    "execution_authenticated": false,
+    "missing_metadata": "Original raw tool output unavailable. Generator is not supplied where absent in the original. Accepted recorded faces/outcomes are preserved verbatim, not regenerated or re-attested."
+  }
+]
