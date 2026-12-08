@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "mode": "synthetic",
+  "tests": {
+    "results": [
+      {
+        "name": "DM locates exact pinned source",
+        "status": "PASS"
+      },
+      {
+        "name": "private source blocked from player lookup",
+        "status": "PASS"
+      },
+      {
+        "name": "stale owner rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "atlas master hash required",
+        "status": "PASS"
+      },
+      {
+        "name": "mixed polity cannot leak unobserved knowledge",
+        "status": "PASS"
+      },
+      {
+        "name": "eligible hook remains candidate only",
+        "status": "PASS"
+      },
+      {
+        "name": "unverified conditions excluded",
+        "status": "PASS"
+      },
+      {
+        "name": "absent speaker excluded",
+        "status": "PASS"
+      },
+      {
+        "name": "declined and deferred remain held",
+        "status": "PASS"
+      },
+      {
+        "name": "actual player reengagement required",
+        "status": "PASS"
+      },
+      {
+        "name": "unknown status cannot be treated as available",
+        "status": "PASS"
+      }
+    ],
+    "passed": 11,
+    "failed": 0
+  },
+  "notes": "Scope and visibility filtering, source pins, explicit quest eligibility. No delivery or canon changes.",
+  "gameplay_events": 0
+}
