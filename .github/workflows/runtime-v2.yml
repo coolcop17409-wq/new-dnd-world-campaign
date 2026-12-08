@@ -2,9 +2,9 @@ name: Runtime v2 shadow regression
 on:
   push:
     branches: [main, 'runtime-v2/**']
-    paths: ['engine/**', 'campaigns/**', 'content/index.json', '.github/workflows/runtime-v2.yml']
+    paths: ['engine/**', 'campaigns/**', 'content/**', 'assets/atlas-locators.tsv', '.github/workflows/runtime-v2.yml']
   pull_request:
-    paths: ['engine/**', 'campaigns/**', 'content/index.json', '.github/workflows/runtime-v2.yml']
+    paths: ['engine/**', 'campaigns/**', 'content/**', 'assets/atlas-locators.tsv', '.github/workflows/runtime-v2.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +15,53 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - name: Execute runtime unit tests (no campaign mutation)
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Execute all runtime module regressions
         run: node engine/test-runtime.mjs
-      - name: Verify shadow baseline freshness and source projection (read only)
+      - name: Verify current shadow source projection
         run: node engine/verify-shadow.mjs
+      - name: Rebuild domain and entity candidate projections
+        run: node engine/compile-projections.mjs --write-candidates
+      - name: Verify exact content-addressed state shards
+        run: node engine/verify-shards.mjs
+      - name: Verify historical accepted cutoff
+        run: python3 engine/verify-legacy-cutoff.py
+      - name: Preserve read-only candidate output
+        uses: actions/upload-artifact@v4
+        with:
+          name: runtime-v2-source-projections
+          path: reports/runtime-v2/
+          retention-days: 7
+  legacy-parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reuse existing legacy schema and owner regression tests
+        run: |
+          python3 -m unittest automation.test_historical_dice automation.test_recovery_format automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.test_npc_active automation.test_npc_scheme_review automation.test_quest_delivery automation.handoffs.test_validate automation.test_estate_ledger -q
+      - name: Validate actual character, market and owner checkpoint
+        run: |
+          python3 automation/sync_validate.py --scope final --phase final
+          python3 automation/sync_validate.py --scope shops --phase final
+          python3 automation/build_npc_active.py --check
+      - name: Execute existing economy engines in local checkout only
+        run: |
+          python3 automation/blackthorn_operations.py
+          python3 automation/estate_ledger.py
+          python3 automation/blackthorn_tax.py
+          python3 automation/magic_shop_review_queue.py
+          python3 automation/tracker_validate.py
+      - name: Execute existing adventure eligibility and deterministic bestiary checks
+        run: |
+          python3 -m automation.npc_scheme_review --through D462T11:00
+          python3 -m automation.quest_delivery --report > /tmp/runtime-v2-quest-report.txt
+          node prep/dm-only/bestiary-index/dynamic-v3/cli.mjs check
+      - name: Verify source owners never modified by test invocation
+        run: git diff --exit-code -- campaign data trackers world prep automation
