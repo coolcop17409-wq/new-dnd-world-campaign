@@ -5,11 +5,71 @@
   "mode": "smoke",
   "pr_number": 52,
   "request_sha": "f3d4a0961377953f7425732f6a24f4e8e5ac21ad",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr52-20762086",
-  "claim_expires_at": "2026-12-08T22:00:00Z",
+  "claim_expires_at": "2026-12-08T21:35:58Z",
   "started_at": "2026-12-08T21:35:19Z",
-  "summary": "Smoke verification only; no specialist execution or gameplay changes.",
-  "phase_commits": {}
+  "summary": "Verified opened-event smoke delivery, same-repository transport, immutable request and all five pinned definitions. Six harmless repository tests passed. Saved checkpoint and newer accepted scene were read separately. No specialist invocation, owner changes, generated views, or gameplay effects.",
+  "phase_commits": {
+    "claim": "0594e64b99d5de111cbc36254208ab2eee7d2dfa"
+  },
+  "completed_at": "2026-12-08T21:35:58Z",
+  "tested_commit": "acd8728834308f169110f24bbadcde98242e382e",
+  "tested_sha": "acd8728834308f169110f24bbadcde98242e382e",
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_campaign_jobs -v",
+      "exit_code": 0,
+      "result": "6 tests passed; executed locally from exact trusted current-main checkout; fake API test fixtures only."
+    }
+  ],
+  "source_shas": {
+    "executor": "5900d6f8822c66d2d24b2003d28b16b0b1946ca9",
+    "config": "7123db61a2aace818687f34993ef6bdda560be1f",
+    "definitions": {
+      "atlas": "df5c1b570dc620ce10d86a364feae7dbbf887e9d",
+      "estates": "cacede63ab9c817c217338ea4077162856048ee5",
+      "maintenance": "3d108e04be9e0f655b5ed819b3ed3faa45de3e71",
+      "quests": "5e7c391dff781797bd4867de1a84b4fad72ff711",
+      "shops": "8e0bc822e96ce6fd399bc2cd32d24b8e2d4ffb70"
+    },
+    "request": "f3d4a0961377953f7425732f6a24f4e8e5ac21ad",
+    "transport_marker": "5676f6f59c225a3affba16974734f2e1409dd455",
+    "saved_checkpoint": "7fae4d119b354e2d665b00bf5cd014720303ab48",
+    "accepted_scene_pointer": "d6b30b75a624431995385755a74d341a4eef6126",
+    "accepted_scene_original": "5f53f74d71971cdbe6afa64948a016187ced554d",
+    "writer_lock": "dd665e0e0460411fce08d6461a09d3af8aa91bc7"
+  },
+  "saved_checkpoint": {
+    "path": "campaign/continuity/campaign-state.md",
+    "day": 325
+  },
+  "latest_accepted_scene": {
+    "pointer": "runtime/SCENE_CACHE.md",
+    "original": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+    "day": 462
+  },
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "request_sha_matches_marker": true,
+    "five_definitions_nonempty_and_pinned": true,
+    "writer_lock": "IDLE",
+    "prior_result": "absent (GitHub NOT_FOUND)",
+    "source_commit_ancestor": true,
+    "tracked_checkout_files_unchanged": true
+  },
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/acd8728834308f169110f24bbadcde98242e382e/campaign/continuity/campaign-state.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/acd8728834308f169110f24bbadcde98242e382e/runtime/SCENE_CACHE.md"
+  ],
+  "blocker": null,
+  "next_trigger": null,
+  "advances_gameplay": false,
+  "changed_owner_paths": [],
+  "test_notes": "An auxiliary assertion expecting an entirely clean working directory detected only Python __pycache__ directories created by tests. Follow-up inspection confirmed all five pins match and no tracked files changed; these local caches are not published."
 }
