@@ -1,0 +1,192 @@
+{
+  "mode": "synthetic",
+  "status": "pass",
+  "tests": {
+    "results": [
+      {
+        "name": "advantage and disadvantage",
+        "status": "PASS"
+      },
+      {
+        "name": "bad face rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "checks do not auto-fail natural one",
+        "status": "PASS"
+      },
+      {
+        "name": "checks do not auto-succeed natural twenty",
+        "status": "PASS"
+      },
+      {
+        "name": "attack natural one",
+        "status": "PASS"
+      },
+      {
+        "name": "attack natural twenty",
+        "status": "PASS"
+      },
+      {
+        "name": "cover",
+        "status": "PASS"
+      },
+      {
+        "name": "critical dice not flat bonus",
+        "status": "PASS"
+      },
+      {
+        "name": "invalid critical dice count",
+        "status": "PASS"
+      },
+      {
+        "name": "resistance and save round down",
+        "status": "PASS"
+      },
+      {
+        "name": "immunity overrides",
+        "status": "PASS"
+      },
+      {
+        "name": "resistance then vulnerability",
+        "status": "PASS"
+      },
+      {
+        "name": "temp HP first",
+        "status": "PASS"
+      },
+      {
+        "name": "damage to zero",
+        "status": "PASS"
+      },
+      {
+        "name": "massive damage",
+        "status": "PASS"
+      },
+      {
+        "name": "nonlethal melee knockout",
+        "status": "PASS"
+      },
+      {
+        "name": "nonlethal ranged rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "critical at zero gives two failures",
+        "status": "PASS"
+      },
+      {
+        "name": "stable damaged at zero resumes death saves",
+        "status": "PASS"
+      },
+      {
+        "name": "death save natural one",
+        "status": "PASS"
+      },
+      {
+        "name": "death save natural twenty",
+        "status": "PASS"
+      },
+      {
+        "name": "three successes stable",
+        "status": "PASS"
+      },
+      {
+        "name": "three failures dead",
+        "status": "PASS"
+      },
+      {
+        "name": "healing cap and death counter reset",
+        "status": "PASS"
+      },
+      {
+        "name": "healing dead rejects",
+        "status": "PASS"
+      },
+      {
+        "name": "concentration needs actual save",
+        "status": "PASS"
+      },
+      {
+        "name": "concentration minimum DC ten",
+        "status": "PASS"
+      },
+      {
+        "name": "concentration failure clears spell",
+        "status": "PASS"
+      },
+      {
+        "name": "zero HP ends concentration without save",
+        "status": "PASS"
+      },
+      {
+        "name": "condition incapacitates concentration",
+        "status": "PASS"
+      },
+      {
+        "name": "source-specific expiration",
+        "status": "PASS"
+      },
+      {
+        "name": "initiative preserves declared ties",
+        "status": "PASS"
+      },
+      {
+        "name": "initiative cannot reorder totals",
+        "status": "PASS"
+      },
+      {
+        "name": "round wrap",
+        "status": "PASS"
+      },
+      {
+        "name": "action budget",
+        "status": "PASS"
+      },
+      {
+        "name": "movement budget",
+        "status": "PASS"
+      },
+      {
+        "name": "Action Surge adds one action and needs consent",
+        "status": "PASS"
+      },
+      {
+        "name": "bonus-action spell + action cantrip",
+        "status": "PASS"
+      },
+      {
+        "name": "bonus-action spell + leveled action forbidden both orders",
+        "status": "PASS"
+      },
+      {
+        "name": "six weighted rest units",
+        "status": "PASS"
+      },
+      {
+        "name": "no overnight no weighted increment",
+        "status": "PASS"
+      },
+      {
+        "name": "wilderness interruption resets",
+        "status": "PASS"
+      },
+      {
+        "name": "current Reborn short rest thresholds",
+        "status": "PASS"
+      },
+      {
+        "name": "revival ties and DC escalation",
+        "status": "PASS"
+      }
+    ],
+    "passed": 44,
+    "failed": 0
+  },
+  "source_rules": {
+    "campaign/continuity/rules-combat-recovery.md": "e65d6e87947034a448c7370678fe3c29261da495",
+    "campaign/continuity/rules.md": "1219963d0702ba3a80d0084e1fba2497e54c83f1"
+  },
+  "notes": "2014 arithmetic helpers with selected campaign rest/revival rules. Synthetic faces only; no live rolls. No claim of full combat, spell or feature parity.",
+  "gameplay_events": 0
+}
