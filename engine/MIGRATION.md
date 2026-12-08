@@ -19,3 +19,6 @@ For an existing verified source tree and exact baseline source tree, load the pa
 5. Only after all gates pass: coordinate a short writer lock and ensure no legacy in-flight turns/claims, record exact expected branch head and checkpoint, switch routing atomically, and verify one real accepted turn end-to-end with rollback and preserved evidence. Do not remove historical files. Do not schedule separate agents or auto-merge a transport. Legacy procedure remains the only live writer before activation.
 
 The new architecture is functional in shadow mode, not yet a full implementation of every game mechanic or the authoritative persistence system. `activation.json` is an explicit no-cutover gate. No gameplay advanced in this work.
+
+## Verified connector transaction adapter
+The generic transport adapter at engine/transaction-adapter.js now executes the guarded two-file transaction on an isolated branch. Two actual GitHub synthetic transactions passed readback; the adapter's exact retry returned idempotent with all write functions disabled, and main was rejected. Latest published code passed 34 runtime and 4 legacy adapter unit tests; seven observed CI runs passed. See engine/verification/final-shadow-v1.json. Production main remains blocked and full mechanical/domain parity and activation are not complete.

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "mode": "shadow",
+  "source_main": "b1c2c56ede87fb7ee90a8d3ef5436f73f00b57b4",
+  "tests": {
+    "runtime": 34,
+    "adapter": 4,
+    "failed": 0,
+    "executed_against_published_source": true
+  },
+  "preflight": {
+    "status": "fresh_read_only",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
+    "source_pins_changed": [],
+    "historical_pins_changed": [],
+    "recovery_inventory_unchanged": true,
+    "originals": 681,
+    "index_registry_pins_changed": [],
+    "index_entity_pins_changed": [],
+    "queue_pins_changed": [],
+    "live_authority": false
+  },
+  "connector_adapter": {
+    "source_commit": "b1c2c56ede87fb7ee90a8d3ef5436f73f00b57b4",
+    "adapter_blob": "5909a813b22838e5639126700d7e56a6833fb99f",
+    "runtime_blob": "e3be6c407bd177f79ae585c31b7206dffbdffbc3",
+    "branch": "runtime-v2/synthetic-smoke-20261208",
+    "transaction_commit": "1243cb5ff0f2d902fa58d0b64362092a4677c791",
+    "revision": 2,
+    "event_blob": "af52ad0606f819bd0c2ebbcb097a16887ef00e4a",
+    "head_blob": "68a35c73577ad7810e915c2344c5f91a1cfe241d",
+    "readback": true,
+    "retry_idempotent_with_write_functions_disabled": true,
+    "main_write_rejected": true
+  },
+  "workflow_runs": [
+    {
+      "id": 48183698754,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48184181408,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48184273200,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48184654175,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48184776277,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48184889067,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 48184947653,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "originals_unchanged": 681,
+  "legacy_owner_changes": [],
+  "synthetic_event_files_on_main": 0,
+  "live_cutover": false,
+  "new_gameplay_events": 0
+}

@@ -16,7 +16,10 @@
     "rule_parity": false,
     "full_legacy_event_migration_or_verified_cutoff_and_downstream_consumer_parity": false,
     "job_and_writer_cutover": false,
-    "rollback_drill_on_full_state": false
+    "rollback_drill_on_full_state": false,
+    "isolated_connector_adapter_verified": true
   },
-  "note": "No shadow packet may override accepted play. No authority cutover until every gate is independently evidenced and user-authorized scope preserved. Do not add new recurring tasks."
+  "note": "No shadow packet may override accepted play. No authority cutover until every gate is independently evidenced and user-authorized scope preserved. Do not add new recurring tasks.",
+  "latest_verified_runtime_tests": 38,
+  "latest_verified_workflow_run": 48184889067
 }
