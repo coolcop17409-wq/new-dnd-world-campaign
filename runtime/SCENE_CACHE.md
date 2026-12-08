@@ -1,6 +1,6 @@
 # Silareth Ridges · final homeward trail · DM scene cache, nonauthoritative
 
-Saved checkpoint D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001 · campaign/continuity/campaign-state.md @7fae4d119b354e2d665b00bf5cd014720303ab48. Later accepted originals govern this pause.
+Saved checkpoint D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · campaign/continuity/campaign-state.md @bddb93c886db96d708dceddb158ad719598b07c7, verified checkpoint commit b2070687dbe48e8db5b2e241c8adbb6780fcf695. Accepted history is synchronized through this pause.
 Latest accepted D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json @5f53f74d71971cdbe6afa64948a016187ced554d.
 
 **Day 462, about 11:00.** V’s last “Continue” covered ordinary travel from the peaceful foragers and Fenar’s safe D459 rockfall detour. The four mounted travelers have now stopped on firm ground in daylight. Three visible spiders guard a nest. The direct trail would leave roughly half a day to Raukhar’s Rest if clear. Fenar can see the start of a lower route, estimates one or two extra hours with the horses, and has yet to verify its clearance. V chooses the approach. No initiative, surprise, attack or further movement. Dice remain delegated.
