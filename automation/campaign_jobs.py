@@ -135,12 +135,12 @@ def find_transport(api, rid):
     return None
 
 def stable_create(api, path, document, message):
-    existing, sha = load(api, path)
+    base = api.head("main")
+    existing, sha = load(api, path, base)
     if existing is not None:
         if existing != document:
             raise ValueError("immutable request conflict: " + path)
         return sha
-    base = api.head("main")
     api.write("main", base, {path: dumps(document)}, message)
     actual, sha = load(api, path)
     if actual != document:
@@ -258,7 +258,7 @@ def dispatch(api, event_name, event, now):
     # Process a pending manual/smoke command before daily work. A durable command remains until a terminal result.
     for rid, value in pending_commands(api):
         lane, retry = command(value, rid, cfg)
-        if lane != "smoke" and not activated(api, cfg):
+        if lane != "smoke" and (not activated(api, cfg) or not cfg["jobs"][lane]["enabled"]):
             continue
         outcome = queue(api, cfg, lane, rid, "smoke" if lane == "smoke" else "manual", retry, now)
         if outcome["status"] != "terminal":
