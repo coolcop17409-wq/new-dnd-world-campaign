@@ -1,0 +1,8 @@
+{
+  "request_id": "HANDOFF-SYNC-REPAIR-C69B85201996DBFE5676596D",
+  "request_path": "automation/handoffs/requests/sync-repair/HANDOFF-SYNC-REPAIR-C69B85201996DBFE5676596D.json",
+  "status": "awaiting_worker",
+  "failure_commit": "e14c3ec4a461fa5a2c54bbb75de1406195c780ad",
+  "workflow_run_id": 48181864152,
+  "synthetic": false
+}
