@@ -1,0 +1,1509 @@
+{
+  "schema_version": 1,
+  "mode": "source_projection",
+  "source_commit": "91b3f87b9f794f3106cc357d0e032d067f2882d8",
+  "source_path": "world/politics/minor-polities.md",
+  "source_blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+  "entries": [
+    {
+      "id": "polity.bracken-march.86eb568d",
+      "name": "Bracken March",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "A chain of hamlets elects a marcher reeve to maintain woodland lanes and levy warning beacons. The march lies on the western Dominion–Oathmark frontier. Its boundary rents are disputed; the claimant remains unidentified.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.lornford.8dd3e11c",
+      "name": "Lornford",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "The ford toll is shared between a town council and nearby farmsteads. Its ferry rights matter more in flood season, when the high road becomes unreliable.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-bannerfold-cantons.3bacb2a8",
+      "name": "The Bannerfold Cantons",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Each canton sends a standard bearer to a seasonal moot. The banners settle militia rotations and pasture access, while rival lords contest old land grants.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.northmere-freeholds.9d428b9c",
+      "name": "Northmere Freeholds",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Households hold strips in common and choose wardens for the winter stores. Their chief concern is preserving access to northern grazing and timber.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.upbank-boroughs.d1e4ba20",
+      "name": "Upbank Boroughs",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Riverside boroughs coordinate embankments, grain barges, and toll schedules through rotating aldermen. Upstream estates challenge their control of the banks.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.chainwater-league.48c159f9",
+      "name": "Chainwater League",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "A league of mill towns maintains locks and shared water rights. Member towns resist Dominion attempts to standardize tolls along the chain.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-reed-crown.5960cf7a",
+      "name": "The Reed Crown",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "The title belongs to an elected keeper of the reed beds, not a hereditary monarch. Fish, thatch, and marsh grazing sustain its villages.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.deepforge-holds.b540dafb",
+      "name": "Deepforge Holds",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Mine halls pool smelting furnaces and appoint a rotating safety master. Ore contracts tie them to Kheldorn, though the holds guard their own charters.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.graypass-wardens.4b314f08",
+      "name": "Graypass Wardens",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Pass villages fund watch stations together and elect wardens for fixed terms. The wardens keep the road open but cannot compel the villages to supply troops.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.ambercrag-commons.fe03b014",
+      "name": "Ambercrag Commons",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Small valleys share spring rights and forest commons through open assemblies. Aundar’s royal roads bring trade and pressure for crown levies.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.cinderwell-cantons.174bc835",
+      "name": "Cinderwell Cantons",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Water courts assign turns at the wells and hear disputes between irrigators. Their harvest depends on negotiated releases from the Serevan system.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-oathfield-wards.8e475260",
+      "name": "The Oathfield Wards",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Farm wards renew mutual-defense oaths at the planting moot. They bargain collectively with Oathmark over road upkeep and frontier service.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.saffron-gate.0e9cb086",
+      "name": "Saffron Gate",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "A market settlement controls a caravan crossing and its weighhouse. Its charter requires fees to maintain wells, guards, and a neutral trading yard.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.tidegate-harbors.1aec0a44",
+      "name": "Tidegate Harbors",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Several small harbors share pilots and storm stores but keep separate councils. Their rivalry centers on safe anchorage and customs revenue.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-charter-shoals.2e704e02",
+      "name": "The Charter Shoals",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Fishing settlements recognize a common shoal code and seasonal catch limits. Charter Coast merchants press for wider access to their sheltered waters.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.southlight-quays.2e14aaae",
+      "name": "Southlight Quays",
+      "region": "Arden",
+      "status": "Contested",
+      "description": "Dock wards elect a quay master to assign berths and settle cargo claims. The harbor prospers through Oathmark’s Serean trade but resists outside appointment.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.stonefold-league.34fe5a87",
+      "name": "Stonefold League",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Upland hamlets on the eastern rim of the Saltward Basin share spring rights and maintain the track toward Lake Orun. Talveren’s road wardens press for tolls and upkeep; the league insists that local stewards control the wells.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.pineward-vale.aaae2fae",
+      "name": "Pineward Vale",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "A valley council manages timber cuts and the stream that powers its sawmills. The vale sells lumber to nearby towns but limits outside cutting rights.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-copperfold.8456f53f",
+      "name": "The Copperfold",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Mining hamlets jointly lease smelters and weigh ore before sale. Their guild elders resist buying agents who seek exclusive contracts.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.alder-march.08baee8b",
+      "name": "Alder March",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "A reeve’s assembly manages alder groves, pasture, and the road through the lowland edge. The march supplies timber while protecting common rights.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-whitegrain-plain.1a2ed211",
+      "name": "The Whitegrain Plain",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Grain villages maintain shared threshing floors and a reserve against failed harvests. Their bargaining power rises when neighboring garrisons need food.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.oranford.c3eb3503",
+      "name": "Oranford",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "A market town at the lake-road crossing earns from ferries and grain exchange. Its council keeps the ford usable and arbitrates disputes between carriers.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-larkspur-holds.d9468c2f",
+      "name": "The Larkspur Holds",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Small fortified estates share a hill court and seasonal militia. Their rival inheritance claims are balanced by common obligations to keep the road open.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.serefen.73cd15de",
+      "name": "Serefen",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Serefen’s farming wards follow a local tributary in lower Zafira toward the Serevan River. Sluice wardens apportion water, while Zafiran officials press for regular access to the headwaters; the tributary’s exact course remains unsurveyed.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-flint-hills-moot.d2c3b83f",
+      "name": "The Flint Hills Moot",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Hill communities rotate their moot among settlements and share stone quarries. The moot settles grazing lines before the spring migration.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.westbarrow.ea630e5c",
+      "name": "Westbarrow",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "A compact of farmsteads and roadside markets elects a reeve for common defense. Its prosperity depends on traffic through the western approaches.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-sunward-cantons.67c9e4f3",
+      "name": "The Sunward Cantons",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Sun-facing valleys cooperate on terrace walls and harvest calendars. Their delegates trade seasonal labor with the higher settlements.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-blue-reed-country.bd7e1ead",
+      "name": "The Blue Reed Country",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "Reed-cutters, fishers, and marsh farmers appoint a water court to manage channels. Its boats carry goods where the roads turn to mud.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.wellring.81fbd472",
+      "name": "Wellring",
+      "region": "Arden",
+      "status": "Independent",
+      "description": "A ring of spring stations maintains a common cistern and grants water by schedule. Travelers pay for upkeep, while local households retain first call.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.tallowhall-charter.8efd7de5",
+      "name": "Tallowhall Charter",
+      "region": "Arden",
+      "status": "Autonomous under Iron Dominion",
+      "description": "A chartered estate governs its own market, mill, and tolls under a written grant. The Dominion recognizes its privileges while auditing its dues.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.miller-s-reach.d8eab906",
+      "name": "Miller’s Reach",
+      "region": "Arden",
+      "status": "Autonomous under Iron Dominion",
+      "description": "Mill hamlets hold water rights under a common charter and schedule grinding turns. Their host state relies on the flour but contests the fees.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.bellfoundry-ward.1a7b6bac",
+      "name": "Bellfoundry Ward",
+      "region": "Arden",
+      "status": "Autonomous under Talveren",
+      "description": "Foundry streets elect ward captains and maintain a common bell code. The bells warn of fire, muster workers, and mark market hours.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.high-slate-parish.eac9603e",
+      "name": "High Slate Parish",
+      "region": "Arden",
+      "status": "Autonomous under Kheldorn",
+      "description": "A parish council manages slate quarries and roof-tile contracts. Its host state claims a share of production in return for pass protection.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.cairnfield-moot.042ad684",
+      "name": "Cairnfield Moot",
+      "region": "Arden",
+      "status": "Autonomous under Aundar",
+      "description": "Farmsteads and cairn keepers elect a moot speaker to settle field boundaries. The stones mark customary routes and burial obligations.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.vintner-s-table.7519ad58",
+      "name": "Vintner’s Table",
+      "region": "Arden",
+      "status": "Autonomous under Zafira",
+      "description": "Wine growers meet at a seasonal table to negotiate cask measures and road tolls. Their compact prevents a single buyer from setting the harvest price.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.oathstone-precinct.4b0201fd",
+      "name": "Oathstone Precinct",
+      "region": "Arden",
+      "status": "Autonomous under Oathmark",
+      "description": "The shrine precinct keeps witness stones and oath records under a local keeper. Its host authority may enforce judgments, but cannot alter sworn terms.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.lantern-quay-charter.0794f587",
+      "name": "Lantern Quay Charter",
+      "region": "Arden",
+      "status": "Autonomous under The Charter Coast",
+      "description": "Quay households elect a harbor master and maintain shared lamps, berths, and rescue gear. Veyport’s Assembly recognizes the charter while Selwick presses for equal voice.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.saltgrass-commons.164dfe8c",
+      "name": "Saltgrass Commons",
+      "region": "Arden",
+      "status": "Autonomous under Talassar",
+      "description": "Salt-marsh farms share drainage channels and grazing. Their council sells salt and fodder while defending its water allotment.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-long-yoke.68b80379",
+      "name": "The Long Yoke",
+      "region": "Arden",
+      "status": "Mobile",
+      "description": "Caravan families move heavy goods between inland markets with teams of oxen. A moot sets rest days and compensation for lost animals.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.ambercrag-drovers-compact.4e4d642b",
+      "name": "Ambercrag Drovers’ Compact",
+      "region": "Arden",
+      "status": "Mobile",
+      "description": "Drover clans shift sheep and pack animals between upland pasture and lower markets. A compact protects water access and prevents overcrowding of the high meadows.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-frostline-caravans.16bf79e6",
+      "name": "The Frostline Caravans",
+      "region": "Arden",
+      "status": "Mobile",
+      "description": "Caravans travel only when passes and frozen tracks are reliable. Their route knowledge is valuable, and they negotiate safe-conduct with Kheldorn and the Dominion.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-nine-kilns.11ce4716",
+      "name": "The Nine Kilns",
+      "region": "Arden",
+      "status": "Mobile",
+      "description": "Traveling kiln crews fire pottery and lime where fuel and clay are available. Their seasonal contracts tie distant villages into a common craft network.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.eastwood-freeholds.9f9af558",
+      "name": "Eastwood Freeholds",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Forest-edge villages defend inherited clearings through household assemblies. Their boundary claim overlaps neighboring woodland grants.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-hazel-bench.9b9050e7",
+      "name": "The Hazel Bench",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "A bench of village judges arbitrates coppice cycles, hunting rights, and boundary disputes. Its rulings are respected locally but challenged by nearby lords.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.mossward-cantons.13e93eb4",
+      "name": "Mossward Cantons",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Lowland cantons maintain causeways and shared grazing around wet ground. Seasonal flooding makes boundary markers and tax assessments contentious.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-mossgate-holds.ba9fe486",
+      "name": "The Mossgate Holds",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Hill settlements guard the passes between mossy uplands and the river valleys. Their moot grants market passage in return for repair labor.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.bellwater-reach.c973a4bb",
+      "name": "Bellwater Reach",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Ferry families and riverside farms elect a reach council to maintain landing stages. They dispute who may collect tolls where the river widens.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-honeymead-hundreds.30173808",
+      "name": "The Honeymead Hundreds",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Hundreds of orchard and apiary holdings send delegates to settle pollination routes and harvest levies. The Honeymeads assembly competes for their surplus.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.crooked-bridge-boroughs.96e9e8f3",
+      "name": "Crooked Bridge Boroughs",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Bridge boroughs share repair crews and market law along the Tarrow. Each town guards its own toll, so the league’s common decisions require bargaining.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-unbarred-wards.d298eb29",
+      "name": "The Unbarred Wards",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Frontier wards rotate watch duty among farmsteads and keep roads open to travelers. They prize local assembly rights and distrust permanent garrisons.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.southglass-caravansaries.2db8c7c8",
+      "name": "Southglass Caravansaries",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Caravanserai owners coordinate wells, fodder, and guarded overnight yards on the drier southern roads. Their service survives where permanent settlement thins.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-sable-orchard-league.f62c8cba",
+      "name": "The Sable Orchard League",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Orchard villages share presses and storage cellars under a harvest league. Competing buyers try to secure fruit and cider before the common price is set.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.westmere-commons.274ccad6",
+      "name": "Westmere Commons",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Lake-edge communities elect commoners’ stewards to manage fishing, pasture, and boat landings. Their open shore makes them vulnerable to competing claims.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-charterward-isles.ad499182",
+      "name": "The Charterward Isles",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Island councils recognize shared rescue duties and a common pilot code. Their allegiance to the Charter Coast is real but negotiated port by port.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.pilgrim-s-lantern.c2f5da3a",
+      "name": "Pilgrim’s Lantern",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Keepers maintain a wayhouse and water stores for travelers bound toward Vathrune. The sanctuary grants shelter but claims no authority over the pilgrimage city.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-ashen-track-camps.ff458665",
+      "name": "The Ashen Track Camps",
+      "region": "Namarra",
+      "status": "Contested",
+      "description": "Seasonal camps gather around the old southern track and its scarce reliable wells. Their guides know safe passages, while caravans compete for their services.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-willow-courts.1332659d",
+      "name": "The Willow Courts",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Riverside households meet beneath designated willows to settle fishing, ferry, and floodplain rights. Their courts are customary and travel with the season.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.northbank-accord.241f2d83",
+      "name": "Northbank Accord",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "North-bank villages pool ferry crews and agree on safe landing rules. The compact gives small communities a shared voice with larger river towns.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-amber-orchards.04e1c0a0",
+      "name": "The Amber Orchards",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Growers share graft stock, presses, and harvest labor through orchard councils. The market is shaped by the timing of fruit and bee migrations.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.longmeadow.bb18ed33",
+      "name": "Longmeadow",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "A cluster of open-field villages shares pasture rotations and a common mill. Its reeve negotiates rents collectively when a lord’s steward arrives.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.mossglass.d1ba5c0e",
+      "name": "Mossglass",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Glassmakers use local sand and fuel under a guild compact with nearby farms. The craft makes the settlement wealthy enough to attract outside patrons.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-bentwater-farms.77a83648",
+      "name": "The Bentwater Farms",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Families cultivate meandering river bends and maintain small levees together. The farms trade surplus downstream when the water permits.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.wanderer-s-rest.7608efec",
+      "name": "Wanderer’s Rest",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "An innstead and commons offer travelers shelter, remounts, and local guides. The gathering has no permanent lord, but its keepers enforce a strong guest law.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-barleyhook-league.5a2e098c",
+      "name": "The Barleyhook League",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Grain villages pool storage and agree on fair weights at market. Their league protects members from predatory buying during lean years.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.bluewater-mere.84f1532e",
+      "name": "Bluewater Mere",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Fishing hamlets share access to the mere and maintain reed boats. A council limits catches when spawning seasons run late.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.faircross-market.63299eb6",
+      "name": "Faircross Market",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "A crossroad market sets common weights and safe-conduct days. Neighboring lords tolerate its neutral ground because all profit from the fairs.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-hazel-coast.677e97f3",
+      "name": "The Hazel Coast",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Coastal villages share boat crews and headland warning fires. They bargain with Selwick’s merchants over berths and fish prices.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.rookfen.7e68bd92",
+      "name": "Rookfen",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Fen villages maintain raised causeways and watch over peat cutting. Their local guides are indispensable when floods erase the tracks.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-seven-reeds.ed6fde6f",
+      "name": "The Seven Reeds",
+      "region": "Namarra",
+      "status": "Independent",
+      "description": "Communities around reed islands share boat landings and fish weirs. A seasonal council resolves access when channels shift.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.rootwarden-circles.7e7e6684",
+      "name": "Rootwarden Circles",
+      "region": "Namarra",
+      "status": "Autonomous under The Elderweald",
+      "description": "Forest circles appoint wardens to protect seed groves and regulate gathering. Their paths link settlements but remain controlled by local consent.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-copper-kettles.a6493a88",
+      "name": "The Copper Kettles",
+      "region": "Namarra",
+      "status": "Autonomous under Open Table Accord · Honeymeads member territory",
+      "description": "A guild of metalworkers and cooks shares furnaces, fuel, and market stalls. Its charter guarantees apprenticeships and limits the cost of communal wood.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.apiary-chapter.4d572277",
+      "name": "Apiary Chapter",
+      "region": "Namarra",
+      "status": "Autonomous under The Honeymeads",
+      "description": "Bee keepers coordinate hive movement and protect flowering routes through an elected chapter. Orchard farmers rely on them, giving the chapter real bargaining power.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.glasskiln-charter.40666959",
+      "name": "Glasskiln Charter",
+      "region": "Namarra",
+      "status": "Autonomous under The Glass Warrens",
+      "description": "Kiln masters and glassblowers govern fuel allotments and apprenticeships under a charter. Their smoke and wood use are negotiated with neighboring farms.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.fordwright-ward.550030c6",
+      "name": "Fordwright Ward",
+      "region": "Namarra",
+      "status": "Autonomous under The Crooked Bridges",
+      "description": "Bridge builders and ferrywrights elect a ward master to inspect crossings and set repair dues. The Tarrow towns depend on the crews during flood season.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.hearths-of-lastlight.d0dc2992",
+      "name": "Hearths of Lastlight",
+      "region": "Namarra",
+      "status": "Autonomous under Lastlight",
+      "description": "Neighborhood kitchens and guest halls coordinate food, beds, and introductions for newcomers. Dawnrest’s sanctuary protects their charitable work from private landlords.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.mosswater-steadings.f6f3e91f",
+      "name": "Mosswater Steadings",
+      "region": "Namarra",
+      "status": "Autonomous under The Wandering Wood",
+      "description": "Small farmsteads maintain drainage ditches and raised tracks across wet ground. Their charter requires neighboring woodland owners to preserve runoff channels.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.blue-ledger-port.35ff6964",
+      "name": "Blue Ledger Port",
+      "region": "Namarra",
+      "status": "Autonomous under The Charter Coast",
+      "description": "A harbor charter keeps separate accounts for berth fees, customs, and rescue funds. Selwick’s council controls foreign policy, while local dock wards elect their own officers.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-wandering-reed-compact.941479a1",
+      "name": "The Wandering Reed Compact",
+      "region": "Namarra",
+      "status": "Mobile",
+      "description": "Boat households move among reed channels and temporary landings. Their compact sets shared fishing seasons and obligations to rescue stranded travelers.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-honey-road-kinships.91d96a37",
+      "name": "The Honey Road Kinships",
+      "region": "Namarra",
+      "status": "Mobile",
+      "description": "Kin groups escort honey, wax, and fruit between orchard markets. Marriage and foster ties often secure passage where formal charters do not.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-open-table-road-moots.53bbf3d1",
+      "name": "The Open Table Road Moots",
+      "region": "Namarra",
+      "status": "Mobile",
+      "description": "Roadside communities hold assemblies at rotating stopping places. They negotiate guest law and safe conduct with Accord member towns.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-pilgrim-s-thread.1118c967",
+      "name": "The Pilgrim’s Thread",
+      "region": "Namarra",
+      "status": "Mobile",
+      "description": "Wayhouse keepers and guides maintain a chain of rest stops for pilgrims. Their vows require shelter without forcing travelers to join a faith.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-southgrass-herds.f8a782ce",
+      "name": "The Southgrass Herds",
+      "region": "Namarra",
+      "status": "Mobile",
+      "description": "Herders move seasonally along the southern grasslands and maintain negotiated wells. The desert margin limits their routes and makes water agreements critical.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.merewatch-reach.f9a1efdb",
+      "name": "Merewatch Reach",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Watch villages guard the lake and marsh approaches, pooling boats and signal fires. Their location makes them useful to neighbors and exposed to rival patrols.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-redbank-hundreds.51c8a16d",
+      "name": "The Redbank Hundreds",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Farm hundreds on the red-soil river terraces send reeves to a common harvest court. Flood defenses are their main shared expense.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.ashford-league.ac2d616c",
+      "name": "Ashford League",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Market towns join their fairs and maintain the ashwood road. A league compact keeps one member from monopolizing the tolls.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-wold-march.029168fe",
+      "name": "The Wold March",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Scattered settlements elect a march reeve to coordinate boundary patrols and winter stores. The surrounding powers disagree over where its jurisdiction ends.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.three-stone-ward.46b570cc",
+      "name": "Three-Stone Ward",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Three hill communities meet at a marker-stone court to settle grazing and road disputes. The ward’s watch is locally funded and deliberately small.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-farbarrow-freeholds.59b2075b",
+      "name": "The Farbarrow Freeholds",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Farmsteads elect assemblies that collect local levies and maintain frontier lanes. Both Crownsunder and Veyr claim parts of the borderland.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.veyrford-compact.f00acdec",
+      "name": "Veyrford Compact",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "The compact’s towns maintain ferries and connecting roads across the middle frontier. Their jurisdiction covers crossings and approaches claimed by both major powers.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-eastbank-cantons.525e98dc",
+      "name": "The Eastbank Cantons",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "East-bank settlements share irrigation gates and choose a speaker for negotiations with Veyr. The compact has to balance river access against Commonwealth oversight.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.dornal-gate.fd3929b9",
+      "name": "Dornal Gate",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "A fortified crossing town administers passage through the Dornal corridor. Its keepers depend on Allhaven’s trade while resisting its effort to supervise the tolls.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-cairnfold-holds.2bfa41f3",
+      "name": "The Cairnfold Holds",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Valley communities pool winter granaries and maintain passes between the highlands. Their delegates bargain with Drusk but retain authority over local stores.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.lower-dornal-boroughs.18fae0a2",
+      "name": "Lower Dornal Boroughs",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Quayside boroughs share dredging and ferry crews along the lower river. Allhaven needs their traffic, but the boroughs insist on independent toll schedules.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-havenward-quays.2a5ad296",
+      "name": "The Havenward Quays",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Harbor wards organize pilotage, salvage, and storm shelter under a quay council. Neighboring ports compete for the same cargoes and crews.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-saltmead-commons.6bec88ca",
+      "name": "The Saltmead Commons",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Salt-tolerant farms and grazing commons share wells and drainage ditches. Their assembly rations water carefully during dry spells.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.oldwall-parishes.fff7979c",
+      "name": "Oldwall Parishes",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Parish gatherings maintain old boundary walls, burial grounds, and local roads. Their clergy and reeves disagree over who may call the muster.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-southbarrow-hundreds.387475fc",
+      "name": "The Southbarrow Hundreds",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Farm villages divide obligations by hundred and maintain shared granaries. Their lords’ claims to emergency grain are a recurring source of friction.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-boughward-wards.7fbac5c9",
+      "name": "The Boughward Wards",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Woodland wards elect cutters and foresters to regulate timber and charcoal. Their limits are contested wherever managed forest meets royal woodland.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-thornpath-commons.a1e91289",
+      "name": "The Thornpath Commons",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Communities along the thorn-country paths keep wells and roadside shelters in common. Guides earn more than farmers in years when the roads are safe.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-farwood-moots.33c68fdd",
+      "name": "The Farwood Moots",
+      "region": "Orath",
+      "status": "Contested",
+      "description": "Forest communities meet by district rather than maintain a permanent capital. The moot settles hunting seasons and sanctuary rules with neighboring woodland powers.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.hearthvale.30320390",
+      "name": "Hearthvale",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A sheltered farming valley supports a hearth moot that assigns common pasture and winter aid. Its leaders favor trade with nearby river towns.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-lark-river-towns.5c6599e4",
+      "name": "The Lark River Towns",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Independent towns coordinate bridges and ferry rights along the Lark. The river league offers mutual defense without a unified ruler.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.stoneford.3c6190ae",
+      "name": "Stoneford",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A stone bridge and ford anchor a market settlement. The town council charges for repairs and keeps a second crossing available in flood season.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-red-orchard.46009491",
+      "name": "The Red Orchard",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Orchard households elect a harvest reeve and share presses. Fruit and cider sales give them leverage with nearby cities.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.mereholt.5fabf620",
+      "name": "Mereholt",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A lake-edge holdfast maintains boats, fish weirs, and a sheltered landing. Its council keeps watch for raids and competing tax collectors.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-copper-banks.49997091",
+      "name": "The Copper Banks",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Bank-side mines and foundries share ore measures and transport contracts. Their smelters depend on timber from neighboring estates.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.high-cairn.d7969b09",
+      "name": "High Cairn",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A highland settlement maintains a cairn-road and winter refuge. Its moot guides caravans through passes when snow closes the lower tracks.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-dornal-commons.14d7e715",
+      "name": "The Dornal Commons",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "River communities collectively maintain towpaths and landing stages along the Dornal. They trade with Allhaven while reserving local ferry rights.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.lowerhaven.1cbc0a29",
+      "name": "Lowerhaven",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A river port with a small council organizes cargo storage and boat repair. It depends on upstream trade but keeps its own harbor law.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-whitewater-reach.d1024ab0",
+      "name": "The Whitewater Reach",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Settlements along fast water coordinate safe crossings and mill rights. Seasonal floods force them to rebuild roads and negotiate upstream releases.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.eastwood.d15716be",
+      "name": "Eastwood",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Woodland clearings elect a forester’s court to govern cutting and hunting. The court negotiates with Ilvaran over access to the ridge valleys.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.lindvale.057e1439",
+      "name": "Lindvale",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A sheltered valley community shares meadow and irrigation rights under a reeve. Its market specializes in goods moving between ridge and lowland.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.barrowfield.69c8700f",
+      "name": "Barrowfield",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "A field district organized around old burial mounds elects a moot speaker. The mounds are protected ground, and excavation requires consent.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.fordmarch-compact.4645b0a3",
+      "name": "Fordmarch Compact",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Farms and bridge towns maintain a common ford and patrol rota. Their compact sits between stronger neighbors and avoids binding itself to either.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-far-march.57d6ecb7",
+      "name": "The Far March",
+      "region": "Orath",
+      "status": "Independent",
+      "description": "Remote settlements rotate a warden and keep winter stores in separate villages. Their distance from capitals grants latitude but slows aid.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.ossent-grain-court.1bfe7ce2",
+      "name": "Ossent Grain Court",
+      "region": "Orath",
+      "status": "Autonomous under Ossent",
+      "description": "Tenant villages elect a harvest court to weigh rents, maintain granaries, and hear disputes. Orsaven’s treasury depends on their records but cannot ignore local consent.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.candlewick-borough.cc60d305",
+      "name": "Candlewick Borough",
+      "region": "Orath",
+      "status": "Autonomous under Ossent",
+      "description": "A borough charter protects its market and candle-making guild. The council supplies street lights and fire watches in exchange for fixed dues.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.crownward-manors.ae38e32f",
+      "name": "Crownward Manors",
+      "region": "Orath",
+      "status": "Autonomous under Crownsunder",
+      "description": "Manor courts retain local authority over rents and field schedules under the Crownsunder crown. Neighboring freeholders contest the extent of their old grants.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-sable-toll.0c71b8c5",
+      "name": "The Sable Toll",
+      "region": "Orath",
+      "status": "Autonomous under Crownsunder",
+      "description": "A toll charter funds a maintained crossing and road patrol. Carters accept the fee when the bridge is kept sound and the account is public.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.veyrmark-assembly.022b9cef",
+      "name": "Veyrmark Assembly",
+      "region": "Orath",
+      "status": "Autonomous under Veyran Commonwealth",
+      "description": "Representatives of the border market towns meet to apportion road costs and petitions to Veyrhold. Their assembly has negotiating power, not independent foreign policy.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.millstone-charter.5ef23492",
+      "name": "Millstone Charter",
+      "region": "Orath",
+      "status": "Autonomous under Veyran Commonwealth",
+      "description": "Mill owners control grinding schedules and water rights by charter. The Veyran Commonwealth values the flour supply and audits the charter.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.dornal-bellhouses.f8606332",
+      "name": "Dornal Bellhouses",
+      "region": "Orath",
+      "status": "Autonomous under Drusk",
+      "description": "Bell towers warn river towns of floods and hostile boats. Bell keepers exchange signals under a common schedule but each town controls its own harbor.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.allhaven-warehouse-quarter.d3632f58",
+      "name": "Allhaven Warehouse Quarter",
+      "region": "Orath",
+      "status": "Autonomous under Allhaven",
+      "description": "Warehouse guilds elect inspectors and share fire crews under the city charter. Merchants compete for space while the city guarantees common measures.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.dunwall-parish-ring.124df244",
+      "name": "Dunwall Parish Ring",
+      "region": "Orath",
+      "status": "Autonomous under Dunwall Crossing (Veyran occupation)",
+      "description": "Parishes maintain a ring of roads and ferries around occupied Dunwall. The Veyran administration depends on local labor but residents dispute its levies.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.ilvaran-seedwardens.cbec05fa",
+      "name": "Ilvaran Seedwardens",
+      "region": "Orath",
+      "status": "Autonomous under Ilvaran",
+      "description": "Seed houses preserve forest crops and distribute planting stock by agreement. The wardens decide which valleys receive seed after blight or fire.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-dornal-bell-riders.28b8c09a",
+      "name": "The Dornal Bell-Riders",
+      "region": "Orath",
+      "status": "Mobile",
+      "description": "Mounted messengers carry flood and toll warnings between Dornal bellhouses. Their service is paid by towns, which compete over priority.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-three-river-boat-kin.258da8de",
+      "name": "The Three-River Boat Kin",
+      "region": "Orath",
+      "status": "Mobile",
+      "description": "Boat families transfer cargo between separate river basins and overland portages. They guard the knowledge of seasonal channels as their chief asset.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-crownsunder-wayfarers.b35e5e2f",
+      "name": "The Crownsunder Wayfarers",
+      "region": "Orath",
+      "status": "Mobile",
+      "description": "Wayfarer stewards oversee seasonal fairs on the southern Westbridge approach. Caer Veylan retains its city government; the fairs’ jurisdiction is temporary.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-veyrbank-carters.bb5d1d11",
+      "name": "The Veyrbank Carters",
+      "region": "Orath",
+      "status": "Mobile",
+      "description": "Carters haul goods between Veyr River towns and interior roads. Their guild agrees common rates but refuses exclusive state contracts.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-ilvaran-seed-walkers.632b7cce",
+      "name": "The Ilvaran Seed Walkers",
+      "region": "Orath",
+      "status": "Mobile",
+      "description": "Traveling seed keepers exchange forest varieties between valleys and gather reports of blight. They require local consent before entering protected groves.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-gullchain-boroughs.c20e079c",
+      "name": "The Gullchain Boroughs",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "Island boroughs share rescue signals and a seasonal harbor court. Individual islands keep their own customs and choose which ships to admit.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.farwake-league.74f2eea5",
+      "name": "Farwake League",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "Outer-island ports maintain a loose convoy and warning network. Membership follows safe passage and mutual aid, not a claim over every island.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.three-lantern-isles.8ceef339",
+      "name": "Three Lantern Isles",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "Three island councils maintain beacon towers and divide upkeep by season. Their lights are valuable, though storms can make the route treacherous.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-outer-sound-commons.da1b56b4",
+      "name": "The Outer Sound Commons",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "Fishing villages share anchorages and enforce customary access to sheltered water. Outsiders may trade there when they accept the local pilot’s terms.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.westhaven-anchorage.ae318fc4",
+      "name": "Westhaven Anchorage",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "A protected roadstead supports repair yards, fresh water, and winter shelter. Its harbor council charges visiting ships to keep the breakwaters sound.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-saltwind-reaches.4550ef37",
+      "name": "The Saltwind Reaches",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "Scattered island communities harvest salt and dried fish when wind and tide allow. Their seasonal mobility makes fixed tribute difficult to collect.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-grey-gull-compact.eafee976",
+      "name": "The Grey Gull Compact",
+      "region": "Outer coasts and islands",
+      "status": "Contested",
+      "description": "Small ports coordinate rescue obligations and salvage shares. The compact’s strength is its network of boats, not a central fleet.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.hearthstone-isle.90c1582b",
+      "name": "Hearthstone Isle",
+      "region": "Outer coasts and islands",
+      "status": "Independent",
+      "description": "Island households share a beacon, a kiln, and a storm refuge. The hearth council negotiates visiting rights with passing fleets.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-netmaker-s-coast.cb7b6f61",
+      "name": "The Netmaker’s Coast",
+      "region": "Outer coasts and islands",
+      "status": "Independent",
+      "description": "Fishing villages pool nets and repair timber through a coast guild. The guild also organizes rescue crews during rough weather.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.longwake-atoll.4282cb67",
+      "name": "Longwake Atoll",
+      "region": "Outer coasts and islands",
+      "status": "Independent",
+      "description": "Reef communities share channels and assign guides by tide. The atoll’s council restricts anchoring near breeding grounds.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-greyfields.b8a62b6c",
+      "name": "The Greyfields",
+      "region": "Outer coasts and islands",
+      "status": "Independent",
+      "description": "Scattered island farms share a seasonal assembly and grain store. They depend on coastal traders for tools and iron.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.keelwright-enclave.5b8085b1",
+      "name": "Keelwright Enclave",
+      "region": "Outer coasts and islands",
+      "status": "Autonomous under Talassar",
+      "description": "Shipwright families share a dry yard and timber allotment under a harbor charter. Their craft binds them to larger ports without surrendering local control.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-soundward-stations.ba7049c8",
+      "name": "The Soundward Stations",
+      "region": "Outer coasts and islands",
+      "status": "Autonomous under The Charter Coast",
+      "description": "Coastal stations maintain pilot marks, rescue boats, and storm stores on the route between Talassar and Selwick. Their crews bargain for safe harbor on both shores.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.northglass-wharf.5f2cf12c",
+      "name": "Northglass Wharf",
+      "region": "Outer coasts and islands",
+      "status": "Autonomous under Veyran Commonwealth",
+      "description": "The wharf council assigns berths and shares repair cranes with passing ships. Its host port regulates customs while dockworkers control hiring.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-bluewake-pilots.5a4fe44d",
+      "name": "The Bluewake Pilots",
+      "region": "Outer coasts and islands",
+      "status": "Mobile",
+      "description": "Pilot crews guide ships through exposed channels and treacherous currents. Each crew knows a limited stretch, so passage depends on handoffs between ports.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-tern-isle-fishery.3a2118cb",
+      "name": "The Tern-Isle Fishery",
+      "region": "Outer coasts and islands",
+      "status": "Mobile",
+      "description": "Seasonal fishing crews share nets, drying racks, and catch limits around the tern nesting grounds. They close the richest rookeries during breeding.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-westwind-net-clans.03bdf331",
+      "name": "The Westwind Net Clans",
+      "region": "Outer coasts and islands",
+      "status": "Mobile",
+      "description": "Fishing clans range along the outer coast and return to agreed anchorages. The clans share rescue duties but compete over the best seasonal grounds.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-sounding-line.b376077f",
+      "name": "The Sounding Line",
+      "region": "Outer coasts and islands",
+      "status": "Mobile",
+      "description": "Survey crews chart depths, shoals, and tide windows for island ports. Their charts are guarded because safe navigation is a source of political power.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-greywater-salt-fleet.ce2c0e6c",
+      "name": "The Greywater Salt Fleet",
+      "region": "Outer coasts and islands",
+      "status": "Mobile",
+      "description": "Salt boats carry brine and finished salt between island works and mainland buyers. Their captains coordinate convoys when storms or raiders threaten.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    },
+    {
+      "id": "polity.the-outer-haven-refugees.9cab26bb",
+      "name": "The Outer Haven Refugees",
+      "region": "Outer coasts and islands",
+      "status": "Mobile",
+      "description": "Displaced families move between temporary coastal shelters and seek recognized landing rights. Their council negotiates safe harbor and resettlement without claiming the islands they visit.",
+      "owner_path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "visibility": "mixed"
+    }
+  ]
+}
