@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "mode": "read_only_legacy_schedule",
+  "source_commit": "c77325e686d2458b971cf1587befafb5c0a3ba21",
+  "source_pins": {
+    "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
+    "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af"
+  },
+  "schemes_total": 27,
+  "pending": [
+    {
+      "id": "association-voice",
+      "actor": "elara",
+      "next_check": "signal",
+      "wake_on": [
+        "association-consultation",
+        "frontier-trade"
+      ],
+      "last_review": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001/6",
+      "source": "data/npcs/schemes.csv"
+    },
+    {
+      "id": "family-contact",
+      "actor": "cirren",
+      "next_check": "signal",
+      "wake_on": [
+        "family-letter"
+      ],
+      "last_review": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/5",
+      "source": "data/npcs/schemes.csv"
+    },
+    {
+      "id": "voluntary-trial",
+      "actor": "caul",
+      "next_check": "signal",
+      "wake_on": [
+        "manor-accounts",
+        "donor-contact"
+      ],
+      "last_review": "PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001/2",
+      "source": "data/npcs/schemes.csv"
+    },
+    {
+      "id": "western-program",
+      "actor": "western-commissioner",
+      "next_check": "signal",
+      "wake_on": [
+        "western-stores",
+        "field-dispatch"
+      ],
+      "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/3",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "continuance",
+      "actor": "pale-chancellor",
+      "next_check": "signal",
+      "wake_on": [
+        "court-attestation",
+        "archive-access"
+      ],
+      "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/6",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "embalmed-compact",
+      "actor": "amber-exarch",
+      "next_check": "D463T09:00",
+      "wake_on": [
+        "burial-patron",
+        "intermediary-contact"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "program-research",
+      "actor": "program-physician",
+      "next_check": "signal",
+      "wake_on": [
+        "physician-located"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "open-refuge",
+      "actor": "fenar",
+      "next_check": "signal",
+      "wake_on": [
+        "upper-path-weather",
+        "shelter-request",
+        "survey-practice"
+      ],
+      "last_review": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/6",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "concord-witnesses",
+      "actor": "cirren",
+      "next_check": "signal",
+      "wake_on": [
+        "guild-notice",
+        "witness-contact"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "seat-restoration",
+      "actor": "hessa",
+      "next_check": "signal",
+      "wake_on": [
+        "estate-result",
+        "seat-work",
+        "land-access"
+      ],
+      "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/1",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "wayfarer-survey",
+      "actor": "mara",
+      "next_check": "signal",
+      "wake_on": [
+        "field-report",
+        "transport-return",
+        "title-response",
+        "survey-desk"
+      ],
+      "last_review": "PLAY-REC-D428-WAYFARER-TWELVE-DAY-SURVEY-FIELD-COMPLETE-001/16",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "directorate-screening",
+      "actor": "sera-veyt",
+      "next_check": "signal",
+      "wake_on": [
+        "supply-account",
+        "directorate-brief"
+      ],
+      "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/5",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "field-officer-review",
+      "actor": "deren-korr",
+      "next_check": "signal",
+      "wake_on": [
+        "field-return",
+        "army-staffing"
+      ],
+      "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/2",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "commonwealth-priorities",
+      "actor": "ilyra-vask",
+      "next_check": "signal",
+      "wake_on": [
+        "directorate-brief",
+        "army-staffing",
+        "court-allocation"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "imperial-settlement",
+      "actor": "dominion-emperor",
+      "next_check": "signal",
+      "wake_on": [
+        "settlement-petition",
+        "imperial-return"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "division-of-spoils",
+      "actor": "gruumsh",
+      "next_check": "signal",
+      "wake_on": [
+        "imperial-submission"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "sanctuary-intelligence",
+      "actor": "lolth",
+      "next_check": "signal",
+      "wake_on": [
+        "house-intelligence"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "surgeon-patronage",
+      "actor": "necromantic-surgeon",
+      "next_check": "signal",
+      "wake_on": [
+        "patron-contact",
+        "chapel-supplies"
+      ],
+      "last_review": "PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001/4",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "panel-franchise",
+      "actor": "idren-pell",
+      "next_check": "signal",
+      "wake_on": [
+        "guild-notice",
+        "franchise-hearing"
+      ],
+      "last_review": "PLAY-REC-D413-CAUL-MANOR-RETURN-THREE-DAY-STAY-001/14",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "skiff-publication",
+      "actor": "dena-voski",
+      "next_check": "signal",
+      "wake_on": [
+        "relief-sketch",
+        "press-contact"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "arsenal-pensions",
+      "actor": "janna-creel",
+      "next_check": "signal",
+      "wake_on": [
+        "arsenal-negotiation",
+        "guarantor-offer"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "warden-remembrance",
+      "actor": "ruzena-talvik",
+      "next_check": "D463T18:00",
+      "wake_on": [
+        "relic-description",
+        "quiet-duty-break"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "archive-reconstruction",
+      "actor": "oren-vath",
+      "next_check": "signal",
+      "wake_on": [
+        "quarry-gauges",
+        "bridge-access"
+      ],
+      "last_review": "PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001/1",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "troupe-censorship",
+      "actor": "veyr-theatre-patron",
+      "next_check": "signal",
+      "wake_on": [
+        "troupe-contact",
+        "company-decision"
+      ],
+      "last_review": "opening",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    },
+    {
+      "id": "foundry-restart",
+      "actor": "foundry-claimant",
+      "next_check": "D469T09:00",
+      "wake_on": [
+        "foundry-access",
+        "claimant-contact"
+      ],
+      "last_review": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001/1",
+      "source": "prep/dm-only/npcs/schemes.csv"
+    }
+  ],
+  "due_at_baseline": [],
+  "notes": "Derived source locator and due list only. Actual prerequisites and dispositions stay in scheme owners and existing DM procedure. No outcome or clock advance. Refresh when pinned tables change."
+}

@@ -1,0 +1,2959 @@
+{
+  "schema_version": 1,
+  "mode": "read_only_source_index",
+  "source_commit": "c77325e686d2458b971cf1587befafb5c0a3ba21",
+  "entities": {
+    "rules.rules-combat-recovery": {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "blob": "e65d6e87947034a448c7370678fe3c29261da495",
+      "kind": "rules",
+      "visibility": "mixed"
+    },
+    "rules.rules-dm-procedures": {
+      "path": "campaign/continuity/rules-dm-procedures.md",
+      "blob": "3542d0c2c43a067ec21f2778c08ba4b425a2cff1",
+      "kind": "rules",
+      "visibility": "mixed"
+    },
+    "rules.rules-estate-economy": {
+      "path": "campaign/continuity/rules-estate-economy.md",
+      "blob": "b519a6ef32ae55a1937006fc63de9be27ec3bdaf",
+      "kind": "rules",
+      "visibility": "mixed"
+    },
+    "rules.rules-quest-design": {
+      "path": "campaign/continuity/rules-quest-design.md",
+      "blob": "4d7f4266e9042e9b76971be35f59b52ed53954e7",
+      "kind": "rules",
+      "visibility": "mixed"
+    },
+    "rules.rules-travel-communication": {
+      "path": "campaign/continuity/rules-travel-communication.md",
+      "blob": "235bfeece3111e79105a94f5e93c44f04650fd36",
+      "kind": "rules",
+      "visibility": "mixed"
+    },
+    "rules.rules": {
+      "path": "campaign/continuity/rules.md",
+      "blob": "1219963d0702ba3a80d0084e1fba2497e54c83f1",
+      "kind": "rules",
+      "visibility": "mixed"
+    },
+    "prep.ashen-regency-field-operations-dm-only": {
+      "path": "prep/dm-only/ashen-regency-field-operations-dm-only.md",
+      "blob": "2e8d3e66dc9d6af9900e4b1cc8d6a01615fbd350",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-arsenal": {
+      "path": "prep/dm-only/dm-arsenal.md",
+      "blob": "48c9e04b290ff2c2c218305fb5459f69eda5b991",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-border-countryside": {
+      "path": "prep/dm-only/dm-border-countryside.md",
+      "blob": "4f755752b080e9c9cc97ec183fce758eb86b1afc",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-cirren-family-mentor": {
+      "path": "prep/dm-only/dm-cirren-family-mentor.md",
+      "blob": "318ca1cb335ccdfada8efed1ac7f815571436c72",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-closed-city-cases": {
+      "path": "prep/dm-only/dm-closed-city-cases.md",
+      "blob": "f595b96fa37ff78b6a1357bf70a5c6863b90134a",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-covenant-aftercare": {
+      "path": "prep/dm-only/dm-covenant-aftercare.md",
+      "blob": "92661730f3dd388a36317a4bb7df03a8711261a6",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-elara-estate": {
+      "path": "prep/dm-only/dm-elara-estate.md",
+      "blob": "0366a7254d60821cbe148fa963d8c24f13497467",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-estate-ancestry": {
+      "path": "prep/dm-only/dm-estate-ancestry.md",
+      "blob": "2541b68519c2b49b3e34b909edf7fe25e73dfc36",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-ferry-i": {
+      "path": "prep/dm-only/dm-ferry-i.md",
+      "blob": "45770f5fc2eae8fb18269fbfb9d8378568f2d060",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-ferry-ii": {
+      "path": "prep/dm-only/dm-ferry-ii.md",
+      "blob": "5b3e57c906b5e7bf90c45c870c42e320aaa01afa",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-ferry-iii": {
+      "path": "prep/dm-only/dm-ferry-iii.md",
+      "blob": "e12d95a2271a43979246d38d2e9b3b5655e6ccc6",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-ferry-setup": {
+      "path": "prep/dm-only/dm-ferry-setup.md",
+      "blob": "5ff484a3c87c622c96bf8d5576104ee5dc45499b",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-graven-assembly": {
+      "path": "prep/dm-only/dm-graven-assembly.md",
+      "blob": "e0f8f97a86cdff091053a07a4b960c28a43fa3b4",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-griffon": {
+      "path": "prep/dm-only/dm-griffon.md",
+      "blob": "8a4f8cf9d53a655a704b5cf63946d9dbbf137fa9",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-helm-teleportation": {
+      "path": "prep/dm-only/dm-helm-teleportation.md",
+      "blob": "69be29423c6797fdef967cecf6e280b7c2b6ba18",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-hollow-pennant": {
+      "path": "prep/dm-only/dm-hollow-pennant.md",
+      "blob": "c956a9be3c3efc49a14ecc569ca5a85e96e31521",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-miregate-keep": {
+      "path": "prep/dm-only/dm-miregate-keep.md",
+      "blob": "f65a5456b43285d2fb5d88b5ef45673b042bc519",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-music": {
+      "path": "prep/dm-only/dm-music.md",
+      "blob": "adb0247e6a3fdb6cd5d2dc3f0fc6ae4c664ab7ea",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-nightglass-route": {
+      "path": "prep/dm-only/dm-nightglass-route.md",
+      "blob": "cf0201853b7f30bb968580e96582d620d983ff80",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-only-secret-quest-outlines": {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "blob": "140513cbf4ae9c53710b4fc4eab3e6cf5ffba26f",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-only-three-divine-deaths-glass-spear": {
+      "path": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "blob": "8e6ff73c0a48023fd628f80508c5235e7ab43fde",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-orath-regional-arcs": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-orsaven-framework": {
+      "path": "prep/dm-only/dm-orsaven-framework.md",
+      "blob": "0b6037cc857e4b8787d637ca4c4e4da9663d5037",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-relay": {
+      "path": "prep/dm-only/dm-relay.md",
+      "blob": "c797af218f2d91ecb13686d1880d2dac04148021",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-relief-route": {
+      "path": "prep/dm-only/dm-relief-route.md",
+      "blob": "9a5af42b7f6114b8c9a63da6c4164933c381a62f",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-silk-market": {
+      "path": "prep/dm-only/dm-silk-market.md",
+      "blob": "49c761754f633925553453dc60ce58f106353071",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-standing-story-directions": {
+      "path": "prep/dm-only/dm-standing-story-directions.md",
+      "blob": "f051ffc677eab7d33efbd058798e96cdea80afc2",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-theater": {
+      "path": "prep/dm-only/dm-theater.md",
+      "blob": "5f7d3cb74da43163e9cfaa6360340d2d3296d3ab",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-warden-of-tyr": {
+      "path": "prep/dm-only/dm-warden-of-tyr.md",
+      "blob": "bc9f7e27ad94fac3eda201864dedae266dc00e35",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.dm-wychstone-hold": {
+      "path": "prep/dm-only/dm-wychstone-hold.md",
+      "blob": "ca2821d78e8473af420c5eceae5002f7dab9da6a",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.long-arc-two-antagonists-dm-only": {
+      "path": "prep/dm-only/long-arc-two-antagonists-dm-only.md",
+      "blob": "94382c1e3e409c87fd525c2f4c601823e012bb71",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.random-encounter-catalogue": {
+      "path": "prep/dm-only/random-encounter-catalogue.md",
+      "blob": "e69e19826525cb51eb4df005204aee027ab63220",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "prep.veyr-western-program-field-operations-dm-only": {
+      "path": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "blob": "bbe281e12ef5fcff90bdff4d0c05af1a6759cccc",
+      "kind": "adventure_owner",
+      "visibility": "dm"
+    },
+    "world.dragonborn-vathrune": {
+      "path": "world/politics/dragonborn-vathrune.md",
+      "blob": "1c96bee755ea4ce880e714dc55f4022a292eee5c",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.dwarves-accord": {
+      "path": "world/politics/dwarves-accord.md",
+      "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.elves-underdark": {
+      "path": "world/politics/elves-underdark.md",
+      "blob": "ae24e8bf01c8a14d244c29879fc78943db505e99",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.foundations-divinity": {
+      "path": "world/politics/foundations-divinity.md",
+      "blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.geography-seats": {
+      "path": "world/politics/geography-seats.md",
+      "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.history": {
+      "path": "world/politics/history.md",
+      "blob": "79c3a1e522f78c175053f73abe6680dd7f70b137",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.human-states": {
+      "path": "world/politics/human-states.md",
+      "blob": "c5cb200adace97ee7d8ecba99e70ff96272c628e",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.institutions-wardens": {
+      "path": "world/politics/institutions-wardens.md",
+      "blob": "7f50bf59e3b49c01cdb9d622a9238a1d33560d57",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.iron-dominion": {
+      "path": "world/politics/iron-dominion.md",
+      "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.languages-magic-trade": {
+      "path": "world/politics/languages-magic-trade.md",
+      "blob": "8d7040b204ed52986fa456b8606767a34b2b78d8",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.minor-polities": {
+      "path": "world/politics/minor-polities.md",
+      "blob": "c41c83e3da662ab79828a248ccb75f3aef0f8ecc",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.open-questions": {
+      "path": "world/politics/open-questions.md",
+      "blob": "0d37272bdde03f5f277e3e452b56c23d329f64a8",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.start-here": {
+      "path": "world/politics/start-here.md",
+      "blob": "28ad0e19e3149ac34f463c247236514dce1bc007",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "world.veyr-regional-security": {
+      "path": "world/politics/veyr-regional-security.md",
+      "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+      "kind": "world_canon",
+      "visibility": "mixed"
+    },
+    "npc.a-02": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "A-02",
+      "tier": "C",
+      "lookup": "A02",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.a-03": {
+      "path": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "A-03",
+      "tier": "C",
+      "lookup": "A03",
+      "evidence_path": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.a-04": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "A-04",
+      "tier": "C",
+      "lookup": "A-04",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.voss": {
+      "path": "data/npcs/profiles/voss.md",
+      "blob": "7687ce5d1377c367492ef57141770689bb9e2692",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Aldren Voss",
+      "tier": "B",
+      "lookup": "Aldren Voss",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.amabel-stroud": {
+      "path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "blob": "0e25807a15c486ad823db7cfe7f5f1ce1506b46c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Amabel Stroud",
+      "tier": "C",
+      "lookup": "Amabel Stroud",
+      "evidence_path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.amber-exarch": {
+      "path": "data/npcs/profiles/amber-exarch.md",
+      "blob": "80d372d7eeea9378e99bb3bb43f9c344366feb17",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Amber Exarch",
+      "tier": "S",
+      "lookup": "Amber Exarch",
+      "evidence_path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.ansel-brigg": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ansel Brigg",
+      "tier": "C",
+      "lookup": "Ansel Brigg",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.anwen-marlowe": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Anwen Marlowe",
+      "tier": "C",
+      "lookup": "Anwen Marlowe",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.aven": {
+      "path": "data/npcs/profiles/aven.md",
+      "blob": "d7bc9c83ce7f5aed5e0cf38b1c4986cf26eb03f2",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Aven",
+      "tier": "B",
+      "lookup": "Aven",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.borrik-flintmantle": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Borrik Flintmantle",
+      "tier": "C",
+      "lookup": "Borrik Flintmantle / Nessa Calder",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.bracken": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Bracken",
+      "tier": "C",
+      "lookup": "Bracken",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.bram": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Bram",
+      "tier": "C",
+      "lookup": "Bram and Corin",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.bram-salvage-worker": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Bram (salvage worker)",
+      "tier": "C",
+      "lookup": "Garrick Fen / salvage Bram",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.brannic-rell": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Brannic Rell",
+      "tier": "C",
+      "lookup": "Brannic Rell",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.brigga-thorne": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Brigga Thorne",
+      "tier": "C",
+      "lookup": "Brigga Thorne",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.brunna-halvek": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Brunna Halvek",
+      "tier": "C",
+      "lookup": "Brunna Halvek",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.councillor": {
+      "path": "data/npcs/profiles/councillor.md",
+      "blob": "e10ae13a1f1835e34923c5a23d5f39510fb61fd8",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Caereth royal security councillor",
+      "tier": "B",
+      "lookup": "Caereth royal security councillor",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.captain-aldric": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Captain Aldric",
+      "tier": "C",
+      "lookup": "Captain Aldric / Tomas",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.captain-venn": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Captain Venn",
+      "tier": "C",
+      "lookup": "Captain Venn",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.cassian-merrow": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Cassian Merrow",
+      "tier": "C",
+      "lookup": "Cassian Merrow / Hadrik Vennor",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.cirren": {
+      "path": "data/npcs/profiles/cirren.md",
+      "blob": "80181d33e30bfa4f896d3ae530c2d71f7c24e512",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Cirren Seventh",
+      "tier": "A",
+      "lookup": "Cirren Seventh",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.constable-brina-duntry": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Constable Brina Duntry",
+      "tier": "C",
+      "lookup": "Constable Brina Duntry",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.corin": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Corin",
+      "tier": "C",
+      "lookup": "Bram and Corin",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.coris": {
+      "path": "data/npcs/profiles/coris.md",
+      "blob": "8d0b313795e934d00d138ff5f439650e98ec7bda",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Coris Tallen",
+      "tier": "B",
+      "lookup": "Coris Tallen",
+      "evidence_path": "automation/recovery/chunks/D393/PLAY-REC-D393-CORIS-1100GP-REMITTANCE-COLLECTED-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.program-physician": {
+      "path": "data/npcs/profiles/program-physician.md",
+      "blob": "bb54864fc186e102487ddb2f43fb9de685a0cec0",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Corven Nask",
+      "tier": "S",
+      "lookup": "Corven Nask",
+      "evidence_path": "automation/recovery/chunks/D281/PLAY-REC-D281-V-KESTREL-VAULT-EVIDENCE-REAGENTS-SECURED-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.corvin-dast": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Corvin Dast",
+      "tier": "C",
+      "lookup": "Corvin Dast",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.dagna-muir": {
+      "path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "blob": "0e25807a15c486ad823db7cfe7f5f1ce1506b46c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Dagna Muir",
+      "tier": "C",
+      "lookup": "Dagna Muir",
+      "evidence_path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.darric": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Darric",
+      "tier": "C",
+      "lookup": "Darric",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.darya-kess": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Darya Kess",
+      "tier": "C",
+      "lookup": "Darya Kess",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.davin-ketter": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Davin Ketter",
+      "tier": "C",
+      "lookup": "Davin",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.derrick-vane": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Derrick Vane",
+      "tier": "C",
+      "lookup": "Derrick Vane",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.dorr": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Dorr",
+      "tier": "C",
+      "lookup": "Hedda Rook / Dorr",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.dorrik": {
+      "path": "data/npcs/profiles/dorrik.md",
+      "blob": "108fda6164242be6c7304a8619b43441410626e4",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Dorrik Raukhar",
+      "tier": "A",
+      "lookup": "Dorrik Raukhar",
+      "evidence_path": "trackers/csv/fenar/fenar-roleplay.csv",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.drevik-vexler": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Drevik Vexler",
+      "tier": "C",
+      "lookup": "Drevik Vexler",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.durn-halvek": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Durn Halvek",
+      "tier": "C",
+      "lookup": "Neralis Vey / Durn Halvek / Edric Voss",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.e-varrick": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "E. Varrick",
+      "tier": "C",
+      "lookup": "E. Varrick",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.edda-renn": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Edda Renn",
+      "tier": "C",
+      "lookup": "Edda Renn",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.edmund-master-halden": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Edmund (Master) Halden",
+      "tier": "C",
+      "lookup": "Edmund (Master) Halden",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.edric": {
+      "path": "data/npcs/profiles/edric.md",
+      "blob": "ab97a562687a95c468be75f5589681f0cd0e2d4d",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Edric Vale",
+      "tier": "B",
+      "lookup": "Edric Vale",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.edric-voss": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Edric Voss",
+      "tier": "C",
+      "lookup": "Neralis Vey / Durn Halvek / Edric Voss",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.elden-moorwick": {
+      "path": "data/npcs/profiles/elden-moorwick.md",
+      "blob": "69a543775e2f5aa858170d15da5f4adab66ebb8c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Elden Moorwick",
+      "tier": "B",
+      "lookup": "Elden Moorwick",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.elena-tallow": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Elena Tallow",
+      "tier": "C",
+      "lookup": "Elena Tallow",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.elias-thorne": {
+      "path": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Elias Thorne",
+      "tier": "C",
+      "lookup": "Elias",
+      "evidence_path": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.elira-sorn": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Elira Sorn",
+      "tier": "C",
+      "lookup": "Elira Sorn",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.esgar-culp": {
+      "path": "data/npcs/profiles/esgar-culp.md",
+      "blob": "28856a5a53d1549624770a5564b3e77437736135",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Esgar Culp",
+      "tier": "B",
+      "lookup": "Esgar Culp",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.fenar": {
+      "path": "data/npcs/profiles/fenar.md",
+      "blob": "00de6a79d97ab2680c36bdf2aecff64faa1c5f45",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Fenar Raukhar",
+      "tier": "A",
+      "lookup": "Fenar Raukhar",
+      "evidence_path": "trackers/csv/fenar/fenar-roleplay.csv",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.finn": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Finn",
+      "tier": "C",
+      "lookup": "Finn",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.garran-peth": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Garran Peth",
+      "tier": "C",
+      "lookup": "Garran Peth",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.garrick-fen": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Garrick Fen",
+      "tier": "C",
+      "lookup": "Garrick Fen / salvage Bram",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.garrick-voss": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Garrick Voss",
+      "tier": "C",
+      "lookup": "Garrick Voss",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.garron-merrow-expedition": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Garron (Merrow expedition)",
+      "tier": "C",
+      "lookup": "Holt / Senn / Garron / Pell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.garron-holt": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Garron Holt",
+      "tier": "C",
+      "lookup": "Garron Holt",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.gethin-roake": {
+      "path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "blob": "0e25807a15c486ad823db7cfe7f5f1ce1506b46c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Gethin Roake",
+      "tier": "C",
+      "lookup": "Gethin Roake",
+      "evidence_path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.grik": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Grik",
+      "tier": "C",
+      "lookup": "Grik",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.grummek": {
+      "path": "data/npcs/profiles/grummek.md",
+      "blob": "cf3ed937a12949aa02c51ed022057a53183c80f4",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Grummek",
+      "tier": "B",
+      "lookup": "Grummek",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.hadrik-vennor": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Hadrik Vennor",
+      "tier": "C",
+      "lookup": "Cassian Merrow / Hadrik Vennor",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.halia-mercer": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Halia Mercer",
+      "tier": "C",
+      "lookup": "Halia Mercer",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.harl-tern": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Harl Tern",
+      "tier": "C",
+      "lookup": "Harl Tern",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.harrowgate-manager": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Harrowgate manager",
+      "tier": "C",
+      "lookup": "Harrowgate manager / runner",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.harrowgate-runner": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Harrowgate runner",
+      "tier": "C",
+      "lookup": "Harrowgate manager / runner",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.hedda-rook": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Hedda Rook",
+      "tier": "C",
+      "lookup": "Hedda Rook / Dorr",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.hedra": {
+      "path": "data/npcs/profiles/hedra.md",
+      "blob": "a98144d4bedbd23416ea301c3b4a3aef19f4edb4",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Hedra Raukhar",
+      "tier": "A",
+      "lookup": "Hedra",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.hessa": {
+      "path": "data/npcs/profiles/hessa.md",
+      "blob": "e2500dd413d1debb02a560facdae315bfe0234a2",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Hessa Marr",
+      "tier": "B",
+      "lookup": "Hessa Marr",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.hesta-brindle": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Hesta Brindle",
+      "tier": "C",
+      "lookup": "Hesta Brindle",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.hobb": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Hobb",
+      "tier": "C",
+      "lookup": "Kellan / Hobb",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.holt-merrow-expedition": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Holt (Merrow expedition)",
+      "tier": "C",
+      "lookup": "Holt / Senn / Garron / Pell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.huw": {
+      "path": "data/npcs/profiles/huw.md",
+      "blob": "29f8ada4a4b9562b68e10762f58b261ad3e51349",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Huw",
+      "tier": "B",
+      "lookup": "Huw",
+      "evidence_path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.idra-fenlock": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Idra Fenlock",
+      "tier": "C",
+      "lookup": "Idra Fenlock",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.imani-chalk-c-47": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Imani Chalk C-47",
+      "tier": "C",
+      "lookup": "Imani",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.irena-salk": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Irena Salk",
+      "tier": "C",
+      "lookup": "Irena Salk",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.isbet-trench": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Isbet Trench",
+      "tier": "C",
+      "lookup": "Isbet Trench [Day171 Miregate inquiry]",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.isen-dareth": {
+      "path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "blob": "0e25807a15c486ad823db7cfe7f5f1ce1506b46c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Isen Dareth",
+      "tier": "C",
+      "lookup": "Isen Dareth",
+      "evidence_path": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-WAYFARER-EXPEDITION-THREE-DAY-PREPARATION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.iven-marlowe": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Iven Marlowe",
+      "tier": "C",
+      "lookup": "Iven Marlowe",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.ivenna": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ivenna",
+      "tier": "C",
+      "lookup": "Ivenna / visiting Ilvaran fiddler",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.joran-dask": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Joran Dask",
+      "tier": "C",
+      "lookup": "Joran Dask",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.joren-ashford": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Joren Ashford",
+      "tier": "C",
+      "lookup": "Joren Ashford",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.joric": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Joric",
+      "tier": "C",
+      "lookup": "Marta Dunrick / Joric",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.keepers-of-the-last-road-unnamed": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Keepers of the Last Road (unnamed)",
+      "tier": "C",
+      "lookup": "Keepers of the Last Road (unnamed)",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.kellan": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Kellan",
+      "tier": "C",
+      "lookup": "Kellan / Hobb",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.kessa": {
+      "path": "data/npcs/profiles/kessa.md",
+      "blob": "d73b19210a4cb06dcbe9d250c216d785c3c417d7",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Kessa Raukhar",
+      "tier": "A",
+      "lookup": "Kessa Raukhar",
+      "evidence_path": "trackers/csv/fenar/fenar-roleplay.csv",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.elara": {
+      "path": "data/npcs/profiles/elara.md",
+      "blob": "ff7d688ec57973cbe5d15e44169d5031f27b38c2",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lady Elara Rethwyn",
+      "tier": "A",
+      "lookup": "Lady Elara Rethwyn",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.lady-maelin-carrow": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lady Maelin Carrow",
+      "tier": "C",
+      "lookup": "Lady Maelin Carrow",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.caul": {
+      "path": "data/npcs/profiles/caul.md",
+      "blob": "7d3aede368953c65376bb8798159463cb1955ca0",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lady Ysendre Caul",
+      "tier": "S",
+      "lookup": "Lady Ysendre Caul",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.lethra-ferrel": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lethra Ferrel",
+      "tier": "C",
+      "lookup": "Lethra Ferrel",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.lieutenant-ilyse-marrowick": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lieutenant Ilyse Marrowick",
+      "tier": "C",
+      "lookup": "Lieutenant Ilyse Marrowick",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.liora": {
+      "path": "data/npcs/profiles/liora.md",
+      "blob": "ed7c0157dc1191d0e133aff01c7d73867f4d3929",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Liora",
+      "tier": "A",
+      "lookup": "Liora",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.lord-edric-belgrave": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lord Edric Belgrave",
+      "tier": "C",
+      "lookup": "Lord Edric Belgrave / Master Pell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.severin": {
+      "path": "data/npcs/profiles/severin.md",
+      "blob": "644ee88148bf811b1a64f515a2e137c0115df30f",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lord Severin",
+      "tier": "A",
+      "lookup": "Lord Severin",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.lower-works-chief-keeper": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lower Works chief keeper",
+      "tier": "C",
+      "lookup": "Lower Works chief keeper",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.lysa-marr": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Lysa Marr",
+      "tier": "C",
+      "lookup": "Lysa Marr",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.madame-velvet": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Madame Velvet",
+      "tier": "C",
+      "lookup": "Madame Velvet",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.maera": {
+      "path": "data/npcs/profiles/maera.md",
+      "blob": "f8a886f5397e443c24400411f52eb502d992adf3",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Maera Raukhar",
+      "tier": "A",
+      "lookup": "Maera Raukhar",
+      "evidence_path": "trackers/csv/fenar/fenar-roleplay.csv",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.magistrate-elwin": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Magistrate Elwin",
+      "tier": "C",
+      "lookup": "Magistrate Elwin",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.mara": {
+      "path": "data/npcs/profiles/mara.md",
+      "blob": "105a806fe5361c909d72e22ea6b66d5113e3df19",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Mara Venn",
+      "tier": "A",
+      "lookup": "Mara Venn",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.marta-dunrick": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Marta Dunrick",
+      "tier": "C",
+      "lookup": "Marta Dunrick / Joric",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.marta-ell": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Marta Ell",
+      "tier": "C",
+      "lookup": "Marta Ell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.master-bell": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Master Bell",
+      "tier": "C",
+      "lookup": "Master Bell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.master-fenwick": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Master Fenwick",
+      "tier": "C",
+      "lookup": "Master Fenwick",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.master-pell": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Master Pell",
+      "tier": "C",
+      "lookup": "Lord Edric Belgrave / Master Pell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.master-weller": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Master Weller",
+      "tier": "C",
+      "lookup": "Master Weller",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.mathis-quenwood": {
+      "path": "data/npcs/profiles/mathis-quenwood.md",
+      "blob": "196153da8cb261ee627373cce1778401ee709c2c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Mathis Quenwood",
+      "tier": "B",
+      "lookup": "Mathis Quenwood",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.maud-rennick": {
+      "path": "data/npcs/profiles/maud-rennick.md",
+      "blob": "6439e1cbaede343bd80fa7e8e0fe8a5146fba82b",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Maud Rennick",
+      "tier": "B",
+      "lookup": "Maud Rennick",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.meret": {
+      "path": "data/npcs/profiles/meret.md",
+      "blob": "2eab4aa62676ee1c862ab7355d4cdb037040a366",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Meret Halwick",
+      "tier": "B",
+      "lookup": "Meret Halwick",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.mistress-ada-lorne": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Mistress Ada Lorne",
+      "tier": "C",
+      "lookup": "Mistress Ada Lorne",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.mistress-heddle": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Mistress Heddle",
+      "tier": "C",
+      "lookup": "Mistress Heddle",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.nalia-sedgewick": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Nalia Sedgewick",
+      "tier": "C",
+      "lookup": "Nalia Sedgewick",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.navek-strum": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Navek Strum",
+      "tier": "C",
+      "lookup": "Navek Strum",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.nellis-ward": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Nellis Ward",
+      "tier": "C",
+      "lookup": "Orren Pike / Nellis Ward / Tilda Brunt",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.neralis-vey": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Neralis Vey",
+      "tier": "C",
+      "lookup": "Neralis Vey / Durn Halvek / Edric Voss",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.neris-brantell": {
+      "path": "data/npcs/profiles/neris-brantell.md",
+      "blob": "79d226d60bbf9e00035aeb68b2f1b10ce9e4d6b8",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Neris Brantell",
+      "tier": "B",
+      "lookup": "Neris Brantell",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.nessa-calder": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Nessa Calder",
+      "tier": "C",
+      "lookup": "Borrik Flintmantle / Nessa Calder",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.nib": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Nib",
+      "tier": "C",
+      "lookup": "Nib",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.nimble-wickett": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Nimble Wickett",
+      "tier": "C",
+      "lookup": "Nimble Wickett",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.north-quay-joiners-buyer-unnamed": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "North Quay Joiners' buyer (unnamed)",
+      "tier": "C",
+      "lookup": "North Quay Joiners' buyer (unnamed)",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.nyla": {
+      "path": "data/npcs/profiles/nyla.md",
+      "blob": "4a0ade9af01ebb2fe672b9458701d26f9a2ea16c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Nyla Raukhar",
+      "tier": "A",
+      "lookup": "Nyla Raukhar",
+      "evidence_path": "trackers/csv/fenar/fenar-roleplay.csv",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.odran-vale": {
+      "path": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "blob": "9656ef8091673d7fa63290ad188733aac37ebfa2",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Odran Vale",
+      "tier": "C",
+      "lookup": "Odran",
+      "evidence_path": "automation/recovery/chunks/D393/PLAY-REC-D393-BLACKTHORN-INVITATIONS-CHRONOLOGICAL-FOLLOWTHROUGH-CORRECTION-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.ophira": {
+      "path": "data/npcs/profiles/ophira.md",
+      "blob": "ea1ca0ead1174431036fbba086938bcc2d56b75b",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ophira Drel",
+      "tier": "B",
+      "lookup": "Ophira Drel",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.oren-vask": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Oren Vask",
+      "tier": "C",
+      "lookup": "Oren Vask",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.orlo-brenn": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Orlo Brenn",
+      "tier": "C",
+      "lookup": "Tavin Kress / Orlo Brenn",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.orren-pike": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Orren Pike",
+      "tier": "C",
+      "lookup": "Orren Pike / Nellis Ward / Tilda Brunt",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.pale-chancellor": {
+      "path": "data/npcs/profiles/pale-chancellor.md",
+      "blob": "5caeda91c9193540cccbd5aa1d4da6df17c23c3c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Pale Chancellor",
+      "tier": "S",
+      "lookup": "Pale Chancellor",
+      "evidence_path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.pell-merrow-expedition": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Pell (Merrow expedition)",
+      "tier": "C",
+      "lookup": "Holt / Senn / Garron / Pell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.pellam-greave": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Pellam Greave",
+      "tier": "C",
+      "lookup": "Pellam Greave",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.pellin-arkwright": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Pellin Arkwright",
+      "tier": "C",
+      "lookup": "Pellin Arkwright",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.perrin-gorse": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Perrin Gorse",
+      "tier": "C",
+      "lookup": "Perrin Gorse",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.petronel-clove": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Petronel Clove",
+      "tier": "C",
+      "lookup": "Petronel Clove",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.pevra-solm": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Pevra Solm",
+      "tier": "C",
+      "lookup": "Sovra Lint / Esgar Culp / Pevra Solm",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.pippa": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Pippa",
+      "tier": "C",
+      "lookup": "Pippa",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.quillan": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Quillan",
+      "tier": "C",
+      "lookup": "Quillan",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.recent-scarred-courier-unnamed": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Recent scarred courier (unnamed)",
+      "tier": "C",
+      "lookup": "Recent scarred courier (unnamed)",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.reeve-anessa-vord": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Reeve Anessa Vord",
+      "tier": "C",
+      "lookup": "Reeve Anessa Vord / Superintendent Ilyan Rell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.halewood": {
+      "path": "data/npcs/profiles/halewood.md",
+      "blob": "603f958aca8d17e8dc883f813a79746fdbec7825",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Rennic Halewood",
+      "tier": "B",
+      "lookup": "Rennic Halewood",
+      "evidence_path": "automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.rook": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Rook (nickname)",
+      "tier": "C",
+      "lookup": "Rook (nickname)",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.crownsunder-ruler": {
+      "path": "data/npcs/profiles/crownsunder-ruler.md",
+      "blob": "04f0733ebd44e443029894db81db0949733dc1be",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ruler of Crownsunder",
+      "tier": "S",
+      "lookup": "Ruler of Crownsunder",
+      "evidence_path": "world/politics/human-states.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.ossent-ruler": {
+      "path": "data/npcs/profiles/ossent-ruler.md",
+      "blob": "671f96191996a981d9dc9a9a34fc04b993ecbe23",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ruler of Ossent",
+      "tier": "S",
+      "lookup": "Ruler of Ossent",
+      "evidence_path": "world/politics/human-states.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.rusk": {
+      "path": "data/npcs/profiles/rusk.md",
+      "blob": "a5a05f47edc88157784c7f55166033652f71ffdd",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Rusk",
+      "tier": "B",
+      "lookup": "Rusk",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.sabine": {
+      "path": "data/npcs/profiles/sabine.md",
+      "blob": "2a73d342ce9aa12a86994c3617e56aa068b4cbe3",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Sabine Okoro",
+      "tier": "B",
+      "lookup": "Sabine Okoro",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.saffi": {
+      "path": "data/npcs/profiles/saffi.md",
+      "blob": "72e0cc4d4cb3554d6a8657a4d7002ab1f788adc9",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Saffi Calder",
+      "tier": "B",
+      "lookup": "Saffi Calder",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.saint-orlan-s-staff": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Saint Orlan's staff",
+      "tier": "C",
+      "lookup": "Saint Orlan's staff",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.sela-durn": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Sela Durn",
+      "tier": "C",
+      "lookup": "Sela Durn",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.sella": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Sella",
+      "tier": "C",
+      "lookup": "Sella",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.senn-merrow-expedition": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Senn (Merrow expedition)",
+      "tier": "C",
+      "lookup": "Holt / Senn / Garron / Pell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.ser-aldric-voss": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ser Aldric Voss",
+      "tier": "C",
+      "lookup": "Ser Aldric Voss",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.desen": {
+      "path": "data/npcs/profiles/desen.md",
+      "blob": "c35ea7c9902f80b0e42306f0fc8be1bb9de3b697",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Sergeant Rill Desen",
+      "tier": "B",
+      "lookup": "Sergeant Rill Desen",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.silk-market-proprietor": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Silk-market proprietor",
+      "tier": "C",
+      "lookup": "Silk-market proprietor / collector",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.sister-rowena-dace": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Sister Rowena Dace",
+      "tier": "C",
+      "lookup": "Sister Rowena Dace",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.sovra-lint": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Sovra Lint",
+      "tier": "C",
+      "lookup": "Sovra Lint / Esgar Culp / Pevra Solm",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.superintendent-ilyan-rell": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Superintendent Ilyan Rell",
+      "tier": "C",
+      "lookup": "Reeve Anessa Vord / Superintendent Ilyan Rell",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tamsin": {
+      "path": "data/npcs/profiles/tamsin.md",
+      "blob": "157b26f4654c093d7b5c7c3690276e2699d48e45",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tamsin Brack",
+      "tier": "A",
+      "lookup": "Tamsin Brack",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tavian-brune": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tavian Brune",
+      "tier": "C",
+      "lookup": "Tavian Brune",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tavin-kress": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tavin Kress",
+      "tier": "C",
+      "lookup": "Tavin Kress / Orlo Brenn",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.teren-malric": {
+      "path": "campaign/continuity/npcs.md",
+      "blob": "7fdae53bef6be21709926b1f447b8f20feef6229",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Teren Malric",
+      "tier": "C",
+      "lookup": "Teren Malric",
+      "evidence_path": "campaign/continuity/npcs.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tessa-morwyn": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tessa Morwyn",
+      "tier": "C",
+      "lookup": "Tessa",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.thornmere-custodians-physician": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Thornmere custodians/physician",
+      "tier": "C",
+      "lookup": "Thornmere custodians/physician",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.three-sedgewick-attackers": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Three Sedgewick attackers",
+      "tier": "C",
+      "lookup": "Three Sedgewick attackers",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.thyra": {
+      "path": "data/npcs/profiles/thyra.md",
+      "blob": "002b674b64330a329c05e593cfb1ff0f4f198a5c",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Thyra Raukhar",
+      "tier": "A",
+      "lookup": "Thyra Raukhar",
+      "evidence_path": "trackers/csv/fenar/fenar-roleplay.csv",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tilda-brunt": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tilda Brunt",
+      "tier": "C",
+      "lookup": "Orren Pike / Nellis Ward / Tilda Brunt",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tobin": {
+      "path": "data/npcs/profiles/tobin.md",
+      "blob": "8edee2ae0d30ed5ebcf97a774ae0caa200dd8eda",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tobin",
+      "tier": "A",
+      "lookup": "Tobin",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.tomas": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Tomas",
+      "tier": "C",
+      "lookup": "Captain Aldric / Tomas",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.torren": {
+      "path": "data/npcs/profiles/torren.md",
+      "blob": "abe8d9337569dda73eca1fe07d0005f1f4161abc",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Torren",
+      "tier": "B",
+      "lookup": "Torren",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.ulric-pendle-c-48": {
+      "path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "blob": "efd63a295aa7db0bc669df890a92ff64b5078130",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Ulric Pendle C-48",
+      "tier": "C",
+      "lookup": "Ulric",
+      "evidence_path": "automation/recovery/chunks/D404/PLAY-REC-D404-BLACKTHORN-WEEK-REUNIONS-ESTATE-TOUR-LONG-REST-001.json",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.unnamed-carter": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Unnamed carter",
+      "tier": "C",
+      "lookup": "Unnamed carter",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.unnamed-priest-mentor": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "Unnamed priest mentor",
+      "tier": "C",
+      "lookup": "Unnamed priest mentor",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "npc.visiting-ilvaran-fiddler": {
+      "path": "campaign/continuity/npcs-contact-register.md",
+      "blob": "851e87cef7f55eaca5bd7cb5379beb88bb201453",
+      "kind": "npc",
+      "visibility": "mixed",
+      "name": "visiting Ilvaran fiddler",
+      "tier": "C",
+      "lookup": "Ivenna / visiting Ilvaran fiddler",
+      "evidence_path": "campaign/continuity/npcs-contact-register.md",
+      "registry": "data/npcs/registry.csv"
+    },
+    "private.npc.western-commissioner": {
+      "path": "prep/dm-only/npcs/western-commissioner.md",
+      "blob": "e20ebea6b83a788c2d49349cbd0e215e3acd45ab",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Field Commissioner Rhelka Soud",
+      "tier": "S",
+      "lookup": "Field Commissioner Rhelka Soud",
+      "evidence_path": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ilyra-vask": {
+      "path": "prep/dm-only/npcs/ilyra-vask.md",
+      "blob": "4e205a370f90855a29d45aa9527f1eb87cd2373c",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "First Marshal Ilyra Vask",
+      "tier": "S",
+      "lookup": "First Marshal Ilyra Vask",
+      "evidence_path": "world/politics/veyr-regional-security.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.sera-veyt": {
+      "path": "prep/dm-only/npcs/sera-veyt.md",
+      "blob": "2f63d184c20afb7526bf39b00e8fa165864f3cc5",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Director Sera Veyt",
+      "tier": "S",
+      "lookup": "Director Sera Veyt",
+      "evidence_path": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.deren-korr": {
+      "path": "prep/dm-only/npcs/deren-korr.md",
+      "blob": "54c4a6a6c2819e1ebd2914fdef57b217f17be893",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Marshal Deren Korr",
+      "tier": "A",
+      "lookup": "Marshal Deren Korr",
+      "evidence_path": "world/politics/veyr-regional-security.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.dominion-emperor": {
+      "path": "prep/dm-only/npcs/dominion-emperor.md",
+      "blob": "e07b36001c013621cdfa6318eb3f633f25d59c41",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Mortal emperor of the Iron Dominion",
+      "tier": "S",
+      "lookup": "Emperor and delegated authority",
+      "evidence_path": "world/politics/iron-dominion.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.gruumsh": {
+      "path": "prep/dm-only/npcs/gruumsh.md",
+      "blob": "338ad9587a52ccb41af71b14b96d446f147470be",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Gruumsh",
+      "tier": "S",
+      "lookup": "living Gruumsh",
+      "evidence_path": "world/politics/iron-dominion.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.lolth": {
+      "path": "prep/dm-only/npcs/lolth.md",
+      "blob": "5a94109fdd0ddb46498a6077b08c21bbbe312a6c",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Lolth",
+      "tier": "S",
+      "lookup": "Lolth is alive",
+      "evidence_path": "world/politics/elves-underdark.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.necromantic-surgeon": {
+      "path": "prep/dm-only/npcs/necromantic-surgeon.md",
+      "blob": "2dc326bf35f9bb104ae5fd813b032236f2e42eee",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "The necromantic Surgeon",
+      "tier": "S",
+      "lookup": "PROJECT 4 — VITAL SURGERY",
+      "evidence_path": "prep/dm-only/long-arc-two-antagonists-dm-only.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.idren-pell": {
+      "path": "prep/dm-only/npcs/idren-pell.md",
+      "blob": "478f276fbbfae040676a454402814a523063e1ae",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Idren Pell",
+      "tier": "A",
+      "lookup": "Idren Pell",
+      "evidence_path": "prep/dm-only/dm-cirren-family-mentor.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ves-tern": {
+      "path": "prep/dm-only/npcs/ves-tern.md",
+      "blob": "f6a34c9a81e03c5e08be409790e587bf27484493",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Ves Tern",
+      "tier": "B",
+      "lookup": "Ves Tern",
+      "evidence_path": "prep/dm-only/dm-cirren-family-mentor.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ansel-marrin": {
+      "path": "prep/dm-only/npcs/ansel-marrin.md",
+      "blob": "0da67280c4f4d3ea743d97a9a517f901dbfe3dac",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Ansel Marrin",
+      "tier": "B",
+      "lookup": "Ansel Marrin",
+      "evidence_path": "prep/dm-only/dm-cirren-family-mentor.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.oda-lell": {
+      "path": "prep/dm-only/npcs/oda-lell.md",
+      "blob": "ea73c92a927f7fa6ba8257300cad4bc430bc51c3",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Oda Lell",
+      "tier": "B",
+      "lookup": "Oda Lell",
+      "evidence_path": "prep/dm-only/dm-cirren-family-mentor.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.dena-voski": {
+      "path": "prep/dm-only/npcs/dena-voski.md",
+      "blob": "894de59a3d3b328876c1f4be2081025875edc5b3",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Dena Voski",
+      "tier": "B",
+      "lookup": "Dena Voski",
+      "evidence_path": "prep/dm-only/dm-relief-route.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.janna-creel": {
+      "path": "prep/dm-only/npcs/janna-creel.md",
+      "blob": "d94ea935f86913f87c0a88b989308fcf52e6d7c1",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Janna Creel",
+      "tier": "A",
+      "lookup": "Janna Creel",
+      "evidence_path": "prep/dm-only/dm-arsenal.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ruzena-talvik": {
+      "path": "prep/dm-only/npcs/ruzena-talvik.md",
+      "blob": "9c4965bd9b5dd2142104f0bee96651f04636c6a9",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Warden Ruzena Talvik",
+      "tier": "A",
+      "lookup": "Warden Ruzena Talvik",
+      "evidence_path": "prep/dm-only/dm-warden-of-tyr.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.warden-relic-dealer": {
+      "path": "prep/dm-only/npcs/warden-relic-dealer.md",
+      "blob": "b69d1fb2dfbe4d16037b21dc27b14f05a064c911",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Orsaven dealer in the Warden’s relic",
+      "tier": "B",
+      "lookup": "WRT-DEALER",
+      "evidence_path": "prep/dm-only/dm-warden-of-tyr.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ina-tor": {
+      "path": "prep/dm-only/npcs/ina-tor.md",
+      "blob": "fb90e8169e8b0e5efebd5fb3e896cbd832a53f38",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Ina Tor",
+      "tier": "B",
+      "lookup": "Ina Tor",
+      "evidence_path": "prep/dm-only/dm-standing-story-directions.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.sella-vey": {
+      "path": "prep/dm-only/npcs/sella-vey.md",
+      "blob": "1b06d6d95633b339f3cde7fc591e6de8f74b084a",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Sella Vey",
+      "tier": "B",
+      "lookup": "Sella Vey",
+      "evidence_path": "prep/dm-only/dm-covenant-aftercare.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.dena-flintmeasure": {
+      "path": "prep/dm-only/npcs/dena-flintmeasure.md",
+      "blob": "2ba8210dae8ea36befe00cdbf54e4b8c56da0b7e",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Dena Flintmeasure",
+      "tier": "B",
+      "lookup": "Dena Flintmeasure",
+      "evidence_path": "prep/dm-only/dm-covenant-aftercare.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.oren-vath": {
+      "path": "prep/dm-only/npcs/oren-vath.md",
+      "blob": "6374853172aa0251c5c4064421c74ff5c0037c2e",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Oren Vath",
+      "tier": "A",
+      "lookup": "Oren Vath",
+      "evidence_path": "prep/dm-only/dm-covenant-aftercare.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ysol-marrat": {
+      "path": "prep/dm-only/npcs/ysol-marrat.md",
+      "blob": "639a2c12dfa6a0fa04c6eb755892c356fc8848f4",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Lieutenant Ysol Marrat",
+      "tier": "B",
+      "lookup": "Lieutenant Ysol Marrat",
+      "evidence_path": "prep/dm-only/dm-border-countryside.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.ket-rou": {
+      "path": "prep/dm-only/npcs/ket-rou.md",
+      "blob": "b609f0061ee2a4e1fa20d5b937241395f5ce1b1c",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Ket Rou",
+      "tier": "B",
+      "lookup": "Ket Rou",
+      "evidence_path": "prep/dm-only/dm-silk-market.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.wychstone-lease-claimant": {
+      "path": "prep/dm-only/npcs/wychstone-lease-claimant.md",
+      "blob": "77669cbe759523bda2565fbe1a673ab67c516fa8",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Wychstone maintenance-lease claimant",
+      "tier": "B",
+      "lookup": "WYT-PATRON",
+      "evidence_path": "prep/dm-only/dm-wychstone-hold.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.stormhold-negotiator": {
+      "path": "prep/dm-only/npcs/stormhold-negotiator.md",
+      "blob": "c1f3b23c6522900351c5f4caff7d47819a7c6eb3",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Stormhold concession negotiator",
+      "tier": "A",
+      "lookup": "FIXED house negotiator forged",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.stormhold-junior-custodian": {
+      "path": "prep/dm-only/npcs/stormhold-junior-custodian.md",
+      "blob": "9e699090737b546275944d16c79fcdd6ff3840fa",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Stormhold junior custodian",
+      "tier": "B",
+      "lookup": "S junior custodian",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.veyr-theatre-patron": {
+      "path": "prep/dm-only/npcs/veyr-theatre-patron.md",
+      "blob": "fecba85aed68f30e05ae99db1099cb228cdefc00",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Eastern Veyran theatre patron",
+      "tier": "A",
+      "lookup": "FIXED private patron hired",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.veyr-troupe-impresario": {
+      "path": "prep/dm-only/npcs/veyr-troupe-impresario.md",
+      "blob": "fb4ce7b19e7c691a31b2ee9a053c34b64c4ec93b",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Eastern Veyran touring impresario",
+      "tier": "B",
+      "lookup": "S outspoken actor",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.northern-bellfounder": {
+      "path": "prep/dm-only/npcs/northern-bellfounder.md",
+      "blob": "bdd687abca1a894df4998b5dfe84c310a748ac88",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Northern Veyran bell-founder",
+      "tier": "B",
+      "lookup": "S widowed founder",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.foundry-claimant": {
+      "path": "prep/dm-only/npcs/foundry-claimant.md",
+      "blob": "ce8e413c1ea6273ccdb01be5137b5cecfb01cecb",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Northern Veyran foundry claimant",
+      "tier": "B",
+      "lookup": "rival claimant wants the machinery restarted",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "private.npc.mother-gorse": {
+      "path": "prep/dm-only/npcs/mother-gorse.md",
+      "blob": "c80069d7a814cf7a21dc58fad60042bc778c9351",
+      "kind": "npc",
+      "visibility": "dm",
+      "name": "Mother Gorse",
+      "tier": "B",
+      "lookup": "Gorse; D429-V-R6-ATHLETICISM-VEX-BONUS-BLADE-GORSE-KILLED-001",
+      "evidence_path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "registry": "prep/dm-only/npcs/registry.csv"
+    },
+    "quest.court": {
+      "path": "prep/dm-only/ashen-regency-field-operations-dm-only.md",
+      "blob": "2e8d3e66dc9d6af9900e4b1cc8d6a01615fbd350",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Caul and the surviving court",
+      "lookup": "court",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.house": {
+      "path": "prep/dm-only/dm-estate-ancestry.md",
+      "blob": "2541b68519c2b49b3e34b909edf7fe25e73dfc36",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Vaishnavi inheritance and the house V builds",
+      "lookup": "house",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.covenant": {
+      "path": "prep/dm-only/dm-covenant-aftercare.md",
+      "blob": "92661730f3dd388a36317a4bb7df03a8711261a6",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "V and the Seventh Seat",
+      "lookup": "covenant",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.western": {
+      "path": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "blob": "bbe281e12ef5fcff90bdff4d0c05af1a6759cccc",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Accountability after Kestrel",
+      "lookup": "western",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.divine": {
+      "path": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "blob": "8e6ff73c0a48023fd628f80508c5235e7ab43fde",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "The three divine deaths",
+      "lookup": "divine",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.diplomacy": {
+      "path": "prep/dm-only/dm-standing-story-directions.md",
+      "blob": "f051ffc677eab7d33efbd058798e96cdea80afc2",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "The three houses and Crown diplomacy",
+      "lookup": "diplomacy",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.mara": {
+      "path": "prep/dm-only/dm-covenant-aftercare.md",
+      "blob": "92661730f3dd388a36317a4bb7df03a8711261a6",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Mara’s Convergence investigation",
+      "lookup": "mara",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.fenar": {
+      "path": "prep/dm-only/dm-standing-story-directions.md",
+      "blob": "f051ffc677eab7d33efbd058798e96cdea80afc2",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Fenar and the open refuge",
+      "lookup": "fenar",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.cirren": {
+      "path": "prep/dm-only/dm-cirren-family-mentor.md",
+      "blob": "318ca1cb335ccdfada8efed1ac7f815571436c72",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Cirren and the witnesses’ guild case",
+      "lookup": "cirren",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.wychstone": {
+      "path": "prep/dm-only/dm-wychstone-hold.md",
+      "blob": "ca2821d78e8473af420c5eceae5002f7dab9da6a",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Wychstone Hold",
+      "lookup": "wychstone",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.briar": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Briar Lodge",
+      "lookup": "briar",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.ilvaran": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Ilvaran residence and refuge",
+      "lookup": "ilvaran",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.drusk": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Drusk’s road peace",
+      "lookup": "drusk",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.allhaven": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Equal protection under the Allhaven charter",
+      "lookup": "allhaven",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.dunwall": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Civilian freedom at the occupied crossing",
+      "lookup": "dunwall",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "quest.stormhold": {
+      "path": "prep/dm-only/dm-orath-regional-arcs.md",
+      "blob": "4cfb647387177189123eb4a47abc23476d057479",
+      "kind": "quest",
+      "visibility": "dm",
+      "title": "Who bears the cost of Stormhold’s custody",
+      "lookup": "stormhold",
+      "registry": "prep/dm-only/quest-delivery/arcs.csv"
+    },
+    "hook.court-terms": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "court-terms",
+      "arc": "court",
+      "actor": "caul",
+      "regions": "western-ossent"
+    },
+    "hook.court-household": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "court-household",
+      "arc": "court",
+      "actor": "tower-household",
+      "regions": "western-ossent"
+    },
+    "hook.house-tablets": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "house-tablets",
+      "arc": "house",
+      "actor": "caul",
+      "regions": "western-ossent"
+    },
+    "hook.house-seat": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "house-seat",
+      "arc": "house",
+      "actor": "hessa",
+      "regions": "western-ossent"
+    },
+    "hook.covenant-stores": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "covenant-stores",
+      "arc": "covenant",
+      "actor": "stores-clerk",
+      "regions": "orsaven"
+    },
+    "hook.covenant-gallery": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "covenant-gallery",
+      "arc": "covenant",
+      "actor": "gallery-custodian",
+      "regions": "thornmere"
+    },
+    "hook.western-copies": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "western-copies",
+      "arc": "western",
+      "actor": "crown-councillor",
+      "regions": "caereth"
+    },
+    "hook.western-witness": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "western-witness",
+      "arc": "western",
+      "actor": "willing-witness",
+      "regions": "sedgecross"
+    },
+    "hook.divine-relief": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "divine-relief",
+      "arc": "divine",
+      "actor": "relief-carrier",
+      "regions": "sedgecross"
+    },
+    "hook.divine-depot": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "divine-depot",
+      "arc": "divine",
+      "actor": "depot-keeper",
+      "regions": "sedgecross"
+    },
+    "hook.diplomacy-elara": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "diplomacy-elara",
+      "arc": "diplomacy",
+      "actor": "elara",
+      "regions": "caereth rethwyn"
+    },
+    "hook.diplomacy-office": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "diplomacy-office",
+      "arc": "diplomacy",
+      "actor": "crown-councillor",
+      "regions": "caereth"
+    },
+    "hook.mara-question": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "mara-question",
+      "arc": "mara",
+      "actor": "mara",
+      "regions": "party"
+    },
+    "hook.mara-reading": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "mara-reading",
+      "arc": "mara",
+      "actor": "sella-vey",
+      "regions": "orsaven"
+    },
+    "hook.mara-gauge": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "mara-gauge",
+      "arc": "mara",
+      "actor": "collection-keeper",
+      "regions": "thornmere"
+    },
+    "hook.fenar-signals": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "fenar-signals",
+      "arc": "fenar",
+      "actor": "fenar",
+      "regions": "party"
+    },
+    "hook.fenar-byre": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "fenar-byre",
+      "arc": "fenar",
+      "actor": "ina",
+      "regions": "ilvaran"
+    },
+    "hook.cirren-visit": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "cirren-visit",
+      "arc": "cirren",
+      "actor": "cirren",
+      "regions": "party"
+    },
+    "hook.cirren-notice": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "cirren-notice",
+      "arc": "cirren",
+      "actor": "affected-carrier",
+      "regions": "orsaven"
+    },
+    "hook.cirren-factor": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "cirren-factor",
+      "arc": "cirren",
+      "actor": "ansel",
+      "regions": "orsaven"
+    },
+    "hook.wychstone-lease": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "wychstone-lease",
+      "arc": "wychstone",
+      "actor": "wychstone-claimant",
+      "regions": "orsaven"
+    },
+    "hook.wychstone-hurdle": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "wychstone-hurdle",
+      "arc": "wychstone",
+      "actor": "grazier",
+      "regions": "wychstone"
+    },
+    "hook.il-outer": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "il-outer",
+      "arc": "ilvaran",
+      "actor": "outer-basin-healer",
+      "regions": "ilvaran"
+    },
+    "hook.il-capital": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "il-capital",
+      "arc": "ilvaran",
+      "actor": "royal-archivist",
+      "regions": "ilvaran"
+    },
+    "hook.dr-pass": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "dr-pass",
+      "arc": "drusk",
+      "actor": "pass-healer",
+      "regions": "drusk"
+    },
+    "hook.dr-assembly": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "dr-assembly",
+      "arc": "drusk",
+      "actor": "assembly-interpreter",
+      "regions": "drusk"
+    },
+    "hook.ah-road": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "ah-road",
+      "arc": "allhaven",
+      "actor": "community-organizer",
+      "regions": "allhaven"
+    },
+    "hook.ah-ward": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "ah-ward",
+      "arc": "allhaven",
+      "actor": "district-midwife",
+      "regions": "allhaven"
+    },
+    "hook.dw-pilots": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "dw-pilots",
+      "arc": "dunwall",
+      "actor": "pilot-leader",
+      "regions": "dunwall"
+    },
+    "hook.dw-bridge": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "dw-bridge",
+      "arc": "dunwall",
+      "actor": "bridge-engineer",
+      "regions": "dunwall"
+    },
+    "hook.st-island": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "st-island",
+      "arc": "stormhold",
+      "actor": "farming-delegate",
+      "regions": "stormhold"
+    },
+    "hook.st-harbor": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "st-harbor",
+      "arc": "stormhold",
+      "actor": "junior-custodian",
+      "regions": "stormhold"
+    },
+    "hook.il-workshop": {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "blob": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "kind": "hook",
+      "visibility": "dm",
+      "lookup": "il-workshop",
+      "arc": "ilvaran",
+      "actor": "outer-basin-craftworker",
+      "regions": "ilvaran"
+    },
+    "location.raukhars-rest": {
+      "path": "world/politics/dwarves-accord.md",
+      "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+      "kind": "location",
+      "visibility": "mixed",
+      "lookup": "Raukhar's Rest",
+      "prep": "prep/dm-only/dm-standing-story-directions.md"
+    },
+    "location.silareth-ridges": {
+      "path": "world/politics/geography-seats.md",
+      "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
+      "kind": "location",
+      "visibility": "mixed",
+      "lookup": "Silareth Ridges",
+      "context": "runtime/SCENE_CACHE.md"
+    }
+  },
+  "unresolved": [],
+  "notes": "Stable locators, not new canon; mixed/private records are DM-only for retrieval. Not a complete atlas, no duplicate world authority.",
+  "source_pins": {
+    "data/npcs/registry.csv": "faf9f4c415acf79ae5cce24270fd16a7507a9165",
+    "prep/dm-only/npcs/registry.csv": "c6bbea788e642cae4acdd492ad3e2246b5fb7a83",
+    "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
+    "prep/dm-only/quest-delivery/hooks.csv": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+    "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
+    "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af"
+  }
+}
