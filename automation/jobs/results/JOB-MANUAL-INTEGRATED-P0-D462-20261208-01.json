@@ -5,11 +5,76 @@
   "mode": "manual",
   "pr_number": 53,
   "request_sha": "bca42a007ad3a6b507507fed5c630f7f6f93a335",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr53-36cf64e0",
-  "claim_expires_at": "2026-12-08T22:45:00Z",
+  "claim_expires_at": "2026-12-08T22:22:47Z",
   "started_at": "2026-12-08T22:19:03Z",
-  "summary": "Prioritizing existing accepted-play backlog; source-pinned regression and causal-prefix verification in progress.",
-  "phase_commits": {}
+  "summary": "Verified owner-applied historical path fix on trusted main:104 recovery regressions and42 executor/repair regressions pass;26 old path findings resolved. Read-only24-original25-event prefix builds.19 original schema/RNG checks and final Day338/325 overlay still block full synchronization. Updated existing backlog evidence only; no gameplay or immutable original changes.",
+  "phase_commits": {
+    "claim": "5ff7da99280c3373973263731a71196480fdf437",
+    "writer_lease": "cc4f01774d873c79ed29ac8210b318df2563754e"
+  },
+  "verification_scope": "Bounded P0 diagnostics and metadata verified; accepted-play backlog not applied.",
+  "completed_at": "2026-12-08T22:22:47Z",
+  "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit -q",
+      "exit_code": 0,
+      "result": "104 passed"
+    },
+    {
+      "command": "python3 -m unittest automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -q",
+      "exit_code": 0,
+      "result": "42 passed"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 1,
+      "result": "character.overlay: Day338 capital event newer than saved325"
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope shops --phase owners",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope handoffs --phase owners",
+      "exit_code": 0,
+      "result": "PASS"
+    }
+  ],
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/8af44e7d3f3b7fca9b04af7106f66be618429c58/campaign/continuity/campaign-state.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/8af44e7d3f3b7fca9b04af7106f66be618429c58/runtime/SCENE_CACHE.md",
+    "automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+    "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md"
+  ],
+  "blocker": "Contiguous prefix stops at original Day326 malformed38-character base_commit. Exact40-character creation parent verified, but no source-bound provenance/supplement adapter exists in current bridge; raw originals cannot be rewritten.19 original checks remain (1base,4before/after,14RNG); final Day338 character posting is newer than saved Day325. No validated covering boundary.",
+  "next_trigger": "Implement and independently regression-test exact-blob-bound provenance/supplement handling using original creation/evidence receipts; retain all originals and RNG checks. Revalidate contiguous prefix and final character overlay; only then reuse central accepted-play claims for owner legs and checkpoint-last publication. No fresh dice, inferred values or snapshot shortcut.",
+  "definition_sha": "f21c2f563fcc67b9a22b28f03ee4b1989cce39df",
+  "activation_receipt": "JOB-SMOKE-20261208-01",
+  "prefix": {
+    "originals": 24,
+    "events": 25,
+    "destination": "D326-1657-ORSAVEN-FERRY-INVOICE-ACQUIRED-NEXT-DECISION-001",
+    "published": false
+  },
+  "original_checks_remaining": 19,
+  "original_checks_resolved": 26,
+  "source_bound_candidates": {
+    "D326": "Using exact verified creation parent passes schema in memory only",
+    "D331": "status executed→rolled passes structural RNG in memory only",
+    "limitations": "Current bridge requires byte-exact originals; no transformation or supplement adapter applied. These candidates do not bypass remaining predecessors or other RNG/schema failures."
+  },
+  "advances_gameplay": false,
+  "applied_event_ids": [],
+  "changed_gameplay_owner_paths": [],
+  "transport_merged": false
 }

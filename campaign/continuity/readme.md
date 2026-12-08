@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-P0-PR53-20261208 | worker=maintenance | operation=verified-backlog-metadata | acquired_UTC=2026-12-08T22:22:00Z | heartbeat_UTC=2026-12-08T22:22:00Z | expires_UTC=2026-12-08T22:32:00Z | recovery=automation/jobs/results/JOB-MANUAL-INTEGRATED-P0-D462-20261208-01.json
+CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-P0-PR53-20261208 | released_UTC=2026-12-08T22:22:47Z | recovery=automation/jobs/results/JOB-MANUAL-INTEGRATED-P0-D462-20261208-01.json

@@ -1,18 +1,18 @@
 {
   "request_id": "HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001",
   "lane": "maintenance",
-  "operation_id": "ADMIN-MAINT-D462-20261206-01",
+  "operation_id": "JOB-MANUAL-INTEGRATED-P0-D462-20261208-01",
   "status": "partial",
   "request_blob": "babc59462126f3487d5fa7486dfcee61bc92430a",
-  "source_commit": "161042aa58455c82119737e676dbb0387a38ba7e",
-  "tested_commit": "161042aa58455c82119737e676dbb0387a38ba7e",
-  "summary": "Incrementally verified eight new originals / thirteen accepted event IDs through Day46211:00. Quest historical replay and original-base NPC reviews pass; current accepted packets agree. The existing main source-path and character-overlay blockers remain; no owner gameplay posting or new boundary.",
+  "source_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
+  "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
+  "summary": "Verified the applied historical storage patch on current main:104 scoped recovery tests and42 executor/repair tests pass.26 prior path findings resolved;24-original/25-event read-only prefix builds.19 original schema/RNG checks plus Day338 overlay remain; no new gameplay owner postings.",
   "owner_refs": [
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c6d61d85f97b7d03d15cf5fa13c000c66010ef97/automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/51"
   ],
-  "blocker": "Main rejects the storage path of the first Day 325 to 326 original. No contiguous nonempty prefix from the saved checkpoint passes the live bridge. Additional original schema and dice evidence failures remain. Final character validation also rejects the Day 338 posting against saved Day 325.",
-  "next_trigger": "Separate review of PR 51, then verify the new main against exact originals. Resolve the Day 326 malformed base using reviewed, source-bound provenance handling; reconcile later schema/RNG evidence through existing lanes. Once a corrected boundary and all dependent final validations pass, claim the accepted-play batch, apply missing legs once and commit CAMPAIGN_STATE last.",
+  "blocker": "Contiguous prefix stops at original Day326 malformed38-character base_commit. Exact40-character creation parent verified, but no source-bound provenance/supplement adapter exists in current bridge; raw originals cannot be rewritten.19 original checks remain (1base,4before/after,14RNG); final Day338 character posting is newer than saved Day325. No validated covering boundary.",
+  "next_trigger": "Implement and independently regression-test exact-blob-bound provenance/supplement handling using original creation/evidence receipts; retain all originals and RNG checks. Revalidate contiguous prefix and final character overlay; only then reuse central accepted-play claims for owner legs and checkpoint-last publication. No fresh dice, inferred values or snapshot shortcut.",
   "latest_owner_checkpoint": {
     "id": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
     "day": 325,
@@ -113,6 +113,13 @@
       "receipt_blob": "fcb6d7ce68163a78eecc55beb09193a9736a3c65",
       "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/b5cfb55c644edc55bf8d95a2954278220f6a83d9/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
       "scope": "Prior Day454 incremental verification, original findings and exact prior receipts preserved."
+    },
+    {
+      "operation_id": "ADMIN-MAINT-D462-20261206-01",
+      "source_commit": "161042aa58455c82119737e676dbb0387a38ba7e",
+      "receipt_blob": "e3bb8eb377fdaee184eea8be849d9fc24e7cbfb1",
+      "locator": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/8af44e7d3f3b7fca9b04af7106f66be618429c58/automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
+      "scope": "Exact pre-P0 receipt retained, including all prior validation and specialist evidence."
     }
   ],
   "advances_gameplay": false,
@@ -238,13 +245,6 @@
   ],
   "current_validation_blockers": [
     {
-      "path": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
-      "id": "PLAY-REC-D325-326-COPPER-HART-LONG-REST-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "88470d5c06511e9aa0e18d6c54da66999621307cc24463c02986afae8d9296cb"
-    },
-    {
       "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
       "id": "PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001",
       "kind": "chunk",
@@ -252,74 +252,11 @@
       "digest": "e948f545f4c82f5c5ccb6f9f720f34f7b73801b06d133e42438481d1b0913c32"
     },
     {
-      "path": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json",
-      "id": "PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "ac4594658c55c30c86b4982779422a119a26d8a240511207fc08bd067bbb9e22"
-    },
-    {
-      "path": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
-      "id": "PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "47d4e8e8f56bc303fb80a75b2e97b5dffd77538db388e8408f7a988d04baceeb"
-    },
-    {
       "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001.json",
       "id": "PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001",
       "kind": "rng",
       "error": "Missing raw RNG receipt",
       "digest": "b5bfc573c4de7ef49d292b803ce45d27687b5ccfec545b21e4248f2d74c44730"
-    },
-    {
-      "path": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json",
-      "id": "PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "5e595dfa57f7da30eb6c781f17ab1035b1d0058c6664ad2d0525c0a1272a5e0c"
-    },
-    {
-      "path": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
-      "id": "PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "f072f13a05d598f43adcc3878e0ebf35dfdc82863e200564227f4b378b2bd228"
-    },
-    {
-      "path": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
-      "id": "PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "3dd3ba67a1048aa015a841c47a7506764b35e525c5ce13f49110b4a57fc888ca"
-    },
-    {
-      "path": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
-      "id": "PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "cc152d20d34baa582394459534274976026b2bd8188abfccaa68506e30f39636"
-    },
-    {
-      "path": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
-      "id": "PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "c0a85ee74d14bb1c7a28988d59889c4e95d7c3231a2bd6d2e9110a5138df1040"
-    },
-    {
-      "path": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
-      "id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "86b2f05656b711bb8e0f2aebee29117af810e123b920f5e37dccead573c0f0b2"
-    },
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
-      "id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "d710dc767251ceb05da6831d4b330b731f5c0470995df9fa4071acded7592d6f"
     },
     {
       "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json",
@@ -355,20 +292,6 @@
       "kind": "rng",
       "error": "Invalid RNG generator declaration",
       "digest": "693cbfb8faf546b636c8d8b60007154e3e16fa3328d28f668e1ad06a58e62f4d"
-    },
-    {
-      "path": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json",
-      "id": "PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "836e6fdf4534f56793afcb4336405468b16cd4086ebf75603446b1edaa256969"
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json",
-      "id": "PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "8e6a8bbc62fea20aa7ccb81059ab8122917220f6edca92d857a27d34ae940219"
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json",
@@ -420,20 +343,6 @@
       "digest": "e844d378f607ae022b0905dbb6f8a4d44e6e9951b79dd7baeef89ada869d27c0"
     },
     {
-      "path": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json",
-      "id": "PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "2eecf1a1b6782a717927b69e1ae28425f9ca4834d15cfeeada26c6d072fc868a"
-    },
-    {
-      "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
-      "id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6"
-    },
-    {
       "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
       "id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
       "kind": "rng",
@@ -467,90 +376,6 @@
       "kind": "chunk",
       "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after']",
       "digest": "5e41e9be99727f2e898e4a9a3c39ab03e58bda44ac147a3f68fccbe23921daf3"
-    },
-    {
-      "path": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
-      "id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "c5dba91048de25bb406762ca4c7ebfd51bac50d7f489a90b7de3829d5e07b10b"
-    },
-    {
-      "path": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json",
-      "id": "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "e727c6e64c60cf93e9fbba1e1bf8be347caf0da0a3dd077281b3e7b3d2a15590"
-    },
-    {
-      "path": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
-      "id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "c3e5f7125bc7b936f3ccb9c2e8492922c914347b67ab897bfbf5b90f9db6bbdb"
-    },
-    {
-      "path": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json",
-      "id": "PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "da85d3ec106c9347cfa824ca3b7c41ca787bbd498b6317333b9c469ebd724659"
-    },
-    {
-      "path": "automation/recovery/chunks/D386/PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001.json",
-      "id": "PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "de06f19e2e698ea1f31feff24323a66f1e950da013ced81891b01e9fdebe5084"
-    },
-    {
-      "path": "automation/recovery/chunks/D387/PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001.json",
-      "id": "PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "2c97cc00736902124704726d202676ec63e13a44cab7c35f4798fc966912d571"
-    },
-    {
-      "path": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json",
-      "id": "PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "1eb20da6222b1130d9ab8a7ce48c82b184cc3e1e498a3585e16bf9c9c12e9b2d"
-    },
-    {
-      "path": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json",
-      "id": "PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "408cbd20e7da101ea9b3cd47df8d6e3e4044eb0cb984e42e09b34e4422d460ef"
-    },
-    {
-      "path": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json",
-      "id": "PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "bbf564f61877a18373f6a977b93c3e786cc2737cd582923d3d32856b3ad6d39d"
-    },
-    {
-      "path": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
-      "id": "PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "965b4574dfc1a64d1c87796f85d89ede81ae98f31012b9e131856c511edeb7e0"
-    },
-    {
-      "path": "automation/recovery/chunks/D393/PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001.json",
-      "id": "PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "bd6a876895e78c2db947a3fa897e68c4417c129b48c8a3d153b2faa4e6fba8af"
-    },
-    {
-      "path": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
-      "id": "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001",
-      "kind": "chunk",
-      "error": "Chunk filename and accepted entry ID mismatch",
-      "digest": "f7155bf08f741c39f69dc5c4b5083b8f8b765659ecefece156d5f044869d4619"
     }
   ],
   "historical_evidence": {
@@ -1102,11 +927,12 @@
   "technical_repair": {
     "pr": 51,
     "review_branch": "maintenance/d325-recovery-historical-storage-paths",
-    "tested_commit": "2fa055e54ef8c110c3292c84c645786963ee4515",
-    "status": "verified draft proposal; not on main",
-    "result": "94 scoped regressions passed on independent checkout. Validated all 26 exact source paths, IDs, payload digests and Git blobs. Read-only first prefix of 24 originals/25 event objects passes on the proposal up to Day 326 16:57. The next original has a malformed base SHA. No bridge submission, merge, claim or campaign application.",
+    "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
+    "status": "Exact three-file storage patch applied to main and freshly tested",
+    "result": "104 current-main recovery/storage/bridge/journal/batch/RNG/submission tests PASS;26 exact historical aliases verified by tests;24-original25-event prefix now passes on main. No PR merge by this worker.",
     "ci": "Immutable recovery CI passed (47423487004); lightweight final validation fails on the known Day 338/325 overlay (47423486992).",
-    "prior_repairs": "#48 updated to record independent schema fix on main at 8dec8c30ab52ec9a25b7eab12afc4caf5d582908; current handoffs validation PASS. #49 and #50 already superseded. #41 covered an earlier Day 308 path."
+    "prior_repairs": "#48 updated to record independent schema fix on main at 8dec8c30ab52ec9a25b7eab12afc4caf5d582908; current handoffs validation PASS. #49 and #50 already superseded. #41 covered an earlier Day 308 path.",
+    "applied_commit": "d9d73431c2fad5f487458b600097c5b16b4836d7"
   },
   "generated_view_status": {
     "accepted_views": {
@@ -1136,7 +962,7 @@
     {
       "owner": "Accepted-play / existing source repair",
       "event": "SavedD3251900→acceptedD4621100",
-      "dependency": "PR51 separate review/application; malformed326base and other45original findings; validated correction-aware boundary then central claim",
+      "dependency": "Storage fix verified on main; malformed326base and19 remaining original checks require exact-source compatibility handling, then covering boundary/central claim.",
       "next_check": "Existing technical proposal/source evidence; never infer boundary or reroll"
     },
     {
@@ -1204,7 +1030,7 @@
   "statuses": {
     "PLAYABLE_CONTINUITY": "PARTIAL: accepted46211:00 scene verified; savedowner325/fullsync blocked",
     "SPECIALIST_COVERAGE": "SCOPED: estates461closed/462partial; markets462due0; quest462current; Atlas454master/derivativesblocked and laterrouteawaitingnextpass",
-    "HISTORICAL_PROVENANCE": "OPEN: unchanged45sourcefindings across42originals plus migration gates"
+    "HISTORICAL_PROVENANCE": "PARTIAL:26 path findings resolved on main;19 original schema/RNG checks remain. Other historical migration gates not reaudited."
   },
   "queue_health": {
     "maintenance_requests": 2,
@@ -1213,7 +1039,7 @@
     "supplement": "Unchangedverifiedpartialprogress retained",
     "historical_prs": 51,
     "play_sync": "No newtransport/boundary/claim; terminalreceipts untouched",
-    "repair": "PR51unmergedexistingproposal;48terminaloldproposalwithindependentmainfix;49/50superseded",
+    "repair": "PR51 patch independently applied to main by owner and verified; no transport merged by this worker.",
     "active_bytes": 43,
     "active_entries": 0,
     "storage_mode": "chunked",
@@ -1261,5 +1087,285 @@
     "owner_commit": "c6d61d85f97b7d03d15cf5fa13c000c66010ef97",
     "released_utc": "2026-12-06 15:06:41 UTC",
     "scope": "Report and receipt only; no gameplay owners or checkpoint changed"
-  }
+  },
+  "resolved_validation_findings_20261208": [
+    {
+      "path": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
+      "id": "PLAY-REC-D325-326-COPPER-HART-LONG-REST-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "88470d5c06511e9aa0e18d6c54da66999621307cc24463c02986afae8d9296cb"
+    },
+    {
+      "path": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json",
+      "id": "PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "ac4594658c55c30c86b4982779422a119a26d8a240511207fc08bd067bbb9e22"
+    },
+    {
+      "path": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
+      "id": "PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "47d4e8e8f56bc303fb80a75b2e97b5dffd77538db388e8408f7a988d04baceeb"
+    },
+    {
+      "path": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json",
+      "id": "PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "5e595dfa57f7da30eb6c781f17ab1035b1d0058c6664ad2d0525c0a1272a5e0c"
+    },
+    {
+      "path": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
+      "id": "PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "f072f13a05d598f43adcc3878e0ebf35dfdc82863e200564227f4b378b2bd228"
+    },
+    {
+      "path": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
+      "id": "PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "3dd3ba67a1048aa015a841c47a7506764b35e525c5ce13f49110b4a57fc888ca"
+    },
+    {
+      "path": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
+      "id": "PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "cc152d20d34baa582394459534274976026b2bd8188abfccaa68506e30f39636"
+    },
+    {
+      "path": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
+      "id": "PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "c0a85ee74d14bb1c7a28988d59889c4e95d7c3231a2bd6d2e9110a5138df1040"
+    },
+    {
+      "path": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+      "id": "PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "86b2f05656b711bb8e0f2aebee29117af810e123b920f5e37dccead573c0f0b2"
+    },
+    {
+      "path": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+      "id": "PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "d710dc767251ceb05da6831d4b330b731f5c0470995df9fa4071acded7592d6f"
+    },
+    {
+      "path": "automation/recovery/chunks/D357/PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001.json",
+      "id": "PLAY-REC-D356-357-ORSELD-COACH-RECOVERY-PRISONER-HANDOFF-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "836e6fdf4534f56793afcb4336405468b16cd4086ebf75603446b1edaa256969"
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001.json",
+      "id": "PLAY-REC-D357-359-ORSELD-TOLL-FORT-APPROACH-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "8e6a8bbc62fea20aa7ccb81059ab8122917220f6edca92d857a27d34ae940219"
+    },
+    {
+      "path": "automation/recovery/chunks/D362/PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001.json",
+      "id": "PLAY-REC-D359-362-ORSELD-COMMAND-GUARD-ESCORT-ARRIVAL-AND-HANDOFF-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "2eecf1a1b6782a717927b69e1ae28425f9ca4834d15cfeeada26c6d072fc868a"
+    },
+    {
+      "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
+      "id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6"
+    },
+    {
+      "path": "automation/recovery/chunks/D372/PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001.json",
+      "id": "PLAY-REC-D370-372-ORSAVEN-MIREGATE-DEPARTURE-ROAD-OVERFLOW-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "c5dba91048de25bb406762ca4c7ebfd51bac50d7f489a90b7de3829d5e07b10b"
+    },
+    {
+      "path": "automation/recovery/chunks/D374/PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001.json",
+      "id": "PLAY-REC-D372-374-MIREGATE-SAFE-BYPASS-ARRIVAL-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "e727c6e64c60cf93e9fbba1e1bf8be347caf0da0a3dd077281b3e7b3d2a15590"
+    },
+    {
+      "path": "automation/recovery/chunks/D383/PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001.json",
+      "id": "PLAY-REC-D376-383-RETHWYN-WEEK-HOUSEHOLD-REUNION-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "c3e5f7125bc7b936f3ccb9c2e8492922c914347b67ab897bfbf5b90f9db6bbdb"
+    },
+    {
+      "path": "automation/recovery/chunks/D385/PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001.json",
+      "id": "PLAY-REC-D384-385-CAERETH-ROAD-QUIET-ARRIVAL-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "da85d3ec106c9347cfa824ca3b7c41ca787bbd498b6317333b9c469ebd724659"
+    },
+    {
+      "path": "automation/recovery/chunks/D386/PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001.json",
+      "id": "PLAY-REC-D385-386-CAERETH-PRIVATE-CROWN-AUDIENCE-OPEN-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "de06f19e2e698ea1f31feff24323a66f1e950da013ced81891b01e9fdebe5084"
+    },
+    {
+      "path": "automation/recovery/chunks/D387/PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001.json",
+      "id": "PLAY-REC-D386-387-CAERETH-HOSTED-MORNING-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "2c97cc00736902124704726d202676ec63e13a44cab7c35f4798fc966912d571"
+    },
+    {
+      "path": "automation/recovery/chunks/D388/PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001.json",
+      "id": "PLAY-REC-D387-388-LOST-WAYFARER-STATION-TRAILHEAD-ARRIVAL-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "1eb20da6222b1130d9ab8a7ce48c82b184cc3e1e498a3585e16bf9c9c12e9b2d"
+    },
+    {
+      "path": "automation/recovery/chunks/D389/PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001.json",
+      "id": "PLAY-REC-D388-389-LOST-WAYFARER-RIDGE-APPROACH-MARA-COACH-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "408cbd20e7da101ea9b3cd47df8d6e3e4044eb0cb984e42e09b34e4422d460ef"
+    },
+    {
+      "path": "automation/recovery/chunks/D390/PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001.json",
+      "id": "PLAY-REC-D389-390-WAYHOUSE-WILDERNESS-REST-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "bbf564f61877a18373f6a977b93c3e786cc2737cd582923d3d32856b3ad6d39d"
+    },
+    {
+      "path": "automation/recovery/chunks/D392/PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001.json",
+      "id": "PLAY-REC-D390-392-TIMBER-CAMP-RESTITUTION-CAERETH-PRISONER-HANDOFF-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "965b4574dfc1a64d1c87796f85d89ede81ae98f31012b9e131856c511edeb7e0"
+    },
+    {
+      "path": "automation/recovery/chunks/D393/PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001.json",
+      "id": "PLAY-REC-D392-393-RETHWYN-REST-WAYFARER-TITLE-INQUIRY-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "bd6a876895e78c2db947a3fa897e68c4417c129b48c8a3d153b2faa4e6fba8af"
+    },
+    {
+      "path": "automation/recovery/chunks/D410/PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001.json",
+      "id": "PLAY-REC-D407-410-CAUL-MANOR-LONG-REST-PEER-LETTERS-EXPEDITION-DEPARTURE-001",
+      "kind": "chunk",
+      "error": "Chunk filename and accepted entry ID mismatch",
+      "digest": "f7155bf08f741c39f69dc5c4b5083b8f8b765659ecefece156d5f044869d4619"
+    }
+  ],
+  "p0_verification": {
+    "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
+    "prefix": {
+      "source_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
+      "paths": [
+        "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-TITLE-INQUIRY-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-ACQUISITION-OPTIONS-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-RECOVERY-GRANT-TERMS-OFFERED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-VAISHNAVI-CROSSING-CONDITIONAL-GRANT-ACCEPTED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-ROYAL-COUNCILLOR-EXPLORATORY-AUDIENCE-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-V-PRESENTS-KESTREL-COOPERATION-PROPOSAL-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-OSSENT-COUNCILLOR-RECIPROCAL-SAFEGUARDS-DISCUSSION-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-V-AUTHORIZES-OSSENT-KESTREL-CONFIDENTIAL-COPIES-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-V-COUNCILLOR-HANDSHAKE-AUDIENCE-CLOSED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRYMENS-SHARE-BOATYARD-GUARANTEE-REVEALED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-SKIFF-HELP-OCHRE-JELLY-APPROACH-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-CIRREN-OCHRE-JELLY-NATURE-IDENTIFICATION-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-OCHRE-JELLY-ROUND1-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-JELLY-DEFEATED-SKIFF-FREED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-MIREGATE-PROSPECTIVE-WORK-DISCUSSION-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-MERET-WORK-REFERRAL-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-PAYMASTER-RETAINED-SHARE-REVEALED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-COXSWAIN-PRIVATE-FREIGHT-DISCLOSURE-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-COXSWAIN-PUBLIC-OBSERVATION-OPENING-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-QUIET-TAIL-STOREHOUSE1-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-CARGO-STOREHOUSE2-SALE-OBSERVED-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-SLEIGHT-PENDING-KNACK-001.json",
+        "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-PAST-LIFE-SUCCESS-001.json"
+      ],
+      "destination": "D326-1657-ORSAVEN-FERRY-INVOICE-ACQUIRED-NEXT-DECISION-001",
+      "count": 24,
+      "event_count": 25,
+      "blocked_path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json"
+    },
+    "remaining_checks": 19,
+    "resolved_checks": 26,
+    "malformed_base": {
+      "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
+      "literal": "a82213fe4bba8d340ae8682e0da1df88b77233",
+      "original_blob": "37b21a742dbf5dccdfa519054c6805617002f359",
+      "creation_commit": "a2fbfacc5b673052571968b265b150607a9bd955",
+      "verified_creation_parent": "a82213fe4bba8d340ae8682e0da1df88b8b77233"
+    },
+    "rng_first_blocker": {
+      "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001.json",
+      "creation_commit": "4d52ea090aa2ab9771a543568dbf9801a7814f93",
+      "observation": "Original status is executed; gate requires rolled. Isolated status-only candidate passes existing structural RNG gate with unchanged32hex batch and faces. This is not authentication of historic execution or an applied compatibility fix; original preserved."
+    },
+    "hygiene_chars": {
+      "state": 4789,
+      "readme": 5039,
+      "session_log": 12244
+    },
+    "active_journal_bytes": 43,
+    "new_owner_postings": 0,
+    "originals_modified": false,
+    "previous_details_scope": "Older fields not refreshed by this bounded P0 pass remain dated historical evidence, not new verification.",
+    "isolated_candidates": {
+      "D326": "Using exact verified creation parent passes schema in memory only",
+      "D331": "status executed→rolled passes structural RNG in memory only",
+      "limitations": "Current bridge requires byte-exact originals; no transformation or supplement adapter applied. These candidates do not bypass remaining predecessors or other RNG/schema failures."
+    }
+  },
+  "tests_current_p0": [
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit -q",
+      "exit_code": 0,
+      "result": "104 passed"
+    },
+    {
+      "command": "python3 -m unittest automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -q",
+      "exit_code": 0,
+      "result": "42 passed"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 1,
+      "result": "character.overlay: Day338 capital event newer than saved325"
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope shops --phase owners",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope handoffs --phase owners",
+      "exit_code": 0,
+      "result": "PASS"
+    }
+  ]
 }
