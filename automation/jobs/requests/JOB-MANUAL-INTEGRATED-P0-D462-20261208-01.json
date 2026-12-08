@@ -1,0 +1,12 @@
+{
+  "advances_gameplay": false,
+  "created_at": "2026-12-08T22:17:36.817643+00:00",
+  "definition_path": "automation/jobs/definitions/maintenance.md",
+  "definition_sha": "f21c2f563fcc67b9a22b28f03ee4b1989cce39df",
+  "lane": "maintenance",
+  "mode": "manual",
+  "request_id": "JOB-MANUAL-INTEGRATED-P0-D462-20261208-01",
+  "retry_of": null,
+  "schema_version": 1,
+  "source_commit": "71ae6f435365d4d2ee676a39c7858c5d05ca6431"
+}
