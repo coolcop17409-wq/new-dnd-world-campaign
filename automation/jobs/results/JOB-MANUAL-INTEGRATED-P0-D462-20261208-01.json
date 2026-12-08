@@ -10,12 +10,12 @@
   "claim_owner": "opened-pr53-36cf64e0",
   "claim_expires_at": "2026-12-08T22:22:47Z",
   "started_at": "2026-12-08T22:19:03Z",
-  "summary": "Verified owner-applied historical path fix on trusted main:104 recovery regressions and42 executor/repair regressions pass;26 old path findings resolved. Read-only24-original25-event prefix builds.19 original schema/RNG checks and final Day338/325 overlay still block full synchronization. Updated existing backlog evidence only; no gameplay or immutable original changes.",
+  "summary": "Owner-approved PR54 merged and verified on main: eleven serialization findings resolved; eight incomplete raw RNG evidence records still block the remaining accepted-play synchronization.",
   "phase_commits": {
     "claim": "5ff7da99280c3373973263731a71196480fdf437",
     "writer_lease": "cc4f01774d873c79ed29ac8210b318df2563754e"
   },
-  "verification_scope": "Bounded P0 diagnostics and metadata verified; accepted-play backlog not applied.",
+  "verification_scope": "Original bounded job followed by explicitly owner-approved PR54 application; repair code verified on main; gameplay synchronization remains unverified and blocked.",
   "completed_at": "2026-12-08T22:22:47Z",
   "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
   "commands": [
@@ -56,8 +56,8 @@
     "automation/handoffs/results/maintenance/HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001.json",
     "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md"
   ],
-  "blocker": "Contiguous prefix stops at original Day326 malformed38-character base_commit. Exact40-character creation parent verified, but no source-bound provenance/supplement adapter exists in current bridge; raw originals cannot be rewritten.19 original checks remain (1base,4before/after,14RNG); final Day338 character posting is newer than saved Day325. No validated covering boundary.",
-  "next_trigger": "Implement and independently regression-test exact-blob-bound provenance/supplement handling using original creation/evidence receipts; retain all originals and RNG checks. Revalidate contiguous prefix and final character overlay; only then reuse central accepted-play claims for owner legs and checkpoint-last publication. No fresh dice, inferred values or snapshot shortcut.",
+  "blocker": "Eight originals have incomplete raw RNG receipt schema (Day356 x2, Day359 x5, Day362–367 x1). Exact missing batches are listed in PR54 verification. Final owner validation still rejects Day338 capital newer than savedDay325; Day368 posting is also preserved. No manufactured receipts, rerolls, or checkpoint shortcut.",
+  "next_trigger": "Recover complete original execution receipts for the eight listed immutable records, bind any supplements to exact source blobs, then revalidate and integrate the causal owner sequence with checkpoint last. PR54 is applied, not awaiting approval.",
   "definition_sha": "f21c2f563fcc67b9a22b28f03ee4b1989cce39df",
   "activation_receipt": "JOB-SMOKE-20261208-01",
   "prefix": {
@@ -66,8 +66,8 @@
     "destination": "D326-1657-ORSAVEN-FERRY-INVOICE-ACQUIRED-NEXT-DECISION-001",
     "published": false
   },
-  "original_checks_remaining": 19,
-  "original_checks_resolved": 26,
+  "original_checks_remaining": 8,
+  "original_checks_resolved": 37,
   "source_bound_candidates": {
     "D326": "Using exact verified creation parent passes schema in memory only",
     "D331": "status executed→rolled passes structural RNG in memory only",
@@ -76,5 +76,20 @@
   "advances_gameplay": false,
   "applied_event_ids": [],
   "changed_gameplay_owner_paths": [],
-  "transport_merged": false
+  "transport_merged": false,
+  "subsequent_owner_approved_repair": {
+    "merge_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
+    "pr": 54,
+    "verified_at": "2026-12-08T22:39:53.191452+00:00",
+    "tests_passed": 153,
+    "original_findings_before": 19,
+    "resolved": 11,
+    "remaining": 8,
+    "contiguous_originals": 260,
+    "contiguous_events": 319,
+    "report": "automation/handoffs/sync-repair/verifications/REPAIR-ACCEPTED-PLAY-20261208.json",
+    "main_applied": true,
+    "gameplay_owner_postings": 0,
+    "all_681_originals_unchanged": true
+  }
 }

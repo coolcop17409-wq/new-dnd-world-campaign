@@ -1,22 +1,17 @@
 {
   "schema_version": 1,
   "request_id": "REPAIR-ACCEPTED-PLAY-20261208",
-  "status": "verified_proposal_sync_blocked",
-  "tested_commit": "6a282dbc06733277db1c22d8fffd313134e63ca8",
+  "status": "applied_format_repair_sync_blocked",
+  "tested_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
   "base_commit": "a93b159ef63bb437d832c2d15ddefd728e9a6300",
-  "verified_at": "2026-12-08T22:34:51.531309+00:00",
+  "verified_at": "2026-12-08T22:39:21.169048+00:00",
   "pr": 54,
-  "summary": "Eleven historical serialization findings resolved in a review branch; eight raw RNG evidence failures remain. No campaign owner or checkpoint changed.",
+  "summary": "Owner-approved PR54 merged and verified on main: eleven serialization findings resolved; eight incomplete raw RNG evidence records still block the remaining accepted-play synchronization.",
   "tests": [
     {
       "command": "python3 -m unittest automation.test_recovery_format automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -q",
       "exit_code": 0,
-      "result": "153 passed in exact remote-commit detached checkout"
-    },
-    {
-      "command": "python3 automation/sync_validate.py --scope characters --phase owners",
-      "exit_code": 0,
-      "result": "PASS, existing journal only"
+      "result": "153 passed in detached checkout of applied main commit 201d034ff463f495d6acdab1f06cec895ef161ae"
     },
     {
       "command": "python3 automation/sync_validate.py --scope final --phase final",
@@ -42,6 +37,14 @@
       "run": 48177683647,
       "conclusion": "failure",
       "scope": "unchanged Day338/325 overlay"
+    },
+    "main_sync_regression": {
+      "run": 48178479093,
+      "conclusion": "success"
+    },
+    "main_handoff_integrity": {
+      "run": 48178478894,
+      "conclusion": "success"
     }
   },
   "findings_before": 19,
@@ -1283,8 +1286,10 @@
   },
   "publication": {
     "branch": "repair/accepted-play-20261208",
-    "main_applied": false,
-    "direct_main_update": "Rejected by automatic approval review; isolated branch and draft PR published as safer alternative."
+    "main_applied": true,
+    "direct_main_update": "Rejected by automatic approval review; isolated branch and draft PR published as safer alternative.",
+    "merge_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
+    "approval": "User explicitly instructed: go ahead and approve and continue"
   },
   "evidence_search": {
     "git": "No matching independent receipts outside original chunks found by exact batch search",
@@ -1292,7 +1297,6 @@
     "saved_files": "Exact batch searches returned unrelated fuzzy matches; no usable original receipt located"
   },
   "next_steps": [
-    "Review and explicitly authorize application of PR54 through repository review process.",
     "Recover original receipts for eight listed records; do not generate replacement rolls or infer omitted metadata.",
     "Revalidate complete accepted chain, then claim and apply causal domain owners with stable IDs, skip already posted capital/specialist legs, publish checkpoint last, and regenerate/verify derived views."
   ],

@@ -5,14 +5,14 @@
   "status": "partial",
   "request_blob": "babc59462126f3487d5fa7486dfcee61bc92430a",
   "source_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
-  "tested_commit": "8af44e7d3f3b7fca9b04af7106f66be618429c58",
-  "summary": "Verified the applied historical storage patch on current main:104 scoped recovery tests and42 executor/repair tests pass.26 prior path findings resolved;24-original/25-event read-only prefix builds.19 original schema/RNG checks plus Day338 overlay remain; no new gameplay owner postings.",
+  "tested_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
+  "summary": "Owner-approved PR54 merged and verified on main: eleven serialization findings resolved; eight incomplete raw RNG evidence records still block the remaining accepted-play synchronization.",
   "owner_refs": [
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c6d61d85f97b7d03d15cf5fa13c000c66010ef97/automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/51"
   ],
-  "blocker": "Contiguous prefix stops at original Day326 malformed38-character base_commit. Exact40-character creation parent verified, but no source-bound provenance/supplement adapter exists in current bridge; raw originals cannot be rewritten.19 original checks remain (1base,4before/after,14RNG); final Day338 character posting is newer than saved Day325. No validated covering boundary.",
-  "next_trigger": "Implement and independently regression-test exact-blob-bound provenance/supplement handling using original creation/evidence receipts; retain all originals and RNG checks. Revalidate contiguous prefix and final character overlay; only then reuse central accepted-play claims for owner legs and checkpoint-last publication. No fresh dice, inferred values or snapshot shortcut.",
+  "blocker": "Eight originals have incomplete raw RNG receipt schema (Day356 x2, Day359 x5, Day362–367 x1). Exact missing batches are listed in PR54 verification. Final owner validation still rejects Day338 capital newer than savedDay325; Day368 posting is also preserved. No manufactured receipts, rerolls, or checkpoint shortcut.",
+  "next_trigger": "Recover complete original execution receipts for the eight listed immutable records, bind any supplements to exact source blobs, then revalidate and integrate the causal owner sequence with checkpoint last. PR54 is applied, not awaiting approval.",
   "latest_owner_checkpoint": {
     "id": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
     "day": 325,
@@ -245,137 +245,157 @@
   ],
   "current_validation_blockers": [
     {
-      "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
-      "id": "PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001",
-      "kind": "chunk",
-      "error": "invalid recovery entry: ['base_commit must be exact SHA']",
-      "digest": "e948f545f4c82f5c5ccb6f9f720f34f7b73801b06d133e42438481d1b0913c32"
-    },
-    {
-      "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001.json",
-      "id": "PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001",
-      "kind": "rng",
-      "error": "Missing raw RNG receipt",
-      "digest": "b5bfc573c4de7ef49d292b803ce45d27687b5ccfec545b21e4248f2d74c44730"
-    },
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json",
-      "id": "PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
-      "kind": "rng",
-      "error": "Invalid RNG generator declaration",
-      "digest": "c6985941f2dd95d364481357d9295c4c2ca69ee26ab62ad16c851ea4842b742c"
-    },
-    {
       "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json",
-      "id": "PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
-      "kind": "rng",
+      "blob": "3d711dca62b05ab92fb4061db54a010a3d29a5f3",
+      "digest": "871277100b805e04bf139cc7ff361954d4061059f9522e75927248604c5c61fe",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-ACTIVE-CAPTAIN-DOWN-GATE-SURRENDER-001",
+      "event_ids": [
+        "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001"
+      ],
       "error": "Invalid RNG generator declaration",
-      "digest": "871277100b805e04bf139cc7ff361954d4061059f9522e75927248604c5c61fe"
+      "batch_ids": [
+        "893098c0fa81bba19cc9fd1781918f30",
+        "91afcfe2dd306dd2ce61ceeea11180a6",
+        "4c27722cabcb752f6b89695e8a77fe65",
+        "6f25ca9e64484cdc1759a531f050d59d"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
-      "id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
-      "kind": "chunk",
-      "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after']",
-      "digest": "51479a53366192ea6052de053bd5606feececbfbfbfc20a738116c32119018ca"
-    },
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
-      "id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
-      "kind": "rng",
+      "blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+      "digest": "51479a53366192ea6052de053bd5606feececbfbfbfc20a738116c32119018ca",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R4-V-COVER-THREE-SCOUTS-RETREAT-TWO-SURRENDERED-001",
+      "destination_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "event_ids": [
+        "D356-ORSELD-CAMP-NPC-DEATH-SAVES-CORRECTION-001",
+        "D356-ORSELD-CAMP-R4-R5-PURSUIT-001"
+      ],
       "error": "Invalid RNG generator declaration",
-      "digest": "51479a53366192ea6052de053bd5606feececbfbfbfc20a738116c32119018ca"
-    },
-    {
-      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001.json",
-      "id": "PLAY-REC-D356-ORSELD-CAMP-SECURED-EVIDENCE-PRISONER-INTERROGATIONS-001",
-      "kind": "rng",
-      "error": "Invalid RNG generator declaration",
-      "digest": "693cbfb8faf546b636c8d8b60007154e3e16fa3328d28f668e1ad06a58e62f4d"
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001.json",
-      "id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-RECORDS-INTERROGATION-KNACK-001",
-      "kind": "rng",
-      "error": "Invalid RNG generator declaration",
-      "digest": "bd1f7f6cf2f4913fc6a62e0e314c72a622cf4c18a312c0669edf3aad41aefd18"
+      "batch_ids": [
+        "299456d162592be9122cd7dbb2633a7c",
+        "6bd9ab19c4806126ed4874380acf6e90",
+        "f12cd82d5b63a8923bbd28bc44eb8165",
+        "7155c2561a82334e60330228afc3aeb1",
+        "e75219db48ac9501cd5be375f3bf2f34"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
-      "id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
-      "kind": "rng",
+      "blob": "aa7b00e5de5a3171e03991a8cba8747532fac136",
+      "digest": "62fef21f5681be818445a0c29c80bdc524379bc2d454aff922e9dd99997600d5",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
+      "source_checkpoint": "D359-1027-ORSELD-DEPOT-OFFICE-RECORDS-AND-KNACK-OPERATIONS-REVEALED-001",
+      "destination_checkpoint": "D359-1040-ORSELD-DEPOT-EVIDENCE-WITHDRAWAL-LOCAL-SUSPICION-001",
+      "event_ids": [
+        "D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001"
+      ],
       "error": "Missing raw RNG receipt",
-      "digest": "62fef21f5681be818445a0c29c80bdc524379bc2d454aff922e9dd99997600d5"
+      "batch_ids": [
+        "a1475e9a1d0a892daa4431cd884b6b74",
+        "7deac1b7f2c5fc26145310c84ec82242"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
-      "kind": "rng",
+      "blob": "a723d8aeb90f67628106f7521920bbc403e49333",
+      "digest": "c552a71a5aeffad5e9643b8efacbb97bed1a405aaccaed51588e744f432872c4",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+      "source_checkpoint": "D359-1405-ORSELD-COMMAND-TRAIL-APPROACHING-SCOUT-OBSERVED-001",
+      "destination_checkpoint": "D359-1410-ORSELD-COMMAND-MESSENGER-BOUND-SEARCHED-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001"
+      ],
       "error": "Invalid RNG generator declaration",
-      "digest": "c552a71a5aeffad5e9643b8efacbb97bed1a405aaccaed51588e744f432872c4"
+      "batch_ids": [
+        "559ab05a47e77ad0e0b4cf6f27d20685",
+        "ff13162ab6fd7edf856727f62f14c255",
+        "d44d397135ead8971e627c73dd411d15",
+        "da902f3beff1bbfd052fb25f79af2daa"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
-      "kind": "rng",
+      "blob": "5e591e8bf126964b43b5fd163880884b656026ec",
+      "digest": "8c4c264850e65c975b34f30b23dcef6995ee261ed60f26a82e20adf33cbb498a",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+      "source_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
+      "destination_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001"
+      ],
       "error": "Invalid RNG generator declaration",
-      "digest": "8c4c264850e65c975b34f30b23dcef6995ee261ed60f26a82e20adf33cbb498a"
+      "batch_ids": [
+        "f4877617262ac9128ea5d42693f2cf27",
+        "1eb6e4d13e01d0bf1712c1308737fc6e",
+        "b8b2f7555963196924e78260f2d64cf6"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
-      "kind": "rng",
+      "blob": "c5ea8730ef3f8629632498064eaf13d3fac1e6d6",
+      "digest": "3c1ed5b11f058c63b8e591179979e4a004ab94a142fa13d061c659007c174867",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
+      "source_checkpoint": "D359-1651-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+      "destination_checkpoint": "D359-1703-ORSELD-COMMAND-BARRACKS-TWO-GUARDS-SECURED-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001"
+      ],
       "error": "Invalid RNG generator declaration",
-      "digest": "3c1ed5b11f058c63b8e591179979e4a004ab94a142fa13d061c659007c174867"
+      "batch_ids": [
+        "563fb8b748742691dc6d1eebdfdfa314",
+        "359ed9a8db6826b858e2d439f00556f8",
+        "932034a07505025af9da0edb18a52023"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
-      "kind": "rng",
+      "blob": "aca87d7c18bd5872f65db2316435a1ea480aff9c",
+      "digest": "178974898f84a5fedf0a32274c52e581bb0ce6c088d207ebdc37be0b40c09abc",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+      "source_checkpoint": "D359-1705-ORSELD-COMMAND-THREE-CAPTIVES-CONSOLIDATED-001",
+      "destination_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-ACTIVE-THREE-ENEMIES-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001"
+      ],
       "error": "Missing raw RNG receipt",
-      "digest": "178974898f84a5fedf0a32274c52e581bb0ce6c088d207ebdc37be0b40c09abc"
-    },
-    {
-      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001.json",
-      "id": "PLAY-REC-D359-ORSELD-COMMAND-HUT-R2-ACTION-SURGE-AND-ENEMY-TURNS-001",
-      "kind": "rng",
-      "error": "Invalid RNG generator declaration",
-      "digest": "e844d378f607ae022b0905dbb6f8a4d44e6e9951b79dd7baeef89ada869d27c0"
+      "batch_ids": [
+        "2b2fc8d6da6823689f1c1382a8e7a477",
+        "d044805dfcafc61de2efbabe4d997349",
+        "588bb31a703576ced3d7511341b78d06",
+        "ed4addb64b7fd4cdd1283db9c18a7891",
+        "78b4349ac3d1ad430a93af19dd249aa0",
+        "3444960b10c7a7c474c2c112368f2da0",
+        "37b9167934a7c5aeece6e601d5c38950"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     },
     {
       "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
-      "id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
-      "kind": "rng",
+      "blob": "0dc371f0ca6e2c2b4074860bdc92845e3fb543c6",
+      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6",
+      "request_id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "source_checkpoint": "D362-1150-ORSELD-COMMAND-ESCORT-ARRIVED-EIGHT-PRISONERS-HANDED-OVER-001",
+      "destination_checkpoint": "D367-0940-ORSAVEN-RETURN-ARRIVAL-001",
+      "event_ids": [
+        "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001"
+      ],
       "error": "Invalid RNG generator declaration",
-      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6"
-    },
-    {
-      "path": "automation/recovery/chunks/D368/PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001.json",
-      "id": "PLAY-REC-D368-ORSAVEN-HOUSEHOLD-STEWARD-ELARA-LETTERS-001",
-      "kind": "chunk",
-      "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after']",
-      "digest": "2ed6ce11cf6c5acc39e448f35bcbccceab26ff4595b8173f629874c43924d475"
-    },
-    {
-      "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
-      "id": "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
-      "kind": "chunk",
-      "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after']",
-      "digest": "f0c4fda144f938c9c12488fb0583bea6c92db30b4015613fca8543cbcc0f5384"
-    },
-    {
-      "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
-      "id": "PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001",
-      "kind": "rng",
-      "error": "Missing raw RNG receipt",
-      "digest": "f0c4fda144f938c9c12488fb0583bea6c92db30b4015613fca8543cbcc0f5384"
-    },
-    {
-      "path": "automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json",
-      "id": "PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001",
-      "kind": "chunk",
-      "error": "invalid recovery entry: ['missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after', 'missing exact event before', 'missing exact event after']",
-      "digest": "5e41e9be99727f2e898e4a9a3c39ab03e58bda44ac147a3f68fccbe23921daf3"
+      "batch_ids": [
+        "10f5a5303cdbb1fdab92e680b290a078",
+        "6c9e38cbdd7d2e61321876c6cc1e480f",
+        "efafdef2b61da26083ad1bfcec4d5152",
+        "5220fe13614bf27f65745a35b0338086"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
     }
   ],
   "historical_evidence": {
@@ -932,7 +952,22 @@
     "result": "104 current-main recovery/storage/bridge/journal/batch/RNG/submission tests PASS;26 exact historical aliases verified by tests;24-original25-event prefix now passes on main. No PR merge by this worker.",
     "ci": "Immutable recovery CI passed (47423487004); lightweight final validation fails on the known Day 338/325 overlay (47423486992).",
     "prior_repairs": "#48 updated to record independent schema fix on main at 8dec8c30ab52ec9a25b7eab12afc4caf5d582908; current handoffs validation PASS. #49 and #50 already superseded. #41 covered an earlier Day 308 path.",
-    "applied_commit": "d9d73431c2fad5f487458b600097c5b16b4836d7"
+    "applied_commit": "d9d73431c2fad5f487458b600097c5b16b4836d7",
+    "format_pr54": {
+      "merge_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
+      "pr": 54,
+      "verified_at": "2026-12-08T22:39:53.191452+00:00",
+      "tests_passed": 153,
+      "original_findings_before": 19,
+      "resolved": 11,
+      "remaining": 8,
+      "contiguous_originals": 260,
+      "contiguous_events": 319,
+      "report": "automation/handoffs/sync-repair/verifications/REPAIR-ACCEPTED-PLAY-20261208.json",
+      "main_applied": true,
+      "gameplay_owner_postings": 0,
+      "all_681_originals_unchanged": true
+    }
   },
   "generated_view_status": {
     "accepted_views": {
@@ -962,7 +997,7 @@
     {
       "owner": "Accepted-play / existing source repair",
       "event": "SavedD3251900→acceptedD4621100",
-      "dependency": "Storage fix verified on main; malformed326base and19 remaining original checks require exact-source compatibility handling, then covering boundary/central claim.",
+      "dependency": "PR54 merged:260-original/319-event prefix structurally validates. Eight raw RNG receipt gaps remain before full causal owner integration.",
       "next_check": "Existing technical proposal/source evidence; never infer boundary or reroll"
     },
     {
@@ -1028,9 +1063,9 @@
     }
   ],
   "statuses": {
-    "PLAYABLE_CONTINUITY": "PARTIAL: accepted46211:00 scene verified; savedowner325/fullsync blocked",
+    "PLAYABLE_CONTINUITY": "PARTIAL: acceptedDay462 scene preserved; ownerDay325/fullsync blocked by eight incomplete raw RNG evidence records and subsequent owner integration.",
     "SPECIALIST_COVERAGE": "SCOPED: estates461closed/462partial; markets462due0; quest462current; Atlas454master/derivativesblocked and laterrouteawaitingnextpass",
-    "HISTORICAL_PROVENANCE": "PARTIAL:26 path findings resolved on main;19 original schema/RNG checks remain. Other historical migration gates not reaudited."
+    "HISTORICAL_PROVENANCE": "PARTIAL:26 storage path findings plus11 format findings resolved on main;8 raw RNG evidence failures remain; no new original tool execution attestation."
   },
   "queue_health": {
     "maintenance_requests": 2,
@@ -1334,7 +1369,8 @@
       "D326": "Using exact verified creation parent passes schema in memory only",
       "D331": "status executed→rolled passes structural RNG in memory only",
       "limitations": "Current bridge requires byte-exact originals; no transformation or supplement adapter applied. These candidates do not bypass remaining predecessors or other RNG/schema failures."
-    }
+    },
+    "previous_scope": "Earlier bounded P0 evidence retained; subsequent format repair application supersedes its remaining-count and prefix conclusions."
   },
   "tests_current_p0": [
     {
@@ -1367,5 +1403,20 @@
       "exit_code": 0,
       "result": "PASS"
     }
-  ]
+  ],
+  "format_repair_application": {
+    "merge_commit": "201d034ff463f495d6acdab1f06cec895ef161ae",
+    "pr": 54,
+    "verified_at": "2026-12-08T22:39:53.191452+00:00",
+    "tests_passed": 153,
+    "original_findings_before": 19,
+    "resolved": 11,
+    "remaining": 8,
+    "contiguous_originals": 260,
+    "contiguous_events": 319,
+    "report": "automation/handoffs/sync-repair/verifications/REPAIR-ACCEPTED-PLAY-20261208.json",
+    "main_applied": true,
+    "gameplay_owner_postings": 0,
+    "all_681_originals_unchanged": true
+  }
 }
