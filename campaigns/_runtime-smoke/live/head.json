@@ -1,123 +1,121 @@
 {
-  "schema_version": 1,
-  "mode": "synthetic",
+  "applied_ids": [
+    "EVT-V2-FULL-STATE-SMOKE-001"
+  ],
+  "baseline_context": {
+    "active_npcs": "# Active NPCs · live DM lookup\n\nGenerated from the scene focus and disclosed profiles. Verify the accepted pause and newer recovery before use.\n\n**Scene pin** · `D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001`\nEvidence · `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`\n\n## Present\n\n- [Fenar Raukhar](../data/npcs/profiles/fenar.md) · On the final ridge approach Fenar knows a possible lower way around the webs. She can see the descent; the rest needs checking. V knows she wants her family to see the life she chose and that she hopes for a meal together. She retains the invitation for Hedra. Source automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json. Profile `b1d90649d3af`.\n- [Mara Venn](../data/npcs/profiles/mara.md) · Travels with Fenar’s party after the two Orsaven drawings and supervised Thornmere gauge comparison. The maker’s mark points toward Harrowdelve. She has her own notes. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json. Profile `3f6766dc7255`.\n- [Cirren Seventh](../data/npcs/profiles/cirren.md) · On the Ilvaran road after safely extracting the injured escort with Fenar. Holds and is attuned to V’s helm for party use. His sealed family letter went with the Wayfarer crew. Receipt is unconfirmed. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json. Profile `870f2dfb95a6`.\n\n## Reachable after actual contact\n\nNo actor pinned in this group.\n\nApply the seven-question gate before a significant interaction. A route, expected letter or promised consultation establishes no arrival.\n",
+    "checkpoint_text": "CAMPAIGN_STATE — DAY 462 ~11:00 — SILARETH RIDGES, FINAL HOMEWARD APPROACH\n\nCURRENT EXACT PLAYED CHECKPOINT — D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001; latest event D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001.\n\nEXACT PENDING ACTION:\nSite fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event. \n\nPARTY COUNTERS:\nV Rogue5/Fighter3 level8, HP54/54 AC19 HD8/8 (5d8+3d10), MP8/8 Sup4/4 Psi6/6 PastLife3/3; AS/SW/PsiRecovery/freeWhispers1/1 each, cloak+Luckstone attuned, both stones1/1. Cirren Knowledge Cleric7 HP59/59 AC19 HD7/7 slots4/3/3/1 CD2/2, party-use helm attuned3/3. Fenar Beast Barbarian7 HP68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive, CLIMB40. Mara and all four horses healthy. Purse3539gp0sp1cp. Packed reserve12 ration-days/16 feed-days before today’s debit. Last full Long RestD458, wilderness progress4/6 all; no further rest or resource use at this pause.\n\nCONTINUITY:\nPeaceful draconian foragers left behind. Fenar led the accepted safe D459 rockfall detour; current lower route has not been scouted. Home contact and Hedra’s invitation delivery remain ahead. Arden voyage deferred. No spider attack, initiative, further movement, household arrival or V choice has happened. Preserve existing relationships and independently known NPC facts; private developments stay in their owning records. Dice remain delegated.\n\nSource: PLAY-D325-462-ACCEPTED-RECONCILIATION-001; exact immutable original `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`. Full causal history and explicit corrections are indexed in `archive/continuity/accepted-d325-d462/index.json`. No new event or roll was created by synchronization.\n",
+    "current": false,
+    "history": {
+      "original_files": 681,
+      "path": "archive/continuity/accepted-d325-d462/index.json",
+      "verified_events": 794,
+      "verified_originals": 562
+    },
+    "notes": [
+      "Mara's precise HP, nonnumeric conditions, special item charges, rest rules, full inventory/custody and all other domain state not yet ported. Exact current text and existing owners govern.",
+      "No initiative, attack, new movement, daily debit, game-time advance or family arrival; pending choice preserved.",
+      "Regional brief has older saved-owner header; use only after checking actual accepted pin."
+    ],
+    "quest_delivery": "# Quest delivery · DM only\n\nAccepted through `D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001` · Day 462 · ilvaran.\nPrepared openings. Verify speaker, fit and knowledge at the actual scene. Carry outstanding player holds across regions.\n\n- **mara-question** (mara, active; mara; npc closure planning journey rest) — If V asks what the notches prove, Mara can sketch the two sight lines in the dirt and invite V to try a different alignment. Record what both drawings still permit. A willing conversation using her own notes. V deferred the overseas expedition.\n- **fenar-signals** (fenar, active; fenar; npc closure planning rest journey) — After the trail decision, if V asks about the welcome, Fenar can suggest giving her the first word at the table and invite V to share a story of their travels. V already heard her hopes and reassured her D454. At the nest she can answer about the ground she knows. Resume the family conversation at a compatible opening.\n- **cirren-visit** (cirren, unintroduced; cirren; npc closure planning rest journey) — Cirren wants time on the next Orsaven visit to work with Sabine as an investigator. Ask V to attend a professional sitting and see how a witness’s words are entered. Cirren can propose his own visit. He cannot announce Ansel’s problem before either has heard it.\n\n## Watchdog\n\nNo threshold crossed in the recorded scope.\n- briar: closed. Closed and paid in full.\n",
+    "scene_cache": "# Silareth Ridges · final homeward trail · DM scene cache, nonauthoritative\n\nSaved checkpoint D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · campaign/continuity/campaign-state.md @bddb93c886db96d708dceddb158ad719598b07c7, verified checkpoint commit b2070687dbe48e8db5b2e241c8adbb6780fcf695. Accepted history is synchronized through this pause.\nLatest accepted D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json @5f53f74d71971cdbe6afa64948a016187ced554d.\n\n**Day 462, about 11:00.** V’s last “Continue” covered ordinary travel from the peaceful foragers and Fenar’s safe D459 rockfall detour. The four mounted travelers have now stopped on firm ground in daylight. Three visible spiders guard a nest. The direct trail would leave roughly half a day to Raukhar’s Rest if clear. Fenar can see the start of a lower route, estimates one or two extra hours with the horses, and has yet to verify its clearance. V chooses the approach. No initiative, surprise, attack or further movement. Dice remain delegated.\n\n**Positions in feet.** Face +x up the ten-foot trail. Fenar (5,0), V (0,0), Cirren (−5,5), Mara (−10,−5). Wooded uphill north, shallow wooded drop south. Visible silk crosses x55–75. The egg sac is at (70,15), ten feet high. Spiders at (50,10), (65,−10) on the ground and (75,15) ten feet up. Nearest roughly 50 feet. None of the party is touching a web. The spiders defend the nest and webs, staying inside their territory if the party leaves. The lower track is unsurveyed. The earlier rockfall is behind them.\n\n**Fixed 2014 mechanics.** Giant Spider, MM (2014) p.328, 5etools-mirror-3/5etools-src data/bestiary/bestiary-mm.json @59e39dfbedd660ddaa044eed05972fe52c1b1f0c, blob ea2a16def25116746411fa1de80c346444228759. Three Large beasts, AC14, HP26 each, speed/climb30, blindsight10, darkvision60, passive Perception10, Stealth +7. Spider Climb, Web Sense on shared web, Web Walker. Bite +5, reach5, 1d8+3 piercing, DC11 Con for half of 2d8 poison. Poison reducing a creature to zero leaves it stable, poisoned one hour and paralyzed while so poisoned. Web +5, 30/60, restrains. Target may spend an action on DC12 Strength to break free; webbing AC10, HP5, vulnerable fire, immune bludgeoning, poison and psychic. Each Web ready, recharge 5–6 after use. Reactions unspent. This completed D462 occurrence counts day 8/14, streak 1. No nighttime occurrence roll on D462. Follow the declared map, current visual preflight and actual travel/rest rules.\n\n**Resources at the pause.** V 54/54 HP, AC19, HD8/8, MP8/8, superiority4/4, psi6/6, Past Life3/3, Action Surge, Second Wind, Psi Recovery and free Whispers each 1/1. Both stones 1/1. Cirren 59/59, AC19, HD7/7, slots 4/3/3/1, CD2/2, party-use helm attuned 3/3. Fenar 68/68, AC16, HD7/7, MP7/7, Rage4/4, Shift3/3, both inactive, climb40. Four healthy horses. 12 rations and 16 feed before today’s debit. Purse 3,539 gp 0 sp 1 cp. Last full rest D458, wilderness progress 4/6; D462 consumption and rest pending.\n\n**What carries forward.** The foragers and party parted peacefully. Fenar has told V what she hopes for at home. Home contact and delivery of the invitation to Hedra remain ahead. Mara’s Arden crossing is deferred. At the trail choice use Fenar’s firsthand route knowledge. At a compatible later opening consult runtime/QUEST_DELIVERY.md at this pin and runtime/REGION_PREP.md for unplayed leads. Remote actors’ news belongs in the private review until received.\n\n<!-- npc-focus\n{\n  \"checkpoint\": \"D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001\",\n  \"source\": \"automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json\",\n  \"present\": [\n    \"fenar\",\n    \"mara\",\n    \"cirren\"\n  ],\n  \"reachable\": []\n}\n-->\n",
+    "world_queue": {
+      "due_at_baseline": [],
+      "path": "campaigns/valenthia/state/world-queue.preview.json",
+      "pending": 25
+    }
+  },
   "campaign_id": "runtime-smoke",
-  "revision": 0,
-  "last_event_id": "SYNTHETIC-BASE",
-  "checkpoint": "SYNTHETIC-BASE",
-  "applied_ids": [],
+  "checkpoint": "SYNTHETIC-NEXT",
+  "coverage": {
+    "activation": false,
+    "source_referenced": [
+      "2014 mechanics",
+      "conditions",
+      "action economy",
+      "rest progress",
+      "inventory",
+      "NPC knowledge",
+      "quests",
+      "world schemes",
+      "estates",
+      "markets",
+      "special charges"
+    ],
+    "typed": [
+      "positive HP arithmetic",
+      "bounded numeric resources",
+      "purse in cp",
+      "packed supplies",
+      "positions",
+      "fictional clock representation"
+    ]
+  },
+  "last_event_id": "EVT-V2-FULL-STATE-SMOKE-001",
+  "legacy_authority": "campaign/continuity/campaign-state.md and existing owning records; immutable recovery unchanged",
+  "mode": "synthetic",
+  "revision": 1,
   "rng_batch_ids": [],
+  "schema_version": 1,
   "source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
   "source_pins": {
-    "campaign/continuity/campaign-state.md": "bddb93c886db96d708dceddb158ad719598b07c7",
-    "runtime/SCENE_CACHE.md": "27427611b01b907e3eeb5e0129cf57b754218d77",
-    "dashboard/dashboard.json": "a12706c10ff01070c9b6736c008f33eb5881d597",
-    "runtime/NPC_ACTIVE.md": "2b98f9cdc841463194746506a4b3f0a5c55dc481",
-    "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d",
     "archive/continuity/accepted-d325-d462/verification.json": "a16f4913c460c295791caff3810c7be5461b6600",
     "automation/recovery/active.json": "df0e369abda4b765533e0af3921c54a5cb164787",
     "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json": "5f53f74d71971cdbe6afa64948a016187ced554d",
-    "campaigns/valenthia/state/world-queue.preview.json": "afcc338e3bfedb435e613e952a4a3f55ffb1f0b3",
-    "campaign/continuity/rules.md": "1219963d0702ba3a80d0084e1fba2497e54c83f1",
+    "campaign/continuity/campaign-state.md": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "campaign/continuity/inventory.md": "543558ead90b69154ac460a6c7270604aff9781d",
     "campaign/continuity/rules-combat-recovery.md": "e65d6e87947034a448c7370678fe3c29261da495",
-    "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
     "campaign/continuity/rules-dm-procedures.md": "3542d0c2c43a067ec21f2778c08ba4b425a2cff1",
     "campaign/continuity/rules-quest-design.md": "4d7f4266e9042e9b76971be35f59b52ed53954e7",
-    "runtime/REGION_PREP.md": "35d705a98fb0767335e51e08deaa5c3ff552a1c3",
+    "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
+    "campaign/continuity/rules.md": "1219963d0702ba3a80d0084e1fba2497e54c83f1",
+    "campaigns/valenthia/state/world-queue.preview.json": "afcc338e3bfedb435e613e952a4a3f55ffb1f0b3",
     "content/index.json": "fe5d365248e4fb8e1ec2857b5a022e7134b8cc92",
-    "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
-    "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af",
+    "dashboard/dashboard.json": "a12706c10ff01070c9b6736c008f33eb5881d597",
     "data/characters/events.csv": "111a2e7628026545205ce4db38334b824c8467f0",
-    "campaign/continuity/inventory.md": "543558ead90b69154ac460a6c7270604aff9781d",
+    "data/npcs/profiles/cirren.md": "80181d33e30bfa4f896d3ae530c2d71f7c24e512",
     "data/npcs/profiles/fenar.md": "00de6a79d97ab2680c36bdf2aecff64faa1c5f45",
     "data/npcs/profiles/mara.md": "105a806fe5361c909d72e22ea6b66d5113e3df19",
-    "data/npcs/profiles/cirren.md": "80181d33e30bfa4f896d3ae530c2d71f7c24e512"
+    "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
+    "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af",
+    "runtime/NPC_ACTIVE.md": "2b98f9cdc841463194746506a4b3f0a5c55dc481",
+    "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d",
+    "runtime/REGION_PREP.md": "35d705a98fb0767335e51e08deaa5c3ff552a1c3",
+    "runtime/SCENE_CACHE.md": "27427611b01b907e3eeb5e0129cf57b754218d77"
   },
-  "legacy_authority": "campaign/continuity/campaign-state.md and existing owning records; immutable recovery unchanged",
   "state": {
-    "clock": {
-      "day": 462,
-      "minute": 660
-    },
     "actors": {
-      "v": {
-        "name": "Valenthia",
-        "controller": "player",
-        "hp": {
-          "current": 54,
-          "max": 54
-        },
-        "ac": 19,
-        "level": 8,
-        "initiative": 4,
-        "speed": 30,
-        "purse_cp": 353901,
-        "resources": {
-          "Martial Points": {
-            "current": 8,
-            "max": 8,
-            "recovery": "Short Rest"
-          },
-          "Psionic Energy Dice": {
-            "current": 6,
-            "max": 6,
-            "recovery": "Long Rest"
-          },
-          "Second Wind": {
-            "current": 1,
-            "max": 1,
-            "recovery": "Short Rest"
-          },
-          "Knowledge from Past Life": {
-            "current": 3,
-            "max": 3,
-            "recovery": "Long Rest"
-          },
-          "Psi Recovery": {
-            "current": 1,
-            "max": 1,
-            "recovery": "Once per Short Rest or Long Rest"
-          },
-          "Hit Dice": {
-            "current": 8,
-            "max": 8,
-            "recovery": "Long Rest"
-          },
-          "Psychic Whispers free use": {
-            "current": 1,
-            "max": 1,
-            "recovery": "Long Rest"
-          },
-          "Action Surge": {
-            "current": 1,
-            "max": 1,
-            "recovery": "Short Rest"
-          },
-          "Superiority Dice": {
-            "current": 4,
-            "max": 4,
-            "recovery": "Short Rest / Long Rest"
-          }
-        },
-        "statuses": {}
-      },
       "cirren": {
-        "name": "Cirren",
+        "ac": 19,
         "controller": "dm",
         "hp": {
           "current": 59,
           "max": 59
         },
-        "ac": 19,
-        "level": 7,
         "initiative": 2,
-        "speed": 30,
+        "level": 7,
+        "name": "Cirren",
         "purse_cp": null,
         "resources": {
           "Channel Divinity": {
             "current": 2,
             "max": 2,
             "recovery": "Short Rest"
+          },
+          "Harness Divine Power": {
+            "current": 1,
+            "max": 1,
+            "recovery": "Long Rest"
+          },
+          "Hit Dice": {
+            "current": 7,
+            "max": 7,
+            "recovery": "Long Rest"
+          },
+          "Prepared Spells": {
+            "current": 11,
+            "max": 11,
+            "recovery": "Long Rest"
           },
           "Spell Slots (1st)": {
             "current": 4,
@@ -127,21 +125,6 @@
           "Spell Slots (2nd)": {
             "current": 3,
             "max": 3,
-            "recovery": "Long Rest"
-          },
-          "Hit Dice": {
-            "current": 7,
-            "max": 7,
-            "recovery": "Long Rest"
-          },
-          "Harness Divine Power": {
-            "current": 1,
-            "max": 1,
-            "recovery": "Long Rest"
-          },
-          "Prepared Spells": {
-            "current": 11,
-            "max": 11,
             "recovery": "Long Rest"
           },
           "Spell Slots (3rd)": {
@@ -155,31 +138,21 @@
             "recovery": "Long Rest"
           }
         },
+        "speed": 30,
         "statuses": {}
       },
       "fenar": {
-        "name": "Fenar",
+        "ac": 16,
         "controller": "dm",
         "hp": {
           "current": 68,
           "max": 68
         },
-        "ac": 16,
-        "level": 7,
         "initiative": 2,
-        "speed": null,
+        "level": 7,
+        "name": "Fenar",
         "purse_cp": null,
         "resources": {
-          "Rage": {
-            "current": 4,
-            "max": 4,
-            "recovery": "Long Rest only"
-          },
-          "Shift": {
-            "current": 3,
-            "max": 3,
-            "recovery": "Long Rest"
-          },
           "Hit Dice": {
             "current": 7,
             "max": 7,
@@ -190,85 +163,153 @@
             "max": 7,
             "recovery": "Short / Long Rest"
           },
+          "Rage": {
+            "current": 4,
+            "max": 4,
+            "recovery": "Long Rest only"
+          },
           "Rage Recovery (RETIRED — NO ABILITY)": {
             "current": 0,
             "max": 0,
             "recovery": "Removed Day246"
+          },
+          "Shift": {
+            "current": 3,
+            "max": 3,
+            "recovery": "Long Rest"
           }
         },
+        "speed": null,
         "statuses": {
+          "Beast form": "None",
           "Raging?": "No",
-          "Shifted?": "No",
-          "Beast form": "None"
+          "Shifted?": "No"
         }
       },
       "mara": {
-        "name": "Mara Venn",
         "controller": "dm",
+        "health_note": "healthy; numerical HP not asserted in source",
         "hp": null,
+        "name": "Mara Venn",
         "purse_cp": null,
-        "resources": {},
-        "health_note": "healthy; numerical HP not asserted in source"
+        "resources": {}
       },
       "spider-1": {
-        "name": "Giant Spider 1",
+        "ac": 14,
         "controller": "dm",
         "hp": {
           "current": 26,
           "max": 26
         },
-        "ac": 14,
-        "resources": {},
+        "name": "Giant Spider 1",
         "purse_cp": null,
+        "reaction": "unspent",
+        "resources": {},
         "statblock_source": "MM (2014) p.328, source pinned in SCENE_CACHE.md",
-        "web": "ready",
-        "reaction": "unspent"
+        "web": "ready"
       },
       "spider-2": {
-        "name": "Giant Spider 2",
+        "ac": 14,
         "controller": "dm",
         "hp": {
           "current": 26,
           "max": 26
         },
-        "ac": 14,
-        "resources": {},
+        "name": "Giant Spider 2",
         "purse_cp": null,
+        "reaction": "unspent",
+        "resources": {},
         "statblock_source": "MM (2014) p.328, source pinned in SCENE_CACHE.md",
-        "web": "ready",
-        "reaction": "unspent"
+        "web": "ready"
       },
       "spider-3": {
-        "name": "Giant Spider 3",
+        "ac": 14,
         "controller": "dm",
         "hp": {
           "current": 26,
           "max": 26
         },
-        "ac": 14,
-        "resources": {},
+        "name": "Giant Spider 3",
         "purse_cp": null,
+        "reaction": "unspent",
+        "resources": {},
         "statblock_source": "MM (2014) p.328, source pinned in SCENE_CACHE.md",
-        "web": "ready",
-        "reaction": "unspent"
-      }
-    },
-    "supplies": {
-      "ration_days": 12,
-      "feed_days": 16
-    },
-    "positions": {
-      "fenar": {
-        "x": 5,
-        "y": 0
+        "web": "ready"
       },
       "v": {
-        "x": 0,
-        "y": 0
-      },
+        "ac": 19,
+        "controller": "player",
+        "hp": {
+          "current": 54,
+          "max": 54
+        },
+        "initiative": 4,
+        "level": 8,
+        "name": "Valenthia",
+        "purse_cp": 353801,
+        "resources": {
+          "Action Surge": {
+            "current": 1,
+            "max": 1,
+            "recovery": "Short Rest"
+          },
+          "Hit Dice": {
+            "current": 8,
+            "max": 8,
+            "recovery": "Long Rest"
+          },
+          "Knowledge from Past Life": {
+            "current": 3,
+            "max": 3,
+            "recovery": "Long Rest"
+          },
+          "Martial Points": {
+            "current": 8,
+            "max": 8,
+            "recovery": "Short Rest"
+          },
+          "Psi Recovery": {
+            "current": 1,
+            "max": 1,
+            "recovery": "Once per Short Rest or Long Rest"
+          },
+          "Psionic Energy Dice": {
+            "current": 6,
+            "max": 6,
+            "recovery": "Long Rest"
+          },
+          "Psychic Whispers free use": {
+            "current": 1,
+            "max": 1,
+            "recovery": "Long Rest"
+          },
+          "Second Wind": {
+            "current": 1,
+            "max": 1,
+            "recovery": "Short Rest"
+          },
+          "Superiority Dice": {
+            "current": 4,
+            "max": 4,
+            "recovery": "Short Rest / Long Rest"
+          }
+        },
+        "speed": 30,
+        "statuses": {}
+      }
+    },
+    "clock": {
+      "day": 462,
+      "minute": 660
+    },
+    "positions": {
       "cirren": {
         "x": -5,
         "y": 5
+      },
+      "fenar": {
+        "x": 5,
+        "y": 0
       },
       "mara": {
         "x": -10,
@@ -288,64 +329,25 @@
         "x": 75,
         "y": 15,
         "z": 10
+      },
+      "v": {
+        "x": 0,
+        "y": 0
       }
     },
+    "queue": null,
     "scene": {
+      "description": "Synthetic only, never merge",
       "id": "test",
       "location": "isolated fixture",
-      "description": "Synthetic only, never merge",
       "pending": "Synthetic fixture",
       "present": [
         "v"
       ]
     },
-    "queue": null
-  },
-  "baseline_context": {
-    "current": true,
-    "checkpoint_text": "CAMPAIGN_STATE — DAY 462 ~11:00 — SILARETH RIDGES, FINAL HOMEWARD APPROACH\n\nCURRENT EXACT PLAYED CHECKPOINT — D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001; latest event D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001.\n\nEXACT PENDING ACTION:\nSite fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event. \n\nPARTY COUNTERS:\nV Rogue5/Fighter3 level8, HP54/54 AC19 HD8/8 (5d8+3d10), MP8/8 Sup4/4 Psi6/6 PastLife3/3; AS/SW/PsiRecovery/freeWhispers1/1 each, cloak+Luckstone attuned, both stones1/1. Cirren Knowledge Cleric7 HP59/59 AC19 HD7/7 slots4/3/3/1 CD2/2, party-use helm attuned3/3. Fenar Beast Barbarian7 HP68/68 AC16 HD7/7 MP7/7 Rage4/4 Shift3/3 inactive, CLIMB40. Mara and all four horses healthy. Purse3539gp0sp1cp. Packed reserve12 ration-days/16 feed-days before today’s debit. Last full Long RestD458, wilderness progress4/6 all; no further rest or resource use at this pause.\n\nCONTINUITY:\nPeaceful draconian foragers left behind. Fenar led the accepted safe D459 rockfall detour; current lower route has not been scouted. Home contact and Hedra’s invitation delivery remain ahead. Arden voyage deferred. No spider attack, initiative, further movement, household arrival or V choice has happened. Preserve existing relationships and independently known NPC facts; private developments stay in their owning records. Dice remain delegated.\n\nSource: PLAY-D325-462-ACCEPTED-RECONCILIATION-001; exact immutable original `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`. Full causal history and explicit corrections are indexed in `archive/continuity/accepted-d325-d462/index.json`. No new event or roll was created by synchronization.\n",
-    "scene_cache": "# Silareth Ridges · final homeward trail · DM scene cache, nonauthoritative\n\nSaved checkpoint D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · campaign/continuity/campaign-state.md @bddb93c886db96d708dceddb158ad719598b07c7, verified checkpoint commit b2070687dbe48e8db5b2e241c8adbb6780fcf695. Accepted history is synchronized through this pause.\nLatest accepted D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 · automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json @5f53f74d71971cdbe6afa64948a016187ced554d.\n\n**Day 462, about 11:00.** V’s last “Continue” covered ordinary travel from the peaceful foragers and Fenar’s safe D459 rockfall detour. The four mounted travelers have now stopped on firm ground in daylight. Three visible spiders guard a nest. The direct trail would leave roughly half a day to Raukhar’s Rest if clear. Fenar can see the start of a lower route, estimates one or two extra hours with the horses, and has yet to verify its clearance. V chooses the approach. No initiative, surprise, attack or further movement. Dice remain delegated.\n\n**Positions in feet.** Face +x up the ten-foot trail. Fenar (5,0), V (0,0), Cirren (−5,5), Mara (−10,−5). Wooded uphill north, shallow wooded drop south. Visible silk crosses x55–75. The egg sac is at (70,15), ten feet high. Spiders at (50,10), (65,−10) on the ground and (75,15) ten feet up. Nearest roughly 50 feet. None of the party is touching a web. The spiders defend the nest and webs, staying inside their territory if the party leaves. The lower track is unsurveyed. The earlier rockfall is behind them.\n\n**Fixed 2014 mechanics.** Giant Spider, MM (2014) p.328, 5etools-mirror-3/5etools-src data/bestiary/bestiary-mm.json @59e39dfbedd660ddaa044eed05972fe52c1b1f0c, blob ea2a16def25116746411fa1de80c346444228759. Three Large beasts, AC14, HP26 each, speed/climb30, blindsight10, darkvision60, passive Perception10, Stealth +7. Spider Climb, Web Sense on shared web, Web Walker. Bite +5, reach5, 1d8+3 piercing, DC11 Con for half of 2d8 poison. Poison reducing a creature to zero leaves it stable, poisoned one hour and paralyzed while so poisoned. Web +5, 30/60, restrains. Target may spend an action on DC12 Strength to break free; webbing AC10, HP5, vulnerable fire, immune bludgeoning, poison and psychic. Each Web ready, recharge 5–6 after use. Reactions unspent. This completed D462 occurrence counts day 8/14, streak 1. No nighttime occurrence roll on D462. Follow the declared map, current visual preflight and actual travel/rest rules.\n\n**Resources at the pause.** V 54/54 HP, AC19, HD8/8, MP8/8, superiority4/4, psi6/6, Past Life3/3, Action Surge, Second Wind, Psi Recovery and free Whispers each 1/1. Both stones 1/1. Cirren 59/59, AC19, HD7/7, slots 4/3/3/1, CD2/2, party-use helm attuned 3/3. Fenar 68/68, AC16, HD7/7, MP7/7, Rage4/4, Shift3/3, both inactive, climb40. Four healthy horses. 12 rations and 16 feed before today’s debit. Purse 3,539 gp 0 sp 1 cp. Last full rest D458, wilderness progress 4/6; D462 consumption and rest pending.\n\n**What carries forward.** The foragers and party parted peacefully. Fenar has told V what she hopes for at home. Home contact and delivery of the invitation to Hedra remain ahead. Mara’s Arden crossing is deferred. At the trail choice use Fenar’s firsthand route knowledge. At a compatible later opening consult runtime/QUEST_DELIVERY.md at this pin and runtime/REGION_PREP.md for unplayed leads. Remote actors’ news belongs in the private review until received.\n\n<!-- npc-focus\n{\n  \"checkpoint\": \"D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001\",\n  \"source\": \"automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json\",\n  \"present\": [\n    \"fenar\",\n    \"mara\",\n    \"cirren\"\n  ],\n  \"reachable\": []\n}\n-->\n",
-    "active_npcs": "# Active NPCs · live DM lookup\n\nGenerated from the scene focus and disclosed profiles. Verify the accepted pause and newer recovery before use.\n\n**Scene pin** · `D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001`\nEvidence · `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`\n\n## Present\n\n- [Fenar Raukhar](../data/npcs/profiles/fenar.md) · On the final ridge approach Fenar knows a possible lower way around the webs. She can see the descent; the rest needs checking. V knows she wants her family to see the life she chose and that she hopes for a meal together. She retains the invitation for Hedra. Source automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json. Profile `b1d90649d3af`.\n- [Mara Venn](../data/npcs/profiles/mara.md) · Travels with Fenar’s party after the two Orsaven drawings and supervised Thornmere gauge comparison. The maker’s mark points toward Harrowdelve. She has her own notes. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json. Profile `3f6766dc7255`.\n- [Cirren Seventh](../data/npcs/profiles/cirren.md) · On the Ilvaran road after safely extracting the injured escort with Fenar. Holds and is attuned to V’s helm for party use. His sealed family letter went with the Wayfarer crew. Receipt is unconfirmed. D454 source: automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json. Profile `870f2dfb95a6`.\n\n## Reachable after actual contact\n\nNo actor pinned in this group.\n\nApply the seven-question gate before a significant interaction. A route, expected letter or promised consultation establishes no arrival.\n",
-    "quest_delivery": "# Quest delivery · DM only\n\nAccepted through `D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001` · Day 462 · ilvaran.\nPrepared openings. Verify speaker, fit and knowledge at the actual scene. Carry outstanding player holds across regions.\n\n- **mara-question** (mara, active; mara; npc closure planning journey rest) — If V asks what the notches prove, Mara can sketch the two sight lines in the dirt and invite V to try a different alignment. Record what both drawings still permit. A willing conversation using her own notes. V deferred the overseas expedition.\n- **fenar-signals** (fenar, active; fenar; npc closure planning rest journey) — After the trail decision, if V asks about the welcome, Fenar can suggest giving her the first word at the table and invite V to share a story of their travels. V already heard her hopes and reassured her D454. At the nest she can answer about the ground she knows. Resume the family conversation at a compatible opening.\n- **cirren-visit** (cirren, unintroduced; cirren; npc closure planning rest journey) — Cirren wants time on the next Orsaven visit to work with Sabine as an investigator. Ask V to attend a professional sitting and see how a witness’s words are entered. Cirren can propose his own visit. He cannot announce Ansel’s problem before either has heard it.\n\n## Watchdog\n\nNo threshold crossed in the recorded scope.\n- briar: closed. Closed and paid in full.\n",
-    "world_queue": {
-      "path": "campaigns/valenthia/state/world-queue.preview.json",
-      "pending": 25,
-      "due_at_baseline": []
-    },
-    "history": {
-      "path": "archive/continuity/accepted-d325-d462/index.json",
-      "verified_originals": 562,
-      "verified_events": 794,
-      "original_files": 681
-    },
-    "notes": [
-      "Mara's precise HP, nonnumeric conditions, special item charges, rest rules, full inventory/custody and all other domain state not yet ported. Exact current text and existing owners govern.",
-      "No initiative, attack, new movement, daily debit, game-time advance or family arrival; pending choice preserved.",
-      "Regional brief has older saved-owner header; use only after checking actual accepted pin."
-    ]
-  },
-  "coverage": {
-    "typed": [
-      "positive HP arithmetic",
-      "bounded numeric resources",
-      "purse in cp",
-      "packed supplies",
-      "positions",
-      "fictional clock representation"
-    ],
-    "source_referenced": [
-      "2014 mechanics",
-      "conditions",
-      "action economy",
-      "rest progress",
-      "inventory",
-      "NPC knowledge",
-      "quests",
-      "world schemes",
-      "estates",
-      "markets",
-      "special charges"
-    ],
-    "activation": false
+    "supplies": {
+      "feed_days": 16,
+      "ration_days": 11
+    }
   }
 }

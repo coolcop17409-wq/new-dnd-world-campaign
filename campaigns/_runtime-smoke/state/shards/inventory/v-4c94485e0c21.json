@@ -1596,12 +1596,14 @@
       }
     },
     "[\"v\",\"Rations (1 day)\"]": {
+      "custody_basis": "Synthetic",
       "id": "[\"v\",\"Rations (1 day)\"]",
       "item": "Rations (1 day)",
+      "last_event": "SYNTHETIC-EVIDENCE",
       "owner": "v",
-      "physical_ownership": "not_inferred",
+      "physical_ownership": "consumed",
       "policy": "supply_mirror",
-      "quantity": 12,
+      "quantity": 11,
       "raw": {
         "detail": "D196–198: 7 ordinary rations purchased personally at5sp each, combined with 2 Cirren-held forage person-days for 9 person-days consumed by Mara/Cirren/Fenar; stock0, travel cost in",
         "holder": "Party/coach supply: recorded15 ration person-days after Day225 travel (B25). No new deduction. Days208–212 exact site/forage/Mara meal provenance unresolved; D-column history preserved. D224-225-TEMP-HARNESS-MANOR-CELLAR-001.",
