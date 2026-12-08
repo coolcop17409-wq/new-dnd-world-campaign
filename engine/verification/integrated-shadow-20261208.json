@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "status": "PASS_SHADOW_ONLY",
+  "source_commit": "04c9a560247432a9bda6862ef4492e7972fe3629",
+  "verified_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "checkpoint_blob": "bddb93c886db96d708dceddb158ad719598b07c7",
+  "workflow": {
+    "run": 48190643067,
+    "shadow_job": 147917233349,
+    "legacy_job": 147917233866,
+    "conclusion": "success"
+  },
+  "tests": {
+    "runtime_node": 145,
+    "owner_bridge_python": 8,
+    "existing_legacy_python": 205,
+    "total": 358,
+    "failed": 0
+  },
+  "historical": {
+    "events_verified": 794,
+    "exact_archive_objects": 787,
+    "reviewed_archive_only_annotations": 7,
+    "originals_in_cutoff": 562,
+    "original_recovery_files_unchanged": 681,
+    "external_historical_rng_execution_authenticated": false
+  },
+  "projection": {
+    "inventory_rows": 211,
+    "market_lots": 188,
+    "estates": 7,
+    "relationships": 27,
+    "npc_schemes": 27,
+    "quest_arcs": 16,
+    "quest_hooks": 33,
+    "entity_index_entries": 298,
+    "atlas_locators": 329,
+    "minor_polities": 150,
+    "domain_shards": 65
+  },
+  "drill": {
+    "scope": "synthetic isolated branch with actual baseline domain copy",
+    "branch": "runtime-v2/full-state-canonical-20261208",
+    "fixture_commit": "1fcdc268a84cf34667c3eb340151538f7c72c219",
+    "turn_commit": "2aac0bce839b7e829d05a01b540f8e32a16eef5a",
+    "rollback_commit": "b835e50eabae58365a0a6647ca319a6c250585a2",
+    "exact_turn_readback": true,
+    "changed_turn_files": 4,
+    "unchanged_shards": 64,
+    "retry_plan_zero_writes": true,
+    "rollback_exact_state_and_all_shards_restored": true,
+    "immutable_test_events_retained": true,
+    "actual_gameplay": false
+  },
+  "new_gameplay_events": 0,
+  "live_writer_cutover": false,
+  "remaining_gates": [
+    "actual_main_turn_adapter_verified",
+    "complete_typed_domain_state",
+    "rule_parity",
+    "full_legacy_event_migration_or_verified_cutoff_and_downstream_consumer_parity",
+    "job_and_writer_cutover"
+  ]
+}

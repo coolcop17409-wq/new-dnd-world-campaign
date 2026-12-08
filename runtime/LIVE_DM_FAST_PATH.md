@@ -12,6 +12,9 @@
 ## Optional runtime v2 read-only trial (not active)
 The owner-authorized shadow engine is described in engine/MIGRATION.md. Only use its compiled packet as a convenience if exact owner and accepted recovery pins, relevant source/index/queue pins and the recovery inventory are freshly verified with engine/preflight.js. It does not replace the mandatory startup chain, actual source ownership, any roll or the current immutable save procedure. Do not add extra per-turn fetches, use it if stale, or write a v2 live event on main. Continue existing play normally until all activation gates pass.
 
+### Verified v2 helper use (no writer change)
+The expanded helpers in `engine/mechanics.js`, `engine/combined-runtime.js`, `engine/world-clock.js` and `engine/context.js` are optional deterministic adjudication aids, not an alternate authority. For a genuinely needed calculation use the smallest trusted source/module pinned to the session, actual executed receipts and exact actor facts. Do not add mandatory module fetches on ordinary turns. If unsupported, ambiguous, or inconsistent with the owning rules, adjudicate under the existing rule path. Never treat synthetic test faces as live dice, apply a synthetic event, or write an extra v2 event on main. Continue the single immutable original per changed reply and genuine boundary sync. See `engine/activation.json` and the integrated shadow receipt for status.
+
 ## Automatic quest delivery at a scene trigger
 
 At startup read `runtime/QUEST_DELIVERY.md` once alongside the exact accepted recovery suffix. Retain 2–4 fitting openings with their source, motive, condition, player status and miss priority. The rest of the regional queue stays available. Verify its checkpoint; merge later quest receipts or select matching rows from `prep/dm-only/quest-delivery/hooks.csv` if stale. Preserve refusals across regions and chats.

@@ -16,10 +16,15 @@
     "rule_parity": false,
     "full_legacy_event_migration_or_verified_cutoff_and_downstream_consumer_parity": false,
     "job_and_writer_cutover": false,
-    "rollback_drill_on_full_state": false,
+    "rollback_drill_on_full_state": true,
     "isolated_connector_adapter_verified": true
   },
-  "note": "No shadow packet may override accepted play. No authority cutover until every gate is independently evidenced and user-authorized scope preserved. Do not add new recurring tasks.",
-  "latest_verified_runtime_tests": 38,
-  "latest_verified_workflow_run": 48184889067
+  "note": "Live helpers are optional, source-checked arithmetic/context only. Legacy owner/chunk writer remains sole authority. No main v2 event write or synthetic play. Full rule parity, typed state coverage, real accepted main transaction and all five writer/consumer integrations remain unverified.",
+  "latest_verified_runtime_tests": 145,
+  "latest_verified_workflow_run": 48190643067,
+  "latest_verified_owner_bridge_tests": 8,
+  "latest_verified_legacy_tests": 205,
+  "latest_verified_code_commit": "04c9a560247432a9bda6862ef4492e7972fe3629",
+  "read_only_live_helpers_allowed": true,
+  "rollback_scope": "Isolated synthetic copy of all 65 actual baseline domain shards; no real campaign rollback."
 }
