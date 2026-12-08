@@ -65,7 +65,7 @@
         s.knowledge[key]={holder:o.holder,fact_id:o.fact_id,statement:o.statement,visibility:o.visibility,basis:o.basis,source_event:o.source_event,evidence:o.evidence};
       }else if(o.type==="communication"){
         req(txt(o.message_id)&&txt(o.sender)&&txt(o.recipient)&&o.sender!==o.recipient&&["dispatched","in_transit","delivered","failed","cancelled"].includes(o.after),"Communication invalid");
-        const prev=s.communications[o.message_id]||null;req(eq(prev,o.before),"Communication before mismatch");auth(o,o.sender==="v");
+        req(!["__proto__","constructor","prototype"].includes(o.message_id),"Unsafe message ID");const prev=own(s.communications,o.message_id)?s.communications[o.message_id]:null;req(eq(prev,o.before),"Communication before mismatch");auth(o,o.sender==="v");
         if(!prev)req(o.after==="dispatched"&&txt(o.route),"First record must be an actual dispatch");
         else {req(prev.sender===o.sender&&prev.recipient===o.recipient&&!["delivered","failed","cancelled"].includes(prev.status),"Message identity/terminal state");req(o.after!=="dispatched","Duplicate dispatch")}
         if(o.after==="delivered")req(txt(o.delivery_evidence),"No presumed arrival from elapsed time");
@@ -90,7 +90,7 @@
         auth(o,!!o.player_spend);legs.add(o.id);s.journal_legs.push({...copy(o),status:"candidate_not_posted"});
       }else if(o.type==="adjudicated_fact"){
         req(txt(o.key)&&txt(o.owner_path)&&txt(o.rule_source)&&["dm","mixed","player_known"].includes(o.visibility),"Unscoped DM adjudication");
-        const prior=s.adjudicated_facts[o.key]||null;req(eq(prior,o.before),"Adjudicated fact mismatch");
+        req(!["__proto__","constructor","prototype"].includes(o.key),"Unsafe fact key");const prior=own(s.adjudicated_facts,o.key)?s.adjudicated_facts[o.key]:null;req(eq(prior,o.before),"Adjudicated fact mismatch");
         req(o.after!==undefined&&o.after!==null,"Missing actual result");if(o.player_choice)auth(o);
         s.adjudicated_facts[o.key]={value:copy(o.after),owner_path:o.owner_path,rule_source:o.rule_source,visibility:o.visibility,source_event:o.source_event,evidence:o.evidence};
       }else throw Error("Unsupported domain operation: "+o.type);

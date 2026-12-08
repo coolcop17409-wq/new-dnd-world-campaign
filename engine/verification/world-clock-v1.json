@@ -1,0 +1,63 @@
+{
+  "status": "pass",
+  "mode": "synthetic",
+  "tests": {
+    "results": [
+      {
+        "name": "actual timed event updates only scheme cursor",
+        "status": "PASS"
+      },
+      {
+        "name": "elapsed quiet interval needs explicit review",
+        "status": "PASS"
+      },
+      {
+        "name": "quiet interval with no due events",
+        "status": "PASS"
+      },
+      {
+        "name": "missing due scheme rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "future review rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "premature review rejected",
+        "status": "PASS"
+      },
+      {
+        "name": "actual scheme action needs linked event",
+        "status": "PASS"
+      },
+      {
+        "name": "reachable player choice stops clock",
+        "status": "PASS"
+      },
+      {
+        "name": "no duplicate or stale predecessor",
+        "status": "PASS"
+      },
+      {
+        "name": "next review still due cannot be skipped",
+        "status": "PASS"
+      },
+      {
+        "name": "changed signal wakes future-dated actor",
+        "status": "PASS"
+      },
+      {
+        "name": "reused outcome not presumed",
+        "status": "PASS"
+      }
+    ],
+    "passed": 12,
+    "failed": 0
+  },
+  "combined_regression": 11,
+  "domain_regression": 22,
+  "source": "automation/npc_scheme_review.py",
+  "limitations": "Historical reuse and backdated review still require legacy exact-source checks. No live world activity.",
+  "gameplay_events": 0
+}

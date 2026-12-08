@@ -1,4 +1,4 @@
-(function createCombined(R,A,M,D){
+(function createCombined(R,A,M,D,W){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(x,k)=>Object.hasOwn(x,k),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0,clone=R.clone,eq=R.equal;
   function rollReader(event){
@@ -14,7 +14,7 @@
   function combatActor(a){req(a.combat&&eq(a.combat.hp,a.hp),"Full combat state must be explicitly initialized; cannot infer conditions/zero HP");return a.combat}
   function updateCombat(a,b){a.combat=clone(b);a.hp=clone(b.hp)}
   function applyMechanics(head,event,ops,acceptedIds){
-    const h=clone(head),rr=rollReader(event),accepted=new Set(acceptedIds),results=[],seen=new Set(),attackResults=new Map();
+    const h=clone(head),rr=rollReader(event),accepted=new Set(acceptedIds),results=[],seen=new Set(),attackResults=new Map(),attackBudgets=new Map();
     const add=(o,result)=>{req(txt(o.id)&&!seen.has(o.id),"Duplicate mechanical operation");seen.add(o.id);req(eq(o.expected,result),"Mechanical result differs from declared result: "+o.id);results.push({id:o.id,result})};
     for(const o of ops){
       req(txt(o.evidence)&&txt(o.rule_source)&&accepted.has(o.source_event),"Mechanical source/accepted evidence required");
@@ -38,11 +38,11 @@
         }else {
           const pool=a.resources["Action Surge"];req(pool&&pool.current===1&&o.resource_before===1,"Action Surge not ready");next=M.actionSurge(b,true);pool.current=0;
         }
-        c.budgets[o.actor]=next;add(o,next);
+        c.budgets[o.actor]=next;if(o.attack_allowance!==undefined){req(o.type!=="action_surge"&&Number.isSafeInteger(o.attack_allowance)&&o.attack_allowance>0&&txt(o.attack_allowance_basis),"Attack allowance requires source-grounded allocation");req(o.type==="cast_spell"||o.kind==="action"||o.kind==="bonus"||o.kind==="reaction","Movement does not grant attacks");attackBudgets.set(o.id,{actor:o.actor,left:o.attack_allowance});}add(o,next);
       }else if(o.type==="attack_check"){
         const a=actor(h,o.actor),target=actor(h,o.target);playerAuth(a,o);req(txt(o.attack_basis)&&txt(o.range_cover_basis),"Source-verified attack and range required");
         req(target.ac===o.ac||txt(o.ac_override_basis),"Attack AC mismatch");
-        req(h.state.combat&&results.some(r=>r.id===o.budget_op),"No preceding verified action/attack-sequence allocation");
+        const allocated=attackBudgets.get(o.budget_op);req(h.state.combat&&allocated&&allocated.actor===o.actor&&allocated.left>0,"No preceding unused actor-specific attack allocation");allocated.left--;
         const result=M.attack({...o,faces:rr.take(o.roll_ref,20)});attackResults.set(o.id,{...result,actor:o.actor,target:o.target,applied:false});add(o,result);
       }else if(o.type==="ability_check"||o.type==="saving_throw"){
         const result=M.check({...o,faces:rr.take(o.roll_ref,20)});add(o,result);
@@ -64,7 +64,7 @@
       }else if(o.type==="turn_advance"){
         const c=h.state.combat;req(c&&eq(c,o.before)&&txt(o.completed_turn_evidence)&&o.pending_player_interrupt===false,"Cannot advance past unresolved action/reaction");const a=actor(h,c.order[c.index].id);if(a.controller==="player")playerAuth(a,o);h.state.combat=M.nextTurn(c);add(o,h.state.combat);
       }else if(o.type==="pre_short_rest"){
-        const a=actor(h,o.actor);req(eq(a,o.before)&&o.actor==="v","V pre-rest state mismatch");const opts={...o.options};if(opts.second_wind_roll_ref){opts.second_wind_face=rr.take(opts.second_wind_roll_ref,10)[0]}
+        const a=actor(h,o.actor);req(eq(a,o.before)&&o.actor==="v","V pre-rest state mismatch");const opts={...o.options};if(opts.second_wind_roll_ref){const faces=rr.take(opts.second_wind_roll_ref,10);req(faces.length===1,"Second Wind requires exactly one d10");opts.second_wind_face=faces[0]}
         const result=D.preShortRest(a,opts);h.state.actors[o.actor]=result.actor;add(o,result);
       }else if(o.type==="rest_recovery"){
         const a=actor(h,o.actor);req(eq(a,o.before)&&txt(o.qualifying_basis),"Rest before/qualification mismatch");const result=D.recover(a,o.kind,o.options);req(!a.combat,"Active combat recovery requires separate adjudication");h.state.actors[o.actor]=result;add(o,result);
@@ -80,12 +80,14 @@
     req(Array.isArray(event.domain_ops)&&Array.isArray(event.mechanical_ops),"Combined transaction sections required");
     const mechanicalActors=new Set(event.mechanical_ops.flatMap(o=>[o.actor,...(o.entries||[]).map(x=>x.id)].filter(Boolean)));
     for(const o of event.operations)if(["hp","resource"].includes(o.type)&&mechanicalActors.has(o.actor))throw Error("Ambiguous duplicate mechanical and generic actor mutation");
-    // The legacy selector remains responsible for the complete elapsed review.
-    // Integrated shadow turns currently require same fictional minute; do not bypass due NPC checks.
-    req(eq(event.clock,head.state.clock),"Combined time advance requires legacy elapsed-time validator bridge");
-    const raw=R.applyTurn(head,event);
+    req(W,"Global world-clock adapter required");
+    req(!event.domain_ops.some(o=>o.type==="scheme_review"),"Use one global npc_review, not duplicate scheme operations");
+    const world=W.resolve(domain,head.state.clock,event.clock,event);
+    // The world-clock adapter owns elapsed scheme checks; base reducer handles non-clock typed operations only.
+    const raw=R.applyTurn(head,{...event,clock:head.state.clock,world_review:undefined});
     const resolved=applyMechanics(raw,event,event.mechanical_ops,event.accepted_ids);
-    const nextDomain=D.apply(domain,event.domain_ops,event.accepted_ids);
+    resolved.head.state.clock=clone(event.clock);
+    const nextDomain=D.apply(world.domain,event.domain_ops,event.accepted_ids);
     nextDomain.checkpoint=resolved.head.checkpoint;
     // Prevent duplicate or divergent rations/feed accounting: one exact mirror must agree.
     for(const [name,supply] of [["Rations (1 day)","ration_days"],["Feed (1 day)","feed_days"]]){
