@@ -1,0 +1,2319 @@
+{
+  "schema_version": 1,
+  "mode": "source_locator_index",
+  "master": {
+    "library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "sha256": "a2b654652c5dec074deea92a6100bd98690529496f8d4788b298f0c5afecb490",
+    "review": "ATLAS-D454-GREYREACH-THORNMERE-ILVARAN-001",
+    "coverage_day": 454,
+    "exact_names_sha256": "1911169204bd5467d12d1a020b8af665eaa9ea2b299dbc4eb502632977d9bf72",
+    "exact_names_fnv32": "7aefe821",
+    "source": "assets/README.md"
+  },
+  "entries": {
+    "atlas.harrowdelve.b70772af": {
+      "region": "Arden",
+      "name": "Harrowdelve",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Harrowdelve"
+    },
+    "atlas.kithring.2e36717e": {
+      "region": "Arden",
+      "name": "Kithring",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Kithring"
+    },
+    "atlas.embercrown.0e441ee6": {
+      "region": "Arden",
+      "name": "Embercrown",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Embercrown"
+    },
+    "atlas.gorvath.47743971": {
+      "region": "Arden",
+      "name": "Gorvath",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Gorvath"
+    },
+    "atlas.sarazir.ff89c602": {
+      "region": "Arden",
+      "name": "Sarazir",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sarazir"
+    },
+    "atlas.hearthmeet.2657e6e3": {
+      "region": "Arden",
+      "name": "Hearthmeet",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Hearthmeet"
+    },
+    "atlas.talaris.7cdaab1a": {
+      "region": "Arden",
+      "name": "Talaris",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Talaris"
+    },
+    "atlas.veyport.3c14166f": {
+      "region": "Arden",
+      "name": "Veyport",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Veyport"
+    },
+    "atlas.southwatch.c48ecefc": {
+      "region": "Arden",
+      "name": "Southwatch",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Southwatch"
+    },
+    "atlas.alderbridge.217aeded": {
+      "region": "Arden",
+      "name": "Alderbridge",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Alderbridge"
+    },
+    "atlas.anvil-gates.716797fa": {
+      "region": "Arden",
+      "name": "Anvil Gates",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Anvil Gates"
+    },
+    "atlas.three-roads.4718257f": {
+      "region": "Arden",
+      "name": "Three Roads",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Three Roads"
+    },
+    "atlas.serevan-river.0b91d2e8": {
+      "region": "Arden",
+      "name": "Serevan River",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Serevan River"
+    },
+    "atlas.saffron-narrows.3b34ec57": {
+      "region": "Arden",
+      "name": "Saffron Narrows",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Saffron Narrows"
+    },
+    "atlas.ashcrown.0bb17393": {
+      "region": "Arden",
+      "name": "Ashcrown",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ashcrown"
+    },
+    "atlas.frostbound.64f87b6a": {
+      "region": "Arden",
+      "name": "Frostbound",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Frostbound"
+    },
+    "atlas.deepgate-gorge.25e4fde5": {
+      "region": "Arden",
+      "name": "Deepgate Gorge",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Deepgate Gorge"
+    },
+    "atlas.lake-orun.77bc541b": {
+      "region": "Arden",
+      "name": "Lake Orun",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lake Orun"
+    },
+    "atlas.ironspine.2cbb5819": {
+      "region": "Arden",
+      "name": "Ironspine",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ironspine"
+    },
+    "atlas.ambercrags.bcfe5e6b": {
+      "region": "Arden",
+      "name": "Ambercrags",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ambercrags"
+    },
+    "atlas.saltward-basin.b5ea6bb3": {
+      "region": "Arden",
+      "name": "Saltward Basin",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Saltward Basin"
+    },
+    "atlas.watch-hill.ffca0876": {
+      "region": "Arden",
+      "name": "Watch Hill",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Watch Hill"
+    },
+    "atlas.old-upland-road.97d05c1f": {
+      "region": "Arden",
+      "name": "Old upland road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old upland road"
+    },
+    "atlas.marsh-margin.af391fa7": {
+      "region": "Arden",
+      "name": "Marsh margin",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Marsh margin"
+    },
+    "atlas.eight-villages.9e707a3c": {
+      "region": "Arden",
+      "name": "Eight villages",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Eight villages"
+    },
+    "atlas.v-s-awakening-tomb.baa6ea33": {
+      "region": "Eastwatch foothills, Orath",
+      "name": "V’s awakening tomb",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "V’s awakening tomb"
+    },
+    "atlas.verdana.13f71e58": {
+      "region": "Location open",
+      "name": "Verdana",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Verdana"
+    },
+    "atlas.farwake-isles.ac500842": {
+      "region": "Location open",
+      "name": "Farwake Isles",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Farwake Isles"
+    },
+    "atlas.unbounded-ocean.5f6010f1": {
+      "region": "Location open",
+      "name": "Unbounded Ocean",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Unbounded Ocean"
+    },
+    "atlas.meeting-seas.344e28d6": {
+      "region": "Meeting Seas",
+      "name": "Meeting Seas",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Meeting Seas"
+    },
+    "atlas.blackweir.2a49341b": {
+      "region": "Meeting Seas",
+      "name": "Blackweir",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackweir"
+    },
+    "atlas.broken-isles.9107bf5c": {
+      "region": "Meeting Seas",
+      "name": "Broken Isles",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Broken Isles"
+    },
+    "atlas.greyreach-sea.fde167b2": {
+      "region": "Meeting Seas",
+      "name": "Greyreach Sea",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Greyreach Sea"
+    },
+    "atlas.serean-sea.2a5e76a8": {
+      "region": "Meeting Seas",
+      "name": "Serean Sea",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Serean Sea"
+    },
+    "atlas.avel-sea.29297518": {
+      "region": "Meeting Seas",
+      "name": "Avel Sea",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Avel Sea"
+    },
+    "atlas.summer-sea.717ddf8f": {
+      "region": "Meeting Seas",
+      "name": "Summer Sea",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Summer Sea"
+    },
+    "atlas.blackweir-reefs.ede0c0d4": {
+      "region": "Meeting Seas",
+      "name": "Blackweir reefs",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackweir reefs"
+    },
+    "atlas.merovar.a9f498ce": {
+      "region": "Namarra",
+      "name": "Merovar",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Merovar"
+    },
+    "atlas.selwick.527cf536": {
+      "region": "Namarra",
+      "name": "Selwick",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Selwick"
+    },
+    "atlas.dawnrest.3bce0f54": {
+      "region": "Namarra",
+      "name": "Dawnrest",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Dawnrest"
+    },
+    "atlas.thalanor.f96c220b": {
+      "region": "Namarra",
+      "name": "Thalanor",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Thalanor"
+    },
+    "atlas.hearthwick.6b5cb7aa": {
+      "region": "Namarra",
+      "name": "Hearthwick",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Hearthwick"
+    },
+    "atlas.sevenarches.4810f7d9": {
+      "region": "Namarra",
+      "name": "Sevenarches",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sevenarches"
+    },
+    "atlas.waymeet.9ba731f4": {
+      "region": "Namarra",
+      "name": "Waymeet",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Waymeet"
+    },
+    "atlas.bellhaven.5f71332f": {
+      "region": "Namarra",
+      "name": "Bellhaven",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Bellhaven"
+    },
+    "atlas.prismhollow.714710da": {
+      "region": "Namarra",
+      "name": "Prismhollow",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Prismhollow"
+    },
+    "atlas.stillglade.4aa6f967": {
+      "region": "Namarra",
+      "name": "Stillglade",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Stillglade"
+    },
+    "atlas.lethren-hills.9f2365f4": {
+      "region": "Namarra",
+      "name": "Lethren Hills",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lethren Hills"
+    },
+    "atlas.tarrow-river.b142c1a7": {
+      "region": "Namarra",
+      "name": "Tarrow River",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tarrow River"
+    },
+    "atlas.mossmere-uplands.a849a1e4": {
+      "region": "Namarra",
+      "name": "Mossmere Uplands",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Mossmere Uplands"
+    },
+    "atlas.vathric-plateau.c3febd7b": {
+      "region": "Namarra",
+      "name": "Vathric Plateau",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Vathric Plateau"
+    },
+    "atlas.southern-desert.95497d39": {
+      "region": "Namarra",
+      "name": "Southern desert",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Southern desert"
+    },
+    "atlas.lantern-strait.00b8df1b": {
+      "region": "Namarra",
+      "name": "Lantern Strait",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lantern Strait"
+    },
+    "atlas.open-table-accord.cb547ffc": {
+      "region": "Namarra",
+      "name": "Open Table Accord",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Open Table Accord"
+    },
+    "atlas.vathrune.0c83a4e1": {
+      "region": "Namarra",
+      "name": "Vathrune",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Vathrune"
+    },
+    "atlas.vhalzareth.9d8852bb": {
+      "region": "Namarra",
+      "name": "Vhalzareth",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Vhalzareth"
+    },
+    "atlas.thornveil.71ac2fc5": {
+      "region": "Namarra",
+      "name": "Thornveil",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Thornveil"
+    },
+    "atlas.durnak-hold.51621a10": {
+      "region": "Namarra",
+      "name": "Durnak Hold",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Durnak Hold"
+    },
+    "atlas.hushvaults.c790065d": {
+      "region": "Namarra",
+      "name": "Hushvaults",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Hushvaults"
+    },
+    "atlas.sable-bloom.c3cde2d6": {
+      "region": "Namarra",
+      "name": "Sable Bloom",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sable Bloom"
+    },
+    "atlas.bellwater.0799e1b0": {
+      "region": "Namarra",
+      "name": "Bellwater",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Bellwater"
+    },
+    "atlas.latch.76f79906": {
+      "region": "Namarra",
+      "name": "Latch",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Latch"
+    },
+    "atlas.vigil-sea.1c0aa788": {
+      "region": "Namarra",
+      "name": "Vigil Sea",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Vigil Sea"
+    },
+    "atlas.high-web.b1ae78ce": {
+      "region": "Namarra",
+      "name": "High Web",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "High Web"
+    },
+    "atlas.veiled-sanctum.b4b694b2": {
+      "region": "Namarra",
+      "name": "Veiled Sanctum",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Veiled Sanctum"
+    },
+    "atlas.many-steps.84266fc8": {
+      "region": "Namarra",
+      "name": "Many Steps",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Many Steps"
+    },
+    "atlas.lantern-exchange.3120b0b1": {
+      "region": "Namarra",
+      "name": "Lantern Exchange",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lantern Exchange"
+    },
+    "atlas.cisterns.a95ff73b": {
+      "region": "Namarra",
+      "name": "Cisterns",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Cisterns"
+    },
+    "atlas.low-gardens.36343ccc": {
+      "region": "Namarra",
+      "name": "Low Gardens",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Low Gardens"
+    },
+    "atlas.unclaimed.d44874d0": {
+      "region": "Namarra",
+      "name": "Unclaimed",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Unclaimed"
+    },
+    "atlas.tiamat-s-tomb.1ef86116": {
+      "region": "Namarra",
+      "name": "Tiamat’s tomb",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tiamat’s tomb"
+    },
+    "atlas.lathander-s-final-sanctuary.e38b8415": {
+      "region": "Namarra",
+      "name": "Lathander’s final sanctuary",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lathander’s final sanctuary"
+    },
+    "atlas.veyrhold.706f106d": {
+      "region": "Orath",
+      "name": "Veyrhold",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Veyrhold"
+    },
+    "atlas.dunrath.ba771d80": {
+      "region": "Orath",
+      "name": "Dunrath",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Dunrath"
+    },
+    "atlas.allhaven.e1357ddf": {
+      "region": "Orath",
+      "name": "Allhaven",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Allhaven"
+    },
+    "atlas.ilarath.41384903": {
+      "region": "Orath",
+      "name": "Ilarath",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ilarath"
+    },
+    "atlas.grey-steps.bf6c63b6": {
+      "region": "Orath",
+      "name": "Grey Steps",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Grey Steps"
+    },
+    "atlas.dunwall-crossing.db40cd03": {
+      "region": "Orath",
+      "name": "Dunwall Crossing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Dunwall Crossing"
+    },
+    "atlas.orseld-hills.5e4e4553": {
+      "region": "Orath",
+      "name": "Orseld Hills",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld Hills"
+    },
+    "atlas.raukhar-s-rest.8e2ae240": {
+      "region": "Orath",
+      "name": "Raukhar’s Rest",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Raukhar’s Rest"
+    },
+    "atlas.orsaven.2b74c018": {
+      "region": "Orath",
+      "name": "Orsaven",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven"
+    },
+    "atlas.caereth.f3c195d4": {
+      "region": "Orath",
+      "name": "Caereth",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caereth"
+    },
+    "atlas.blackthorn-hold.9779ad13": {
+      "region": "Orath",
+      "name": "Blackthorn Hold",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackthorn Hold"
+    },
+    "atlas.miregate-keep.c0fa3367": {
+      "region": "Orath",
+      "name": "Miregate Keep",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Miregate Keep"
+    },
+    "atlas.miregate-river.89b1a39c": {
+      "region": "Orath",
+      "name": "Miregate River",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Miregate River"
+    },
+    "atlas.upper-miregate-landing.20dec135": {
+      "region": "Orath",
+      "name": "Upper Miregate landing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Upper Miregate landing"
+    },
+    "atlas.rethwyn-manor.97274996": {
+      "region": "Orath",
+      "name": "Rethwyn manor",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Rethwyn manor"
+    },
+    "atlas.rethwyn-river-bend.820291c0": {
+      "region": "Orath",
+      "name": "Rethwyn river bend",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Rethwyn river bend"
+    },
+    "atlas.sedgeford-landing.d9895e0c": {
+      "region": "Orath",
+      "name": "Sedgeford Landing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sedgeford Landing"
+    },
+    "atlas.reedbed-bargeyard.d3cfa1ac": {
+      "region": "Orath",
+      "name": "Reedbed Bargeyard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Reedbed Bargeyard"
+    },
+    "atlas.old-distributary-fort.1c0e9a4c": {
+      "region": "Orath",
+      "name": "Old Distributary Fort",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old Distributary Fort"
+    },
+    "atlas.harrowmere.2b645364": {
+      "region": "Orath",
+      "name": "Harrowmere",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Harrowmere"
+    },
+    "atlas.marshwick.ff397fe3": {
+      "region": "Orath",
+      "name": "Marshwick",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Marshwick"
+    },
+    "atlas.north-levee-market-village.46c60ccf": {
+      "region": "Orath",
+      "name": "North-levee market village",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "North-levee market village"
+    },
+    "atlas.reed-lantern-wayhouse.efa99867": {
+      "region": "Orath",
+      "name": "Reed Lantern Wayhouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Reed Lantern Wayhouse"
+    },
+    "atlas.morncombe.0fb712ca": {
+      "region": "Orath",
+      "name": "Morncombe",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Morncombe"
+    },
+    "atlas.cedarstep-hospice.a64436a6": {
+      "region": "Orath",
+      "name": "Cedarstep Hospice",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Cedarstep Hospice"
+    },
+    "atlas.larchwater-house.8144113d": {
+      "region": "Orath",
+      "name": "Larchwater House",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Larchwater House"
+    },
+    "atlas.abandoned-quarry.6e6f171a": {
+      "region": "Orath",
+      "name": "Abandoned quarry",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Abandoned quarry"
+    },
+    "atlas.ossuary-workshop.8fdf8d67": {
+      "region": "Orath",
+      "name": "Ossuary Workshop",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ossuary Workshop"
+    },
+    "atlas.kiln-yard.f2a9abb4": {
+      "region": "Orath",
+      "name": "Kiln Yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Kiln Yard"
+    },
+    "atlas.tarnford.6080fee0": {
+      "region": "Orath",
+      "name": "Tarnford",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tarnford"
+    },
+    "atlas.hollowdeep-exit.a780274d": {
+      "region": "Orath",
+      "name": "Hollowdeep exit",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Hollowdeep exit"
+    },
+    "atlas.woolcross.36429555": {
+      "region": "Orath",
+      "name": "Woolcross",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Woolcross"
+    },
+    "atlas.ruined-southern-watchpost.4af3564a": {
+      "region": "Orath",
+      "name": "Ruined southern watchpost",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ruined southern watchpost"
+    },
+    "atlas.millford.1ecb18e1": {
+      "region": "Orath",
+      "name": "Millford",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Millford"
+    },
+    "atlas.eastwatch.416ed056": {
+      "region": "Orath",
+      "name": "Eastwatch",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Eastwatch"
+    },
+    "atlas.veer-s-hollow.64d28837": {
+      "region": "Orath",
+      "name": "Veer’s Hollow",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Veer’s Hollow"
+    },
+    "atlas.caer-veylan.02936c34": {
+      "region": "Orath",
+      "name": "Caer Veylan",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caer Veylan"
+    },
+    "atlas.westbridge.3878bce0": {
+      "region": "Orath",
+      "name": "Westbridge",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Westbridge"
+    },
+    "atlas.greyford.84599970": {
+      "region": "Orath",
+      "name": "Greyford",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Greyford"
+    },
+    "atlas.dunmere-ford.4c63b4e7": {
+      "region": "Orath",
+      "name": "Dunmere Ford",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Dunmere Ford"
+    },
+    "atlas.north-thorn.701648c0": {
+      "region": "Orath",
+      "name": "North Thorn",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "North Thorn"
+    },
+    "atlas.thornmere.0ef35fb0": {
+      "region": "Orath",
+      "name": "Thornmere",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Thornmere"
+    },
+    "atlas.nightglass-hall.4d736997": {
+      "region": "Orath",
+      "name": "Nightglass Hall",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Nightglass Hall"
+    },
+    "atlas.vaishnavi-ancestral-seat.6bc3bb7f": {
+      "region": "Orath",
+      "name": "Vaishnavi ancestral seat",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Vaishnavi ancestral seat"
+    },
+    "atlas.stormhold.b7363e96": {
+      "region": "Orath",
+      "name": "Stormhold",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Stormhold"
+    },
+    "atlas.dornal-river.db14db18": {
+      "region": "Orath",
+      "name": "Dornal River",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Dornal River"
+    },
+    "atlas.veyr-river.93819a9a": {
+      "region": "Orath",
+      "name": "Veyr River",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Veyr River"
+    },
+    "atlas.silareth-ridges.b79c30f8": {
+      "region": "Orath",
+      "name": "Silareth Ridges",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Silareth Ridges"
+    },
+    "atlas.cairnfold-highlands.7556941c": {
+      "region": "Orath",
+      "name": "Cairnfold Highlands",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Cairnfold Highlands"
+    },
+    "atlas.old-crown-ward.d2a47696": {
+      "region": "Orath",
+      "name": "Old Crown Ward",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old Crown Ward"
+    },
+    "atlas.three-bells-square.6341ad6b": {
+      "region": "Orath",
+      "name": "Three Bells Square",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Three Bells Square"
+    },
+    "atlas.western-freight-district.967d4193": {
+      "region": "Orath",
+      "name": "Western freight district",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western freight district"
+    },
+    "atlas.harrowgate-yard.1d016f10": {
+      "region": "Orath",
+      "name": "Harrowgate Yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Harrowgate Yard"
+    },
+    "atlas.western-silk-market.4cfb467b": {
+      "region": "Orath",
+      "name": "Western silk market",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western silk market"
+    },
+    "atlas.copper-hart.9cad1e7c": {
+      "region": "Orath",
+      "name": "Copper Hart",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Copper Hart"
+    },
+    "atlas.west-quay.801830b7": {
+      "region": "Orath",
+      "name": "West Quay",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "West Quay"
+    },
+    "atlas.bluewater-warehouse.7c70cd86": {
+      "region": "Orath",
+      "name": "Bluewater warehouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Bluewater warehouse"
+    },
+    "atlas.southbank-repairs.5464ce23": {
+      "region": "Orath",
+      "name": "Southbank Repairs",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Southbank Repairs"
+    },
+    "atlas.lower-waterworks.7febb7fe": {
+      "region": "Orath",
+      "name": "Lower Waterworks",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lower Waterworks"
+    },
+    "atlas.saint-orlan-s.4e95f4f7": {
+      "region": "Orath",
+      "name": "Saint Orlan’s",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Saint Orlan’s"
+    },
+    "atlas.gilded-heron.8c0a80c5": {
+      "region": "Orath",
+      "name": "Gilded Heron",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Gilded Heron"
+    },
+    "atlas.crownward.5fda9cb7": {
+      "region": "Orath",
+      "name": "Crownward",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Crownward"
+    },
+    "atlas.osprey-lane.6088b5ea": {
+      "region": "Orath",
+      "name": "Osprey Lane",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Osprey Lane"
+    },
+    "atlas.sedgewick-courtyard.5aed1c0b": {
+      "region": "Orath",
+      "name": "Sedgewick courtyard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sedgewick courtyard"
+    },
+    "atlas.the-ninth-shelf.4cf33500": {
+      "region": "Orath",
+      "name": "The Ninth Shelf",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "The Ninth Shelf"
+    },
+    "atlas.the-folded-stage.e2afea1b": {
+      "region": "Orath",
+      "name": "The Folded Stage",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "The Folded Stage"
+    },
+    "atlas.left-hand-glove.02ab7d96": {
+      "region": "Orath",
+      "name": "Left-Hand Glove",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Left-Hand Glove"
+    },
+    "atlas.wren-s-table.29139768": {
+      "region": "Orath",
+      "name": "Wren’s Table",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Wren’s Table"
+    },
+    "atlas.workers-drying-gallery.1de2d185": {
+      "region": "Orath",
+      "name": "Workers’ drying gallery",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Workers’ drying gallery"
+    },
+    "atlas.riverwalk.42d488a9": {
+      "region": "Orath",
+      "name": "Riverwalk",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Riverwalk"
+    },
+    "atlas.marigold-playhouse.c72201b1": {
+      "region": "Orath",
+      "name": "Marigold Playhouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Marigold Playhouse"
+    },
+    "atlas.cooper-s-yard.3aec4af4": {
+      "region": "Orath",
+      "name": "Cooper’s Yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Cooper’s Yard"
+    },
+    "atlas.red-wheel-warehouse.ed2a8ba9": {
+      "region": "Orath",
+      "name": "Red Wheel warehouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Red Wheel warehouse"
+    },
+    "atlas.royal-mews.26887333": {
+      "region": "Orath",
+      "name": "Royal mews",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Royal mews"
+    },
+    "atlas.arsenal-pay-hall.2afa2c61": {
+      "region": "Orath",
+      "name": "Arsenal pay hall",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Arsenal pay hall"
+    },
+    "atlas.orsaven-exchange.115e9775": {
+      "region": "Orath",
+      "name": "Orsaven Exchange",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven Exchange"
+    },
+    "atlas.royal-treasury.b4356bc6": {
+      "region": "Orath",
+      "name": "Royal Treasury",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Royal Treasury"
+    },
+    "atlas.old-crown-market.2af116bc": {
+      "region": "Orath",
+      "name": "Old Crown Market",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old Crown Market"
+    },
+    "atlas.western-gate-infirmary.13477eb8": {
+      "region": "Orath",
+      "name": "Western gate infirmary",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western gate infirmary"
+    },
+    "atlas.western-district-watch-annex.f11e94b3": {
+      "region": "Orath",
+      "name": "Western District Watch Annex",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western District Watch Annex"
+    },
+    "atlas.burial-hillside.ecea04b5": {
+      "region": "Orath",
+      "name": "Burial hillside",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Burial hillside"
+    },
+    "atlas.north-quay.182513b3": {
+      "region": "Orath",
+      "name": "North Quay",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "North Quay"
+    },
+    "atlas.south-quay.71628619": {
+      "region": "Orath",
+      "name": "South Quay",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "South Quay"
+    },
+    "atlas.vossick-s-coach-yard.ab0abfae": {
+      "region": "Orath",
+      "name": "Vossick’s coach yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Vossick’s coach yard"
+    },
+    "atlas.orsaven-courthouse.384659d5": {
+      "region": "Orath",
+      "name": "Orsaven courthouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven courthouse"
+    },
+    "atlas.the-bent-sounding-line.86da5425": {
+      "region": "Orath",
+      "name": "The Bent Sounding Line",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "The Bent Sounding Line"
+    },
+    "atlas.the-spare-axle.27a68cd8": {
+      "region": "Orath",
+      "name": "The Spare Axle",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "The Spare Axle"
+    },
+    "atlas.margin-seal.337a18f3": {
+      "region": "Orath",
+      "name": "Margin & Seal",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Margin & Seal"
+    },
+    "atlas.north-quay-glazier.a8e604f7": {
+      "region": "Orath",
+      "name": "North Quay Glazier",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "North Quay Glazier"
+    },
+    "atlas.reedbank-sail-loft.fcff15e4": {
+      "region": "Orath",
+      "name": "Reedbank Sail Loft",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Reedbank Sail Loft"
+    },
+    "atlas.gatehouse-instrument-repair.7b08e2ed": {
+      "region": "Orath",
+      "name": "Gatehouse Instrument Repair",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Gatehouse Instrument Repair"
+    },
+    "atlas.ember-crust-bakehouse.c3f51ec5": {
+      "region": "Orath",
+      "name": "Ember Crust Bakehouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ember Crust Bakehouse"
+    },
+    "atlas.surveyor-s-rule.936b69f9": {
+      "region": "Orath",
+      "name": "Surveyor’s Rule",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Surveyor’s Rule"
+    },
+    "atlas.two-spindles-clothiers.5efa00ed": {
+      "region": "Orath",
+      "name": "Two Spindles Clothiers",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Two Spindles Clothiers"
+    },
+    "atlas.lark-street-letter-writer.ab065f6e": {
+      "region": "Orath",
+      "name": "Lark Street Letter Writer",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lark Street Letter Writer"
+    },
+    "atlas.breakwater-smithy.c234f13e": {
+      "region": "Orath",
+      "name": "Breakwater Smithy",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Breakwater Smithy"
+    },
+    "atlas.last-turn-boot-repair.daaee700": {
+      "region": "Orath",
+      "name": "Last Turn Boot Repair",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Last Turn Boot Repair"
+    },
+    "atlas.copper-nose-kennels.5bc69770": {
+      "region": "Orath",
+      "name": "Copper Nose Kennels",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Copper Nose Kennels"
+    },
+    "atlas.switchback-saddlery.614c70c9": {
+      "region": "Orath",
+      "name": "Switchback Saddlery",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Switchback Saddlery"
+    },
+    "atlas.old-arch-scaffold-yard.22ab082f": {
+      "region": "Orath",
+      "name": "Old Arch Scaffold Yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old Arch Scaffold Yard"
+    },
+    "atlas.west-wing-wine-cellar.1f4cc31f": {
+      "region": "Orath",
+      "name": "West-wing wine cellar",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "West-wing wine cellar"
+    },
+    "atlas.cool-store-gallery.b2d82251": {
+      "region": "Orath",
+      "name": "Cool-store gallery",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Cool-store gallery"
+    },
+    "atlas.northern-fields.10af7101": {
+      "region": "Orath",
+      "name": "Northern fields",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Northern fields"
+    },
+    "atlas.southern-pasture.8ab50f54": {
+      "region": "Orath",
+      "name": "Southern pasture",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Southern pasture"
+    },
+    "atlas.southern-woods.75503d14": {
+      "region": "Orath",
+      "name": "Southern woods",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Southern woods"
+    },
+    "atlas.old-watchtower.073bc8e9": {
+      "region": "Orath",
+      "name": "Old watchtower",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old watchtower"
+    },
+    "atlas.village-burial-ground.120bc83a": {
+      "region": "Orath",
+      "name": "Village burial ground",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Village burial ground"
+    },
+    "atlas.rethwyn-family-vault.56f5ac4d": {
+      "region": "Orath",
+      "name": "Rethwyn family vault",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Rethwyn family vault"
+    },
+    "atlas.rethwyn-city-house.5724f416": {
+      "region": "Orath",
+      "name": "Rethwyn city house",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Rethwyn city house"
+    },
+    "atlas.court-district.32f755c1": {
+      "region": "Orath",
+      "name": "Court district",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Court district"
+    },
+    "atlas.blackthorn-quarry.a4bb11fa": {
+      "region": "Orath",
+      "name": "Blackthorn quarry",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackthorn quarry"
+    },
+    "atlas.blackthorn-sawmill.8f9078f1": {
+      "region": "Orath",
+      "name": "Blackthorn sawmill",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackthorn sawmill"
+    },
+    "atlas.western-service-vault-2.1f764691": {
+      "region": "Orath",
+      "name": "Western Service Vault 2",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western Service Vault 2"
+    },
+    "atlas.deep-heart.f506b3b8": {
+      "region": "Orath",
+      "name": "Deep Heart",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Deep Heart"
+    },
+    "atlas.s-4-southern-auxiliary-drain.4787be00": {
+      "region": "Orath",
+      "name": "S-4 Southern Auxiliary Drain",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "S-4 Southern Auxiliary Drain"
+    },
+    "atlas.archive-seven.643d15c4": {
+      "region": "Orath",
+      "name": "Archive-Seven",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Archive-Seven"
+    },
+    "atlas.eastwatch-magistracy.873b8e76": {
+      "region": "Orath",
+      "name": "Eastwatch Magistracy",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Eastwatch Magistracy"
+    },
+    "atlas.seventh-seat-gallery.e4333a5e": {
+      "region": "Orath",
+      "name": "Seventh Seat gallery",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Seventh Seat gallery"
+    },
+    "atlas.keld-household.08b5e233": {
+      "region": "Orath",
+      "name": "Keld household",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Keld household"
+    },
+    "atlas.harrow-pike.97cfacd4": {
+      "region": "Orath",
+      "name": "Harrow & Pike",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Harrow & Pike"
+    },
+    "atlas.sixth-seat.6e78938b": {
+      "region": "Orath",
+      "name": "Sixth Seat",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sixth Seat"
+    },
+    "atlas.tallow-family-farm.bdb6f3f3": {
+      "region": "Orath",
+      "name": "Tallow family farm",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tallow family farm"
+    },
+    "atlas.old-lime-kilns.1cc60ac7": {
+      "region": "Orath",
+      "name": "Old lime kilns",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old lime kilns"
+    },
+    "atlas.bellmont-trading-house.dc3cf638": {
+      "region": "Orath",
+      "name": "Bellmont Trading House",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Bellmont Trading House"
+    },
+    "atlas.exchange-hall.7d145c92": {
+      "region": "Orath",
+      "name": "Exchange Hall",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Exchange Hall"
+    },
+    "atlas.three-bells-carters-yard.8a83e86b": {
+      "region": "Orath",
+      "name": "Three Bells carters’ yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Three Bells carters’ yard"
+    },
+    "atlas.miregate-sluices.3dfcc914": {
+      "region": "Orath",
+      "name": "Miregate sluices",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Miregate sluices"
+    },
+    "atlas.miregate-mill-and-granary.759e056d": {
+      "region": "Orath",
+      "name": "Miregate mill and granary",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Miregate mill and granary"
+    },
+    "atlas.miregate-private-berth.faec1aac": {
+      "region": "Orath",
+      "name": "Miregate private berth",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Miregate private berth"
+    },
+    "atlas.reedbed-repair-shed.33fe8e94": {
+      "region": "Orath",
+      "name": "Reedbed repair shed",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Reedbed repair shed"
+    },
+    "atlas.southern-spill-arch.8b21c654": {
+      "region": "Orath",
+      "name": "Southern spill arch",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Southern spill arch"
+    },
+    "atlas.north-thorn-roadworks.19af9f30": {
+      "region": "Orath",
+      "name": "North Thorn roadworks",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "North Thorn roadworks"
+    },
+    "atlas.caereth-manor-farm-road.37996040": {
+      "region": "Orath",
+      "name": "Caereth–manor farm road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caereth–manor farm road"
+    },
+    "atlas.orsaven-s-principal-trade-channel.0331d7cf": {
+      "region": "Orath",
+      "name": "Orsaven’s principal trade channel",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven’s principal trade channel"
+    },
+    "atlas.ossent-crownsunder-frontier-crossing.781c9be8": {
+      "region": "Orath",
+      "name": "Ossent–Crownsunder frontier crossing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ossent–Crownsunder frontier crossing"
+    },
+    "atlas.workers-village.f3e2e9f8": {
+      "region": "Orath",
+      "name": "Workers’ village",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Workers’ village"
+    },
+    "atlas.weaver-s-court.8e095949": {
+      "region": "Orath",
+      "name": "Weaver’s Court",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Weaver’s Court"
+    },
+    "atlas.copper-thimble.60a8620c": {
+      "region": "Orath",
+      "name": "Copper Thimble",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Copper Thimble"
+    },
+    "atlas.commercial-exchange.f5a4bd7d": {
+      "region": "Orath",
+      "name": "Commercial exchange",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Commercial exchange"
+    },
+    "atlas.commercial-courier-desk.78b315bc": {
+      "region": "Orath",
+      "name": "Commercial courier desk",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Commercial courier desk"
+    },
+    "atlas.king-s-road-carters.1563bbcd": {
+      "region": "Orath",
+      "name": "King's Road Carters",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "King's Road Carters"
+    },
+    "atlas.nightglass-optics.0eedfd8a": {
+      "region": "Orath",
+      "name": "Nightglass Optics",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Nightglass Optics"
+    },
+    "atlas.courtlock-repairs.479f0094": {
+      "region": "Orath",
+      "name": "Courtlock Repairs",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Courtlock Repairs"
+    },
+    "atlas.copper-dial-watchmaker.01fd3024": {
+      "region": "Orath",
+      "name": "Copper Dial Watchmaker",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Copper Dial Watchmaker"
+    },
+    "atlas.quiet-heel-bootworks.05e1d97e": {
+      "region": "Orath",
+      "name": "Quiet Heel Bootworks",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Quiet Heel Bootworks"
+    },
+    "atlas.lantern-lens.3eb73728": {
+      "region": "Orath",
+      "name": "Lantern & Lens",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lantern & Lens"
+    },
+    "atlas.highspan-scaffold-yard.51dd1164": {
+      "region": "Orath",
+      "name": "Highspan Scaffold Yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Highspan Scaffold Yard"
+    },
+    "atlas.mercy-steps-hospice.2300d664": {
+      "region": "Orath",
+      "name": "Mercy Steps Hospice",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Mercy Steps Hospice"
+    },
+    "atlas.westbank-rigging.5f4c7e36": {
+      "region": "Orath",
+      "name": "Westbank Rigging",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Westbank Rigging"
+    },
+    "atlas.verran-s-river-brokerage.44f1caa6": {
+      "region": "Orath",
+      "name": "Verran’s River Brokerage",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Verran’s River Brokerage"
+    },
+    "atlas.greywall-masonry-consortium.eef83ccb": {
+      "region": "Orath",
+      "name": "Greywall Masonry Consortium",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Greywall Masonry Consortium"
+    },
+    "atlas.crownstep-restoration-atelier.ca570803": {
+      "region": "Orath",
+      "name": "Crownstep Restoration Atelier",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Crownstep Restoration Atelier"
+    },
+    "atlas.westgate-wheelwrights.13106a6d": {
+      "region": "Orath",
+      "name": "Westgate Wheelwrights",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Westgate Wheelwrights"
+    },
+    "atlas.upper-quay-holding-yard.94bc0cf7": {
+      "region": "Orath",
+      "name": "Upper quay holding yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Upper quay holding yard"
+    },
+    "atlas.rethwyn-blackthorn-coach-road.83372ff0": {
+      "region": "Orath",
+      "name": "Rethwyn–Blackthorn coach road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Rethwyn–Blackthorn coach road"
+    },
+    "atlas.old-stone-waystation.da1f8c7f": {
+      "region": "Orath",
+      "name": "Old stone waystation",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old stone waystation"
+    },
+    "atlas.blackthorn-northern-gallery.03313526": {
+      "region": "Orath",
+      "name": "Blackthorn northern gallery",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackthorn northern gallery"
+    },
+    "atlas.blackthorn-eastern-tower.8018b42b": {
+      "region": "Orath",
+      "name": "Blackthorn eastern tower",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Blackthorn eastern tower"
+    },
+    "atlas.veer-s-hollow-turnoff.c26b6807": {
+      "region": "Orath",
+      "name": "Veer’s Hollow turnoff",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Veer’s Hollow turnoff"
+    },
+    "atlas.tarnford-caer-veylan-trade-road.ba0c1ecb": {
+      "region": "Orath",
+      "name": "Tarnford–Caer Veylan Trade Road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tarnford–Caer Veylan Trade Road"
+    },
+    "atlas.western-veyr-commercial-crossing.def4a918": {
+      "region": "Orath",
+      "name": "Western Veyr commercial crossing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western Veyr commercial crossing"
+    },
+    "atlas.tarnford-freight-yard.7c5f3c25": {
+      "region": "Orath",
+      "name": "Tarnford freight yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tarnford freight yard"
+    },
+    "atlas.mill-winch-ropeworks.c26e1ecb": {
+      "region": "Orath",
+      "name": "Mill Winch Ropeworks",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Mill Winch Ropeworks"
+    },
+    "atlas.carrier-s-counter-apothecary.8c6f2358": {
+      "region": "Orath",
+      "name": "Carrier's Counter Apothecary",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Carrier's Counter Apothecary"
+    },
+    "atlas.petition-ink.7fe7e966": {
+      "region": "Orath",
+      "name": "Petition & Ink",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Petition & Ink"
+    },
+    "atlas.limestone-overhang-on-the-tarnford-approach.30154bda": {
+      "region": "Orath",
+      "name": "Limestone overhang on the Tarnford approach",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Limestone overhang on the Tarnford approach"
+    },
+    "atlas.coaching-village-before-the-veyr-border.388ba504": {
+      "region": "Orath",
+      "name": "Coaching village before the Veyr border",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Coaching village before the Veyr border"
+    },
+    "atlas.western-veyr-road-cutting.3f4ce4b0": {
+      "region": "Orath",
+      "name": "Western Veyr road cutting",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western Veyr road cutting"
+    },
+    "atlas.caer-veylan-merchant-quarter.628c3200": {
+      "region": "Orath",
+      "name": "Caer Veylan merchant quarter",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caer Veylan merchant quarter"
+    },
+    "atlas.the-copper-hearth.8ea650d6": {
+      "region": "Orath",
+      "name": "The Copper Hearth",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "The Copper Hearth"
+    },
+    "atlas.freight-exchange.55e245c2": {
+      "region": "Orath",
+      "name": "Freight Exchange",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Freight Exchange"
+    },
+    "atlas.civic-survey-stones.a63e0ed0": {
+      "region": "Orath",
+      "name": "Civic survey stones",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Civic survey stones"
+    },
+    "atlas.garrison-parade-ground.446b2583": {
+      "region": "Orath",
+      "name": "Garrison parade ground",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Garrison parade ground"
+    },
+    "atlas.artisan-and-performance-arcade.9094c8ad": {
+      "region": "Orath",
+      "name": "Artisan and performance arcade",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Artisan and performance arcade"
+    },
+    "atlas.road-fold-luggage.397ce27f": {
+      "region": "Orath",
+      "name": "Road Fold Luggage",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Road Fold Luggage"
+    },
+    "atlas.long-pocket-leatherwork.9c6a1746": {
+      "region": "Orath",
+      "name": "Long Pocket Leatherwork",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Long Pocket Leatherwork"
+    },
+    "atlas.stage-veil-cosmetics.b34b267c": {
+      "region": "Orath",
+      "name": "Stage Veil Cosmetics",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Stage Veil Cosmetics"
+    },
+    "atlas.leaping-hart-jeweler.96646d55": {
+      "region": "Orath",
+      "name": "Leaping Hart Jeweler",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Leaping Hart Jeweler"
+    },
+    "atlas.bright-measure-assayer.067fe602": {
+      "region": "Orath",
+      "name": "Bright Measure Assayer",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Bright Measure Assayer"
+    },
+    "atlas.caer-veylan-eastwatch-road.5c6723e3": {
+      "region": "Orath",
+      "name": "Caer Veylan–Eastwatch road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caer Veylan–Eastwatch road"
+    },
+    "atlas.eastbound-freight-receiving-yard.efa7ec58": {
+      "region": "Orath",
+      "name": "Eastbound freight receiving yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Eastbound freight receiving yard"
+    },
+    "atlas.northern-receiving-road-and-kestrel-service-track.7df74e67": {
+      "region": "Orath",
+      "name": "Northern receiving road and Kestrel service track",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Northern receiving road and Kestrel service track"
+    },
+    "atlas.sedgecross.0808c09a": {
+      "region": "Orath",
+      "name": "Sedgecross",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sedgecross"
+    },
+    "atlas.hedra-tann-s-farm.a2ae2397": {
+      "region": "Orath",
+      "name": "Hedra Tann’s farm",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Hedra Tann’s farm"
+    },
+    "atlas.wooded-coach-turnout-near-kestrel.91477baf": {
+      "region": "Orath",
+      "name": "Wooded coach turnout near Kestrel",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Wooded coach turnout near Kestrel"
+    },
+    "atlas.station-kestrel.ea95df40": {
+      "region": "Orath",
+      "name": "Station Kestrel",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Station Kestrel"
+    },
+    "atlas.service-house-district-outer-loading-area.7b8ba2da": {
+      "region": "Orath",
+      "name": "Service-house district outer loading area",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Service-house district outer loading area"
+    },
+    "atlas.long-cast-rodmaker.a4c581ea": {
+      "region": "Orath",
+      "name": "Long Cast Rodmaker",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Long Cast Rodmaker"
+    },
+    "atlas.quickstep-goldsmith.46546222": {
+      "region": "Orath",
+      "name": "Quickstep Goldsmith",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Quickstep Goldsmith"
+    },
+    "atlas.gilt-thread-repairs.34598734": {
+      "region": "Orath",
+      "name": "Gilt Thread Repairs",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Gilt Thread Repairs"
+    },
+    "atlas.chartered-guildhall-and-courtyard.514dab4e": {
+      "region": "Orath",
+      "name": "Chartered guildhall and courtyard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Chartered guildhall and courtyard"
+    },
+    "atlas.caereth-palace.b8d6680c": {
+      "region": "Orath",
+      "name": "Caereth palace",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caereth palace"
+    },
+    "atlas.caereth-orsaven-coach-road.e42d2317": {
+      "region": "Orath",
+      "name": "Caereth–Orsaven coach road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caereth–Orsaven coach road"
+    },
+    "atlas.shared-war-memorial-and-watering-trough.78ae2e85": {
+      "region": "Orath",
+      "name": "Shared-war memorial and watering trough",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Shared-war memorial and watering trough"
+    },
+    "atlas.orseld-area-frontier-post.3f0991de": {
+      "region": "Orath",
+      "name": "Orseld-area frontier post",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld-area frontier post"
+    },
+    "atlas.ossent-road-market.7f225f78": {
+      "region": "Orath",
+      "name": "Ossent road market",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ossent road market"
+    },
+    "atlas.orsaven-map-room.b9c4f839": {
+      "region": "Orath",
+      "name": "Orsaven map room",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven map room"
+    },
+    "atlas.silverward-crossing.9c173f6f": {
+      "region": "Orath",
+      "name": "Silverward Crossing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Silverward Crossing"
+    },
+    "atlas.abandoned-crown-service-house.f7d6f76e": {
+      "region": "Orath",
+      "name": "Abandoned Crown service house",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Abandoned Crown service house"
+    },
+    "atlas.orsaven-royal-land-records-office.804df959": {
+      "region": "Orath",
+      "name": "Orsaven royal land-records office",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven royal land-records office"
+    },
+    "atlas.royal-palace-of-orsaven.e28e55fa": {
+      "region": "Orath",
+      "name": "Royal Palace of Orsaven",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Royal Palace of Orsaven"
+    },
+    "atlas.orsaven-shipwright-s-yard.02e94a41": {
+      "region": "Orath",
+      "name": "Orsaven shipwright’s yard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven shipwright’s yard"
+    },
+    "atlas.orsaven-passenger-ferry-landing.2bf0bd97": {
+      "region": "Orath",
+      "name": "Orsaven passenger ferry landing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven passenger ferry landing"
+    },
+    "atlas.assessment-landing.9830b5a7": {
+      "region": "Orath",
+      "name": "Assessment landing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Assessment landing"
+    },
+    "atlas.riverside-storehouse-no-1.dd2d87c6": {
+      "region": "Orath",
+      "name": "Riverside Storehouse No. 1",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Riverside Storehouse No. 1"
+    },
+    "atlas.riverside-storehouse-no-2.dc2d8633": {
+      "region": "Orath",
+      "name": "Riverside Storehouse No. 2",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Riverside Storehouse No. 2"
+    },
+    "atlas.uphill-counting-shop.9015d11f": {
+      "region": "Orath",
+      "name": "Uphill counting shop",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Uphill counting shop"
+    },
+    "atlas.house-veldrake-townhouse.b0895cda": {
+      "region": "Orath",
+      "name": "House Veldrake townhouse",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "House Veldrake townhouse"
+    },
+    "atlas.tavosk-s-public-petition-office.3d56b9d3": {
+      "region": "Orath",
+      "name": "Tavosk’s public petition office",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Tavosk’s public petition office"
+    },
+    "atlas.orsaven-silverward-coach-route.0d76caf9": {
+      "region": "Orath",
+      "name": "Orsaven–Silverward coach route",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven–Silverward coach route"
+    },
+    "atlas.silverward-cartway-junction.5b5adde8": {
+      "region": "Orath",
+      "name": "Silverward cartway junction",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Silverward cartway junction"
+    },
+    "atlas.silverward-mine.ccd3c570": {
+      "region": "Orath",
+      "name": "Silverward Mine",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Silverward Mine"
+    },
+    "atlas.limestone-refuge-on-the-silverward-cartway.0e130c8c": {
+      "region": "Orath",
+      "name": "Limestone refuge on the Silverward cartway",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Limestone refuge on the Silverward cartway"
+    },
+    "atlas.marr-household-ferry.1f1cb895": {
+      "region": "Orath",
+      "name": "Marr household ferry",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Marr household ferry"
+    },
+    "atlas.western-road-collection-point.48771ec8": {
+      "region": "Orath",
+      "name": "Western road collection point",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western road collection point"
+    },
+    "atlas.western-customs-tower.bb06281d": {
+      "region": "Orath",
+      "name": "Western customs tower",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Western customs tower"
+    },
+    "atlas.caul-s-mansion.72bf0cd2": {
+      "region": "Orath",
+      "name": "Caul’s Mansion",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caul’s Mansion"
+    },
+    "atlas.stone-cut-on-the-silverward-cartway.e3235d0f": {
+      "region": "Orath",
+      "name": "Stone cut on the Silverward cartway",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Stone cut on the Silverward cartway"
+    },
+    "atlas.workings-beneath-the-silverward-stone-cut.319cc364": {
+      "region": "Orath",
+      "name": "Workings beneath the Silverward stone cut",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Workings beneath the Silverward stone cut"
+    },
+    "atlas.silverward-aqueduct-foot-route.846b7594": {
+      "region": "Orath",
+      "name": "Silverward aqueduct foot route",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Silverward aqueduct foot route"
+    },
+    "atlas.outer-seat-survey.b3df21cc": {
+      "region": "Orath",
+      "name": "Outer seat survey",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Outer seat survey"
+    },
+    "atlas.orsaven-orseld-waystation-road.ad444649": {
+      "region": "Orath",
+      "name": "Orsaven–Orseld waystation road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven–Orseld waystation road"
+    },
+    "atlas.orseld-upland-waystation.15b974c2": {
+      "region": "Orath",
+      "name": "Orseld upland waystation",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld upland waystation"
+    },
+    "atlas.orseld-forward-camp.b8179bdf": {
+      "region": "Orath",
+      "name": "Orseld forward camp",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld forward camp"
+    },
+    "atlas.old-toll-fort-on-the-orseld-supply-road.61e9b455": {
+      "region": "Orath",
+      "name": "Old toll fort on the Orseld supply road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Old toll fort on the Orseld supply road"
+    },
+    "atlas.orseld-field-command.a2e6b68a": {
+      "region": "Orath",
+      "name": "Orseld field command",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld field command"
+    },
+    "atlas.morncombe-cedarstep-hospice-road.87867379": {
+      "region": "Orath",
+      "name": "Morncombe–Cedarstep hospice road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Morncombe–Cedarstep hospice road"
+    },
+    "atlas.cedarstep-larchwater-upland-road.ca4b3e0d": {
+      "region": "Orath",
+      "name": "Cedarstep–Larchwater upland road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Cedarstep–Larchwater upland road"
+    },
+    "atlas.orsaven-morncombe-westbound-road.f0d82fac": {
+      "region": "Orath",
+      "name": "Orsaven–Morncombe westbound road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven–Morncombe westbound road"
+    },
+    "atlas.orseld-road-junction-guard-post.d4b3be67": {
+      "region": "Orath",
+      "name": "Orseld road-junction guard post",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld road-junction guard post"
+    },
+    "atlas.orseld-waystation-toll-fort-route.9965ccbf": {
+      "region": "Orath",
+      "name": "Orseld waystation–toll-fort route",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld waystation–toll-fort route"
+    },
+    "atlas.orseld-toll-fort-field-command-trail.d4f8d56d": {
+      "region": "Orath",
+      "name": "Orseld toll-fort–field-command trail",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orseld toll-fort–field-command trail"
+    },
+    "atlas.frontier-wayhouse-south-of-orseld-command.d31252fe": {
+      "region": "Orath",
+      "name": "Frontier wayhouse south of Orseld command",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Frontier wayhouse south of Orseld command"
+    },
+    "atlas.sabine-okoro-s-concord-office.99eceb0c": {
+      "region": "Orath",
+      "name": "Sabine Okoro's Concord office",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Sabine Okoro's Concord office"
+    },
+    "atlas.orsaven-to-rethwyn-via-miregate.732265b8": {
+      "region": "Orath",
+      "name": "Orsaven to Rethwyn via Miregate",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven to Rethwyn via Miregate"
+    },
+    "atlas.west-common.6bad20f6": {
+      "region": "Orath",
+      "name": "West Common",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "West Common"
+    },
+    "atlas.crown-arrival-chamber.6def1522": {
+      "region": "Orath",
+      "name": "Crown arrival chamber",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Crown arrival chamber"
+    },
+    "atlas.upland-trailhead.348abe90": {
+      "region": "Orath",
+      "name": "Upland trailhead",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Upland trailhead"
+    },
+    "atlas.lost-wayfarer-s-station.3956bb4f": {
+      "region": "Orath",
+      "name": "Lost Wayfarer’s Station",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lost Wayfarer’s Station"
+    },
+    "atlas.wayfarer-western-apron.d3c8137b": {
+      "region": "Orath",
+      "name": "Wayfarer western apron",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Wayfarer western apron"
+    },
+    "atlas.bridge-of-horizons.74518120": {
+      "region": "Orath",
+      "name": "Bridge of Horizons",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Bridge of Horizons"
+    },
+    "atlas.archive-tower.1ccd69c1": {
+      "region": "Orath",
+      "name": "Archive tower",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Archive tower"
+    },
+    "atlas.lower-waterworks.ef1a911e": {
+      "region": "Orath",
+      "name": "Lower waterworks",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Lower waterworks"
+    },
+    "atlas.station-freight-cavern.285395ce": {
+      "region": "Orath",
+      "name": "Station freight cavern",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Station freight cavern"
+    },
+    "atlas.caereth-to-lost-wayfarer-s-station.4407a954": {
+      "region": "Orath",
+      "name": "Caereth to Lost Wayfarer’s Station",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caereth to Lost Wayfarer’s Station"
+    },
+    "atlas.astronomers-fall-observatory.7bbd8ad3": {
+      "region": "Orath",
+      "name": "Astronomers’ Fall observatory",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Astronomers’ Fall observatory"
+    },
+    "atlas.orsaven-crown-arrival-chamber.353d93fc": {
+      "region": "Orath",
+      "name": "Orsaven Crown arrival chamber",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven Crown arrival chamber"
+    },
+    "atlas.briar-lodge.ce9dc60d": {
+      "region": "Orath",
+      "name": "Briar Lodge",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Briar Lodge"
+    },
+    "atlas.caul-s-mansion-to-briar-lodge.ff441904": {
+      "region": "Orath",
+      "name": "Caul’s Mansion to Briar Lodge",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Caul’s Mansion to Briar Lodge"
+    },
+    "atlas.briar-lodge-clearing.ed728020": {
+      "region": "Orath",
+      "name": "Briar Lodge clearing",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Briar Lodge clearing"
+    },
+    "atlas.orsaven-thornmere-western-road.1db988bf": {
+      "region": "Orath",
+      "name": "Orsaven–Thornmere western road",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Orsaven–Thornmere western road"
+    },
+    "atlas.thornmere-survey-collection.9de8a202": {
+      "region": "Orath",
+      "name": "Thornmere survey collection",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Thornmere survey collection"
+    },
+    "atlas.thornmere-to-raukhar-s-rest.8fb6bbb5": {
+      "region": "Orath",
+      "name": "Thornmere to Raukhar’s Rest",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Thornmere to Raukhar’s Rest"
+    },
+    "atlas.northern-ossent-natural-stone-arch.0b11cd54": {
+      "region": "Orath",
+      "name": "Northern Ossent natural stone arch",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Northern Ossent natural stone arch"
+    },
+    "atlas.ilvaran-outer-valley-public-entry.84ab3069": {
+      "region": "Orath",
+      "name": "Ilvaran outer-valley public entry",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Ilvaran outer-valley public entry"
+    },
+    "atlas.wychstone-hold.d944c10a": {
+      "region": "Orsaven hinterland",
+      "name": "Wychstone Hold",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "Wychstone Hold"
+    },
+    "atlas.the-broken-standard.2ce4e8dd": {
+      "region": "Orseld frontier",
+      "name": "The Broken Standard",
+      "visibility": "player_known",
+      "source": "atlas.master",
+      "lookup_exact": "The Broken Standard"
+    }
+  },
+  "notes": "All 329 exact atlas names indexed. Coordinates, parent relationships, status and notes remain in the master; no geometry or pin inferred. Exact case distinguishes Lower Waterworks from Lower waterworks."
+}
