@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-MANUAL-INTEGRATED-P0-D462-20261208-01",
+  "lane": "maintenance",
+  "mode": "manual",
+  "pr_number": 53,
+  "request_sha": "bca42a007ad3a6b507507fed5c630f7f6f93a335",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr53-36cf64e0",
+  "claim_expires_at": "2026-12-08T22:45:00Z",
+  "started_at": "2026-12-08T22:19:03Z",
+  "summary": "Prioritizing existing accepted-play backlog; source-pinned regression and causal-prefix verification in progress.",
+  "phase_commits": {}
+}
