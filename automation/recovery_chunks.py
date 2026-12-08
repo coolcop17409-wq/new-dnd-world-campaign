@@ -11,6 +11,7 @@ import re
 from pathlib import Path
 from automation.recovery_journal import check, digest
 from automation.rng_gate import reject_void, validate_rng
+from automation.recovery_format import normalized_view
 from automation.npc_scheme_review import verify_for_save as check_npc_review
 
 PREFIX="automation/recovery/chunks/"
@@ -74,15 +75,20 @@ def validate_chunk(path,content,expected_digest):
     elif (path != chunk_path(entry) and
           PINNED_STORAGE_PATHS.get(path) != (entry.get("request_id"), expected_digest)):
         raise ValueError("Chunk filename and accepted entry ID mismatch")
-    check({"schema_version":1,"entries":[entry]})
     if digest(entry)!=expected_digest:
         raise ValueError("Immutable chunk digest mismatch; refuse silent edit")
+    entry = normalized_view(path, content)
+    check({"schema_version":1,"entries":[entry]})
     return entry
 
-def make_boundary(entries,request_id,reason):
+def make_boundary(entries,request_id,reason, *, loader=None):
     if not entries or reason not in REASONS or not REQUEST_ID.fullmatch(request_id):
         raise ValueError("A real boundary needs accepted entries, stable ID and valid reason")
-    check({"schema_version":1,"entries":entries})
+    if loader is None:
+        check({"schema_version":1,"entries":entries})
+    else:
+        views = [validate_chunk(manifest_path(e, digest(e)), loader(manifest_path(e, digest(e))), digest(e)) for e in entries]
+        check({"schema_version":1,"entries":views})
     records=[]
     for i,entry in enumerate(entries):
         if i and entries[i-1]["destination_checkpoint"]!=entry["source_checkpoint"]:
