@@ -1,12 +1,13 @@
 {
   "applied_ids": [
-    "EVT-V2-SMOKE-20261208-001"
+    "EVT-V2-SMOKE-20261208-001",
+    "EVT-V2-ADAPTER-SMOKE-20261208-002"
   ],
   "campaign_id": "runtime-smoke",
-  "checkpoint": "SYNTHETIC-AFTER",
-  "last_event_id": "EVT-V2-SMOKE-20261208-001",
+  "checkpoint": "SYNTHETIC-ADAPTER-AFTER",
+  "last_event_id": "EVT-V2-ADAPTER-SMOKE-20261208-002",
   "mode": "synthetic",
-  "revision": 1,
+  "revision": 2,
   "rng_batch_ids": [],
   "schema_version": 1,
   "state": {
@@ -14,7 +15,7 @@
       "fixture": {
         "controller": "dm",
         "hp": {
-          "current": 7,
+          "current": 5,
           "max": 10
         },
         "name": "Test fixture (not campaign)",

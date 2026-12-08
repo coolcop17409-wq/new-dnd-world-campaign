@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "campaign_id": "runtime-smoke",
+  "event_id": "EVT-V2-ADAPTER-SMOKE-20261208-002",
+  "expected_revision": 1,
+  "predecessor": "EVT-V2-SMOKE-20261208-001",
+  "source_checkpoint": "SYNTHETIC-AFTER",
+  "destination_checkpoint": "SYNTHETIC-ADAPTER-AFTER",
+  "clock": {
+    "day": 1,
+    "minute": 0
+  },
+  "scene": {
+    "description": "No campaign entity or event",
+    "id": "synthetic",
+    "location": "test only",
+    "pending": "Synthetic test only",
+    "present": [
+      "fixture"
+    ]
+  },
+  "evidence": "Synthetic adapter test only; not campaign play.",
+  "operations": [
+    {
+      "type": "hp",
+      "actor": "fixture",
+      "before": 7,
+      "after": 5,
+      "amount": 2,
+      "kind": "damage",
+      "evidence": "Synthetic arithmetic only."
+    }
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Synthetic arithmetic fixture."
+  },
+  "player_rolls": []
+}
