@@ -1,0 +1,1300 @@
+{
+  "schema_version": 1,
+  "request_id": "REPAIR-ACCEPTED-PLAY-20261208",
+  "status": "verified_proposal_sync_blocked",
+  "tested_commit": "6a282dbc06733277db1c22d8fffd313134e63ca8",
+  "base_commit": "a93b159ef63bb437d832c2d15ddefd728e9a6300",
+  "verified_at": "2026-12-08T22:34:51.531309+00:00",
+  "pr": 54,
+  "summary": "Eleven historical serialization findings resolved in a review branch; eight raw RNG evidence failures remain. No campaign owner or checkpoint changed.",
+  "tests": [
+    {
+      "command": "python3 -m unittest automation.test_recovery_format automation.test_recovery_storage_path automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_auto_sync_submit automation.test_campaign_jobs automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -q",
+      "exit_code": 0,
+      "result": "153 passed in exact remote-commit detached checkout"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope characters --phase owners",
+      "exit_code": 0,
+      "result": "PASS, existing journal only"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 1,
+      "result": "Existing Day338 posted capital is newer than the saved Day325 checkpoint; Day368 capital also remains posted."
+    },
+    {
+      "command": "make_boundary + compatibility_journal for contiguous source-verified prefix",
+      "exit_code": 0,
+      "result": "260 original records / 319 events pass format, chain, duplicate-ID and RNG-structure checks; no tool execution authentication asserted"
+    }
+  ],
+  "ci": {
+    "immutable_recovery": {
+      "run": 48177683699,
+      "conclusion": "success"
+    },
+    "sync_regression": {
+      "run": 48177683713,
+      "conclusion": "success"
+    },
+    "final_live_play": {
+      "run": 48177683647,
+      "conclusion": "failure",
+      "scope": "unchanged Day338/325 overlay"
+    }
+  },
+  "findings_before": 19,
+  "findings_resolved": 11,
+  "findings_remaining": 8,
+  "remaining": [
+    {
+      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001.json",
+      "blob": "3d711dca62b05ab92fb4061db54a010a3d29a5f3",
+      "digest": "871277100b805e04bf139cc7ff361954d4061059f9522e75927248604c5c61fe",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R3-V-ACTIVE-CAPTAIN-DOWN-GATE-SURRENDER-001",
+      "event_ids": [
+        "D356-ORSELD-CAMP-R2-V-ACTION-SURGE-READY-CAPTAIN-DOWN-001"
+      ],
+      "error": "Invalid RNG generator declaration",
+      "batch_ids": [
+        "893098c0fa81bba19cc9fd1781918f30",
+        "91afcfe2dd306dd2ce61ceeea11180a6",
+        "4c27722cabcb752f6b89695e8a77fe65",
+        "6f25ca9e64484cdc1759a531f050d59d"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001.json",
+      "blob": "272eb3b5b9deb682a69a93da18d8ac95efb9944b",
+      "digest": "51479a53366192ea6052de053bd5606feececbfbfbfc20a738116c32119018ca",
+      "request_id": "PLAY-REC-D356-ORSELD-CAMP-R4-R5-PURSUIT-DEATH-SAVE-CORRECTION-001",
+      "source_checkpoint": "D356-1513-ORSELD-CAMP-R4-V-COVER-THREE-SCOUTS-RETREAT-TWO-SURRENDERED-001",
+      "destination_checkpoint": "D356-1514-ORSELD-CAMP-PURSUIT-ENDED-TWO-SCOUTS-DYING-001",
+      "event_ids": [
+        "D356-ORSELD-CAMP-NPC-DEATH-SAVES-CORRECTION-001",
+        "D356-ORSELD-CAMP-R4-R5-PURSUIT-001"
+      ],
+      "error": "Invalid RNG generator declaration",
+      "batch_ids": [
+        "299456d162592be9122cd7dbb2633a7c",
+        "6bd9ab19c4806126ed4874380acf6e90",
+        "f12cd82d5b63a8923bbd28bc44eb8165",
+        "7155c2561a82334e60330228afc3aeb1",
+        "e75219db48ac9501cd5be375f3bf2f34"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001.json",
+      "blob": "aa7b00e5de5a3171e03991a8cba8747532fac136",
+      "digest": "62fef21f5681be818445a0c29c80bdc524379bc2d454aff922e9dd99997600d5",
+      "request_id": "PLAY-REC-D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001",
+      "source_checkpoint": "D359-1027-ORSELD-DEPOT-OFFICE-RECORDS-AND-KNACK-OPERATIONS-REVEALED-001",
+      "destination_checkpoint": "D359-1040-ORSELD-DEPOT-EVIDENCE-WITHDRAWAL-LOCAL-SUSPICION-001",
+      "event_ids": [
+        "D359-ORSELD-DEPOT-OFFICE-KNOCKOUT-EVIDENCE-WITHDRAWAL-001"
+      ],
+      "error": "Missing raw RNG receipt",
+      "batch_ids": [
+        "a1475e9a1d0a892daa4431cd884b6b74",
+        "7deac1b7f2c5fc26145310c84ec82242"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001.json",
+      "blob": "a723d8aeb90f67628106f7521920bbc403e49333",
+      "digest": "c552a71a5aeffad5e9643b8efacbb97bed1a405aaccaed51588e744f432872c4",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001",
+      "source_checkpoint": "D359-1405-ORSELD-COMMAND-TRAIL-APPROACHING-SCOUT-OBSERVED-001",
+      "destination_checkpoint": "D359-1410-ORSELD-COMMAND-MESSENGER-BOUND-SEARCHED-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-MESSENGER-INTERCEPTED-SEARCHED-BOUND-001"
+      ],
+      "error": "Invalid RNG generator declaration",
+      "batch_ids": [
+        "559ab05a47e77ad0e0b4cf6f27d20685",
+        "ff13162ab6fd7edf856727f62f14c255",
+        "d44d397135ead8971e627c73dd411d15",
+        "da902f3beff1bbfd052fb25f79af2daa"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001.json",
+      "blob": "5e591e8bf126964b43b5fd163880884b656026ec",
+      "digest": "8c4c264850e65c975b34f30b23dcef6995ee261ed60f26a82e20adf33cbb498a",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001",
+      "source_checkpoint": "D359-1635-ORSELD-FIELD-COMMAND-SOLO-RECON-COMPLETE-001",
+      "destination_checkpoint": "D359-1650-ORSELD-COMMAND-WEST-SENTRY-SURRENDERED-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-WEST-SENTRY-RITUAL-AMBUSH-SURRENDER-001"
+      ],
+      "error": "Invalid RNG generator declaration",
+      "batch_ids": [
+        "f4877617262ac9128ea5d42693f2cf27",
+        "1eb6e4d13e01d0bf1712c1308737fc6e",
+        "b8b2f7555963196924e78260f2d64cf6"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001.json",
+      "blob": "c5ea8730ef3f8629632498064eaf13d3fac1e6d6",
+      "digest": "3c1ed5b11f058c63b8e591179979e4a004ab94a142fa13d061c659007c174867",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001",
+      "source_checkpoint": "D359-1651-ORSELD-COMMAND-WEST-SENTRY-BOUND-CONCEALED-001",
+      "destination_checkpoint": "D359-1703-ORSELD-COMMAND-BARRACKS-TWO-GUARDS-SECURED-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-BARRACKS-RITUAL-AMBUSH-SECURED-001"
+      ],
+      "error": "Invalid RNG generator declaration",
+      "batch_ids": [
+        "563fb8b748742691dc6d1eebdfdfa314",
+        "359ed9a8db6826b858e2d439f00556f8",
+        "932034a07505025af9da0edb18a52023"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D359/PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001.json",
+      "blob": "aca87d7c18bd5872f65db2316435a1ea480aff9c",
+      "digest": "178974898f84a5fedf0a32274c52e581bb0ce6c088d207ebdc37be0b40c09abc",
+      "request_id": "PLAY-REC-D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001",
+      "source_checkpoint": "D359-1705-ORSELD-COMMAND-THREE-CAPTIVES-CONSOLIDATED-001",
+      "destination_checkpoint": "D359-1729-ORSELD-COMMAND-HUT-R2-V-ACTIVE-THREE-ENEMIES-001",
+      "event_ids": [
+        "D359-ORSELD-COMMAND-MAST-SCOUT-AND-HUT-ASSAULT-R1-001"
+      ],
+      "error": "Missing raw RNG receipt",
+      "batch_ids": [
+        "2b2fc8d6da6823689f1c1382a8e7a477",
+        "d044805dfcafc61de2efbabe4d997349",
+        "588bb31a703576ced3d7511341b78d06",
+        "ed4addb64b7fd4cdd1283db9c18a7891",
+        "78b4349ac3d1ad430a93af19dd249aa0",
+        "3444960b10c7a7c474c2c112368f2da0",
+        "37b9167934a7c5aeece6e601d5c38950"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    },
+    {
+      "path": "automation/recovery/chunks/D367/PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001.json",
+      "blob": "0dc371f0ca6e2c2b4074860bdc92845e3fb543c6",
+      "digest": "5b207840f9656ac743ac2fcb12c79ca2323df4cd92a65a681eb54704a6e94cb6",
+      "request_id": "PLAY-REC-D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001",
+      "source_checkpoint": "D362-1150-ORSELD-COMMAND-ESCORT-ARRIVED-EIGHT-PRISONERS-HANDED-OVER-001",
+      "destination_checkpoint": "D367-0940-ORSAVEN-RETURN-ARRIVAL-001",
+      "event_ids": [
+        "D362-367-ORSELD-WITHDRAWAL-ORSAVEN-RETURN-001"
+      ],
+      "error": "Invalid RNG generator declaration",
+      "batch_ids": [
+        "10f5a5303cdbb1fdab92e680b290a078",
+        "6c9e38cbdd7d2e61321876c6cc1e480f",
+        "efafdef2b61da26083ad1bfcec4d5152",
+        "5220fe13614bf27f65745a35b0338086"
+      ],
+      "needed": "Original executed receipt for each named batch, including generator, die sizes, labels and ordered raw faces. Preserve unused/voided-roll annotations. Narration is retained but is not converted into an authenticated raw tool receipt."
+    }
+  ],
+  "preserved": {
+    "original_files": 681,
+    "original_chunks_changed": [],
+    "gameplay_owner_changes": [],
+    "checkpoint_changed": false,
+    "new_rolls": 0,
+    "new_events": 0,
+    "applied_event_ids": []
+  },
+  "accepted_chain": {
+    "originals": 562,
+    "events": 794,
+    "destination": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "retired_ids": [
+      "PLAY-REC-D371-ORSAVEN-BOAT-TRAVEL-CORRECTION-MERET-CARRIER-OFFER-001",
+      "PLAY-REC-D371-ORSAVEN-OWN-BARGE-PICKUP-SELECTED-001",
+      "PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001",
+      "PLAY-REC-D435-FARM-CAMP-V-IDENTIFIES-LORD-CAPTAIN-EXPLAINS-LEVY-CLAIM-001"
+    ],
+    "retirement_authority": "Existing explicit accepted corrections and maintenance receipt; no new retirement"
+  },
+  "prefix": {
+    "originals": 260,
+    "events": 319,
+    "destination": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
+    "boundary_not_published": true,
+    "journal_not_published": true,
+    "candidate_manifest": {
+      "schema_version": 2,
+      "ready": true,
+      "request_id": "PLAY-D325-356-VERIFIED-PREFIX-20261208-001",
+      "reason": "explicit_sync",
+      "source_checkpoint": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
+      "destination_checkpoint": "D356-1513-ORSELD-CAMP-R2-V-ACTIVE-19HP-001",
+      "last_recovery_id": "PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001",
+      "records": [
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D325-326-COPPER-HART-LONG-REST-001.json",
+          "digest": "88470d5c06511e9aa0e18d6c54da66999621307cc24463c02986afae8d9296cb"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-TITLE-INQUIRY-001.json",
+          "digest": "5389a392211751b0459dd187614a13b1f1be9bf5bff839da08df960802935ed8"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-ACQUISITION-OPTIONS-001.json",
+          "digest": "bb9c2f596c3da19d7bd40e000f999d3cef46810bcf92be925aec52801847ed6e"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-CROSSING-RECOVERY-GRANT-TERMS-OFFERED-001.json",
+          "digest": "d6dbe0b56578117771541a4ea5d621eb1a37e3b385dd2b7409e46f0d103edffd"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-VAISHNAVI-CROSSING-CONDITIONAL-GRANT-ACCEPTED-001.json",
+          "digest": "73af819f3c1d911a9d255545dd5e148113f4e0c2b4fb78b9c24d9eb346145cc0"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-ROYAL-COUNCILLOR-EXPLORATORY-AUDIENCE-001.json",
+          "digest": "045c3330c08c3645d583b47b26178e08d93f9ba2981e87bcbe7148664f89b03c"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-ORSAVEN-V-PRESENTS-KESTREL-COOPERATION-PROPOSAL-001.json",
+          "digest": "99bbac0540c1dbfaaacbd8a4ff3c1dab0ceee0b8e85f8f784dcfaa2e732b7426"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-OSSENT-COUNCILLOR-RECIPROCAL-SAFEGUARDS-DISCUSSION-001.json",
+          "digest": "dc66e0c176be00f32bf291aea16ce03450740032d7ec2846551259691a61920b"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-AUTHORIZES-OSSENT-KESTREL-CONFIDENTIAL-COPIES-001.json",
+          "digest": "28027cc9f195eceba13d0f847da48314fc42373d4eee4c1aab6b4e7ab0e810c1"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-COUNCILLOR-HANDSHAKE-AUDIENCE-CLOSED-001.json",
+          "digest": "2a5a0600717b20ad8c2a0e4f5206f0ea404d80db7c8837caf48e8f3ac231ffc0"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRYMENS-SHARE-BOATYARD-GUARANTEE-REVEALED-001.json",
+          "digest": "718cd93499715aabbce7c6b9b1b7bcec02dcb88757a45747db02615090b1b394"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-SKIFF-HELP-OCHRE-JELLY-APPROACH-001.json",
+          "digest": "10854168dde0938fc3e2a04d26fe6db7c814abc0ac159ebe27e6ca09e6496879"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-CIRREN-OCHRE-JELLY-NATURE-IDENTIFICATION-001.json",
+          "digest": "641c843a50b426a513bc96dc9917c89d26dfad42ced2c3278e86af366db85840"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-OCHRE-JELLY-ROUND1-001.json",
+          "digest": "54b64887d9ab93ff3545fb26ee745887305f6d3b9d69ff87d71779067533f136"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-JELLY-DEFEATED-SKIFF-FREED-001.json",
+          "digest": "52ab003a8c0b281907b21e8d66aa138444ddd1ea343b296f9a85c879ad5d4846"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-MIREGATE-PROSPECTIVE-WORK-DISCUSSION-001.json",
+          "digest": "76bc0163a166902eb8c59085026a0f4d98922783d3c32ab8240a5cfa514ab2ce"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-BOATYARD-MERET-WORK-REFERRAL-001.json",
+          "digest": "6bc85d2d9c86412d60279354a9b11e0421109ac829b869ee0f7642acbc17198a"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-PAYMASTER-RETAINED-SHARE-REVEALED-001.json",
+          "digest": "a2b5ec99b20f613b72823478ff06a166994d61e9a6bc096811d12e7aa343b82f"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-COXSWAIN-PRIVATE-FREIGHT-DISCLOSURE-001.json",
+          "digest": "12792ae170ed20ef3f7e67d6a2c67ad236afbf918a7aca8739c3d3221e6bd688"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-COXSWAIN-PUBLIC-OBSERVATION-OPENING-001.json",
+          "digest": "2bb7e6dd49e48dbe1e7659b5d0826e92514573038a4406a0fedf3f857698893d"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-QUIET-TAIL-STOREHOUSE1-001.json",
+          "digest": "8d8679fd255f51d260dcb8de6598a618971d23eeda9c25dc3b24020fd2e301c0"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-CARGO-STOREHOUSE2-SALE-OBSERVED-001.json",
+          "digest": "058f2698e956f18f07e69a9a7a13c0d330e116c694d6ed71de79842e965d267a"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-SLEIGHT-PENDING-KNACK-001.json",
+          "digest": "3822be1829df7ad3b6211f9706b212a5997e2bfcb8d9e2fc488e7133207e9b2d"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-FERRY-INVOICE-PAST-LIFE-SUCCESS-001.json",
+          "digest": "3d2ca8a82be91692bdf8b01e845b48d8959312c929e3acdd49ec3249c687108d"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-RETURN-STOREHOUSE1-ACCOUNT-OFFICE-PENDING-001.json",
+          "digest": "e948f545f4c82f5c5ccb6f9f720f34f7b73801b06d133e42438481d1b0913c32"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-FERRY-STOREHOUSE1-REAR-APPROACH-SCOUTED-001.json",
+          "digest": "d23edd200ee11053caa086dbbcb3806f7d00d6bb2517accf23df92a0c1a8b5e0"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE-WHISPERS-REAR-LOCK-OPENED-001.json",
+          "digest": "df56332ed0b139ad7c2782ba1feabf26761b87d1195bc8ae0b3044d059c27824"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-REAR-ENTRY-INSPECTION-FEE-CLUE-001.json",
+          "digest": "3612bf2199d9f94e58b5c2f2a90a0de49f205cd7056ad68ad43608b888514eb1"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-DISTRACTION-KNACK-PENDING-001.json",
+          "digest": "71e4f3e7134abef9783bee193a06c934a5da1cc6d4d293562b41e91a5e23549c"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-DISTRACTION-KNACK-SUCCESS-001.json",
+          "digest": "3aa29ecc3d44a9cd950b6b6a980d93974fd247d4a40bd0beaad7e1d670b41fbb"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-PROTECTION-PAYMENT-PAPERS-READ-001.json",
+          "digest": "7680ba42bb9f914e5bb8f300a8abf02daaf7da3fa07fb54f8a2120225cdb9b6d"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-SEALED-ACKNOWLEDGEMENT-TAKEN-001.json",
+          "digest": "f8fc6c5e582e0843ce6c888a4f4af5f5d60b4ccef1dc6df483ff878b49bc0fbd"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-LOADING-AREA-STEALTH-KNACK-PENDING-001.json",
+          "digest": "bb617997211e23b30b36583864fed599a61cb7b121409d537dfe45afeb7bb99c"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE1-LOADING-AREA-KNACK-SUCCESS-001.json",
+          "digest": "b32e41bb3cf5cdc8fe83682d7352ad2b0d7e879cc629e31c9acc811029f649c1"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-STOREHOUSE1-WORK-CLOTHING-OBSERVED-001.json",
+          "digest": "453d4e35f2afab40c0a8e4cd3ec6d48d2de3d4d931115ca550743b5b573a0e66"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-TALLY-CLERK-DISGUISED-INQUIRY-KNACK-PENDING-001.json",
+          "digest": "3d0b7cb18851166efd50215ad646e64f0d9af2a7e7d6af920e6b420760a38699"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-TALLY-CLERK-KNACK-BROKER-REFERENCE-001.json",
+          "digest": "72469f85e1a7aa0c6087c7579934061f8cabcc280e9679e38040160773bd079d"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-TALLY-CLERK-DELEGATE-DELIVERY-INSTRUCTIONS-001.json",
+          "digest": "e40cf1643999012024081c076572d4d4ea2b7437454c5eae34c101fcb02626f2"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-STOREHOUSE-EXIT-BROKER-CONTACT-001.json",
+          "digest": "d9e2e8110f2dc0e6e88625ca0076a9f76a621bf272cbd97b5d9448fc30134859"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-BROKER-DELEGATE-IDENTITY-REVEALED-001.json",
+          "digest": "93abfb3394be47056aa607a8cbc1bb5cadb4b03b575a40e8c836d0c58da2cb70"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-RETAINS-TAVOSK-ACKNOWLEDGEMENT-001.json",
+          "digest": "e8677a6c552db2090bf6e9e62fc82e282cc9fdf59367bc108675ece08193c3f2"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-BROKER-EXIT-TAVOSK-BRIEF-001.json",
+          "digest": "2226802b357e6b5e57c8a591df3f9a3410aad763dd46b1f390f52c34a0edbdc7"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-BROKER-OFFICE-AFTER-HOURS-ENTRY-001.json",
+          "digest": "58c4080d5448dd54795b3800fe2c5f9275901854b9eae0f9e248a29166a54b88"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-BROKER-OFFICE-LOT27-HOUSEHOLD-PAPERS-READ-001.json",
+          "digest": "53202826a47a394a741e18a771e9ce75e59df6509113b4b5bef4b7f9625d916a"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-RELAYS-HOUSEHOLD-EVIDENCE-CIRREN-ADVICE-001.json",
+          "digest": "8e0ed5d7ef6f4160ab19e9fa4c1dfa29e302dfc2b6c1089290ebf3f36daf1acb"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-BROKER-OFFICE-NOTES-L9-INDEX-CHECK-PENDING-001.json",
+          "digest": "c1f5025aa0031cf174e658f84e8addfd31caed9453ad649c2121ce3c9556ae12"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-L9-TACTICAL-ASSESSMENT-HOUSE-VELDRAKE-IDENTIFIED-001.json",
+          "digest": "59c373b2f54a00c12f7d69a2fefbf70309b17f7d667d4cf6b2c5f364aa50b88c"
+        },
+        {
+          "path": "automation/recovery/chunks/D326/PLAY-REC-D326-V-BROKER-OFFICE-EXIT-VELDRAKE-BRIEF-001.json",
+          "digest": "637f4a6823aca9cae7e19ddcb8031347ca1247307ba84146dc89dc8832bd006a"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D326-327-COPPER-HART-OVERNIGHT-REST-001.json",
+          "digest": "ac4594658c55c30c86b4982779422a119a26d8a240511207fc08bd067bbb9e22"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-DESEN-FERRY-EVIDENCE-PRESENTED-001.json",
+          "digest": "20b6ece0aca8893d152aeefdb9742dccb8340dc7f19440a4672e18efeb47b706"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-DESEN-EVIDENCE-RECEIPT-INVESTIGATION-ADVICE-001.json",
+          "digest": "be4caf060d4db4b70b2125db7b5c2c7cd745eb17c25147a1290441beb5b30961"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-EXCHANGE-TAVOSK-VELDRAKE-PUBLIC-RESEARCH-001.json",
+          "digest": "2a3571999939724033a33685076d54bca400297d71437ed9a36525442b6f2df2"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-VELDRAKE-SOCIAL-VISIT-HALVESSA-INTRODUCED-001.json",
+          "digest": "85393a5842d7343e6f72c90762037668627d78ed0fea0a493501b0687de5dbca"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-VELDRAKE-HALVESSA-TAVOSK-COMMERCIAL-DISCUSSION-001.json",
+          "digest": "a920cb5183f7fa1f054877fe5b78a6997e64e440d53c44bfdb3195a9e99bc532"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-TAVOSK-INFLUENCE-AND-REMIT-001.json",
+          "digest": "6fee155aa2c5458a599f699f4f658c2a85162217e868186692602a18078d5cd7"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-HALVESSA-VEILED-PROBE-KNACK-PENDING-001.json",
+          "digest": "0441d6c7165d95c41f1d9903c7b2d625d31fc9123aebd2e7457916bcb5341d33"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-VEILED-PROBE-FINAL-FAILURE-001.json",
+          "digest": "86d5670ad45e07b1b4681f2b4ea0ef3ec9567e68f7d55bd4b9a2845f4b6ac7f7"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-HALVESSA-VEILED-PROBE-PARTY-HELP-CORRECTION-001.json",
+          "digest": "64297c9870302c99f84599fe92464c55de5795cf1b0717468434c226671b4a16"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-ACCEPTS-HALVESSA-TAVOSK-INTRODUCTION-001.json",
+          "digest": "08bba4c5ed34d8f87e6480f6f844f3193f1c10b4fe68fcddf17fe50e2890b532"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-REGROUPS-COMPANIONS-HALVESSA-ADMISSION-001.json",
+          "digest": "8787d241c7877e386bc6814dc2acedac05061a9889fa323188b78c38aea41fd5"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-REPORTS-HALVESSA-ADMISSION-DESEN-001.json",
+          "digest": "48e0aa7c095b6b9c16709debb72e4187d80ab73025655c5c987e7ff266902015"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-PARTY-STRATEGIZES-SALLOW-MEETING-001.json",
+          "digest": "8ebfba1d4cee0b4446fa7c82fdb4b04dd9fadd58c827270552cd811ea8f3a801"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-SALLOW-APPOINTMENT-OPENING-001.json",
+          "digest": "66e0936eb9e055d1ae7326aa52ac625cc90ac3e6d99c3854793713bf82c3e40a"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-SALLOW-COMMERCIAL-PROBE-REFERRAL-001.json",
+          "digest": "06a467ba3ea4647796d941994e95ac7e31801c284a8932b8083c389a20e9c7a1"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-SALLOW-OTHER-TRADE-CONTACTS-HARTHVALE-001.json",
+          "digest": "f9bd8654caf913faeadf6f6435a8bf1e220d07ecf0005cb7a197a5ff2fbd1d3d"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-ACCEPTS-SALLOW-HARTHVALE-INTRODUCTION-001.json",
+          "digest": "8affd05dc5ee3d5cc32997e8e2b59fb9dcac00db8e350f66193602169939d1d7"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-DESIGNATES-COPPER-HART-HARTHVALE-REPLY-001.json",
+          "digest": "898e4fe279e87f7051b50588ce17a867977b8527f5b975c9cfb171b2b906f052"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-PETITION-OFFICE-AUDIENCE-OPENING-001.json",
+          "digest": "1a9817760e92c76128ff72132df6710859464646d9771cffbd9ef658a5f07a48"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-BELOW-RULES-PROBE-KNACK-PENDING-001.json",
+          "digest": "bf0f8489f0f2378d4b88c57a50ca65ec9c22d9155270db93d68206c85c2cec4e"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-BELOW-RULES-PROBE-ENHANCEMENTS-PARTIAL-SUCCESS-001.json",
+          "digest": "f8737949bd48f153e5372b55d1f0db2aef95a0ca10bdb4d4053e5b874b2cba82"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-RIVER-HOLDINGS-INITIAL-FEE-OFFER-001.json",
+          "digest": "68de8450367d4fc0ae86362a59aa0c6e4224c366ff1da213f444fed43ebc9fa8"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-INITIAL-FEE-AGREEABLE-PAYMENT-PENDING-001.json",
+          "digest": "3259925abb6c65be5555c0ee4718112e8b75ed6b3bb201968a05d06dd3a72058"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-COMMISSIONS-TAVOSK-FIRST-NOTICE-6GP-001.json",
+          "digest": "2b3ef253583537be6b764e988fb46362ca30b8e9fa937fab00c6a2d2a951b67b"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-NOTICE-COPPER-HART-DELIVERY-001.json",
+          "digest": "fdfc0218c694b63e80003436597fe939112feb70412506a474dac61942ee8d16"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-TAVOSK-UNDERGROUND-GOODS-INQUIRY-001.json",
+          "digest": "ec74cbb973a4914752112616bad4c7af0e8f2d2c5b04fd27a0824bb366a4023f"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-TAVOSK-UNDOCUMENTED-CARGO-ROLE-LIMITS-001.json",
+          "digest": "25ec45e3205770265a006065e8f8af710ec2a2c31f62a24b4b35a0abcc8df6a6"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-REGROUPS-AFTER-TAVOSK-ASSESSMENT-001.json",
+          "digest": "a20225b9dd5ca7f3789fd3c418d7c01f4f759e78eaf2a9c292efb1d2bf95558c"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-PARTY-ADVISES-HARTHVALE-APPROACH-001.json",
+          "digest": "5d02d7f47a7085e774135db020435346827a4327b87875590c95278344ced477"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-BRIEFS-DESEN-SALLOW-TAVOSK-HARTHVALE-001.json",
+          "digest": "cfb24270b990a76332249e4c0fde4073fc79c4f0d4bcb18aaa2e8617d2517510"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-ASKS-DESEN-HARTHVALE-NEXT-STEP-001.json",
+          "digest": "c7dbf693046b31c1f4ff7812b98adb39193c2b8eb5763b3d911f34b3c5260c17"
+        },
+        {
+          "path": "automation/recovery/chunks/D327/PLAY-REC-D327-V-CHECKS-OSSENT-CROWN-COOPERATION-REVIEW-001.json",
+          "digest": "16330782f37b4071168f44aece69dd5bcf829a2acea6aed2bd6f6932d56c15a8"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D327-328-COPPER-HART-OVERNIGHT-HARTHVALE-INVITATION-001.json",
+          "digest": "47d4e8e8f56bc303fb80a75b2e97b5dffd77538db388e8408f7a988d04baceeb"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-PARTY-PREPARATION-HARTHVALE-MEETING-001.json",
+          "digest": "4af4a11061bf7d4a65bcac38cfaef7bae0d8f70d3c176bbd78b51c5cd3167b8b"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-V-WAITS-HARTHVALE-INTRODUCTION-OPENING-001.json",
+          "digest": "ccfc1f4e41c83d6d28850e95ec999915403ed92789fb78439b69171523f27b1d"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-RIVER-PARTNERSHIP-PROBE-SUCCESS-001.json",
+          "digest": "7bc02ae596c96e76e68bfcd21363deec84a732ea1108110c4f77df864a49a951"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-V-HARTHVALE-PARTNERSHIP-EXCLUSIVITY-DISCUSSION-001.json",
+          "digest": "8b0b19978668d00ac34bf72e883586d78bcb7441a45e05c117ace33d69d8ef71"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-PROVISIONAL-PARTNERSHIP-TERMS-001.json",
+          "digest": "1551b8958983488ae391f43ff9d1cd4177415504222b9359f8c4ce87e6d90cef"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-ACCOUNTS-REVIEW-OPENING-001.json",
+          "digest": "6f912bb242b19791e80a3d6dac00cfa7a4948ec93ee9d9ffa0dc2d3b0e81e15b"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-DETAILED-PARTNERSHIP-DUE-DILIGENCE-001.json",
+          "digest": "b5ae98473756aca67031ac5ae9913d412259e68883f0b96d3cbb089b5f0394b6"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-PROHIBITED-GOODS-SCOPE-QUESTION-001.json",
+          "digest": "5a9176f83bec7189e3554d07e3483bb173086ba66491f3de4488083e9c459f85"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-BUSINESS-SCOPE-ACKNOWLEDGED-001.json",
+          "digest": "9d3cdfe418d933876408357803c90ee6f757b94f072f99b039c5f5b0b285effd"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-OBLIGATIONS-KEEPER-EXIT-STAKE-DISCLOSED-001.json",
+          "digest": "a27afaffa9728eb7b972d0378bec9887317f725b516e846b6966cd29624cd593"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-HARTHVALE-PARTNERSHIP-NEGOTIATION-TERMS-PENDING-001.json",
+          "digest": "455373bf5a772affeae77247f7c3ec5ebc0753cb133d128d3eb8f301a4d17c15"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-CIRREN-PRIVATE-PARTNERSHIP-COUNSEL-001.json",
+          "digest": "0fed49929a3274fe8c3e2d88e08835c1b7b7e7f73a26d949a46f520544afd159"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-V-DEFERS-HARTHVALE-PARTNERSHIP-FOR-ADVISERS-001.json",
+          "digest": "a1bf29d9faf8e839afed440951ac69671958e07476beaafbfb9aa39d95d4f516"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-V-BRIEFS-DESEN-HARTHVALE-ASSOCIATION-001.json",
+          "digest": "f4e89d0edc1859680c77982e687ecb3a537b96782a355bd44d34c782f789cc54"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-DESEN-SORNELL-DISCREET-CONTACT-ASSURANCES-PENDING-001.json",
+          "digest": "3774d2865f39c79c87a9129a8399455d395adac77aceca91782334a8e7a2d595"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-SORNELL-ACCEPTS-LIMITED-ASSURANCES-INTERVIEW-OPENING-001.json",
+          "digest": "67fff45313e6e2ca75d2f2aacd8fc028dd7a3bb7f820a3bf5e71c62a30662239"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-V-SORNELL-COOPERATION-APPEAL-KNACK-PENDING-001.json",
+          "digest": "55c14fe45782c624d7fb8d9b07849451efe2c323507b2c1c549d110dedb05011"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-SORNELL-COMMANDING-PRESENCE-COOPERATION-SUCCESS-001.json",
+          "digest": "11f4be669ae84a4ebfc7e4207a7d5015371436452e03edf3dcf46fa83a55f08c"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-DESEN-SORNELL-WORKER-SAFETY-CLOSING-001.json",
+          "digest": "3764fdaa08defbbe50ea0004b53493ae21f097ca27e285dfc2e6b26e0d119c86"
+        },
+        {
+          "path": "automation/recovery/chunks/D328/PLAY-REC-D328-330-COPPER-HART-LONGREST-WESTERN-CROSSING-JOURNEY-NIGHT-ENCOUNTER-001.json",
+          "digest": "9d097c7ceb18337b46c8150e5d7e7ce9ebdce61dfd7410087ef765a205eede11"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-V-HAILS-ARMED-CAPTIVE-ESCORT-001.json",
+          "digest": "61b20d015c118ec0309a36ce0eb81220c6859572a2dae02c14bb88677f73dfd6"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-CIRREN-INSIGHT-AND-ESCORT-JUSTIFICATION-001.json",
+          "digest": "f837936ed500b46f77daff32d2ee15cef810f6c441073e302c6b4411f4f831f8"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-V-QUESTIONS-ESCORT-PRIVATE-AUTHORITY-001.json",
+          "digest": "f6783b97aebecf265751b2a184c46c3a55edea3e7fdc557ef4fde50bcb21f377"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-V-INSIGHT-ESCORT-CREDIBILITY-SUCCESS-001.json",
+          "digest": "0c358f0a42c0a50e3495be3de671e85d1c19dcc01d0a549d9c405837ff7e04a8"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-V-INTIMIDATES-ABDUCTORS-CAPTIVES-RELEASED-001.json",
+          "digest": "f5221f49411d6fd236985e70126bb2f19fa2e298615ad99630d32fe3df46d053"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-CAPTIVE-RESCUE-PARTY-ACCOUNTABILITY-DISCUSSION-001.json",
+          "digest": "818f4d4c56c7a667f7c39a68a29c67f61332587aa7822f21625791493df0d51f"
+        },
+        {
+          "path": "automation/recovery/chunks/D330/PLAY-REC-D330-CAPTIVES-SAFE-LOCAL-CONSTABLE-REPORT-001.json",
+          "digest": "b0f67a3e5a430a631634b3d68cef729b5a5cedb0065a185d5b4cfb4cbaaf9afb"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HILL-TRACK-REST-TRAVEL-GNOLL-HUNTERS-SIGHTED-001.json",
+          "digest": "a09796cee2f7c181fd8b888642c58f207b276e282a428b207777cb177279b34f"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-PLAYER-REDRAW-DOLGAUNT-DOLGRIM-HUNT-001.json",
+          "digest": "bd20148f195261c7ce5eef9495f42a1d849a1b65501e2b4a192ee5d9a032f2af"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-CIRREN-ABERRANT-HUNTERS-RECOGNITION-001.json",
+          "digest": "afc77c14ea2349b61194ca428947bd9a47a2b8b7d7b1e1298fd91ef7da634bac"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-INITIATIVE-R1-V-TURN-001.json",
+          "digest": "af6d66ff1d8c300f8c17f58827858a1d698b6ed4d256076ec70a4c692a71060c"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-R1-READY-R2-VICTORY-001.json",
+          "digest": "8b6a8b41dad8867f7d55749c7848b55885a4e9e23b5ab2ab146564812a30ae35"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-ABERRANT-HUNTERS-SHALLOW-REFUGE-INSPECTION-001.json",
+          "digest": "f212a393d0a0acdd164d7688affca03ccbafb0435fe63aca039c8fdf663322da"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-WESTERN-CROSSING-ARRIVAL-FERRIER-CONTACT-001.json",
+          "digest": "fe40a07915a5320254cdd508935e7c9d9836d2ef717d6965ad077e484275486c"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-FERRIER-OWNERSHIP-INTRODUCTION-001.json",
+          "digest": "5232d4cd032b3ee94cc0b74639502cd61de72eb673d3b4f522ac3db09968d73f"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-NEIGHBORLY-REASSURANCE-001.json",
+          "digest": "6ba56f9fd2b1ac4ffc97b79a29c0784ed870fb963d9f393e651dbfda04b7c82c"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-GUIDES-TO-SERVICE-HOUSE-STAIR-001.json",
+          "digest": "31c1edf70f749fb7199661e3042ec91df813c590857307c383b53fa1137c32c9"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-LOCAL-GUIDANCE-RECEIVING-THRESHOLD-001.json",
+          "digest": "b4f64692d976a4cf0dace92c31fbeeb717fc390debc150a52dbccfa404b57128"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-INVOKES-SEVENTH-SEAT-CUSTODIAN-RESPONSE-001.json",
+          "digest": "80289be27cf88f9496e0dc058c146667cbeaf25b4fab31f2a609950de288c676"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-NAMES-VAISHNAVI-CUSTODIAN-QUESTIONS-PURPOSE-001.json",
+          "digest": "64a7d8d0338dc3a3324525c280bcd9fa42e33f4f45753764c10eeae74e72b088"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-CUSTODIAN-DESCRIBES-ANCIENT-CHARGE-001.json",
+          "digest": "1660bf338757912fed53ab9d0528780bdb1ee194073ab8b11fc5a4d27a60696e"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-CUSTODIAN-OPENS-DOOR-INSPECTS-V-001.json",
+          "digest": "70e0370f13e870097e4cec6b71f2576783dcdebfe3f85f3ccdefbddc08047ed1"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SILVER-SWORD-WARDER-ARMED-ENTRY-PERSUASION-001.json",
+          "digest": "b5bfc573c4de7ef49d292b803ce45d27687b5ccfec545b21e4248f2d74c44730"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-ARMED-ENTRY-RECEIVING-HALL-OBSERVATION-001.json",
+          "digest": "7ed2ec75067d474dc34fda2f1069b6e8ad6610221c7b962c1b9e86df3014d70d"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SEEKS-RECORDS-RESPONSIBILITY-AND-DANGER-EXPLANATION-001.json",
+          "digest": "4312e25c36b9ba65661a6fa50b14870817736409ae435b0f297e4a53816f2e62"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-V-SUGGESTS-VOLUNTARY-WARDER-SERVICE-001.json",
+          "digest": "073bbf2fcf06bcece79cc994e603b7a52b9841dfebf5b641ef90777320c1f9a6"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-FIRST-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001.json",
+          "digest": "bc6a88fc00ad8b81a1753184d82631e9305ba05e4e72dcc6709b74597ae86a7f"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-FIRST-WARDER-LEADS-GALLERY-SECOND-CONTACT-001.json",
+          "digest": "c3b65671d910a24e5122fb79de1ee7666bab6e110e75e34a55c05dca45c2a9d4"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-SECOND-WARDER-ACCEPTS-PROVISIONAL-GUARDIAN-DUTY-001.json",
+          "digest": "dd4e507c64ed8837870e25e75b7f8c31a68f2e263973ecda69b81b3dfd7985ba"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-SERVICE-HOUSE-PRELIMINARY-CONDITION-EXPLANATION-001.json",
+          "digest": "0a3c2c6ea293243797759fa857ac18758c183f21a743b2d31081a09102366c8a"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-WARDERS-CONSENT-NEIGHBOR-INTRODUCTION-001.json",
+          "digest": "03ea40005f3c2c12e8422cbf4db858a71ef366fbf437a1c2552211459dceb1ad"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-MARR-HOUSEHOLD-GUARDIAN-INTRODUCTION-001.json",
+          "digest": "24999cae35a924e7ad56cb971268d696ae30237edf106a1a2b3517bda58fb1c0"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-WARDERS-NEIGHBORS-DANGER-BRIEFING-001.json",
+          "digest": "15a120c85a4042d12a82f3468b3c285990e97f8ffea1604b7805c82b6a4e3438"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-DRAINAGE-INSPECTION-SAFE-OPERATING-PLAN-001.json",
+          "digest": "196af0407d8fbc09c40172e69175c7bf728608a3aaacc4326ed9203f9a3328a0"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-SERVICE-HOUSE-RELIEF-CLEARED-LOWER-CHAMBER-DRAINED-001.json",
+          "digest": "102000c04253d689763fdf168759fecb4410d3adbf7389273fbd99eb62a1b969"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-LOWER-ARCHIVE-INSPECTED-ANCESTRAL-BEARING-001.json",
+          "digest": "3b7797f6647406decb5d7e82ddcde3192a534f71abe3400e90c96dbc72c0c528"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-PORTABLE-ARCHIVE-COFFER-MARA-VALUATION-CUSTODY-001.json",
+          "digest": "f25d60e29f0281b1b786acf2f3eebde509bbe0931af7331012974a6be638c6b5"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-WARDERS-HEART-PROVENANCE-ANCESTRAL-INQUIRY-001.json",
+          "digest": "62472094f4a2a62c77206fa201fd427985e8dfea589e7b115c35277dfc92255d"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-CROSSING-TRADE-LOCAL-KNOWLEDGE-001.json",
+          "digest": "828f94af2dddb4ab9fdb56d945efa2681844935d9a0d68dbb6e43ce73d239275"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-OFFERED-LOCAL-STEWARDSHIP-001.json",
+          "digest": "40c4242c5d289d22de4109d2401bebe5c47b81eee0e8d2230596630007036406"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-HESSA-APPOINTED-SERVICE-HOUSE-STEWARD-001.json",
+          "digest": "7224741d6d66640d02a49e566a9269c23df60f371dc62f68d4209b5a27d753fb"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-SILVERWARD-CROSSING-HISTORIC-NAME-REVEALED-001.json",
+          "digest": "dff194833d66f3e72af80fb039f9405eace190e79b2b7dfaebff174a58ebcc91"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-SILVERWARD-NAME-ADOPTED-STEWARDSHIP-FOLLOWTHROUGH-001.json",
+          "digest": "eb71f82fc8c69c833d080d0ab6821b2a6692e3dbb6fb563e1dda82b0d487a103"
+        },
+        {
+          "path": "automation/recovery/chunks/D331/PLAY-REC-D331-333-SILVERWARD-REST-WESTERN-TOWER-ROAD-APPROACH-001.json",
+          "digest": "79786d965025d793e0fdd8e0e0da94179d6d666cf060ac2db823d4a61cddfdce"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-SILVERWARD-GUARDIAN-UNPAID-LABOR-001.json",
+          "digest": "b44f0357dc1af2d57261a9e0fd5fe2dfe62b6e56fbe596505da3d7dfba9d8dd6"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-V-HAILS-WESTERN-ROAD-COLLECTION-PATROL-001.json",
+          "digest": "36d7b2a31929834e33913453d59cbe52d18494ea85c285eb17860ec46842af68"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-COLLECTOR-NAMES-CAUL-CLAIMS-HEREDITARY-CHARTER-001.json",
+          "digest": "22d346dde06bb218e1611180462444fac24f6f17648a78913c8cd5de15db8a42"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-V-DECLARES-VAISHNAVI-RETURN-TO-COLLECTOR-001.json",
+          "digest": "1cf72d7fce8f3ebb65840053bf335d95530980eab320760821a8647adb3845e2"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-V-SECURES-RESIDENT-GRAIN-RELEASE-001.json",
+          "digest": "f23a2858e994e07f981e07434ba58250ed23e8fcbfc70044608d73ce98539e7a"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-WESTERN-CUSTOMS-TOWER-ARRIVAL-001.json",
+          "digest": "7c3bcd2c6a5541968dbe5652dda3b31453e5bb6f09afeb51aa2634158231f72e"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-V-DECLARES-PROPERTY-CLAIM-AT-TOWER-GATE-001.json",
+          "digest": "241140d8305cb7986cd92e4ed72df0fcb66d40ca26b9e5dd69740091e2e9701f"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-V-ANNOUNCES-ANCESTRAL-CLAIM-ADMINISTRATOR-OFFERS-AUDIENCE-001.json",
+          "digest": "67502e0e52d136a26bf575ddb23a06a645b4c38da7c6ea25f957d2a4e6b31676"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-V-ACCEPTS-TOWER-ADMINISTRATOR-AUDIENCE-001.json",
+          "digest": "1fec761f956fd3bae05ccd5dc6ed2741e11ec74a104b32959020efd8873dca3b"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-HEARS-PRECONVERGENCE-CLAIM-001.json",
+          "digest": "e9fee821341930936c6dac63714a6bb197ad3e10e003da04785ae8299c342031"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-SILVERWARD-EVIDENCE-COMPARED-WESTERN-OATH-BOOK-001.json",
+          "digest": "873d0121329080f91eaed810f76bff0e30299a539b8bc3ebebbeb0e7d5a29dbd"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-ACKNOWLEDGES-CHARTER-CONTRADICTION-001.json",
+          "digest": "aaac5dfbf3dbc450c926ecdd39fd8bdf72ca3ce6bd6099ff5e2f4158495a3e7d"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-ORDERS-TEMPORARY-COLLECTION-SUSPENSION-001.json",
+          "digest": "ec964c695b31cd240d0aa05e62a0b53bab4178b5e3424056e6667a2803946d1d"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-AUDIENCE-REQUEST-CURRENT-RECORDS-AND-TOWER-TOUR-001.json",
+          "digest": "62b521bf2a01d971e977dc1f991904e4b577facec58f5643b92d7333730b2d24"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-VOSS-DISCUSSES-ANCESTRAL-SEAT-LEADS-001.json",
+          "digest": "66a5b64829c77255f462bd8ad5c9bd6bf49fbac1c66f1ecb0b57a002a4002bba"
+        },
+        {
+          "path": "automation/recovery/chunks/D333/PLAY-REC-D333-334-TOWER-REST-LADY-CAUL-REPLY-MANOR-ARRIVAL-001.json",
+          "digest": "ac8e7f46dc9fdca1d5b38b7f4568f74fad0fe9ea9f45a85d39e89023bf7664c3"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-MANOR-ENTRY-PUBLIC-INSPECTION-DUSK-AUDIENCE-001.json",
+          "digest": "668f23a51dca8b915434a050787903814e337036857367b2488214f16b5340df"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-ACKNOWLEDGES-FORMER-COURT-SERVICE-001.json",
+          "digest": "7a0509b242e541c27c5a43056253a99475aa3b3b430f6ea9ff921977f35a4ff4"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-REVEALS-VAMPIRIC-NATURE-001.json",
+          "digest": "bf9ac3e278c03bf0b73e4e7ca908dae8130a7542b895db150efcc21a4bf0cedf"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DISCUSSES-INVITATION-AND-FORMER-ALLEGIANCE-001.json",
+          "digest": "ac782d131ceb6c8cf3cce0c3af9be51cb75a165b21aaf11f6ea38751c5cdc97c"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-EXPLAINS-ANCIENT-SERVICE-AND-PRESENT-REGENCY-001.json",
+          "digest": "d52948e98955ac186724b01cca5c63ba96d633af88cc20b4074a7bd770a37a85"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DISCUSSES-POWER-RESPONSIBILITY-AND-SERVICE-001.json",
+          "digest": "a078d5d28ca53215a2c31a8ef840b16ab1d3745780fb9c4e223b42fe98f7e744"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DISCLOSES-BLOOD-LEVIES-RENEWS-REGISTER-OFFER-001.json",
+          "digest": "ba501c731b2a6d3652284b01928cc5a5491070e49bf4bcc6b2eefb6b501b4747"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001.json",
+          "digest": "8699ce407041b6979fb8d2fd03437721e127054a014b8a6edebc4d6fd1648eda"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-SWORD-CORROBORATION-CAUL-RECOGNITION-COURT-ARCHIVE-REVIEW-001.json",
+          "digest": "f879d6bae8ba465287d1ca050409e0b18c415d35bf3fa2add4c82111c8886449"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-DESCRIBES-PROTECTION-AND-COERCIVE-TERMS-001.json",
+          "digest": "f5f3cabf0f9082a4d10f3ec18684db2f8b7263aca4a34572caf9fc01eb850541"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-EXPLAINS-LEVY-TERMS-AND-DENIAL-OF-FREE-DEPARTURE-001.json",
+          "digest": "5574f617fd43a067c4341f31d86723ee3c64e9a9b8043d0f95159b148690eea4"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-CONSIDERS-VOLUNTARY-MARKET-REFORM-ORDERS-CAPTIVE-RELEASE-001.json",
+          "digest": "34a9f07d4f4420957903361fe2d67bb9e0719e0b636fdd75b87031d527df7de4"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-V-ACCEPTS-CONDITIONAL-RECOGNITION-VOLUNTARY-REFORM-TRIAL-001.json",
+          "digest": "1a6844fe2e9e7c337ca20477597097a2a7581a2d02036929e4132a428b2bb682"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-AGREES-TOWER-ADMINISTRATIVE-HANDOVER-001.json",
+          "digest": "2e0cd0f36ddf7c99991005635582d842bd490df41fd52e34a3be2c4cdc54cf6e"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-RECOUNTS-SILVER-COURT-AND-SOVEREIGN-001.json",
+          "digest": "225bb14b1038bd1507764084218f58578e71fcccee2b9851e45ef08bb32b1f95"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-ANCESTRAL-SEAT-HISTORICAL-APPROACH-SKETCH-001.json",
+          "digest": "52dc8e614f5a9292c3740392593a96784d5676d30d96fe1c29ff0a7f3763a094"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-INTENDS-REMAIN-IDENTIFIES-IMMORTAL-PEERS-001.json",
+          "digest": "900097ccffda15d166ea01180e3fe76d75d9fcb99323cb49fa12cd699a1aaaf8"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-CAUL-EXPLAINS-PEERS-AND-MOTIVES-FOR-ACCEPTANCE-001.json",
+          "digest": "9295bcd64482c43932a80e0696744b40893f7eb5edbfce08f092f3006918433f"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-V-WARNS-CAUL-OF-DECISIVE-LEADERSHIP-001.json",
+          "digest": "1205492d6f386c2886d6cde8316ca9026acbef907c4f05a2785127579c9f0106"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-V-CAUL-SHARED-COURT-ASPIRATION-001.json",
+          "digest": "e5c801d7506455ff3dae034e63a7d973e8025912b9baeebc39807cc18df86f1b"
+        },
+        {
+          "path": "automation/recovery/chunks/D334/PLAY-REC-D334-335-MANOR-REST-TOWER-CAPTIVES-RELEASED-POSSESSION-HANDOVER-001.json",
+          "digest": "bba6a6a45080810f63721ad07526d1d242285ff0125ddb4bff11381f8751913c"
+        },
+        {
+          "path": "automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-APPOINTED-TOWER-TAXATION-SETTLEMENT-PROPOSAL-001.json",
+          "digest": "a69026f91e4449f69201c24ef787f1fed0e7fa044e9f10a936be0c9b4cf68c6f"
+        },
+        {
+          "path": "automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-PROGRESSIVE-COIN-LABOR-BLOOD-TAX-DRAFT-001.json",
+          "digest": "368b74b641a327e61f98bce2ebb416261e482b5a4f2ea7f2ff44806f5da4b4ba"
+        },
+        {
+          "path": "automation/recovery/chunks/D335/PLAY-REC-D335-VOSS-OBJECTIVE-TAXABLE-INCOME-CODE-REVISION-001.json",
+          "digest": "961693ba82bc473bbb0dbeb0cdc91cdca11d336351b005de16dfab22e8ba5976"
+        },
+        {
+          "path": "automation/recovery/chunks/D335/PLAY-REC-D335-CAUL-REGIONAL-OVERSIGHT-FREE-MARKET-MANDATE-DISPATCHED-001.json",
+          "digest": "3c6f0d203e70c82c3a751facd8f615d3cd048b5b89f0d943af1ced4935e3f7f2"
+        },
+        {
+          "path": "automation/recovery/chunks/D335/PLAY-REC-D335-337-TOWER-PROVISIONS-LONGREST-SILVERWARD-GNOLL-BAND-001.json",
+          "digest": "243c4be3f7f7a0cff41ab1b9e9a5120cfc0dc1510748007c6e0476111bb6fc9d"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-PLAYER-AUTHORIZED-BROAD-SELECTION-DERRO-PROSPECTING-BAND-001.json",
+          "digest": "a62ccd4ad2edfb9c653da316dac709f742558d05f347250a39e3ae375d0919cd"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-INITIATIVE-R1-V-TURN-001.json",
+          "digest": "3c3b63e4b2dbd5c1601981eff96845c36b29d7ab431ce46c995a9c016bda6e32"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-V-HIDE-READY-LIGHTNING-REACTION-001.json",
+          "digest": "4ddda105c8d555e38d1a30608c335339f7156054eaa6b8380c5d72c26851e6de"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-V-READY-TARGET-CORRECTION-PSYCHIC-BLADE-001.json",
+          "digest": "e5d5a899afd7f8d72775be9d124bdfb7af1125da73ddf5e27bf067373fa1f5d3"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R1-MOVEMENT-R2-ALLY-TURNS-V-PENDING-001.json",
+          "digest": "0f142860545f2c8080f05d9f806fcac691ed1586db75f05154f86fd9b289c964"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SURGE-BLADE-READY-001.json",
+          "digest": "cf465f6d3abee09d3cd2b9f172f418776558d3dbbe6cfed0e9f7967b0429cbbd"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-V-SECOND-WIND-001.json",
+          "digest": "8cf7c86345d320cc6d244c673da0b1a1e9c1b3f9ad3be0fd7f79d4423acc5550"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R2-REPOSITION-R3-READY-FENAR-D2-KILLED-001.json",
+          "digest": "4930b921f898747ddced1c3ef4a94ac71c6d45717810827365b97b310a7afccd"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R3-QUICK-TOSS-R4-V-HEALED-FENAR-DOWN-001.json",
+          "digest": "b08bb685683409696c1bdc42a8b51db676b0e8b0345262df1123c92414f318f8"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R4-V-VEX-BONUS-D4-KILLED-001.json",
+          "digest": "461a139a9a39aa6f2966b6ddef631d7ea1ee964672a2cca1274f71fed59a06aa"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R5-R6-SAVANT3-KILLED-V-REVIVED-001.json",
+          "digest": "2ab4a9b5f88782fa1aa16a27e00ff912f224dfb57454372d5f3feaa0a20617b1"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-ADVANCE-VEX-QUICK-TOSS-001.json",
+          "digest": "c02032f4772abc5627546b4d87ab4c5b41f098963419463cd71c0c0cd833446f"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R6-V-OA-NORMAL-RANGE-QUICK-TOSS-CORRECTION-001.json",
+          "digest": "bc53503220d44fa3d7e1a0cd34da40e562dc34ec3ffcc8da342f084c55f73d26"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-SAVANTS-WITHDRAW-V-REVIVED-001.json",
+          "digest": "02e149de3ff6befd578c36c3c4b2057a16c0c4e250640d3e1a8f47def25f886f"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R7-R8-OFFENSIVE-CORRECTION-S1-KILLED-001.json",
+          "digest": "316d23e8fcf8f03a947704e07412e2d800260836db58f4519a9df1a357d232d4"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-R8-V-OA-INVISIBLE-S2-KILLED-001.json",
+          "digest": "24347d429c22f4150175c2d1f314139c297ac7e2e1a51894e7f786a67a2945b7"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-AFTERMATH-SEARCH-PROSPECTING-EVIDENCE-001.json",
+          "digest": "1c318822699becc18682a284c5efef51eb4a8ca13680ddf3ad1dcca427b1c9f9"
+        },
+        {
+          "path": "automation/recovery/chunks/D337/PLAY-REC-D337-DERRO-EXCAVATION-MOTIVE-DISCUSSION-001.json",
+          "digest": "cebcd51f6e6e1183285a2d2129bb54e1c4e9364a4c90a144f411b3f87ba13e9f"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D337-338-DERRO-CAMP-SHORT-REST-HIT-DICE-RETURN-001.json",
+          "digest": "5e595dfa57f7da30eb6c781f17ab1035b1d0058c6664ad2d0525c0a1272a5e0c"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-V-SECOND-WIND-CIRREN-DETECT-MAGIC-001.json",
+          "digest": "7cf4d4b7efb088e41571809bb2e50143542865cbce30bcd3b40bae437e133f31"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-LIGHT-EXCAVATION-WORK-CHAMBER-001.json",
+          "digest": "2652303ae650245dc877df1c9a0125992d64f3049de7b67cbf6e8b7c4539eadf"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-ORE-SACKS-EXAMINED-001.json",
+          "digest": "174065e8b8f0b8b20edff64d6fbf68f5199c9b8b71914aa2233e144728974fd9"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-LOWER-GALLERY-EXPLORATION-001.json",
+          "digest": "d7c41b1501001bed6cc2364421d14aabeb7b002a401754f833df31656e7a996c"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-RUBBLE-PACKING-INVESTIGATED-001.json",
+          "digest": "cfb93675a4adc3f930e4d245e8b399f9082c837ef976aea652bb271cfd506f22"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-RUBBLE-CLEARED-NATURAL-CAVERN-REVEALED-001.json",
+          "digest": "69bf6f8e5e217eb38b2bc52da22bf5b5c1bca2e68d8964376e00283e4a3033ba"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-NATURAL-CAVERN-ROPE-DESCENT-001.json",
+          "digest": "87169676deea6925b44742f94e255ab4a50f9e42751b5249ef2033229d6e0dbc"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-DERRO-CAVERN-VEIN-AND-DRY-BANK-EXAMINATION-001.json",
+          "digest": "554419009fc9574407dd339b82945a516c31d76427e46caa922c7e8471984df4"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-RETURN-MINE-INSPECTOR-INQUIRY-001.json",
+          "digest": "4abcbf32fccba5341dbe36cff91ed5483c9afdff7663ef528d43c72143f9549a"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-HESSA-RESTORATION-TRADE-PLAN-001.json",
+          "digest": "2463ecfbf87de43594e99cc196f06bb38d551bf1bed999e989c117257e1c2f69"
+        },
+        {
+          "path": "automation/recovery/chunks/D338/PLAY-REC-D338-SILVERWARD-500GP-STARTUP-FUNDING-MANDATE-001.json",
+          "digest": "4856279608663a8b055999ac86749530ec7929cb33efda326a9f0abe2166d03d"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D338-341-SILVERWARD-SECURE-HOUSEHOLD-LONG-REST-RESUPPLY-001.json",
+          "digest": "f072f13a05d598f43adcc3878e0ebf35dfdc82863e200564227f4b378b2bd228"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-SEAT-FOOT-EXPEDITION-HOBGOBLIN-SCOUTS-SIGHTED-001.json",
+          "digest": "5cdefb1160080a0ae71ed83d7bb6ad4be200ba4cea10153c51d0cc701fd12728"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-IRON-DOMINION-INQUIRY-001.json",
+          "digest": "d9e863a264266bb1a481798cd244600a407bb3ee5400b55af18a95f12b02d113"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-ROAD-SURVEY-PURPOSE-001.json",
+          "digest": "312bbfa86eacff926429665fd1a1d71766d2eda28330d4ac6977f42c9494b269"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-V-ASSERTS-LAND-CLAIM-001.json",
+          "digest": "aa16a723904efd00aa68903c2adcd37b9c3c03bcde43b9fec6cc88ef524a849b"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-HOBGOBLIN-SCOUTS-FLINT-BANNER-NEGOTIATION-001.json",
+          "digest": "348839ee150baeacb70e3ede7fead5b1316e1ba3aadaf3bd6753a72ccf66a6a5"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-FLINT-BANNER-PRELIMINARY-COMMERCIAL-MILITARY-TERMS-001.json",
+          "digest": "96875fb74f54462b6ae9657530c642f9461728ccae4fd693882135d0b3dc05cb"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-FLINT-BANNER-CUSTOMS-TOWER-CONTACT-001.json",
+          "digest": "5e0abc08b67eb95164ec4e819369e124697638794642458d79afdf93ebead9d9"
+        },
+        {
+          "path": "automation/recovery/chunks/D341/PLAY-REC-D341-FLINT-BANNER-VOSS-INTRODUCTION-001.json",
+          "digest": "efc7fb1e8ab0f8b250ecbb9ba99a5b1b460ef324b03d5cba37267bbaf06e7500"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D341-342-ANCESTRAL-SEAT-AQUEDUCT-APPROACH-001.json",
+          "digest": "3dd3ba67a1048aa015a841c47a7506764b35e525c5ce13f49110b4a57fc888ca"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-CISTERN-EXAMINATION-GATE-WARDERS-WARNING-001.json",
+          "digest": "99cc1077683d2b58c7888756a62f6288d78fd2ca19cec6d152494ece503f2d27"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-VALENTHIA-PRESENTS-SWORD-TITLE-001.json",
+          "digest": "26c02f545f51c4918457aaef2c5ef6a58eaadef09eabe0c3b68fe416ab2b877b"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-GUARDIAN-BEHAVIOR-INVESTIGATION-001.json",
+          "digest": "1d08d34f3ee98658f4385936d2bf6b40d402872261a9972ebd4bb2d33756a086"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-FENAR-UNARMED-GATE-TEST-001.json",
+          "digest": "71147c6120809f4a738eb7ed53eaaeab6fb0cae42bc35c2884eb4c03bfa35ca4"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-FENAR-RETURNS-SWORD-QUESTION-001.json",
+          "digest": "0a7766445a58b0214b9a704155275043307d65797e89961ce1a710e6b86b0103"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-SILVER-SWORD-GATE-WARNING-TEST-001.json",
+          "digest": "5a07269c449b3390c1cf3747b6a3c41683b8d931cde624a45d4fd66e46f145dd"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-PARTY-UNARMED-PASSAGE-001.json",
+          "digest": "057b58ae931928bd85e40dcef969e92846d1b97db7cf78c36c28a3f53de5b106"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-SAFE-SURVEY-HOUSEHOLD-IDENTITY-RECORDS-001.json",
+          "digest": "9b1ca10bc199bdbf2e15ff21ad9a65ce3f45dc284dd3723ae021d21bce4839cc"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-ANCESTRAL-EVIDENCE-COMPARISON-NEXT-INQUIRY-001.json",
+          "digest": "1ba2306a35647daa049eda249a4965339928ee17080d84b5587540bdc2798865"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-DETAILED-PHYSICAL-ARCHAEOLOGICAL-SURVEY-001.json",
+          "digest": "f9b7015cebe6c23a06f17a5aa7a5938567a059e61671c4f6d3fb2f56dcfab141"
+        },
+        {
+          "path": "automation/recovery/chunks/D342/PLAY-REC-D342-SEAT-VAULTED-CHAMBER-SENTRY-MAGICAL-INVESTIGATION-001.json",
+          "digest": "222efa4a7226a82167e3de3de856b6ed9828fa08237c89001058354c993507ff"
+        },
+        {
+          "path": "automation/recovery/chunks/D344/PLAY-REC-D342-344-SEAT-DEVELOPMENT-MANDATE-CORIS-CLAIM-RETURN-001.json",
+          "digest": "cc152d20d34baa582394459534274976026b2bd8188abfccaa68506e30f39636"
+        },
+        {
+          "path": "automation/recovery/chunks/D347/PLAY-REC-D344-347-SILVERWARD-COORDINATED-RESTORATION-ORSAVEN-LAND-CLAIMS-001.json",
+          "digest": "c0a85ee74d14bb1c7a28988d59889c4e95d7c3231a2bd6d2e9110a5138df1040"
+        },
+        {
+          "path": "automation/recovery/chunks/D347/PLAY-REC-D347-CROWN-APPROVES-BOUNDED-HEREDITARY-RECOVERY-GRANTS-001.json",
+          "digest": "fdc37e83e85c4424834c4f8564fa625ddd971688073807f6c7726b4c222d9205"
+        },
+        {
+          "path": "automation/recovery/chunks/D347/PLAY-REC-D347-OSSENT-COUNTERPROPOSAL-DESEN-INVESTIGATION-PROGRESS-001.json",
+          "digest": "37bfc53d054b98a030049bdcdc235a9a87dd0a6c535e0bb3a9e7f3a1d61d4268"
+        },
+        {
+          "path": "automation/recovery/chunks/D348/PLAY-REC-D347-348-ORSAVEN-CORRESPONDENCE-RESUPPLY-MAGIC-COMMISSIONS-001.json",
+          "digest": "86b2f05656b711bb8e0f2aebee29117af810e123b920f5e37dccead573c0f0b2"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+          "digest": "d710dc767251ceb05da6831d4b330b731f5c0470995df9fa4071acded7592d6f"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-WAYSTATION-V-HAILS-ARMED-DETACHMENT-001.json",
+          "digest": "7dc7dd92f55c13c634df087797b12f6fc805e7eea2409bebae31a02de223aa26"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-WAYSTATION-V-ASSERTS-DUAL-AUTHORITY-001.json",
+          "digest": "afd3735482778310c06a344308fe467c6b05c199129aa8f4cf1414a8a81c9e79"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-DECLARES-COOPERATION-CREDENTIAL-CLARIFICATION-001.json",
+          "digest": "8b5db14e23086b79783315b949f3c591914cc2ab74638c34b3a41331f262d6ab"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-PRESENTS-CREDENTIALS-REQUESTS-REQUISITION-ORDERS-001.json",
+          "digest": "3fb3d1f3ff12b5f302bab18ad6de302e583bb1e85943617f798242ebdca092ce"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-RANK-AUTHORIZATION-DEMAND-PAUSES-REQUISITION-001.json",
+          "digest": "8ba38ffd6039382ec01b39b501f0f2a02df79e9787539cc5b95a5c2903206df6"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-V-ORDERS-SUSPENSION-DETACHMENT-WITHDRAWS-001.json",
+          "digest": "2ca2b0c2c63aa0187c05d5ab6011af029a203ba33da4efc1dba2b17370e908ac"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-WAYSTATION-CIVILIAN-OPPOSITE-COLORS-TESTIMONY-001.json",
+          "digest": "4a0933afe95d33de696322f56a0e8742cf17d17ffa1e5029f5456e26b7bc328c"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-DETACHMENT-TRACKED-TO-FORWARD-CAMP-001.json",
+          "digest": "fecb0a36f4279796363ad0cdcc93b249e1d6069ffe1bb264e9ad57fcfee8b0d8"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-FORWARD-CAMP-VALENTHIA-SOLO-RECON-001.json",
+          "digest": "86b55da5072a09ef1b3248c900078cccbba538987c16a65db1ff180880c19ae2"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-FORWARD-CAMP-CULVERT-GROUP-STEALTH-FAILED-001.json",
+          "digest": "56b03ad4949a8d11ca0137c72580ff7fa0a1f62f2014213432a69fe56bb77086"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CULVERT-ENTRY-ALERTED-CAMP-001.json",
+          "digest": "11ae886b06c0007130e397fce65d150498cbd7223724ab8dac4b772d2e1d2f67"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CULVERT-GUARD-INVESTIGATION-INITIATIVE-R1-V-ATTACK-001.json",
+          "digest": "520f91e61bfdd5d5ff23c2782044436aaf521d3da01b2097c86e157561a6e562"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-BONUS-BLADE-MISS-001.json",
+          "digest": "3a97391e6c666bf5ec053c24b1d4cce69dc85157ce1d570e6ab255e8828aaf57"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-VEX-RETRO-CORRECTED-BONUS-001.json",
+          "digest": "3d267d3771f471fd30b0988980a20e0c97a008ea6a256ef20bf67953493ad621"
+        },
+        {
+          "path": "automation/recovery/chunks/D356/PLAY-REC-D356-ORSELD-CAMP-R1-V-EXITS-COMBAT-ROUND2-001.json",
+          "digest": "c6985941f2dd95d364481357d9295c4c2ca69ee26ab62ad16c851ea4842b742c"
+        }
+      ]
+    }
+  },
+  "publication": {
+    "branch": "repair/accepted-play-20261208",
+    "main_applied": false,
+    "direct_main_update": "Rejected by automatic approval review; isolated branch and draft PR published as safer alternative."
+  },
+  "evidence_search": {
+    "git": "No matching independent receipts outside original chunks found by exact batch search",
+    "conversation": "Available retrieval returned narrative summaries, not original tool outputs",
+    "saved_files": "Exact batch searches returned unrelated fuzzy matches; no usable original receipt located"
+  },
+  "next_steps": [
+    "Review and explicitly authorize application of PR54 through repository review process.",
+    "Recover original receipts for eight listed records; do not generate replacement rolls or infer omitted metadata.",
+    "Revalidate complete accepted chain, then claim and apply causal domain owners with stable IDs, skip already posted capital/specialist legs, publish checkpoint last, and regenerate/verify derived views."
+  ],
+  "limits": "Structural format verification is not external RNG execution authentication. A valid prefix is not proof of owner integration, and no partial checkpoint advancement is claimed."
+}
