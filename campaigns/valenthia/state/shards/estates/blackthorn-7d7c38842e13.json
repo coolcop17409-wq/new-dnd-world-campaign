@@ -1,0 +1,94 @@
+{
+  "field": "estates",
+  "bucket": "Blackthorn",
+  "data": {
+    "Blackthorn": {
+      "actual_expense_after_snapshot_gp": "5914.97",
+      "actual_income_after_snapshot_gp": "7670.81",
+      "available_gp": "1076.14",
+      "cash_after_snapshot_events_gp": "660.03",
+      "cash_gp": "1113.36",
+      "inventory_book_quantity": "117.2300",
+      "inventory_eligible_to_ship_quantity": "109.2300",
+      "inventory_in_transit_cost_basis_gp": "0.00",
+      "inventory_in_transit_quantity": "0.0000",
+      "inventory_items": {
+        "BT-STOCK-DRESSED-STONE": {
+          "book_quantity": "97.3880",
+          "eligible_to_ship_quantity": "95.3880",
+          "in_transit_cost_basis_gp": "0.00",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "568.72",
+          "reserved_quantity": "2.0000",
+          "unreserved_book_quantity": "95.3880",
+          "verification_status": "verified"
+        },
+        "BT-STOCK-FINISHED-HARDWOOD": {
+          "book_quantity": "7.1000",
+          "eligible_to_ship_quantity": "6.1000",
+          "in_transit_cost_basis_gp": "0.00",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "97.98",
+          "reserved_quantity": "1.0000",
+          "unreserved_book_quantity": "6.1000",
+          "verification_status": "verified"
+        },
+        "BT-STOCK-PREMIUM-ARCH-STONE": {
+          "book_quantity": "0.1140",
+          "eligible_to_ship_quantity": "0.1140",
+          "in_transit_cost_basis_gp": "0.00",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "0.95",
+          "reserved_quantity": "0.0000",
+          "unreserved_book_quantity": "0.1140",
+          "verification_status": "verified"
+        },
+        "BT-STOCK-RAW-LOGS": {
+          "book_quantity": "0.1500",
+          "eligible_to_ship_quantity": "0.1500",
+          "in_transit_cost_basis_gp": "0.00",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "0.87",
+          "reserved_quantity": "0.0000",
+          "unreserved_book_quantity": "0.1500",
+          "verification_status": "verified"
+        },
+        "BT-STOCK-ROUGH-STONE": {
+          "book_quantity": "0.2280",
+          "eligible_to_ship_quantity": "0.2280",
+          "in_transit_cost_basis_gp": "0.00",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "0.99",
+          "reserved_quantity": "0.0000",
+          "unreserved_book_quantity": "0.2280",
+          "verification_status": "verified"
+        },
+        "BT-STOCK-SAWN-LUMBER": {
+          "book_quantity": "12.2500",
+          "eligible_to_ship_quantity": "7.2500",
+          "in_transit_cost_basis_gp": "0.00",
+          "in_transit_quantity": "0.0000",
+          "on_site_cost_basis_gp": "126.26",
+          "reserved_quantity": "5.0000",
+          "unreserved_book_quantity": "7.2500",
+          "verification_status": "verified"
+        }
+      },
+      "inventory_on_site_cost_basis_gp": "795.76",
+      "inventory_quantity_delta_after_snapshot": "76.1100",
+      "inventory_reserved_delta_after_snapshot": "-5.0000",
+      "inventory_transit_quantity_delta_after_snapshot": "0.0000",
+      "liabilities_gp": "37.23",
+      "projected_available_gp": "1076.14",
+      "projected_cash_gp": "1113.36",
+      "projected_liabilities_gp": "37.23",
+      "projected_receivables_gp": "0.00",
+      "receivable_events_after_snapshot_gp": "0.00",
+      "receivables_gp": "0.00",
+      "snapshot_available_gp": "282.32",
+      "snapshot_cash_gp": "453.33",
+      "snapshot_liabilities_gp": "171.01",
+      "snapshot_receivables_gp": "0.00"
+    }
+  }
+}

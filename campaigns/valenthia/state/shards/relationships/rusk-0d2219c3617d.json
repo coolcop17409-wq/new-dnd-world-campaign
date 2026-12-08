@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "rusk",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"rusk\",\"torren\"]": {
+      "from_id": "rusk",
+      "to_id": "torren",
+      "trust": "",
+      "respect": "",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "",
+      "basis": "Brothers who negotiated separate work and arrived together.",
+      "source": "campaign/continuity/npcs-contact-register.md",
+      "id": "[\"data/npcs/relationships.csv\",\"rusk\",\"torren\"]",
+      "visibility": "mixed",
+      "owner_path": "data/npcs/relationships.csv"
+    }
+  }
+}

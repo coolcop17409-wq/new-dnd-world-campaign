@@ -1,0 +1,356 @@
+{
+  "field": "inventory",
+  "bucket": "fenar",
+  "data": {
+    "[\"fenar\",\"Greataxe (visually Double-Claw Rend)\"]": {
+      "id": "[\"fenar\",\"Greataxe (visually Double-Claw Rend)\"]",
+      "owner": "fenar",
+      "item": "Greataxe (visually Double-Claw Rend)",
+      "quantity": 1,
+      "raw": {
+        "item": "Greataxe (visually Double-Claw Rend)",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build; claw flavor)",
+        "detail": "Retained as 2014 greataxe for ALL mechanics (1d12 slashing, heavy/two-handed, 7 lb, draw/stow/disarm, weapon features); depicted as twin claw strike. Not a natural weapon."
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Handaxe\"]": {
+      "id": "[\"fenar\",\"Handaxe\"]",
+      "owner": "fenar",
+      "item": "Handaxe",
+      "quantity": 2,
+      "raw": {
+        "item": "Handaxe",
+        "qty": "2",
+        "quantity_display": "2",
+        "holder": "Fenar (build)",
+        "detail": "PDF backup weapon, carried per build unless later changed. Fenar prefers claws/fangs; no routine handaxe attacks."
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Javelin\"]": {
+      "id": "[\"fenar\",\"Javelin\"]",
+      "owner": "fenar",
+      "item": "Javelin",
+      "quantity": 4,
+      "raw": {
+        "item": "Javelin",
+        "qty": "4",
+        "quantity_display": "4",
+        "holder": "Fenar (build)",
+        "detail": "PDF backup weapon, carried per build unless later changed. Fenar prefers claws/fangs; no routine javelin attacks. D225-RETHWYN-ETTERCAP-R1-R2-R3C-001: Day225 Rethwyn wine-gallery c"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Backpack\"]": {
+      "id": "[\"fenar\",\"Backpack\"]",
+      "owner": "fenar",
+      "item": "Backpack",
+      "quantity": 1,
+      "raw": {
+        "item": "Backpack",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "Container"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Traveler's clothes\"]": {
+      "id": "[\"fenar\",\"Traveler's clothes\"]",
+      "owner": "fenar",
+      "item": "Traveler's clothes",
+      "quantity": 1,
+      "raw": {
+        "item": "Traveler's clothes",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "Clothing"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Pouch\"]": {
+      "id": "[\"fenar\",\"Pouch\"]",
+      "owner": "fenar",
+      "item": "Pouch",
+      "quantity": 1,
+      "raw": {
+        "item": "Pouch",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "Container"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Bedroll\"]": {
+      "id": "[\"fenar\",\"Bedroll\"]",
+      "owner": "fenar",
+      "item": "Bedroll",
+      "quantity": 1,
+      "raw": {
+        "item": "Bedroll",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "Camping"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Mess kit\"]": {
+      "id": "[\"fenar\",\"Mess kit\"]",
+      "owner": "fenar",
+      "item": "Mess kit",
+      "quantity": 1,
+      "raw": {
+        "item": "Mess kit",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "Camping"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Hempen rope (50 ft)\"]": {
+      "id": "[\"fenar\",\"Hempen rope (50 ft)\"]",
+      "owner": "fenar",
+      "item": "Hempen rope (50 ft)",
+      "quantity": 1,
+      "raw": {
+        "item": "Hempen rope (50 ft)",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar-owned coil; last confirmed kiln restraints208. Recovery/holder after212 Crown handoff VERIFY; do not assume carried/free or still under Fenar guard.",
+        "detail": "D186-195-THREE-SITES-RETURN-001: Fenar's original own 50ft hemp rope remained partially committed to fort human restraints through D186 ~1:15PM Watch temporary custody, when Marshw"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Tinderbox\"]": {
+      "id": "[\"fenar\",\"Tinderbox\"]",
+      "owner": "fenar",
+      "item": "Tinderbox",
+      "quantity": 1,
+      "raw": {
+        "item": "Tinderbox",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "Fire-making"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Torch\"]": {
+      "id": "[\"fenar\",\"Torch\"]",
+      "owner": "fenar",
+      "item": "Torch",
+      "quantity": 10,
+      "raw": {
+        "item": "Torch",
+        "qty": "10",
+        "quantity_display": "10",
+        "holder": "Fenar (build)",
+        "detail": "Light"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Waterskin\"]": {
+      "id": "[\"fenar\",\"Waterskin\"]",
+      "owner": "fenar",
+      "item": "Waterskin",
+      "quantity": 1,
+      "raw": {
+        "item": "Waterskin",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar (build)",
+        "detail": "PDF listed weight"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"PDF personal coins\"]": {
+      "id": "[\"fenar\",\"PDF personal coins\"]",
+      "owner": "fenar",
+      "item": "PDF personal coins",
+      "quantity": 10,
+      "raw": {
+        "item": "PDF personal coins",
+        "qty": "10",
+        "quantity_display": "10",
+        "holder": "Build snapshot; no EP/PP. Separate from V, Cirren and estate funds.",
+        "detail": "0"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Gear weight (lb)\"]": {
+      "id": "[\"fenar\",\"Gear weight (lb)\"]",
+      "owner": "fenar",
+      "item": "Gear weight (lb)",
+      "quantity": 63,
+      "raw": {
+        "item": "Gear weight (lb)",
+        "qty": "63",
+        "quantity_display": "63",
+        "holder": "",
+        "detail": ""
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Coin weight (lb)\"]": {
+      "id": "[\"fenar\",\"Coin weight (lb)\"]",
+      "owner": "fenar",
+      "item": "Coin weight (lb)",
+      "quantity": 0.2,
+      "raw": {
+        "item": "Coin weight (lb)",
+        "qty": "0.2",
+        "quantity_display": "0.2",
+        "holder": "",
+        "detail": ""
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Total carried (lb)\"]": {
+      "id": "[\"fenar\",\"Total carried (lb)\"]",
+      "owner": "fenar",
+      "item": "Total carried (lb)",
+      "quantity": 63.2,
+      "raw": {
+        "item": "Total carried (lb)",
+        "qty": "63.2",
+        "quantity_display": "63.2",
+        "holder": "",
+        "detail": ""
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Carry capacity (lb)\"]": {
+      "id": "[\"fenar\",\"Carry capacity (lb)\"]",
+      "owner": "fenar",
+      "item": "Carry capacity (lb)",
+      "quantity": 300,
+      "raw": {
+        "item": "Carry capacity (lb)",
+        "qty": "300",
+        "quantity_display": "300",
+        "holder": "",
+        "detail": ""
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Push / drag / lift (lb)\"]": {
+      "id": "[\"fenar\",\"Push / drag / lift (lb)\"]",
+      "owner": "fenar",
+      "item": "Push / drag / lift (lb)",
+      "quantity": 600,
+      "raw": {
+        "item": "Push / drag / lift (lb)",
+        "qty": "600",
+        "quantity_display": "600",
+        "holder": "",
+        "detail": ""
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Kestrel sealed laboratory reagent vials\"]": {
+      "id": "[\"fenar\",\"Kestrel sealed laboratory reagent vials\"]",
+      "owner": "fenar",
+      "item": "Kestrel sealed laboratory reagent vials",
+      "quantity": 6,
+      "raw": {
+        "item": "Kestrel sealed laboratory reagent vials",
+        "qty": "6",
+        "quantity_display": "6",
+        "holder": "Fenar — physical custody, ownership not adjudicated",
+        "detail": "Six intact sealed vials in original padded case:2 binding inks,2 refined crystalline mixtures,2 preservation salts. Broad classes only identified; no potion effects, magic properties or value established; unconsumed.",
+        "source_event": "D281-FENAR-CUSTODY-KESTREL-SEALED-REAGENT-CASE-AND-INSTRUMENT-001"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Kestrel original padded reagent case\"]": {
+      "id": "[\"fenar\",\"Kestrel original padded reagent case\"]",
+      "owner": "fenar",
+      "item": "Kestrel original padded reagent case",
+      "quantity": 1,
+      "raw": {
+        "item": "Kestrel original padded reagent case",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar — physical custody, ownership not adjudicated",
+        "detail": "Container for the6 separately counted sealed reagent vials; container is not six additional vials. Original packing/labels preserved; no appraised value.",
+        "source_event": "D281-FENAR-CUSTODY-KESTREL-SEALED-REAGENT-CASE-AND-INSTRUMENT-001"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Kestrel silver-fitted precision measuring instrument\"]": {
+      "id": "[\"fenar\",\"Kestrel silver-fitted precision measuring instrument\"]",
+      "owner": "fenar",
+      "item": "Kestrel silver-fitted precision measuring instrument",
+      "quantity": 1,
+      "raw": {
+        "item": "Kestrel silver-fitted precision measuring instrument",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar — physical custody, ownership not adjudicated",
+        "detail": "One precision instrument; unknown unappraised value and no magical properties established. No coins or sale proceeds.",
+        "source_event": "D281-FENAR-CUSTODY-KESTREL-SEALED-REAGENT-CASE-AND-INSTRUMENT-001"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Breastplate\"]": {
+      "id": "[\"fenar\",\"Breastplate\"]",
+      "owner": "fenar",
+      "item": "Breastplate",
+      "quantity": 1,
+      "raw": {
+        "item": "Breastplate",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar",
+        "detail": "Fitted medium breastplate willingly accepted/equipped; AC14→16; no stealth disadvantage. Source accepted340gp.",
+        "source_event": "D324-V-PURCHASES-FENAR-BREASTPLATE-340-001"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    },
+    "[\"fenar\",\"Insignia of Claws\"]": {
+      "id": "[\"fenar\",\"Insignia of Claws\"]",
+      "owner": "fenar",
+      "item": "Insignia of Claws",
+      "quantity": 1,
+      "raw": {
+        "item": "Insignia of Claws",
+        "qty": "1",
+        "quantity_display": "1",
+        "holder": "Fenar",
+        "detail": "Same original consignment purchased by V and gifted to willing Fenar; equipped, no attunement. Natural weapons/unarmed strikes +1 attack/damage and magical; mechanical greataxe unaffected.",
+        "source_event": "D324-V-PURCHASES-FENAR-INSIGNIA-OF-CLAWS-330-001"
+      },
+      "policy": "source_adjudication_required",
+      "physical_ownership": "not_inferred"
+    }
+  }
+}

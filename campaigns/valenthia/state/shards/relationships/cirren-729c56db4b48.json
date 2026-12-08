@@ -1,0 +1,38 @@
+{
+  "field": "relationships",
+  "bucket": "cirren",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"cirren\",\"tobin\"]": {
+      "from_id": "cirren",
+      "to_id": "tobin",
+      "trust": "",
+      "respect": "",
+      "affection": "Paternal concern",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "Further correspondence by mutual choice",
+      "basis": "A first meeting established a channel for contact.",
+      "source": "automation/recovery/chunks/D370/PLAY-REC-D370-ORSAVEN-CIRREN-TOBIN-FIRST-MEETING-001.json",
+      "id": "[\"data/npcs/relationships.csv\",\"cirren\",\"tobin\"]",
+      "visibility": "mixed",
+      "owner_path": "data/npcs/relationships.csv"
+    },
+    "[\"data/npcs/relationships.csv\",\"cirren\",\"mara\"]": {
+      "from_id": "cirren",
+      "to_id": "mara",
+      "trust": "",
+      "respect": "Accepts her direction of the survey",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "Safe field investigation",
+      "basis": "Volunteered as investigator and cleric for the field phase.",
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
+      "id": "[\"data/npcs/relationships.csv\",\"cirren\",\"mara\"]",
+      "visibility": "mixed",
+      "owner_path": "data/npcs/relationships.csv"
+    }
+  }
+}

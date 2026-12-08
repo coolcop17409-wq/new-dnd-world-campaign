@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "mode": "shadow",
+  "tests": {
+    "results": [
+      {
+        "name": "SHA256 empty vector",
+        "status": "PASS"
+      },
+      {
+        "name": "SHA256 abc vector",
+        "status": "PASS"
+      },
+      {
+        "name": "exact round trip including empty groups",
+        "status": "PASS"
+      },
+      {
+        "name": "tampered shard fails",
+        "status": "PASS"
+      },
+      {
+        "name": "one inventory change writes one shard plus manifest",
+        "status": "PASS"
+      },
+      {
+        "name": "clock-only checkpoint writes manifest only",
+        "status": "PASS"
+      }
+    ],
+    "passed": 6,
+    "failed": 0
+  },
+  "actual_domain_roundtrip": true,
+  "shards": 65,
+  "max_shard_bytes": 108119,
+  "notes": "Content-addressed selective writes; legacy projection remains source-bound, no live writer."
+}

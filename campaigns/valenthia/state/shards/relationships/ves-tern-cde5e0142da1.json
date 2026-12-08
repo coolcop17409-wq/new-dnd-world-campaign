@@ -1,0 +1,22 @@
+{
+  "field": "relationships",
+  "bucket": "ves-tern",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"ves-tern\",\"idren-pell\"]": {
+      "from_id": "ves-tern",
+      "to_id": "idren-pell",
+      "trust": "",
+      "respect": "",
+      "affection": "",
+      "fear": "",
+      "resentment": "",
+      "loyalty": "",
+      "shared_interests": "Conflict over what the recorded withdrawal represents.",
+      "basis": "She controls her testimony. The dossier does not give her knowledge of who signed the order.",
+      "source": "prep/dm-only/dm-cirren-family-mentor.md",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"ves-tern\",\"idren-pell\"]",
+      "visibility": "dm",
+      "owner_path": "prep/dm-only/npcs/relationships.csv"
+    }
+  }
+}

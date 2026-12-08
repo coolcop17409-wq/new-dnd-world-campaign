@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "mode": "shadow_sharded_projection",
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "meta": {
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "mode": "shadow_domain_projection",
+    "notes": [
+      "No imported quantity is presumed physical, transferable or owned from sheet location alone.",
+      "Historical purchase/memorandum rows, unlimited dart marker, shared custody, old item text and stale quoted terms are preserved, not interpreted as new assets.",
+      "Quest catalogue does not imply accepted quests. Exact played owner text remains authoritative. Unknown historical individual knowledge is not silently populated.",
+      "Estate balances/coverage and stock rows are projections. Existing Python and market validators own financial replay; no second posting or due-date income."
+    ],
+    "schema_version": 1,
+    "source_commit": "b435776ea49232ed64f402662dea2035a22953fe",
+    "source_pins": {
+      "campaign/continuity/quests.md": "f9b16d7e6143408552355c88eaaf9c51d75ac685",
+      "dashboard/dashboard.json": "a12706c10ff01070c9b6736c008f33eb5881d597",
+      "data/npcs/relationships.csv": "67ed8bf241a9c0ada91aef567b525176675b7ae9",
+      "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
+      "prep/dm-only/npcs/relationships.csv": "2f64756da64375a432f34aab2bd9a8854802bcb5",
+      "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af",
+      "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
+      "prep/dm-only/quest-delivery/hooks.csv": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d",
+      "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c"
+    }
+  },
+  "records": [
+    {
+      "field": "adjudicated_facts",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/adjudicated_facts.json",
+      "sha256": "01995e5d1f34fd85c2922ff1fd14f21c90e90f4f875e723c431d23b922592028",
+      "count": 0
+    },
+    {
+      "field": "communications",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/communications.json",
+      "sha256": "9722947856951ef8f28209a588545b18dea56360bde6e1cccbd46fcbfafb4a35",
+      "count": 0
+    },
+    {
+      "field": "estate_coverage",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/estate_coverage.json",
+      "sha256": "f3df7b10774a9bb3696b133d115c7b728e1d617546678fd3bd44afef96b91696",
+      "count": 8
+    },
+    {
+      "field": "estates",
+      "bucket": "Blackthorn",
+      "path": "campaigns/valenthia/state/shards/estates/blackthorn-7d7c38842e13.json",
+      "sha256": "de478db6988637d2d4bf29c414be094ff7911ed32d7f9b5eb965cb152a3bd13d",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Miregate",
+      "path": "campaigns/valenthia/state/shards/estates/miregate-2c97e0589b90.json",
+      "sha256": "1eca4a2b579ab99a3f263864a8fcaf4b34c74f47581555feeed85bedd53287c3",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Old Distributary Fort",
+      "path": "campaigns/valenthia/state/shards/estates/old-distributary-fort-388bf525b67a.json",
+      "sha256": "77381c43222de156fe65481fa574ca5ed8e12416634686c78192c67367ec2d23",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Reedbed",
+      "path": "campaigns/valenthia/state/shards/estates/reedbed-38e03b76ee52.json",
+      "sha256": "4e7dc81188cc1ee6b134162d61efe7b9893ad1731960dd862d9a3eb6a89636dd",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Silverward Ancestral Seat",
+      "path": "campaigns/valenthia/state/shards/estates/silverward-ancestral-seat-e979cd11358a.json",
+      "sha256": "b25c290d68d89fa62a3362b8b790ffc96d9b64e59988304b9069349da0fd4541",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Silverward Crossing",
+      "path": "campaigns/valenthia/state/shards/estates/silverward-crossing-bbf69842c90c.json",
+      "sha256": "e1710adc3222b4010e54833577ef8e4cc13a56ee48db1652bd9aba5e4f6ada30",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Western Customs Tower",
+      "path": "campaigns/valenthia/state/shards/estates/western-customs-tower-ddf6dcfcf494.json",
+      "sha256": "8420567fd3341f4f47868cde8e47eb8d497b7d02d4960cad6c3b09cc9c09d825",
+      "count": 1
+    },
+    {
+      "field": "inventory",
+      "bucket": "cirren",
+      "path": "campaigns/valenthia/state/shards/inventory/cirren-729c56db4b48.json",
+      "sha256": "bb61eaef66760de8fdcbe106a25252e076e542d288ca3c339bb501ad3cce1d9d",
+      "count": 41
+    },
+    {
+      "field": "inventory",
+      "bucket": "fenar",
+      "path": "campaigns/valenthia/state/shards/inventory/fenar-a1bb39d48349.json",
+      "sha256": "43fb7867edf2d961fbbe4486420cc9a5aed7d7a1908a8a0f93186225442f39e6",
+      "count": 23
+    },
+    {
+      "field": "inventory",
+      "bucket": "v",
+      "path": "campaigns/valenthia/state/shards/inventory/v-4c94485e0c21.json",
+      "sha256": "08aae5d25919ae1ff80a290119dfff51a28b502e7d55049ae895ab7eae55ea35",
+      "count": 147
+    },
+    {
+      "field": "journal_legs",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/journal_legs.json",
+      "sha256": "27bb94465a061db0a4adb4d8e8ef033b67e7d5ef2746115503d65817f18e4a1c",
+      "count": 0
+    },
+    {
+      "field": "knowledge",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/knowledge.json",
+      "sha256": "01b8f5bd6c56f9ef2de846d45da4dc0cc052f444be142bd5d1245099a2c1b280",
+      "count": 0
+    },
+    {
+      "field": "market",
+      "bucket": "Allhaven",
+      "path": "campaigns/valenthia/state/shards/market/allhaven-769d4a00b874.json",
+      "sha256": "1cc679914aa2a6c1c386865883ad7ce93b8ed3c9ff43bd30ef21e57a42337f9f",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Caer Veylan",
+      "path": "campaigns/valenthia/state/shards/market/caer-veylan-96f06ddb6fcf.json",
+      "sha256": "cdaf438e24a174904e8b0e517b69a2bdef2796f74fb133ef2ee724b707a66030",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Caereth",
+      "path": "campaigns/valenthia/state/shards/market/caereth-c7229f6328da.json",
+      "sha256": "462526790e9a906e61d56787fc09b2187adfcd6ede40ed371ebeff37bc746f3e",
+      "count": 16
+    },
+    {
+      "field": "market",
+      "bucket": "Eastwatch",
+      "path": "campaigns/valenthia/state/shards/market/eastwatch-37a07f239148.json",
+      "sha256": "144c00813bbf4ef2b3c785e5e5636b3929388a05f91c9f0a727170794f498a2c",
+      "count": 2
+    },
+    {
+      "field": "market",
+      "bucket": "Ilarath",
+      "path": "campaigns/valenthia/state/shards/market/ilarath-745df982626a.json",
+      "sha256": "6a5d068d88bde179a8a6946593a3c10e39ee963f3b14961db8524e6afde4255d",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Miregate Keep",
+      "path": "campaigns/valenthia/state/shards/market/miregate-keep-8cdb14bfab32.json",
+      "sha256": "1715276ba91e059c916cf7f39b91133725085edea521bc4a133aa67fea435859",
+      "count": 1
+    },
+    {
+      "field": "market",
+      "bucket": "Orsaven",
+      "path": "campaigns/valenthia/state/shards/market/orsaven-2187aed9ddfc.json",
+      "sha256": "4d99ed5696dfe6d54b65999a64ffdc8b3e678350223cc31ebcc94694c28221ff",
+      "count": 22
+    },
+    {
+      "field": "market",
+      "bucket": "Raukhar’s Rest",
+      "path": "campaigns/valenthia/state/shards/market/raukhar-s-rest-67ae52195ddd.json",
+      "sha256": "39e423ce7d015edd1262705ceeaf0971b508b64dca39119cae63f839ab1276be",
+      "count": 1
+    },
+    {
+      "field": "market",
+      "bucket": "Tarnford",
+      "path": "campaigns/valenthia/state/shards/market/tarnford-dfbca19bb08f.json",
+      "sha256": "8afe83c9e248fbdc4d8a983787fbdefd431e2130ae618e2a9086ec43db5d0cfc",
+      "count": 3
+    },
+    {
+      "field": "market",
+      "bucket": "Thornmere",
+      "path": "campaigns/valenthia/state/shards/market/thornmere-6f98210a3c64.json",
+      "sha256": "69ddb496f03b9cb5f34f031d556f4dfe039a773a4a00bee4a3090109538b203b",
+      "count": 3
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-01",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-01-0d1294845b6b.json",
+      "sha256": "2d69cf6bb378343b5e2c6f5bc1ca1dfc106615d5864496d3967d36ac38453794",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-03",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-03-3a7d68afe6df.json",
+      "sha256": "f5c28dba3c7abcdbefdafb25188c414bb246db2a520a5012884e234f401055d6",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-04",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-04-16b19b2581ae.json",
+      "sha256": "29c1b0e67d1ae65f2240d79695f6066ed9e3f108f9ff0dabee1eee6b439e1856",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-05",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-05-e8c6924f15da.json",
+      "sha256": "297908c59f7a76d674f47ad667b30a722ca294123890d21dbbe19000e70c4f66",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-06",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-06-9228767db065.json",
+      "sha256": "d7ec7756b85b791b750d1792fbe6f806c0db6243b5677ad02d5d731258a2e61f",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-07",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-07-44c3b0d0ae0b.json",
+      "sha256": "e8efde75ddf778d5e1c13ba151e7df4a202df1249ac99343415e9c3663af7fa5",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-08",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-08-f789a1c82484.json",
+      "sha256": "ce5a12b9c381628a170dad7e98b518b5fa7b7fcc8a723047c7bdb2c17e093e73",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-09",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-09-fbe79c34f7c0.json",
+      "sha256": "dedd16faa8d81f53756ee4bda6fe9cde1163e2182f5ef68c4d80b3f323563e68",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-10",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-10-3820630a2a80.json",
+      "sha256": "6f9094d437551b5de67a3d087ced24eb64f025ec3b4f5fcb1d04d1568e02cdf8",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-11",
+      "path": "campaigns/valenthia/state/shards/market/unassigned-city-11-96aec3c876ae.json",
+      "sha256": "a757af150d68341999e47f4ab34e80a5db6c6755e9bf395b8d1afd6861772e7d",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Veyrhold",
+      "path": "campaigns/valenthia/state/shards/market/veyrhold-df151a446292.json",
+      "sha256": "673d2a2b495e8edb7d3ff44083ef15ebb17bc50ee5d719291459004d1328aa3f",
+      "count": 10
+    },
+    {
+      "field": "quest_catalog",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/quest_catalog.json",
+      "sha256": "b8b99d56ccbb6fd09e0c27dd46855769822384e502df95c6c8d1799a3f1974fd",
+      "count": 16
+    },
+    {
+      "field": "quest_changes",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/quest_changes.json",
+      "sha256": "bb802eae34abfc2e630a5319e9359897eda86ad78035d735c7f7f0356d857461",
+      "count": 0
+    },
+    {
+      "field": "quest_hooks",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/quest_hooks.json",
+      "sha256": "a0da7728efbbd170046325148dc778acd66638287aad401fb3e912a33ffd18f1",
+      "count": 33
+    },
+    {
+      "field": "quest_runtime_text",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/quest_runtime_text.json",
+      "sha256": "68c8078210d3797b198ca7b09f613b86219a465a1814a56154d794f4527e888c",
+      "count": 1
+    },
+    {
+      "field": "quest_status_text",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/quest_status_text.json",
+      "sha256": "ef49115c108007b636af1613127f267cfbfb0973328ec6c9a8e80071095a82fb",
+      "count": 28
+    },
+    {
+      "field": "relationships",
+      "bucket": "caul",
+      "path": "campaigns/valenthia/state/shards/relationships/caul-e6b443143173.json",
+      "sha256": "6748f7e6c8ad12265220d783cb08fd8b2c37636939da9c5c0a0f63227ee5938d",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "cirren",
+      "path": "campaigns/valenthia/state/shards/relationships/cirren-729c56db4b48.json",
+      "sha256": "c29eabe18a9831dbcdce0a73543b969823d7360d549575cdf1c1a9f9247a763a",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "councillor",
+      "path": "campaigns/valenthia/state/shards/relationships/councillor-abc08ca79847.json",
+      "sha256": "2853fa14ace3095a7831e58b59983e08881b0c82d32a3894a65d8d66be6078e9",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "deren-korr",
+      "path": "campaigns/valenthia/state/shards/relationships/deren-korr-c73fe974b06c.json",
+      "sha256": "93d411882b8d835fd8678a153176f998df0b85d5922be712a00744fabdde30cf",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "dominion-emperor",
+      "path": "campaigns/valenthia/state/shards/relationships/dominion-emperor-1e959b84d0a4.json",
+      "sha256": "ea1c957fb9d7909c4bf6d7f341a44cb7a82a7b2ec614c44022fb5590081328cb",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "elara",
+      "path": "campaigns/valenthia/state/shards/relationships/elara-52af9a5514e2.json",
+      "sha256": "5739247c4be827230aaab100fe3be7b30a3633c63379f607f3266771a3fb38c1",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "fenar",
+      "path": "campaigns/valenthia/state/shards/relationships/fenar-a1bb39d48349.json",
+      "sha256": "66df74bff6028efc14ddf9acce5e4e99268f3789bd9461e0bba6b409d1e89827",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "halewood",
+      "path": "campaigns/valenthia/state/shards/relationships/halewood-3ad2deebd934.json",
+      "sha256": "aa27c3b09686452d073b82edc02945ec651d6598e5537a49b3a47875216065c5",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "huw",
+      "path": "campaigns/valenthia/state/shards/relationships/huw-7f73860ef190.json",
+      "sha256": "47fae5a47fe8a6b856cf114da62065a69fd48e4db60afdcf39acf73e5ca7356d",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "mara",
+      "path": "campaigns/valenthia/state/shards/relationships/mara-c8b6c061e859.json",
+      "sha256": "048d5021827b455344eb0717e797229897be39fac03ab9b76943372c46362194",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "necromantic-surgeon",
+      "path": "campaigns/valenthia/state/shards/relationships/necromantic-surgeon-cf3180861039.json",
+      "sha256": "7ac546e4654e6e094d67b0738a526525c3c2e5f18f5f62972918544dd0911057",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "northern-bellfounder",
+      "path": "campaigns/valenthia/state/shards/relationships/northern-bellfounder-a29493fecb09.json",
+      "sha256": "7eb8fbd4a728ee9136da1c5a1ce7aac6ff856009137d79668eaf97d68a2fcdc9",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "oren-vath",
+      "path": "campaigns/valenthia/state/shards/relationships/oren-vath-d86a1be71b47.json",
+      "sha256": "09efb09a088ea987212e8cf703e1f18659c95fa1eac7ccc8572d119ce49faf36",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "pale-chancellor",
+      "path": "campaigns/valenthia/state/shards/relationships/pale-chancellor-ecc5930a61e8.json",
+      "sha256": "8f3eadf53dc1d7ea636cc65812288ad6fb3446b34d521af72eb206dae0e9d5b7",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "program-physician",
+      "path": "campaigns/valenthia/state/shards/relationships/program-physician-6e0d0d5171d7.json",
+      "sha256": "5f2e406a880eb58cb17099d5d43a4ca73fd17f9888f36f79d6c2d3e5a33c9ba0",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "rusk",
+      "path": "campaigns/valenthia/state/shards/relationships/rusk-0d2219c3617d.json",
+      "sha256": "3f9ed84081e54dcf0eaca98cd804d9e697fc9f9c0daf7059ebc8bb62bb09ffa9",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "sera-veyt",
+      "path": "campaigns/valenthia/state/shards/relationships/sera-veyt-a79cdc401db2.json",
+      "sha256": "6127d2d9014b6a1fef89aed85d7b77ebf1844381cb1c15c3b78520fbb7fd6be1",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "severin",
+      "path": "campaigns/valenthia/state/shards/relationships/severin-a50d2c361442.json",
+      "sha256": "d75b700b734f46cd88e6d2d4ac4f8b56c0f5094ace7d26ccacd36beaf2537c18",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "stormhold-junior-custodian",
+      "path": "campaigns/valenthia/state/shards/relationships/stormhold-junior-custodian-6e474dcbffbd.json",
+      "sha256": "ef5af1d719fcd5705dc0d20a8c1b912910a4bd0dc2d98e3f3bcf43b0f42c56ba",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "tamsin",
+      "path": "campaigns/valenthia/state/shards/relationships/tamsin-2858726b5765.json",
+      "sha256": "c919cfcd811979c61bc315cb3a75dc2d695dfa146c87f019694f1f1753da4d90",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "tobin",
+      "path": "campaigns/valenthia/state/shards/relationships/tobin-93effa7cbb8c.json",
+      "sha256": "fe9b2db26c7caea3783ba9e1bd33819faf48d7dbe910c017e59daab8c4682d44",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "ves-tern",
+      "path": "campaigns/valenthia/state/shards/relationships/ves-tern-cde5e0142da1.json",
+      "sha256": "010fc486516e56e9e763338c78e27ebfc7c3567cf05eee01a71ca9a97eb10fb2",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "veyr-troupe-impresario",
+      "path": "campaigns/valenthia/state/shards/relationships/veyr-troupe-impresario-f3deb09377c3.json",
+      "sha256": "b0ca38b39369444cb9143a4c705906ec11876bd045075fb16e856e6fdc2e42f8",
+      "count": 1
+    },
+    {
+      "field": "schemes",
+      "bucket": null,
+      "path": "campaigns/valenthia/state/shards/schemes.json",
+      "sha256": "36a613f4414e3e94000321a1a84f85ece7ae45a110494236fc7961049ec40d2d",
+      "count": 27
+    }
+  ]
+}
