@@ -1,0 +1,22 @@
+{
+  "bucket": "severin",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"severin\",\"elara\"]": {
+      "affection": "",
+      "basis": "Retains control of his house and its commitments.",
+      "fear": "",
+      "from_id": "severin",
+      "id": "[\"data/npcs/relationships.csv\",\"severin\",\"elara\"]",
+      "loyalty": "",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Three-house association",
+      "source": "automation/recovery/chunks/D384/PLAY-REC-D384-THREE-HOUSE-ASSOCIATION-RATIFIED-CAERETH-ROAD-RAID-001.json",
+      "to_id": "elara",
+      "trust": "Authorizes representation on agreed positions",
+      "visibility": "mixed"
+    }
+  },
+  "field": "relationships"
+}

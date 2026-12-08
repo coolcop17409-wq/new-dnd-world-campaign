@@ -1,0 +1,134 @@
+{
+  "bucket": null,
+  "data": {
+    "allhaven": {
+      "blocker": "Distant regional preparation. Establish travel, actual contact, timing and consent before revealing the situation.",
+      "chapter": "Open a protected road or defend access to emergency shelter.",
+      "id": "allhaven",
+      "owner": "prep/dm-only/dm-orath-regional-arcs.md",
+      "scale": "major",
+      "title": "Equal protection under the Allhaven charter"
+    },
+    "briar": {
+      "blocker": "Closed and paid in full.",
+      "chapter": "Both local objectives complete; preserve the settlement.",
+      "id": "briar",
+      "owner": "prep/dm-only/dm-orath-regional-arcs.md",
+      "scale": "regional",
+      "title": "Briar Lodge"
+    },
+    "cirren": {
+      "blocker": "No informed party member has seen the disputed notices. A family letter cannot open this case.",
+      "chapter": "Walk a delivery, then compare a witness’s actual words to the formal withdrawal.",
+      "id": "cirren",
+      "owner": "prep/dm-only/dm-cirren-family-mentor.md",
+      "scale": "major",
+      "title": "Cirren and the witnesses’ guild case"
+    },
+    "court": {
+      "blocker": "Two letters left; neither peer has established receipt, a reply or an audience.",
+      "chapter": "The terms on which a household can leave; what V will ask of a surviving court.",
+      "id": "court",
+      "owner": "prep/dm-only/ashen-regency-field-operations-dm-only.md",
+      "scale": "major",
+      "title": "Caul and the surviving court"
+    },
+    "covenant": {
+      "blocker": "Test V’s fragmentary recollection against records with independent custody.",
+      "chapter": "Follow the returned referral and find who could actually authorize admission.",
+      "id": "covenant",
+      "owner": "prep/dm-only/dm-covenant-aftercare.md",
+      "scale": "major",
+      "title": "V and the Seventh Seat"
+    },
+    "diplomacy": {
+      "blocker": "No supranational mandate. A further Ossent response needs real receipt.",
+      "chapter": "Decide what limited recognition can accomplish for an actual petition or consultation.",
+      "id": "diplomacy",
+      "owner": "prep/dm-only/dm-standing-story-directions.md",
+      "scale": "major",
+      "title": "The three houses and Crown diplomacy"
+    },
+    "divine": {
+      "blocker": "No party discovery. Identifying the killer needs separately authenticated evidence, including a surviving field account. The other two victims have distinct dossiers.",
+      "chapter": "Test when carts were diverted at the Sedgecross lime yard. The field or documentary route can close the civilian question independently.",
+      "id": "divine",
+      "owner": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "scale": "major",
+      "title": "The three divine deaths"
+    },
+    "drusk": {
+      "blocker": "Distant regional preparation. Establish travel, actual contact, timing and consent before revealing the situation.",
+      "chapter": "Keep an evacuation corridor open or protect independent valley votes.",
+      "id": "drusk",
+      "owner": "prep/dm-only/dm-orath-regional-arcs.md",
+      "scale": "major",
+      "title": "Drusk’s road peace"
+    },
+    "dunwall": {
+      "blocker": "Distant regional preparation. Establish travel, actual contact, timing and consent before revealing the situation.",
+      "chapter": "Protect an evacuation or change control of one crossing.",
+      "id": "dunwall",
+      "owner": "prep/dm-only/dm-orath-regional-arcs.md",
+      "scale": "major",
+      "title": "Civilian freedom at the occupied crossing"
+    },
+    "fenar": {
+      "blocker": "At the D462 trail decision. Family visit accepted. No arrival, household reply or refuge undertaking.",
+      "chapter": "Give Fenar her own reunion at the family table if the party reaches home. The invitation and the refuge have separate recipients.",
+      "id": "fenar",
+      "owner": "prep/dm-only/dm-standing-story-directions.md",
+      "scale": "major",
+      "title": "Fenar and the open refuge"
+    },
+    "house": {
+      "blocker": "Recognition, tenure, technical access and endorsement have separate owners.",
+      "chapter": "Test one ancient household duty against the surviving seat and its living stakeholders.",
+      "id": "house",
+      "owner": "prep/dm-only/dm-estate-ancestry.md",
+      "scale": "major",
+      "title": "Vaishnavi inheritance and the house V builds"
+    },
+    "ilvaran": {
+      "blocker": "Public valley road reached. The outer-basin market, its participants and Ilarath require distinct actual access.",
+      "chapter": "At the market, establish who hired the clearance crew and who has authority over residents.",
+      "id": "ilvaran",
+      "owner": "prep/dm-only/dm-orath-regional-arcs.md",
+      "scale": "major",
+      "title": "Ilvaran residence and refuge"
+    },
+    "mara": {
+      "blocker": "The Thornmere comparison is complete. V postponed the crossing and prefers Harrowdelve first when ready.",
+      "chapter": "Test her field notes against the Harrowdelve quarry evidence if V takes up the Arden journey.",
+      "id": "mara",
+      "owner": "prep/dm-only/dm-covenant-aftercare.md",
+      "scale": "major",
+      "title": "Mara’s Convergence investigation"
+    },
+    "stormhold": {
+      "blocker": "D453 closes the specific concession claim. V has received no report. Reach a willing local source for either inquiry.",
+      "chapter": "Learn what the written withdrawal settles at the harbor, or address the supporting islands’ own obligations.",
+      "id": "stormhold",
+      "owner": "prep/dm-only/dm-orath-regional-arcs.md",
+      "scale": "major",
+      "title": "Who bears the cost of Stormhold’s custody"
+    },
+    "western": {
+      "blocker": "The evacuation and frontier fee are complete. No new raids or presumed Crown response.",
+      "chapter": "Test one authorization chain or protect a witness who wants to speak.",
+      "id": "western",
+      "owner": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "scale": "major",
+      "title": "Accountability after Kestrel"
+    },
+    "wychstone": {
+      "blocker": "Lease offer unanswered.",
+      "chapter": "Test safe access at the ridge and what it costs the people using the paddocks.",
+      "id": "wychstone",
+      "owner": "prep/dm-only/dm-wychstone-hold.md",
+      "scale": "regional",
+      "title": "Wychstone Hold"
+    }
+  },
+  "field": "quest_catalog"
+}

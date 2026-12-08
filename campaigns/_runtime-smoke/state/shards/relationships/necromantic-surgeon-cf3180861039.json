@@ -1,0 +1,22 @@
+{
+  "bucket": "necromantic-surgeon",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"necromantic-surgeon\",\"pale-chancellor\"]": {
+      "affection": "",
+      "basis": "The Surgeon resents disposable mortal status. Peer membership remains an ambition.",
+      "fear": "",
+      "from_id": "necromantic-surgeon",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"necromantic-surgeon\",\"pale-chancellor\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Possible access to peer knowledge and patronage.",
+      "source": "prep/dm-only/long-arc-two-antagonists-dm-only.md",
+      "to_id": "pale-chancellor",
+      "trust": "",
+      "visibility": "dm"
+    }
+  },
+  "field": "relationships"
+}

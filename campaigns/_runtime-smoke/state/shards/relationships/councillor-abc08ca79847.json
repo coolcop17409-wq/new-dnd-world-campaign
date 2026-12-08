@@ -1,0 +1,22 @@
+{
+  "bucket": "councillor",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"councillor\",\"elara\"]": {
+      "affection": "",
+      "basis": "Promised inclusion at a relevant consultation without fixing a date.",
+      "fear": "",
+      "from_id": "councillor",
+      "id": "[\"data/npcs/relationships.csv\",\"councillor\",\"elara\"]",
+      "loyalty": "",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "Seeks her counsel",
+      "shared_interests": "Trade and frontier security",
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json",
+      "to_id": "elara",
+      "trust": "",
+      "visibility": "mixed"
+    }
+  },
+  "field": "relationships"
+}

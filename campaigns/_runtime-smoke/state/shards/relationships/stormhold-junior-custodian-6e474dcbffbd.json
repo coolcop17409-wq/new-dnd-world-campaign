@@ -1,0 +1,22 @@
+{
+  "bucket": "stormhold-junior-custodian",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"stormhold-junior-custodian\",\"stormhold-negotiator\"]": {
+      "affection": "",
+      "basis": "The custodian can seek evidence and a review. The fixer cannot command the custodians.",
+      "fear": "",
+      "from_id": "stormhold-junior-custodian",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"stormhold-junior-custodian\",\"stormhold-negotiator\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Competing positions on a particular concession.",
+      "source": "prep/dm-only/dm-orath-regional-arcs.md",
+      "to_id": "stormhold-negotiator",
+      "trust": "",
+      "visibility": "dm"
+    }
+  },
+  "field": "relationships"
+}

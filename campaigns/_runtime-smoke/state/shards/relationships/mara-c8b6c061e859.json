@@ -1,0 +1,38 @@
+{
+  "bucket": "mara",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"mara\",\"fenar\"]": {
+      "affection": "Growing affection and friendship",
+      "basis": "Their shared history is independent of V’s approval.",
+      "fear": "",
+      "from_id": "mara",
+      "id": "[\"data/npcs/relationships.csv\",\"mara\",\"fenar\"]",
+      "loyalty": "",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "",
+      "source": "campaign/continuity/npcs.md",
+      "to_id": "fenar",
+      "trust": "",
+      "visibility": "mixed"
+    },
+    "[\"data/npcs/relationships.csv\",\"mara\",\"v\"]": {
+      "affection": "Longstanding reciprocal love",
+      "basis": "Separate professional authority and personal consent.",
+      "fear": "",
+      "from_id": "mara",
+      "id": "[\"data/npcs/relationships.csv\",\"mara\",\"v\"]",
+      "loyalty": "Freely chosen partnership",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Evidence preservation and the funded survey",
+      "source": "automation/recovery/chunks/D397/PLAY-REC-D397-MARA-COMPANION-ASSIGNMENT-HELM-ATTUNED-BLACKTHORN-PENDING-001.json",
+      "to_id": "v",
+      "trust": "Entrusted professional collaboration",
+      "visibility": "mixed"
+    }
+  },
+  "field": "relationships"
+}

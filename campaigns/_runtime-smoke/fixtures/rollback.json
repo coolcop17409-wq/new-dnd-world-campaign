@@ -1,0 +1,14 @@
+{
+  "mode": "synthetic",
+  "campaign_id": "runtime-smoke",
+  "kind": "test_rollback",
+  "event_id": "EVT-V2-FULL-STATE-ROLLBACK-001",
+  "expected_revision": 1,
+  "predecessor": "EVT-V2-FULL-STATE-SMOKE-001",
+  "source_checkpoint": "SYNTHETIC-NEXT",
+  "restore_checkpoint": "SYNTHETIC-BASE",
+  "destination_checkpoint": "SYNTHETIC-RESTORED",
+  "restore_head_hash": "9b046b695dbbb2d2e1fff371300946d0fbaeb0fcc454426ec1683245d0a91086",
+  "restore_domain_hash": "a86ad276dcde88d2212535811fb3539e55c20cdb66fcdadc241b027b781ea50a",
+  "evidence": "Synthetic rollback only, no gameplay"
+}

@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "mode": "shadow_sharded_projection",
+  "checkpoint": "SYNTHETIC-BASE",
+  "meta": {
+    "checkpoint": "SYNTHETIC-BASE",
+    "mode": "shadow_domain_projection",
+    "notes": [
+      "No imported quantity is presumed physical, transferable or owned from sheet location alone.",
+      "Historical purchase/memorandum rows, unlimited dart marker, shared custody, old item text and stale quoted terms are preserved, not interpreted as new assets.",
+      "Quest catalogue does not imply accepted quests. Exact played owner text remains authoritative. Unknown historical individual knowledge is not silently populated.",
+      "Estate balances/coverage and stock rows are projections. Existing Python and market validators own financial replay; no second posting or due-date income."
+    ],
+    "schema_version": 1,
+    "source_commit": "b435776ea49232ed64f402662dea2035a22953fe",
+    "source_pins": {
+      "campaign/continuity/quests.md": "f9b16d7e6143408552355c88eaaf9c51d75ac685",
+      "dashboard/dashboard.json": "a12706c10ff01070c9b6736c008f33eb5881d597",
+      "data/npcs/relationships.csv": "67ed8bf241a9c0ada91aef567b525176675b7ae9",
+      "data/npcs/schemes.csv": "ddf1c451d51b3adcfea254a565337a8bf6c0207b",
+      "prep/dm-only/npcs/relationships.csv": "2f64756da64375a432f34aab2bd9a8854802bcb5",
+      "prep/dm-only/npcs/schemes.csv": "056b967a2ee35cb1fb2f6913e9f0b4415c8352af",
+      "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
+      "prep/dm-only/quest-delivery/hooks.csv": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "runtime/QUEST_DELIVERY.md": "687bc33196db60efdd9baa6ade0e9d2ec254057d",
+      "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c"
+    }
+  },
+  "records": [
+    {
+      "field": "adjudicated_facts",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/adjudicated_facts.json",
+      "sha256": "0dd7b6c785bfd9665485fdda8bbdca89bdfc571709c6a4fc2e1582fc8d6e91f7",
+      "count": 0
+    },
+    {
+      "field": "communications",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/communications.json",
+      "sha256": "e2b6e5969cd53f8967bddb17b667b1a58b7b187a3392cef9b2d14c395db20685",
+      "count": 0
+    },
+    {
+      "field": "estate_coverage",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/estate_coverage.json",
+      "sha256": "fadb2f37b1d51482678e281161a51f0aab1fdfc11de9ecbc3551b039b2558470",
+      "count": 8
+    },
+    {
+      "field": "estates",
+      "bucket": "Blackthorn",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/blackthorn-7d7c38842e13.json",
+      "sha256": "a188d281ed8a7e5649b567c491294ef463456edf0506d4367c64ce4e77542255",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Miregate",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/miregate-2c97e0589b90.json",
+      "sha256": "4c9b96897bcb85837033f60a43e040b61ecc0248a5e10a0e8dfc504a01b954b7",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Old Distributary Fort",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/old-distributary-fort-388bf525b67a.json",
+      "sha256": "0584d770d060c38c7a776ef58d371625ec75df19dbde6065c5bbec1b6d70d2fc",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Reedbed",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/reedbed-38e03b76ee52.json",
+      "sha256": "2b3ffbde251c1cf7322df932e3cd37a47ca9f69f2a4c71fadf76a3e87a001714",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Silverward Ancestral Seat",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/silverward-ancestral-seat-e979cd11358a.json",
+      "sha256": "e8ed100ce6f39362f79f8f2f8226edd006e686643b75ebd52c8688bbc45573dc",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Silverward Crossing",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/silverward-crossing-bbf69842c90c.json",
+      "sha256": "429a1e7f8b913ecc9c1dc71fc0d489402bf4faeb25d785be3c13d31c1f639e3e",
+      "count": 1
+    },
+    {
+      "field": "estates",
+      "bucket": "Western Customs Tower",
+      "path": "campaigns/_runtime-smoke/state/shards/estates/western-customs-tower-ddf6dcfcf494.json",
+      "sha256": "6d1b9fba0c5fdefd0854a94d5093b557d94251531b9b8b81a47326c886d66b45",
+      "count": 1
+    },
+    {
+      "field": "inventory",
+      "bucket": "cirren",
+      "path": "campaigns/_runtime-smoke/state/shards/inventory/cirren-729c56db4b48.json",
+      "sha256": "0a9f87e0f72f4d5fa7bbdd6036413fdc0da3d30f554a421731a84aebe7390566",
+      "count": 41
+    },
+    {
+      "field": "inventory",
+      "bucket": "fenar",
+      "path": "campaigns/_runtime-smoke/state/shards/inventory/fenar-a1bb39d48349.json",
+      "sha256": "4d50dad51e28259129515618d80ce4e8de8b318aae7efd5da357656cb9e4b34f",
+      "count": 23
+    },
+    {
+      "field": "inventory",
+      "bucket": "v",
+      "path": "campaigns/_runtime-smoke/state/shards/inventory/v-4c94485e0c21.json",
+      "sha256": "7acc3fe3dd487f074a40292f5a8d24a1248a82654a0ef0cb2494123ae33f5ce9",
+      "count": 147
+    },
+    {
+      "field": "journal_legs",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/journal_legs.json",
+      "sha256": "f2df2d994421b19c41d4b0edcf8c1da6cfee2deeb81376d5fa277bba32a449e1",
+      "count": 0
+    },
+    {
+      "field": "knowledge",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/knowledge.json",
+      "sha256": "851e948740eeed3a07169fdbb6b1228e443a01f0fb70cb450a8cfcc19c8406e0",
+      "count": 0
+    },
+    {
+      "field": "market",
+      "bucket": "Allhaven",
+      "path": "campaigns/_runtime-smoke/state/shards/market/allhaven-769d4a00b874.json",
+      "sha256": "f2deb81b2ed041a3ca63b0081d17bd68b4308e102c603aa9f357188fd804e0a5",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Caer Veylan",
+      "path": "campaigns/_runtime-smoke/state/shards/market/caer-veylan-96f06ddb6fcf.json",
+      "sha256": "66ddc86799dfa6dc13fc5171f740e5188bd693edaea44ef0c06ea6949e62719f",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Caereth",
+      "path": "campaigns/_runtime-smoke/state/shards/market/caereth-c7229f6328da.json",
+      "sha256": "411cc1ee2b26ed6f31fe7190e73df558e11fa56d5f9ca6ef71a30ceec0a60794",
+      "count": 16
+    },
+    {
+      "field": "market",
+      "bucket": "Eastwatch",
+      "path": "campaigns/_runtime-smoke/state/shards/market/eastwatch-37a07f239148.json",
+      "sha256": "4d73f45b43667d76b0f457f9db3f1a3f44c43b399b87881d1f2d5bb9417c6bb0",
+      "count": 2
+    },
+    {
+      "field": "market",
+      "bucket": "Ilarath",
+      "path": "campaigns/_runtime-smoke/state/shards/market/ilarath-745df982626a.json",
+      "sha256": "1cd5c328de917d4c025afc689f83fb0462eb4da4608400bd0de403d36b4edf8c",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Miregate Keep",
+      "path": "campaigns/_runtime-smoke/state/shards/market/miregate-keep-8cdb14bfab32.json",
+      "sha256": "460757e201c628eacac91fb6cd094be3e6ff2e7c7e3da03cec69cda03e36e944",
+      "count": 1
+    },
+    {
+      "field": "market",
+      "bucket": "Orsaven",
+      "path": "campaigns/_runtime-smoke/state/shards/market/orsaven-2187aed9ddfc.json",
+      "sha256": "e7b814f5123882e1b05c97199dc4fb04f76ccd40abb4ab3c6d177d79f610ca59",
+      "count": 22
+    },
+    {
+      "field": "market",
+      "bucket": "Raukhar’s Rest",
+      "path": "campaigns/_runtime-smoke/state/shards/market/raukhar-s-rest-67ae52195ddd.json",
+      "sha256": "55ba69cc778795e33b26a4263849c64aecadebed35d8e448bfafeebbee175c19",
+      "count": 1
+    },
+    {
+      "field": "market",
+      "bucket": "Tarnford",
+      "path": "campaigns/_runtime-smoke/state/shards/market/tarnford-dfbca19bb08f.json",
+      "sha256": "178f214129434615aec3451358463f7a425a0e27a8b78681e9626e2f707c366d",
+      "count": 3
+    },
+    {
+      "field": "market",
+      "bucket": "Thornmere",
+      "path": "campaigns/_runtime-smoke/state/shards/market/thornmere-6f98210a3c64.json",
+      "sha256": "667f9a07caa112911fb032274e250e7b5532e7d9c1ddbbb630d1c082a6c3aa5d",
+      "count": 3
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-01",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-01-0d1294845b6b.json",
+      "sha256": "71b92263ec3fd97d65329474ae4b73cb4d05dc505df6e86eea35f7066148a752",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-03",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-03-3a7d68afe6df.json",
+      "sha256": "f197610bfcc62ca75fec43f04b233786fe160b6cf05151020ca0fec12520cf42",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-04",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-04-16b19b2581ae.json",
+      "sha256": "6342fef6a79fd3b85436d777eb1d21b01d79aae8f79e6931a7fba7ebcbfe5b17",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-05",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-05-e8c6924f15da.json",
+      "sha256": "a26a1b93b3443591a1644d00be8700b497090d0a8302d9fc7549fddde2973f0e",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-06",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-06-9228767db065.json",
+      "sha256": "befb13159ee0e42736d61c2a6e5be2416c4081c74e23cf66e51f68e86f79ad7b",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-07",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-07-44c3b0d0ae0b.json",
+      "sha256": "2970c5be42694fff972c9f7c52929ac6b6c56dbb7f6c3e95d2f2312990b6a781",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-08",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-08-f789a1c82484.json",
+      "sha256": "5fcf06ce19ccc6a7d3ee89e09c2b6e6fce872ed173c42b916b49d19cc6d36cbb",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-09",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-09-fbe79c34f7c0.json",
+      "sha256": "a5a3a77f1b97890838a52ecca6b95834cc7c80aa1ed94d79279d962e3809edf5",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-10",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-10-3820630a2a80.json",
+      "sha256": "3d5338ee9acc92deb699da401104d2081247381862b7b7f7665dd1fcd28489b8",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "UNASSIGNED-CITY-11",
+      "path": "campaigns/_runtime-smoke/state/shards/market/unassigned-city-11-96aec3c876ae.json",
+      "sha256": "577e83f68afe1edb0dd45a96d809762e4e96d5a7ff6e18e5a664f85eaae15274",
+      "count": 10
+    },
+    {
+      "field": "market",
+      "bucket": "Veyrhold",
+      "path": "campaigns/_runtime-smoke/state/shards/market/veyrhold-df151a446292.json",
+      "sha256": "7097ad5eb18c5b1413ebea45ada0165b16c021bc1d336ced0f1504eb7e5aa559",
+      "count": 10
+    },
+    {
+      "field": "quest_catalog",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/quest_catalog.json",
+      "sha256": "46e9b033af469519bd607b041f4b922a0e90871c57c3be3deeef4670ec45778b",
+      "count": 16
+    },
+    {
+      "field": "quest_changes",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/quest_changes.json",
+      "sha256": "3a34ec919387adbb9cbf112f4d2ac868ec7ddb4c9a3e85eb7dc7d97f00d6444b",
+      "count": 0
+    },
+    {
+      "field": "quest_hooks",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/quest_hooks.json",
+      "sha256": "d0f70191755fd47663f9e9046ad53ed90cba12be58625bae3f3895177e8bc1d8",
+      "count": 33
+    },
+    {
+      "field": "quest_runtime_text",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/quest_runtime_text.json",
+      "sha256": "720414b0b0682b01c516f42f90e82bc305fb4d2109b5d497c5ae1706bbb46930",
+      "count": 1
+    },
+    {
+      "field": "quest_status_text",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/quest_status_text.json",
+      "sha256": "fc9960b0a873ecb7b67bc5150ac89ade414f7efab39898dd6aa4ad0b356ca78c",
+      "count": 28
+    },
+    {
+      "field": "relationships",
+      "bucket": "caul",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/caul-e6b443143173.json",
+      "sha256": "3f8d671a2f69af0adc1651d018f89ee2b0a4129757ef15035478311247c4f25a",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "cirren",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/cirren-729c56db4b48.json",
+      "sha256": "1cb071b4fff577838df611bc33a7ff3c88bbd5d4303d93ad6294b20bcfe18e84",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "councillor",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/councillor-abc08ca79847.json",
+      "sha256": "8b45424fe7570cd44e22518e4d9ddba962f1a2476b2794779e67f65f210464ac",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "deren-korr",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/deren-korr-c73fe974b06c.json",
+      "sha256": "ea81b25cba85335a9379396bfa9f3222df296714137a29183e112d57e2a0760d",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "dominion-emperor",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/dominion-emperor-1e959b84d0a4.json",
+      "sha256": "4b055dffb2371b8fa45808709d14cf1d1b0f7457ee6f19b30e4be43275f9a89d",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "elara",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/elara-52af9a5514e2.json",
+      "sha256": "c6440e5cfbd74c7b91ce65264d30c21eb880a1efe8dea68e102cb0c844daa6a2",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "fenar",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/fenar-a1bb39d48349.json",
+      "sha256": "7c467fc3867b75fb870f2cce7e7141f6cdb485ee12d162c7f1c8753b3b1b4d27",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "halewood",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/halewood-3ad2deebd934.json",
+      "sha256": "8110c7f90065c344ec12f69ab3350b9fa8a5f42e86f6739175a5db6bc056ee52",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "huw",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/huw-7f73860ef190.json",
+      "sha256": "d2808fb374d67d93f84c0fe198f7cc8578899027f156e4e0a8c3079f7598e8d4",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "mara",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/mara-c8b6c061e859.json",
+      "sha256": "02aea359134dbaf29d5dbfc926b0713faeec56bf0afca9b7efcd829409e3f668",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "necromantic-surgeon",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/necromantic-surgeon-cf3180861039.json",
+      "sha256": "fa756a87d4b5f62aadf2e4d4b29eef298ba12db65446a7200ad3408d5737d7f5",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "northern-bellfounder",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/northern-bellfounder-a29493fecb09.json",
+      "sha256": "db7b2ff25f98e9974277200fc858d699e78fee62020a857e61a856e5bfb1b7ac",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "oren-vath",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/oren-vath-d86a1be71b47.json",
+      "sha256": "c377b9c4233c4e2a57d184fe22f244f8d485d275d17d2acfa7fe7374d23501ed",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "pale-chancellor",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/pale-chancellor-ecc5930a61e8.json",
+      "sha256": "4cc66f7af9d957c7e98428403931c56706e9f2fb623a4a587869dd392dfaec53",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "program-physician",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/program-physician-6e0d0d5171d7.json",
+      "sha256": "499714ef31fdf1a1168a36b4c2936cf6af0ccbc5159a08199db1bfdf18a727f1",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "rusk",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/rusk-0d2219c3617d.json",
+      "sha256": "9d737ce78780794924f10b30d5ce4398c7169665f18914f5bc7b072c1104dd42",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "sera-veyt",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/sera-veyt-a79cdc401db2.json",
+      "sha256": "836b1fa929f6aa4fa61a89547ea792b84c5531f49c95420ab1b6a562f699985a",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "severin",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/severin-a50d2c361442.json",
+      "sha256": "6efbae51f7dbae7818c2fc375b15c610aba3d9afd3b6689997537116464c71ea",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "stormhold-junior-custodian",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/stormhold-junior-custodian-6e474dcbffbd.json",
+      "sha256": "c52790068eb42f7a0e6e06c85a71809e6505fd9ca2b79c0f5e1c47551dfd6d4e",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "tamsin",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/tamsin-2858726b5765.json",
+      "sha256": "be91f550bf716151afac4492e8fb79135107e26c7f5159b1e8bb6ed053855b91",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "tobin",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/tobin-93effa7cbb8c.json",
+      "sha256": "de52cd294a5e233ad9b6523251682a86e9bb5b2765753acbefe9a475ac2010e1",
+      "count": 2
+    },
+    {
+      "field": "relationships",
+      "bucket": "ves-tern",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/ves-tern-cde5e0142da1.json",
+      "sha256": "c07023cf767aee33703fb8cf55721c23c7f6fa4f49f5663152241bed507f2884",
+      "count": 1
+    },
+    {
+      "field": "relationships",
+      "bucket": "veyr-troupe-impresario",
+      "path": "campaigns/_runtime-smoke/state/shards/relationships/veyr-troupe-impresario-f3deb09377c3.json",
+      "sha256": "37861666adb847570be394cdb1ab4443b7caa283736ce6ff48ec7036ae3cbd55",
+      "count": 1
+    },
+    {
+      "field": "schemes",
+      "bucket": null,
+      "path": "campaigns/_runtime-smoke/state/shards/schemes.json",
+      "sha256": "22d1f72856ab213b855dff251223bd30b84830a07e2ba5f251be89ad9adf4cef",
+      "count": 27
+    }
+  ]
+}

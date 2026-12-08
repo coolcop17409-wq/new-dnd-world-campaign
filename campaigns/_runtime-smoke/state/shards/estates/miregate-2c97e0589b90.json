@@ -1,0 +1,33 @@
+{
+  "bucket": "Miregate",
+  "data": {
+    "Miregate": {
+      "actual_expense_after_snapshot_gp": "4417.20",
+      "actual_income_after_snapshot_gp": "4320.48",
+      "available_gp": "386.42",
+      "cash_after_snapshot_events_gp": "-100.95",
+      "cash_gp": "400.45",
+      "inventory_book_quantity": "0.0000",
+      "inventory_eligible_to_ship_quantity": "0.0000",
+      "inventory_in_transit_cost_basis_gp": "0.00",
+      "inventory_in_transit_quantity": "0.0000",
+      "inventory_items": {},
+      "inventory_on_site_cost_basis_gp": "0.00",
+      "inventory_quantity_delta_after_snapshot": "0.0000",
+      "inventory_reserved_delta_after_snapshot": "0.0000",
+      "inventory_transit_quantity_delta_after_snapshot": "0.0000",
+      "liabilities_gp": "14.03",
+      "projected_available_gp": "386.42",
+      "projected_cash_gp": "400.45",
+      "projected_liabilities_gp": "14.03",
+      "projected_receivables_gp": "2.01",
+      "receivable_events_after_snapshot_gp": "2.01",
+      "receivables_gp": "2.01",
+      "snapshot_available_gp": "487.37",
+      "snapshot_cash_gp": "501.40",
+      "snapshot_liabilities_gp": "14.03",
+      "snapshot_receivables_gp": "0.00"
+    }
+  },
+  "field": "estates"
+}

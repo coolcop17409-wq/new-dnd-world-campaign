@@ -1,0 +1,2234 @@
+{
+  "bucket": "v",
+  "data": {
+    "[\"v\",\"204.46gp scenario — DO NOT SPEND\"]": {
+      "id": "[\"v\",\"204.46gp scenario — DO NOT SPEND\"]",
+      "item": "204.46gp scenario — DO NOT SPEND",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 204.46,
+      "raw": {
+        "detail": "",
+        "holder": "Archived invalid 80/20 hypothesis. The 204.46 gp scenario and 222.70 gp source estimate are superseded; current cash and Carrow are reconstructed in Property.",
+        "item": "204.46gp scenario — DO NOT SPEND",
+        "qty": "204.46",
+        "quantity_display": "204.46"
+      }
+    },
+    "[\"v\",\"80% scenario Carrow share — NOT BOOKED\"]": {
+      "id": "[\"v\",\"80% scenario Carrow share — NOT BOOKED\"]",
+      "item": "80% scenario Carrow share — NOT BOOKED",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 18.24,
+      "raw": {
+        "detail": "",
+        "holder": "Archived invalid 80/20 hypothesis, never booked. Its 18.24 gp result does not govern the current payable; use Property and row 31.",
+        "item": "80% scenario Carrow share — NOT BOOKED",
+        "qty": "18.24",
+        "quantity_display": "18.24"
+      }
+    },
+    "[\"v\",\"80% scenario direct costs — NOT VERIFIED\"]": {
+      "id": "[\"v\",\"80% scenario direct costs — NOT VERIFIED\"]",
+      "item": "80% scenario direct costs — NOT VERIFIED",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1160,
+      "raw": {
+        "detail": "",
+        "holder": "Estimated direct production labor/materials/handling only. Do not conflate with separate180gp capital outlay.",
+        "item": "80% scenario direct costs — NOT VERIFIED",
+        "qty": "1160",
+        "quantity_display": "1160"
+      }
+    },
+    "[\"v\",\"80% scenario gross profit — NOT VERIFIED\"]": {
+      "id": "[\"v\",\"80% scenario gross profit — NOT VERIFIED\"]",
+      "item": "80% scenario gross profit — NOT VERIFIED",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 608,
+      "raw": {
+        "detail": "",
+        "holder": "Sales minus modeled COGS; general overhead excluded from gross profit calculation.",
+        "item": "80% scenario gross profit — NOT VERIFIED",
+        "qty": "608",
+        "quantity_display": "608"
+      }
+    },
+    "[\"v\",\"A-01 Consciousness Preservation Capsule\"]": {
+      "id": "[\"v\",\"A-01 Consciousness Preservation Capsule\"]",
+      "item": "A-01 Consciousness Preservation Capsule",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Custody after A-01 release unconfirmed; do not assume carried",
+        "holder": "",
+        "item": "A-01 Consciousness Preservation Capsule",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"A-04 — Transport Capsule\"]": {
+      "id": "[\"v\",\"A-04 — Transport Capsule\"]",
+      "item": "A-04 — Transport Capsule",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Contains A-04; sealed and carried",
+        "holder": "",
+        "item": "A-04 — Transport Capsule",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Additional riding saddle\"]": {
+      "id": "[\"v\",\"Additional riding saddle\"]",
+      "item": "Additional riding saddle",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "For riding on the existing pack horse; 10 gp",
+        "holder": "Party",
+        "item": "Additional riding saddle",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Ancient North Thorn silver coin — gifted to Mara\"]": {
+      "id": "[\"v\",\"Ancient North Thorn silver coin — gifted to Mara\"]",
+      "item": "Ancient North Thorn silver coin — gifted to Mara",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "One of 12 North Thorn recovered ancient silver coins retained as V's gift to Mara; other 11 sold for 55 gp. Distinct from her earlier gifted ancient coin.",
+        "holder": "Mara",
+        "item": "Ancient North Thorn silver coin — gifted to Mara",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Animal feed purchased Day130\"]": {
+      "id": "[\"v\",\"Animal feed purchased Day130\"]",
+      "item": "Animal feed purchased Day130",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 8,
+      "raw": {
+        "detail": "Historical Day130 purchase of8 animal-feed days, already included in later provision tracking. Current feed is tracked in row26; do not add this purchase again.",
+        "holder": "Historical cart load; current stock row26",
+        "item": "Animal feed purchased Day130",
+        "qty": "8",
+        "quantity_display": "8"
+      }
+    },
+    "[\"v\",\"Bag of Holding\"]": {
+      "id": "[\"v\",\"Bag of Holding\"]",
+      "item": "Bag of Holding",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original secondhand consigned bag399gp: coach120gp trade credit plus279gp actual cash, not a second cash receipt. Source automation/recovery/chunks/D404/PLAY-REC-D404-KINGS-ROAD-CARTERS-BAG-OF-HOLDING-COACH-TRADE-COMPLETE-001.json",
+        "holder": "Valenthia",
+        "item": "Bag of Holding",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D404-CAERETH-COACH-BAG-OF-HOLDING-EXCHANGE-001"
+      }
+    },
+    "[\"v\",\"Bit and bridle\"]": {
+      "id": "[\"v\",\"Bit and bridle\"]",
+      "item": "Bit and bridle",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "One additional bridle for existing pack horse, now Cirren's riding horse; 2 gp. Second extra bridle cancelled/refunded.",
+        "holder": "Party",
+        "item": "Bit and bridle",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Boots of Elvenkind\"]": {
+      "id": "[\"v\",\"Boots of Elvenkind\"]",
+      "item": "Boots of Elvenkind",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible Python d20 advantage20/11 +7 +Guidance1=28, predeclared top price245gp vs original290. V authorized purchase, paid245gp once, receives/wears original no-attunement Boots of Elvenkind, silent footstep advantage when movement matters. Stock1→0, purse38346cp→13846cp. No class feature expenditure.",
+        "holder": "Valenthia",
+        "item": "Boots of Elvenkind",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D314-V-QUIET-HEEL-BOOTS-ELVENKIND-PURCHASE-001"
+      }
+    },
+    "[\"v\",\"Brune courier receiving acknowledgment — handwritten copy\"]": {
+      "id": "[\"v\",\"Brune courier receiving acknowledgment — handwritten copy\"]",
+      "item": "Brune courier receiving acknowledgment — handwritten copy",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Mara's copy: courier acknowledgment for7 sealed bottles. Courier independently admitted collecting/signing165; no forensic handwriting test. Brune retains original pending Watch re",
+        "holder": "Mara / party — copied quest evidence",
+        "item": "Brune courier receiving acknowledgment — handwritten copy",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Brune fever-preparation safety warning — handwritten copy\"]": {
+      "id": "[\"v\",\"Brune fever-preparation safety warning — handwritten copy\"]",
+      "item": "Brune fever-preparation safety warning — handwritten copy",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Mara's copy: Brune's contemporaneous warning against unsupervised/vulnerable use. Original ledger remains Brune's pending formal pickup; no forensic assay.",
+        "holder": "Mara / party — copied quest evidence",
+        "item": "Brune fever-preparation safety warning — handwritten copy",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Chalk (additional)\"]": {
+      "id": "[\"v\",\"Chalk (additional)\"]",
+      "item": "Chalk (additional)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 10,
+      "raw": {
+        "detail": "Ten pieces of chalk",
+        "holder": "Party packs",
+        "item": "Chalk (additional)",
+        "qty": "10",
+        "quantity_display": "10"
+      }
+    },
+    "[\"v\",\"Cloak of Protection\"]": {
+      "id": "[\"v\",\"Cloak of Protection\"]",
+      "item": "Cloak of Protection",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Purchased 500 gp at Gilded Moth; attuned by V. AC +1 and saving throws +1 while worn.",
+        "holder": "V",
+        "item": "Cloak of Protection",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Clockwork Amulet — one original magical amulet\"]": {
+      "id": "[\"v\",\"Clockwork Amulet — one original magical amulet\"]",
+      "item": "Clockwork Amulet — one original magical amulet",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Xanathar's Guide to Everything (2017), common wondrous item, no attunement. When making an ATTACK roll, wearer can choose to take10 on d20 instead of rolling before attack, + norma",
+        "holder": "V — carried; available once per dawn (1/1 now)",
+        "item": "Clockwork Amulet — one original magical amulet",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Copied Bluewater ledger excerpts and invoice details\"]": {
+      "id": "[\"v\",\"Copied Bluewater ledger excerpts and invoice details\"]",
+      "item": "Copied Bluewater ledger excerpts and invoice details",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "V copied the Bluewater repair, salvage and compound entries on Day 162. The watch seized Derrick’s original private ledger and related records on Day 163.",
+        "holder": "V holds handwritten copies",
+        "item": "Copied Bluewater ledger excerpts and invoice details",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Covered air-drying racks & timber storage\"]": {
+      "id": "[\"v\",\"Covered air-drying racks & timber storage\"]",
+      "item": "Covered air-drying racks & timber storage",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 29,
+      "raw": {
+        "detail": "Installed; improved drying/storage space",
+        "holder": "Does not create wood or guaranteed buyer",
+        "item": "Covered air-drying racks & timber storage",
+        "qty": "29",
+        "quantity_display": "29"
+      }
+    },
+    "[\"v\",\"Crown anti-undead commission — final stamped payment receipt\"]": {
+      "id": "[\"v\",\"Crown anti-undead commission — final stamped payment receipt\"]",
+      "item": "Crown anti-undead commission — final stamped payment receipt",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Receipt certifies ALL three signed Crown warrant stages for total1200gp PAID ONCE in personal gold coin to V: 300gp director/authorization proof, 300gp workshop workers and disable",
+        "holder": "V — carried in personal document case with original signed warrant",
+        "item": "Crown anti-undead commission — final stamped payment receipt",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Crown emergency anti-undead commission — accepted warrant original\"]": {
+      "id": "[\"v\",\"Crown emergency anti-undead commission — accepted warrant original\"]",
+      "item": "Crown emergency anti-undead commission — accepted warrant original",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "V explicitly accepted the previously Crown-side countersigned full1200gp CONTINGENT emergency reward warrant. Both sides signed. Three distinct evidence-backed objectives:300gp aut",
+        "holder": "V — original signed and sealed Crown special-warrant contract",
+        "item": "Crown emergency anti-undead commission — accepted warrant original",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Crownward Annuity original private recovery docket\"]": {
+      "id": "[\"v\",\"Crownward Annuity original private recovery docket\"]",
+      "item": "Crownward Annuity original private recovery docket",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Stamped Crownward; Sedgewick original beneficiary vouchers; sealed return to managing partner's private office; 12gp collection allowance; 'M.Q.' initials NOT independently authent",
+        "holder": "V — original quest evidence",
+        "item": "Crownward Annuity original private recovery docket",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Crownward beneficiary financial books and signed memoranda (original evidence bundle)\"]": {
+      "id": "[\"v\",\"Crownward beneficiary financial books and signed memoranda (original evidence bundle)\"]",
+      "item": "Crownward beneficiary financial books and signed memoranda (original evidence bundle)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Four originals sealed/receipted by Watch165: beneficiary ledger,4-C index, private disbursement book, recovery memos. Cirren holds receipt; party quantity0. No conviction.",
+        "holder": "District Watch official evidence custody; Cirren holds signed inventory transfer receipt",
+        "item": "Crownward beneficiary financial books and signed memoranda (original evidence bundle)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Current campaign ledger (in custody)\"]": {
+      "id": "[\"v\",\"Current campaign ledger (in custody)\"]",
+      "item": "Current campaign ledger (in custody)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1197,
+      "raw": {
+        "detail": "8",
+        "holder": "Staging event baseline before D231-RETHWYN-FUNERAL-PREPAY-001; posted event reduces the purse by 1200 cp to 1185 gp 3 sp 8 cp. Historical personal purse transactions (preserved compact ledger; detailed original source trails in Continuity Pack SESSION_LOG/HISTORY and INVENTORY): D199 second Sending Stones V/Meret -350gp, 397gp5sp8cp→47gp5sp8cp; D199 Copper Hart -2→45gp5sp8cp; D200 quarry resupply rations/feed/healer kit -18gp5sp→27gp0sp8cp; D201 Maud private rescue payment +120gp→147gp0sp8cp (quarry Veteran Watch handoff paid0); D201 inn -2gp→145gp; D202 Treasury prior separate Crown reward +1000gp→1145gp, inn -2gp→1143gp; D203 inn -2gp→1141gp; D204 Exchange 695gp restricted estate funding drafts +300gp Revivify diamond gifted Cirren +5gp fee = -1000gp→141gp0sp8cp; D204→205 inn -2gp→139gp0sp8cp; D205 rations35 and feed36 -19gp3sp→119gp7sp8cp; D205 signed future contingent Crown1200gp warrant earned/paid 0; D208-KILN-ANNEX-DISABLE-SEARCH-001 eight defeated humans' personal purses 42gp63sp=48gp3sp→168gp0sp8cp. D208-KILN-COMPANY-COIN-CLAIM-001 ~19:50 V expressly takes original separate Graven strongbox41gp27sp=43gp7sp into personal purse ONCE, 168gp0sp8cp→211gp7sp8cp; coin title potentially disputed, not Crown income/estate receipts. Empty box, Pell silver ring and bulky hardware remain secured at kiln. Archived full line-item transaction descriptions can also be checked in prior Drive revision; no other money movement in this event.\nD215-COPPER-HART-BOOK-001 — Day215~11:30, player directed hire lodgings. Copper Hart booked established TWO-room overnight package D215→216: Mara/Fenar/V previous voluntarily shared room arrangement available without forced interactions; Cirren separate. Three non-Reborn suppers and boarding/hay for four owned horses included. Exactly2gp personal paid ONCE; coin211gp7sp8cp→209gp7sp8cp. No full Long Rest from merely booking; no separate horse feed/supper debit.\nD216-CROWN-GRAVEN-PAY-001: Day216 morning Orsaven Royal Treasury verified signed three-stage anti-undead warrant and authentic Watch receipts/field inspections after Day215 one-working-day accounting delay (expedite d20 7+4=11/DC12 not a failed claim). Crown PAID exactly1200gp personal reward (300 director evidence+300 ossuary rescue/shutdown+600 kiln disabled) in counted gold coin, once, to V; previous personal purse209gp7sp8cp→1409gp7sp8cp. Award completely separate from Day202 paid1000gp and Maud120gp and from disputed company strongbox43gp7sp already in purse. No estate funds or future Crown receivable, no extra bounty. V retains signed original warrant plus new stamped payout receipt; no new owner title/compensation created.\nD216-ELARA-RESUPPLY-001 — Day216~1PM Orsaven normal market supplies, purchased31 ration-days at5sp=15gp5sp plus32 animal feed-days at5cp=1gp6sp =17gp1sp total, from V personal cash1409gp7sp8cp→1392gp6sp8cp. No estate account charge, no bargain or future consumption; previous paid inn2gp and Crown commission1200gp already posted ONCE.\nD216-BREAKWATER-GALEPIERCE-BUY-001 — Day216 Orsaven Breakwater Smithy: V expressly accepted negotiated 130gp cash price for ONE original Galepierce Dart (Saddlebag Book One p70; former skiff partners' consignment); previous purchase haggled with Mara Help and Cirren Guidance, owners agreed 130 instead of initial150. Physical dart obtained, no extra charges; purse1392gp6sp8cp→1262gp6sp8cp. This is one specific magical dart, not an upgrade to V's inherited silver sword or unlimited mundane darts. Stock with Breakwater Smithy reduced1→0 under SAME event ID. No commission/deposit on separate Serpent Dart, Hadiya's Handy Quill, Weaving Wasp Needles inquiries.\nD227-RETHWYN-REWARD-COLLECT-001 — Day227 late afternoon, CAERETH Lady Elara Rethwyn CITY residence: V explicitly took BOTH two200gp contracted Rethwyn reward purses, total+400gp paid once, personally carried; prior1262gp6sp8cp→1662gp6sp8cp. Two original commissions complete/accepted, no estate or funeral charge; old watchtower rumor and sister Anwen/burial still unresolved.\nD228-CAERETH-SUPPLIES-PURCHASE-001 & D228-CAERETH-CLOCKWORK-AMULET-BUY-001: Day228 Caereth cash purchase 21 rations10gp5sp +28 horse-feed1gp4sp =11gp9sp and one Clockwork Amulet for50gp. Total V personal coin out61gp9sp exactly, 1662gp6sp8cp→1600gp7sp8cp. NO coach harness leather repair2gp ordered, no estate funds. Amulet added physical V inventory row173; unique Copper Dial Magic Shops stock qty1→0 under same event. No duplicate item/payment.\nD228-CAERETH-HARNESS-MERET-STONES-001 — Day228 late afternoon, Caereth King's Road Carters: V expressly accepted quoted TWO gp proper replacement of torn coach draft-leather fastening, fitted and checked by working saddler; V cash1600gp7sp8cp→1598gp7sp8cp. Prior Day130 V-owned fifty-foot rope untied clean and recovered into coach stores, intact quantity1; no new rope added, no additional fee. Day228 V also used shared V/Meret Sending Stone 1/1→0/1 (no money/spell cost). Meret received user-directed charter/captain instruction and answered within25 words; no vessel booked/departure or site cost yet.\nD228-CAERETH-PIGEON-DISPATCH-001 — Day228 early evening CAERETH capital postal exchange, V paid a NEW quoted total 1gp4sp for registered miniature two-letter commercial dispatch pouch on an available ORSAVEN-HOMED pigeon (direct Tarnford-homed bird unavailable this evening per executed clerk stock check, see SESSION_LOG). From Orsaven postal desk, route letter for Tamsin via known Orsaven→Tarnford partnered relay then local Blackthorn courier and letter for Meret via regular Orsaven→Miregate delivery; charges include both forwarding legs. Letters actually dispatched on pigeon Day228 before dusk, recipients' receipt/date not confirmed, not instant telepathy. Separate V personal coin1598gp7sp8cp→1597gp3sp8cp ONCE, no House/Property expense.\nD231-MIREGATE-RESERVE-TRANSFER-001 — Explicit player owner contribution400gp to Miregate,1597gp3sp8cp→1197gp3sp8cp PERSONAL balance once. Same400 coins now estate-owned, physically retained by V pending actual remittance; separately tracked row174 and Property SetupB39, not available personal spending or yet Meret localcash. No duplicate695gp204, no invented courier/bank transfer, no SendingStone use.\nD231-MIREGATE-TRANSFER-FARM-RETCON-001: latestplayerretcon confirms existing400gp contribution received by Meret at original231posting; previousV-held/pendingremittance narrative superseded. PERSONAL1197gp3sp8cp unchanged, no seconddebit; Vretainedestatecash0, row174historicclosed.\nD231-RETHWYN-FUNERAL-PREPAY-001 — Day231 rural Rethwyn manor NEAR SUNSET user explicitly directs V to pay ALL already-quoted funeral costs EARLY, before Elara can settle them. V directly and discreetly advances 6gp to local mason for Iven Marlowe simple named limestone grave marker; pays 4gp to household kitchen for entire Day232 tenant bread preparation/ingredients and baking; sends/entrusts paid 2gp voluntary chapel offering via available Rethwyn household messenger to Brother Edran/Tyr village chapel, with recipient/chapel ledger confirming acceptance before evening. Total personal cash paid EXACTLY12gp; purse1197gp3sp8cp→1185gp3sp8cp. All vendors/service holders accept these fixed known estimates as PREPAYMENT for promised Day232 service/goods. Marker not yet completed/delivered, bread not yet baked/served, rite not yet performed and chapel offering is a voluntary gift (no required fee). The separate prior 400gp Miregate owner contribution was already received and recorded by Meret; V - Inventory row174 shows qty0 and closed receipt, and is untouched by this funeral payment; no House Rethwyn cash or House Vaishnavi estate funds debited. Two already household-employed estate gravediggers do not present additional independent invoices; no optional tips silently chosen. Elara will independently react when she discovers payments, cannot retroactively charge herself or Anwen unless player agrees. Itemized expenditures recorded once; no extra rewards, resources, rest or day advance.",
+        "item": "Current campaign ledger (in custody)",
+        "qty": "1197",
+        "quantity_display": "1197"
+      }
+    },
+    "[\"v\",\"D321 raid loot — daggers\"]": {
+      "id": "[\"v\",\"D321 raid loot — daggers\"]",
+      "item": "D321 raid loot — daggers",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — daggers",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"D321 raid loot — heavy crossbow\"]": {
+      "id": "[\"v\",\"D321 raid loot — heavy crossbow\"]",
+      "item": "D321 raid loot — heavy crossbow",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — heavy crossbow",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"D321 raid loot — longsword\"]": {
+      "id": "[\"v\",\"D321 raid loot — longsword\"]",
+      "item": "D321 raid loot — longsword",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — longsword",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"D321 raid loot — scimitar\"]": {
+      "id": "[\"v\",\"D321 raid loot — scimitar\"]",
+      "item": "D321 raid loot — scimitar",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — scimitar",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"D321 raid loot — shortsword\"]": {
+      "id": "[\"v\",\"D321 raid loot — shortsword\"]",
+      "item": "D321 raid loot — shortsword",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — shortsword",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"D321 raid loot — splint\"]": {
+      "id": "[\"v\",\"D321 raid loot — splint\"]",
+      "item": "D321 raid loot — splint",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — splint",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"D321 raid loot — studded leather\"]": {
+      "id": "[\"v\",\"D321 raid loot — studded leather\"]",
+      "item": "D321 raid loot — studded leather",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Actual visible dice, 17gp20sp=19gp, listed armor/weapons from defeated men recovered and retained. No identifiable stolen cargo, no new claims or appraisal. Purse317846cp→319746cp.",
+        "holder": "Valenthia / party coach",
+        "item": "D321 raid loot — studded leather",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D321-RAIDERS-LOOT-19GP-AND-EQUIPMENT-001"
+      }
+    },
+    "[\"v\",\"Dart\"]": {
+      "id": "[\"v\",\"Dart\"]",
+      "item": "Dart",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "untracked_marker",
+      "quantity": 1,
+      "raw": {
+        "detail": "UNLIMITED DARTS — explicit player-approved standing D182 Miregate house rule: do NOT count, consume, or require retrieval/replenishment of V's dart ammunition. This row's numeric1 ",
+        "holder": "",
+        "item": "Dart",
+        "qty": "1",
+        "quantity_display": "Unlimited (not tracked)"
+      }
+    },
+    "[\"v\",\"Days102–129 freight/maintenance ambiguous\"]": {
+      "id": "[\"v\",\"Days102–129 freight/maintenance ambiguous\"]",
+      "item": "Days102–129 freight/maintenance ambiguous",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 70,
+      "raw": {
+        "detail": "",
+        "holder": "40gp freight/handling+30gp maintenance; cannot assume all direct.",
+        "item": "Days102–129 freight/maintenance ambiguous",
+        "qty": "70",
+        "quantity_display": "70"
+      }
+    },
+    "[\"v\",\"Days102–129 guards/steward/upkeep indirect\"]": {
+      "id": "[\"v\",\"Days102–129 guards/steward/upkeep indirect\"]",
+      "item": "Days102–129 guards/steward/upkeep indirect",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 188,
+      "raw": {
+        "detail": "",
+        "holder": "112gp guards+56gp steward+20gp upkeep; not directly attributable to output.",
+        "item": "Days102–129 guards/steward/upkeep indirect",
+        "qty": "188",
+        "quantity_display": "188"
+      }
+    },
+    "[\"v\",\"Days102–129 quarry/timber direct\"]": {
+      "id": "[\"v\",\"Days102–129 quarry/timber direct\"]",
+      "item": "Days102–129 quarry/timber direct",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 252,
+      "raw": {
+        "detail": "",
+        "holder": "132gp quarry+120gp timber/milling; earlier itemized statement, classified direct.",
+        "item": "Days102–129 quarry/timber direct",
+        "qty": "252",
+        "quantity_display": "252"
+      }
+    },
+    "[\"v\",\"Days102–129\"]": {
+      "id": "[\"v\",\"Days102–129\"]",
+      "item": "Days102–129",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 656,
+      "raw": {
+        "detail": "146",
+        "holder": "Audited during play",
+        "item": "Days102–129",
+        "qty": "656",
+        "quantity_display": "656"
+      }
+    },
+    "[\"v\",\"Days130–169 freight/maintenance/repairs mixed\"]": {
+      "id": "[\"v\",\"Days130–169 freight/maintenance/repairs mixed\"]",
+      "item": "Days130–169 freight/maintenance/repairs mixed",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 116,
+      "raw": {
+        "detail": "",
+        "holder": "Earlier provisional report; direct/indirect division missing.",
+        "item": "Days130–169 freight/maintenance/repairs mixed",
+        "qty": "116",
+        "quantity_display": "116"
+      }
+    },
+    "[\"v\",\"Days130–169 guards/steward/upkeep indirect\"]": {
+      "id": "[\"v\",\"Days130–169 guards/steward/upkeep indirect\"]",
+      "item": "Days130–169 guards/steward/upkeep indirect",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 268,
+      "raw": {
+        "detail": "",
+        "holder": "Earlier provisional report; overhead.",
+        "item": "Days130–169 guards/steward/upkeep indirect",
+        "qty": "268",
+        "quantity_display": "268"
+      }
+    },
+    "[\"v\",\"Days130–169 quarry/timber crew direct\"]": {
+      "id": "[\"v\",\"Days130–169 quarry/timber crew direct\"]",
+      "item": "Days130–169 quarry/timber crew direct",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 354,
+      "raw": {
+        "detail": "",
+        "holder": "Earlier provisional cost report; direct production.",
+        "item": "Days130–169 quarry/timber crew direct",
+        "qty": "354",
+        "quantity_display": "354"
+      }
+    },
+    "[\"v\",\"Days130–169\"]": {
+      "id": "[\"v\",\"Days130–169\"]",
+      "item": "Days130–169",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 904,
+      "raw": {
+        "detail": "166",
+        "holder": "Tamsin provisional receipts/costs BEFORE separate180gp production capex; includes paid Millford312gp.",
+        "item": "Days130–169",
+        "qty": "904",
+        "quantity_display": "904"
+      }
+    },
+    "[\"v\",\"Days88–101 operating costs not itemized\"]": {
+      "id": "[\"v\",\"Days88–101 operating costs not itemized\"]",
+      "item": "Days88–101 operating costs not itemized",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 202,
+      "raw": {
+        "detail": "",
+        "holder": "No verified breakdown; treat as unknown, not automatically 80% direct.",
+        "item": "Days88–101 operating costs not itemized",
+        "qty": "202",
+        "quantity_display": "202"
+      }
+    },
+    "[\"v\",\"Days88–101\"]": {
+      "id": "[\"v\",\"Days88–101\"]",
+      "item": "Days88–101",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 208,
+      "raw": {
+        "detail": "6",
+        "holder": "Audited during play",
+        "item": "Days88–101",
+        "qty": "208",
+        "quantity_display": "208"
+      }
+    },
+    "[\"v\",\"Delivered & paid\"]": {
+      "id": "[\"v\",\"Delivered & paid\"]",
+      "item": "Delivered & paid",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 12,
+      "raw": {
+        "detail": "312",
+        "holder": "312gp already within904gp regular receipts. Procurement began129; paid by169. Individual delivery dates were not recorded; ledger uses149/169, each6t stone/2t lumber.",
+        "item": "Delivered & paid",
+        "qty": "12",
+        "quantity_display": "12"
+      }
+    },
+    "[\"v\",\"Draft horse pair\"]": {
+      "id": "[\"v\",\"Draft horse pair\"]",
+      "item": "Draft horse pair",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Two sound draft horses bought from Vossick's cooperating horse dealer; matched to pull the coach. Not extra riding horses. Normal ordinary team-care required.",
+        "holder": "V-owned, coach team — ACTIVE",
+        "item": "Draft horse pair",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"Draft-horse bits and bridles (Day404 pair)\"]": {
+      "id": "[\"v\",\"Draft-horse bits and bridles (Day404 pair)\"]",
+      "item": "Draft-horse bits and bridles (Day404 pair)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Two ordinary bits/bridles bought under explicit resupply authority, fitted to retained draft horses. Source automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-RESUPPLY-ELARA-STAYS-MARA-REUNION-001.json",
+        "holder": "Valenthia",
+        "item": "Draft-horse bits and bridles (Day404 pair)",
+        "qty": "2",
+        "quantity_display": "2",
+        "source_event": "D404-V-RESUPPLY-WEEK-FOOD-FEED-DRAFT-BRIDLES-001"
+      }
+    },
+    "[\"v\",\"Draft-horse riding saddles (Day404 pair)\"]": {
+      "id": "[\"v\",\"Draft-horse riding saddles (Day404 pair)\"]",
+      "item": "Draft-horse riding saddles (Day404 pair)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Two ordinary properly fitted riding saddles20gp total; four original horses retained. Source automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-TWO-DRAFT-HORSE-RIDING-SADDLES-PURCHASE-001.json",
+        "holder": "Valenthia",
+        "item": "Draft-horse riding saddles (Day404 pair)",
+        "qty": "2",
+        "quantity_display": "2",
+        "source_event": "D404-V-PURCHASE-TWO-RIDING-SADDLES-001"
+      }
+    },
+    "[\"v\",\"Elara Rethwyn — second personal letter addressed to V and Mara\"]": {
+      "id": "[\"v\",\"Elara Rethwyn — second personal letter addressed to V and Mara\"]",
+      "item": "Elara Rethwyn — second personal letter addressed to V and Mara",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Independently sent from Caereth before learning of Graven outcome. Reaffirms affection to both V and Mara; remains troubled by neglected Crownsunder manor, unanswered steward, miss",
+        "holder": "Mara Venn — personal notebook; jointly addressed to V/Mara",
+        "item": "Elara Rethwyn — second personal letter addressed to V and Mara",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Estate cash — close230; Day231 open\"]": {
+      "id": "[\"v\",\"Estate cash — close230; Day231 open\"]",
+      "item": "Estate cash — close230; Day231 open",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 453,
+      "raw": {
+        "detail": "3",
+        "holder": "D231-ESTATE-CATCHUP-001: Property owns estate balances. Fullclose230/current231 late morning open; six days225–230 caughtup. Blackthorncash453.33,stock349.43, wages14.60/operations10.76/Carrow73.28/tax72.37due272,available282.32. F02accepted/paid230;F03onsitepassed231,targetshared232/accept239. D231-MIREGATE-FOLLOWUP-REPAIR-001: Miregate cash83.80 (80reserve+3.80crew payroll),wages54.80/upkeep25.83,available−76.83;66.60overdue229,14.03due236.20gp repeat berth earned/collected230;16.20 overdue wages paid. Neris233 conditional6t/24gp advance, storage no currentlot, Elden10t237 nextcall notearned. Reedbedbench225/loadedcert228,cash87.80,8.60due236,reserve55,available24.20;Fortcash190,wages5due236,reserve55,available130,commissioningheld.695funding204alreadydeductedonce; this estateupdate makes NO personal transfer. Personal purse remains owned by row29.\nCURRENT231 owner action supersedes river financial captions above: D231-MIREGATE-RESERVE-TRANSFER-001: Day231 late morning current cash postings; full close230 retained. Reserve80 released.20 from Reedbed+60 from Fort+400 new V owner capital;400 still V-held pending physical remittance. Meret settles overdue44 wages+22.60 upkeep once. Miregate total cash497.20, locally held97.20, V-held400; wages10.80+upkeep3.23=14.03 due236, no overdue229; local available83.17. Funding/transfers/payment do not change operating loss346.83 or tax0. Reedbedcash67.80/reserve55/liabilities8.60/available4.20;Fortcash130/reserve55/liabilities5/available70. Blackthorn mirror453gp3sp3cp unchanged. New400personal contribution accounted once row29/174.\nCURRENT RETCON D231-MIREGATE-TRANSFER-FARM-RETCON-001: Miregate497.20 allreceived/availabletoMeret,14.03due236,reserve0,available483.17; previous400V-held/83.17localavailable superseded. Vpersonal1197gp3sp8cp unchanged.20Reedbed/60Fort and arrearspayments unchanged. Farm investigation begins171mandate/195paidsetup;4acretrial assessed205,64quote207, purchasedgrain26.80pilot/34.20potentialbuyerquote219; no crop/ownedgrain acquired. Property owns details.\nCURRENT LOCAL-FARMER RETRO CORRECTION D231-MIREGATE-LOCAL-FARMERS-RETRO-001: prior497.20/483.17 financial snapshots superseded. Miregate cash501.40,14.03due236,available487.37; completed230/current231open unchanged. New224Hessa2t milling8gp earned/received,3.80crew paid229;4.20earned margin pays Meret229, original23144 payment corrected39.80 (total44once). Cumulative revenue90/cost432.63/loss342.63, no tax/advances/receivable/customerstock. Hessa next2t2328gp arrival payment assented224; Joren storage declined219,nextneed232. No House grain acquired. All400 ownercapital already received by Meret, Vpersonal1197gp3sp8cp unchanged; no new personal or cross-estate transfer. Property owns detailed terms.\nCURRENT REEDBED PASSING-TRADE SUPPLEMENT D231-REEDBED-PASSING-TRADE-RETRO-001: Reedbedcash71.80 afterunchanged20gp Miregatetransfer;8.60due236,reserve55,available8.20. NewlocalboatmanTarin2t unload2304gp earned/paid; totalservice8gp,cost219.80,loss211.80,tax0; no newcost/doublepay, customerstock0. Next2t2374gp assentedat230acceptance, actualarrivalneeded; Neris12t234 unchanged. PriorReedbedcash67.80/available4.20 snapshots superseded only. Miregate501.40/487.37,Fort130/70,Blackthorn453.33 andVpersonal1197gp3sp8cp unchanged. Dailyclose230/current231open retained. Property ownsdetailedtransactions.\nCURRENT BOAT CORRECTION D231-ESTATE-BOATS-RETRO-001: allfour recoveredhulls areestateowned, Miregate skiff/punt andReedbed two barges. Newretrospective229/230 bargeservice/test adds8gp paidrepair: RBcash63.80/liabilities8.60/reserve55/available0.20, cumulativecost227.80/loss219.80/tax0.12t/10t bargeslocallyoperational, no upper-routepilot/tow orfreightbooked. Skiff1833people+gear preserved; puntmajorrebuildpendingqualifiedscope/slot, next232. Otherestate/personalbalances unchanged; fullclose230/current231open.\nCURRENT D231-ESTATE-NO-RESERVES-001: NO protected cash reserves at any estate, now or future. RB55→0 andFort55→0 restrictions released; cash unchanged. Currentcash/available-after-actual-liabilities: BT453.33/282.32;MG501.40/487.37;RB63.80/55.20;Fort130/125. Actual wages/tax/Carrow/suppliers remain accrued until paid; no expense/transfer/newpersonal debit. No discretionary floor may be automatically reinstated. Fullclose230/current231late morning open unchanged.",
+        "item": "Estate cash — close230; Day231 open",
+        "qty": "453",
+        "quantity_display": "453"
+      }
+    },
+    "[\"v\",\"Evening picnic hamper (cheese, meats, breads, dips)\"]": {
+      "id": "[\"v\",\"Evening picnic hamper (cheese, meats, breads, dips)\"]",
+      "item": "Evening picnic hamper (cheese, meats, breads, dips)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Day164 feast eaten in part. V returned all remaining portions and packaging from rooftop on Day165 morning to Copper Hart. Exact edible leftovers unknown; do not invent a full fres",
+        "holder": "V / party at Copper Hart; any edible leftovers unquantified",
+        "item": "Evening picnic hamper (cheese, meats, breads, dips)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Feed (1 day)\"]": {
+      "id": "[\"v\",\"Feed (1 day)\"]",
+      "item": "Feed (1 day)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "supply_mirror",
+      "quantity": 16,
+      "raw": {
+        "detail": "D196–198: 12 horse feed-days purchased personally at5cp each, all12 consumed by four horses over 3-day carriage journey; no feed remains. Purchase6sp included once in V purse row29",
+        "holder": "Party coach: recorded20 horse-feed animal-days after Day225 travel (B26), four healthy horses at Rethwyn rural yard. Days208–212 exact feed reconciliation unresolved; no assumed consumption or restock. D-column history preserved.",
+        "item": "Feed (1 day)",
+        "qty": "16.0",
+        "quantity_display": "16.0"
+      }
+    },
+    "[\"v\",\"Fenlock inspection commission and estate survey\"]": {
+      "id": "[\"v\",\"Fenlock inspection commission and estate survey\"]",
+      "item": "Fenlock inspection commission and estate survey",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Signed permission to assess confirmed Carrow lands at Blackthorn; does not grant ownership, extraction or occupation. Old estate survey included.",
+        "holder": "V",
+        "item": "Fenlock inspection commission and estate survey",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Fine formal clothes — white/silver/gold\"]": {
+      "id": "[\"v\",\"Fine formal clothes — white/silver/gold\"]",
+      "item": "Fine formal clothes — white/silver/gold",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Simplified Ancient Lord-inspired fitted formal coat, white base, silver edging and gold accents. Minor alteration completed and picked up Day171 evening; worn to Day172 4PM Orsaven",
+        "holder": "V — worn at Day172 reception",
+        "item": "Fine formal clothes — white/silver/gold",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Fine wine, two bottles\"]": {
+      "id": "[\"v\",\"Fine wine, two bottles\"]",
+      "item": "Fine wine, two bottles",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Talassari red/Ossent white bought164, shared; both bottles recovered165. Remaining contents unknown, not two full unopened bottles.",
+        "holder": "V / party at Copper Hart; original two bottles, unquantified wine remaining",
+        "item": "Fine wine, two bottles",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"First-phase contracted\"]": {
+      "id": "[\"v\",\"First-phase contracted\"]",
+      "item": "First-phase contracted",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 18,
+      "raw": {
+        "detail": "438",
+        "holder": "Firm total438gp",
+        "item": "First-phase contracted",
+        "qty": "18",
+        "quantity_display": "18"
+      }
+    },
+    "[\"v\",\"Galepierce Dart — single magical physical dart\"]": {
+      "id": "[\"v\",\"Galepierce Dart — single magical physical dart\"]",
+      "item": "Galepierce Dart — single magical physical dart",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Saddlebag Book One p. 70; consigned former skiff partners' original. Doubles the weapon's normal throwing ranges and negates relevant airborne hindrances. Physical dart, not unlimi",
+        "holder": "V — physically carried; ready for thrown dart attacks",
+        "item": "Galepierce Dart — single magical physical dart",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Graven company strongbox — emptied, left at kiln\"]": {
+      "id": "[\"v\",\"Graven company strongbox — emptied, left at kiln\"]",
+      "item": "Graven company strongbox — emptied, left at kiln",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original 41gp27sp physically claimed by V once D208-KILN-COMPANY-COIN-CLAIM-001 and transferred into V purse row29; empty box retained onsite. Ownership may be disputed; not Crown ",
+        "holder": "Empty strongbox at kiln; coins in V personal custody, counted once in row29",
+        "item": "Graven company strongbox — emptied, left at kiln",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Hadiya’s Handy Quill\"]": {
+      "id": "[\"v\",\"Hadiya’s Handy Quill\"]",
+      "item": "Hadiya’s Handy Quill",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original commissioned item collected D353; fully paid; unattuned; no automatic use. Source automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+        "holder": "Valenthia",
+        "item": "Hadiya’s Handy Quill",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D353-ORSAVEN-HADIYA-QUILL-COMPLETED-DELIVERED-001"
+      }
+    },
+    "[\"v\",\"Halden's introduction letter\"]": {
+      "id": "[\"v\",\"Halden's introduction letter\"]",
+      "item": "Halden's introduction letter",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Merchant-signed introduction to Carrow estate contacts; not a legal transfer authorization",
+        "holder": "V",
+        "item": "Halden's introduction letter",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Healer's kit\"]": {
+      "id": "[\"v\",\"Healer's kit\"]",
+      "item": "Healer's kit",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 3,
+      "raw": {
+        "detail": "Two kits bought130,10 charges each originally. One confirmed charge used165 to stabilize bandit; earlier use totals/pack allocation unverified. No refresh or170 use. D200-QUARRY-RE",
+        "holder": "Party/Cirren; one charge spent Day165, earlier use history VERIFY NEW3rd kit 10/10 charges available, old two VERIFY; D200-QUARRY-RESUPPLY-DEPART-001.",
+        "item": "Healer's kit",
+        "qty": "3",
+        "quantity_display": "3"
+      }
+    },
+    "[\"v\",\"Helm of Teleportation\"]": {
+      "id": "[\"v\",\"Helm of Teleportation\"]",
+      "item": "Helm of Teleportation",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Original financed helm acquired D394; legal ownership/financing V; subsequent party-use custody transfer D430. Charges, attunement and loan recorded separately. Source automation/recovery/chunks/D394/PLAY-REC-D394-HALEWOOD-HELM-RESTORED-INSPECTED-FINANCED-HANDOVER-001.json",
+        "holder": "Valenthia",
+        "item": "Helm of Teleportation",
+        "qty": "0.0",
+        "quantity_display": "0.0",
+        "source_event": "D394-HELM-OF-TELEPORTATION-FINANCED-HANDOVER-18000GP-001"
+      }
+    },
+    "[\"v\",\"Hemp rope, 50 ft (Day130 additional)\"]": {
+      "id": "[\"v\",\"Hemp rope, 50 ft (Day130 additional)\"]",
+      "item": "Hemp rope, 50 ft (Day130 additional)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "New coil; previous 2 Day44 coils remain (total 3 recorded coils).\nD224-225-TEMP-HARNESS-MANOR-CELLAR-001 — Day224 night temporary carriage repair: Fenar used V's separate Day130 50",
+        "holder": "V-owned, intact 50-ft coil available in coach baggage (recovered Day228)",
+        "item": "Hemp rope, 50 ft (Day130 additional)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Hemp rope, 50 ft (additional)\"]": {
+      "id": "[\"v\",\"Hemp rope, 50 ft (additional)\"]",
+      "item": "Hemp rope, 50 ft (additional)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "D183 ~7:15AM of two V-owned additional hemp ropes, ONE remains in V/Fenar Miregate packs and ONE V-owned coil is temporarily in Mara's coach used on two prisoners for road escort, ",
+        "holder": "V-owned coil; last confirmed kiln restraints208. Post212 Watch handoff recovery/holder VERIFY; not counted as freely available or still Fenar-guarded.",
+        "item": "Hemp rope, 50 ft (additional)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Historical Day169 PRE-SHARE cash (gp)\"]": {
+      "id": "[\"v\",\"Historical Day169 PRE-SHARE cash (gp)\"]",
+      "item": "Historical Day169 PRE-SHARE cash (gp)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 222.7,
+      "raw": {
+        "detail": "",
+        "holder": "222.70gp historical original post-capex audit; not overwritten.",
+        "item": "Historical Day169 PRE-SHARE cash (gp)",
+        "qty": "222.7",
+        "quantity_display": "222.7"
+      }
+    },
+    "[\"v\",\"Historical Day169 cash estimate — superseded\"]": {
+      "id": "[\"v\",\"Historical Day169 cash estimate — superseded\"]",
+      "item": "Historical Day169 cash estimate — superseded",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 222.7,
+      "raw": {
+        "detail": "",
+        "holder": "Original222.70gp calculation preserved for provenance. Current reconstructed balances are in Property and row31.",
+        "item": "Historical Day169 cash estimate — superseded",
+        "qty": "222.7",
+        "quantity_display": "222.7"
+      }
+    },
+    "[\"v\",\"Historical Day169 pre-retcon coins (as reported)\"]": {
+      "id": "[\"v\",\"Historical Day169 pre-retcon coins (as reported)\"]",
+      "item": "Historical Day169 pre-retcon coins (as reported)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 210,
+      "raw": {
+        "detail": "222.7",
+        "holder": "Original 210 gp / 127 sp denomination estimate retained as superseded history. It is not the current balance; use row 31 and the Property ledger.",
+        "item": "Historical Day169 pre-retcon coins (as reported)",
+        "qty": "210",
+        "quantity_display": "210"
+      }
+    },
+    "[\"v\",\"Historical Day169 source cash estimate — superseded\"]": {
+      "id": "[\"v\",\"Historical Day169 source cash estimate — superseded\"]",
+      "item": "Historical Day169 source cash estimate — superseded",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 222.7,
+      "raw": {
+        "detail": "",
+        "holder": "Original 222.70 gp estimate retained as superseded history. Current reconstructed estate cash and Carrow reserve are in row 31 and the Property ledger.",
+        "item": "Historical Day169 source cash estimate — superseded",
+        "qty": "222.7",
+        "quantity_display": "222.7"
+      }
+    },
+    "[\"v\",\"Historical Day59 acquisition deposit (gp)\"]": {
+      "id": "[\"v\",\"Historical Day59 acquisition deposit (gp)\"]",
+      "item": "Historical Day59 acquisition deposit (gp)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 100,
+      "raw": {
+        "detail": "",
+        "holder": "Already paid/posted before Day87 cash opening; do NOT subtract again or treat it as new Day180 expense.",
+        "item": "Historical Day59 acquisition deposit (gp)",
+        "qty": "100",
+        "quantity_display": "100"
+      }
+    },
+    "[\"v\",\"Historical Day87 opening — superseded\"]": {
+      "id": "[\"v\",\"Historical Day87 opening — superseded\"]",
+      "item": "Historical Day87 opening — superseded",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 84.7,
+      "raw": {
+        "detail": "",
+        "holder": "72gp127sp = 84gp7sp; after earlier 173gp repair +67gp overhead",
+        "item": "Historical Day87 opening — superseded",
+        "qty": "84.7",
+        "quantity_display": "84.7"
+      }
+    },
+    "[\"v\",\"Historical Ossent maps (six)\"]": {
+      "id": "[\"v\",\"Historical Ossent maps (six)\"]",
+      "item": "Historical Ossent maps (six)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 6,
+      "raw": {
+        "detail": "Six copied historical Ossent regional maps, including pre-Crownsunder-independence geography, part of 65 gp combined purchase with botanical manuscript.",
+        "holder": "Mara / party library collection",
+        "item": "Historical Ossent maps (six)",
+        "qty": "6",
+        "quantity_display": "6"
+      }
+    },
+    "[\"v\",\"Intact Blue Conduit\"]": {
+      "id": "[\"v\",\"Intact Blue Conduit\"]",
+      "item": "Intact Blue Conduit",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "",
+        "holder": "",
+        "item": "Intact Blue Conduit",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Iron gate keys\"]": {
+      "id": "[\"v\",\"Iron gate keys\"]",
+      "item": "Iron gate keys",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 3,
+      "raw": {
+        "detail": "Keys recovered from Lower Works No.3; keep separate from Blackthorn watchpost keys.",
+        "holder": "Party custody VERIFY",
+        "item": "Iron gate keys",
+        "qty": "3",
+        "quantity_display": "3"
+      }
+    },
+    "[\"v\",\"Iron keys\"]": {
+      "id": "[\"v\",\"Iron keys\"]",
+      "item": "Iron keys",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 3,
+      "raw": {
+        "detail": "From gnoll pack lord; original holder verify",
+        "holder": "",
+        "item": "Iron keys",
+        "qty": "3",
+        "quantity_display": "3"
+      }
+    },
+    "[\"v\",\"Kestrel mage mundane component pouch\"]": {
+      "id": "[\"v\",\"Kestrel mage mundane component pouch\"]",
+      "item": "Kestrel mage mundane component pouch",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Removed from stable unconscious KN-M1 while he was bound/gagged on lab table. Temporary custody; dagger remains on lab surface. No inferred gold value, magical contents or use.",
+        "holder": "Valenthia — actual physical custody; ownership not adjudicated",
+        "item": "Kestrel mage mundane component pouch",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D281-V-BINDS-GAGS-KN-M1-AND-SECURES-POUCH-001"
+      }
+    },
+    "[\"v\",\"Kestrel original discharge and current-ward folios\"]": {
+      "id": "[\"v\",\"Kestrel original discharge and current-ward folios\"]",
+      "item": "Kestrel original discharge and current-ward folios",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Two neatly removed original matching leaves. Explicit correction supersedes single ragged discharge folio; not three sheets. Six IDs appear discharged and still occupying beds. No transfer or sale.",
+        "holder": "Valenthia — actual physical custody; ownership not adjudicated",
+        "item": "Kestrel original discharge and current-ward folios",
+        "qty": "2",
+        "quantity_display": "2",
+        "source_event": "D281-KESTREL-SLEIGHT-OF-HAND-KNACK-CORRECTION-001"
+      }
+    },
+    "[\"v\",\"Kestrel original regional authorization and program record case\"]": {
+      "id": "[\"v\",\"Kestrel original regional authorization and program record case\"]",
+      "item": "Kestrel original regional authorization and program record case",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Central original case holds4 principal documents:1 Corven Nask station authorization bearing western Service Directorate bureau seal;2 EVERMARCH/CLEAR WILL experimental orders;1 transfer/requisition ledger. Original labels/seals retained. Separate from prior2 folios and signed local trial packet; no sale or wider leadership guilt inferred.",
+        "holder": "Valenthia — physical custody, ownership not adjudicated",
+        "item": "Kestrel original regional authorization and program record case",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D281-V-SECURES-KESTREL-REGIONAL-AUTHORIZATION-AND-PATIENT-TRANSFER-ORIGINALS-001"
+      }
+    },
+    "[\"v\",\"Kestrel signed local trial and injury packet\"]": {
+      "id": "[\"v\",\"Kestrel signed local trial and injury packet\"]",
+      "item": "Kestrel signed local trial and injury packet",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original signed local research/trial notes, patient-linked observations and injury diagrams in document case. Separate from two admin folios; no vault papers.",
+        "holder": "Valenthia — actual physical custody; ownership not adjudicated",
+        "item": "Kestrel signed local trial and injury packet",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D281-V-SEARCHES-LAB-MAGE-SECURES-TRIAL-RECORDS-001"
+      }
+    },
+    "[\"v\",\"Kiln guard arms/armor + machinery salvage — staged cache\"]": {
+      "id": "[\"v\",\"Kiln guard arms/armor + machinery salvage — staged cache\"]",
+      "item": "Kiln guard arms/armor + machinery salvage — staged cache",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "5 guard chain shirts,5 shields,5 spears; Captain Rell splint armor,longsword,shortsword,heavy crossbow; wight mundane arms/armor, ritualists' nonbook implements;3 remaining finishe",
+        "holder": "Kiln sealed storeroom; left on-site, not claimed, loaded, or sold by V (D208-KILN-COMPANY-COIN-CLAIM-001)",
+        "item": "Kiln guard arms/armor + machinery salvage — staged cache",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Known minimum direct COGS\"]": {
+      "id": "[\"v\",\"Known minimum direct COGS\"]",
+      "item": "Known minimum direct COGS",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 606,
+      "raw": {
+        "detail": "",
+        "holder": "606gp minimum of named direct categories; ignores possible direct component of ambiguous costs.",
+        "item": "Known minimum direct COGS",
+        "qty": "606",
+        "quantity_display": "606"
+      }
+    },
+    "[\"v\",\"Known minimum indirect overhead\"]": {
+      "id": "[\"v\",\"Known minimum indirect overhead\"]",
+      "item": "Known minimum indirect overhead",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 456,
+      "raw": {
+        "detail": "",
+        "holder": "456gp named overhead; >20% of 1450gp. 80% direct cost hypothesis incompatible with these categories.",
+        "item": "Known minimum indirect overhead",
+        "qty": "456",
+        "quantity_display": "456"
+      }
+    },
+    "[\"v\",\"Lower provisional post-reserve availability\"]": {
+      "id": "[\"v\",\"Lower provisional post-reserve availability\"]",
+      "item": "Lower provisional post-reserve availability",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 187.84,
+      "raw": {
+        "detail": "",
+        "holder": "Archived187.84gp diagnostic bound; superseded by the complete property reconstruction. Not live cash.",
+        "item": "Lower provisional post-reserve availability",
+        "qty": "187.84",
+        "quantity_display": "187.84"
+      }
+    },
+    "[\"v\",\"Lowland Contracts Reception invitation — Mara\"]": {
+      "id": "[\"v\",\"Lowland Contracts Reception invitation — Mara\"]",
+      "item": "Lowland Contracts Reception invitation — Mara",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Mara's separate free pass as Head of Antiquities, Day172 doors4 PM; scholarly autonomy, no fixed pay/budget.",
+        "holder": "Mara Venn",
+        "item": "Lowland Contracts Reception invitation — Mara",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Lowland Contracts Reception invitation — V\"]": {
+      "id": "[\"v\",\"Lowland Contracts Reception invitation — V\"]",
+      "item": "Lowland Contracts Reception invitation — V",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "V's independent free commercial delegate pass, House Vaishnavi/Blackthorn, Day172 doors4 PM. No alliance or contracts.",
+        "holder": "V",
+        "item": "Lowland Contracts Reception invitation — V",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Maximum possible direct COGS under categories\"]": {
+      "id": "[\"v\",\"Maximum possible direct COGS under categories\"]",
+      "item": "Maximum possible direct COGS under categories",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 994,
+      "raw": {
+        "detail": "",
+        "holder": "994gp if all mixed/unspecified costs were direct. Upper bound, not plausible confirmed allocation.",
+        "item": "Maximum possible direct COGS under categories",
+        "qty": "994",
+        "quantity_display": "994"
+      }
+    },
+    "[\"v\",\"Maximum possible historical Carrow share\"]": {
+      "id": "[\"v\",\"Maximum possible historical Carrow share\"]",
+      "item": "Maximum possible historical Carrow share",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 34.86,
+      "raw": {
+        "detail": "",
+        "holder": "34.86gp if only named direct costs count; diagnostic maximum, not accepted bill.",
+        "item": "Maximum possible historical Carrow share",
+        "qty": "34.86",
+        "quantity_display": "34.86"
+      }
+    },
+    "[\"v\",\"Minimum possible historical Carrow share\"]": {
+      "id": "[\"v\",\"Minimum possible historical Carrow share\"]",
+      "item": "Minimum possible historical Carrow share",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 23.22,
+      "raw": {
+        "detail": "",
+        "holder": "23.22gp if all ambiguous costs count direct; diagnostic minimum, not accepted bill.",
+        "item": "Minimum possible historical Carrow share",
+        "qty": "23.22",
+        "quantity_display": "23.22"
+      }
+    },
+    "[\"v\",\"Miregate Keep — Crown conditional recovery undertaking\"]": {
+      "id": "[\"v\",\"Miregate Keep — Crown conditional recovery undertaking\"]",
+      "item": "Miregate Keep — Crown conditional recovery undertaking",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Countersigned Crown undertaking names House Vaishnavi conditional recovery claimant, not a deed. Compound clearance/full sweep and safe-flow test completed Day182; formal local ins",
+        "holder": "V — carried",
+        "item": "Miregate Keep — Crown conditional recovery undertaking",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Miregate Keep — Isbet's annotated approach tracing\"]": {
+      "id": "[\"v\",\"Miregate Keep — Isbet's annotated approach tracing\"]",
+      "item": "Miregate Keep — Isbet's annotated approach tracing",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Historical Day171 workshop tracing of Miregate's damaged main causeway, high-bank service track, maintenance stair and manual bypass; informational only, no grant/title/contract. D",
+        "holder": "V — carried",
+        "item": "Miregate Keep — Isbet's annotated approach tracing",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Miregate River Reaches — three Exchange funding draft receipts\"]": {
+      "id": "[\"v\",\"Miregate River Reaches — three Exchange funding draft receipts\"]",
+      "item": "Miregate River Reaches — three Exchange funding draft receipts",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 3,
+      "raw": {
+        "detail": "D204-EXCHANGE-CAPITAL-DIAMOND-001: V deposited695gp ONCE on Day204: Miregate100, Reedbed295, Fort300gp. D208-ESTATE-FUNDING-CORRECT-001: player confirms release already authorized;",
+        "holder": "V retains three documentary receipts; Meret administers segregated estate balances in Property. Original695gp already funded once; actual repairs/payroll now posted through224. Receipts are not additional V cash.",
+        "item": "Miregate River Reaches — three Exchange funding draft receipts",
+        "qty": "3",
+        "quantity_display": "3"
+      }
+    },
+    "[\"v\",\"Modeled general overhead (gp)\"]": {
+      "id": "[\"v\",\"Modeled general overhead (gp)\"]",
+      "item": "Modeled general overhead (gp)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 290,
+      "raw": {
+        "detail": "",
+        "holder": "290gp, remainder of 1450gp ordinary costs; both expense categories are estimates.",
+        "item": "Modeled general overhead (gp)",
+        "qty": "290",
+        "quantity_display": "290"
+      }
+    },
+    "[\"v\",\"Net personal transaction\"]": {
+      "id": "[\"v\",\"Net personal transaction\"]",
+      "item": "Net personal transaction",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "V personal GP639→413; silver162 and copper8 unchanged. Blackthorn estate and Fenar10gp personal unchanged. No separate harness, saddle or third riding horse expense.",
+        "holder": "Day180 completed purchase",
+        "item": "Net personal transaction",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Old Distributary Fort — cash claim already included in coin purse row29\"]": {
+      "id": "[\"v\",\"Old Distributary Fort — cash claim already included in coin purse row29\"]",
+      "item": "Old Distributary Fort — cash claim already included in coin purse row29",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "V gathered and physically took 171gp5sp normalized, consisting command coffer118gp37sp26cp; ordinary seven guard pouches16gp38sp41cp; Kest pouch19gp7sp3cp; barracks hidden9gp6sp. A",
+        "holder": "V — held in purse; included row29",
+        "item": "Old Distributary Fort — cash claim already included in coin purse row29",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Old Distributary Fort — polished red garnets\"]": {
+      "id": "[\"v\",\"Old Distributary Fort — polished red garnets\"]",
+      "item": "Old Distributary Fort — polished red garnets",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "TWO polished red garnets originally in command pay/operations strongbox, estimated25gp each (approx50gp total), V explicitly physically CLAIMED/TOOK to carry. NOT sold, appraised o",
+        "holder": "V — carried, title disputed",
+        "item": "Old Distributary Fort — polished red garnets",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Old Distributary Fort — stamped silver trade bars\"]": {
+      "id": "[\"v\",\"Old Distributary Fort — stamped silver trade bars\"]",
+      "item": "Old Distributary Fort — stamped silver trade bars",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "TWO stamped silver trade bars, estimated35gp EACH (~70gp combined). V physically took them from on-site recovered fort valuables per explicit command. Commercial stamps suggest mer",
+        "holder": "V — carried, ownership disputed",
+        "item": "Old Distributary Fort — stamped silver trade bars",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Operating costs Days88–169 (gp)\"]": {
+      "id": "[\"v\",\"Operating costs Days88–169 (gp)\"]",
+      "item": "Operating costs Days88–169 (gp)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1450,
+      "raw": {
+        "detail": "",
+        "holder": "Combined direct production and general overhead; original source does not break categories out.",
+        "item": "Operating costs Days88–169 (gp)",
+        "qty": "1450",
+        "quantity_display": "1450"
+      }
+    },
+    "[\"v\",\"Ophira Drel — Day174 old-index inquiry note\"]": {
+      "id": "[\"v\",\"Ophira Drel — Day174 old-index inquiry note\"]",
+      "item": "Ophira Drel — Day174 old-index inquiry note",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Physical folded note written by Ophira on Day174 replying to V and Mara's explicit Day172 request. Her working notes contain only an incomplete SECONDARY copy of a possible similar",
+        "holder": "V — carries paper note",
+        "item": "Ophira Drel — Day174 old-index inquiry note",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Ornate silver key\"]": {
+      "id": "[\"v\",\"Ornate silver key\"]",
+      "item": "Ornate silver key",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "",
+        "holder": "",
+        "item": "Ornate silver key",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Orsaven feed resupply — Day180\"]": {
+      "id": "[\"v\",\"Orsaven feed resupply — Day180\"]",
+      "item": "Orsaven feed resupply — Day180",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 28,
+      "raw": {
+        "detail": "Purchased Day180 ~12:40PM from stable supplier adjoining Harlan Vossick coachwright; loaded into new road coach. Existing feed12 animal-days+28 new=40 total, no feed spent; four ho",
+        "holder": "V-owned party stores; purchase completed",
+        "item": "Orsaven feed resupply — Day180",
+        "qty": "28",
+        "quantity_display": "28"
+      }
+    },
+    "[\"v\",\"Ossent royal receiving-office acknowledgment D325\"]": {
+      "id": "[\"v\",\"Ossent royal receiving-office acknowledgment D325\"]",
+      "item": "Ossent royal receiving-office acknowledgment D325",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Dated receipt for sealed Crownsunder preliminary invitation handed into royal dispatch custody. Credentials retained; no royal assent, fee or treaty.",
+        "holder": "Valenthia",
+        "item": "Ossent royal receiving-office acknowledgment D325",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D325-ORSAVEN-CROWN-INVITATION-SEALED-DELIVERY-001"
+      }
+    },
+    "[\"v\",\"PRE-CAPEX figure (superseded)\"]": {
+      "id": "[\"v\",\"PRE-CAPEX figure (superseded)\"]",
+      "item": "PRE-CAPEX figure (superseded)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 402.7,
+      "raw": {
+        "detail": "",
+        "holder": "402gp7sp was balance before previously omitted capital reinvestment",
+        "item": "PRE-CAPEX figure (superseded)",
+        "qty": "402.7",
+        "quantity_display": "402.7"
+      }
+    },
+    "[\"v\",\"Pellam Greave signed witness statement (original)\"]": {
+      "id": "[\"v\",\"Pellam Greave signed witness statement (original)\"]",
+      "item": "Pellam Greave signed witness statement (original)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Signed under V threat: hired3 men (3 gp advance/9 promised) for Nalia vouchers. Did not see Quenwood sign or witness murders; duress challenge possible.",
+        "holder": "V — original quest evidence",
+        "item": "Pellam Greave signed witness statement (original)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Pevra Solm & North Quay Joiners — two written trial specifications and pickup offers\"]": {
+      "id": "[\"v\",\"Pevra Solm & North Quay Joiners — two written trial specifications and pickup offers\"]",
+      "item": "Pevra Solm & North Quay Joiners — two written trial specifications and pickup offers",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Original Day172 written pickup specifications/quotes (original validity through212), retained as provenance. Latest Day182 player adoption agrees Pevra8t dressed stone at24gp/t (19",
+        "holder": "V — carried (two paper sheets)",
+        "item": "Pevra Solm & North Quay Joiners — two written trial specifications and pickup offers",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"Pixie Dust\"]": {
+      "id": "[\"v\",\"Pixie Dust\"]",
+      "item": "Pixie Dust",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original M7-UC-02-08 Stage Veil Cosmetics consignment, purchased for145gp Day276. The Wild Beyond the Witchlight p212; one creature gains30ft fly/hover for1 minute with safe descent at end; uncommon consumable, no attunement; not used.",
+        "holder": "Valenthia — one sealed unused packet",
+        "item": "Pixie Dust",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D276-CAER-VEYLAN-PIXIE-DUST-SALE-001"
+      }
+    },
+    "[\"v\",\"Possible next phase\"]": {
+      "id": "[\"v\",\"Possible next phase\"]",
+      "item": "Possible next phase",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 7,
+      "raw": {
+        "detail": "202",
+        "holder": "202gp possible ONLY; not ordered",
+        "item": "Possible next phase",
+        "qty": "7",
+        "quantity_display": "7"
+      }
+    },
+    "[\"v\",\"Pre-Convergence botanical manuscript\"]": {
+      "id": "[\"v\",\"Pre-Convergence botanical manuscript\"]",
+      "item": "Pre-Convergence botanical manuscript",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Illustrated copied botanical and medicinal comparisons with post-Convergence margin notes. Included in 65 gp combined purchase with maps.",
+        "holder": "Mara / future library",
+        "item": "Pre-Convergence botanical manuscript",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Quarry hoist, rigging & stone handling\"]": {
+      "id": "[\"v\",\"Quarry hoist, rigging & stone handling\"]",
+      "item": "Quarry hoist, rigging & stone handling",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 54,
+      "raw": {
+        "detail": "Installed; reduces loading/handling bottleneck",
+        "holder": "Tamsin authorized retroactively, standard working seam only",
+        "item": "Quarry hoist, rigging & stone handling",
+        "qty": "54",
+        "quantity_display": "54"
+      }
+    },
+    "[\"v\",\"Rations (1 day)\"]": {
+      "id": "[\"v\",\"Rations (1 day)\"]",
+      "item": "Rations (1 day)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "supply_mirror",
+      "quantity": 12,
+      "raw": {
+        "detail": "D196–198: 7 ordinary rations purchased personally at5sp each, combined with 2 Cirren-held forage person-days for 9 person-days consumed by Mara/Cirren/Fenar; stock0, travel cost in",
+        "holder": "Party/coach supply: recorded15 ration person-days after Day225 travel (B25). No new deduction. Days208–212 exact site/forage/Mara meal provenance unresolved; D-column history preserved. D224-225-TEMP-HARNESS-MANOR-CELLAR-001.",
+        "item": "Rations (1 day)",
+        "qty": "12.0",
+        "quantity_display": "12.0"
+      }
+    },
+    "[\"v\",\"Rations purchased Day130\"]": {
+      "id": "[\"v\",\"Rations purchased Day130\"]",
+      "item": "Rations purchased Day130",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 24,
+      "raw": {
+        "detail": "Historical purchase quantity24, already included in later provision tracking. Current aggregate rations are12 person-days at row25; do not add this purchase again.",
+        "holder": "Party supplies",
+        "item": "Rations purchased Day130",
+        "qty": "24",
+        "quantity_display": "24"
+      }
+    },
+    "[\"v\",\"Reed Lantern Wayhouse booking — Day180\"]": {
+      "id": "[\"v\",\"Reed Lantern Wayhouse booking — Day180\"]",
+      "item": "Reed Lantern Wayhouse booking — Day180",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Reed Lantern overnight package PAID Day180 4gp5sp (two twin-bed rooms, three companion suppers, four-horse hay/stable/water). Isolated rural wayhouse night180→181 short rests compl",
+        "holder": "PREPAID 4gp5sp package complete; separate bath tab4sp UNPAID, see row157",
+        "item": "Reed Lantern Wayhouse booking — Day180",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Reed Lantern private bath — room tab (Day180)\"]": {
+      "id": "[\"v\",\"Reed Lantern private bath — room tab (Day180)\"]",
+      "item": "Reed Lantern private bath — room tab (Day180)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Day180 ~7:15PM Hessa charged4sp for private bath to room tab, after separate4gp5sp prepaid room/food/stables. At Day181 ~8:45AM before fast-pace departure V paid this outstanding b",
+        "holder": "PAID Day181 ~8:45AM, 4sp; obligation settled, not outstanding",
+        "item": "Reed Lantern private bath — room tab (Day180)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Reedbed bargeyard — amber stones\"]": {
+      "id": "[\"v\",\"Reedbed bargeyard — amber stones\"]",
+      "item": "Reedbed bargeyard — amber stones",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Two amber stones recovered in water-protected packet hidden beneath pier. V carries; estimated 25gp each, no sale; ownership claims unresolved.",
+        "holder": "V — carried",
+        "item": "Reedbed bargeyard — amber stones",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Reedbed bargeyard — garnet\"]": {
+      "id": "[\"v\",\"Reedbed bargeyard — garnet\"]",
+      "item": "Reedbed bargeyard — garnet",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "One garnet found in foreman's locked office coffer; V now physically carries. Estimated value only, no sale/appraisal/cash conversion; potential third-party claims remain open.",
+        "holder": "V — carried",
+        "item": "Reedbed bargeyard — garnet",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Reedbed bargeyard — silver brooch\"]": {
+      "id": "[\"v\",\"Reedbed bargeyard — silver brooch\"]",
+      "item": "Reedbed bargeyard — silver brooch",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Worked silver brooch recovered with amber stones. V carries. Value estimated, provenance/claimant unverified, not sold.",
+        "holder": "V — carried",
+        "item": "Reedbed bargeyard — silver brooch",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Removed wayfinding anchor and repair records\"]": {
+      "id": "[\"v\",\"Removed wayfinding anchor and repair records\"]",
+      "item": "Removed wayfinding anchor and repair records",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Anchor, keeper instructions and repair observations associated with Old North Thorn Road commission; status with commissioner VERIFY.",
+        "holder": "Custody VERIFY",
+        "item": "Removed wayfinding anchor and repair records",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Riding Horse\"]": {
+      "id": "[\"v\",\"Riding Horse\"]",
+      "item": "Riding Horse",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Mount",
+        "holder": "",
+        "item": "Riding Horse",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Riding horses TOTAL (summary only)\"]": {
+      "id": "[\"v\",\"Riding horses TOTAL (summary only)\"]",
+      "item": "Riding horses TOTAL (summary only)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Existing first riding horse plus former pack horse (Cirren's current mount). No third riding horse, third saddle or extra bridle purchased; row10 tracks first one historically, sec",
+        "holder": "V-party existing mounts, unchanged",
+        "item": "Riding horses TOTAL (summary only)",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"Rope of Mending\"]": {
+      "id": "[\"v\",\"Rope of Mending\"]",
+      "item": "Rope of Mending",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "One original complete 50-foot Rope of Mending, Xanathar's Guide to Everything p138 (2017), common no attunement, touching cut out-of-use segments rejoin on an action with command word; missing length not replaced. Purchased at Tarnford Mill Winch Ropeworks for 28 gp, no duplication.",
+        "holder": "Valenthia — carried with V-owned coach traveling gear",
+        "item": "Rope of Mending",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D265-TARNFORD-ROPE-MENDING-PURCHASE-001"
+      }
+    },
+    "[\"v\",\"Sack\"]": {
+      "id": "[\"v\",\"Sack\"]",
+      "item": "Sack",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Container",
+        "holder": "",
+        "item": "Sack",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Saddle, Riding\"]": {
+      "id": "[\"v\",\"Saddle, Riding\"]",
+      "item": "Saddle, Riding",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Mount",
+        "holder": "",
+        "item": "Saddle, Riding",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Sales received Days88–169 (gp)\"]": {
+      "id": "[\"v\",\"Sales received Days88–169 (gp)\"]",
+      "item": "Sales received Days88–169 (gp)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1768,
+      "raw": {
+        "detail": "",
+        "holder": "Historical recorded sales; includes already-paid312gp Millford, no new contracts.",
+        "item": "Sales received Days88–169 (gp)",
+        "qty": "1768",
+        "quantity_display": "1768"
+      }
+    },
+    "[\"v\",\"Sawmill blade, feed table & spare fittings\"]": {
+      "id": "[\"v\",\"Sawmill blade, feed table & spare fittings\"]",
+      "item": "Sawmill blade, feed table & spare fittings",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 41,
+      "raw": {
+        "detail": "Installed; fewer pauses and reliable cutting",
+        "holder": "No northern oldgrowth clearance",
+        "item": "Sawmill blade, feed table & spare fittings",
+        "qty": "41",
+        "quantity_display": "41"
+      }
+    },
+    "[\"v\",\"Scheduled Days181–220 production\"]": {
+      "id": "[\"v\",\"Scheduled Days181–220 production\"]",
+      "item": "Scheduled Days181–220 production",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 40,
+      "raw": {
+        "detail": "1060",
+        "holder": "Historical source plan:40t stone/14t lumber in35 shifts; retained for provenance. The later active181–220 forecast is40t stone/35t timber in Blackthorn - Forecast. Neither forecast is physical stock or guaranteed sales.",
+        "item": "Scheduled Days181–220 production",
+        "qty": "40",
+        "quantity_display": "40"
+      }
+    },
+    "[\"v\",\"Sending Stones (matched pair)\"]": {
+      "id": "[\"v\",\"Sending Stones (matched pair)\"]",
+      "item": "Sending Stones (matched pair)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "D199-TAMSIN-DAILY-CONTINUITY-001: Player retroactively confirms one V↔Tamsin matched Sending Stones daily business check-in on EACH day D183–D199 inclusive, continuing already cano",
+        "holder": "CURRENT Day201 DAWN: V↔Tamsin original matched Sending Stones recharge to ONE SHARED USE AVAILABLE1/1 after documented ordinary Day200 check-in (was0/1). No Day201 check-in, exact messages, estate transactions or instructions automatically performed. Independent V↔Meret pair remains separate/untouched. D200-201-QUARRY-PRISONER-REST-001 D204-205-LETHRA-WAIT-001: As of Day205~10AM original V/Tamsin Sending Stone1/1 available after dawn reset; routine Day204 administrative exchange not an estate transaction or resource loss beyond the stone's prior-day usage. D205-206-FIR-CAMP-001: Current Day206 original pair1/1 ready after Day205 evening routine check-in and dawn reset; no Day206 call yet. D206-207-QUARRY-CAMP-001: As of Day207 dawn V/Tamsin original paired stone available1/1 after routine Day206 evening business check; Meret separate pair1/1, no Day207 use.",
+        "item": "Sending Stones (matched pair)",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Sending Stones — new matched pair, V/Meret\"]": {
+      "id": "[\"v\",\"Sending Stones — new matched pair, V/Meret\"]",
+      "item": "Sending Stones — new matched pair, V/Meret",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Second independent paired set, 350gp paid personally; one stone with V, one entrusted to Miregate steward Meret Halwick. Once per dawn shared charge; 25-word message and immediate ",
+        "holder": "V 1; Meret 1",
+        "item": "Sending Stones — new matched pair, V/Meret",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"Serpent Dart\"]": {
+      "id": "[\"v\",\"Serpent Dart\"]",
+      "item": "Serpent Dart",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original ORS-D367-SERPENT-DART-COMMISSION-01 collected D416; total450gp paid150deposit+300balance; no charge activation or attunement change. Source automation/recovery/chunks/D416/PLAY-REC-D416-V-SERPENT-DART-COLLECTED-BALANCE-300GP-001.json",
+        "holder": "Valenthia",
+        "item": "Serpent Dart",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D416-ORSAVEN-SERPENT-DART-COMPLETED-DELIVERED-001"
+      }
+    },
+    "[\"v\",\"Shield\"]": {
+      "id": "[\"v\",\"Shield\"]",
+      "item": "Shield",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Armor",
+        "holder": "",
+        "item": "Shield",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Silver captain's signet\"]": {
+      "id": "[\"v\",\"Silver captain's signet\"]",
+      "item": "Silver captain's signet",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Ownership may be contested",
+        "holder": "",
+        "item": "Silver captain's signet",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Silver military insignia\"]": {
+      "id": "[\"v\",\"Silver military insignia\"]",
+      "item": "Silver military insignia",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "Ownership may be contested",
+        "holder": "",
+        "item": "Silver military insignia",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Sleeping furs\"]": {
+      "id": "[\"v\",\"Sleeping furs\"]",
+      "item": "Sleeping furs",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Two purchased sleeping furs; V collected both from rooftop Day165 morning, returned to Copper Hart. No gear lost.",
+        "holder": "V / party at Copper Hart",
+        "item": "Sleeping furs",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"Small red gemstone\"]": {
+      "id": "[\"v\",\"Small red gemstone\"]",
+      "item": "Small red gemstone",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 0,
+      "raw": {
+        "detail": "",
+        "holder": "",
+        "item": "Small red gemstone",
+        "qty": "0.0",
+        "quantity_display": "0.0"
+      }
+    },
+    "[\"v\",\"Stone of Good Luck (Luckstone)\"]": {
+      "id": "[\"v\",\"Stone of Good Luck (Luckstone)\"]",
+      "item": "Stone of Good Luck (Luckstone)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original Eastwatch retired quarry surveyor agate purchased375gp. 2014 DMG p205; requires attunement, +1 checks/saves inactive until V chooses attunement. No AC/attack bonus. One unique sold lot, no duplicate.",
+        "holder": "Valenthia — owned and carried, UNATTUNED",
+        "item": "Stone of Good Luck (Luckstone)",
+        "qty": "1.0",
+        "quantity_display": "1.0",
+        "source_event": "D288-V-ACCEPTS-375GP-LUCKSTONE-PURCHASE-001"
+      }
+    },
+    "[\"v\",\"Stone sledges & loading yard improvements\"]": {
+      "id": "[\"v\",\"Stone sledges & loading yard improvements\"]",
+      "item": "Stone sledges & loading yard improvements",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 26,
+      "raw": {
+        "detail": "Installed; more manageable freight loading",
+        "holder": "Does not secure new freight carriers",
+        "item": "Stone sledges & loading yard improvements",
+        "qty": "26",
+        "quantity_display": "26"
+      }
+    },
+    "[\"v\",\"Studded Leather\"]": {
+      "id": "[\"v\",\"Studded Leather\"]",
+      "item": "Studded Leather",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Armor",
+        "holder": "",
+        "item": "Studded Leather",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Survey map/dispatches/rosters\"]": {
+      "id": "[\"v\",\"Survey map/dispatches/rosters\"]",
+      "item": "Survey map/dispatches/rosters",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Recovered Blackthorn documents",
+        "holder": "",
+        "item": "Survey map/dispatches/rosters",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"TOTAL PRODUCTION INVESTMENT\"]": {
+      "id": "[\"v\",\"TOTAL PRODUCTION INVESTMENT\"]",
+      "item": "TOTAL PRODUCTION INVESTMENT",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 180,
+      "raw": {
+        "detail": "",
+        "holder": "180gp already spent and deducted from historical estate cash ONCE. Under new 3% gross-profit owner deal, capital expenditure does not separately reduce gross-profit base (apart from genuine directly attributable goods-production costs already recorded).",
+        "item": "TOTAL PRODUCTION INVESTMENT",
+        "qty": "180",
+        "quantity_display": "180"
+      }
+    },
+    "[\"v\",\"TOTAL\"]": {
+      "id": "[\"v\",\"TOTAL\"]",
+      "item": "TOTAL",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1768,
+      "raw": {
+        "detail": "318",
+        "holder": "Combined ordinary operating surplus, BEFORE separate180gp production capex.",
+        "item": "TOTAL",
+        "qty": "1768",
+        "quantity_display": "1768"
+      }
+    },
+    "[\"v\",\"Tents, two-person\"]": {
+      "id": "[\"v\",\"Tents, two-person\"]",
+      "item": "Tents, two-person",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 2,
+      "raw": {
+        "detail": "Two ordinary2014 tents, each sheltering two people, remain V-funded party expedition gear with the current coach/load (the former mule/cart was traded Day180). No permanent sleepin",
+        "holder": "V-owned party coach/load",
+        "item": "Tents, two-person",
+        "qty": "2",
+        "quantity_display": "2"
+      }
+    },
+    "[\"v\",\"Thick wool blanket\"]": {
+      "id": "[\"v\",\"Thick wool blanket\"]",
+      "item": "Thick wool blanket",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Thick purchased wool blanket; V collected rooftop after the date Day165 morning and brought it to Copper Hart; property retained.",
+        "holder": "V / party at Copper Hart",
+        "item": "Thick wool blanket",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Thieves' Tools\"]": {
+      "id": "[\"v\",\"Thieves' Tools\"]",
+      "item": "Thieves' Tools",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Tool",
+        "holder": "",
+        "item": "Thieves' Tools",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Three crystalline conduits\"]": {
+      "id": "[\"v\",\"Three crystalline conduits\"]",
+      "item": "Three crystalline conduits",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Quantity is a bundle of three conduits, not one crystal",
+        "holder": "",
+        "item": "Three crystalline conduits",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Torches (Day130 additional)\"]": {
+      "id": "[\"v\",\"Torches (Day130 additional)\"]",
+      "item": "Torches (Day130 additional)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 10,
+      "raw": {
+        "detail": "10 new torches on top of 10 recorded Day44; actual use since then not adjusted per player instruction.",
+        "holder": "Party supplies",
+        "item": "Torches (Day130 additional)",
+        "qty": "10",
+        "quantity_display": "10"
+      }
+    },
+    "[\"v\",\"Torches (additional)\"]": {
+      "id": "[\"v\",\"Torches (additional)\"]",
+      "item": "Torches (additional)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 10,
+      "raw": {
+        "detail": "Ten additional torches",
+        "holder": "Party packs",
+        "item": "Torches (additional)",
+        "qty": "10",
+        "quantity_display": "10"
+      }
+    },
+    "[\"v\",\"Two production workers: hire/train/first pay\"]": {
+      "id": "[\"v\",\"Two production workers: hire/train/first pay\"]",
+      "item": "Two production workers: hire/train/first pay",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 30,
+      "raw": {
+        "detail": "One quarry hand and one sawmill hand added",
+        "holder": "Two ordinary hands2sp/day.30gp bundle modeled as0.40gp first-day wages already in payroll plus29.60gp recruitment/training. Exact hire dates unrecovered; no duplicate wage.",
+        "item": "Two production workers: hire/train/first pay",
+        "qty": "30",
+        "quantity_display": "30"
+      }
+    },
+    "[\"v\",\"Undelivered balance\"]": {
+      "id": "[\"v\",\"Undelivered balance\"]",
+      "item": "Undelivered balance",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 6,
+      "raw": {
+        "detail": "126",
+        "holder": "126gp backlog:6t stone/1t common lumber now reserved from closing stock. Dispatch187/delivery188 remains planned; not earned or paid.",
+        "item": "Undelivered balance",
+        "qty": "6",
+        "quantity_display": "6"
+      }
+    },
+    "[\"v\",\"Upper provisional post-reserve availability\"]": {
+      "id": "[\"v\",\"Upper provisional post-reserve availability\"]",
+      "item": "Upper provisional post-reserve availability",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 199.48,
+      "raw": {
+        "detail": "",
+        "holder": "199.48gp (=199gp4sp8cp) before unknown Days170–180 activity; not live cash.",
+        "item": "Upper provisional post-reserve availability",
+        "qty": "199.48",
+        "quantity_display": "199.48"
+      }
+    },
+    "[\"v\",\"Waterskins (filled)\"]": {
+      "id": "[\"v\",\"Waterskins (filled)\"]",
+      "item": "Waterskins (filled)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 6,
+      "raw": {
+        "detail": "6 V/party-owned filled waterskins (3 old+3 new, all filled before departure); Fenar separately owns one waterskin, making 7 accessible to four travelers. Water still must be replen",
+        "holder": "V/Mara/Cirren party supplies (6); Fenar owns 1 separate",
+        "item": "Waterskins (filled)",
+        "qty": "6",
+        "quantity_display": "6"
+      }
+    },
+    "[\"v\",\"Wayfinder's Needle\"]": {
+      "id": "[\"v\",\"Wayfinder's Needle\"]",
+      "item": "Wayfinder's Needle",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Portable uncommon wayfinding compass recovered after Lower Works exploration; contractual title/custody unverified.",
+        "holder": "Party custody VERIFY",
+        "item": "Wayfinder's Needle",
+        "qty": "1",
+        "quantity_display": "1"
+      }
+    },
+    "[\"v\",\"Weaving Wasp Needles (one pair)\"]": {
+      "id": "[\"v\",\"Weaving Wasp Needles (one pair)\"]",
+      "item": "Weaving Wasp Needles (one pair)",
+      "owner": "v",
+      "physical_ownership": "not_inferred",
+      "policy": "source_adjudication_required",
+      "quantity": 1,
+      "raw": {
+        "detail": "Original commissioned pair collected D353; fully paid; no automatic use. Source automation/recovery/chunks/D356/PLAY-REC-D348-356-ORSAVEN-COMMISSION-COLLECTION-ORSELD-WAYSTATION-APPROACH-001.json",
+        "holder": "Valenthia",
+        "item": "Weaving Wasp Needles (one pair)",
+        "qty": "1",
+        "quantity_display": "1",
+        "source_event": "D353-ORSAVEN-WASP-NEEDLES-COMPLETED-DELIVERED-001"
+      }
+    }
+  },
+  "field": "inventory"
+}

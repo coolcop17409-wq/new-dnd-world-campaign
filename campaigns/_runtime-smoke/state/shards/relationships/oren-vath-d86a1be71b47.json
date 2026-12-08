@@ -1,0 +1,22 @@
+{
+  "bucket": "oren-vath",
+  "data": {
+    "[\"prep/dm-only/npcs/relationships.csv\",\"oren-vath\",\"dena-flintmeasure\"]": {
+      "affection": "",
+      "basis": "Gauges and oral tradition are separately held. Neither witnessed Year Zero.",
+      "fear": "",
+      "from_id": "oren-vath",
+      "id": "[\"prep/dm-only/npcs/relationships.csv\",\"oren-vath\",\"dena-flintmeasure\"]",
+      "loyalty": "",
+      "owner_path": "prep/dm-only/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "",
+      "shared_interests": "Disputed local history of the missing bridge crew.",
+      "source": "prep/dm-only/dm-covenant-aftercare.md",
+      "to_id": "dena-flintmeasure",
+      "trust": "",
+      "visibility": "dm"
+    }
+  },
+  "field": "relationships"
+}

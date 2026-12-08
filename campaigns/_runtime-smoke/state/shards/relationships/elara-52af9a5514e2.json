@@ -1,0 +1,22 @@
+{
+  "bucket": "elara",
+  "data": {
+    "[\"data/npcs/relationships.csv\",\"elara\",\"v\"]": {
+      "affection": "Spouse and romantic partner",
+      "basis": "Accepted the political lead in the private audience.",
+      "fear": "",
+      "from_id": "elara",
+      "id": "[\"data/npcs/relationships.csv\",\"elara\",\"v\"]",
+      "loyalty": "Personal commitment and bounded House mandate",
+      "owner_path": "data/npcs/relationships.csv",
+      "resentment": "",
+      "respect": "Recognizes complementary roles",
+      "shared_interests": "Household welfare and political representation",
+      "source": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json",
+      "to_id": "v",
+      "trust": "",
+      "visibility": "mixed"
+    }
+  },
+  "field": "relationships"
+}

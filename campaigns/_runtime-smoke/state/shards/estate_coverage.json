@@ -1,0 +1,348 @@
+{
+  "bucket": null,
+  "data": {
+    "All registered estates": {
+      "current_day": 368,
+      "current_day_full_close": false,
+      "cutoff": "Day368 about11:00 from latest accepted recovery",
+      "full_close_through": 367,
+      "limits": [
+        "Ancestral Seat remains conditional/unactivated; no invented workforce, cash or operations.",
+        "Day368 wages/upkeep and end-of-day services remain open.",
+        "No campaign time or V action advanced."
+      ],
+      "posted": [
+        "Miregate rest/watch payroll2gp and upkeep3.23gp",
+        "Reedbed payroll6.20gp and upkeep2.40gp",
+        "Fort payroll5gp and upkeep2.86gp; no unearned duty income",
+        "Blackthorn management7gp, production payroll7.60gp, brothers2gp, upkeep1.79gp, nonlabor8.968gp and one established six-grade production shift",
+        "Tower staff9.60gp and Voss5gp added to Day369 liabilities",
+        "Silverward Day367 Hessa5gp already posted"
+      ],
+      "source": [
+        "D367-EST-BOOKED-RESULT-001",
+        "D367-SW-WAGE-367",
+        "PLAY-REC-D368-ORSAVEN-TOBIN-MEETING-INVITATION-TELEPORTATION-INQUIRY-001"
+      ]
+    },
+    "Blackthorn": {
+      "available_gp": "1076.14",
+      "calendar_through": 461,
+      "cash_gp": "1113.36",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {},
+      "interval": {
+        "carried": 3,
+        "collected": "149.00",
+        "contacts": 3,
+        "contribution": "80.38",
+        "direct": "68.62",
+        "earned": "149.00",
+        "fulfilled": 2,
+        "intake_retention": 0,
+        "new_finite_orders": 2,
+        "operating": "-13.51",
+        "other_operating_cost": "93.89",
+        "outstanding": 3
+      },
+      "liabilities_gp": "37.23",
+      "open_order_ids": [
+        "D410-Blackthorn-catalog-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT",
+        "D431-E454-BT-DRESSED-LOT-R-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D431-E454-BT-ROUGH-LOT-R-LOT-E462-RET-LOT"
+      ],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Tamsin and Hedda: D462 five-ton stack passed; keep reserved at 42gp/t until D463 actual buyer pickup, then seek next finite lot. Next Garran four-grade acceptance D466. Shipwright carrier declined D459; only new carrier/manifest opens that channel. Caereth requires actual onward carrier rate/slot; Sovra waits for a compatible consignment.",
+      "partial_day": 462,
+      "receivable_gp": "0.00",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Miregate": {
+      "available_gp": "386.42",
+      "calendar_through": 461,
+      "cash_gp": "400.45",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {
+        "D401-Miregate-PROSPECT-storage-JOB-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT": "D401-Miregate-PROSPECT-storage-JOB-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT-INTAKE-RETURN",
+        "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT": "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT-INTAKE-RETURN",
+        "D445-E454-MG-storage-LOT-E462-RET-LOT": "D445-E454-MG-storage-LOT-E462-RET-LOT-INTAKE-RETURN",
+        "D447-MG-DEFERRED-STORAGE-LOT": "D447-MG-DEFERRED-STORAGE-LOT-INTAKE-RETURN",
+        "D449-E454-MG-market-LOT": "D449-E454-MG-market-LOT-INTAKE-RETURN"
+      },
+      "interval": {
+        "carried": 18,
+        "collected": "128.20",
+        "contacts": 13,
+        "contribution": "69.76",
+        "direct": "55.60",
+        "earned": "125.36",
+        "fulfilled": 13,
+        "intake_retention": 5,
+        "new_finite_orders": 15,
+        "operating": "-7.07",
+        "other_operating_cost": "76.83",
+        "outstanding": 20
+      },
+      "liabilities_gp": "14.03",
+      "open_order_ids": [
+        "D367-EST-RET-MG-MILL-334-001-RETURN-RET-JOB-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D384-Miregate-OUT-storage-JOB-RET-JOB-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D388-Miregate-OUT-storage-REPEAT-RET-JOB-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D401-Miregate-PROSPECT-storage-JOB-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT",
+        "D409-Miregate-prospect-market-LOT-NEXT-LOT-R-LOT-R-LOT",
+        "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT",
+        "D410-Miregate-prospect-storage-LOT-NEXT-LOT-R-LOT-R-LOT-INTAKE-RETURN-LOT",
+        "D424-Miregate-prospect-storage-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D425-Miregate-grower-referral-LOT-R-LOT-E462-RET-LOT",
+        "D427-Miregate-prospect-mill-LOT-R-LOT-E462-RET-LOT",
+        "D432-E454-MG-berth-LOT-R-LOT-E462-RET-LOT",
+        "D435-E454-MG-market-LOT-R-LOT",
+        "D445-E454-MG-storage-LOT-E462-RET-LOT",
+        "D445-E454-MG-storage-LOT-E462-RET-LOT-INTAKE-RETURN-LOT",
+        "D447-MG-DEFERRED-STORAGE-LOT",
+        "D449-E454-MG-market-LOT",
+        "D449-E454-MG-market-LOT-INTAKE-RETURN-LOT",
+        "D450-E454-MG-mill-LOT",
+        "D458-E462-MG-mill-LOT",
+        "D461-MG-DEFERRED-BIN-LOT"
+      ],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Meret and Isbet: complete D462 first market shift and storage night, then D463 second market shift. Intake contacts already addressed as indexed; D466 later bin and D473 collection are finite. Interested relief customer’s original short window could not be staffed. Grower found no alternate seed on D458; inspect next distinct available lot or measured soil change. No additional owner funding.",
+      "partial_day": 462,
+      "receivable_gp": "2.01",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Old Distributary Fort": {
+      "available_gp": "239.68",
+      "calendar_through": 461,
+      "cash_gp": "249.25",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {},
+      "interval": {
+        "carried": 3,
+        "collected": "130.00",
+        "contacts": 2,
+        "contribution": "78.57",
+        "direct": "0.00",
+        "earned": "78.57",
+        "fulfilled": 5,
+        "intake_retention": 0,
+        "new_finite_orders": 3,
+        "operating": "15.72",
+        "other_operating_cost": "62.85",
+        "outstanding": 1
+      },
+      "liabilities_gp": "9.57",
+      "open_order_ids": [
+        "D447-E454-OF-CROWN-LOT-R-LOT-E462-RET-LOT"
+      ],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Duty officer: submit completed fortnightly ordinary return after D462 shift and perform the separately accepted additional D462 paperwork. D469 earliest ordinary remittance against the accepted submission. Isolated-control qualified duty operates only within approved charter.",
+      "partial_day": 462,
+      "receivable_gp": "111.43",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Reedbed": {
+      "available_gp": "528.57",
+      "calendar_through": 461,
+      "cash_gp": "538.63",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {
+        "D445-E454-RB-bay-LOT": "D445-E454-RB-bay-LOT-INTAKE-RETURN"
+      },
+      "interval": {
+        "carried": 15,
+        "collected": "101.00",
+        "contacts": 15,
+        "contribution": "85.14",
+        "direct": "16.00",
+        "earned": "101.14",
+        "fulfilled": 23,
+        "intake_retention": 1,
+        "new_finite_orders": 27,
+        "operating": "21.54",
+        "other_operating_cost": "63.60",
+        "outstanding": 19
+      },
+      "liabilities_gp": "10.06",
+      "open_order_ids": [
+        "D397-Reedbed-PROSPECT-bench-JOB-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT-E462-RET-LOT",
+        "D427-Reedbed-prospect-bench-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT-E462-RET-LOT",
+        "D435-E454-RB-bench-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D435-E454-WALK-1-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D445-E454-RB-bay-LOT",
+        "D445-E454-RB-bay-LOT-INTAKE-RETURN-LOT",
+        "D449-E454-RB-bench-LOT-E462-RET-LOT",
+        "D449-RB-MATCH-AND-HANDLE-RETURN-LOT-E462-RET-LOT",
+        "D450-E454-RB-dock-LOT-R-LOT-E462-RET-LOT",
+        "D452-E454-RB-bay-LOT",
+        "D452-E454-WALK-1-LOT-E462-RET-LOT",
+        "D454-E462-WALK-1-LOT-E462-RET-LOT",
+        "D456-E462-RB-bench-LOT-E462-RET-LOT",
+        "D456-E462-WALK-1-LOT-E462-RET-LOT",
+        "D457-E462-RB-dock-LOT-E462-RET-LOT",
+        "D458-E462-RB-full-LOT",
+        "D460-E462-WALK-1-LOT",
+        "D461-E462-WALK-1-LOT",
+        "D462-E462-RB-dock-LOT"
+      ],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Yard lead: rest-day desk on D462; protect signed D463 four-ton handling/match, bench slots, storage and later collections. Seek the next lot with actual willing customer and carrier. Yard handling and bench have separate capacities. Continue active prospective contacts until sustained profitable periods.",
+      "partial_day": 462,
+      "receivable_gp": "0.43",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Silverward Ancestral Seat": {
+      "available_gp": "0.00",
+      "calendar_through": 461,
+      "cash_gp": "0.00",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {},
+      "interval": {
+        "carried": 0,
+        "collected": "0.00",
+        "contacts": 0,
+        "contribution": "0.00",
+        "direct": "0.00",
+        "earned": "0.00",
+        "fulfilled": 0,
+        "intake_retention": 0,
+        "new_finite_orders": 0,
+        "operating": "-10.00",
+        "other_operating_cost": "10.00",
+        "outstanding": 0
+      },
+      "liabilities_gp": "0.00",
+      "open_order_ids": [],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Hessa: D462 morning warranty re-seat performed. Witness wet/dry loaded footing and common-way clearance after bedding settles, D462 afternoon. Other accepted exterior works stay usable. Voss: alternate land instrument or changed holder terms required for survey of a cart approach.",
+      "partial_day": 462,
+      "receivable_gp": "0.00",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Silverward Crossing": {
+      "available_gp": "848.80",
+      "calendar_through": 461,
+      "cash_gp": "853.80",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {},
+      "interval": {
+        "carried": 9,
+        "collected": "36.40",
+        "contacts": 9,
+        "contribution": "33.80",
+        "direct": "2.60",
+        "earned": "36.40",
+        "fulfilled": 13,
+        "intake_retention": 0,
+        "new_finite_orders": 15,
+        "operating": "-1.20",
+        "other_operating_cost": "35.00",
+        "outstanding": 11
+      },
+      "liabilities_gp": "5.00",
+      "open_order_ids": [
+        "D399-SW-TETHER-RET-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D406-Silverward-carrier-tether-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D408-Silverward-carrier-tether-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D415-Silverward-carrier-hall-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D441-E454-SW-CARRIER-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D448-E454-SW-CARRIER-LOT-R-LOT-E462-RET-LOT",
+        "D449-E454-SW-CARRIER-LOT-R-LOT-E462-RET-LOT",
+        "D451-E454-SW-CARRIER-LOT-R-LOT-E462-RET-LOT",
+        "D454-E462-SW-CARRIER-LOT-E462-RET-LOT-E462-RET-LOT",
+        "D455-E462-SW-CARRIER-LOT-E462-RET-LOT",
+        "D456-E462-SW-CARRIER-LOT-E462-RET-LOT"
+      ],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Hessa: maintain staffed hall and tether bookings. D458 actually received the no-records reply. Await physical return of the changed storm-observation request, D464 earliest. Keep gauge terms and existing rights; no underground extraction.",
+      "partial_day": 462,
+      "receivable_gp": "0.00",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    },
+    "Western Customs Tower": {
+      "available_gp": "2300.74",
+      "calendar_through": 461,
+      "cash_gp": "2329.94",
+      "cutoff": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "intake_retention_already_resolved": {
+        "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT": "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT-INTAKE-RETURN",
+        "D442-E454-WT-WT-STORAGE-LOT-R-LOT": "D442-E454-WT-WT-STORAGE-LOT-R-LOT-INTAKE-RETURN",
+        "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT": "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT-INTAKE-RETURN"
+      },
+      "interval": {
+        "carried": 14,
+        "collected": "14.50",
+        "contacts": 10,
+        "contribution": "14.50",
+        "direct": "0.00",
+        "earned": "14.50",
+        "fulfilled": 20,
+        "intake_retention": 3,
+        "new_finite_orders": 21,
+        "operating": "-118.30",
+        "other_operating_cost": "132.80",
+        "outstanding": 15
+      },
+      "liabilities_gp": "29.20",
+      "open_order_ids": [
+        "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT",
+        "D405-Western-WT-STORAGE-LOT-NEXT-LOT-NEXT-LOT-R-LOT-E462-RET-LOT-INTAKE-RETURN-LOT",
+        "D407-WT-DAILY-WT-STORAGE-ORDER-NEXT-ORDER-NEXT-ORDER-R-LOT-E462-RET-LOT",
+        "D426-Western-WT-STORAGE-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D437-E454-WT-WT-STORAGE-LOT-R-LOT-E462-RET-LOT",
+        "D438-E454-WT-WT-STALL-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D441-E454-WT-WT-WAGON-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D442-E454-WT-WT-STORAGE-LOT-R-LOT",
+        "D443-E454-WT-WT-STALL-LOT-R-LOT-R-LOT-E462-RET-LOT",
+        "D446-E454-WT-WT-WAGON-LOT-R-LOT-E462-RET-LOT",
+        "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT",
+        "D447-E454-WT-WT-STORAGE-LOT-E462-RET-LOT-INTAKE-RETURN-LOT",
+        "D451-E454-WT-WT-WAGON-LOT-R-LOT-E462-RET-LOT",
+        "D459-E462-WT-WT-MANIFEST-LOT-E462-RET-LOT",
+        "D460-E462-WT-broker-LOT-E462-RET-LOT"
+      ],
+      "order_lookup": "Original stable order ID + -462. An admission-conditioned repeat already resolved must be reused at collection; each intake maps to its response. The North Quay/Garran standing programmes and ordinary Crown returns are separate.",
+      "owner_next": "Voss: D458 installment paid in full; actual next local harvest, estate transfer, or D540 regular quarter filing as appropriate. Continue voluntary service desk and signed wagon/storage customers. D461 optional brokerage declined.",
+      "partial_day": 462,
+      "receivable_gp": "0.00",
+      "source": [
+        "D462-EST-ROLLS",
+        "D462-EST-FOLLOW-RESULT",
+        "D462-INTAKE-RETENTION-RESULT",
+        "D462-1100-FIELD-DESK"
+      ]
+    }
+  },
+  "field": "estate_coverage"
+}

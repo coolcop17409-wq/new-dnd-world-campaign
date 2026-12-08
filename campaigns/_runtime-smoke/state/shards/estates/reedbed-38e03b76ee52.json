@@ -1,0 +1,33 @@
+{
+  "bucket": "Reedbed",
+  "data": {
+    "Reedbed": {
+      "actual_expense_after_snapshot_gp": "2344.20",
+      "actual_income_after_snapshot_gp": "2868.43",
+      "available_gp": "528.57",
+      "cash_after_snapshot_events_gp": "474.83",
+      "cash_gp": "538.63",
+      "inventory_book_quantity": "0.0000",
+      "inventory_eligible_to_ship_quantity": "0.0000",
+      "inventory_in_transit_cost_basis_gp": "0.00",
+      "inventory_in_transit_quantity": "0.0000",
+      "inventory_items": {},
+      "inventory_on_site_cost_basis_gp": "0.00",
+      "inventory_quantity_delta_after_snapshot": "0.0000",
+      "inventory_reserved_delta_after_snapshot": "0.0000",
+      "inventory_transit_quantity_delta_after_snapshot": "0.0000",
+      "liabilities_gp": "10.06",
+      "projected_available_gp": "528.57",
+      "projected_cash_gp": "538.63",
+      "projected_liabilities_gp": "10.06",
+      "projected_receivables_gp": "0.43",
+      "receivable_events_after_snapshot_gp": "0.43",
+      "receivables_gp": "0.43",
+      "snapshot_available_gp": "55.20",
+      "snapshot_cash_gp": "63.80",
+      "snapshot_liabilities_gp": "8.60",
+      "snapshot_receivables_gp": "0.00"
+    }
+  },
+  "field": "estates"
+}

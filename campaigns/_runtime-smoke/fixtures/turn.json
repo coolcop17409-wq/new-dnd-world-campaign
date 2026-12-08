@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "mode": "synthetic",
+  "campaign_id": "runtime-smoke",
+  "event_id": "EVT-V2-FULL-STATE-SMOKE-001",
+  "expected_revision": 0,
+  "predecessor": "SYNTHETIC-BASE",
+  "source_checkpoint": "SYNTHETIC-BASE",
+  "destination_checkpoint": "SYNTHETIC-NEXT",
+  "clock": {
+    "day": 462,
+    "minute": 660
+  },
+  "scene": {
+    "id": "test",
+    "location": "isolated fixture",
+    "description": "Synthetic only, never merge",
+    "pending": "Synthetic fixture",
+    "present": [
+      "v"
+    ]
+  },
+  "evidence": "Synthetic test only",
+  "operations": [
+    {
+      "type": "currency",
+      "actor": "v",
+      "before": 353901,
+      "after": 353801,
+      "delta": -100,
+      "authorization": {
+        "kind": "rules_consequence",
+        "evidence": "Synthetic only"
+      },
+      "evidence": "Synthetic"
+    },
+    {
+      "type": "supply",
+      "supply": "ration_days",
+      "before": 12,
+      "after": 11,
+      "delta": -1,
+      "authorization": {
+        "kind": "rules_consequence",
+        "evidence": "Synthetic only"
+      },
+      "evidence": "Synthetic"
+    }
+  ],
+  "domain_ops": [
+    {
+      "source_event": "SYNTHETIC-EVIDENCE",
+      "rule_source": "Synthetic fixture",
+      "evidence": "Synthetic only",
+      "type": "inventory_delta",
+      "key": "[\"v\",\"Rations (1 day)\"]",
+      "before": 12,
+      "after": 11,
+      "delta": -1,
+      "authorization": {
+        "kind": "rules_consequence",
+        "evidence": "Synthetic only"
+      },
+      "classification": "consumed",
+      "custody_basis": "Synthetic"
+    }
+  ],
+  "mechanical_ops": [],
+  "accepted_ids": [
+    "SYNTHETIC-EVIDENCE"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Synthetic deterministic arithmetic test"
+  },
+  "player_rolls": []
+}

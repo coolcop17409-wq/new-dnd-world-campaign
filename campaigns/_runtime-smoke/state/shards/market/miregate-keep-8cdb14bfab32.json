@@ -1,0 +1,31 @@
+{
+  "bucket": "Miregate Keep",
+  "data": {
+    "[\"Miregate Keep\",\"Gate watch at shift change\",\"Horn of Silent Alarm\"]": {
+      "dealer": "Gate watch at shift change",
+      "id": "[\"Miregate Keep\",\"Gate watch at shift change\",\"Horn of Silent Alarm\"]",
+      "lot": "Horn of Silent Alarm",
+      "price_gp": "45",
+      "quantity": 1,
+      "raw": {
+        "Dealer": "Gate watch at shift change",
+        "GP per unit": "45",
+        "How ownership can change · DM preparation": "R17 · MGT-236-01. Watchkeeper retains the horn. At watch change ask through Meret; 45 gp only after both posts test a substitute signal and the owner agrees to hand it over at the gate. No test, quote to V, hold, payment, or estate sale yet.",
+        "Item reference": "Xanathar’s Guide to Everything p. 137 · XGE · common",
+        "Lot": "Horn of Silent Alarm",
+        "Party use or purchase tradeoff": "Spend a charge as an action to sound the horn for one chosen creature within 600 feet. Four charges, regains 1d4 at dawn.",
+        "Primary effect": "Selective alarm",
+        "Settlement": "Miregate Keep",
+        "Status": "Prepared working tool · conditional, undiscovered",
+        "Supply type": "Personal working property",
+        "Units on hand": "1",
+        "Why the dealer carries it": "Resident watchkeeper's personal horn used between the two duty posts; distinct from Veyrhold's founder consignment."
+      },
+      "reference": "Xanathar’s Guide to Everything p. 137 · XGE · common",
+      "settlement": "Miregate Keep",
+      "source_path": "trackers/csv/magic-shops/stock.csv",
+      "status": "Prepared working tool · conditional, undiscovered"
+    }
+  },
+  "field": "market"
+}

@@ -1,0 +1,33 @@
+{
+  "bucket": "Western Customs Tower",
+  "data": {
+    "Western Customs Tower": {
+      "actual_expense_after_snapshot_gp": "1926.40",
+      "actual_income_after_snapshot_gp": "903.94",
+      "available_gp": "2300.74",
+      "cash_after_snapshot_events_gp": "2329.94",
+      "cash_gp": "2329.94",
+      "inventory_book_quantity": "0.0000",
+      "inventory_eligible_to_ship_quantity": "0.0000",
+      "inventory_in_transit_cost_basis_gp": "0.00",
+      "inventory_in_transit_quantity": "0.0000",
+      "inventory_items": {},
+      "inventory_on_site_cost_basis_gp": "0.00",
+      "inventory_quantity_delta_after_snapshot": "0.0000",
+      "inventory_reserved_delta_after_snapshot": "0.0000",
+      "inventory_transit_quantity_delta_after_snapshot": "0.0000",
+      "liabilities_gp": "29.20",
+      "projected_available_gp": "2300.74",
+      "projected_cash_gp": "2329.94",
+      "projected_liabilities_gp": "29.20",
+      "projected_receivables_gp": "0.00",
+      "receivable_events_after_snapshot_gp": "0.00",
+      "receivables_gp": "0.00",
+      "snapshot_available_gp": "0.00",
+      "snapshot_cash_gp": "0.00",
+      "snapshot_liabilities_gp": "0.00",
+      "snapshot_receivables_gp": "0.00"
+    }
+  },
+  "field": "estates"
+}
