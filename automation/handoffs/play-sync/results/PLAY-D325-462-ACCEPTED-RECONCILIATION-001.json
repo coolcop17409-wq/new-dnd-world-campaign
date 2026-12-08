@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "request_id": "PLAY-D325-462-ACCEPTED-RECONCILIATION-001",
+  "status": "partial",
+  "claim_owner": "owner-directed-manual-repair-20261208",
+  "claim_expires_at": "2026-12-08T23:17:42.381134+00:00",
+  "summary": "Receipt compatibility repair merged at ff4534e4; reconciling 562 immutable accepted records and 794 events; owners and checkpoint not yet posted.",
+  "source_checkpoint": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
+  "destination_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "owner_commit": null,
+  "checkpoint_commit": null,
+  "new_rolls": 0
+}
