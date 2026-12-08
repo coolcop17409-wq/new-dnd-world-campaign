@@ -4,10 +4,12 @@
   "status": "partial",
   "claim_owner": "owner-directed-manual-repair-20261208",
   "claim_expires_at": "2026-12-08T23:17:42.381134+00:00",
-  "summary": "Receipt compatibility repair merged at ff4534e4; reconciling 562 immutable accepted records and 794 events; owners and checkpoint not yet posted.",
+  "summary": "91 owner files published and byte-readback verified; checkpoint publication next.",
   "source_checkpoint": "D325-1900-ORSAVEN-CORIS-DOCUMENTARY-PACKET-FORWARDING-PENDING-001",
   "destination_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
-  "owner_commit": null,
+  "owner_commit": "e14c3ec4a461fa5a2c54bbb75de1406195c780ad",
   "checkpoint_commit": null,
-  "new_rolls": 0
+  "new_rolls": 0,
+  "owners_verified": true,
+  "applied_event_count": 794
 }
