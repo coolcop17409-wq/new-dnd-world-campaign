@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "executed_in": "V8 Code Mode",
+  "tests": [
+    {
+      "name": "CSV quoted comma, newline and escaped quote",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed CSV rejects",
+      "status": "PASS"
+    },
+    {
+      "name": "Timed plus changed-signal ordering matches legacy selector",
+      "status": "PASS"
+    },
+    {
+      "name": "Malformed scheme date rejects",
+      "status": "PASS"
+    }
+  ],
+  "notes": "Read-only adapter; does not adjudicate or update schemes."
+}
