@@ -33,4 +33,4 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=OOC-D462-DECISION-PACING-20261208-001 | released_UTC=2026-12-08T21:21:17.468Z | owner_commit=a48e78213160933b6523859c0e4b45e4bff8da6a | recovery=runtime/LIVE_DM_FAST_PATH.md
+CAMPAIGN_WRITER | state=ACTIVE | owner=Owner-authorized integrated campaign architecture | token=OOC-D462-INTEGRATED-CAMPAIGN-SYSTEMS-20261208-001 | acquired_UTC=2026-12-08T22:13:42.394Z | heartbeat_UTC=2026-12-08T22:13:42.394Z | expires_UTC=2026-12-08T22:23:42.394Z | recovery=runtime/LIVE_DM_FAST_PATH.md
