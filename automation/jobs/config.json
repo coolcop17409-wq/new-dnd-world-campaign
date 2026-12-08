@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles",
+  "production_enabled": true,
+  "activation_receipt": "JOB-SMOKE-20261208-01",
+  "jobs": {
+    "atlas": {
+      "enabled": true,
+      "hour": 0,
+      "minute": 0
+    },
+    "estates": {
+      "enabled": true,
+      "hour": 2,
+      "minute": 0
+    },
+    "quests": {
+      "enabled": true,
+      "hour": 4,
+      "minute": 0
+    },
+    "shops": {
+      "enabled": true,
+      "hour": 6,
+      "minute": 0
+    },
+    "maintenance": {
+      "enabled": true,
+      "hour": 7,
+      "minute": 0
+    }
+  }
+}
