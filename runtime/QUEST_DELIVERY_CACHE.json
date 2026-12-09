@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "payload": {
+    "source_commit": "d41e6e0ef0bb44670fcb73da439f19ba6e0cb402",
+    "pins": {
+      "automation/quest_delivery.py": "f1982ad63c767d1bad91a2f80643b25fba676bf7",
+      "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
+      "prep/dm-only/quest-delivery/README.md": "cd11ea8b72902c4fd60f662ed247e8289f96d24a",
+      "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
+      "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
+      "prep/dm-only/quest-delivery/connections.csv": "aaee76c41da519280b62de4c5a14ee308e150aa3",
+      "prep/dm-only/quest-delivery/hooks.csv": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
+      "prep/dm-only/quest-delivery/news-channels.csv": "b4e73704ff09332ef8af646ab9de6f56e71269f1",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json": "dff3da2d028f28c6b2eea4e2449631a42985d82c",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json": "438c94f506149b961ac5a336a9d37f0a84f16dc5",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json": "25de5fea5ee45dcde7584bc8b69ab81029f2e238",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-CHAPLAINS-RESCUE-ACCEPTED-FARM-CAMP-OBSERVED-001.json": "b6a7762d2a5e688918be5b8d5d5f7a9979e2bf02",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-FENAR-HOME-ACCEPTED-ROAD-FOUR-FUGITIVES-001.json": "259787c1b2d58d0ac9055292055adb3c3456cc0c",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001.json": "1412aabc254454801dcc6ae01530b76bde082cf7",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-444-FENAR-NORTH-ROAD-NIGHT-ESCORT-RESCUE-ENCOUNTER-001.json": "836ad16e861ac6196d9ba23f5afae153948c8d3e",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-FENAR-LEADS-RAUKHAR-HOME-ROUTE-001.json": "8220b1822e2144e4a06184b33424a6f06caf9b88",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json": "a77d9f6895fb2e42a3b626d1c75ea321576362f4",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D444-445-ESCORT-COMPANION-FREED-QUIET-REST-001.json": "7e9485f0eb038ec7d881d844412a851d5622957d",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D445-450-FENAR-NORTH-ROAD-CUSTOM-STONE-ARCH-001.json": "570e9ff74a5e8645b5edc2a6e8e85f2eb813c483",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json": "8aa6e3e03008f54f0c10111f04d124f33555a0c8",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json": "49fed49c303b603e12ed1b90c4d9f5138ef66eb8",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json": "d42c53fea86d8542f95ac4747737f5f711c9da34",
+      "prep/dm-only/quest-delivery/reviews/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json": "1ce23147003ddd813810a10b97698144deb87654",
+      "prep/dm-only/quest-delivery/supersessions.json": "b6fb82346fa813c616cc2fe68e9589fead9d17af"
+    },
+    "state": {
+      "court": {
+        "status": "active",
+        "last_intro": [
+          407,
+          "automation/recovery/chunks/D407/PLAY-REC-D407-CAUL-COURT-PEERS-NATURES-MEETING-OFFER-001.json#D407-CAUL-COURT-PEERS-UNDDEAD-NATURES-AND-INTRODUCTION-OFFER-001"
+        ],
+        "last_progress": [
+          428,
+          "automation/recovery/chunks/D429/PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001.json#D428-CAUL-SILVER-COURT-PERSONAL-RECOLLECTIONS-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 1,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D429/PLAY-REC-D429-CAUL-MANOR-HISTORICAL-CONVERSATION-ONE-NIGHT-REST-001.json#D428-CAUL-SILVER-COURT-PERSONAL-RECOLLECTIONS-001"
+      },
+      "house": {
+        "status": "active",
+        "last_intro": [
+          334,
+          "automation/recovery/chunks/D334/PLAY-REC-D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001.json#D334-SILVER-COURT-REGISTER-RECOGNIZED-CHILD-AND-STEWARDSHIP-EXAMINED-001"
+        ],
+        "last_progress": [
+          410,
+          "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001.json#D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 1,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D410/PLAY-REC-D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001.json#D410-CAUL-ANCESTRAL-SEAT-RECORD-TABLETS-INTERPRETATION-001"
+      },
+      "covenant": {
+        "status": "active",
+        "last_intro": null,
+        "last_progress": [
+          410,
+          "automation/recovery/chunks/D410/PLAY-REC-D410-V-DISCLOSES-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001.json#D410-CAUL-LEARNS-V-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D410/PLAY-REC-D410-V-DISCLOSES-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001.json#D410-CAUL-LEARNS-V-COVENANT-LEADERSHIP-STASIS-UNCERTAINTY-001"
+      },
+      "western": {
+        "status": "active",
+        "last_intro": null,
+        "last_progress": [
+          326,
+          "automation/recovery/chunks/D326/PLAY-REC-D326-V-AUTHORIZES-OSSENT-KESTREL-CONFIDENTIAL-COPIES-001.json#D326-OSSENT-KESTREL-CONFIDENTIAL-COPY-SET-RECEIVED-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D326/PLAY-REC-D326-V-AUTHORIZES-OSSENT-KESTREL-CONFIDENTIAL-COPIES-001.json#D326-OSSENT-KESTREL-CONFIDENTIAL-COPY-SET-RECEIVED-001"
+      },
+      "divine": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "diplomacy": {
+        "status": "active",
+        "last_intro": [
+          315,
+          "automation/recovery/chunks/D315/PLAY-REC-D315-V-CROWN-COMMISSION-SIGNED-VAISHNAVI-RECOGNITION-REQUEST-001.json#D315-CROWN-DEFENSE-CONSULTATION-INVITATION-V-ELARA-001"
+        ],
+        "last_progress": [
+          404,
+          "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json#D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D404/PLAY-REC-D404-CAERETH-HOUSE-PURPOSE-ELARA-POLITICAL-VOICE-001.json#D404-HOUSE-VAISHNAVI-ASPIRATIONS-ELARA-POLITICAL-LEAD-001"
+      },
+      "mara": {
+        "status": "active",
+        "last_intro": [
+          430,
+          "PLAY-REC-D430-MARA-CONVERGENCE-INQUIRY-INTRODUCED-001#D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001"
+        ],
+        "last_progress": [
+          441,
+          "PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001#D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 1,
+        "hold": null,
+        "last_event": "PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001#D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001"
+      },
+      "fenar": {
+        "status": "active",
+        "last_intro": [
+          434,
+          "PLAY-REC-D434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-FENAR-HOME-001#D434-FENAR-REQUESTS-FUTURE-RAUKHAR-HOME-VISIT-001"
+        ],
+        "last_progress": [
+          454,
+          "PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001#D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": "PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001#D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001"
+      },
+      "cirren": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 12,
+        "hold": null,
+        "last_event": null
+      },
+      "wychstone": {
+        "status": "offered",
+        "last_intro": [
+          416,
+          "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json#D416-ORSAVEN-WYCHSTONE-HOLD-CONTRACT-OFFER-001"
+        ],
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D416/PLAY-REC-D416-ORSAVEN-QUESTS-WEEK-RESUPPLY-SERPENT-DART-MARKET-001.json#D416-ORSAVEN-WYCHSTONE-HOLD-CONTRACT-OFFER-001"
+      },
+      "briar": {
+        "status": "closed",
+        "last_intro": [
+          413,
+          "automation/recovery/chunks/D413/PLAY-REC-D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-CORRECTED-001.json#D413-CAUL-MOTHER-GORSE-REGIONAL-THREAT-OFFER-001"
+        ],
+        "last_progress": [
+          430,
+          "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json#D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001"
+        ],
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": "automation/recovery/chunks/D430/PLAY-REC-D430-CAUL-MANOR-RELAX-SHORT-REST-BRIAR-LODGE-PAID-1400GP-001.json#D430-CAUL-BRIAR-LODGE-350-1050-COMMISSION-FULLY-PAID-001"
+      },
+      "ilvaran": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "drusk": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "allhaven": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "dunwall": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "stormhold": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      }
+    },
+    "area": {
+      "region": "ilvaran",
+      "access": [
+        "mara",
+        "cirren",
+        "fenar",
+        "D462-giant-spiders"
+      ],
+      "focus": "open"
+    },
+    "clock": 462,
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "seen_events": [
+      "D430-431-CAUL-SECURE-NIGHT-CIRREN-HELM-ATTUNEMENT-001",
+      "D430-MARA-REQUESTS-ORSAVEN-CONVERGENCE-RESEARCH-001",
+      "D430-V-ACCEPTS-MARA-CONVERGENCE-RESEARCH-ORSAVEN-NEXT-001",
+      "D431-434-THORNMERE-ROAD-THREE-QUIET-DAYS-LONG-REST-001",
+      "D431-CIRREN-LEARNED-ORSAVEN-CIRCLE-PARTY-TELEPORT-001",
+      "D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001",
+      "D431-MARA-GREYREACH-ROUTE-THORNMERE-ALTERNATIVE-001",
+      "D431-MARA-SELLA-TWO-DRAWINGS-COMMON-VIEWPOINT-001",
+      "D431-STORMHOLD-NEGOTIATOR-JOINT-INSTRUCTION-DRAFT-001",
+      "D431-V-THORNMERE-NEXT-ARDEN-POSTPONED-001",
+      "D434-435-THORNMERE-ROAD-QUIET-NIGHT-ENCOUNTER-001",
+      "D434-CAUL-VOLUNTARY-DONOR-TERMS-HOLD-001",
+      "D434-FENAR-REQUESTS-FUTURE-RAUKHAR-HOME-VISIT-001",
+      "D434-V-ACCEPTS-RAUKHAR-HOME-AFTER-THORNMERE-001",
+      "D435-436-THORNMERE-ROAD-RETURN-QUIET-WILDERNESS-REST-001",
+      "D435-CAPTAIN-ADMITS-NO-SPECIFIC-WRITTEN-REQUISITION-001",
+      "D435-CAPTAIN-CLAIMS-REFUSED-GRAIN-FODDER-REQUISITION-001",
+      "D435-CAPTAIN-RELEASES-TWO-FARMERS-AFTER-V-PERSUASION-001",
+      "D435-FREED-FARMERS-HEALED-SAFE-DEPARTURE-001",
+      "D435-FUGITIVE-CHAPLAINS-EXPLAIN-DESERTION-001",
+      "D435-THORNMERE-ROAD-FOUR-FUGITIVE-ACOLYTES-APPROACH-001",
+      "D435-V-ACCEPTS-RESCUE-CHAPLAIN-GUIDE-FARM-CAMP-OBSERVED-001",
+      "D435-V-OPEN-APPROACH-CAPTAIN-DEMANDS-PAYMENT-001",
+      "D436-441-THORNMERE-QUIET-ROAD-LONG-REST-ARRIVAL-001",
+      "D436-KORR-REQUESTS-STAFFING-REVIEW-ACKNOWLEDGMENT-001",
+      "D436-MARA-DISCUSSES-TESTING-MIRRORED-WORLDS-HYPOTHESIS-001",
+      "D436-MARA-THORNMERE-COMPARISON-QUESTION-001",
+      "D436-SOUD-WESTERN-LINE-ARCHIVED-PENDING-NEW-AUTHORITY-001",
+      "D436-SURGEON-RETURNS-APPRENTICES-TO-ROUTINE-PRESERVATION-001",
+      "D437-CHANCELLOR-SUSPENDS-ACTIVE-ATTESTATION-SEARCH-001",
+      "D437-VEYT-RETAINS-NARROW-COUNTERPART-REQUEST-001",
+      "D438-STORMHOLD-NEGOTIATOR-LODGES-DISPUTED-DRAFT-001",
+      "D441-444-FENAR-NORTH-ROAD-QUIET-TRAVEL-AND-NIGHT-OCCURRENCE-001",
+      "D441-CAUL-INVITES-INDEPENDENT-HEALER-OVERSIGHT-001",
+      "D441-MARA-THORNMERE-GAUGE-NOTCHES-MATCH-TWO-DIAGRAMS-001",
+      "D441-THORNMERE-PARTY-MEAL-AND-SUPPLIES-PURCHASE-001",
+      "D441-V-AGREES-HARROWDELVE-LATER-FENAR-LEADS-HOME-001",
+      "D441-V-INVITES-HEDRA-TO-VISIT-OTHER-VAISHNAVI-HOMES-001",
+      "D442-STORMHOLD-HOUSE-MINUTES-CONTRADICT-LODGED-DRAFT-001",
+      "D444-445-NORTH-ROAD-RESUMED-QUIET-WILDERNESS-REST-001",
+      "D444-ESCORT-REPORTS-COMPANION-PINNED-BELOW-BANK-001",
+      "D444-FENAR-LIFTS-BRANCH-CIRREN-SAFE-EXTRACTION-001",
+      "D444-NORTH-ROAD-MAGE-ESCORT-WOUNDED-COMPANION-CALLS-001",
+      "D445-446-NORTH-ROAD-FULL-LONG-REST-001",
+      "D445-ESCORT-FAREWELL-NORTH-ROAD-HOUSEHOLD-CUSTOM-001",
+      "D446-450-NORTH-ROAD-TRAVEL-QUIET-CAMPS-001",
+      "D446-STORMHOLD-EXCLUDED-HOUSE-LODGES-DISSENT-001",
+      "D448-CAUL-REQUESTS-INDEPENDENT-HEALER-REFERRAL-001",
+      "D449-NORTH-ROAD-NATURAL-STONE-ARCH-OBSERVED-001",
+      "D450-454-RAUKHAR-JOURNEY-FOUR-DAYS-REST-001",
+      "D450-NORTH-OSSENT-ORDINARY-TEN-DAY-RESUPPLY-001",
+      "D451-NORTH-ROAD-CARRIERS-EXCHANGE-ROUTE-NEWS-001",
+      "D453-ILVARAN-PUBLIC-ROAD-ENTRY-AND-LOCAL-ESCORT-001",
+      "D453-STORMHOLD-NEGOTIATOR-WITHDRAWS-CLAIMED-JOINT-INSTRUCTION-001",
+      "D454-457-ILVARAN-QUIET-VALLEY-TRAVEL-RESUPPLY-001",
+      "D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001",
+      "D454-FENAR-RECEIVES-V-HOMECOMING-REASSURANCE-001",
+      "D455-CAUL-HOLDS-ACTIVE-RECRUITMENT-FOR-ACTUAL-HEALER-001",
+      "D455-FOUNDRY-CLAIMANT-PREPARES-NARROW-VALUATION-OFFER-001",
+      "D457-462-SILARETH-RIDGE-ROCKFALL-DETOUR-TRAVEL-001",
+      "D457-DRACONIAN-FORAGER-DESCRIBES-KIND-AND-GLIDING-001",
+      "D457-DRACONIANS-SHARE-FORAGING-AND-TRAVEL-PURPOSE-001",
+      "D457-SILARETH-RIDGE-DRACONIAN-FORAGERS-OBSERVED-001",
+      "D457-V-MENTIONS-FAMILY-VISIT-FORAGERS-OFFER-FAREWELL-001",
+      "D457-V-REMARKS-ON-WINGS-DRACONIAN-SELF-IDENTIFICATION-001",
+      "D462-FOUNDRY-CLAIMANT-PRESENTS-NARROW-VALUATION-OFFER-001",
+      "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
+    ]
+  },
+  "digest": "733c2efe4b58ebf4153b560503cf72e5ed6ea2a9ecad9613e9bcdb48ec96ab50"
+}
