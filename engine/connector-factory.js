@@ -1095,7 +1095,67 @@
     return {schema_version:1,campaign_id:profile.campaign_id,revision:head.revision,clock:{day:s.clock.day,minute:s.clock.minute},location:s.scene.location,party,atlas:[...places.values()].sort((a,b)=>a.name.localeCompare(b.name)),quests,inventory,estates,journal,coverage:"Allowlisted current party and explicit player-known facts only. Legacy quest, inventory, estate and journal details not automatically imported. No raw private data or access token."};
   }
   return {project};
-})(R), P=(function createProduction(R,S,A,W,profile,N,rules,Actions){
+})(R), U=(function createInstances(R,K,H){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0,id=x=>typeof x==="string"&&/^[a-z][a-z0-9-]{1,47}$/.test(x)&&!["constructor","prototype","valenthia"].includes(x),nn=x=>Number.isSafeInteger(x)&&x>=0,clone=R.clone;
+  const preferenceOptions={combat:["substantial_and_contextual","occasional","frequent"],tactics:["detailed","streamlined"],politics:["deep","light","balanced"],exploration:["open","guided"],economy:["detailed_when_relevant","light"],companions:["deep","light"],consequences:["persistent"],pacing:["decision_point"],narration:["immersive_concise","brief","detailed"],visuals:["existing_approved_at_transitions","minimal"],dice:["existing_exact_delegation","player_rolls","explicit_delegation_only"],romance:["consent_and_independent_npcs","not_featured"]};
+  const invariants={fair_adjudication:true,player_agency:true,genuine_rolls:true,accepted_history:true,knowledge_boundary:true};
+  function experience(campaign_id,preferences){
+    req(preferences&&Object.keys(preferenceOptions).every(k=>preferenceOptions[k].includes(preferences[k]))&&Object.keys(preferences).length===Object.keys(preferenceOptions).length,"Explicit supported experience preferences required");
+    return {schema_version:1,campaign_id,preferences:clone(preferences),immutable_constraints:clone(invariants)};
+  }
+  function validateExperience(doc,campaign_id){req(doc&&doc.schema_version===1&&doc.campaign_id===campaign_id&&R.equal(doc.immutable_constraints,invariants),"Experience may not disable invariant safeguards");experience(campaign_id,doc.preferences);return clone(doc)}
+  function init(spec,{read,tree,hashBlob,hash,baseCommit,repository}){
+    req(spec&&id(spec.campaign_id)&&["fixture","staged"].includes(spec.mode)&&txt(spec.approval_basis)&&txt(repository)&&/^[a-f0-9]{40}$/.test(baseCommit),"Explicit isolated initialization approval and exact base required");
+    const cid=spec.campaign_id,root="campaigns/"+cid,files={},put=(path,value)=>{req(path.startsWith(root+"/")&&!Object.hasOwn(files,path),"Instance write outside root or repeated");files[path]=typeof value==="string"?value:R.json(value)};
+    req(!Object.keys(tree).some(p=>p===root||p.startsWith(root+"/")),"Campaign already exists; initializer never overwrites");
+    const exact=p=>{const raw=read(p);req(typeof raw==="string"&&tree[p]===hashBlob(raw),"Missing or stale shared source "+p);return raw};
+    const shared="world/baselines/new-unnamed-world-v1.json",templates="content/adventure-templates/index.json",economy="world/economy-models/grain-into-gold-inspired-v1.json",seed=JSON.parse(exact(shared)),tpl=JSON.parse(exact(templates)),model=JSON.parse(exact(economy));
+    req(spec.setting_baseline===seed.id&&Array.isArray(spec.modules)&&new Set(spec.modules).size===spec.modules.length,"Select exact setting and optional modules");
+    req(spec.clock&&nn(spec.clock.day)&&nn(spec.clock.minute)&&spec.clock.minute<1440&&spec.clock.day<=9999,"Exact starting fictional clock required");
+    req(spec.player&&id(spec.player.id)&&txt(spec.player.actor?.name)&&spec.player.actor.controller==="player"&&spec.player.actor.hp&&spec.player.actor.resources&&nn(spec.player.actor.purse_cp)&&txt(spec.character_basis),"Explicit approved starting actor, resources and basis required");
+    req(spec.scene&&txt(spec.scene.id)&&txt(spec.scene.location)&&txt(spec.scene.description)&&txt(spec.scene.pending)&&txt(spec.scene.phase)&&R.equal(spec.scene.present,[spec.player.id])&&txt(spec.scene_basis),"Explicit starting scene with only the initialized protagonist required");
+    req(spec.position&&Number.isSafeInteger(spec.position.x)&&Number.isSafeInteger(spec.position.y)&&spec.supplies&&Object.values(spec.supplies).every(nn),"Exact initial positions and supplies required");
+    req(Array.isArray(spec.starting_discoveries)&&Array.isArray(spec.starting_factions)&&Array.isArray(spec.starting_npcs)&&Array.isArray(spec.starting_adventures),"Explicit starting knowledge and mutable conditions (empty lists permitted) required");
+    const list=(rows,defs,kind)=>{const seen=new Set();return rows.map(r=>{req(r&&defs.some(d=>d.id===r.id)&&!seen.has(r.id)&&txt(r.basis),"Unknown, repeated or unsupported starting "+kind);seen.add(r.id);return clone(r)})};
+    const known=list(spec.starting_discoveries,seed.geography,"discovery").map(r=>{const d=seed.geography.find(x=>x.id===r.id);return {id:d.id,name:d.name,region:d.region,status:"known",basis:r.basis}});
+    const factions=list(spec.starting_factions,seed.factions,"faction"),npcs=list(spec.starting_npcs,seed.actors,"NPC"),adventures=list(spec.starting_adventures,tpl.templates,"adventure");
+    const owner=root+"/owners",prep=root+"/prep",rec=root+"/recovery",live=root+"/live",ruleset=root+"/ruleset.json",overrides=root+"/character-overrides.json",ep=root+"/experience.json",discovery=root+"/atlas-discovery.json",manifest=root+"/timeline-manifest.json";
+    const mods=spec.modules.map(m=>{req(typeof m==="string"&&/^[a-z][a-z-]*$/.test(m),"Invalid module id");return "rulesets/homebrew/"+m+"/module.json"});
+    const characters=spec.character_overrides===null?{}:{[spec.player.id]:clone(spec.character_overrides)};
+    put(overrides,{schema_version:1,campaign_id:cid,characters,instance_procedures:[]});
+    put(ruleset,{schema_version:1,id:cid+"-rules",campaign_id:cid,base:"rulesets/dnd5e-2014/base.json",setting:"world/setting-rules/new-unnamed-world.json",modules:mods,character_overrides:overrides,status:spec.mode});
+    const selected=K.collect(ruleset,p=>Object.hasOwn(files,p)?files[p]:exact(p)),rules=selected.rules;
+    const profile={schema_version:1,repository,campaign_id:cid,live_root:live,activation_path:root+"/activation.json",player_id:spec.player.id,required_actor_ids:[spec.player.id],rest_progress_limit:rules.parameters.rest.progress_limit,character_names:{[spec.player.id]:spec.player.actor.name},supplies:{},owner_checkpoint:owner+"/checkpoint.md",context_paths:[owner+"/journal.md",owner+"/quests.json",owner+"/actors.json"],scheme_paths:[prep+"/schemes.csv"],owner_prefixes:[owner+"/",prep+"/"],recovery_root:rec+"/chunks",active_recovery:rec+"/active.json",boundary_root:rec+"/boundaries",boundary_index:rec+"/boundary-index.json",history_page_size:64,recovery_partition_root:rec+"/partitions",news_catalog:prep+"/arcs.csv",news_channels:prep+"/news-channels.csv",information_network:prep+"/information.csv",world_event_catalog:prep+"/events.csv",faction_catalog:prep+"/factions.csv",portfolio_catalog:prep+"/portfolios.csv",shared_world_root:"world",shared_content_root:"content",timeline_root:root,ruleset_path:ruleset,ruleset_id:rules.id,effective_rule_sources:["rulesets/portable-adjudication.md"],experience_path:ep,instance_manifest_path:manifest,discovery_path:discovery,player_view_actor_ids:[spec.player.id]};
+    exact("rulesets/portable-adjudication.md");K.profileCheck(profile,rules);
+    put(root+"/profile.json",profile);put(ep,experience(cid,spec.preferences));
+    put(discovery,{schema_version:1,campaign_id:cid,source:{path:shared,blob:tree[shared]},discoveries:known});
+    put(manifest,{schema_version:1,campaign_id:cid,shared_seed:shared,adventure_templates:templates,economy_model:economy,instance_owners:[owner+"/",prep+"/",live+"/",rec+"/",ruleset,overrides,discovery,ep],no_gameplay:true});
+    put(owner+"/actors.json",{schema_version:1,campaign_id:cid,initial_npcs:npcs,relationships:[],knowledge:[]});
+    put(owner+"/factions.json",{schema_version:1,campaign_id:cid,initial:factions,schemes:[],events:[]});
+    put(owner+"/quests.json",{schema_version:1,campaign_id:cid,initial_opportunities:adventures,outcomes:[]});
+    put(owner+"/economy.json",{schema_version:1,campaign_id:cid,model:model.id,accounts:[],contracts:[],transactions:[]});
+    put(owner+"/journal.md","# Initialized campaign — no accepted turns\n\n"+spec.approval_basis+"\n");
+    put(prep+"/schemes.csv","scheme_id,actor_id,objective,state,last_verified_milestone,next_attempt,in_game_trigger,means_and_dependencies,possible_consequences,source,next_check,wake_on,last_review\n");
+    put(prep+"/arcs.csv","id,title,scale,owner,chapter,blocker\n");put(prep+"/news-channels.csv","id,arc,regions,owner,condition\n");for(const n of ["information","events","factions","portfolios"])put(prep+"/"+n+".csv","id,regions,source\n");
+    put(rec+"/active.json",{schema_version:1,entries:[]});
+    const day=String(spec.clock.day).padStart(3,"0"),hh=String(Math.floor(spec.clock.minute/60)).padStart(2,"0"),mm=String(spec.clock.minute%60).padStart(2,"0"),mark="INIT-"+cid.toUpperCase(),cp="D"+day+"-"+hh+mm+"-"+mark;
+    put(owner+"/checkpoint.md","# Initial owner coverage (initialization marker, not gameplay)\n\nCURRENT EXACT PLAYED CHECKPOINT — "+cp+"; latest event "+mark+".\n\n"+spec.scene_basis+"\n");
+    put(owner+"/initialization.json",{schema_version:1,campaign_id:cid,mode:spec.mode,initialization_only:true,approval_basis:spec.approval_basis,character_basis:spec.character_basis,scene_basis:spec.scene_basis,checkpoint:cp,shared_source_pins:{[shared]:tree[shared],[templates]:tree[templates],[economy]:tree[economy]},no_gameplay:true});
+    const schemePins={[profile.scheme_paths[0]]:hashBlob(files[profile.scheme_paths[0]])},recovery={count:0,sha256:hash({})},actorId=spec.player.id;
+    const state={clock:clone(spec.clock),actors:{[actorId]:clone(spec.player.actor)},positions:{[actorId]:clone(spec.position)},scene:clone(spec.scene),supplies:clone(spec.supplies),rest:{[actorId]:{progress:0,last_full_day:spec.clock.day}},item_state:{},travel:{},context:{},domain_facts:{},schemes:{},combat:null};
+    const h={schema_version:2,mode:spec.mode==="fixture"?"fixture":"active",campaign_id:cid,revision:0,checkpoint:cp,last_event_id:mark,baseline_commit:baseCommit,baseline_checkpoint:cp,baseline_request_id:mark,baseline_original:owner+"/initialization.json",baseline_sources:{[profile.owner_checkpoint]:hashBlob(files[profile.owner_checkpoint]),[owner+"/initialization.json"]:hashBlob(files[owner+"/initialization.json"])},turns:[],new_event_ids:[],new_rng_batch_ids:[],recovery,scheme_pins:schemePins,state};
+    const history={schema_version:1,checkpoint:cp,source_commit:baseCommit,recovery,requests:[mark],events:[mark],rng_batches:[],accepted_interval_paths:[]};
+    put(live+"/current.json",h);put(live+"/history-index.json",history);
+    const prospective={...tree,...Object.fromEntries(Object.entries(files).map(([p,s])=>[p,hashBlob(s)]))};
+    for(const e of H.partitionPlan(prospective,profile,hashBlob,R.json).elements)put(e.path,e.content);
+    const engine=tree["engine/connector-bundle.js"];req(/^[a-f0-9]{40}$/.test(engine||""),"Pinned shared executable required");
+    const activation={schema_version:1,mode:spec.mode==="fixture"?"fixture":"staged",new_event_writes_on_main:false,entrypoint:live+"/current.json",baseline_checkpoint:cp,history_blob:hashBlob(files[live+"/history-index.json"]),profile_path:root+"/profile.json",profile_blob:hashBlob(files[root+"/profile.json"]),connector_bundle_blob:engine,ruleset_path:ruleset,ruleset_id:rules.id,ruleset_pins:K.pins(selected.files,hashBlob),recovery_partition_index:true,history_compaction_enabled:false,discovery_seed_blob:hashBlob(files[discovery]),initialization_only:true};
+    put(profile.activation_path,activation);
+    return {files,profile,rules,ruleFiles:selected.files,head:h,history,activation,initialization_only:true};
+  }
+  return {experience,validateExperience,init};
+})(R,K,H), P=(function createProduction(R,S,A,W,profile,N,rules,Actions){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -1348,7 +1408,7 @@
     return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
   return {profile,rules,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
-})(R,S,A,W,profile,N,rules,Y), L=(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles,V){
+})(R,S,A,W,profile,N,rules,Y), L=(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles,V,U){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -1374,11 +1434,12 @@
     return {ref,tree,read,activation,head:h,rawHead,history,ruleReceipt};
   }
   async function open(transport,branch,requested=[]){
-    const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
+    const b=await base(transport,branch,false),[ownerFile,experienceFile]=await Promise.all([b.read(P.profile.owner_checkpoint),P.profile.experience_path?b.read(P.profile.experience_path):Promise.resolve(null)]),owner=ownerFile.content;
+    const experience=experienceFile?(req(U,"Experience validator unavailable"),U.validateExperience(JSON.parse(experienceFile.content),P.profile.campaign_id)):null;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
     const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...P.profile.effective_rule_sources,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
-    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
+    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,experience:experience?{preferences:experience.preferences,source_pin:experienceFile.sha}:null,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
   }
   function hotState(state){const {schemes,...hot}=state;return hot}
   function hotPacket(packet){
@@ -1529,7 +1590,8 @@
   }
   async function playerView(transport,branch){
     const b=await base(transport,branch,false);req(V&&P.profile.discovery_path,"Player projection is unavailable for this profile");
-    const knowledge=JSON.parse((await b.read(P.profile.discovery_path)).content);
+    const discovery=await b.read(P.profile.discovery_path);req(b.activation.discovery_seed_blob===discovery.sha,"Unapproved atlas discovery seed change");
+    const knowledge=JSON.parse(discovery.content);
     return V.project(b.head,P.profile,knowledge);
   }
   async function commitTurnHot(transport,branch,entry){
@@ -1537,7 +1599,7 @@
     return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
   return {open,openHot,playerView,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
-})(P,R,A,W,I,C,H,X,K,ruleFiles,V), T=(function createGitTransport(tools,repo){
+})(P,R,A,W,I,C,H,X,K,ruleFiles,V,U), T=(function createGitTransport(tools,repo){
   "use strict";
   const api="https://api.github.com/repos/"+repo;
   const get=async url=>JSON.parse((await tools.mcp__GitHub__fetch({url})).result.content);
