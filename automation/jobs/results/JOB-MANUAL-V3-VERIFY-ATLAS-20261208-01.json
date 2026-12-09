@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-MANUAL-V3-VERIFY-ATLAS-20261208-01",
+  "lane": "atlas",
+  "mode": "manual",
+  "pr_number": 57,
+  "request_sha": "70a65da2084f491c71346c3b0837791d3e397fd3",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "pr57-82b27f4a-f36f-11f1-8004-f926edcd45c8",
+  "started_at": "2026-12-09T01:27:47.000Z",
+  "claim_expires_at": "2026-12-09T01:52:47.000Z",
+  "summary": "Validated same-repository marker-only transport, exact definition pin, production activation and idle cooperative writer; performing bounded atlas verification."
+}
