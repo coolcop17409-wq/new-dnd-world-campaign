@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-MANUAL-V3-VERIFY-ESTATES-20261208-01",
+  "lane": "estates",
+  "mode": "manual",
+  "pr_number": 58,
+  "request_sha": "bab830fb90d653ae06923eea4a66a34387b9bb90",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "pr58-100f2858-f37e-11f1-91f9-d0d9a71813fa",
+  "started_at": "2026-12-09T03:11:17Z",
+  "claim_expires_at": "2026-12-09T03:36:17.000Z",
+  "summary": "Validated estate job transport and activation; reviewing exact accepted cutoff and owning ledgers."
+}
