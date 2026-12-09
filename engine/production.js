@@ -1,10 +1,11 @@
-(function createProduction(R,S,A,W,profile,N){
+(function createProduction(R,S,A,W,profile,N,rules){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
   const id=x=>typeof x==="string"&&/^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$/.test(x)&&!["__proto__","prototype","constructor"].includes(x);
   const key=x=>typeof x==="string"&&x.length>0&&x.length<=300&&!["__proto__","prototype","constructor"].includes(x);
   req(obj(profile)&&profile.schema_version===1&&id(profile.campaign_id)&&id(profile.player_id)&&Array.isArray(profile.required_actor_ids)&&profile.required_actor_ids.includes(profile.player_id)&&new Set(profile.required_actor_ids).size===profile.required_actor_ids.length&&profile.required_actor_ids.every(id)&&nn(profile.rest_progress_limit)&&profile.rest_progress_limit>0,"Invalid campaign profile");
+  req(rules&&rules.edition==="2014"&&rules.campaign_id===profile.campaign_id&&rules.id===profile.ruleset_id&&rules.selection_path===profile.ruleset_path&&rules.parameters.rest.progress_limit===profile.rest_progress_limit,"Explicit matching campaign ruleset required");
   profile=clone(profile);
   const pathOK=p=>typeof p==="string"&&p.length>0&&!p.startsWith("/")&&!p.includes("\\")&&!p.split("/").some(x=>x==="."||x==="..");
   req([profile.live_root,profile.activation_path,profile.owner_checkpoint,profile.recovery_root,profile.active_recovery,profile.boundary_root,profile.news_catalog,profile.news_channels,profile.boundary_index,...profile.scheme_paths,...profile.context_paths,...profile.owner_prefixes].every(pathOK),"Invalid campaign source routing");
@@ -28,6 +29,7 @@
     req(a.purse_cp===null||nn(a.purse_cp),"Invalid purse");
     if(a.ac!==undefined&&a.ac!==null)req(Number.isSafeInteger(a.ac)&&a.ac>=0,"Invalid AC");
     req(obj(a.resources),"Missing actor resources");
+    if(own(a.resources,"Martial Points"))req(rules.parameters.martial&&rules.characters[k]?.martial_enrolled===true,"Martial Points are not enabled for this campaign actor");
     for(const [k,p] of Object.entries(a.resources))req(key(k)&&obj(p)&&nn(p.current)&&nn(p.max)&&p.current<=p.max,"Invalid resource pool "+k);
     if(a.combat!==undefined&&a.combat!==null){req(obj(a.combat)&&eq(a.combat.hp,a.hp),"Combat HP mirror mismatch");req(nn(a.combat.temp_hp)&&["conscious","dying","stable","dead"].includes(a.combat.life)&&Array.isArray(a.combat.conditions),"Combat state missing");if(a.hp)req(a.hp.current>0?a.combat.life==="conscious":a.combat.life!=="conscious","HP/life contradiction")}
     if(a.hp&&a.hp.current===0)req(a.combat&&["dying","stable","dead"].includes(a.combat.life),"Zero HP needs explicit resolved life state");
@@ -40,7 +42,7 @@
     req(txt(s.scene.id)&&txt(s.scene.location)&&txt(s.scene.phase)&&txt(s.scene.description)&&txt(s.scene.pending)&&Array.isArray(s.scene.present)&&new Set(s.scene.present).size===s.scene.present.length&&s.scene.present.every(k=>own(s.actors,k)),"Incomplete actual scene");
     for(const [k,p] of Object.entries(s.positions))req(own(s.actors,k)&&obj(p)&&Number.isSafeInteger(p.x)&&Number.isSafeInteger(p.y)&&(!own(p,"z")||Number.isSafeInteger(p.z)),"Invalid position "+k);
     for(const [k,v] of Object.entries(s.supplies))req(id(k)&&nn(v),"Invalid supply balance");
-    for(const [k,r] of Object.entries(s.rest))req(own(s.actors,k)&&obj(r)&&nn(r.progress)&&r.progress<profile.rest_progress_limit&&nn(r.last_full_day)&&r.last_full_day<=s.clock.day,"Invalid rest counter");
+    for(const [k,r] of Object.entries(s.rest))req(own(s.actors,k)&&obj(r)&&nn(r.progress)&&r.progress<rules.parameters.rest.progress_limit&&nn(r.last_full_day)&&r.last_full_day<=s.clock.day,"Invalid rest counter");
     for(const [k,r] of Object.entries(s.item_state))req(key(k)&&obj(r)&&txt(r.custody)&&txt(r.source)&&(!own(r,"current")||nn(r.current)&&nn(r.max)&&r.current<=r.max),"Invalid item/charge state");
     for(const [k,r] of Object.entries(s.schemes))req(id(k)&&r.scheme_id===k&&txt(r.actor_id)&&ownerPath(r.owner_path)&&txt(r.last_review)&&txt(r.wake_on)&&(["closed","signal"].includes(r.next_check)||Number.isSafeInteger(A.moment(r.next_check))),"Invalid scheme cursor");
     if(s.combat!==null){
@@ -245,5 +247,5 @@
     validateHead(head);req(eq(fingerprint(tree),head.recovery),"Unindexed or altered recovery; do not resume from stale head");
     return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {profile,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
+  return {profile,rules,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
 })

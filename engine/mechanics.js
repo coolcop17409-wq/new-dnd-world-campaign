@@ -120,6 +120,7 @@
   }
   function shortRestEligible({setting,reborn=false,actor_id=null,minutes,motionless=false,qualifying}){
     req(["secure_town","wilderness"].includes(setting)&&typeof reborn==="boolean"&&nn(minutes)&&typeof motionless==="boolean"&&typeof qualifying==="boolean","Short-rest inputs");
+    req(!reborn||actor_id!==null||rest.reborn_short_minutes===null,"Explicit actor required for a selected Reborn Short Rest exception");
     const reduced=reborn&&actorRules(actor_id)?.reborn_short_rest===true;
     if(reduced)req(rest.reborn_short_minutes!==null,"Selected ruleset lacks actor rest override");
     const needed=reduced?rest.reborn_short_minutes[setting]:rest.short_minutes[setting];

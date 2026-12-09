@@ -35,6 +35,7 @@
     const s=get(selectionPath);
     req(id(s.id)&&id(s.campaign_id)&&path(s.base)&&s.base.startsWith("rulesets/dnd5e-2014/")&&Array.isArray(s.modules)&&new Set(s.modules).size===s.modules.length&&(s.setting===null||path(s.setting)&&s.setting.startsWith("world/setting-rules/"))&&(s.character_overrides===null||path(s.character_overrides)&&s.character_overrides.startsWith("campaigns/"+s.campaign_id+"/")),"Invalid ruleset selection");
     const base=get(s.base);req(base.id==="dnd5e-2014"&&base.edition==="2014","Only explicit 2014 core is supported");
+    req(base.parameters.martial===null&&base.parameters.revival===null&&base.parameters.travel===null&&base.parameters.economy===null&&base.parameters.solo_procedures===null&&base.parameters.rest.mode==="standard","Core base cannot embed optional modules");
     const p=clone(parameters(base.parameters)),selected=[],seen=new Set(),overrides=new Set(),moduleDeps=[];
     for(const file of s.modules){
       req(path(file)&&file.startsWith("rulesets/homebrew/"),"Invalid module route");

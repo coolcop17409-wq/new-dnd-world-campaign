@@ -64,10 +64,10 @@
       }else if(o.type==="turn_advance"){
         const c=h.state.combat;req(c&&eq(c,o.before)&&txt(o.completed_turn_evidence)&&o.pending_player_interrupt===false,"Cannot advance past unresolved action/reaction");const a=actor(h,c.order[c.index].id);if(a.controller==="player")playerAuth(a,o);h.state.combat=M.nextTurn(c);add(o,h.state.combat);
       }else if(o.type==="pre_short_rest"){
-        const a=actor(h,o.actor);req(eq(a,o.before)&&o.actor==="v","V pre-rest state mismatch");const opts={...o.options};if(opts.second_wind_roll_ref){const faces=rr.take(opts.second_wind_roll_ref,10);req(faces.length===1,"Second Wind requires exactly one d10");opts.second_wind_face=faces[0]}
+        const a=actor(h,o.actor);req(eq(a,o.before),"Actor pre-rest state mismatch");const opts={...o.options,actor_id:o.actor};if(opts.second_wind_roll_ref){const faces=rr.take(opts.second_wind_roll_ref,10);req(faces.length===1,"Second Wind requires exactly one d10");opts.second_wind_face=faces[0]}
         const result=D.preShortRest(a,opts);h.state.actors[o.actor]=result.actor;add(o,result);
       }else if(o.type==="rest_recovery"){
-        const a=actor(h,o.actor);req(eq(a,o.before)&&txt(o.qualifying_basis),"Rest before/qualification mismatch");const result=D.recover(a,o.kind,o.options);req(!a.combat,"Active combat recovery requires separate adjudication");h.state.actors[o.actor]=result;add(o,result);
+        const a=actor(h,o.actor);req(eq(a,o.before)&&txt(o.qualifying_basis),"Rest before/qualification mismatch");const result=D.recover(a,o.kind,{...o.options,actor_id:o.actor});req(!a.combat,"Active combat recovery requires separate adjudication");h.state.actors[o.actor]=result;add(o,result);
       }else throw Error("Unsupported mechanical operation: "+o.type);
     }
     rr.finish(event.dm_adjudications||[]);

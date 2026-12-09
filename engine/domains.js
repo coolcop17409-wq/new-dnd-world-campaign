@@ -98,20 +98,21 @@
     return next;
   }
   function preShortRest(actor,opts){
-    const a=copy(actor),r=a.resources;req(a.controller==="player"&&opts.planned===true&&opts.safe_bonus_actions===true,"Pre-rest priority needs actual planned safe Short Rest");
+    const a=copy(actor),r=a.resources,policy=M.actorRules(opts.actor_id)?.pre_short_rest;req(a.controller==="player"&&policy&&(policy.psi_recovery||policy.second_wind)&&opts.planned===true&&opts.safe_bonus_actions===true,"Pre-rest priority requires actor-specific standing delegation and actual planned safe Short Rest");
     const result={actor:a,changes:[]};const psi=r["Psionic Energy Dice"],pr=r["Psi Recovery"],sw=r["Second Wind"];
-    req(psi&&pr&&sw&&a.hp,"Current V counters required");
-    if(pr.current===1&&psi.current<psi.max){pr.current=0;psi.current++;result.changes.push("Psi Recovery 1→0; Psi die +1")}
-    if(sw.current===1&&a.hp.current<a.hp.max){req(int(opts.second_wind_face)&&opts.second_wind_face>=1&&opts.second_wind_face<=10&&nn(opts.fighter_level),"Actual Second Wind face and Fighter level required");sw.current=0;const gain=Math.min(a.hp.max-a.hp.current,opts.second_wind_face+opts.fighter_level);a.hp.current+=gain;result.changes.push("Second Wind 1→0; HP +"+gain)}
+    req((!policy.psi_recovery||psi&&pr)&&(!policy.second_wind||sw&&a.hp),"Current authorized actor counters required");
+    if(policy.psi_recovery&&pr.current===1&&psi.current<psi.max){pr.current=0;psi.current++;result.changes.push("Psi Recovery 1→0; Psi die +1")}
+    if(policy.second_wind&&sw.current===1&&a.hp.current<a.hp.max){req(int(opts.second_wind_face)&&opts.second_wind_face>=1&&opts.second_wind_face<=10&&nn(opts.fighter_level),"Actual Second Wind face and Fighter level required");sw.current=0;const gain=Math.min(a.hp.max-a.hp.current,opts.second_wind_face+opts.fighter_level);a.hp.current+=gain;result.changes.push("Second Wind 1→0; HP +"+gain)}
     else req(opts.second_wind_face===undefined||opts.second_wind_face===null,"Unneeded Second Wind roll");
     return result;
   }
-  function recover(actor,kind,{qualified,hit_dice_restore=0}={}){
+  function recover(actor,kind,{qualified,hit_dice_restore=0,actor_id=null}={}){
     req(["short","long"].includes(kind)&&qualified===true,"Qualifying actual rest required");const a=copy(actor),r=a.resources;
-    const short=new Set(["Martial Points","Second Wind","Action Surge","Psi Recovery","Superiority Dice","Channel Divinity"]);
+    const short=new Set(["Second Wind","Action Surge","Psi Recovery","Superiority Dice","Channel Divinity"]);
     const long=new Set([...short,"Psionic Energy Dice","Knowledge from Past Life","Psychic Whispers free use","Rage","Shift","Harness Divine Power"]);
     for(const [name,p] of Object.entries(r)){
       if(!p.max||name==="Prepared Spells"||name.includes("RETIRED"))continue;
+      if(name==="Martial Points"){const policy=M.rules.parameters.martial;req(policy&&M.actorRules(actor_id)?.martial_enrolled===true,"Martial Points not enabled for this actor");if(policy.recovery.includes(kind))p.current=p.max;continue}
       if(short.has(name)||kind==="long"&&(long.has(name)||/^Spell Slots \(/.test(name)))p.current=p.max;
     }
     if(kind==="short"){req(hit_dice_restore===0,"Short Rest does not restore Hit Dice")}

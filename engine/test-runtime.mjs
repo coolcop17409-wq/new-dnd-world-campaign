@@ -1,6 +1,7 @@
 import {readFileSync} from "node:fs";
 const load=p=>new Function("return "+readFileSync(new URL(p,import.meta.url),"utf8"))();
-const R=load("./runtime.js")(), A=load("./legacy-adapter.js")(), M=load("./mechanics.js")(), D=load("./domains.js")(R,A,M), W=load("./world-clock.js")(R,A), C=load("./combined-runtime.js")(R,A,M,D,W), Q=load("./context.js")(R), S=load("./shards.js")(R);
+const K=load("./ruleset-loader.js")(),rules=K.collect("campaigns/valenthia/ruleset.json",p=>readFileSync(new URL("../"+p,import.meta.url),"utf8")).rules;
+const R=load("./runtime.js")(), A=load("./legacy-adapter.js")(), M=load("./mechanics.js")()(rules), D=load("./domains.js")(R,A,M), W=load("./world-clock.js")(R,A), C=load("./combined-runtime.js")(R,A,M,D,W), Q=load("./context.js")(R), S=load("./shards.js")(R);
 const results={
  runtime:load("./test-cases.js")(R),adapter:load("./test-adapter.js")(A),
  mechanics:load("./test-mechanics.js")(M),domains:load("./test-domains.js")(R,A,M,D),

@@ -27,6 +27,7 @@
     }
     req(state.scene.pending===spec.pending_action,"Explicit pending scene must match adjudicated effect");
     const v={schema_version:1,expected_revision:packet.revision,predecessor:packet.last_event_id,clock:spec.clock,player_decision:spec.player_decision,operations:ops,dispositions:spec.dispositions,owner_dispositions:spec.owner_dispositions,roll_uses:spec.roll_uses};
+    if(packet.ruleset)v.ruleset=clone(packet.ruleset);
     for(const k of ["news_review","sync_reason","fixture"])if(own(spec,k))v[k]=clone(spec[k]);
     const entry={schema_version:1,mode:"accepted_play",request_id:spec.request_id,base_commit:packet.ref,source_checkpoint:packet.checkpoint,destination_checkpoint:spec.destination_checkpoint,source_evidence:spec.source_evidence,pending_action:spec.pending_action,depends_on:[...new Set([packet.last_request_id,...(spec.depends_on||[])])],events:spec.events,rng_evidence:spec.rng_evidence,quest_delivery:spec.quest_delivery,runtime_v2:v};
     if(own(spec,"npc_review"))entry.npc_review=clone(spec.npc_review);

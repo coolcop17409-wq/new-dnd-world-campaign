@@ -2,7 +2,8 @@ import {readFileSync,writeFileSync,existsSync,mkdirSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {createHash} from "node:crypto";
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
-const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F),H=load("storage-layout.js")(R,S),X=load("interfaces.js")(A,F),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N),L=load("live-writer.js")(P,R,A,W,I,C,H,X);
+const K=load("ruleset-loader.js")(),selection=K.collect("campaigns/valenthia/ruleset.json",read),rules=selection.rules;
+const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F),H=load("storage-layout.js")(R,S),X=load("interfaces.js")(A,F),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N,rules),L=load("live-writer.js")(P,R,A,W,I,C,H,X,K,selection.files);
 const res=load("test-production.js")(R,S,A,W,P);
 if(res.failed){console.log(JSON.stringify(res));throw Error("Production unit regression")}
 console.log("PRODUCTION_UNIT_TOTAL "+JSON.stringify({passed:res.passed,failed:res.failed}));

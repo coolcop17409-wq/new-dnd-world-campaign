@@ -43,7 +43,7 @@
   test("six weighted rest units",()=>ok(M.restUnits({progress:4,setting:"secure_town",completed_overnight:true}).complete));
   test("no overnight no weighted increment",()=>ok(M.restUnits({progress:4,setting:"secure_town",completed_overnight:false}).progress===4));
   test("wilderness interruption resets",()=>ok(M.restUnits({progress:4,setting:"wilderness",completed_overnight:true,wilderness_disruption:true}).progress===0));
-  test("current Reborn short rest thresholds",()=>ok(M.shortRestEligible({setting:"secure_town",reborn:true,minutes:120,motionless:true,qualifying:true})&&!M.shortRestEligible({setting:"secure_town",reborn:true,minutes:119,motionless:true,qualifying:true})));
+  test("current Reborn short rest thresholds",()=>ok(M.shortRestEligible({setting:"secure_town",actor_id:"v",reborn:true,minutes:120,motionless:true,qualifying:true})&&!M.shortRestEligible({setting:"secure_town",actor_id:"v",reborn:true,minutes:119,motionless:true,qualifying:true})));
   test("revival ties and DC escalation",()=>ok(M.revival({personal_dc:10,face:10}).next_dc===12&&!M.revival({personal_dc:12,face:11}).success));
   test("resource consumption and explicit recovery caps",()=>{ok(M.resourceDelta({current:3,max:4},-2).current===1);reject(()=>M.resourceDelta({current:1,max:4},-2));ok(M.restorePools({a:{current:0,max:2},b:{current:0,max:3}},["a"]).b.current===0)});
   test("crawling difficult terrain costs three feet per foot",()=>ok(M.movementCost({feet:5,difficult:true,crawl:true})===15));

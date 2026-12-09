@@ -2,7 +2,8 @@ import {readFileSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {createHash} from "node:crypto";
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
-const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F),H=load("storage-layout.js")(R,S),X=load("interfaces.js")(A,F),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N);
+const K=load("ruleset-loader.js")(),selection=K.collect("campaigns/valenthia/ruleset.json",read),rules=selection.rules;
+const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F),H=load("storage-layout.js")(R,S),X=load("interfaces.js")(A,F),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N,rules);
 const req=(x,m)=>{if(!x)throw Error(m)},git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
 const treeAt=ref=>Object.fromEntries(git("ls-tree","-r","-z",ref).split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]}));
 const act=j(P.activationPath),rawHead=j(P.headPath),history=j(P.historyPath),tree=treeAt("HEAD"),hashBlob=x=>createHash("sha1").update("blob "+Buffer.byteLength(x)+"\0").update(x).digest("hex"),head=rawHead.history_storage?await H.hydrate(rawHead,p=>({sha:tree[p],content:read(p)}),tree,P.profile,hashBlob):rawHead;
@@ -14,6 +15,7 @@ if(cfg.profile_path)req(tree[cfg.profile_path]===cfg.profile_blob&&R.equal(j(cfg
 const bundle=git("show",cfg.connector_bundle_ref+":engine/connector-bundle.js");
 const blob=createHash("sha1").update("blob "+Buffer.byteLength(bundle)+"\0").update(bundle).digest("hex");
 req(blob===cfg.connector_bundle_blob&&tree["engine/connector-bundle.js"]===blob,"Trusted connector blob differs from deployed code");
+K.verifyActivation(P.profile,rules,selection.files,act,tree,hashBlob);
 P.validateHead(head);P.validateHistory(history,head);
 if(act.recovery_partition_index===true)H.verifyPartitions(tree,P.profile,hashBlob,P.json,head.recovery);
 const owner=read("campaign/continuity/campaign-state.md").match(/CURRENT EXACT PLAYED CHECKPOINT — (\S+); latest event (\S+)\./);

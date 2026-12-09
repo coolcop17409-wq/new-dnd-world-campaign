@@ -1,4 +1,4 @@
-(function createLiveWriter(P,R,A,W,I,C,H,X){
+(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -15,17 +15,20 @@
       req(activation.profile_blob===tree.files[activation.profile_path],"Campaign profile pin changed");
       req(eq(JSON.parse((await read(activation.profile_path)).content),P.profile),"Campaign profile differs from trusted connector");
     }
+    req(K&&ruleFiles,"Selected rule loader is missing");
+    K.verifyActivation(P.profile,P.rules,ruleFiles,activation,tree.files,transport.hashBlob);
+    const ruleReceipt={id:P.rules.id,selection_pin:tree.files[P.rules.selection_path]};
     const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     if(activation.recovery_partition_index===true)H.verifyPartitions(tree.files,P.profile,transport.hashBlob,P.json,h.recovery);
-    return {ref,tree,read,activation,head:h,rawHead,history};
+    return {ref,tree,read,activation,head:h,rawHead,history,ruleReceipt};
   }
   async function open(transport,branch,requested=[]){
     const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
-    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...requested])];
+    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
-    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
+    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
   }
   function hotState(state){const {schemes,...hot}=state;return hot}
   function hotPacket(packet){
@@ -45,7 +48,7 @@
     return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
   function turnPins(head,entry,tree){
-    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...entry.events.flatMap(e=>e.owner_paths||[])])];
+    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...entry.events.flatMap(e=>e.owner_paths||[])])];
     return Object.fromEntries(paths.map(p=>[p,tree[p]||null]));
   }
   async function commitTurn(transport,branch,entry){
@@ -55,8 +58,9 @@
     if(Object.hasOwn(b.tree.files,path)){
       const old=await b.read(path),record=h.turns.find(t=>t.path===path);
       req(record&&record.blob===old.sha&&record.digest===P.hash(JSON.parse(old.content))&&eq(JSON.parse(old.content),entry),"Conflicting retry; preserve exact original");
-      return {status:"idempotent",commit:b.ref,head:h,head_blob:b.tree.files[P.headPath],original_path:path,original_blob:old.sha,source_pins:turnPins(h,entry,b.tree.files)};
+      return {status:"idempotent",commit:b.ref,head:h,head_blob:b.tree.files[P.headPath],original_path:path,original_blob:old.sha,source_pins:turnPins(h,entry,b.tree.files),ruleset:b.ruleReceipt};
     }
+    req(eq(entry.runtime_v2?.ruleset,b.ruleReceipt),"Accepted turn must cite the current exact ruleset selection");
     req(entry.base_commit===b.ref,"Base changed; preserve accepted rolls, recheck relevant pins and rebind before publishing");
     const context={scheme_tables:{},evidence_files:{}};
     if(entry.npc_review){
@@ -93,7 +97,7 @@
     req(eq(P.fingerprint(published.files),plan.head.recovery),"Published recovery index mismatch");
     if(b.activation.recovery_partition_index===true)H.verifyPartitions(published.files,P.profile,transport.hashBlob,P.json,plan.head.recovery);
     // Later unrelated maintenance commits do not invalidate the already verified durable turn.
-    return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob,source_pins:turnPins(plan.head,entry,published.files)};
+    return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob,source_pins:turnPins(plan.head,entry,published.files),ruleset:b.ruleReceipt};
   }
   async function queueBoundary(transport,branch,request_id,reason){
     const b=await base(transport,branch,false),active=JSON.parse((await b.read(P.profile.active_recovery)).content);
