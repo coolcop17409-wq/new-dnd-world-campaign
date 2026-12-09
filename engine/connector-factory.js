@@ -83,8 +83,20 @@
     req(activation.ruleset_path===rules.selection_path&&activation.ruleset_id===rules.id&&equal(activation.ruleset_pins,expected),"Activation ruleset selection or pins differ");
     req(Object.entries(expected).every(([p,h])=>tree[p]===h),"Selected ruleset sources changed; refresh approved ruleset activation before play");return true;
   }
+  // Exact selected bytes plus the controlling detailed rule/engine versions.
+  // Source revisions are not retroactive; old accepted originals retain their receipts.
+  function effectiveReceipt(profile,rules,files,activation,tree,hashBlob,hash){
+    verifyActivation(profile,rules,files,activation,tree,hashBlob);
+    const selected=pins(files,hashBlob),paths=profile.effective_rule_sources;
+    req(Array.isArray(paths)&&paths.length&&new Set(paths).size===paths.length&&paths.every(path),"Explicit effective rule source inventory required");
+    const detail=Object.fromEntries([...paths].sort().map(p=>{req(/^[a-f0-9]{40}$/.test(tree[p]||""),"Missing exact detailed rule source "+p);return [p,tree[p]]}));
+    req(path(activation.profile_path)&&tree[activation.profile_path]===activation.profile_blob&&/^[a-f0-9]{40}$/.test(activation.profile_blob),"Profile identity missing");
+    req(/^[a-f0-9]{40}$/.test(activation.connector_bundle_blob)&&tree["engine/connector-bundle.js"]===activation.connector_bundle_blob,"Executable bundle identity changed");
+    const body={schema_version:2,campaign_id:profile.campaign_id,id:rules.id,selection_pin:selected[rules.selection_path],selected_pins:selected,detailed_rule_pins:detail,engine_blob:activation.connector_bundle_blob,profile_blob:activation.profile_blob};
+    return {...body,effective_sha256:hash(body)};
+  }
   function describe(r){return {id:r.id,campaign_id:r.campaign_id,edition:r.edition,setting:r.world?.id||null,modules:[...r.modules],rest_mode:r.parameters.rest.mode,rest_progress_limit:r.parameters.rest.progress_limit,martial_enabled:r.parameters.martial!==null,revival_enabled:r.parameters.revival!==null,character_override_ids:Object.keys(r.characters),source_paths:[...r.source_paths]}}
-  return {compile,collect,profileCheck,pins,verifyActivation,describe};
+  return {compile,collect,profileCheck,pins,verifyActivation,effectiveReceipt,describe};
 })(), rules=K.compile(profile.ruleset_path,ruleFiles);
   K.profileCheck(profile,rules);
   const R=(function createRuntime(){
@@ -944,7 +956,146 @@
     return {attack:result,rolled,damage:amount,...(target?hurt(target,{...hurt_input,amount,critical:result.critical}):{})};
   }
   return {rules,actorRules,d20,check,attack,damageRoll,adjustDamage,validateCreature,hurt,heal,deathSave,stabilize,condition,startConcentration,expireConditions,initiative,turnBudget,spendBudget,actionSurge,castSpell,nextTurn,restUnits,shortRestEligible,standardLongRestEligible,revival,martialMaximum,martialPlan,ragePolicy,rechargeEvent,healingPotionAllowed,resourceDelta,restorePools,movementCost,tempHP,travelOccurrence,dailySupplies,resolveAttack};
-})(rules), P=(function createProduction(R,S,A,W,profile,N,rules){
+})(rules), Y=(function createActions(R,M,profile){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o&&Object.hasOwn(o,k),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0,pos=x=>nn(x)&&x>0,clone=R.clone,eq=R.equal;
+  const moment=x=>{req(x&&nn(x.day)&&nn(x.minute)&&x.minute<1440,"Exact fictional clock required");return x.day*1440+x.minute};
+  function plan(packet,actions,rng,clock){
+    req(packet&&packet.state&&Array.isArray(actions)&&actions.length>0&&actions.length<=32,"Explicit bounded action list required");
+    const state=clone(packet.state),effects=[],roll_uses=[],results=[],seen=new Set(),rolls=new Map(),used=new Set();
+    for(const b of rng?.receipts||[])for(const r of b.rolls||[]){const ref=b.batch_id+"/"+r.id;req(!rolls.has(ref),"Duplicate supplied roll");rolls.set(ref,r)}
+    let elapsed=null;
+    function actor(id){req(own(state.actors,id),"Unknown actor "+id);return state.actors[id]}
+    function emit(a,path,after,owner=a.owner_path){
+      req(txt(owner)&&own(packet.source_pins,owner),"Action owner must be pinned");
+      let parent=state;for(const k of path.slice(0,-1)){req(own(parent,k)&&parent[k]&&typeof parent[k]==="object","Unknown action state path");parent=parent[k]}
+      const k=path.at(-1),exists=own(parent,k),before=exists?clone(parent[k]):null;
+      if(exists&&eq(before,after))return;
+      effects.push({event_id:a.event_id,owner_path:owner,path,op:exists?"set":"add",before,after:clone(after),basis:a.basis,rule_source:a.rule_source,authorization:clone(a.authorization),player_choice:a.player_choice});
+      parent[k]=clone(after);
+    }
+    function take(a,ref,sides,calculation){
+      const r=rolls.get(ref);req(r&&r.sides===sides&&!used.has(ref),"Missing, reused or wrong die reference");used.add(ref);
+      roll_uses.push({ref,event_id:a.event_id,calculation,rule_source:a.rule_source});return clone(r.faces)
+    }
+    function authority(a,id){if(actor(id).controller==="player")req(["player","standing_delegation","explicit_correction"].includes(a.authorization.kind),"Actual player authority required for this action")}
+    function time(a){req(elapsed===null&&pos(a.elapsed_minutes)&&moment(clock)-moment(state.clock)===a.elapsed_minutes,"Elapsed action must match the single accepted interval");elapsed=a.elapsed_minutes}
+    function recover(a,id,kind){
+      const ac=actor(id);req(ac.hp&&ac.hp.current>0&&!ac.combat&&state.combat===null,"Rest recovery requires noncombat living actor");
+      const short=new Set(["Second Wind","Action Surge","Psi Recovery","Superiority Dice","Channel Divinity"]),long=new Set([...short,"Psionic Energy Dice","Knowledge from Past Life","Psychic Whispers free use","Rage","Shift","Harness Divine Power"]);
+      const expected=[];
+      for(const [k,p] of Object.entries(ac.resources)){
+        if(!p.max||k==="Prepared Spells"||k.includes("RETIRED")||k==="Hit Dice")continue;
+        if(k==="Martial Points"){const mp=M.rules.parameters.martial;req(mp&&M.actorRules(id)?.martial_enrolled===true,"Unenrolled MP");if(mp.recovery.includes(kind))expected.push(k)}
+        else if(short.has(k)||kind==="long"&&(long.has(k)||/^Spell Slots \(/.test(k)))expected.push(k);
+      }
+      req(Array.isArray(a.recover_keys)&&eq([...a.recover_keys].sort(),expected.sort()),"List every supported qualifying recovery pool exactly");
+      const recovered=M.restorePools(ac.resources,expected);for(const k of expected)emit(a,["actors",id,"resources",k,"current"],recovered[k].current);
+      if(kind==="long"){
+        emit(a,["actors",id,"hp","current"],ac.hp.max);
+        const hd=ac.resources["Hit Dice"];req(nn(a.hit_dice_restore)&&(!hd?a.hit_dice_restore===0:a.hit_dice_restore===Math.min(hd.max-hd.current,Math.max(1,Math.floor(hd.max/2)))),"Exact 2014 Hit Dice recovery required");
+        if(hd)emit(a,["actors",id,"resources","Hit Dice","current"],hd.current+a.hit_dice_restore);
+      }else req(a.hit_dice_restore===undefined||a.hit_dice_restore===0,"Short Rest cannot restore Hit Dice");
+      return expected;
+    }
+    for(const a of actions){
+      req(a&&txt(a.id)&&!seen.has(a.id)&&txt(a.event_id)&&txt(a.owner_path)&&txt(a.basis)&&txt(a.rule_source)&&a.authorization&&txt(a.authorization.evidence)&&typeof a.player_choice==="boolean","Action requires identity, event, owner, source and actual authority");seen.add(a.id);
+      if(a.kind==="currency_transfer"){
+        req(a.from!==a.to&&pos(a.amount_cp)&&txt(a.agreement_basis),"Exact agreed transfer required");authority(a,a.from);const x=actor(a.from),y=actor(a.to);req(nn(x.purse_cp)&&nn(y.purse_cp)&&x.purse_cp>=a.amount_cp&&Number.isSafeInteger(y.purse_cp+a.amount_cp),"Known funded balances required");
+        emit(a,["actors",a.from,"purse_cp"],x.purse_cp-a.amount_cp);emit(a,["actors",a.to,"purse_cp"],y.purse_cp+a.amount_cp,a.recipient_owner_path||a.owner_path);results.push({id:a.id,amount_cp:a.amount_cp});
+      }else if(a.kind==="ability_use"){
+        authority(a,a.actor);const ac=actor(a.actor);req(own(ac.resources,a.pool)&&pos(a.cost)&&!a.pool.includes("RETIRED")&&!["Prepared Spells","Hit Dice"].includes(a.pool),"Known spendable resource required");
+        if(a.pool==="Martial Points"){const mp=M.martialPlan({actor_id:a.actor,exploit_id:a.exploit_id,pool:ac.resources[a.pool],points:a.cost,proficient:a.proficient??null});emit(a,["actors",a.actor,"resources",a.pool,"current"],mp.after);results.push({id:a.id,...mp})}
+        else{req(txt(a.eligibility_basis),"Actual ability eligibility required");const next=M.resourceDelta(ac.resources[a.pool],-a.cost);emit(a,["actors",a.actor,"resources",a.pool,"current"],next.current);results.push({id:a.id,cost:a.cost,remaining:next.current})}
+      }else if(a.kind==="single_attack"){
+        req(a.actor!==a.target&&txt(a.tactical_basis)&&txt(a.defenses_basis)&&a.whole_action_or_single_bonus_reaction===true,"Supported single attack needs actual tactical and defense basis; no Extra Attack inference");authority(a,a.actor);
+        const attacker=actor(a.actor),target=actor(a.target),c=state.combat,b=c?.budgets?.[a.actor];
+        req(c&&b&&["action","bonus","reaction"].includes(a.budget)&&target.combat&&eq(target.hp,target.combat.hp)&&nn(target.ac)&&target.ac>0,"Exact initialized combat/AC/budget required");
+        if(a.budget!=="reaction")req(c.order[c.index].id===a.actor,"Not the actor's turn");
+        req(attacker.hp&&attacker.hp.current>0,"Attacker unavailable");if(attacker.combat)req(attacker.combat.life==="conscious"&&!attacker.combat.conditions.some(x=>["incapacitated","paralyzed","petrified","stunned","unconscious"].includes(x.kind)),"Attacker incapacitated");
+        const atk={faces:take(a,a.attack_ref,20,"Attack check"),mode:a.mode||"normal",modifier:a.modifier,ac:target.ac,cover:a.cover??0,crit:a.crit??20},check=M.attack(atk);
+        let damage=null,save=null;
+        if(check.hit){req(a.damage&&Array.isArray(a.damage.groups)&&a.adjustments,"Actual hit needs damage evidence");damage={...a.damage,groups:a.damage.groups.map(g=>({count:g.count,sides:g.sides,double_on_crit:g.double_on_crit,faces:take(a,g.ref,g.sides,"Damage dice")}))};if(a.concentration_save)save={...a.concentration_save,faces:take(a,a.concentration_save.ref,20,"Concentration save")}}
+        else req(a.damage==null&&a.concentration_save==null,"Do not use damage/save rolls on a miss");
+        const r=M.resolveAttack({attack_input:atk,damage_input:damage,target:target.combat,adjustments:check.hit?a.adjustments:null,hurt_input:{nonlethal:a.nonlethal===true,melee:a.melee===true,concentration_save:save}});
+        const nextBudget=M.spendBudget(b,a.budget);
+        emit(a,["combat","budgets",a.actor,a.budget],nextBudget[a.budget]);
+        if(check.hit){req(r.actor&&r.actor.hp,"Missing resolved creature");emit(a,["actors",a.target,"hp","current"],r.actor.hp.current,a.target_owner_path||a.owner_path);emit(a,["actors",a.target,"combat"],r.actor,a.target_owner_path||a.owner_path)}
+        results.push({id:a.id,attack:r.attack,damage:r.damage});
+      }else if(a.kind==="rest"){
+        time(a);req(state.combat===null&&Array.isArray(a.participants)&&a.participants.length>0&&new Set(a.participants.map(x=>x.actor)).size===a.participants.length&&txt(a.qualification_basis),"Actual rest participants and qualification required");
+        for(const x of a.participants){
+          const id=x.actor,ac=actor(id),r=state.rest[id],cfg=M.rules.parameters.rest;
+          req(r&&ac.hp&&ac.hp.current>0&&!ac.combat&&own(packet.source_pins,x.owner_path),"Known eligible resting actor and owner required");
+          authority(a,id);const e={...a,...x,id:a.id,event_id:a.event_id,kind:a.kind,basis:a.basis,rule_source:a.rule_source,authorization:a.authorization,player_choice:a.player_choice};
+          let complete=false,progress=r.progress;
+          if(x.rest_kind==="short"){req(M.shortRestEligible({...x.eligibility,actor_id:id,minutes:a.elapsed_minutes}),"Short Rest not qualified");recover(e,id,"short")}
+          else if(x.rest_kind==="overnight"){
+            req(cfg.mode==="weighted_overnight","Weighted overnight module required");const rr=M.restUnits({...x.eligibility,progress});progress=rr.progress;complete=rr.complete;emit(e,["rest",id,"progress"],progress);
+            if(complete)recover(e,id,"long");else if(x.qualifies_short===true){req(M.shortRestEligible({...x.eligibility,actor_id:id,minutes:a.elapsed_minutes,qualifying:true}),"Overnight Short Rest not qualified");recover(e,id,"short")}
+          }else if(x.rest_kind==="long"){req(M.standardLongRestEligible({...x.eligibility,minutes:a.elapsed_minutes,start_hp:ac.hp.current}),"Standard Long Rest not qualified");complete=true;recover(e,id,"long")}
+          else throw Error("Unknown rest type");
+          if(complete){emit(e,["rest",id,"last_full_day"],clock.day);emit(e,["rest",id,"progress"],0)}
+          results.push({id:a.id,actor:id,progress,complete});
+        }
+      }else if(a.kind==="travel_interval"){
+        time(a);req(txt(a.route_basis)&&txt(a.actual_supply_basis)&&state.combat===null,"Actual accepted travel and supplies required");authority(a,profile.player_id);
+        const after=M.dailySupplies(state.supplies,a.consumed);
+        for(const k of ["ration_days","feed_days"])emit(a,["supplies",k],after[k]);
+        if(a.occurrence){const o=a.occurrence,day_face=o.day_ref?take(a,o.day_ref,100,"Day travel occurrence")[0]:null,face=o.ref?take(a,o.ref,100,"Travel occurrence")[0]:null;req(!o.day_ref||rolls.get(o.day_ref).faces.length===1,"Single d100 required");req(!o.ref||rolls.get(o.ref).faces.length===1,"Single d100 required");const checked=M.travelOccurrence({...o,day_face,face});req(checked.occurred!==null&&checked.occurred===o.occurred,"Actual occurrence result mismatch");results.push({id:a.id,occurrence:checked})}else results.push({id:a.id,elapsed_minutes:a.elapsed_minutes});
+      }else if(a.kind==="quest_milestone"){
+        req(txt(a.record_id)&&txt(a.arc)&&["introduced","accepted","progress","declined","deferred","resumed","closed","adjudicated"].includes(a.status)&&["dm","mixed","player_known"].includes(a.visibility)&&txt(a.prior_basis),"Exact quest disposition required");
+        if(["accepted","declined","deferred","resumed"].includes(a.status))authority(a,profile.player_id);
+        if(a.visibility==="player_known")req(txt(a.disclosure),"Actual player disclosure required");
+        const prior=state.domain_facts[a.record_id],before=prior?clone(prior.value):clone(a.before??null);
+        req(!prior||prior.kind==="quest"&&prior.value.arc===a.arc,"Quest identity conflict");const fact={kind:"quest",owner_path:a.owner_path,record_id:a.record_id,event_id:a.event_id,visibility:a.visibility,basis:a.basis,before,value:{arc:a.arc,status:a.status}};
+        if(a.visibility==="player_known")fact.disclosure=a.disclosure;
+        emit(a,["domain_facts",a.record_id],fact);results.push({id:a.id,arc:a.arc,status:a.status});
+      }else throw Error("Unsupported action kind");
+    }
+    return {effects,roll_uses,results};
+  }
+  function opsFromEffects(effects,pins){return effects.map(e=>{const {before,after,...other}=e,o={...other,before,after,source_pin:pins[e.owner_path]};if(typeof before==="number"&&typeof after==="number")o.delta=after-before;return o})}
+  function compose(C,packet,spec){
+    const a=plan(packet,spec.actions,spec.rng_evidence,spec.clock);
+    const entry=C.compose(packet,{...spec,effects:[...a.effects,...(spec.effects||[])],roll_uses:[...a.roll_uses,...(spec.roll_uses||[])]});
+    entry.runtime_v2.action_plan=clone(spec.actions);return entry;
+  }
+  function verify(head,entry,tree){
+    const v=entry.runtime_v2;if(v.action_plan===undefined)return true;
+    const pins=Object.fromEntries(entry.events.flatMap(e=>e.owner_paths).map(p=>[p,tree[p]||null]));
+    const p=plan({state:head.state,source_pins:pins},v.action_plan,entry.rng_evidence,v.clock),expected=opsFromEffects(p.effects,pins);
+    req(eq(expected,v.operations.slice(0,expected.length)),"Executable action effects differ from exact replay");
+    req(eq(p.roll_uses,v.roll_uses.slice(0,p.roll_uses.length)),"Executable action roll accounting differs");
+    const overlap=(a,b)=>a.every((x,i)=>b[i]===x)||b.every((x,i)=>a[i]===x);
+    req(!v.operations.slice(expected.length).some(o=>expected.some(x=>overlap(x.path,o.path))),"Manual operation overlaps executable action effect");
+    return true;
+  }
+  return {plan,compose,verify};
+})(R,M,profile), V=(function createPlayerView(R){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},nn=x=>Number.isSafeInteger(x)&&x>=0,txt=x=>typeof x==="string"&&x.trim().length>0;
+  function project(head,profile,knowledge){
+    req(head.campaign_id===profile.campaign_id&&knowledge?.campaign_id===profile.campaign_id&&knowledge.schema_version===1&&Array.isArray(knowledge.discoveries),"Exact instance player knowledge required");
+    const s=head.state,allowed=profile.player_view_actor_ids;
+    req(Array.isArray(allowed)&&allowed.includes(profile.player_id)&&new Set(allowed).size===allowed.length&&allowed.every(id=>profile.required_actor_ids.includes(id)),"Player view actor allowlist missing");
+    const party=allowed.filter(id=>Object.hasOwn(s.actors,id)).map(id=>{const a=s.actors[id],r=s.rest[id];return {name:a.name,level:nn(a.level)?a.level:null,hp:a.hp?{current:a.hp.current,max:a.hp.max}:null,ac:nn(a.ac)?a.ac:null,purse_cp:id===profile.player_id&&nn(a.purse_cp)?a.purse_cp:null,rest:r?{progress:r.progress,limit:profile.rest_progress_limit}:null,resources:Object.entries(a.resources).filter(([name,p])=>!name.includes("RETIRED")&&nn(p.current)&&nn(p.max)).map(([name,p])=>({name,current:p.current,max:p.max}))}});
+    const places=new Map();
+    for(const d of knowledge.discoveries){req(txt(d.id)&&txt(d.name)&&txt(d.region)&&d.status==="known"&&txt(d.basis)&&!places.has(d.id),"Invalid or repeated known atlas entry");places.set(d.id,{name:d.name,region:d.region})}
+    const quests=[],inventory=[],journal=[],estates=[];
+    for(const f of Object.values(s.domain_facts)){
+      if(f.visibility!=="player_known"||!txt(f.disclosure))continue;
+      const v=f.value||{};
+      if(f.kind==="quest"&&txt(v.arc)&&["introduced","accepted","progress","declined","deferred","resumed","closed","adjudicated"].includes(v.status))quests.push({status:v.status,description:f.disclosure});
+      else if(f.kind==="character_inventory"&&txt(v.item)&&txt(v.holder)&&nn(v.quantity))inventory.push({item:v.item,holder:v.holder,quantity:v.quantity});
+      else if(f.kind==="world"&&v.record_type==="atlas_discovery"&&txt(v.location_id)&&txt(v.name)&&txt(v.region))places.set(v.location_id,{name:v.name,region:v.region});
+      else if(f.kind==="estate")estates.push({description:f.disclosure});
+      else if(["world","communication","relationship","npc_knowledge","adjudicated"].includes(f.kind))journal.push({description:f.disclosure});
+    }
+    return {schema_version:1,campaign_id:profile.campaign_id,revision:head.revision,clock:{day:s.clock.day,minute:s.clock.minute},location:s.scene.location,party,atlas:[...places.values()].sort((a,b)=>a.name.localeCompare(b.name)),quests,inventory,estates,journal,coverage:"Allowlisted current party and explicit player-known facts only. Legacy quest, inventory, estate and journal details not automatically imported. No raw private data or access token."};
+  }
+  return {project};
+})(R), P=(function createProduction(R,S,A,W,profile,N,rules,Actions){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -1150,6 +1301,8 @@
     req(hex(base)&&eq(fingerprint(tree),head.recovery),"Unindexed recovery exists or original changed; reconcile before play");
     const evidence=checkOriginal(entry,head,history,base,tree),v=entry.runtime_v2;
     req(obj(v)&&v.schema_version===1&&v.expected_revision===head.revision&&v.predecessor===head.last_event_id&&obj(v.clock)&&Array.isArray(v.operations)&&Array.isArray(v.dispositions)&&Array.isArray(v.roll_uses),"Missing runtime transaction or stale revision");
+    if(context.effective_ruleset)req(eq(v.ruleset,context.effective_ruleset),"Effective rule version mismatch");
+    if(v.action_plan!==undefined){req(Actions,"Executable action verifier unavailable");Actions.verify(head,entry,tree)}
     checkTime(entry.destination_checkpoint,v.clock);
     req(v.player_decision&&["explicit","standing","none","correction"].includes(v.player_decision.kind)&&txt(v.player_decision.evidence),"Missing player authority evidence");
     const uses=new Set();for(const r of v.roll_uses){req(obj(r)&&evidence.rolls.has(r.ref)&&!uses.has(r.ref)&&evidence.events.has(r.event_id)&&txt(r.calculation)&&txt(r.rule_source),"Raw roll must be accounted exactly once");uses.add(r.ref)}req(uses.size===evidence.rolls.size,"Unaccounted executed dice");
@@ -1176,6 +1329,7 @@
     const h=clone(prepared.next),e=prepared.entry;
     h.turns.push({request_id:e.request_id,path:prepared.path,blob,digest:prepared.digest,source_checkpoint:e.source_checkpoint,destination_checkpoint:e.destination_checkpoint,last_event_id:h.last_event_id,event_ids:e.events.map(x=>x.event_id),npc_review:e.npc_review||null,owner_paths:[...new Set(e.events.flatMap(x=>x.owner_paths))].sort()});
     if(e.runtime_v2.sync_reason)h.turns.at(-1).sync_reason=e.runtime_v2.sync_reason;
+    if(e.runtime_v2.ruleset?.effective_sha256)h.turns.at(-1).effective_rules_sha256=e.runtime_v2.ruleset.effective_sha256;
     h.recovery=fingerprint({...tree,[prepared.path]:blob});validateHead(h);
     return {head:h,tree_elements:[{path:prepared.path,mode:"100644",type:"blob",sha:blob},{path:headPath,mode:"100644",type:"blob",content:json(h)}]};
   }
@@ -1194,7 +1348,7 @@
     return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
   return {profile,rules,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
-})(R,S,A,W,profile,N,rules), L=(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles){
+})(R,S,A,W,profile,N,rules,Y), L=(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles,V){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -1213,7 +1367,7 @@
     }
     req(K&&ruleFiles,"Selected rule loader is missing");
     K.verifyActivation(P.profile,P.rules,ruleFiles,activation,tree.files,transport.hashBlob);
-    const ruleReceipt={id:P.rules.id,selection_pin:tree.files[P.rules.selection_path]};
+    const ruleReceipt=K.effectiveReceipt(P.profile,P.rules,ruleFiles,activation,tree.files,transport.hashBlob,P.hash);
     const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     if(activation.recovery_partition_index===true)H.verifyPartitions(tree.files,P.profile,transport.hashBlob,P.json,h.recovery);
@@ -1222,7 +1376,7 @@
   async function open(transport,branch,requested=[]){
     const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
-    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...requested])];
+    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...P.profile.effective_rule_sources,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
     return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
   }
@@ -1244,7 +1398,7 @@
     return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
   function turnPins(head,entry,tree){
-    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...entry.events.flatMap(e=>e.owner_paths||[])])];
+    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...P.profile.effective_rule_sources,...entry.events.flatMap(e=>e.owner_paths||[])])];
     return Object.fromEntries(paths.map(p=>[p,tree[p]||null]));
   }
   async function commitTurn(transport,branch,entry){
@@ -1273,6 +1427,7 @@
       const paths=[...new Set(reports.map(n=>n?.source_path).filter(Boolean))].filter(p=>!context.evidence_files[p]);
       for(const p of paths)context.evidence_files[p]=await b.read(p);
     }
+    context.effective_ruleset=b.ruleReceipt;
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
     const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
@@ -1372,12 +1527,17 @@
     const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)));
     return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
   }
+  async function playerView(transport,branch){
+    const b=await base(transport,branch,false);req(V&&P.profile.discovery_path,"Player projection is unavailable for this profile");
+    const knowledge=JSON.parse((await b.read(P.profile.discovery_path)).content);
+    return V.project(b.head,P.profile,knowledge);
+  }
   async function commitTurnHot(transport,branch,entry){
     const {head,...receipt}=await commitTurn(transport,branch,entry);
     return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
-})(P,R,A,W,I,C,H,X,K,ruleFiles), T=(function createGitTransport(tools,repo){
+  return {open,openHot,playerView,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
+})(P,R,A,W,I,C,H,X,K,ruleFiles,V), T=(function createGitTransport(tools,repo){
   "use strict";
   const api="https://api.github.com/repos/"+repo;
   const get=async url=>JSON.parse((await tools.mcp__GitHub__fetch({url})).result.content);
@@ -1388,15 +1548,25 @@
     for(let o=0;o<a.length;o+=64){const w=new Uint32Array(80);for(let j=0;j<16;j++)w[j]=(a[o+j*4]<<24|a[o+j*4+1]<<16|a[o+j*4+2]<<8|a[o+j*4+3])>>>0;for(let j=16;j<80;j++)w[j]=rol(w[j-3]^w[j-8]^w[j-14]^w[j-16],1);let [A,B,C,D,E]=H;for(let j=0;j<80;j++){let f,k;if(j<20){f=(B&C)|(~B&D);k=0x5a827999}else if(j<40){f=B^C^D;k=0x6ed9eba1}else if(j<60){f=(B&C)|(B&D)|(C&D);k=0x8f1bbcdc}else{f=B^C^D;k=0xca62c1d6}const t=(rol(A,5)+f+E+k+w[j])>>>0;E=D;D=C;C=rol(B,30);B=A;A=t}H=H.map((h,i)=>(h+[A,B,C,D,E][i])>>>0)}
     return H.map(h=>h.toString(16).padStart(8,"0")).join("");
   }
+  // Cache immutable objects only, never a moving branch ref. Failed requests are
+  // evicted. A fresh process safely falls back to the full authoritative reads.
+  const trees=new Map(),files=new Map();
+  function memo(cache,key,limit,read){
+    if(cache.has(key))return cache.get(key);
+    const pending=Promise.resolve().then(read);cache.set(key,pending);
+    pending.catch(()=>{if(cache.get(key)===pending)cache.delete(key)});
+    while(cache.size>limit)cache.delete(cache.keys().next().value);
+    return pending;
+  }
   return {
     hashBlob,
     readRef:async b=>(await get(api+"/git/ref/heads/"+b)).object.sha,
-    readTree:async commit=>{const c=await get(api+"/git/commits/"+commit),t=await get(api+"/git/trees/"+c.tree.sha+"?recursive=1");if(t.truncated)throw Error("Incomplete tree");return {sha:c.tree.sha,files:Object.fromEntries(t.tree.filter(x=>x.type==="blob").map(x=>[x.path,x.sha]))}},
-    readFile:async (path,ref)=>(await tools.mcp__GitHub__fetch_file({repository_full_name:repo,path,ref})).result,
+    readTree:async commit=>{if(!/^[a-f0-9]{40}$/.test(commit))throw Error("Exact commit required");const x=await memo(trees,commit,4,async()=>{const c=await get(api+"/git/commits/"+commit),t=await get(api+"/git/trees/"+c.tree.sha+"?recursive=1");if(t.truncated)throw Error("Incomplete tree");return {sha:c.tree.sha,files:Object.fromEntries(t.tree.filter(x=>x.type==="blob").map(x=>[x.path,x.sha]))}});return {sha:x.sha,files:{...x.files}}},
+    readFile:async (path,ref)=>{const load=async()=>(await tools.mcp__GitHub__fetch_file({repository_full_name:repo,path,ref})).result;if(!/^[a-f0-9]{40}$/.test(ref))return load();const f=await memo(files,ref+"\u0000"+path,48,load);return {...f}},
     createTree:async (base,els)=>(await tools.mcp__GitHub__create_tree({repository_full_name:repo,base_tree_sha:base,tree_elements:els})).result.sha,
     createCommit:async (parent,tree,message)=>(await tools.mcp__GitHub__create_commit({repository_full_name:repo,parent_sha:parent,tree_sha:tree,message})).result.sha,
     updateRef:async (b,base,sha)=>(await tools.mcp__GitHub__update_ref({repository_full_name:repo,branch_name:b,sha,expected_sha:base,force:false})).result.success
   }
 })(tools,repo);
-  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),newsChannels:({expectedRevision,expectedCheckpoint,regions=[]},branch="main")=>L.newsChannels(T,branch,expectedRevision,expectedCheckpoint,regions),catalogue:({kind,scope={},expectedRevision,expectedCheckpoint},branch="main")=>L.catalogue(T,branch,kind,scope,expectedRevision,expectedCheckpoint),interfaces:()=>({...X.describe(profile),ruleset:K.describe(rules)}),ruleset:()=>K.describe(rules),mechanics:M,information:F,composeTurn:C.compose,commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),queuePendingProjection:(branch="main")=>L.queueBoundary(T,branch,null,"chat_handoff"),projectionStatus:(branch="main")=>L.projectionStatus(T,branch),historyPage:({after=0,limit=profile.history_page_size}={},branch="main")=>L.historyPage(T,branch,after,limit),planHistorySegments:(branch="main")=>L.planHistorySegments(T,branch),sealHistorySegments:(branch="main")=>L.sealHistorySegments(T,branch),compactHistory:(branch="main")=>L.compactHistory(T,branch),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
+  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),playerView:(branch="main")=>L.playerView(T,branch),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),newsChannels:({expectedRevision,expectedCheckpoint,regions=[]},branch="main")=>L.newsChannels(T,branch,expectedRevision,expectedCheckpoint,regions),catalogue:({kind,scope={},expectedRevision,expectedCheckpoint},branch="main")=>L.catalogue(T,branch,kind,scope,expectedRevision,expectedCheckpoint),interfaces:()=>({...X.describe(profile),ruleset:K.describe(rules)}),ruleset:()=>K.describe(rules),mechanics:M,information:F,planActions:Y.plan,composeActions:(packet,spec)=>Y.compose(C,packet,spec),composeTurn:C.compose,commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),queuePendingProjection:(branch="main")=>L.queueBoundary(T,branch,null,"chat_handoff"),projectionStatus:(branch="main")=>L.projectionStatus(T,branch),historyPage:({after=0,limit=profile.history_page_size}={},branch="main")=>L.historyPage(T,branch,after,limit),planHistorySegments:(branch="main")=>L.planHistorySegments(T,branch),sealHistorySegments:(branch="main")=>L.sealHistorySegments(T,branch),compactHistory:(branch="main")=>L.compactHistory(T,branch),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
 })
