@@ -52,6 +52,7 @@
     req(obj(h)&&h.schema_version===2&&["active","fixture"].includes(h.mode)&&h.campaign_id==="valenthia"&&nn(h.revision)&&id(h.checkpoint)&&id(h.last_event_id)&&hex(h.baseline_commit)&&txt(h.baseline_checkpoint),"Invalid production head");
     validateState(h.state);checkTime(h.checkpoint,h.state.clock);
     req(obj(h.scheme_pins)&&schemePaths.every(p=>hex(h.scheme_pins[p])),"Missing scheme owner pins");
+    req(obj(h.baseline_sources)&&Object.values(h.baseline_sources).every(hex),"Missing pinned historical source locators");
     req(obj(h.recovery)&&nn(h.recovery.count)&&/^[a-f0-9]{64}$/.test(h.recovery.sha256),"Missing recovery fingerprint");
     req(Array.isArray(h.turns)&&Array.isArray(h.new_event_ids)&&Array.isArray(h.new_rng_batch_ids)&&new Set(h.new_event_ids).size===h.new_event_ids.length&&new Set(h.new_rng_batch_ids).size===h.new_rng_batch_ids.length,"Invalid live event indexes");
     let cp=h.baseline_checkpoint;const requests=new Set();
@@ -63,12 +64,13 @@
   }
   function validateHistory(history,h){
     req(history.schema_version===1&&history.checkpoint===h.baseline_checkpoint&&hex(history.source_commit)&&history.source_commit===h.baseline_commit&&Array.isArray(history.events)&&Array.isArray(history.requests)&&Array.isArray(history.rng_batches),"Wrong historical guard");
-    req(history.recovery.count<=h.recovery.count,"Recovery count below baseline");
+    req(history.recovery.count+h.revision===h.recovery.count&&Array.isArray(history.accepted_interval_paths),"Recovery count/guard mismatch");
     req([history.events,history.requests,history.rng_batches].every(a=>new Set(a).size===a.length),"Duplicate historical guard IDs");
     return history;
   }
   function checkOriginal(entry,head,history,base,tree){
     req(obj(entry)&&entry.schema_version===1&&entry.mode==="accepted_play"&&entry.base_commit===base,"Original mode/base mismatch");
+    if(head.mode==="active")req(entry.runtime_v2?.fixture!==true,"Synthetic fixture prohibited in production");
     const path=chunkPath(entry);req(!own(tree,path),"Original path exists; retry exact bytes only");
     req(entry.source_checkpoint===head.checkpoint&&id(entry.destination_checkpoint)&&entry.destination_checkpoint!==head.checkpoint&&txt(entry.source_evidence)&&txt(entry.pending_action),"Original exact checkpoint/evidence missing");
     req(!history.requests.includes(entry.request_id)&&!head.turns.some(x=>x.request_id===entry.request_id),"Duplicate recovery ID");
@@ -121,6 +123,12 @@
       req(!(op.path[0]==="actors"&&op.path.length===2),"Do not replace/delete V actor record");
     }
     if(op.path[0]==="actors"&&op.path.length===2&&exists&&op.op==="set")throw Error("Update existing actor fields, not whole actor");
+    if(op.path[0]==="actors"&&op.path.length>2){
+      const field=op.path[2];
+      req(!["controller","name"].includes(field)||op.authorization.kind==="explicit_correction","Actor identity is not a gameplay counter");
+      if(field==="resources"&&op.path.length===3)throw Error("Update individual resource pools");
+      if(field==="hp"&&op.path.length===3&&op.op==="set"&&op.before!==null&&op.after!==null)throw Error("Update numeric HP fields individually");
+    }
     if(op.op==="add"){req(!exists&&op.before===null&&own(op,"after"),"Addition before mismatch");p[k]=clone(op.after)}
     else{req(exists&&own(op,"before")&&eq(p[k],op.before),"Before mismatch at "+op.path.join("/"));
       if(op.op==="remove"){req(op.after===null,"Removal must specify null");delete p[k]}
@@ -194,6 +202,11 @@
     req(v.player_decision&&["explicit","standing","none","correction"].includes(v.player_decision.kind)&&txt(v.player_decision.evidence),"Missing player authority evidence");
     const uses=new Set();for(const r of v.roll_uses){req(obj(r)&&evidence.rolls.has(r.ref)&&!uses.has(r.ref)&&evidence.events.has(r.event_id)&&txt(r.calculation)&&txt(r.rule_source),"Raw roll must be accounted exactly once");uses.add(r.ref)}req(uses.size===evidence.rolls.size,"Unaccounted executed dice");
     const covered=new Set(v.operations.map(o=>o.event_id));for(const d of v.dispositions){req(evidence.events.has(d.event_id)&&txt(d.reason)&&!covered.has(d.event_id),"Invalid or duplicate narrative-only disposition");covered.add(d.event_id)}req(covered.size===evidence.events.size&&[...evidence.events.keys()].every(k=>covered.has(k)),"Missing accepted-event state disposition");
+    req(Array.isArray(v.owner_dispositions),"Every affected legacy owner needs explicit projection treatment");
+    const ownerKey=(eid,path)=>eid+"\u0000"+path,ownerCovered=new Set(v.operations.map(o=>ownerKey(o.event_id,o.owner_path)));
+    for(const c of entry.npc_review?.checks||[]){if(c.event_id&&evidence.events.has(c.event_id)){const row=head.state.schemes[c.scheme];if(row)ownerCovered.add(ownerKey(c.event_id,row.owner_path))}}
+    for(const d of v.owner_dispositions){const ev=evidence.events.get(d.event_id);req(ev&&ev.owner_paths.includes(d.owner_path)&&txt(d.reason)&&["narrative","reference_only","projection_from_head"].includes(d.kind),"Invalid owner disposition");const k=ownerKey(d.event_id,d.owner_path);req(!ownerCovered.has(k),"Duplicate owner disposition");ownerCovered.add(k)}
+    for(const e of evidence.events.values())for(const path of e.owner_paths)req(ownerCovered.has(ownerKey(e.event_id,path)),"Missing explicit state/projection effect for "+path);
     const next=clone(head);
     if(stamp(v.clock)!==stamp(head.state.clock)||entry.npc_review){const source=schemeSnapshot(head,tree,context);next.state.schemes=source.schemes;next.scheme_pins=source.pins}
     reviewWorld(next.state,entry,evidence.events,tree,context,history,head);
