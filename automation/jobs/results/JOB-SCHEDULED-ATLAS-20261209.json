@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-ATLAS-20261209",
+  "lane": "atlas",
+  "mode": "scheduled",
+  "pr_number": 63,
+  "request_sha": "a5c8e4f7b43331f3b00476108429fbd1da95e465",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr63-ce4faad8",
+  "claim_expires_at": "2026-12-09T20:50:50.007Z",
+  "started_at": "2026-12-09T20:21:50.007Z",
+  "advances_gameplay": false,
+  "phase_commits": {},
+  "summary": "Authenticated marker-only atlas transport; verifying current saved master, published Site and eligible atlas deltas."
+}
