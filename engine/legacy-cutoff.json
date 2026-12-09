@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request_id": "PLAY-D325-462-ACCEPTED-RECONCILIATION-001",
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "last_recovery_id": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+  "verified_commit": "e9ae19ff5b76855e9dcc87e10b751a5f59288fb1",
+  "receipt_path": "automation/handoffs/play-sync/results/PLAY-D325-462-ACCEPTED-RECONCILIATION-001.json",
+  "receipt_blob": "54d1f533a1ec1849031a919c9eba7430cb4808ff",
+  "index_path": "archive/continuity/accepted-d325-d462/index.json",
+  "index_blob": "c68a82d2ecb84aed7c1499417107c798489b04de",
+  "boundary_path": "archive/continuity/accepted-d325-d462/boundary.json",
+  "boundary_blob": "aacd9d83bf08bf9c92c85586367e01eabccc5b64",
+  "original_path": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+  "original_blob": "5f53f74d71971cdbe6afa64948a016187ced554d"
+}

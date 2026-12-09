@@ -124,8 +124,14 @@ def submit(api,source_commit,expected_marker=None):
     old=[p for p in prs if p.get("title")=="[CAMPAIGN-SYNC] "+rid]
     if old:return {"status":"existing_pr","request_id":rid,"url":old[0]["html_url"]}
     previous,supersessions=priors(api,prs)
-    request=build(journal,rid,source_commit,previous,supersessions)
-    if not verify(journal,request,previous,supersessions):
+    cutoff=None
+    if any("runtime_v2" in e for e in journal["entries"]):
+        from automation.runtime_cutoff import PATH,verify_anchor
+        raw=file(api,PATH,source_commit)
+        if raw is None:raise ValueError("Runtime cutoff anchor missing")
+        cutoff=verify_anchor(json.loads(raw),lambda p:file(api,p,source_commit).encode("utf-8"))
+    request=build(journal,rid,source_commit,previous,supersessions,cutoff=cutoff)
+    if not verify(journal,request,previous,supersessions,cutoff=cutoff):
         raise ValueError("Pinned journal round trip failed")
     branch="campaign-sync/"+rid.lower()
     path=f"{REQUESTS}/{rid}.json"

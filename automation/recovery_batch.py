@@ -51,8 +51,16 @@ def reconcile_supersessions(requests, supersessions, replacement=None):
     return [r for r in requests if r['request_id'] not in retired]
 
 
-def build(journal, request_id, journal_commit, prior_requests, supersessions=None):
+def build(journal, request_id, journal_commit, prior_requests, supersessions=None, cutoff=None):
     check(journal)
+    runtime=any('runtime_v2' in entry for entry in journal['entries'])
+    if runtime and cutoff is None:
+        from automation.runtime_cutoff import load_local
+        cutoff=load_local()
+    if runtime and (not isinstance(cutoff,dict) or cutoff.get('schema_version')!=1):
+        raise ValueError('Verified runtime cutoff required')
+    if not runtime and cutoff is not None:
+        raise ValueError('Runtime cutoff not valid for legacy journal')
     if not re.fullmatch('[0-9a-f]{40}', journal_commit):
         raise ValueError('journal commit must be an exact SHA')
     if not isinstance(prior_requests, list):
@@ -131,6 +139,9 @@ def build(journal, request_id, journal_commit, prior_requests, supersessions=Non
                 dependencies.add(historical_recoveries[dep])
             elif dep in prior_ids:
                 dependencies.add(dep)
+            elif runtime and i==0 and dep==cutoff['last_recovery_id'] and entry['source_checkpoint']==cutoff['checkpoint']:
+                # The manual Day462 reconciliation is a verified receipt, not an invented prior PR.
+                dependencies.add(cutoff['request_id'])
             else:
                 raise ValueError('unresolved dependency: ' + dep)
         seen.add(entry['request_id'])
@@ -144,6 +155,9 @@ def build(journal, request_id, journal_commit, prior_requests, supersessions=Non
         recovery_entries={e['request_id']: digest(e) for e in selected},
         journal_source=dict(commit=journal_commit, path=PATH, digest=digest(journal)),
         prior_request_ids=sorted(prior_ids))
+    if runtime:
+        result['runtime_cutoff']=copy.deepcopy(cutoff)
+        result['runtime_turns']={e['request_id']:copy.deepcopy(e['runtime_v2']) for e in selected if 'runtime_v2' in e}
     reviews = {e['request_id']: copy.deepcopy(e['npc_review']) for e in selected if 'npc_review' in e}
     if reviews:
         result['npc_reviews'] = reviews
@@ -162,12 +176,12 @@ def build(journal, request_id, journal_commit, prior_requests, supersessions=Non
     return result
 
 
-def verify(journal, request, prior_requests, supersessions=None):
+def verify(journal, request, prior_requests, supersessions=None, cutoff=None):
     source = request.get('journal_source', {})
     if source.get('path') != PATH or source.get('digest') != digest(journal):
         raise ValueError('pinned journal snapshot mismatch')
     prior_requests = reconcile_supersessions(prior_requests, supersessions, request)
-    rebuilt = build(journal, request['request_id'], source.get('commit', ''), prior_requests)
+    rebuilt = build(journal, request['request_id'], source.get('commit', ''), prior_requests, cutoff=cutoff)
     if rebuilt != request:
         raise ValueError('request differs from journal-derived batch')
     return True
