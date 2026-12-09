@@ -5,10 +5,112 @@
   "mode": "manual",
   "pr_number": 58,
   "request_sha": "bab830fb90d653ae06923eea4a66a34387b9bb90",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "pr58-100f2858-f37e-11f1-91f9-d0d9a71813fa",
   "started_at": "2026-12-09T03:11:17Z",
-  "claim_expires_at": "2026-12-09T03:36:17.000Z",
-  "summary": "Validated estate job transport and activation; reviewing exact accepted cutoff and owning ledgers."
+  "claim_expires_at": "2026-12-09T03:13:07Z",
+  "summary": "Bounded estate pass found no newly eligible posting at the unchanged Day462 11:00 cutoff. All seven current coverage/balance summaries match fresh ledger replay, 69 indexed open orders resolve to terms/responsible owner/next action, and latest morning-work limits distinguish later shifts and nights. No additional closed-day accruals or closed-period tax adjustments. Existing conditional work remains open; this receipt completes only this unchanged-cutoff pass.",
+  "completed_at": "2026-12-09T03:13:07Z",
+  "tested_commit": "06c39eeae8f1255b71019e8c983c3ff1f89abd8d",
+  "tested_sha": "06c39eeae8f1255b71019e8c983c3ff1f89abd8d",
+  "final_source_ref": "335344788ad5b67ef0c756f7c41c6a6d0512be5b",
+  "phase_commits": {
+    "claim": "335344788ad5b67ef0c756f7c41c6a6d0512be5b"
+  },
+  "commands": [
+    {
+      "command": "activation-pinned connector openHot('main')",
+      "result": "Executed at intake and completion; same revision 0/current blob/checkpoint; zero pending effects."
+    },
+    {
+      "command": "python3 automation/blackthorn_operations.py",
+      "result": "PASS; 1716 events; no findings."
+    },
+    {
+      "command": "python3 automation/estate_ledger.py",
+      "result": "PASS; 8935 unique events; no findings; seven accounts."
+    },
+    {
+      "command": "python3 automation/routine_accruals.py --closed-through-day 461",
+      "result": "PASS; 0 proposed events; 0 conflicts; preview only."
+    },
+    {
+      "command": "python3 automation/blackthorn_tax.py --closed-through-day 461",
+      "result": "PASS; three closed-period assessment deltas 0.00; current open period remains open; no apply."
+    },
+    {
+      "command": "python3 automation/estate_audit.py",
+      "result": "Historical snapshot reconciliation PASS. Generated report retains old schedule due rows; these are not new economic events or permission to replay settled activity."
+    },
+    {
+      "command": "python3 -m unittest automation.test_estate_ledger -v",
+      "result": "22 tests passed; synthetic implementation checks, not new campaign outcomes."
+    },
+    {
+      "command": "python3 inline coverage/order/source assertions",
+      "result": "Seven balances/cutoffs match replay; 69 order IDs resolve with owner and next action; no tracked owner changes. Final GitHub tree pins match tested owners."
+    }
+  ],
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only": true,
+    "request_marker_match": true,
+    "definition_pin_match": true,
+    "production_enabled": true,
+    "lane_enabled": true,
+    "activation_smoke_verified": true,
+    "writer_observed": "IDLE; no owner lease needed for read-only validation and own central receipt",
+    "source_pins_unchanged": true
+  },
+  "source_shas": {
+    "automation/jobs/definitions/estates.md": "839be88d20ad5f2412e92fd4e9111d8fa97e0a9f",
+    "campaign/continuity/campaign-state.md": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "data/estate/blackthorn-operations-events.csv": "f5971a0d605c9e7ac11ecfaaf2d3b01893a3e98a",
+    "data/estate/events.csv": "6b6a304dac25711991d7fdd8ba9c58048b6ee0e7",
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a"
+  },
+  "owner_refs": [
+    "data/estate/events.csv",
+    "data/estate/blackthorn-operations-events.csv",
+    "data/estate/operational-checkpoint.csv",
+    "data/estate/routine-accrual-meta.json",
+    "campaigns/valenthia/live/current.json",
+    "campaign/continuity/campaign-state.md",
+    "automation/jobs/definitions/estates.md",
+    "campaign/continuity/rules-estate-economy.md"
+  ],
+  "coverage": {
+    "full_close": 461,
+    "partial_day": 462,
+    "through_time": "11:00",
+    "registered_accounts": 7,
+    "indexed_open_orders": 69,
+    "new_contacts": 0,
+    "new_jobs": 0,
+    "new_transactions": 0,
+    "no_future_day_posted": true
+  },
+  "handoff_review": {
+    "oldest_partial_requests": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "disposition": "Original receipts and dependencies preserved: next in-world contact/work lies beyond current cutoff or requires changed authority. No changed outcome to post.",
+    "other_requests": "Shared-fund request is complete; priority-inspection partial still depends on the original successor scope. No duplicate processing."
+  },
+  "limitations": [
+    "This is current-cutoff verification, not completion of ongoing estate mandates or future orders.",
+    "Historical snapshot schedule warnings were not converted into duplicate payments or blanket historical completion.",
+    "Migration backlog and unavailable historical inputs retain existing status; implementation tests do not prove every historical dependency."
+  ],
+  "changed_owner_paths": [],
+  "advances_gameplay": false,
+  "blocker": null,
+  "next_trigger": "A newly authorized job after accepted campaign time advances or relevant source evidence/prerequisite changes; preserve original stable IDs and settled outcomes."
 }
