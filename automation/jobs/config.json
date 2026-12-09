@@ -29,5 +29,7 @@
       "hour": 7,
       "minute": 0
     }
-  }
+  },
+  "instance_registry": "campaigns/instance-registry.json",
+  "campaign_id": "valenthia"
 }

@@ -40,7 +40,7 @@ jobs:
       - name: Test scheduler and activation safeguards
         run: |
           python3 -m py_compile automation/campaign_jobs.py
-          python3 -m unittest automation.test_campaign_jobs -v
+          python3 -m unittest automation.test_campaign_jobs automation.test_instance_jobs -v
       - name: Dispatch at most one trusted request
         env:
           GITHUB_TOKEN: ${{ secrets.CAMPAIGN_SYNC_TOKEN || secrets.CAMPAIGN_REPAIR_TOKEN || github.token }}

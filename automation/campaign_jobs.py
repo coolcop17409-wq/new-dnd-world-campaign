@@ -10,6 +10,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from automation.instance_jobs import route as instance_route
 
 ROOT = "automation/jobs"
 REPO = "coolcop17409-wq/new-dnd-world-campaign"
@@ -52,6 +53,8 @@ def config(api):
             or not isinstance(cfg.get("production_enabled"), bool)):
         raise ValueError("invalid campaign job configuration")
     ZoneInfo(cfg["timezone"])
+    if "instance_registry" in cfg and (cfg["instance_registry"] != "campaigns/instance-registry.json" or cfg.get("campaign_id") != "valenthia"):
+        raise ValueError("existing scheduler must use registered production campaign")
     for lane, entry in cfg["jobs"].items():
         if not isinstance(entry.get("enabled"), bool) or type(entry.get("hour")) is not int or not 0 <= entry["hour"] <= 23 or entry.get("minute") != 0:
             raise ValueError("invalid hourly job schedule: " + lane)
@@ -80,12 +83,14 @@ def due_ids(cfg, now, not_before=None):
             yield lane, f"JOB-SCHEDULED-{lane.upper()}-{local:%Y%m%d}"
 
 def command(value, expected_id, cfg):
-    allowed = {"schema_version", "id", "lane", "retry_of", "advances_gameplay"}
+    allowed = {"schema_version", "id", "lane", "retry_of", "advances_gameplay", "campaign_id"}
     if (not isinstance(value, dict) or set(value) - allowed or value.get("schema_version") != 1
             or value.get("id") != expected_id or value.get("advances_gameplay") is not False):
         raise ValueError("invalid manual command")
     request_path(expected_id)
     lane = value.get("lane")
+    if value.get("campaign_id", cfg.get("campaign_id", "valenthia")) != cfg.get("campaign_id", "valenthia"):
+        raise ValueError("manual command targets an unported campaign")
     if lane == "smoke":
         if expected_id != cfg["activation_receipt"] or value.get("retry_of"):
             raise ValueError("smoke must match configured activation ID")
@@ -189,9 +194,19 @@ def queue(api, cfg, lane, rid, mode, retry_of=None, now=None):
         else:
             doc["definition_path"] = definition(lane)
             doc["definition_sha"] = api.get_file(definition(lane), base)["sha"]
+            if cfg.get("instance_registry"):
+                registry, registry_pin = load(api, cfg["instance_registry"], base)
+                doc["instance_route"] = instance_route(registry, cfg["campaign_id"], lane, lambda path: load(api, path, base))
+                doc["instance_route"]["registry_blob"] = registry_pin
         req_sha = stable_create(api, path, doc, f"Queue campaign job {rid}")
     if not req_sha:
         raise ValueError("missing request blob")
+    if doc.get("instance_route"):
+        registry, registry_pin = load(api, cfg["instance_registry"])
+        expected_route = instance_route(registry, cfg["campaign_id"], lane, lambda path: load(api, path))
+        expected_route["registry_blob"] = registry_pin
+        if doc["instance_route"] != expected_route:
+            raise ValueError("instance route changed before dispatch; inspect and explicitly retry")
     if lane != "smoke" and api.get_file(definition(lane))["sha"] != doc["definition_sha"]:
         raise ValueError("definition changed before dispatch; inspect and explicitly retry")
     branch = "campaign-job/" + rid.lower()
