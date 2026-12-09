@@ -5,10 +5,95 @@
   "mode": "manual",
   "pr_number": 57,
   "request_sha": "70a65da2084f491c71346c3b0837791d3e397fd3",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "pr57-82b27f4a-f36f-11f1-8004-f926edcd45c8",
   "started_at": "2026-12-09T01:27:47.000Z",
-  "claim_expires_at": "2026-12-09T01:52:47.000Z",
-  "summary": "Validated same-repository marker-only transport, exact definition pin, production activation and idle cooperative writer; performing bounded atlas verification."
+  "claim_expires_at": "2026-12-09T01:30:57Z",
+  "summary": "Bounded atlas verification completed for accessible master and trusted runtime. Master v69 bytes and original base are intact; 329 unique names match runtime atlas index; no missing parents or parent cycles. Atlas handoff queue has one completed request and no pending request. Historical public queue effects have matching prior acknowledgements. No new surveyed regional geometry or arrival established by latest play. Full atlas pass remains partial because three designated derivative records are unavailable; no new edition published.",
+  "completed_at": "2026-12-09T01:30:57Z",
+  "tested_commit": "a399e48a75a31f858a08ba0588fecdd872413467",
+  "tested_sha": "a399e48a75a31f858a08ba0588fecdd872413467",
+  "phase_commits": {
+    "claim": "8e7f1892b58c1b8f550413f61dfee142eb2faab7"
+  },
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only_diff": true,
+    "request_blob_matches": true,
+    "definition_pin_matches": true,
+    "production_and_lane_enabled": true,
+    "activation_smoke_verified": true,
+    "cooperative_writer_observed": "IDLE; no owner batch acquired because no owner writes",
+    "runtime_openHot": "passed against activation-pinned connector",
+    "runtime_ref": "8e7f1892b58c1b8f550413f61dfee142eb2faab7",
+    "revision": 0,
+    "pending_projection_count": 0,
+    "checkpoint_and_current_unchanged_on_final_readback": true,
+    "master_sha256": "a2b654652c5dec074deea92a6100bd98690529496f8d4788b298f0c5afecb490",
+    "master_version": 69,
+    "base_sha256": "5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767",
+    "base_dimensions": [
+      1774,
+      887
+    ],
+    "place_count": 329,
+    "unique_names_and_parent_graph": true,
+    "runtime_atlas_names_exact_match": true,
+    "visual_browser_regression": "not performed; no output edits; unavailable derivatives not verified"
+  },
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_campaign_jobs -v",
+      "exit_code": 0,
+      "result": "6 tests passed"
+    },
+    {
+      "command": "node engine/test-roadmap.mjs",
+      "exit_code": 0,
+      "result": "7 roadmap tests and 51 mechanics assertions passed; synthetic fixtures only; actual_gameplay_advanced=false"
+    },
+    {
+      "command": "activation-pinned connector openHot('main') through GitHub connector",
+      "result": "revision 0, exact Day462 checkpoint, pending_count 0, recovery checks succeeded"
+    },
+    {
+      "command": "python3 inline HTML JSON/base64 integrity and index assertions",
+      "exit_code": 0,
+      "result": "Exact master SHA256, embedded official base SHA256 and 1774x887 dimensions; 329 unique names, valid acyclic parent graph, exact atlas-index lookup names"
+    }
+  ],
+  "source_shas": {
+    "definition": "299397d128941192cbe06e6f32e2687d9aeb9a37",
+    "config": "7123db61a2aace818687f34993ef6bdda560be1f",
+    "activation": "08fd9a18de4871e810476d3fb5042366a9457e15",
+    "connector": "9aa4e810ffde5ded347dd1938d5fc112a3ce6556",
+    "live_current": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "owner_checkpoint": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "latest_original": "5f53f74d71971cdbe6afa64948a016187ced554d",
+    "geography": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d"
+  },
+  "owner_refs": [
+    "assets/README.md",
+    "content/atlas-index.json",
+    "world/politics/geography-seats.md",
+    "campaigns/valenthia/live/current.json",
+    "campaign/continuity/campaign-state.md",
+    "archive/continuity/readme-day244-246-receipts-before-fastplay-repair.md",
+    "automation/handoffs/results/atlas/HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001.json",
+    "libfile_70639e30a8e88191893e8c0afca5ed4b v69"
+  ],
+  "coverage": {
+    "published_day": 454,
+    "reviewed_latest_scene_day": 462,
+    "new_edition": false,
+    "temporary_trail_obstructions": "Retained in accepted-play owners; no permanent alignment or safety claim added.",
+    "held_private_effects": "Existing undelivered estate and private-shop disclosures remain with their owning records; no knowledge release or blanket ACK."
+  },
+  "changed_owner_paths": [],
+  "advances_gameplay": false,
+  "blocker": "Library read reports designated SVG libfile_9b506d61a5208191aaa86f32100ecfe0, transparent PNG libfile_cb3bd386e910819187a767f1b4b6ee7a and preview libfile_58d6beffe2c481918bffb5c188806a48 not visible. Title rediscovery returned only the master. Independent derivative inspection/render comparison and outstanding publication cannot be completed. No replacement identities authorized.",
+  "next_trigger": "Original derivative records become accessible or owner authorizes exact replacement identities; explicit retry/resume must reference this receipt and preserve verified progress."
 }
