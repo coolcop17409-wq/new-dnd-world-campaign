@@ -5,10 +5,145 @@
   "mode": "scheduled",
   "pr_number": 64,
   "request_sha": "8d9e9845f07dc720cd370373ccdeeab092f5b580",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr64-9b482baa",
   "started_at": "2026-12-09T22:15:24.509Z",
-  "claim_expires_at": "2026-12-09T22:40:24.510Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-09T22:17:47.762Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-09T22:17:47.762Z",
+  "tested_sha": "dc39e74db48efc77c74c92cc64b9d104dc1b6d1d",
+  "tested_commit": "dc39e74db48efc77c74c92cc64b9d104dc1b6d1d",
+  "commands": [
+    {
+      "command": "python automation/blackthorn_operations.py",
+      "exit_code": 0,
+      "output_sha256": "32649599b9fb6d2f73c93db2072371799b91587efc5d4f045431ce5353002cdc",
+      "result": {
+        "status": "PASS",
+        "event_count": 1716,
+        "findings": []
+      }
+    },
+    {
+      "command": "python automation/estate_ledger.py",
+      "exit_code": 0,
+      "output_sha256": "b7762a887a158c6ea55615b98be8f7ac470d748eb16027eb150379ce72e538e3",
+      "result": {
+        "status": "PASS",
+        "event_count": 8935,
+        "findings": []
+      }
+    },
+    {
+      "command": "python automation/blackthorn_tax.py",
+      "exit_code": 0,
+      "output_sha256": "e87ee44f99f94ac8e64a91da64faefaf31252c80e1ac42df243ee30b5dedfeee",
+      "result": {
+        "status": "PASS",
+        "posted_count": 0
+      }
+    },
+    {
+      "command": "python automation/estate_audit.py",
+      "exit_code": 0,
+      "output_sha256": "e29a6038f6c1260db020376af1a094a6cbcef163eb1565de9e9a5fc529f64340",
+      "result": {
+        "output": "Wrote /tmp/estates64/reports/estate-review.md"
+      }
+    },
+    {
+      "command": "python automation/tracker_validate.py",
+      "exit_code": 0,
+      "output_sha256": "fad86dbee21fb0d4afb035eb48c91f3d63adc693651cbe80e34f676a6e9b4df0",
+      "result": {
+        "status": "PASS",
+        "findings": []
+      }
+    },
+    {
+      "command": "python automation/routine_accruals.py --closed-through-day 461",
+      "exit_code": 0,
+      "output_sha256": "abe8647fca307d783513c1a4acf8297aa0dfae2310a0705418710f2410caf8b6",
+      "result": {
+        "status": "PASS",
+        "event_count": 0,
+        "conflicts": [],
+        "last_closed_day": 461,
+        "closed_through_day": 461
+      }
+    }
+  ],
+  "phase_commits": {
+    "claim": "10adc530f6ff0120100fc46e4a93313e6298b026"
+  },
+  "summary": "Bounded estates pass verified existing coverage for seven accounts through Day461 close and Day462 11:00. All 69 current open-order references resolve. No newly elapsed interval or unposted eligible transaction was found. Existing partial handoffs retain their original evidence and future/authority dependencies. No owner, gameplay, time, cash, stock or draw changes.",
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "request": "8d9e9845f07dc720cd370373ccdeeab092f5b580",
+    "definition": "839be88d20ad5f2412e92fd4e9111d8fa97e0a9f",
+    "config": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "activation_smoke": "fc3b3ea7cbaabc00166a58fbdb0aa5d940764369",
+    "live_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "writer": "941d28cc8c771a6e116cefd0d973984b05c7ef38"
+  },
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "marker_request_sha_matches": true,
+    "definition_pin_matches": true,
+    "instance_route_verified": true,
+    "production_activation_verified": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_claim": true,
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE at start and finish; no owner mutation batch needed",
+    "live_revision": 0,
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "pending_accepted_facts": 0,
+    "live_head_unchanged": true,
+    "closed_day": 461,
+    "partial_day": 462,
+    "partial_minute": 660,
+    "estate_accounts": 7,
+    "open_order_references": 69,
+    "missing_order_references": 0
+  },
+  "owner_refs": [
+    "data/estate/README.md",
+    "data/estate/operational-checkpoint.csv#D462-1100-FIELD-DESK",
+    "data/estate/operational-checkpoint.csv#D462-EST-PORTFOLIO",
+    "data/estate/routine-accrual-meta.json",
+    "data/estate/events.csv",
+    "data/estate/blackthorn-operations-events.csv",
+    "reports/estate-ledger.json",
+    "reports/blackthorn-operations.json"
+  ],
+  "handoffs": {
+    "reviewed": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "preserved_terminal": [
+      "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001"
+    ],
+    "related_preserved": [
+      "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+    ],
+    "outcome": "No new eligible step at this cutoff. Existing partial statuses are not completed or replayed."
+  },
+  "limitations": [
+    "The historical-snapshot estate audit still lists old schedule targets. Its report is not an instruction to repeat payments or settled work; current journals and dated coverage remain authoritative. No blanket historical audit completion is claimed.",
+    "Existing future and authority-dependent operations remain open under their existing owners. No downstream handoff ACK or in-world delivery was invented.",
+    "Local generated verification reports were not published because no owning data changed."
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Latest accepted campaign time moves beyond Day462 11:00, or a supported change to existing operational prerequisites. Preserve current order dates, original outcomes and partial handoff dependencies."
 }
