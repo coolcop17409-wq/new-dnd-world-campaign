@@ -1,0 +1,33 @@
+{
+  "status": "ACTIVATED_CONFIGURATION_PENDING_POST_ACTIVATION_READBACK",
+  "scope": "source_backed_operational_runtime",
+  "verified_predeployment_commit": "6bcefb8b1eb88d2c7d2fb90c48a598bbcc68f76a",
+  "baseline_source_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "revision": 0,
+  "current_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+  "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
+  "owner_checkpoint_blob": "bddb93c886db96d708dceddb158ad719598b07c7",
+  "original_recovery_files": 681,
+  "pending_owner_projection_count": 0,
+  "predeployment_workflows": [
+    48195000160,
+    48195000290
+  ],
+  "production_baseline_workflow": 48193303533,
+  "production_and_shadow_fixture_workflows": [
+    48193832009,
+    48193832051
+  ],
+  "character_projection_workflows": [
+    48194083807,
+    48194083911
+  ],
+  "isolated_connector_commit": "03be60c19c23a919d67c9b874e94d4b668ff4243",
+  "trusted_connector_ref": "255b2593d6402a7ec2fac40ff6c9e2b61ceecdb4",
+  "trusted_connector_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
+  "gameplay_advanced": false,
+  "actual_main_turn_observed": false,
+  "exhaustive_typed_state_and_rules_parity_claimed": false,
+  "job_lanes": 5
+}

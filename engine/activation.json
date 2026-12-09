@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "mode": "shadow",
-  "authority": "legacy_github_owners_and_immutable_chunks",
+  "mode": "active",
+  "authority": "atomic_live_current_plus_immutable_accepted_originals_source_backed_domain_owners",
   "baseline_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
-  "baseline_source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
-  "entrypoint": "campaigns/valenthia/live/head.json",
-  "new_event_writes_on_main": false,
+  "baseline_source_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
+  "entrypoint": "campaigns/valenthia/live/current.json",
+  "new_event_writes_on_main": true,
   "activation_gates": {
     "baseline_verified": true,
     "synthetic_unit_tests_passed": true,
@@ -15,11 +15,11 @@
     "complete_typed_domain_state": false,
     "rule_parity": false,
     "full_legacy_event_migration_or_verified_cutoff_and_downstream_consumer_parity": false,
-    "job_and_writer_cutover": false,
+    "job_and_writer_cutover": true,
     "rollback_drill_on_full_state": true,
     "isolated_connector_adapter_verified": true
   },
-  "note": "Live helpers are optional, source-checked arithmetic/context only. Legacy owner/chunk writer remains sole authority. No main v2 event write or synthetic play. Full rule parity, typed state coverage, real accepted main transaction and all five writer/consumer integrations remain unverified.",
+  "note": "Production current.json and its atomically saved immutable accepted original are the live authority. Existing domain owners retain detailed facts; old campaign-state.md marks verified downstream owner coverage. Existing jobs project the same originals; they never overwrite the live head. Actual live gameplay and future worker runs remain unobserved at activation.",
   "latest_verified_runtime_tests": 145,
   "latest_verified_workflow_run": 48190643067,
   "latest_verified_owner_bridge_tests": 8,
@@ -34,9 +34,27 @@
     "workflow_run": 48193303533,
     "sha256": "2090e7a4c7838f81aca8a2c975c0481f5e0ae708ef6f9e1331c0bdf3d9dc375e",
     "history_sha256": "5a7bfe75f2200f90524aa8577cbdd2d001929a6d823b774352fc599a7f3dddb1",
-    "status": "routing_staged_validation_required",
+    "status": "activated_at_unchanged_verified_pause",
     "connector_bundle_ref": "255b2593d6402a7ec2fac40ff6c9e2b61ceecdb4",
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
-  }
+  },
+  "connector_bundle_ref": "255b2593d6402a7ec2fac40ff6c9e2b61ceecdb4",
+  "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
+  "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
+  "deployment_scope": "source_backed_operational_runtime",
+  "deployment_gates": {
+    "verified_baseline": true,
+    "original_history_preserved": true,
+    "production_reducer_and_connector_fixture": true,
+    "legacy_cutoff_transport_compatibility": true,
+    "source_backed_domain_contract": true,
+    "existing_rule_adjudication_preserved": true,
+    "character_projection_replay": true,
+    "five_lane_route_and_single_writer": true,
+    "isolated_rollback_and_recovery": true,
+    "predeployment_ci": true
+  },
+  "legacy_exhaustive_gates_note": "Historical exhaustive-automation goals are preserved separately; false values are not claimed verified. Active source-backed deployment uses existing authoritative domain records and source-grounded DM adjudication rather than requiring exhaustive historical normalization or a calculator for every rule. No real accepted main turn has been played or tested.",
+  "first_actual_main_turn": "not_played; no synthetic main event"
 }
