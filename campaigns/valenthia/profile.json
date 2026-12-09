@@ -79,5 +79,12 @@
     "trackers/csv/fenar/fenar-features.csv"
   ],
   "experience_path": "campaigns/valenthia/experience.json",
-  "instance_manifest_path": "campaigns/valenthia/timeline-manifest.json"
+  "instance_manifest_path": "campaigns/valenthia/timeline-manifest.json",
+  "discovery_path": "campaigns/valenthia/atlas-discovery.json",
+  "player_view_actor_ids": [
+    "v",
+    "cirren",
+    "fenar",
+    "mara"
+  ]
 }

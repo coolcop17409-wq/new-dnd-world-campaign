@@ -1,4 +1,4 @@
-(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles){
+(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles,V){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -177,9 +177,14 @@
     const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)));
     return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
   }
+  async function playerView(transport,branch){
+    const b=await base(transport,branch,false);req(V&&P.profile.discovery_path,"Player projection is unavailable for this profile");
+    const knowledge=JSON.parse((await b.read(P.profile.discovery_path)).content);
+    return V.project(b.head,P.profile,knowledge);
+  }
   async function commitTurnHot(transport,branch,entry){
     const {head,...receipt}=await commitTurn(transport,branch,entry);
     return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
+  return {open,openHot,playerView,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
 })

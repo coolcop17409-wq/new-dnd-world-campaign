@@ -1,0 +1,2315 @@
+{
+  "schema_version": 1,
+  "campaign_id": "valenthia",
+  "source": {
+    "path": "content/atlas-index.json",
+    "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+    "coverage_day": 454
+  },
+  "discoveries": [
+    {
+      "id": "atlas.harrowdelve.b70772af",
+      "name": "Harrowdelve",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.kithring.2e36717e",
+      "name": "Kithring",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.embercrown.0e441ee6",
+      "name": "Embercrown",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.gorvath.47743971",
+      "name": "Gorvath",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sarazir.ff89c602",
+      "name": "Sarazir",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.hearthmeet.2657e6e3",
+      "name": "Hearthmeet",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.talaris.7cdaab1a",
+      "name": "Talaris",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.veyport.3c14166f",
+      "name": "Veyport",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.southwatch.c48ecefc",
+      "name": "Southwatch",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.alderbridge.217aeded",
+      "name": "Alderbridge",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.anvil-gates.716797fa",
+      "name": "Anvil Gates",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.three-roads.4718257f",
+      "name": "Three Roads",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.serevan-river.0b91d2e8",
+      "name": "Serevan River",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.saffron-narrows.3b34ec57",
+      "name": "Saffron Narrows",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ashcrown.0bb17393",
+      "name": "Ashcrown",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.frostbound.64f87b6a",
+      "name": "Frostbound",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.deepgate-gorge.25e4fde5",
+      "name": "Deepgate Gorge",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lake-orun.77bc541b",
+      "name": "Lake Orun",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ironspine.2cbb5819",
+      "name": "Ironspine",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ambercrags.bcfe5e6b",
+      "name": "Ambercrags",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.saltward-basin.b5ea6bb3",
+      "name": "Saltward Basin",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.watch-hill.ffca0876",
+      "name": "Watch Hill",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-upland-road.97d05c1f",
+      "name": "Old upland road",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.marsh-margin.af391fa7",
+      "name": "Marsh margin",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.eight-villages.9e707a3c",
+      "name": "Eight villages",
+      "region": "Arden",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.v-s-awakening-tomb.baa6ea33",
+      "name": "V’s awakening tomb",
+      "region": "Eastwatch foothills, Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.verdana.13f71e58",
+      "name": "Verdana",
+      "region": "Location open",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.farwake-isles.ac500842",
+      "name": "Farwake Isles",
+      "region": "Location open",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.unbounded-ocean.5f6010f1",
+      "name": "Unbounded Ocean",
+      "region": "Location open",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.meeting-seas.344e28d6",
+      "name": "Meeting Seas",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackweir.2a49341b",
+      "name": "Blackweir",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.broken-isles.9107bf5c",
+      "name": "Broken Isles",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.greyreach-sea.fde167b2",
+      "name": "Greyreach Sea",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.serean-sea.2a5e76a8",
+      "name": "Serean Sea",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.avel-sea.29297518",
+      "name": "Avel Sea",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.summer-sea.717ddf8f",
+      "name": "Summer Sea",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackweir-reefs.ede0c0d4",
+      "name": "Blackweir reefs",
+      "region": "Meeting Seas",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.merovar.a9f498ce",
+      "name": "Merovar",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.selwick.527cf536",
+      "name": "Selwick",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.dawnrest.3bce0f54",
+      "name": "Dawnrest",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.thalanor.f96c220b",
+      "name": "Thalanor",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.hearthwick.6b5cb7aa",
+      "name": "Hearthwick",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sevenarches.4810f7d9",
+      "name": "Sevenarches",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.waymeet.9ba731f4",
+      "name": "Waymeet",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.bellhaven.5f71332f",
+      "name": "Bellhaven",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.prismhollow.714710da",
+      "name": "Prismhollow",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.stillglade.4aa6f967",
+      "name": "Stillglade",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lethren-hills.9f2365f4",
+      "name": "Lethren Hills",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tarrow-river.b142c1a7",
+      "name": "Tarrow River",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.mossmere-uplands.a849a1e4",
+      "name": "Mossmere Uplands",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.vathric-plateau.c3febd7b",
+      "name": "Vathric Plateau",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.southern-desert.95497d39",
+      "name": "Southern desert",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lantern-strait.00b8df1b",
+      "name": "Lantern Strait",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.open-table-accord.cb547ffc",
+      "name": "Open Table Accord",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.vathrune.0c83a4e1",
+      "name": "Vathrune",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.vhalzareth.9d8852bb",
+      "name": "Vhalzareth",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.thornveil.71ac2fc5",
+      "name": "Thornveil",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.durnak-hold.51621a10",
+      "name": "Durnak Hold",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.hushvaults.c790065d",
+      "name": "Hushvaults",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sable-bloom.c3cde2d6",
+      "name": "Sable Bloom",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.bellwater.0799e1b0",
+      "name": "Bellwater",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.latch.76f79906",
+      "name": "Latch",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.vigil-sea.1c0aa788",
+      "name": "Vigil Sea",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.high-web.b1ae78ce",
+      "name": "High Web",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.veiled-sanctum.b4b694b2",
+      "name": "Veiled Sanctum",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.many-steps.84266fc8",
+      "name": "Many Steps",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lantern-exchange.3120b0b1",
+      "name": "Lantern Exchange",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.cisterns.a95ff73b",
+      "name": "Cisterns",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.low-gardens.36343ccc",
+      "name": "Low Gardens",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.unclaimed.d44874d0",
+      "name": "Unclaimed",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tiamat-s-tomb.1ef86116",
+      "name": "Tiamat’s tomb",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lathander-s-final-sanctuary.e38b8415",
+      "name": "Lathander’s final sanctuary",
+      "region": "Namarra",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.veyrhold.706f106d",
+      "name": "Veyrhold",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.dunrath.ba771d80",
+      "name": "Dunrath",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.allhaven.e1357ddf",
+      "name": "Allhaven",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ilarath.41384903",
+      "name": "Ilarath",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.grey-steps.bf6c63b6",
+      "name": "Grey Steps",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.dunwall-crossing.db40cd03",
+      "name": "Dunwall Crossing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-hills.5e4e4553",
+      "name": "Orseld Hills",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.raukhar-s-rest.8e2ae240",
+      "name": "Raukhar’s Rest",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven.2b74c018",
+      "name": "Orsaven",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caereth.f3c195d4",
+      "name": "Caereth",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackthorn-hold.9779ad13",
+      "name": "Blackthorn Hold",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.miregate-keep.c0fa3367",
+      "name": "Miregate Keep",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.miregate-river.89b1a39c",
+      "name": "Miregate River",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.upper-miregate-landing.20dec135",
+      "name": "Upper Miregate landing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.rethwyn-manor.97274996",
+      "name": "Rethwyn manor",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.rethwyn-river-bend.820291c0",
+      "name": "Rethwyn river bend",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sedgeford-landing.d9895e0c",
+      "name": "Sedgeford Landing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.reedbed-bargeyard.d3cfa1ac",
+      "name": "Reedbed Bargeyard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-distributary-fort.1c0e9a4c",
+      "name": "Old Distributary Fort",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.harrowmere.2b645364",
+      "name": "Harrowmere",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.marshwick.ff397fe3",
+      "name": "Marshwick",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.north-levee-market-village.46c60ccf",
+      "name": "North-levee market village",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.reed-lantern-wayhouse.efa99867",
+      "name": "Reed Lantern Wayhouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.morncombe.0fb712ca",
+      "name": "Morncombe",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.cedarstep-hospice.a64436a6",
+      "name": "Cedarstep Hospice",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.larchwater-house.8144113d",
+      "name": "Larchwater House",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.abandoned-quarry.6e6f171a",
+      "name": "Abandoned quarry",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ossuary-workshop.8fdf8d67",
+      "name": "Ossuary Workshop",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.kiln-yard.f2a9abb4",
+      "name": "Kiln Yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tarnford.6080fee0",
+      "name": "Tarnford",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.hollowdeep-exit.a780274d",
+      "name": "Hollowdeep exit",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.woolcross.36429555",
+      "name": "Woolcross",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ruined-southern-watchpost.4af3564a",
+      "name": "Ruined southern watchpost",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.millford.1ecb18e1",
+      "name": "Millford",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.eastwatch.416ed056",
+      "name": "Eastwatch",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.veer-s-hollow.64d28837",
+      "name": "Veer’s Hollow",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caer-veylan.02936c34",
+      "name": "Caer Veylan",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.westbridge.3878bce0",
+      "name": "Westbridge",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.greyford.84599970",
+      "name": "Greyford",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.dunmere-ford.4c63b4e7",
+      "name": "Dunmere Ford",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.north-thorn.701648c0",
+      "name": "North Thorn",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.thornmere.0ef35fb0",
+      "name": "Thornmere",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.nightglass-hall.4d736997",
+      "name": "Nightglass Hall",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.vaishnavi-ancestral-seat.6bc3bb7f",
+      "name": "Vaishnavi ancestral seat",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.stormhold.b7363e96",
+      "name": "Stormhold",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.dornal-river.db14db18",
+      "name": "Dornal River",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.veyr-river.93819a9a",
+      "name": "Veyr River",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.silareth-ridges.b79c30f8",
+      "name": "Silareth Ridges",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.cairnfold-highlands.7556941c",
+      "name": "Cairnfold Highlands",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-crown-ward.d2a47696",
+      "name": "Old Crown Ward",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.three-bells-square.6341ad6b",
+      "name": "Three Bells Square",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-freight-district.967d4193",
+      "name": "Western freight district",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.harrowgate-yard.1d016f10",
+      "name": "Harrowgate Yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-silk-market.4cfb467b",
+      "name": "Western silk market",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.copper-hart.9cad1e7c",
+      "name": "Copper Hart",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.west-quay.801830b7",
+      "name": "West Quay",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.bluewater-warehouse.7c70cd86",
+      "name": "Bluewater warehouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.southbank-repairs.5464ce23",
+      "name": "Southbank Repairs",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lower-waterworks.7febb7fe",
+      "name": "Lower Waterworks",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.saint-orlan-s.4e95f4f7",
+      "name": "Saint Orlan’s",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.gilded-heron.8c0a80c5",
+      "name": "Gilded Heron",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.crownward.5fda9cb7",
+      "name": "Crownward",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.osprey-lane.6088b5ea",
+      "name": "Osprey Lane",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sedgewick-courtyard.5aed1c0b",
+      "name": "Sedgewick courtyard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.the-ninth-shelf.4cf33500",
+      "name": "The Ninth Shelf",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.the-folded-stage.e2afea1b",
+      "name": "The Folded Stage",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.left-hand-glove.02ab7d96",
+      "name": "Left-Hand Glove",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.wren-s-table.29139768",
+      "name": "Wren’s Table",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.workers-drying-gallery.1de2d185",
+      "name": "Workers’ drying gallery",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.riverwalk.42d488a9",
+      "name": "Riverwalk",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.marigold-playhouse.c72201b1",
+      "name": "Marigold Playhouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.cooper-s-yard.3aec4af4",
+      "name": "Cooper’s Yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.red-wheel-warehouse.ed2a8ba9",
+      "name": "Red Wheel warehouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.royal-mews.26887333",
+      "name": "Royal mews",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.arsenal-pay-hall.2afa2c61",
+      "name": "Arsenal pay hall",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-exchange.115e9775",
+      "name": "Orsaven Exchange",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.royal-treasury.b4356bc6",
+      "name": "Royal Treasury",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-crown-market.2af116bc",
+      "name": "Old Crown Market",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-gate-infirmary.13477eb8",
+      "name": "Western gate infirmary",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-district-watch-annex.f11e94b3",
+      "name": "Western District Watch Annex",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.burial-hillside.ecea04b5",
+      "name": "Burial hillside",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.north-quay.182513b3",
+      "name": "North Quay",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.south-quay.71628619",
+      "name": "South Quay",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.vossick-s-coach-yard.ab0abfae",
+      "name": "Vossick’s coach yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-courthouse.384659d5",
+      "name": "Orsaven courthouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.the-bent-sounding-line.86da5425",
+      "name": "The Bent Sounding Line",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.the-spare-axle.27a68cd8",
+      "name": "The Spare Axle",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.margin-seal.337a18f3",
+      "name": "Margin & Seal",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.north-quay-glazier.a8e604f7",
+      "name": "North Quay Glazier",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.reedbank-sail-loft.fcff15e4",
+      "name": "Reedbank Sail Loft",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.gatehouse-instrument-repair.7b08e2ed",
+      "name": "Gatehouse Instrument Repair",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ember-crust-bakehouse.c3f51ec5",
+      "name": "Ember Crust Bakehouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.surveyor-s-rule.936b69f9",
+      "name": "Surveyor’s Rule",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.two-spindles-clothiers.5efa00ed",
+      "name": "Two Spindles Clothiers",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lark-street-letter-writer.ab065f6e",
+      "name": "Lark Street Letter Writer",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.breakwater-smithy.c234f13e",
+      "name": "Breakwater Smithy",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.last-turn-boot-repair.daaee700",
+      "name": "Last Turn Boot Repair",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.copper-nose-kennels.5bc69770",
+      "name": "Copper Nose Kennels",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.switchback-saddlery.614c70c9",
+      "name": "Switchback Saddlery",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-arch-scaffold-yard.22ab082f",
+      "name": "Old Arch Scaffold Yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.west-wing-wine-cellar.1f4cc31f",
+      "name": "West-wing wine cellar",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.cool-store-gallery.b2d82251",
+      "name": "Cool-store gallery",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.northern-fields.10af7101",
+      "name": "Northern fields",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.southern-pasture.8ab50f54",
+      "name": "Southern pasture",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.southern-woods.75503d14",
+      "name": "Southern woods",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-watchtower.073bc8e9",
+      "name": "Old watchtower",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.village-burial-ground.120bc83a",
+      "name": "Village burial ground",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.rethwyn-family-vault.56f5ac4d",
+      "name": "Rethwyn family vault",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.rethwyn-city-house.5724f416",
+      "name": "Rethwyn city house",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.court-district.32f755c1",
+      "name": "Court district",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackthorn-quarry.a4bb11fa",
+      "name": "Blackthorn quarry",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackthorn-sawmill.8f9078f1",
+      "name": "Blackthorn sawmill",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-service-vault-2.1f764691",
+      "name": "Western Service Vault 2",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.deep-heart.f506b3b8",
+      "name": "Deep Heart",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.s-4-southern-auxiliary-drain.4787be00",
+      "name": "S-4 Southern Auxiliary Drain",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.archive-seven.643d15c4",
+      "name": "Archive-Seven",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.eastwatch-magistracy.873b8e76",
+      "name": "Eastwatch Magistracy",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.seventh-seat-gallery.e4333a5e",
+      "name": "Seventh Seat gallery",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.keld-household.08b5e233",
+      "name": "Keld household",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.harrow-pike.97cfacd4",
+      "name": "Harrow & Pike",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sixth-seat.6e78938b",
+      "name": "Sixth Seat",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tallow-family-farm.bdb6f3f3",
+      "name": "Tallow family farm",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-lime-kilns.1cc60ac7",
+      "name": "Old lime kilns",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.bellmont-trading-house.dc3cf638",
+      "name": "Bellmont Trading House",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.exchange-hall.7d145c92",
+      "name": "Exchange Hall",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.three-bells-carters-yard.8a83e86b",
+      "name": "Three Bells carters’ yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.miregate-sluices.3dfcc914",
+      "name": "Miregate sluices",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.miregate-mill-and-granary.759e056d",
+      "name": "Miregate mill and granary",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.miregate-private-berth.faec1aac",
+      "name": "Miregate private berth",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.reedbed-repair-shed.33fe8e94",
+      "name": "Reedbed repair shed",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.southern-spill-arch.8b21c654",
+      "name": "Southern spill arch",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.north-thorn-roadworks.19af9f30",
+      "name": "North Thorn roadworks",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caereth-manor-farm-road.37996040",
+      "name": "Caereth–manor farm road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-s-principal-trade-channel.0331d7cf",
+      "name": "Orsaven’s principal trade channel",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ossent-crownsunder-frontier-crossing.781c9be8",
+      "name": "Ossent–Crownsunder frontier crossing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.workers-village.f3e2e9f8",
+      "name": "Workers’ village",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.weaver-s-court.8e095949",
+      "name": "Weaver’s Court",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.copper-thimble.60a8620c",
+      "name": "Copper Thimble",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.commercial-exchange.f5a4bd7d",
+      "name": "Commercial exchange",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.commercial-courier-desk.78b315bc",
+      "name": "Commercial courier desk",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.king-s-road-carters.1563bbcd",
+      "name": "King's Road Carters",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.nightglass-optics.0eedfd8a",
+      "name": "Nightglass Optics",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.courtlock-repairs.479f0094",
+      "name": "Courtlock Repairs",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.copper-dial-watchmaker.01fd3024",
+      "name": "Copper Dial Watchmaker",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.quiet-heel-bootworks.05e1d97e",
+      "name": "Quiet Heel Bootworks",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lantern-lens.3eb73728",
+      "name": "Lantern & Lens",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.highspan-scaffold-yard.51dd1164",
+      "name": "Highspan Scaffold Yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.mercy-steps-hospice.2300d664",
+      "name": "Mercy Steps Hospice",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.westbank-rigging.5f4c7e36",
+      "name": "Westbank Rigging",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.verran-s-river-brokerage.44f1caa6",
+      "name": "Verran’s River Brokerage",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.greywall-masonry-consortium.eef83ccb",
+      "name": "Greywall Masonry Consortium",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.crownstep-restoration-atelier.ca570803",
+      "name": "Crownstep Restoration Atelier",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.westgate-wheelwrights.13106a6d",
+      "name": "Westgate Wheelwrights",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.upper-quay-holding-yard.94bc0cf7",
+      "name": "Upper quay holding yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.rethwyn-blackthorn-coach-road.83372ff0",
+      "name": "Rethwyn–Blackthorn coach road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-stone-waystation.da1f8c7f",
+      "name": "Old stone waystation",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackthorn-northern-gallery.03313526",
+      "name": "Blackthorn northern gallery",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.blackthorn-eastern-tower.8018b42b",
+      "name": "Blackthorn eastern tower",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.veer-s-hollow-turnoff.c26b6807",
+      "name": "Veer’s Hollow turnoff",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tarnford-caer-veylan-trade-road.ba0c1ecb",
+      "name": "Tarnford–Caer Veylan Trade Road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-veyr-commercial-crossing.def4a918",
+      "name": "Western Veyr commercial crossing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tarnford-freight-yard.7c5f3c25",
+      "name": "Tarnford freight yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.mill-winch-ropeworks.c26e1ecb",
+      "name": "Mill Winch Ropeworks",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.carrier-s-counter-apothecary.8c6f2358",
+      "name": "Carrier's Counter Apothecary",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.petition-ink.7fe7e966",
+      "name": "Petition & Ink",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.limestone-overhang-on-the-tarnford-approach.30154bda",
+      "name": "Limestone overhang on the Tarnford approach",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.coaching-village-before-the-veyr-border.388ba504",
+      "name": "Coaching village before the Veyr border",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-veyr-road-cutting.3f4ce4b0",
+      "name": "Western Veyr road cutting",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caer-veylan-merchant-quarter.628c3200",
+      "name": "Caer Veylan merchant quarter",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.the-copper-hearth.8ea650d6",
+      "name": "The Copper Hearth",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.freight-exchange.55e245c2",
+      "name": "Freight Exchange",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.civic-survey-stones.a63e0ed0",
+      "name": "Civic survey stones",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.garrison-parade-ground.446b2583",
+      "name": "Garrison parade ground",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.artisan-and-performance-arcade.9094c8ad",
+      "name": "Artisan and performance arcade",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.road-fold-luggage.397ce27f",
+      "name": "Road Fold Luggage",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.long-pocket-leatherwork.9c6a1746",
+      "name": "Long Pocket Leatherwork",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.stage-veil-cosmetics.b34b267c",
+      "name": "Stage Veil Cosmetics",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.leaping-hart-jeweler.96646d55",
+      "name": "Leaping Hart Jeweler",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.bright-measure-assayer.067fe602",
+      "name": "Bright Measure Assayer",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caer-veylan-eastwatch-road.5c6723e3",
+      "name": "Caer Veylan–Eastwatch road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.eastbound-freight-receiving-yard.efa7ec58",
+      "name": "Eastbound freight receiving yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.northern-receiving-road-and-kestrel-service-track.7df74e67",
+      "name": "Northern receiving road and Kestrel service track",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sedgecross.0808c09a",
+      "name": "Sedgecross",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.hedra-tann-s-farm.a2ae2397",
+      "name": "Hedra Tann’s farm",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.wooded-coach-turnout-near-kestrel.91477baf",
+      "name": "Wooded coach turnout near Kestrel",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.station-kestrel.ea95df40",
+      "name": "Station Kestrel",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.service-house-district-outer-loading-area.7b8ba2da",
+      "name": "Service-house district outer loading area",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.long-cast-rodmaker.a4c581ea",
+      "name": "Long Cast Rodmaker",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.quickstep-goldsmith.46546222",
+      "name": "Quickstep Goldsmith",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.gilt-thread-repairs.34598734",
+      "name": "Gilt Thread Repairs",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.chartered-guildhall-and-courtyard.514dab4e",
+      "name": "Chartered guildhall and courtyard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caereth-palace.b8d6680c",
+      "name": "Caereth palace",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caereth-orsaven-coach-road.e42d2317",
+      "name": "Caereth–Orsaven coach road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.shared-war-memorial-and-watering-trough.78ae2e85",
+      "name": "Shared-war memorial and watering trough",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-area-frontier-post.3f0991de",
+      "name": "Orseld-area frontier post",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ossent-road-market.7f225f78",
+      "name": "Ossent road market",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-map-room.b9c4f839",
+      "name": "Orsaven map room",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.silverward-crossing.9c173f6f",
+      "name": "Silverward Crossing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.abandoned-crown-service-house.f7d6f76e",
+      "name": "Abandoned Crown service house",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-royal-land-records-office.804df959",
+      "name": "Orsaven royal land-records office",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.royal-palace-of-orsaven.e28e55fa",
+      "name": "Royal Palace of Orsaven",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-shipwright-s-yard.02e94a41",
+      "name": "Orsaven shipwright’s yard",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-passenger-ferry-landing.2bf0bd97",
+      "name": "Orsaven passenger ferry landing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.assessment-landing.9830b5a7",
+      "name": "Assessment landing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.riverside-storehouse-no-1.dd2d87c6",
+      "name": "Riverside Storehouse No. 1",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.riverside-storehouse-no-2.dc2d8633",
+      "name": "Riverside Storehouse No. 2",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.uphill-counting-shop.9015d11f",
+      "name": "Uphill counting shop",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.house-veldrake-townhouse.b0895cda",
+      "name": "House Veldrake townhouse",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.tavosk-s-public-petition-office.3d56b9d3",
+      "name": "Tavosk’s public petition office",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-silverward-coach-route.0d76caf9",
+      "name": "Orsaven–Silverward coach route",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.silverward-cartway-junction.5b5adde8",
+      "name": "Silverward cartway junction",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.silverward-mine.ccd3c570",
+      "name": "Silverward Mine",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.limestone-refuge-on-the-silverward-cartway.0e130c8c",
+      "name": "Limestone refuge on the Silverward cartway",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.marr-household-ferry.1f1cb895",
+      "name": "Marr household ferry",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-road-collection-point.48771ec8",
+      "name": "Western road collection point",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.western-customs-tower.bb06281d",
+      "name": "Western customs tower",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caul-s-mansion.72bf0cd2",
+      "name": "Caul’s Mansion",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.stone-cut-on-the-silverward-cartway.e3235d0f",
+      "name": "Stone cut on the Silverward cartway",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.workings-beneath-the-silverward-stone-cut.319cc364",
+      "name": "Workings beneath the Silverward stone cut",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.silverward-aqueduct-foot-route.846b7594",
+      "name": "Silverward aqueduct foot route",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.outer-seat-survey.b3df21cc",
+      "name": "Outer seat survey",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-orseld-waystation-road.ad444649",
+      "name": "Orsaven–Orseld waystation road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-upland-waystation.15b974c2",
+      "name": "Orseld upland waystation",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-forward-camp.b8179bdf",
+      "name": "Orseld forward camp",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.old-toll-fort-on-the-orseld-supply-road.61e9b455",
+      "name": "Old toll fort on the Orseld supply road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-field-command.a2e6b68a",
+      "name": "Orseld field command",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.morncombe-cedarstep-hospice-road.87867379",
+      "name": "Morncombe–Cedarstep hospice road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.cedarstep-larchwater-upland-road.ca4b3e0d",
+      "name": "Cedarstep–Larchwater upland road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-morncombe-westbound-road.f0d82fac",
+      "name": "Orsaven–Morncombe westbound road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-road-junction-guard-post.d4b3be67",
+      "name": "Orseld road-junction guard post",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-waystation-toll-fort-route.9965ccbf",
+      "name": "Orseld waystation–toll-fort route",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orseld-toll-fort-field-command-trail.d4f8d56d",
+      "name": "Orseld toll-fort–field-command trail",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.frontier-wayhouse-south-of-orseld-command.d31252fe",
+      "name": "Frontier wayhouse south of Orseld command",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.sabine-okoro-s-concord-office.99eceb0c",
+      "name": "Sabine Okoro's Concord office",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-to-rethwyn-via-miregate.732265b8",
+      "name": "Orsaven to Rethwyn via Miregate",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.west-common.6bad20f6",
+      "name": "West Common",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.crown-arrival-chamber.6def1522",
+      "name": "Crown arrival chamber",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.upland-trailhead.348abe90",
+      "name": "Upland trailhead",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lost-wayfarer-s-station.3956bb4f",
+      "name": "Lost Wayfarer’s Station",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.wayfarer-western-apron.d3c8137b",
+      "name": "Wayfarer western apron",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.bridge-of-horizons.74518120",
+      "name": "Bridge of Horizons",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.archive-tower.1ccd69c1",
+      "name": "Archive tower",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.lower-waterworks.ef1a911e",
+      "name": "Lower waterworks",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.station-freight-cavern.285395ce",
+      "name": "Station freight cavern",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caereth-to-lost-wayfarer-s-station.4407a954",
+      "name": "Caereth to Lost Wayfarer’s Station",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.astronomers-fall-observatory.7bbd8ad3",
+      "name": "Astronomers’ Fall observatory",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-crown-arrival-chamber.353d93fc",
+      "name": "Orsaven Crown arrival chamber",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.briar-lodge.ce9dc60d",
+      "name": "Briar Lodge",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.caul-s-mansion-to-briar-lodge.ff441904",
+      "name": "Caul’s Mansion to Briar Lodge",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.briar-lodge-clearing.ed728020",
+      "name": "Briar Lodge clearing",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.orsaven-thornmere-western-road.1db988bf",
+      "name": "Orsaven–Thornmere western road",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.thornmere-survey-collection.9de8a202",
+      "name": "Thornmere survey collection",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.thornmere-to-raukhar-s-rest.8fb6bbb5",
+      "name": "Thornmere to Raukhar’s Rest",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.northern-ossent-natural-stone-arch.0b11cd54",
+      "name": "Northern Ossent natural stone arch",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.ilvaran-outer-valley-public-entry.84ab3069",
+      "name": "Ilvaran outer-valley public entry",
+      "region": "Orath",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.wychstone-hold.d944c10a",
+      "name": "Wychstone Hold",
+      "region": "Orsaven hinterland",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    },
+    {
+      "id": "atlas.the-broken-standard.2ce4e8dd",
+      "name": "The Broken Standard",
+      "region": "Orseld frontier",
+      "status": "known",
+      "basis": "Existing published player-facing atlas name; no inferred visit or geometry"
+    }
+  ],
+  "notes": "Derived initial knowledge projection of existing published atlas names. Does not add discoveries, assert visits or modify atlas. Later actual disclosures are distinct accepted facts. Other campaigns must not inherit this list."
+}
