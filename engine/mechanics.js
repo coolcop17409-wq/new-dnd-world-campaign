@@ -1,9 +1,12 @@
-(function createMechanics(){
+(function createMechanics(rules){
   "use strict";
   const fail=m=>{throw Error(m)},req=(x,m)=>{if(!x)fail(m)};
   const int=x=>Number.isSafeInteger(x),nn=x=>int(x)&&x>=0,positive=x=>int(x)&&x>0;
   const text=x=>typeof x==="string"&&x.trim().length>0;
   const clone=x=>JSON.parse(JSON.stringify(x));
+  req(rules&&rules.edition==="2014"&&rules.parameters&&rules.characters,"Explicit compiled 2014 ruleset required");
+  const cfg=rules.parameters,rest=cfg.rest;
+  function actorRules(actor_id){return Object.hasOwn(rules.characters,actor_id)?rules.characters[actor_id]:null}
   const die=(x,s)=>int(x)&&x>=1&&x<=s;
   const keys=new Set(["blinded","charmed","deafened","exhaustion","frightened","grappled","incapacitated","invisible","paralyzed","petrified","poisoned","prone","restrained","stunned","unconscious"]);
   const types=new Set(["acid","bludgeoning","cold","fire","force","lightning","necrotic","piercing","poison","psychic","radiant","slashing","thunder"]);
@@ -109,32 +112,60 @@
   }
   function nextTurn(combat){const c=clone(combat);req(c.order.length>0&&nn(c.index)&&c.index<c.order.length&&positive(c.round),"Invalid initiative cursor");c.index++;if(c.index===c.order.length){c.index=0;c.round++}return c}
   function restUnits({progress,setting,completed_overnight,interrupted=false,wilderness_disruption=false}){
-    req(nn(progress)&&progress<6&&["wilderness","secure_town"].includes(setting)&&[completed_overnight,interrupted,wilderness_disruption].every(x=>typeof x==="boolean"),"Rest evidence invalid");
+    req(rest.mode==="weighted_overnight","Weighted resting module is not selected");
+    req(nn(progress)&&progress<rest.progress_limit&&["wilderness","secure_town"].includes(setting)&&[completed_overnight,interrupted,wilderness_disruption].every(x=>typeof x==="boolean"),"Rest evidence invalid");
     if(interrupted||setting==="wilderness"&&wilderness_disruption)return {progress:0,complete:false,earned:0};
     if(!completed_overnight)return {progress,complete:false,earned:0};
-    const earned=setting==="secure_town"?2:1,total=progress+earned;return {progress:total>=6?0:total,complete:total>=6,earned};
+    const earned=setting==="secure_town"?rest.secure_town_units:rest.wilderness_units,total=progress+earned;return {progress:total>=rest.progress_limit?0:total,complete:total>=rest.progress_limit,earned};
   }
-  function shortRestEligible({setting,reborn,minutes,motionless,qualifying}){
+  function shortRestEligible({setting,reborn=false,actor_id=null,minutes,motionless=false,qualifying}){
     req(["secure_town","wilderness"].includes(setting)&&typeof reborn==="boolean"&&nn(minutes)&&typeof motionless==="boolean"&&typeof qualifying==="boolean","Short-rest inputs");
-    return qualifying&&(!reborn||motionless)&&minutes>=(setting==="secure_town"?(reborn?120:240):(reborn?240:480));
+    const reduced=reborn&&actorRules(actor_id)?.reborn_short_rest===true;
+    if(reduced)req(rest.reborn_short_minutes!==null,"Selected ruleset lacks actor rest override");
+    const needed=reduced?rest.reborn_short_minutes[setting]:rest.short_minutes[setting];
+    return qualifying&&(!reduced||!rest.reborn_motionless||motionless)&&minutes>=needed;
+  }
+  function standardLongRestEligible({minutes,sleep_minutes,light_activity_minutes,interrupted,qualifying,start_hp,since_last_benefit_minutes=null}){
+    req(rest.mode==="standard","Standard Long Rest helper is not selected");
+    req(nn(minutes)&&nn(sleep_minutes)&&nn(light_activity_minutes)&&sleep_minutes+light_activity_minutes<=minutes&&typeof interrupted==="boolean"&&typeof qualifying==="boolean"&&nn(start_hp)&&(since_last_benefit_minutes===null||nn(since_last_benefit_minutes)),"Actual ordinary 2014 rest evidence required");
+    return qualifying&&!interrupted&&start_hp>0&&minutes>=rest.minimum_long_minutes&&sleep_minutes>=rest.minimum_sleep_minutes&&light_activity_minutes<=rest.max_light_activity_minutes&&(since_last_benefit_minutes===null||since_last_benefit_minutes>=rest.min_interval_minutes);
   }
   function revival({personal_dc,face}){
-    req(int(personal_dc)&&personal_dc>=10&&personal_dc%2===0&&die(face,20),"Invalid revival receipt");
-    return {success:face>=personal_dc,next_dc:face>=personal_dc?personal_dc+2:personal_dc,wish_required:face<personal_dc};
+    const v=cfg.revival;req(v!==null,"Escalating revival module is not selected; use the applicable 2014 spell");
+    req(int(personal_dc)&&personal_dc>=v.initial_dc&&(personal_dc-v.initial_dc)%v.success_increment===0&&die(face,20),"Invalid revival receipt");
+    const success=v.ties_succeed?face>=personal_dc:face>personal_dc;
+    return {success,next_dc:success?personal_dc+v.success_increment:personal_dc,wish_required:!success&&v.failure_requires==="Wish"};
   }
+  function martialMaximum({actor_id,class_levels}){
+    const m=cfg.martial;req(m&&actorRules(actor_id)?.martial_enrolled===true,"Martial Points not enabled for this actor");
+    req(class_levels&&typeof class_levels==="object"&&!Array.isArray(class_levels)&&Object.values(class_levels).every(nn),"Explicit actual class levels required");
+    return m.classes.reduce((n,k)=>n+(class_levels[k]||0),0)*m.points_per_class_level;
+  }
+  function martialPlan({actor_id,exploit_id,pool,points=null,proficient=null}){
+    req(cfg.martial&&actorRules(actor_id)?.martial_enrolled===true&&rules.catalogue,"Martial Points not enabled for this actor");
+    const e=rules.catalogue.exploits.find(x=>x.id===exploit_id);req(e&&e.status==="adopted","Exploit unavailable for automatic planning; check approved sub-option or unfinished rule");
+    const v=e.variable_cost,cost=points===null?e.cost:points;
+    req(positive(cost)&&(!v?cost===e.cost:cost>=v.min&&cost<=v.max&&(!v.requires_nonproficient_skill||proficient===false)),"Exploit cost or eligibility mismatch");
+    const after=resourceDelta(pool,-cost);return {id:e.id,cost,before:pool.current,after:after.current,bonus:v?cost*v.bonus_per_point:null,effect:e.effect,requires_actual_authorization_and_adjudication:true};
+  }
+  function ragePolicy(){return clone(cfg.rage)}
+  function rechargeEvent(source_event){req(text(source_event),"Actual source recharge trigger required");return source_event==="dawn"?cfg.item_recharge.dawn_event:source_event}
+  function healingPotionAllowed(){return rules.world?.parameters.healing_potions!==false}
   function resourceDelta(pool,delta){req(pool&&nn(pool.current)&&nn(pool.max)&&pool.current<=pool.max&&int(delta),"Exact resource pool/delta required");const current=pool.current+delta;req(nn(current)&&current<=pool.max,"Resource debit or recovery outside verified bounds");return {...clone(pool),current}}
   function restorePools(pools,authorizedKeys){req(pools&&Array.isArray(authorizedKeys)&&new Set(authorizedKeys).size===authorizedKeys.length,"Explicit qualifying recovery keys required");const next=clone(pools);for(const k of authorizedKeys){req(Object.hasOwn(next,k),"Unknown recovery pool");next[k]=resourceDelta(next[k],next[k].max-next[k].current)}return next}
   function movementCost({feet,difficult=false,crawl=false,extra_per_foot=0}){req(nn(feet)&&typeof difficult==="boolean"&&typeof crawl==="boolean"&&nn(extra_per_foot),"Explicit movement conditions required");return feet*(1+(difficult?1:0)+(crawl?1:0)+extra_per_foot)}
   function tempHP(actor,offered,accept){const a=clone(validateCreature(actor));req(nn(offered)&&typeof accept==="boolean"&&a.life!=="dead","Invalid temporary HP decision");if(accept)a.temp_hp=offered;return validateCreature(a)}
-  function travelOccurrence({risk,phase,leg_days,days_with_occurrence,streak,day_occurred=false,secured=false,day_face=null,face=null}){
-    const rates={patrolled:[7,3],trade:[15,7],frontier:[30,20],remote:[40,30],monster:[50,40]};
-    req(Object.hasOwn(rates,risk)&&["day","night"].includes(phase)&&positive(leg_days)&&nn(days_with_occurrence)&&nn(streak)&&typeof day_occurred==="boolean"&&typeof secured==="boolean","Explicit actual travel context required");
-    if(phase==="night")req(day_occurred===true||secured===true||streak>=2||days_with_occurrence>=Math.floor(.7*leg_days)||die(day_face,100)&&day_face>rates[risk][0],"Night check requires actual eligible no-occurrence day");
-    const cap=Math.floor(.7*leg_days),reason=streak>=2?"quiet_after_two":days_with_occurrence>=cap?"leg_cap":phase==="night"&&(secured||day_occurred)?"night_ineligible":null;
+  function travelOccurrence({risk,phase,leg_days=null,days_with_occurrence,streak,rolling_days=null,day_occurred=false,secured=false,day_face=null,face=null}){
+    const t=cfg.travel;req(t!==null,"Campaign travel occurrence module is not selected");const rates=t.rates,sides=t.die_sides;
+    req(Object.hasOwn(rates,risk)&&["day","night"].includes(phase)&&(leg_days===null||positive(leg_days))&&nn(days_with_occurrence)&&nn(streak)&&typeof day_occurred==="boolean"&&typeof secured==="boolean","Explicit actual travel context required");
+    let cap,count;if(leg_days!==null){cap=leg_days===1&&t.single_day_exception?1:Math.floor(t.leg_cap_numerator*leg_days/t.leg_cap_denominator);count=days_with_occurrence}
+    else {req(Array.isArray(rolling_days)&&rolling_days.length<=t.rolling_window_days-1&&rolling_days.every(x=>typeof x==="boolean"),"Exact prior rolling travel window required");cap=t.rolling_window_cap;count=rolling_days.filter(Boolean).length}
+    const quiet=streak>=t.max_consecutive_days,capReached=count>=cap,nightIneligible=phase==="night"&&(t.skip_secured_night&&secured||t.one_per_day&&day_occurred);
+    if(phase==="night")req(nightIneligible||quiet||capReached||die(day_face,sides)&&day_face>rates[risk][0],"Night check requires actual eligible no-occurrence day");
+    const reason=quiet?"quiet_after_two":capReached?"leg_cap":nightIneligible?"night_ineligible":null;
     if(reason){req(face===null,"No roll on an ineligible occurrence check");return {eligible:false,reason,cap,occurred:false}}
-    const threshold=rates[risk][phase==="day"?0:1];
-    if(face===null)return {eligible:true,threshold,cap,occurred:null};
-    req(die(face,100),"Use actual d100 face only");return {eligible:true,threshold,cap,occurred:face<=threshold};
+    const threshold=rates[risk][phase==="day"?0:1];if(face===null)return {eligible:true,threshold,cap,occurred:null};
+    req(die(face,sides),"Use actual occurrence die face only");return {eligible:true,threshold,cap,occurred:face<=threshold};
   }
   function dailySupplies(supplies,{ration_days,feed_days}){req(nn(ration_days)&&nn(feed_days)&&nn(supplies.ration_days)&&nn(supplies.feed_days),"Actual consumed quantities required");req(ration_days<=supplies.ration_days&&feed_days<=supplies.feed_days,"Insufficient known supplies; adjudicate actual shortfall");return {...clone(supplies),ration_days:supplies.ration_days-ration_days,feed_days:supplies.feed_days-feed_days}}
   function resolveAttack({attack_input,damage_input=null,target=null,adjustments=null,hurt_input={}}){
@@ -143,5 +174,5 @@
     const rolled=damageRoll({...damage_input,critical:result.critical}),amount=adjustDamage({...adjustments,amount:rolled});
     return {attack:result,rolled,damage:amount,...(target?hurt(target,{...hurt_input,amount,critical:result.critical}):{})};
   }
-  return {d20,check,attack,damageRoll,adjustDamage,validateCreature,hurt,heal,deathSave,stabilize,condition,startConcentration,expireConditions,initiative,turnBudget,spendBudget,actionSurge,castSpell,nextTurn,restUnits,shortRestEligible,revival,resourceDelta,restorePools,movementCost,tempHP,travelOccurrence,dailySupplies,resolveAttack};
+  return {rules,actorRules,d20,check,attack,damageRoll,adjustDamage,validateCreature,hurt,heal,deathSave,stabilize,condition,startConcentration,expireConditions,initiative,turnBudget,spendBudget,actionSurge,castSpell,nextTurn,restUnits,shortRestEligible,standardLongRestEligible,revival,martialMaximum,martialPlan,ragePolicy,rechargeEvent,healingPotionAllowed,resourceDelta,restorePools,movementCost,tempHP,travelOccurrence,dailySupplies,resolveAttack};
 })
