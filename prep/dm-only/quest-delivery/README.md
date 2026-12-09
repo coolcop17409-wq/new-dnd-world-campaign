@@ -49,3 +49,7 @@ See OOC-WORLD-NEWS-20261208-001 and news-channels.csv. Channel rows are conditio
 
 ## Editorial integrity gate — OOC-DM-INDEPENDENCE-20261208-001
 Apply the existing QDF-1 qualitative adjudication-integrity gate and campaign/continuity/rules-adjudication-integrity.md in the normal played-experience pass. Check actual challenge/concession evidence, applicable authority, fixed facts and consequences. Flag unsupported accommodation and unjustified resistance, not legitimate corrections or owner-approved scoped design changes. Use the existing private ledger, avoid retroactive punishment and mark unavailable transcript evidence unassessable. No new schema, score, worker or synthetic gameplay.
+
+## City adventures at an actual local opportunity
+
+Use the [city register](../city-adventures/README.md) to open the one matching city. Its two hooks enter through different witnesses or physical demonstrations. Retain the current region and other viable hooks. Where the scene uses a parent-region alias, city hooks still require the actual city, compatible focus and their city-specific actor in access. Approaching Ilvaran or speaking about Ilarath from another settlement establishes neither Ilarath hook. A whole-city map click, maintenance release or newly prepared hook creates no delivery evidence. When a city adventure closes, the existing news route and the independent expeditions stay available on their own conditions.

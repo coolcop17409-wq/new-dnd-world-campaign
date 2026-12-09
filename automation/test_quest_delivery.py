@@ -208,5 +208,42 @@ class QuestWatchdogTests(unittest.TestCase):
         self.assertTrue(edges)
 
 
+class CityAdventureCoverageTests(unittest.TestCase):
+    def test_established_cities_have_local_delivery_and_clock_owners(self):
+        root = q.ROOT
+        cities = {path.stem for path in (root / "content/city-maps").glob("*.json")}
+        self.assertTrue(cities)
+        folder = root / "prep/dm-only/city-adventures"
+        self.assertEqual({path.stem for path in folder.glob("*.md")} - {"README"}, cities)
+        arcs, hooks, _ = q.catalogue()
+        with (root / "prep/dm-only/quest-delivery/news-channels.csv").open(newline="") as stream:
+            news = list(csv.DictReader(stream))
+        with (root / "prep/dm-only/world-development/faction-plans.csv").open(newline="") as stream:
+            plans = list(csv.DictReader(stream))
+        for city in sorted(cities):
+            with self.subTest(city=city):
+                arc = "city-" + city
+                owner = arcs[arc]["owner"]
+                self.assertEqual(root / owner, folder / (city + ".md"))
+                text = (root / owner).read_text()
+                local = [h for h in hooks.values() if h["arc"] == arc and h["readiness"] == "ready"]
+                self.assertGreaterEqual(len({h["actor"] for h in local}), 2)
+                self.assertGreaterEqual(len({h["channel"] for h in local}), 2)
+                for h in local:
+                    self.assertIn(city, h["regions"].split())
+                    self.assertNotIn("party", h["regions"].split())
+                    self.assertIn(h["opening"], text)
+                    self.assertIn(h, q.reachable(hooks, {"region": city, "access": [h["actor"]]}))
+                    self.assertNotIn(h, q.reachable(hooks, {"region": city, "access": []}))
+                self.assertTrue(any(n["arc"] == arc and n["owner"] == owner and
+                                    n["source_hook"] in {h["id"] for h in local} for n in news))
+                self.assertTrue(any(p["source"] == owner and city in p["regions"].split() for p in plans))
+                self.assertIn("campaign/continuity/city-adventure-rubric.md",
+                              (folder / "README.md").read_text())
+                for position in range(1, 13):
+                    self.assertIn(f"| C{position:02} |", text)
+                    self.assertIn(f"**T{position:02} ·", text)
+
+
 if __name__ == "__main__":
     unittest.main()

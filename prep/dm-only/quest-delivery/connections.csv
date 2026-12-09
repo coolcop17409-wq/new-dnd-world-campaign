@@ -32,3 +32,105 @@ stormhold,principal harbor,place,OR-ST-C supplies an independently reachable loc
 fenar,hedra-invitation,person,V entrusted Fenar with a voluntary invitation for Hedra to visit his other homes. Only an actual family exchange can carry it further.,automation/recovery/chunks/D441/PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001.json#D441-V-INVITES-HEDRA-TO-VISIT-OTHER-VAISHNAVI-HOMES-001
 fenar,homecoming-conversation,person,V heard Fenar’s hope to be recognized for the life she chose. She may draw on the shared conversation when deciding what to tell her family.,automation/recovery/chunks/D454/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json#D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001
 divine,sedgecross-carriers,place,The receiving-road exchange and depot serve the same feeder track. Leth’s dated evacuation sketch and Tarn’s separately held counterfoil can be tested against the yard before anyone approaches a killer.,prep/dm-only/dm-only-three-divine-deaths-glass-spear.md
+city-allhaven,allhaven,place,Citywide conflict and local authority at Round Court Baths and Longroof Bonded Sheds.,content/city-maps/allhaven.json
+city-allhaven,courtyard-of-sureties,place,Courtyard of Sureties gives access to another constituency within the city.,content/city-maps/allhaven.json
+city-allhaven,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-ashcrown,ashcrown,place,Citywide conflict and local authority at Liberation Pillar and The Stone Derrick.,content/city-maps/ashcrown.json
+city-ashcrown,hall-of-patterns,place,Hall of Patterns gives access to another constituency within the city.,content/city-maps/ashcrown.json
+city-ashcrown,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
+city-bellhaven,bellhaven,place,Citywide conflict and local authority at Headland Bell and Switchback Inn.,content/city-maps/bellhaven.json
+city-bellhaven,pilot-landing,place,Pilot Landing gives access to another constituency within the city.,content/city-maps/bellhaven.json
+city-bellhaven,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-blackweir,blackweir,place,Citywide conflict and local authority at The Great Slipway and Samples Hall.,content/city-maps/blackweir.json
+city-blackweir,the-basin-garden,place,The Basin Garden gives access to another constituency within the city.,content/city-maps/blackweir.json
+city-blackweir,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
+city-caer-veylan,caer-veylan,place,Citywide conflict and local authority at Artisan and performance arcade and Garrison parade ground.,content/city-maps/caer-veylan.json
+city-caer-veylan,the-copper-hearth,place,The Copper Hearth gives access to another constituency within the city.,content/city-maps/caer-veylan.json
+city-caer-veylan,veyr-regional-security,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/veyr-regional-security.md
+city-caereth,caereth,place,Citywide conflict and local authority at Long Vigil Chapel and Old Muster Hall.,content/city-maps/caereth.json
+city-caereth,mercy-steps-hospice,place,Mercy Steps Hospice gives access to another constituency within the city.,content/city-maps/caereth.json
+city-caereth,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-dawnrest,dawnrest,place,Citywide conflict and local authority at Garden of First Light and Glaziers’ Yards.,content/city-maps/dawnrest.json
+city-dawnrest,first-meal-hall,place,First Meal Hall gives access to another constituency within the city.,content/city-maps/dawnrest.json
+city-dawnrest,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-dunrath,dunrath,place,Citywide conflict and local authority at Delegates’ Green and West Crag Hall.,content/city-maps/dunrath.json
+city-dunrath,guest-table-house,place,Guest Table House gives access to another constituency within the city.,content/city-maps/dunrath.json
+city-dunrath,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-dunwall,dunwall,place,Citywide conflict and local authority at Three Ovens Yard and Bridge Gate Court.,content/city-maps/dunwall.json
+city-dunwall,quay-granary,place,Quay Granary gives access to another constituency within the city.,content/city-maps/dunwall.json
+city-dunwall,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-embercrown,embercrown,place,Citywide conflict and local authority at Royal Forge and South Casting House.,content/city-maps/embercrown.json
+city-embercrown,pattern-court,place,Pattern Court gives access to another constituency within the city.,content/city-maps/embercrown.json
+city-embercrown,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-frostbound,frostbound,place,Citywide conflict and local authority at Westfold Court and The Covered Granary.,content/city-maps/frostbound.json
+city-frostbound,sledge-iron-yard,place,Sledge-Iron Yard gives access to another constituency within the city.,content/city-maps/frostbound.json
+city-frostbound,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
+city-gorvath,gorvath,place,Citywide conflict and local authority at The Bakers' Green and Barge Factors' Court.,content/city-maps/gorvath.json
+city-gorvath,eastern-grain-rounds,place,Eastern Grain Rounds gives access to another constituency within the city.,content/city-maps/gorvath.json
+city-gorvath,iron-dominion,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/iron-dominion.md
+city-harrowdelve,harrowdelve,place,Citywide conflict and local authority at Temple of the Bridgewardens and Centerbridge Exchange.,content/city-maps/harrowdelve.json
+city-harrowdelve,east-rescue-house,place,East Rescue House gives access to another constituency within the city.,content/city-maps/harrowdelve.json
+city-harrowdelve,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-hearthmeet,hearthmeet,place,Citywide conflict and local authority at Flood Hosts’ Kitchen and The Pegmakers’ Yard.,content/city-maps/hearthmeet.json
+city-hearthmeet,first-water-steps,place,First-Water Steps gives access to another constituency within the city.,content/city-maps/hearthmeet.json
+city-hearthmeet,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-hearthwick,hearthwick,place,Citywide conflict and local authority at Blossom Common and Winter Pantry.,content/city-maps/hearthwick.json
+city-hearthwick,common-bee-yard,place,Common Bee Yard gives access to another constituency within the city.,content/city-maps/hearthwick.json
+city-hearthwick,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-ilarath,ilarath,place,Citywide conflict and local authority at Basin Audience Hall and Stone Model Hall.,content/city-maps/ilarath.json
+city-ilarath,water-listeners-lodge,place,Water-Listeners' Lodge gives access to another constituency within the city.,content/city-maps/ilarath.json
+city-ilarath,elves-underdark,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/elves-underdark.md
+city-kithring,kithring,place,Citywide conflict and local authority at Compact Square and Piermakers' Yard.,content/city-maps/kithring.json
+city-kithring,caravan-hearth,place,Caravan Hearth gives access to another constituency within the city.,content/city-maps/kithring.json
+city-kithring,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-merovar,merovar,place,Citywide conflict and local authority at The Great Mould Loft and The Two-Harbor Signal House.,content/city-maps/merovar.json
+city-merovar,the-open-mess,place,The Open Mess gives access to another constituency within the city.,content/city-maps/merovar.json
+city-merovar,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-orsaven,orsaven,place,Citywide conflict and local authority at Marigold Playhouse and Workers’ drying gallery.,content/city-maps/orsaven.json
+city-orsaven,north-quay-glazier,place,North Quay Glazier gives access to another constituency within the city.,content/city-maps/orsaven.json
+city-orsaven,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-prismhollow,prismhollow,place,Citywide conflict and local authority at West Demonstration Hall and Ridge Observatory.,content/city-maps/prismhollow.json
+city-prismhollow,pattern-library,place,Pattern Library gives access to another constituency within the city.,content/city-maps/prismhollow.json
+city-prismhollow,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-sarazir,sarazir,place,Citywide conflict and local authority at Water Court and River Storehouses.,content/city-maps/sarazir.json
+city-sarazir,pilots-steps,place,Pilots' Steps gives access to another constituency within the city.,content/city-maps/sarazir.json
+city-sarazir,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-selwick,selwick,place,Citywide conflict and local authority at The Hook Steps and Four Piers Weighhouse.,content/city-maps/selwick.json
+city-selwick,crew-share-house,place,Crew Share House gives access to another constituency within the city.,content/city-maps/selwick.json
+city-selwick,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-sevenarches,sevenarches,place,Citywide conflict and local authority at Common Boat Steps and South Boat Cradle.,content/city-maps/sevenarches.json
+city-sevenarches,high-refuge-terraces,place,High Refuge Terraces gives access to another constituency within the city.,content/city-maps/sevenarches.json
+city-sevenarches,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-southwatch,southwatch,place,Citywide conflict and local authority at Lastlight Landing and The High Well.,content/city-maps/southwatch.json
+city-southwatch,the-returning-banks-kitchen,place,The Returning Banks Kitchen gives access to another constituency within the city.,content/city-maps/southwatch.json
+city-southwatch,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-stillglade,stillglade,place,Citywide conflict and local authority at Guests’ Table and Hurdlemakers’ Shed.,content/city-maps/stillglade.json
+city-stillglade,rain-hall,place,Rain Hall gives access to another constituency within the city.,content/city-maps/stillglade.json
+city-stillglade,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
+city-stormhold,stormhold,place,Citywide conflict and local authority at Hall of Copies and Careening Steps.,content/city-maps/stormhold.json
+city-stormhold,windward-guest-court,place,Windward Guest Court gives access to another constituency within the city.,content/city-maps/stormhold.json
+city-stormhold,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
+city-talaris,talaris,place,Citywide conflict and local authority at Royal Dockyards and Blue Slate Exchange.,content/city-maps/talaris.json
+city-talaris,hawser-court,place,Hawser Court gives access to another constituency within the city.,content/city-maps/talaris.json
+city-talaris,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-thalanor,thalanor,place,Citywide conflict and local authority at Return Hall and Upper Nursery.,content/city-maps/thalanor.json
+city-thalanor,ring-orchard,place,Ring Orchard gives access to another constituency within the city.,content/city-maps/thalanor.json
+city-thalanor,elves-underdark,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/elves-underdark.md
+city-thornveil,thornveil,place,Citywide conflict and local authority at Cascade Steps and The Round Cistern.,content/city-maps/thornveil.json
+city-thornveil,cloister-library,place,Cloister Library gives access to another constituency within the city.,content/city-maps/thornveil.json
+city-thornveil,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
+city-vathrune,vathrune,place,Citywide conflict and local authority at Five-Petal Court and Awning Square.,content/city-maps/vathrune.json
+city-vathrune,resident-civic-council,place,Resident Civic Council gives access to another constituency within the city.,content/city-maps/vathrune.json
+city-vathrune,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
+city-veyport,veyport,place,Citywide conflict and local authority at Seven Shutters Hall and The Long Auction Hall.,content/city-maps/veyport.json
+city-veyport,canal-pilots-stair,place,Canal Pilots’ Stair gives access to another constituency within the city.,content/city-maps/veyport.json
+city-veyport,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
+city-veyrhold,veyrhold,place,Citywide conflict and local authority at Westbank School and Service Academy.,content/city-maps/veyrhold.json
+city-veyrhold,remount-court,place,Remount Court gives access to another constituency within the city.,content/city-maps/veyrhold.json
+city-veyrhold,veyr-regional-security,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/veyr-regional-security.md
+city-vhalzareth,vhalzareth,place,Citywide conflict and local authority at Lantern Exchange and Lower Measuring Walk.,content/city-maps/vhalzareth.json
+city-vhalzareth,stepside-kitchens,place,Stepside Kitchens gives access to another constituency within the city.,content/city-maps/vhalzareth.json
+city-vhalzareth,elves-underdark,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/elves-underdark.md
+city-waymeet,waymeet,place,Citywide conflict and local authority at Green Oak and Communal Framing Floor.,content/city-maps/waymeet.json
+city-waymeet,boundary-walk-fork,place,Boundary Walk Fork gives access to another constituency within the city.,content/city-maps/waymeet.json
+city-waymeet,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md

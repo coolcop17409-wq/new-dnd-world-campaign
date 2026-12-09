@@ -77,3 +77,7 @@ planActions(packet,actions,rng_evidence,clock) returns explicit effects, roll us
 Instance initializer and player view: campaigns/INSTANCE_CONTRACT.md and application/README.md. New instances remain staged/fixture; no copying Valenthia owners. The sole current specialist consumer is explicit in the registry. Player view is allowlisted current party + known typed facts + per-instance known atlas names; do not export the private packet. Not authenticated hosting.
 
 The active openHot validates the selected experience file's immutable safeguards and returns its preferences/source pin. Discovery seeds are activation-pinned; actual later disclosures use accepted player-known facts. Use the clean-checkout CLI export and staged initializer documented in application/README.md and campaigns/INSTANCE_CONTRACT.md. They do not activate or alter main.
+
+## City adventure lookup
+
+At a city scene the normal quest, faction and news catalogues route to the local [DM city adventure owner](../prep/dm-only/city-adventures/README.md). Select by actual city and available source. Load Arrival and People for a first visit, then the relevant chapter, site or clock. Evaluate an independently due city plan on a real elapsed-time or regional trigger even when the party is elsewhere. A source-backed faction candidate can exist before an actual scheme is enrolled. Persist real changes only through the selected campaign’s existing accepted-play path.
