@@ -2,23 +2,23 @@
   "schema_version": 1,
   "domain": "continuity",
   "status": "PASS",
-  "validated_commit": "b422c2c359863b2035ec5337a81197efbad6c1c3",
+  "validated_commit": "3589d119eeb887b1bb943d3f27ed0e0bf0287b70",
   "covered_request": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
   "source_pins": {
-    "automation/build_play_packet.py": "49d0d091262f545bd091aebd4720d5c72a10bc91",
-    "automation/domain_watermarks.py": "a1e02ad46ec533b20d62522ea433113f49f3706d",
+    "automation/build_play_packet.py": "58c57f041c757125433cdad8c567016c65e50ebf",
+    "automation/domain_watermarks.py": "608c545c18652d42f638c9963a0b8bf630784ad3",
     "automation/jobs/domain-validation.json": "a8f5ac2f9bc2ce335d8fba64b61b247207288818",
     "automation/recovery/active.json": "df0e369abda4b765533e0af3921c54a5cb164787",
     "automation/sync_validate.py": "87686a80b529284ccf4d59331286996d70541893",
     "campaign/continuity/campaign-state.md": "bddb93c886db96d708dceddb158ad719598b07c7",
     "campaign/continuity/rules-combat-recovery.md": "e65d6e87947034a448c7370678fe3c29261da495",
-    "campaign/continuity/rules-dm-procedures.md": "3542d0c2c43a067ec21f2778c08ba4b425a2cff1",
+    "campaign/continuity/rules-dm-procedures.md": "9652331a34ce05ee045b26b8dcdfed2886e90e08",
     "campaign/continuity/rules-estate-economy.md": "b519a6ef32ae55a1937006fc63de9be27ec3bdaf",
-    "campaign/continuity/rules-quest-design.md": "4d7f4266e9042e9b76971be35f59b52ed53954e7",
+    "campaign/continuity/rules-quest-design.md": "36f91b21ba1eb0c1bf9def78cdab96e2c4ff0fbe",
     "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
     "campaign/continuity/rules.md": "1219963d0702ba3a80d0084e1fba2497e54c83f1",
     "campaign/continuity/session-log.md": "8ac90b706b183f8e11534511c743e763695e7bf9",
-    "campaigns/valenthia/profile.json": "bc8b69dfce12d9dadb52129915349a998f0234fd"
+    "campaigns/valenthia/profile.json": "12bf7e47d3ef5678ec1bf3889d5f82364d5261c8"
   },
   "checks": [
     {
