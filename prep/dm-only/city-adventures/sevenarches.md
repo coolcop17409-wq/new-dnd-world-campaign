@@ -12,11 +12,11 @@ Sevenarches is the river seat of the Crooked Bridges, a league of halfling marke
 
 The crossings give the league a common interest and its residents a common danger. Bridge sponsors share the town with cooks, boatwrights and carriers whose customers disappear when traffic stops. On Eastbank a knock on the door can mean the lower houses need to move. The gardens and stone courts of Terrace Rise then come to serve a different part of town, with room for bedding and livestock above the water. Whether seeking a berth or a place as an apprentice, a newcomer will often get farther at an inn table with someone willing to make an introduction.
 
-**An afternoon of ordinary life.** At South Road Garden families tune hollow reeds to the hum of each bridge. Jessa collects the inevitable wrong notes in songs of their own.
+**An afternoon of ordinary life.** At South Road Garden families tune hollow reeds to the hum of each bridge. Bonnie collects the inevitable wrong notes in songs of their own.
 
-**First opening · Jessa Curl.** Jessa points to a set breakfast table floating beneath the bridge. “There were four bowls on that table. I’ve only counted two people ashore.”
+**First opening · Bonnie Throssel.** Bonnie points to a set breakfast table floating beneath the bridge. “There were four bowls on that table. I’ve only counted two people ashore.”
 
-**Independent opening · Old Penn.** Penn recognizes a bolt under the drifting house and offers to show a guest where the other end of the iron used to be.
+**Independent opening · Old Cormorant.** Cormorant recognizes a bolt under the drifting house and offers to show a guest where the other end of the iron used to be.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ One morning a small house floats past the common steps with its breakfast table 
 
 ## People to play
 
-**Jessa Curl, passenger boat master.** Asks the shortest passenger where to put the step. Wants households evacuated together. Has a flat boat and two rowers, no tow vessel. Will row away from a wealthy customer for a neighbor.
+**Bonnie Throssel, passenger boat master.** Asks the shortest passenger where to put the step. Wants households evacuated together. Has a flat boat and two rowers, no tow vessel. Will row away from a wealthy customer for a neighbor.
 
-**Old Penn, founding ferryman.** Can tie a loop in his sleep and pretend he didn’t. Wants the old moorings remembered, though he once let them be covered over. Has a private river sketch, not a license to enter occupied homes.
+**Old Cormorant, founding ferryman.** Can tie a loop in his sleep and pretend he didn’t. Wants the old moorings remembered, though he once let them be covered over. Has a private river sketch, not a license to enter occupied homes.
 
-**Harad Kelt, barge representative.** Puts a thumb over the label on his expensive bottle. Wants the inner turn open; can divert willing barges for one unloading. Will accept difficult freight terms when shown what leaving a house costs.
+**Gilbert Odwell, barge representative.** Puts a thumb over the label on his expensive bottle. Wants the inner turn open; can divert willing barges for one unloading. Will accept difficult freight terms when shown what leaving a house costs.
 
 ## Chapters
 
@@ -44,7 +44,7 @@ One morning a small house floats past the common steps with its breakfast table 
 
 ## Clues
 
-Penn can identify the paired rings from his sketch; the drifting house carries a bolt worn on the landward side; a passenger heard matching iron strokes at successive landings while the eddy remained still. Each supports tracing the tether, not a supernatural flood.
+Cormorant can identify the paired rings from his sketch; the drifting house carries a bolt worn on the landward side; a passenger heard matching iron strokes at successive landings while the eddy remained still. Each supports tracing the tether, not a supernatural flood.
 
 ## Keyed expedition
 
@@ -62,7 +62,7 @@ A roof walkway and a low ferry slip reach the abandoned winch house. Two inspect
 
 ## Clocks and news
 
-Harad needs several actual skippers to back closure. If the tether is released first, his rationale weakens. A rising river changes conditions only when weather or observations support it. The first released family can give specific news to another landing.
+Gilbert needs several actual skippers to back closure. If the tether is released first, his rationale weakens. A rising river changes conditions only when weather or observations support it. The first released family can give specific news to another landing.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -70,7 +70,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Separated foundations protect the settlement but leave the league to fund maintenance. Abandoning part of the bank can preserve freight while displacing households. Rehousing actual people takes host consent; a vote alone puts no roof over anyone.
 
-**Who can offer what.** A rescued household can invite the helpers into its recovered home and Penn can donate his private mooring sketch for the repair. Only real boat owners can promise boats or cargo compensation.
+**Who can offer what.** A rescued household can invite the helpers into its recovered home and Cormorant can donate his private mooring sketch for the repair. Only real boat owners can promise boats or cargo compensation.
 
 **A reason to come back.** A boat master can give an actual ride at an agreed time. The occupants of a rescued home may invite someone to the first meal at the recovered table.
 
@@ -102,9 +102,9 @@ A league official invites seven towns to sing from the bridges, but the city’s
 
 ### The Valley in a Bottle
 
-**Whose city is this?** Bargeman Elsen brings a bottle full of upstream earth to the League Halls. Under silt it contains a small hand-carved cradle that once belonged to councilor Hara’s missing brother. Nursery keeper Sef recognizes another family’s carving. Both are right: two families shared the same winter room. The bridge builders want to identify that room before removing its surviving pilings.
+**Whose city is this?** Bargeman Humphrey brings a bottle full of upstream earth to the League Halls. Under silt it contains a small hand-carved cradle that once belonged to councilor Joyce’s missing brother. Nursery keeper Christopher recognizes another family’s carving. Both are right: two families shared the same winter room. The bridge builders want to identify that room before removing its surviving pilings.
 
-**Rival actions, evidence and news.** The builders may remove one piling when actual water and their contracted crew permit. Hara can ask for a stay on her own family’s claim; Sef can invite both sets of kin. Compare grain in the wood, a worn repair and a living grandmother’s crooked carving tool. News can travel on a public barge after families decide which names to give.
+**Rival actions, evidence and news.** The builders may remove one piling when actual water and their contracted crew permit. Joyce can ask for a stay on her own family’s claim; Christopher can invite both sets of kin. Compare grain in the wood, a worn repair and a living grandmother’s crooked carving tool. News can travel on a public barge after families decide which names to give.
 
 **A third keyed site.** The nursery under West Landing is reached by a 25-foot quay stair or from a boat under the piling head. A 15-foot crawl connects a dry platform to the settling room. Putting weight on both remaining joists tips the platform. Shore one side from below, reach through the hatch, or bring the families to inspect the marks from the boat. No one has to recover the cradle to establish the kinship.
 
@@ -139,23 +139,23 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. At South Road Garden families tune hollow reeds to the hum of each bridge.
 
-**T02 · Decline both openings.** Leave Jessa Curl to pursue the named prerequisites in Clocks and news. Play The Lantern Under the Feast or The Bridgegarden Seeds with its own cause.
+**T02 · Decline both openings.** Leave Bonnie Throssel to pursue the named prerequisites in Clocks and news. Play The Lantern Under the Feast or The Bridgegarden Seeds with its own cause.
 
 **T03 · Choose a different map pin.** Use Bridgehead Market in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Harad Kelt an alliance. Puts a thumb over the label on his expensive bottle. Wants the inner turn open; can divert willing barges for one unloading. Will accept difficult freight terms when shown what leaving a house costs.
+**T04 · Find an unexpected ally.** Offer Gilbert Odwell an alliance. Puts a thumb over the label on his expensive bottle. Wants the inner turn open; can divert willing barges for one unloading. Will accept difficult freight terms when shown what leaving a house costs.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Jessa Curl, passenger boat master. Asks the shortest passenger where to put the step. Wants households evacuated together. Has a flat boat and two rowers, no tow vessel. Will row away from a wealthy customer for a neighbor. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Bonnie Throssel, passenger boat master. Asks the shortest passenger where to put the step. Wants households evacuated together. Has a flat boat and two rowers, no tow vessel. Will row away from a wealthy customer for a neighbor. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A boat master can give an actual ride at an agreed time. The occupants of a rescued home may invite someone to the first meal at the recovered table.
 
 **T07 · Try an early solution.** A policy dispute can follow rescue, or the player can leave the recovered families to decide it themselves.
 
-**T08 · Lose a lead.** Penn can identify the paired rings from his sketch; the drifting house carries a bolt worn on the landward side; a passenger heard matching iron strokes at successive landings while the eddy remained still. Each supports tracing the tether, not a supernatural flood.
+**T08 · Lose a lead.** Cormorant can identify the paired rings from his sketch; the drifting house carries a bolt worn on the landward side; a passenger heard matching iron strokes at successive landings while the eddy remained still. Each supports tracing the tether, not a supernatural flood.
 
-**T09 · Leave for a season.** Harad needs several actual skippers to back closure. If the tether is released first, his rationale weakens. A rising river changes conditions only when weather or observations support it. The first released family can give specific news to another landing. If those prerequisites fail, the independent conflict has its own clock. The builders may remove one piling when actual water and their contracted crew permit. Hara can ask for a stay on her own family’s claim; Sef can invite both sets of kin. Compare grain in the wood, a worn repair and a living grandmother’s crooked carving tool. News can travel on a public barge after families decide which names to give.
+**T09 · Leave for a season.** Gilbert needs several actual skippers to back closure. If the tether is released first, his rationale weakens. A rising river changes conditions only when weather or observations support it. The first released family can give specific news to another landing. If those prerequisites fail, the independent conflict has its own clock. The builders may remove one piling when actual water and their contracted crew permit. Joyce can ask for a stay on her own family’s claim; Christopher can invite both sets of kin. Compare grain in the wood, a worn repair and a living grandmother’s crooked carving tool. News can travel on a public barge after families decide which names to give.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Bridge that Sang Seven Songs with its own affected people and stakes; A rescued household can invite the helpers into its recovered home and Penn can donate his private mooring sketch for the repair.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Bridge that Sang Seven Songs with its own affected people and stakes; A rescued household can invite the helpers into its recovered home and Cormorant can donate his private mooring sketch for the repair.
 
 **T11 · Take the obvious route.** Reach stranded neighbors from the high terraces or work underneath the empty drifting house to read its foundation. Follow the first fieldwork into the personal chapter “The feast on the dry bank” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

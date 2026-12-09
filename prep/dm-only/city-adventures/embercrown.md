@@ -10,11 +10,11 @@
 
 Embercrown is the royal capital of Aundar, a gold dwarven kingdom whose households have worked the Ambercrags for generations. Its ceremonial forge stands inside a ring of royal halls. A petitioner approaching the crown takes a different passage from a worker bringing a casting to the hearth. In the High Halls an apprentice presents work before families whose own examples of good workmanship have been handed down for generations. A newcomer with a piece to show may find a household willing to set it on the same table as an heirloom. Farther down the mountain the stone is warm, but warmth feeds nobody. Valley farmers bring provisions through several gates. Their wagons unload in the vaults, and grocers sell their produce along the Long Exchange. For an introduction to a craft household, try the Long Table Hall. To commission fine work, begin in the Inlay Courts, where several masters can be visited on foot. The people sharing the oven in the Lower Hearths know what a place in one of those workshops costs a family in years of training.
 
-**An afternoon of ordinary life.** Dorra invites a visitor to play increasingly absurd tunes on cracked castings. Her first compliment is to leave a particularly ugly bell on their workbench.
+**An afternoon of ordinary life.** Griselda invites a visitor to play increasingly absurd tunes on cracked castings. Her first compliment is to leave a particularly ugly bell on their workbench.
 
-**First opening · Dorra Feld.** Dorra taps two identical-looking test bars, puts them in someone’s hands and asks which she should let the apprentices stand beside at the pour.
+**First opening · Griselda Aurhammer.** Griselda taps two identical-looking test bars, puts them in someone’s hands and asks which she should let the apprentices stand beside at the pour.
 
-**Independent opening · Kelm Ar.** A valley donor wants to know whether the metal from his mother’s kettle will call people to a rescue or command them to work. He still has its lid.
+**Independent opening · Dagobert Hollberg.** A valley donor wants to know whether the metal from his mother’s kettle will call people to a rescue or command them to work. He still has its lid.
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ A commemorative bell is to be cast from returned household metal. A court stewar
 
 ## People to play
 
-**Dorra Feld, founder.** Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw.
+**Griselda Aurhammer, founder.** Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw.
 
-**Parin Hul, royal steward.** Keeps his sleeves rolled up even at court. Wants a compulsory call after a valley failed to send aid. Has ceremonial sponsorship, needs actual donor consent for the proposed inscription.
+**Albrecht Kupfer, royal steward.** Keeps his sleeves rolled up even at court. Wants a compulsory call after a valley failed to send aid. Has ceremonial sponsorship, needs actual donor consent for the proposed inscription.
 
-**Kelm Ar, valley donor.** Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
+**Dagobert Hollberg, valley donor.** Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
 
 ## Chapters
 
 **First fieldwork.** Sort contributions by maker at Pattern Court or listen to the small trial bell in a blind exhibition. An old broken casting shows that more metal will not correct the wrong mix. Decide what to remelt, whose metal to return and whether a chorus of smaller bells would serve better.
 
-**The bell for a silent valley.** A valley delegation cannot hear the trial bell from the lodging halls. A deaf apprentice named Lorn lays a wet cloth on the sounding stone and makes the assembly feel the note through their feet. Invite him to test in the actual lower galleries, move the instrument or produce a paired visual signal. A supporter offers to buy all future rights; the apprentice decides what to license.
+**The bell for a silent valley.** A valley delegation cannot hear the trial bell from the lodging halls. A deaf apprentice named Erland lays a wet cloth on the sounding stone and makes the assembly feel the note through their feet. Invite him to test in the actual lower galleries, move the instrument or produce a paired visual signal. A supporter offers to buy all future rights; the apprentice decides what to license.
 
 **A wider struggle.** The first ceremonial summoning, if the bell is finished, can be tested by volunteers carrying real loads. A laborer might ignore it to assist a neighbor. The steward can revise the terms, publicly defend compulsion or withdraw sponsorship; no bell binds an absent household without its institutions. A working alternative lasts beyond the argument.
 
@@ -61,7 +61,7 @@ The forecourt branches to the mold loft and the stone pour floor. Each reaches t
 
 ## Clocks and news
 
-Parin must obtain donors and a free casting date. After a week spent collecting metal he can schedule only the quantity available. If Dorra refuses he needs an actual substitute workshop; her rival may prefer independent bells. A royal summons circulates only once signed.
+Albrecht must obtain donors and a free casting date. After a week spent collecting metal he can schedule only the quantity available. If Griselda refuses he needs an actual substitute workshop; her rival may prefer independent bells. A royal summons circulates only once signed.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -69,7 +69,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A mutual-aid bell lets villages call help without yielding their labor rights. A royal service bell carries the narrower consent actually gained. A chorus places the ability to call aid in several hands. Whatever was returned to a family remains theirs.
 
-**Who can offer what.** Dorra can present a signed, sound test bell and permit a learner to attend one casting shift. Kelm can return one identifiable household object only with its owner's consent. A crown grant has no place on this funding card.
+**Who can offer what.** Griselda can present a signed, sound test bell and permit a learner to attend one casting shift. Dagobert can return one identifiable household object only with its owner's consent. A crown grant has no place on this funding card.
 
 **A reason to come back.** A founder can share a bench and a donor can return her own metal. Royal patronage requires the authorized sponsor. An original bell sung back by valley choirs is a societal reward with a real source.
 
@@ -124,15 +124,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Dorra invites a visitor to play increasingly absurd tunes on cracked castings.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Griselda invites a visitor to play increasingly absurd tunes on cracked castings.
 
-**T02 · Decline both openings.** Leave Dorra Feld to pursue the named prerequisites in Clocks and news. Play The Crown Mold or The Last Family Wagon with its own cause.
+**T02 · Decline both openings.** Leave Griselda Aurhammer to pursue the named prerequisites in Clocks and news. Play The Crown Mold or The Last Family Wagon with its own cause.
 
 **T03 · Choose a different map pin.** Use The Green Well in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Kelm Ar an alliance. Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
+**T04 · Find an unexpected ally.** Offer Dagobert Hollberg an alliance. Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Dorra Feld, founder. Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Griselda Aurhammer, founder. Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A founder can share a bench and a donor can return her own metal. Royal patronage requires the authorized sponsor. An original bell sung back by valley choirs is a societal reward with a real source.
 
@@ -140,9 +140,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** The founder can ring two unequal test bars; valley donors retain the matching handles to identifiable pieces; a junior caster can show bubbles exposed by the first failed pour. Together or separately these justify stopping for a genuine trial.
 
-**T09 · Leave for a season.** Parin must obtain donors and a free casting date. After a week spent collecting metal he can schedule only the quantity available. If Dorra refuses he needs an actual substitute workshop; her rival may prefer independent bells. A royal summons circulates only once signed.
+**T09 · Leave for a season.** Albrecht must obtain donors and a free casting date. After a week spent collecting metal he can schedule only the quantity available. If Griselda refuses he needs an actual substitute workshop; her rival may prefer independent bells. A royal summons circulates only once signed.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Supper of Seven Metals with its own affected people and stakes; Dorra can present a signed, sound test bell and permit a learner to attend one casting shift.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Supper of Seven Metals with its own affected people and stakes; Griselda can present a signed, sound test bell and permit a learner to attend one casting shift.
 
 **T11 · Take the obvious route.** Sort contributions by maker at Pattern Court or listen to the small trial bell in a blind exhibition. Follow the first fieldwork into the personal chapter “The bell for a silent valley” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

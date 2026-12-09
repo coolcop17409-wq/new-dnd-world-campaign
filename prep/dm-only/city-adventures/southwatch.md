@@ -10,11 +10,11 @@
 
 Southwatch is Oathmark’s seaport on the Serean Sea. A sheltered southern inlet gives the federation a direct crossing to Lastlight and access to other ports without sending its goods through Zafira. Cargo from the headwaters comes by wagon. In the Caravan Ward it can be broken into smaller lots, stored at West Basin or taken to the deep berths, all before a ship is ready to receive it. Fishing families work a shallower cove where a boat can beach near its owner’s door. Those two stretches of shore make very different demands on people who share an assembly. Merchants want money spent on harbors and shipping. Inland households need safe roads and frontier protection, and their teams put the goods on Southwatch’s quays in the first place. In Household Close the people entitled to speak for recognized households can hear both cases. Someone traveling toward Hearthmeet should look for an experienced handler at Harness Court. Someone hoping to sail for Lastlight should find out from the pilots at the Serean Quays which ships are actually making the crossing.
 
-**An afternoon of ordinary life.** Olan shares his way of telling how long a crossing felt by the song he could no longer bear to hear. Nell has a song for exactly that occasion.
+**An afternoon of ordinary life.** Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear. Dinah has a song for exactly that occasion.
 
-**First opening · Nell Ar.** Nell sets a full bowl beside an empty traveler’s chest. “The chest has a place ashore. I want to introduce you to its owner.”
+**First opening · Dinah Pember.** Dinah sets a full bowl beside an empty traveler’s chest. “The chest has a place ashore. I want to introduce you to its owner.”
 
-**Independent opening · Olan Mer.** Olan shows a broken crew token to a family at the landing. He would like them to hear the promise before telling him what it cost.
+**Independent opening · Cosmas Vico.** Cosmas shows a broken crew token to a family at the landing. He would like them to hear the promise before telling him what it cost.
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ A ship arrives carrying families with household pledges from Southwatch sailors 
 
 ## People to play
 
-**Torra Berr, carrier factor.** Taps a spoon when someone confuses cargo and passage. Wants profitable passenger berths reserved for paying households. Can allocate space on her own boats, not speak for the port. Will give up one berth for a workable reciprocal agreement.
+**Octavia Boyce, carrier factor.** Taps a spoon when someone confuses cargo and passage. Wants profitable passenger berths reserved for paying households. Can allocate space on her own boats, not speak for the port. Will give up one berth for a workable reciprocal agreement.
 
-**Nell Ar, kitchen host.** Feeds two people from one bowl to demonstrate a point. Wants households to meet before anyone is entered on a list. Has cooks and a dry room, not housing for an entire ship. Will protect a family’s refusal to be named.
+**Dinah Pember, kitchen host.** Feeds two people from one bowl to demonstrate a point. Wants households to meet before anyone is entered on a list. Has cooks and a dry room, not housing for an entire ship. Will protect a family’s refusal to be named.
 
-**Olan Mer, Lastlight sailor.** Pauses as if listening for a fog bell. Wants his late crewmate’s sister received and has the original pledge and a broken token. Knows nothing about inland land rights. Will keep the others aboard by choice, not confinement.
+**Cosmas Vico, Lastlight sailor.** Pauses as if listening for a fog bell. Wants his late crewmate’s sister received and has the original pledge and a broken token. Knows nothing about inland land rights. Will keep the others aboard by choice, not confinement.
 
 ## Chapters
 
 **First fieldwork.** Trace old pledges through the Inland Letter House or host a meal with the people who remember making them. The High Well committee has space for water allotments but no power to assign beds. Decide who can offer permanent homes and what to do for visitors who want only a safe return crossing.
 
-**The house that made two promises.** At the returning banks kitchen, a hostess named Ila learns both sailors her family pledged a bed to are alive. One secretly only wants a place to sleep before sailing back. A long-term believer in the port guarantee sees that as a test case and wants publicity. Meet them away from the landing; a private return passage can be the more generous result.
+**The house that made two promises.** At the returning banks kitchen, a hostess named Charity learns both sailors her family pledged a bed to are alive. One secretly only wants a place to sleep before sailing back. A long-term believer in the port guarantee sees that as a test case and wants publicity. Meet them away from the landing; a private return passage can be the more generous result.
 
 **A wider struggle.** Ship families can trial a guest house under several independent hosts instead of a citizenship condition at the harbor gate. A merchant offers to cover bread for one sitting, not an annual allowance. A meal, a sleeping place and a legal harbor claim are different achievements. Which survives when the next ship actually arrives depends on those who pledged it.
 
@@ -61,7 +61,7 @@ The steep market ramp or waterside rail leads to an open boat shed, with a loft 
 
 ## Clocks and news
 
-Torra must secure a vote by carriers and actually refuse a passage before her plan changes supply. Nell can find individual hosts over later visits, contingent on consent. Letters travel by named ship; families should not hear a rumor from a port no ship has reached.
+Octavia must secure a vote by carriers and actually refuse a passage before her plan changes supply. Dinah can find individual hosts over later visits, contingent on consent. Letters travel by named ship; families should not hear a rumor from a port no ship has reached.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -69,7 +69,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Private hosts protect particular people. A reciprocal port practice can open future doors at real shipping cost. A rejected rule leaves free households to offer their own rooms. No visitor is forced to stay as proof of success.
 
-**Who can offer what.** Nell can provide meals within her own kitchen’s capacity. Olan may lend his personal sea chest or introductions to his own crew after a safe landing. He cannot convey a permanent berth or another household’s home.
+**Who can offer what.** Dinah can provide meals within her own kitchen’s capacity. Cosmas may lend his personal sea chest or introductions to his own crew after a safe landing. He cannot convey a permanent berth or another household’s home.
 
 **A reason to come back.** A willing kitchen host can introduce a guest to a household. Real members can invite V back to the seamen’s supper; they cannot grant passage on another captain's ship.
 
@@ -124,15 +124,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Olan shares his way of telling how long a crossing felt by the song he could no longer bear to hear.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear.
 
-**T02 · Decline both openings.** Leave Nell Ar to pursue the named prerequisites in Clocks and news. Play The Passenger Who Paid in Song or The Folded Roof with its own cause.
+**T02 · Decline both openings.** Leave Dinah Pember to pursue the named prerequisites in Clocks and news. Play The Passenger Who Paid in Song or The Folded Roof with its own cause.
 
 **T03 · Choose a different map pin.** Use The Watermarket in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Olan Mer an alliance. Pauses as if listening for a fog bell. Wants his late crewmate’s sister received and has the original pledge and a broken token. Knows nothing about inland land rights. Will keep the others aboard by choice, not confinement.
+**T04 · Find an unexpected ally.** Offer Cosmas Vico an alliance. Pauses as if listening for a fog bell. Wants his late crewmate’s sister received and has the original pledge and a broken token. Knows nothing about inland land rights. Will keep the others aboard by choice, not confinement.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Torra Berr, carrier factor. Taps a spoon when someone confuses cargo and passage. Wants profitable passenger berths reserved for paying households. Can allocate space on her own boats, not speak for the port. Will give up one berth for a workable reciprocal agreement. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Octavia Boyce, carrier factor. Taps a spoon when someone confuses cargo and passage. Wants profitable passenger berths reserved for paying households. Can allocate space on her own boats, not speak for the port. Will give up one berth for a workable reciprocal agreement. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A willing kitchen host can introduce a guest to a household. Real members can invite V back to the seamen’s supper; they cannot grant passage on another captain's ship.
 
@@ -140,9 +140,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** The matching pieces of a crew token establish a particular promise; a surviving writer has a dated duplicate at the letter house; a packed meal vessel carries a family’s host mark recognized by someone outside the ship. Neither citizenship nor housing for all can be inferred from one.
 
-**T09 · Leave for a season.** Torra must secure a vote by carriers and actually refuse a passage before her plan changes supply. Nell can find individual hosts over later visits, contingent on consent. Letters travel by named ship; families should not hear a rumor from a port no ship has reached.
+**T09 · Leave for a season.** Octavia must secure a vote by carriers and actually refuse a passage before her plan changes supply. Dinah can find individual hosts over later visits, contingent on consent. Letters travel by named ship; families should not hear a rumor from a port no ship has reached.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Captain’s Shore Day with its own affected people and stakes; Nell can provide meals within her own kitchen’s capacity.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Captain’s Shore Day with its own affected people and stakes; Dinah can provide meals within her own kitchen’s capacity.
 
 **T11 · Take the obvious route.** Trace old pledges through the Inland Letter House or host a meal with the people who remember making them. Follow the first fieldwork into the personal chapter “The house that made two promises” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

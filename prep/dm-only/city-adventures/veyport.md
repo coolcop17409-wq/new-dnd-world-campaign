@@ -10,11 +10,11 @@
 
 Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors. Each member port governs its own waterfront. What brings delegates together here is business a single port cannot settle alone, from common tariffs to relations with Talassar and the ships required for common service. The elected admiral can ask a shipowner to spare a vessel. A crew still has to consider who will pay for its time and what becomes of its earnings if someone fails to return. At Muster Leases Court those questions have owners, crews and a particular sailing in view. At the Petition Arcade beside the assembly, dockworkers can press a case on the delegates, although work on the waterfront carries less political weight than a great merchant household or guild. The republic won its independence from Talassar after a dispute over naval taxes and foreign trade. Sailors and shipwrights fought for it alongside the councils. Follow the canal bridges from the old commercial gardens to the working slips and it is easy to see how differently those families live with the settlement today.
 
-**An afternoon of ordinary life.** Pella’s game on the steps is guessing a sail’s home port before guessing its crew’s favorite soup. She is generally right about the soup.
+**An afternoon of ordinary life.** Bianca’s game on the steps is guessing a sail’s home port before guessing its crew’s favorite soup. She is generally right about the soup.
 
-**First opening · Pella Sen.** Pella holds out two credentials, both with the same seal. “Tell me what you think I was sent to promise. Then let the other captain read hers.”
+**First opening · Bianca Pirro.** Bianca holds out two credentials, both with the same seal. “Tell me what you think I was sent to promise. Then let the other captain read hers.”
 
-**Independent opening · Ivon Kerk.** Ivon offers his own crew for a single tow while refusing the agent’s permanent contract. He can take a witness to the actual waiting boat.
+**Independent opening · Wenceslas Morillon.** Wenceslas offers his own crew for a single tow while refusing the agent’s permanent contract. He can take a witness to the actual waiting boat.
 
 ## What is really happening
 
@@ -22,11 +22,11 @@ Two captains bring authentic credentials for the same distant harbor to the same
 
 ## People to play
 
-**Venn Ro, towage agent.** Offers a chair with his best sightline. Wants a long contract while captains are alarmed. Has hired tugs for the current season only; needs renewed votes and real boat owners.
+**Nicolau Lobo, towage agent.** Offers a chair with his best sightline. Wants a long contract while captains are alarmed. Has hired tugs for the current season only; needs renewed votes and real boat owners.
 
-**Pella Sen, first envoy.** Draws the shape of the stranded vessel before discussing policy. Wants immediate relief and has a narrow mandate. Her daughter serves on the second envoy’s ship. Will accept help that carries no future subsidy.
+**Bianca Pirro, first envoy.** Draws the shape of the stranded vessel before discussing policy. Wants immediate relief and has a narrow mandate. Her daughter serves on the second envoy’s ship. Will accept help that carries no future subsidy.
 
-**Ivon Kerk, second envoy.** Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
+**Wenceslas Morillon, second envoy.** Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
 
 ## Chapters
 
@@ -34,7 +34,7 @@ Two captains bring authentic credentials for the same distant harbor to the same
 
 **The price of a stranded berth.** Two families take turns tending a wreck near Stranded Berth House and both deserve compensation for different work. A towing agent offers a settlement only if the families let him claim every service under his own charter. Run an actual separation drill using an empty barge and ask the families which part each can safely handle. One wants to sell his claim; the other wants her work named.
 
-**A wider struggle.** An arriving harbor delegate, Eda Linn, offers a third option: an agreement that expires when the last original ship is floated. She can only bind her own vote, and the visiting skippers can still decline the work. Walk the stranded shell with owners, mark what is theirs and return a sound hull while the bigger contract remains undecided.
+**A wider struggle.** An arriving harbor delegate, Marguerite Rousse, offers a third option: an agreement that expires when the last original ship is floated. She can only bind her own vote, and the visiting skippers can still decline the work. Walk the stranded shell with owners, mark what is theirs and return a sound hull while the bigger contract remains undecided.
 
 **A choice the city will remember.** Two envoys can both cast their votes by boat if the boat lies at the assembly stair. A channel pilot will give up that berth for one tide, at the cost of losing a paying tow. Ask whom the pilot actually wants heard, find a mooring within earshot, or accept separate testimony. The delegates may agree on the vote yet refuse to join the same tow association afterward.
 
@@ -60,7 +60,7 @@ The quay stair and an upper crane walk meet above a sunken tow berth. A low lock
 
 ## Clocks and news
 
-Venn needs a shipowner, signatures and the actual sitting before he can bid exclusive service. A messenger returning with clarification takes real sailing time; a local limited rescue can happen sooner. Pilots pass news by manifest, crews by firsthand stories.
+Nicolau needs a shipowner, signatures and the actual sitting before he can bid exclusive service. A messenger returning with clarification takes real sailing time; a local limited rescue can happen sooner. Pilots pass news by manifest, crews by firsthand stories.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -68,9 +68,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A narrow vote saves the vessel without binding future taxpayers. Shared towage establishes a loose cooperative; a chartered operator gets only the terms actually approved. Captains can continue to disagree without either credential being false.
 
-**Who can offer what.** Ivon can pledge his crew for one agreed tow only if its members and owner actually assent. Pella can give a helper her chart of the berth approaches, a copy made for her own use. No blanket ship-service award.
+**Who can offer what.** Wenceslas can pledge his crew for one agreed tow only if its members and owner actually assent. Bianca can give a helper her chart of the berth approaches, a copy made for her own use. No blanket ship-service award.
 
-**A reason to come back.** Pella can offer a seat at a captains’ supper. An apprentice thanked in public may teach a guest to read the local tide board. An assembly seat and permanent towage rights remain for their proper institutions.
+**A reason to come back.** Bianca can offer a seat at a captains’ supper. An apprentice thanked in public may teach a guest to read the local tide board. An assembly seat and permanent towage rights remain for their proper institutions.
 
 ## Other adventures
 
@@ -100,9 +100,9 @@ The Long Auction Hall opens a sale of unclaimed tools. Apprentices bid imaginary
 
 ### One Boat for Two Cities
 
-**Whose city is this?** The Assembly of Harbors is offered a former infirmary boat. Midwife Lari wants it permanently moored where children actually live. Relief pilot Ved wants it free to answer sinking vessels. Caulker Jessa owns its working pump and will install it only after her crew’s last two shifts are paid by their actual employer. A city delegate can propose a berth but controls none of those assets.
+**Whose city is this?** The Assembly of Harbors is offered a former infirmary boat. Midwife Heloise wants it permanently moored where children actually live. Relief pilot Gaspar wants it free to answer sinking vessels. Caulker Solange owns its working pump and will install it only after her crew’s last two shifts are paid by their actual employer. A city delegate can propose a berth but controls none of those assets.
 
-**Rival actions, evidence and news.** After two actual tides at the trial berth, test the boat’s tow and loading. Ved needs a willing tug, Lari needs patients who choose to board, Jessa needs her crew’s time. A waterline mark, an older patient's account and a caulker’s pressure test independently show why the boat originally failed. A sailing crew can only report the trial its members saw.
+**Rival actions, evidence and news.** After two actual tides at the trial berth, test the boat’s tow and loading. Gaspar needs a willing tug, Heloise needs patients who choose to board, Solange needs her crew’s time. A waterline mark, an older patient's account and a caulker’s pressure test independently show why the boat originally failed. A sailing crew can only report the trial its members saw.
 
 **A third keyed site.** The Pump Trunk is tied at Twin Pump Court. A 30-foot gangway runs to the main cabin. Its 15-foot stair and a quay hatch reach opposite sides of the pump. A cradle can raise the bed while someone works from the hatch; opening the hull fitting with the bed down wets the bedding. At high water the quay hatch submerges, leaving the cabin stair. Move patients or wait if the conditions change.
 
@@ -135,25 +135,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Pella’s game on the steps is guessing a sail’s home port before guessing its crew’s favorite soup.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Bianca’s game on the steps is guessing a sail’s home port before guessing its crew’s favorite soup.
 
-**T02 · Decline both openings.** Leave Pella Sen to pursue the named prerequisites in Clocks and news. Play The Assembly Afloat or The Twin Pump Race with its own cause.
+**T02 · Decline both openings.** Leave Bianca Pirro to pursue the named prerequisites in Clocks and news. Play The Assembly Afloat or The Twin Pump Race with its own cause.
 
 **T03 · Choose a different map pin.** Use The Petition Arcade in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Ivon Kerk an alliance. Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
+**T04 · Find an unexpected ally.** Offer Wenceslas Morillon an alliance. Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Venn Ro, towage agent. Offers a chair with his best sightline. Wants a long contract while captains are alarmed. Has hired tugs for the current season only; needs renewed votes and real boat owners. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Nicolau Lobo, towage agent. Offers a chair with his best sightline. Wants a long contract while captains are alarmed. Has hired tugs for the current season only; needs renewed votes and real boat owners. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Pella can offer a seat at a captains’ supper. An apprentice thanked in public may teach a guest to read the local tide board. An assembly seat and permanent towage rights remain for their proper institutions.
+**T06 · Build a life here.** Bianca can offer a seat at a captains’ supper. An apprentice thanked in public may teach a guest to read the local tide board. An assembly seat and permanent towage rights remain for their proper institutions.
 
 **T07 · Try an early solution.** No third unseen delegate is needed for closure.
 
 **T08 · Lose a lead.** Each envoy independently holds wording limited to a different decision; a pilot-log timestamps the two sittings around the distress signal; the auctioneer retained the original short requisition. One is enough to challenge the combined contract.
 
-**T09 · Leave for a season.** Venn needs a shipowner, signatures and the actual sitting before he can bid exclusive service. A messenger returning with clarification takes real sailing time; a local limited rescue can happen sooner. Pilots pass news by manifest, crews by firsthand stories. If those prerequisites fail, the independent conflict has its own clock. After two actual tides at the trial berth, test the boat’s tow and loading. Ved needs a willing tug, Lari needs patients who choose to board, Jessa needs her crew’s time. A waterline mark, an older patient's account and a caulker’s pressure test independently show why the boat originally failed. A sailing crew can only report the trial its members saw.
+**T09 · Leave for a season.** Nicolau needs a shipowner, signatures and the actual sitting before he can bid exclusive service. A messenger returning with clarification takes real sailing time; a local limited rescue can happen sooner. Pilots pass news by manifest, crews by firsthand stories. If those prerequisites fail, the independent conflict has its own clock. After two actual tides at the trial berth, test the boat’s tow and loading. Gaspar needs a willing tug, Heloise needs patients who choose to board, Solange needs her crew’s time. A waterline mark, an older patient's account and a caulker’s pressure test independently show why the boat originally failed. A sailing crew can only report the trial its members saw.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Auction of Lost Trades with its own affected people and stakes; Ivon can pledge his crew for one agreed tow only if its members and owner actually assent.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Auction of Lost Trades with its own affected people and stakes; Wenceslas can pledge his crew for one agreed tow only if its members and owner actually assent.
 
 **T11 · Take the obvious route.** Inspect the seals and wording at the hall or rehearse an actual tow with port pilots at the stair. Follow the first fieldwork into the personal chapter “The price of a stranded berth” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

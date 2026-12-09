@@ -92,3 +92,7 @@ Read the selected campaign's experience profile once; never trade fair adjudicat
 ## A city as a campaign home
 
 At an actual city arrival, return, or relevant city decision, select the matching [city adventure owner](../prep/dm-only/city-adventures/README.md). Retain its ordinary-life scene, locally reachable openings and relevant people alongside existing regional hooks. An urban expedition or absence calls for its own site or clock section when relevant. Actor IDs for the two entries are in the existing quest-delivery hooks catalogue. The exact city is still required when the current region uses a parent label. Route private truths only to the DM. Read the table-facing scope in the owner before resolving a consequential encounter.
+
+## Distinguishing people in play
+
+For a city adventure, use the character’s name from its local owner and the spoken form in the [city cast](../prep/dm-only/npcs/city-cast.csv). If an established participant has an overlapping name, use their familiar surname, title or known role from the [established-name guide](../prep/dm-only/npcs/table-names.md). Introduce only what V can know. Consult the guide when an ambiguity actually arises.

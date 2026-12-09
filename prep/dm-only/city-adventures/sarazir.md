@@ -12,9 +12,9 @@ Sarazir is Zafira’s river capital, built on the Serevan where the last city be
 
 **An afternoon of ordinary life.** Hamid runs a game in which children pilot fig stems through little currents in a basin. He lets the youngest name the shoals and takes their names seriously.
 
-**First opening · Hamid Tal.** Hamid hands a visitor his depth pole. “The court says my ship made two arrivals. Find the mark where the second ship touched bottom.”
+**First opening · Hamid Qattan.** Hamid hands a visitor his depth pole. “The court says my ship made two arrivals. Find the mark where the second ship touched bottom.”
 
-**Independent opening · Nada Sir.** Nada remembers loading the same family sieve twice. She wants somebody independent beside the bags before the next shift moves them.
+**Independent opening · Samira Zaboun.** Samira remembers loading the same family sieve twice. She wants somebody independent beside the bags before the next shift moves them.
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ A river lot unloaded twice is taken as proof that the pilots are withholding gra
 
 ## People to play
 
-**Fada Ser, berth receiver.** Cups her hand around every seal before presenting it. Wants a single authority for grain arrivals. Has clerks and one guarded store, no pilots or boats. Will release an individual surety against demonstrated identity of its cargo.
+**Djamila Najjar, berth receiver.** Cups her hand around every seal before presenting it. Wants a single authority for grain arrivals. Has clerks and one guarded store, no pilots or boats. Will release an individual surety against demonstrated identity of its cargo.
 
-**Hamid Tal, river pilot.** Names the river by the last mistake it taught him. Wants pilot judgment to govern unsafe departures. Knows the last approaches, not the crown’s total reserves. Will forfeit his own berth to free an innocent crew.
+**Hamid Qattan, river pilot.** Names the river by the last mistake it taught him. Wants pilot judgment to govern unsafe departures. Knows the last approaches, not the crown’s total reserves. Will forfeit his own berth to free an innocent crew.
 
-**Nada Sir, grain porter.** Ties a new knot each time someone offers to speak for her. Wants porters named on release tallies. Can reconstruct an unloading from torn sack ties. Refuses to put families in a demonstration boat.
+**Samira Zaboun, grain porter.** Ties a new knot each time someone offers to speak for her. Wants porters named on release tallies. Can reconstruct an unloading from torn sack ties. Refuses to put families in a demonstration boat.
 
 ## Chapters
 
 **First fieldwork.** Reconstruct the two dockings by walking loads between stores, or steer empty floats in sheltered water with the pilots. The disputed lot contains a repaired sieve that changed hands but remained aboard. A second merchant has actually concealed spoilage; exposing that fraud is optional and cannot disprove the sand tongue.
 
-**The pilot’s second sounding.** A pilot who refused the unsafe tide is passed over for work at the port. Nura asks someone to sit a night watch where he waited. A late independent boat can verify where the sand tongue moved, but its master wants to keep the best sounding for paying clients. Take original soundings in a sheltered test or bargain for a one-time public reading.
+**The pilot’s second sounding.** A pilot who refused the unsafe tide is passed over for work at the port. Bahija asks someone to sit a night watch where he waited. A late independent boat can verify where the sand tongue moved, but its master wants to keep the best sounding for paying clients. Take original soundings in a sheltered test or bargain for a one-time public reading.
 
 **A wider struggle.** At the royal stores, dry sacks are needed to separate the disputed grain before the next delivery. A store family offers its own clean floor while a wealthy factor offers a larger room conditional on taking the first sound lot. Make one physically viable split of a real cargo. Winning clearance will no longer leave half a stash spoiling in a legal argument.
 
@@ -61,7 +61,7 @@ An upper weighing terrace divides into a dry storeroom walk and a low pilot stai
 
 ## Clocks and news
 
-Fada needs actual merchant backing and a crown hearing before acquiring an additional berth. A week of handling grain can strengthen her argument if boats arrive safely; a grounded shipment can weaken it. Pilots exchange reports on their actual next crossing.
+Djamila needs actual merchant backing and a crown hearing before acquiring an additional berth. A week of handling grain can strengthen her argument if boats arrive safely; a grounded shipment can weaken it. Pilots exchange reports on their actual next crossing.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -69,7 +69,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Individual clearance restores one ship to its owners. A pilot veto averts dangerous departures but may delay stores. Crown control can fund berths while concentrating risk in one office. Evidence of independent spoilage follows its own lot.
 
-**Who can offer what.** Hamid can offer supervised harbor soundings and Nada can have her own marks heard as evidence. A ship or a lot goes back only to its actual owner or authorized crew. No reward requires travel into the gorge.
+**Who can offer what.** Hamid can offer supervised harbor soundings and Samira can have her own marks heard as evidence. A ship or a lot goes back only to its actual owner or authorized crew. No reward requires travel into the gorge.
 
 **A reason to come back.** Hamid can offer supervised practice reading ordinary shallows; no appointment as a gorge pilot follows automatically. Individual store owners can agree to one inspection or lend their scales.
 
@@ -77,13 +77,13 @@ Individual clearance restores one ship to its owners. A pilot veto averts danger
 
 ### A Night of Borrowed Stars
 
-**What draws someone in.** At Reedboat Wharf star lights appear beneath the moored barges. A pilot’s daughter called Nura has strung ordinary lamps to help find an earlier wreck. A collector backing the dive wants a carved stone taken from an ancestor’s grave; the missing pilot had been bringing it back. A second source of light comes from trapped air escaping an old harbor room.
+**What draws someone in.** At Reedboat Wharf star lights appear beneath the moored barges. A pilot’s daughter called Bahija has strung ordinary lamps to help find an earlier wreck. A collector backing the dive wants a carved stone taken from an ancestor’s grave; the missing pilot had been bringing it back. A second source of light comes from trapped air escaping an old harbor room.
 
-**Opportunities.** Question Nura before the collector can claim her lamps, identify the stone’s lifting sling at the cart exchange or follow the bubbles at low water. The boat was intentionally grounded, not wrecked by the dead. A diver still alive behind a stone air pocket can say why.
+**Opportunities.** Question Bahija before the collector can claim her lamps, identify the stone’s lifting sling at the cart exchange or follow the bubbles at low water. The boat was intentionally grounded, not wrecked by the dead. A diver still alive behind a stone air pocket can say why.
 
 **At the site.** Sheltered wharf stair and service well lead to a low landing, ruined tomb-goods store and lip opening to the river. One Water Weird in the isolated old ritual basin cannot enter the main river. Avoid its basin, hear the surviving diver by tapping from the dry storage wall, or interrupt the collector’s own descent. Handle drowning and breathing by real rules.
 
-**Closure.** The named family can receive the stone, mark a new resting place or leave it under water. Credit Nura’s rescue lights independently. A funerary object is not loot because a patron promised it.
+**Closure.** The named family can receive the stone, mark a new resting place or leave it under water. Credit Bahija’s rescue lights independently. A funerary object is not loot because a patron promised it.
 
 ### Shadows for the Claymakers
 
@@ -126,13 +126,13 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Hamid runs a game in which children pilot fig stems through little currents in a basin.
 
-**T02 · Decline both openings.** Leave Hamid Tal to pursue the named prerequisites in Clocks and news. Play A Night of Borrowed Stars or The Orchard’s Guest with its own cause.
+**T02 · Decline both openings.** Leave Hamid Qattan to pursue the named prerequisites in Clocks and news. Play A Night of Borrowed Stars or The Orchard’s Guest with its own cause.
 
 **T03 · Choose a different map pin.** Use Canal Factors' Court in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Nada Sir an alliance. Ties a new knot each time someone offers to speak for her. Wants porters named on release tallies. Can reconstruct an unloading from torn sack ties. Refuses to put families in a demonstration boat.
+**T04 · Find an unexpected ally.** Offer Samira Zaboun an alliance. Ties a new knot each time someone offers to speak for her. Wants porters named on release tallies. Can reconstruct an unloading from torn sack ties. Refuses to put families in a demonstration boat.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Fada Ser, berth receiver. Cups her hand around every seal before presenting it. Wants a single authority for grain arrivals. Has clerks and one guarded store, no pilots or boats. Will release an individual surety against demonstrated identity of its cargo. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Djamila Najjar, berth receiver. Cups her hand around every seal before presenting it. Wants a single authority for grain arrivals. Has clerks and one guarded store, no pilots or boats. Will release an individual surety against demonstrated identity of its cargo. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** Hamid can offer supervised practice reading ordinary shallows; no appointment as a gorge pilot follows automatically. Individual store owners can agree to one inspection or lend their scales.
 
@@ -140,9 +140,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** A shore porter can reconstruct the two unloading songs; the pilot’s depth pole bears two fresh marks from the same bar; an independently sealed consignment contains the same owner's repaired sieve on both lists. Each opens a route to the released cargo.
 
-**T09 · Leave for a season.** Fada needs actual merchant backing and a crown hearing before acquiring an additional berth. A week of handling grain can strengthen her argument if boats arrive safely; a grounded shipment can weaken it. Pilots exchange reports on their actual next crossing.
+**T09 · Leave for a season.** Djamila needs actual merchant backing and a crown hearing before acquiring an additional berth. A week of handling grain can strengthen her argument if boats arrive safely; a grounded shipment can weaken it. Pilots exchange reports on their actual next crossing.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Festival of Empty Jars with its own affected people and stakes; Hamid can offer supervised harbor soundings and Nada can have her own marks heard as evidence.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Festival of Empty Jars with its own affected people and stakes; Hamid can offer supervised harbor soundings and Samira can have her own marks heard as evidence.
 
 **T11 · Take the obvious route.** Reconstruct the two dockings by walking loads between stores, or steer empty floats in sheltered water with the pilots. Follow the first fieldwork into the personal chapter “The pilot’s second sounding” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

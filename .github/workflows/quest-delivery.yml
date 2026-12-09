@@ -6,6 +6,7 @@ on:
       - "automation/recovery/chunks/**"
       - "prep/dm-only/quest-delivery/**"
       - "prep/dm-only/city-adventures/**"
+      - "prep/dm-only/npcs/city-cast.csv"
       - "prep/dm-only/world-development/faction-plans.csv"
       - "content/city-maps/*.json"
       - "automation/quest_delivery.py"

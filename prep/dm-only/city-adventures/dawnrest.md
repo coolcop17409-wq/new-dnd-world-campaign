@@ -12,11 +12,11 @@ Dawnrest is the harbor city that grew around Lathander’s final sanctuary in La
 
 A ship from across the water can bring both the family asking for a bed and sacks of grain from which meals will be made. Talassar is Lastlight’s nearest major mainland trading partner, and ships of the Charter Coast offer another connection. Agents at the Grain Exchange bid against bakers and merchants even when they are buying for a hospice. At the Common Hall, residents, defenders and sanctuary interests have to consider how much the harbor can supply and how responsibility for shelter should be shared. A visitor can begin to understand the argument by spending a morning between the freight sheds and the kitchen door.
 
-**An afternoon of ordinary life.** At the garden a hospice orderly saves the least scenic seat because the sunrise first touches the face of the person sitting opposite. Ema will give a tired guest that seat even after a public disagreement.
+**An afternoon of ordinary life.** At the garden a hospice orderly saves the least scenic seat because the sunrise first touches the face of the person sitting opposite. Esther will give a tired guest that seat even after a public disagreement.
 
-**First opening · Ema Vale.** Ema covers half the garden window and asks a visitor which patch of gold still heats the glass. “I’ll bring the patient out when I know.”
+**First opening · Esther Bellamy.** Esther covers half the garden window and asks a visitor which patch of gold still heats the glass. “I’ll bring the patient out when I know.”
 
-**Independent opening · Oris Pell.** At the glass yards Oris offers to show a helper the mounting that held the recovered lens. The blackened glass stops well short of the dawn-facing side.
+**Independent opening · Abelard Minot.** At the glass yards Abelard offers to show a helper the mounting that held the recovered lens. The blackened glass stops well short of the dawn-facing side.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ At dawn a second patch of gold moves across the garden against the sun. Where it
 
 ## People to play
 
-**Ema Vale, hospice orderly.** Lists the names of those wanting a window opened before expressing an opinion. Wants her patients free to choose treatment and has access only with their consent. Will stand between the light and a stretcher but never mock a pilgrim’s faith.
+**Esther Bellamy, hospice orderly.** Lists the names of those wanting a window opened before expressing an opinion. Wants her patients free to choose treatment and has access only with their consent. Will stand between the light and a stretcher but never mock a pilgrim’s faith.
 
-**Oris Pell, lens master.** Wipes his glasses whenever he owes someone money. Wants his winter harbor lamp restored to service. Owns the lens housing, not the harbor light. Knows how to shade the beam; does not know the creature has left its original vessel.
+**Abelard Minot, lens master.** Wipes his glasses whenever he owes someone money. Wants his winter harbor lamp restored to service. Owns the lens housing, not the harbor light. Knows how to shade the beam; does not know the creature has left its original vessel.
 
-**Marra Kel, lay sunrise singer.** Keeps silence when others expect a blessing. Wants a sign she might have chosen the right life. Can bring pilgrims to a meal or persuade some to wait. A single cured patient would not give her knowledge of divine causes.
+**Antonia Laurell, lay sunrise singer.** Keeps silence when others expect a blessing. Wants a sign she might have chosen the right life. Can bring pilgrims to a meal or persuade some to wait. A single cured patient would not give her knowledge of divine causes.
 
 ## Chapters
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 An ordinary safe harbor light can outlast the scandal; alternatively a darkened lens becomes a memorial to the danger of turning grief into certainty. Families retain their right to wait for dawn. Gratitude from the hospice grants no new spellcasting.
 
-**Who can offer what.** Oris can lend his personal optical testing kit under agreed terms; the hospice can distribute ordinary care it actually has. No restored clerical spells, magic item or owed healing attaches to returning the light.
+**Who can offer what.** Abelard can lend his personal optical testing kit under agreed terms; the hospice can distribute ordinary care it actually has. No restored clerical spells, magic item or owed healing attaches to returning the light.
 
 **A reason to come back.** A keeper can invite V to tend a vigil or tend a garden bed with her, not grant extraordinary healing. The dead deity’s historical status and the value of an ordinary breakfast can both endure.
 
@@ -103,9 +103,9 @@ A group of refugees wishes to walk the morning route carrying extinguished lamps
 
 ### The Night Before Anybody Prayed
 
-**Whose city is this?** A tidal chamber under the covered freight sheds contains the first meal bowls of a much older shore community. Pilot Ansa insists their dead receive a tide of silence. An unaffiliated salvage crew under Yorr has one hired boat for a week. Sanctuary cook Reve wants both groups to understand that some bowls still belong to living families.
+**Whose city is this?** A tidal chamber under the covered freight sheds contains the first meal bowls of a much older shore community. Pilot Hyacinth insists their dead receive a tide of silence. An unaffiliated salvage crew under Gideon has one hired boat for a week. Sanctuary cook Constance wants both groups to understand that some bowls still belong to living families.
 
-**Rival actions, evidence and news.** A salvage attempt requires two willing divers and real workable water. Reve can reach families via successive communal breakfasts, never by naming strangers from the pattern alone. A woven foot ring, a fish glaze and one family's mismatched breakfast service can identify different bowls. If Yorr departs with an empty hold his creditors may take his boat, not the families’ bowls.
+**Rival actions, evidence and news.** A salvage attempt requires two willing divers and real workable water. Constance can reach families via successive communal breakfasts, never by naming strangers from the pattern alone. A woven foot ring, a fish glaze and one family's mismatched breakfast service can identify different bowls. If Gideon departs with an empty hold his creditors may take his boat, not the families’ bowls.
 
 **A third keyed site.** The Salt Table has a shed hatch 15 feet above a stone bench and a shore mouth approached by a 30-foot ledge. Both meet a tiled floor underwater at high tide. A rest niche opens above the bench. Throw daylight across the floor from shore before anyone enters. A party can take impressions from the edge or wait for real low water; apply ordinary swimming and breath rules to any dive.
 
@@ -140,13 +140,13 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. At the garden a hospice orderly saves the least scenic seat because the sunrise first touches the face of the person sitting opposite.
 
-**T02 · Decline both openings.** Leave Ema Vale to pursue the named prerequisites in Clocks and news. Play The Last Lightkeeper’s Breakfast or The Ship with Salt Inside with its own cause.
+**T02 · Decline both openings.** Leave Esther Bellamy to pursue the named prerequisites in Clocks and news. Play The Last Lightkeeper’s Breakfast or The Ship with Salt Inside with its own cause.
 
 **T03 · Choose a different map pin.** Use East Remembrance Walk in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Marra Kel an alliance. Keeps silence when others expect a blessing. Wants a sign she might have chosen the right life. Can bring pilgrims to a meal or persuade some to wait. A single cured patient would not give her knowledge of divine causes.
+**T04 · Find an unexpected ally.** Offer Antonia Laurell an alliance. Keeps silence when others expect a blessing. Wants a sign she might have chosen the right life. Can bring pilgrims to a meal or persuade some to wait. A single cured patient would not give her knowledge of divine causes.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Ema Vale, hospice orderly. Lists the names of those wanting a window opened before expressing an opinion. Wants her patients free to choose treatment and has access only with their consent. Will stand between the light and a stretcher but never mock a pilgrim’s faith. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Esther Bellamy, hospice orderly. Lists the names of those wanting a window opened before expressing an opinion. Wants her patients free to choose treatment and has access only with their consent. Will stand between the light and a stretcher but never mock a pilgrim’s faith. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A keeper can invite V to tend a vigil or tend a garden bed with her, not grant extraordinary healing. The dead deity’s historical status and the value of an ordinary breakfast can both endure.
 
@@ -154,9 +154,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** A shaded shard stops blackening; the ship’s broken lens mount fits the surviving plate in the glaziers’ yard; a harbor watcher saw the light continue with the shutters after clouds covered the dawn. Each can establish a human-made optical path.
 
-**T09 · Leave for a season.** The preacher needs willing patients and a publicly visible beam before scheduling a mass vigil. If residents shade the garden she can still hold an ordinary vigil but no visible marvel occurs. The guild can repair its signal after actual labor, not merely a dawn. News leaves by patients’ kin or outgoing pilots. If those prerequisites fail, the independent conflict has its own clock. A salvage attempt requires two willing divers and real workable water. Reve can reach families via successive communal breakfasts, never by naming strangers from the pattern alone. A woven foot ring, a fish glaze and one family's mismatched breakfast service can identify different bowls. If Yorr departs with an empty hold his creditors may take his boat, not the families’ bowls.
+**T09 · Leave for a season.** The preacher needs willing patients and a publicly visible beam before scheduling a mass vigil. If residents shade the garden she can still hold an ordinary vigil but no visible marvel occurs. The guild can repair its signal after actual labor, not merely a dawn. News leaves by patients’ kin or outgoing pilots. If those prerequisites fail, the independent conflict has its own clock. A salvage attempt requires two willing divers and real workable water. Constance can reach families via successive communal breakfasts, never by naming strangers from the pattern alone. A woven foot ring, a fish glaze and one family's mismatched breakfast service can identify different bowls. If Gideon departs with an empty hold his creditors may take his boat, not the families’ bowls.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Unlit Procession with its own affected people and stakes; Oris can lend his personal optical testing kit under agreed terms; the hospice can distribute ordinary care it actually has.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Unlit Procession with its own affected people and stakes; Abelard can lend his personal optical testing kit under agreed terms; the hospice can distribute ordinary care it actually has.
 
 **T11 · Take the obvious route.** A blinded apprentice has left a trail of charcoal handprints through the glass yards. Follow the first fieldwork into the personal chapter “The last honest sunrise” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

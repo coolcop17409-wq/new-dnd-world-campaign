@@ -12,11 +12,11 @@ Dunrath is the highland meeting town where Drusk’s member valleys, chartered t
 
 The assembly elects its First Speaker for seven years. The office can arbitrate disputes and coordinate agreed defenses. New levies or extraordinary taxes have to go home to people who control their own tolls, roads and stores. That distinction comes down to the price of a wagon journey. Ask a carter which passes a load must cross, then listen at the Witness Market to what each party is willing to promise before returning to its valley.
 
-**An afternoon of ordinary life.** Mella holds a mock vote over the last crust at the guest table. A guest who remembers a quiet delegate’s name may be invited on a later morning walk.
+**An afternoon of ordinary life.** Bridget holds a mock vote over the last crust at the guest table. A guest who remembers a quiet delegate’s name may be invited on a later morning walk.
 
-**First opening · Mella Tung.** Mella sets half a staff on the guest table. “They keep calling it half a vote. Tell me whose half of the winter they want me to give away.”
+**First opening · Bridget Cooney.** Bridget sets half a staff on the guest table. “They keep calling it half a vote. Tell me whose half of the winter they want me to give away.”
 
-**Independent opening · Corr Tem.** At the assembly approach Corr asks someone to compare the grips on two staffs before the muster master puts a cord round both.
+**Independent opening · Alvin Roscoe.** At the assembly approach Alvin asks someone to compare the grips on two staffs before the muster master puts a cord round both.
 
 ## What is really happening
 
@@ -24,27 +24,27 @@ A delegation arrives with two messengers, each carrying half a valley’s voting
 
 ## People to play
 
-**Orun Hal, pass muster host.** Always makes room on a bench before arguing. Wants a standing levy while families still remember raids; has stores for a single muster and three messengers. Cannot bind another valley. Refuses to expend untrained shepherds to prove his point.
+**Fergus Kinloch, pass muster host.** Always makes room on a bench before arguing. Wants a standing levy while families still remember raids; has stores for a single muster and three messengers. Cannot bind another valley. Refuses to expend untrained shepherds to prove his point.
 
-**Mella Tung, a shepherd delegate.** Turns everything into a joke until the sheep are mentioned. Wants grazing families recognized in winter as well as summer. Has one half and knows the making marks. Will lend it for inspection, never surrender its speaking right.
+**Bridget Cooney, a shepherd delegate.** Turns everything into a joke until the sheep are mentioned. Wants grazing families recognized in winter as well as summer. Has one half and knows the making marks. Will lend it for inspection, never surrender its speaking right.
 
-**Corr Tem, a settled mill delegate.** Speaks in careful measurements. Wants protection during harvest and a reliable way to dismiss the commander. Has the other half and a hungry household at home. His dearest friend trained with Orun.
+**Alvin Roscoe, a settled mill delegate.** Speaks in careful measurements. Wants protection during harvest and a reliable way to dismiss the commander. Has the other half and a hungry household at home. His dearest friend trained with Fergus.
 
 ## Chapters
 
 **First fieldwork.** Inspect the two halves with a smith, take the two delegates separately to their own supporters, or ask guest hosts what each party was authorized to say. In West Crag Hall a defense exercise demonstrates the difference between a temporary alarm and a true field command. Offer a narrower defense agreement or let the valleys assemble without unifying them.
 
-**The winter guests.** Six families visiting Delegates’ Green fear that adopting a permanent levy will make their lodgings target barracks. An inn cook, Es Tarn, offers an empty winter dining room as neutral shelter. She needs both a working hearth and volunteers who can refuse service. A private war captain offers beds but demands the young adults serve as escorts. Some want that work; hear them individually.
+**The winter guests.** Six families visiting Delegates’ Green fear that adopting a permanent levy will make their lodgings target barracks. An inn cook, Morag Greeran, offers an empty winter dining room as neutral shelter. She needs both a working hearth and volunteers who can refuse service. A private war captain offers beds but demands the young adults serve as escorts. Some want that work; hear them individually.
 
-**A wider struggle.** An open field exercise becomes a real rescue if a messenger falls from the inner crag during preparations. The authorized path is longer than the route under the old signal roof. Saving the messenger privately may preserve the second staffholder’s right to withdraw; obtaining a public order earns resources but gives Orun a visible command success. Do not create an accident after the exercise is canceled.
+**A wider struggle.** An open field exercise becomes a real rescue if a messenger falls from the inner crag during preparations. The authorized path is longer than the route under the old signal roof. Saving the messenger privately may preserve the second staffholder’s right to withdraw; obtaining a public order earns resources but gives Fergus a visible command success. Do not create an accident after the exercise is canceled.
 
 **A choice the city will remember.** Two valleys offer shelter to the same winter herd. One can feed the animals, the other has grazing rights. The shepherds ask for a route marked by living delegates who will walk it beside them. A valley that loses its formal vote might win the stronger personal compact. Go with the flock through the city’s assembly grounds during the muster, broker a meeting after the speeches, or decline the claim entirely. The owners choose where their herd winters.
 
-**The decisive undertaking.** At the open assembly, make a practical choice about who can recall the muster and how the volunteers hear that order. A demonstration intercepting the two staffs can settle the procedural pretext early. Winning the debate can leave Orun free to raise volunteers under private oaths.
+**The decisive undertaking.** At the open assembly, make a practical choice about who can recall the muster and how the volunteers hear that order. A demonstration intercepting the two staffs can settle the procedural pretext early. Winning the debate can leave Fergus free to raise volunteers under private oaths.
 
 ## Clues
 
-The fracture fits at the smithy; two independent household songs describe the division from opposite sides; the Guest Table host served the two households together when they agreed to split it. None requires access to Orun’s tent.
+The fracture fits at the smithy; two independent household songs describe the division from opposite sides; the Guest Table host served the two households together when they agreed to split it. None requires access to Fergus’s tent.
 
 ## Keyed expedition
 
@@ -62,7 +62,7 @@ A roofed vestibule divides toward a ridge balcony or a low messenger passage. Bo
 
 ## Clocks and news
 
-Orun can call a demonstration after three valleys actually pledge supplies. Holding a second muster requires independent renewal. A refusal by the host valley leaves him an advocate with no public command. News travels by delegates returning from a real sitting.
+Fergus can call a demonstration after three valleys actually pledge supplies. Holding a second muster requires independent renewal. A refusal by the host valley leaves him an advocate with no public command. News travels by delegates returning from a real sitting.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -70,9 +70,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A temporary levy with a recall protects the passes while preserving valley autonomy. A standing command shifts power to muster hosts. Rejection leaves individual valleys to cooperate on their own terms. The two halves can still speak independently.
 
-**Who can offer what.** Mella can present a willing helper to her valley as her personal guest; Corr can offer his own repaired traveling yoke after a successful rescue. He must then borrow his cousin’s. No levy authority transfers.
+**Who can offer what.** Bridget can present a willing helper to her valley as her personal guest; Alvin can offer his own repaired traveling yoke after a successful rescue. He must then borrow his cousin’s. No levy authority transfers.
 
-**A reason to come back.** Es can invite one household to stay over; the pay and property belong to the inn. A guest can learn valley songs or help rebuild the hall. A vote requires an actual mandate, however welcome the guest.
+**A reason to come back.** Morag can invite one household to stay over; the pay and property belong to the inn. A guest can learn valley songs or help rebuild the hall. A vote requires an actual mandate, however welcome the guest.
 
 ## Other adventures
 
@@ -102,13 +102,13 @@ At Upper Sheep Folds a child wins a ceremonial crown in a ram race and discovers
 
 ### The Last Flock of South Gate
 
-**Whose city is this?** An entire valley’s sheep have changed their homing route. Herd-master Annun believes a long-abandoned drove road beside the South Gate Wagon Yard has reopened. Weaver Dis asks that one flock remain within the city to supply widows’ looms. A guild offering salted mutton is led by a former shepherd, Kal, whose neighboring valley is hungry. Each has a legitimate reason to move first.
+**Whose city is this?** An entire valley’s sheep have changed their homing route. Herd-master Lachlan believes a long-abandoned drove road beside the South Gate Wagon Yard has reopened. Weaver Deirdre asks that one flock remain within the city to supply widows’ looms. A guild offering salted mutton is led by a former shepherd, Padraig, whose neighboring valley is hungry. Each has a legitimate reason to move first.
 
-**Rival actions, evidence and news.** The lease on pasture ends after two actual market gatherings. Annun needs a driver and access to the gate; Dis needs willing shearers and fodder; Kal has paid for a single pen. A grass burr in the wool, a return mark in the stone and a drover’s song can locate the way. Herdsmen carry decisions to their own valley at their next actual departure.
+**Rival actions, evidence and news.** The lease on pasture ends after two actual market gatherings. Lachlan needs a driver and access to the gate; Deirdre needs willing shearers and fodder; Padraig has paid for a single pen. A grass burr in the wool, a return mark in the stone and a drover’s song can locate the way. Herdsmen carry decisions to their own valley at their next actual departure.
 
 **A third keyed site.** The Inward Fold behind the wagon yard has a 20-foot drafting lane and two 25-foot pens across a central race. A terrace stair overlooks the old exit. Opening both pens mixes flocks, closing both compresses the lead animals. A known bellwether or separated feeding troughs permit a slow, quiet route. Speak from the terrace or step into the race, each with a different view.
 
-**Settlement and a later visit.** A wool compact can feed the looms; a staged return may keep the flock whole; a fair sale can feed Kal's valley. Someone must pay for feed if the sheep stay. A new seat in the central assembly can hear the owners' dispute without possessing the flock. Dis will invite those who helped to choose the cloth for her next coat.
+**Settlement and a later visit.** A wool compact can feed the looms; a staged return may keep the flock whole; a fair sale can feed Padraig's valley. Someone must pay for feed if the sheep stay. A new seat in the central assembly can hear the owners' dispute without possessing the flock. Deirdre will invite those who helped to choose the cloth for her next coat.
 
 ## One unplanned stop
 
@@ -137,25 +137,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Mella holds a mock vote over the last crust at the guest table.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Bridget holds a mock vote over the last crust at the guest table.
 
-**T02 · Decline both openings.** Leave Mella Tung to pursue the named prerequisites in Clocks and news. Play The Beast Between Two Roofs or The Lost Flock Feast with its own cause.
+**T02 · Decline both openings.** Leave Bridget Cooney to pursue the named prerequisites in Clocks and news. Play The Beast Between Two Roofs or The Lost Flock Feast with its own cause.
 
 **T03 · Choose a different map pin.** Use Turnwheel Yard in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Corr Tem an alliance. Speaks in careful measurements. Wants protection during harvest and a reliable way to dismiss the commander. Has the other half and a hungry household at home. His dearest friend trained with Orun.
+**T04 · Find an unexpected ally.** Offer Alvin Roscoe an alliance. Speaks in careful measurements. Wants protection during harvest and a reliable way to dismiss the commander. Has the other half and a hungry household at home. His dearest friend trained with Fergus.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Orun Hal, pass muster host. Always makes room on a bench before arguing. Wants a standing levy while families still remember raids; has stores for a single muster and three messengers. Cannot bind another valley. Refuses to expend untrained shepherds to prove his point. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Fergus Kinloch, pass muster host. Always makes room on a bench before arguing. Wants a standing levy while families still remember raids; has stores for a single muster and three messengers. Cannot bind another valley. Refuses to expend untrained shepherds to prove his point. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Es can invite one household to stay over; the pay and property belong to the inn. A guest can learn valley songs or help rebuild the hall. A vote requires an actual mandate, however welcome the guest.
+**T06 · Build a life here.** Morag can invite one household to stay over; the pay and property belong to the inn. A guest can learn valley songs or help rebuild the hall. A vote requires an actual mandate, however welcome the guest.
 
-**T07 · Try an early solution.** Winning the debate can leave Orun free to raise volunteers under private oaths.
+**T07 · Try an early solution.** Winning the debate can leave Fergus free to raise volunteers under private oaths.
 
-**T08 · Lose a lead.** The fracture fits at the smithy; two independent household songs describe the division from opposite sides; the Guest Table host served the two households together when they agreed to split it. None requires access to Orun’s tent.
+**T08 · Lose a lead.** The fracture fits at the smithy; two independent household songs describe the division from opposite sides; the Guest Table host served the two households together when they agreed to split it. None requires access to Fergus’s tent.
 
-**T09 · Leave for a season.** Orun can call a demonstration after three valleys actually pledge supplies. Holding a second muster requires independent renewal. A refusal by the host valley leaves him an advocate with no public command. News travels by delegates returning from a real sitting. If those prerequisites fail, the independent conflict has its own clock. The lease on pasture ends after two actual market gatherings. Annun needs a driver and access to the gate; Dis needs willing shearers and fodder; Kal has paid for a single pen. A grass burr in the wool, a return mark in the stone and a drover’s song can locate the way. Herdsmen carry decisions to their own valley at their next actual departure.
+**T09 · Leave for a season.** Fergus can call a demonstration after three valleys actually pledge supplies. Holding a second muster requires independent renewal. A refusal by the host valley leaves him an advocate with no public command. News travels by delegates returning from a real sitting. If those prerequisites fail, the independent conflict has its own clock. The lease on pasture ends after two actual market gatherings. Lachlan needs a driver and access to the gate; Deirdre needs willing shearers and fodder; Padraig has paid for a single pen. A grass burr in the wool, a return mark in the stone and a drover’s song can locate the way. Herdsmen carry decisions to their own valley at their next actual departure.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Shepherd’s Crown with its own affected people and stakes; Mella can present a willing helper to her valley as her personal guest; Corr can offer his own repaired traveling yoke after a successful rescue.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Shepherd’s Crown with its own affected people and stakes; Bridget can present a willing helper to her valley as her personal guest; Alvin can offer his own repaired traveling yoke after a successful rescue.
 
 **T11 · Take the obvious route.** Inspect the two halves with a smith, take the two delegates separately to their own supporters, or ask guest hosts what each party was authorized to say. Follow the first fieldwork into the personal chapter “The winter guests” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

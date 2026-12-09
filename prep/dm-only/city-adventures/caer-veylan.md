@@ -12,11 +12,11 @@ Caer Veylan is the western Veyran city where the trade road from Crownsunder mee
 
 The gate trade supports more than carriers. Tilemakers dry their work under northern awnings, weavers share a loft along the south wall, and the arcade sells a meal within hearing of a performance. Caer Veylan’s public life is particularly easy to see in Civic Square. Old boundary inscriptions from several administrations survive within reach of the present offices. The garrison drills openly at another court. Both places reward a traveler who has time between departures.
 
-**An afternoon of ordinary life.** Min teaches a tune that sounds pompous played quickly and tender played slowly. He invites a second instrument back even if the two people disagreed about the show.
+**An afternoon of ordinary life.** Otto teaches a tune that sounds pompous played quickly and tender played slowly. He invites a second instrument back even if the two people disagreed about the show.
 
-**First opening · Sela Orrin.** Sela invites a guest to see the same scene twice. “Stay in the cheap seats both times. Tell me when the decision was made.”
+**First opening · Isadora Ravel.** Isadora invites a guest to see the same scene twice. “Stay in the cheap seats both times. Tell me when the decision was made.”
 
-**Independent opening · Min Var.** Min has heard two supposedly improvised endings through the wall while his band was still tuning. He offers to play back the different cues at the Hearth.
+**Independent opening · Otto Ferrant.** Otto has heard two supposedly improvised endings through the wall while his band was still tuning. He offers to play back the different cues at the Hearth.
 
 ## What is really happening
 
@@ -24,23 +24,23 @@ Two visiting companies advertise the same play, each promising to let spectators
 
 ## People to play
 
-**Perrin Dove, the subscribing manager.** Counts seats on his knuckles. Wants secure winter wages and an audience he can sell. Has scenery and subscribers, no authority over the arcade. Will accept a public random distribution if the artists’ wages are protected by actual subscriptions.
+**Benedict Noyes, the subscribing manager.** Counts seats on his knuckles. Wants secure winter wages and an audience he can sell. Has scenery and subscribers, no authority over the arcade. Will accept a public random distribution if the artists’ wages are protected by actual subscriptions.
 
-**Sela Orrin, chorus lead.** Speaks more softly when interrupted. Wants to choose her own closing line without losing her brother’s trust. Can bring two performers together backstage. Has never seen the subscription book. Will walk out rather than impersonate a dissenter.
+**Isadora Ravel, chorus lead.** Speaks more softly when interrupted. Wants to choose her own closing line without losing her brother’s trust. Can bring two performers together backstage. Has never seen the subscription book. Will walk out rather than impersonate a dissenter.
 
-**Min Var, garrison musician.** Knocks a rhythm on a chair when thinking. Wants soldiers and civilians to share a stage without being mistaken for its author. Has instruments and his own leave, not a unit to command. Plays at the Hearth when off duty; refuses orders from a patron.
+**Otto Ferrant, garrison musician.** Knocks a rhythm on a chair when thinking. Wants soldiers and civilians to share a stage without being mistaken for its author. Has instruments and his own leave, not a unit to command. Plays at the Hearth when off duty; refuses orders from a patron.
 
 ## Chapters
 
-**First fieldwork.** Compare the two performances from ordinary seats, or ask a costume worker to follow who received which ribbon. Sela can convene both choruses at the Cloth Loft. There the backing cloth reveals a second painted ending commissioned before a single vote. Give the rival troupes that leverage privately, present it at a rehearsal, or build an entirely different show.
+**First fieldwork.** Compare the two performances from ordinary seats, or ask a costume worker to follow who received which ribbon. Isadora can convene both choruses at the Cloth Loft. There the backing cloth reveals a second painted ending commissioned before a single vote. Give the rival troupes that leverage privately, present it at a rehearsal, or build an entirely different show.
 
-**A season in two voices.** Dori, a retired comic, offers the arcade to an audience with coins sewn into seat cushions. The coins are donations for the actor who dares end a scene in silence. Build a rehearsal at Oatcake Court or perform the dangerous scene as a street ballad. The sponsor tries to book both venues on the same evening; rental is only effective where the owner accepts.
+**A season in two voices.** Hector, a retired comic, offers the arcade to an audience with coins sewn into seat cushions. The coins are donations for the actor who dares end a scene in silence. Build a rehearsal at Oatcake Court or perform the dangerous scene as a street ballad. The sponsor tries to book both venues on the same evening; rental is only effective where the owner accepts.
 
 **A wider struggle.** A silk merchant will underwrite one genuinely open performance if two understudies direct. They disagree on whether voting is itself the wrong way to end a tragedy. Help construct a double platform with a common exit, go on as an unrehearsed witness or give the company the stage and keep out. A shared rehearsal can expose the second paid ending without any raid.
 
 **A choice the city will remember.** An understudy is offered the lead on condition that she deliver the manager’s approved ending at the cheap seats. She wants the part and believes she can change the last gesture without breaking her word. Bring both audiences onto one floor, accompany her into the wings, or let her perform. A sold-out evening may make the company solvent while leaving someone unable to work there. An actor who walks away might teach an amateur company in a distinctly different neighborhood.
 
-**The decisive undertaking.** At the arcade, the audience can choose a common ending, demand two productions, or disperse to the Hearth where no garrison sponsor owns a seat. A rival collector will collect the original backdrop if Perrin has actually pledged it. Taking it down early can settle the charge; let the company solve wages on its own terms.
+**The decisive undertaking.** At the arcade, the audience can choose a common ending, demand two productions, or disperse to the Hearth where no garrison sponsor owns a seat. A rival collector will collect the original backdrop if Benedict has actually pledged it. Taking it down early can settle the charge; let the company solve wages on its own terms.
 
 ## Clues
 
@@ -63,7 +63,7 @@ The front apron faces two wings. The left leads to the painted drop, the right t
 
 ## Clocks and news
 
-After a full run with enough subscribers Perrin can renew his claim on the arcade; a garrison patron has to sign independently. If Sela leaves, the printed script survives but the second company can publicly disavow it. Playbills travel on the coach road, reports through returning spectators.
+After a full run with enough subscribers Benedict can renew his claim on the arcade; a garrison patron has to sign independently. If Isadora leaves, the printed script survives but the second company can publicly disavow it. Playbills travel on the coach road, reports through returning spectators.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,9 +71,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Control of the next season may go to the subscribers, a performers’ cooperative, or competing houses. A genuinely open performance still earns its credit if V never takes the stage. Individual friendships can survive a public defeat.
 
-**Who can offer what.** Sela can license her own closing verse for one performance with attribution. Min can loan his spare instrument for a rehearsal, at the cost of leaving his band without its backup. Only actual performers decide their contracts.
+**Who can offer what.** Isadora can license her own closing verse for one performance with attribution. Otto can loan his spare instrument for a rehearsal, at the cost of leaving his band without its backup. Only actual performers decide their contracts.
 
-**A reason to come back.** After two voluntary rehearsals an understudy can offer an evening backstage as guest, never grant ownership of a script. Dori will happily share a cheap dinner even with someone who hated the show.
+**A reason to come back.** After two voluntary rehearsals an understudy can offer an evening backstage as guest, never grant ownership of a script. Hector will happily share a cheap dinner even with someone who hated the show.
 
 ## Other adventures
 
@@ -83,7 +83,7 @@ Control of the next season may go to the subscribers, a performers’ cooperativ
 
 **Opportunities.** Question the willing understudies separately at The Copper Hearth, then follow the painted hinge to the Freight Exchange or reenact the coach turn that switched loads. The actor can be found without divulging his private plan to either employer. A prop maker trapped in the next room genuinely believes the rattling trunk is a creature.
 
-**At the site.** A quiet cloth store, a cross gallery above the arcade, a crowded rehearsal lane and the river of spectators beneath the stage let the party switch loads, ask for public help or make a calm private recovery. A distinct salvage Mimic disguised as a packing case feeds on rats beside the wrong trunk; moving it by force creates the threat. Manager Enda wants a premiere, not a dead leading man.
+**At the site.** A quiet cloth store, a cross gallery above the arcade, a crowded rehearsal lane and the river of spectators beneath the stage let the party switch loads, ask for public help or make a calm private recovery. A distinct salvage Mimic disguised as a packing case feeds on rats beside the wrong trunk; moving it by force creates the threat. Manager Leonard wants a premiere, not a dead leading man.
 
 **Closure.** The actors can quit, negotiate a shared cast, or open on their own stage. The rescued actor retains his choice about being named. No subsidy or secret-service connection is implied.
 
@@ -97,7 +97,7 @@ A costume maker has promised one display mask to two performers for the same mat
 
 ### Masks for the Western Gate
 
-A troupe is performing people’s confessions back to them in disguise. The organizer, off-duty porter Lyeth, says the words came from abandoned props at a city sale. They are private rehearsal exercises that a rival promised to destroy. Track the traveling prop from the jeweler’s arcade, compare its lining with a costume made at The Cloth Loft, or let an actor recognize her own half-finished verse. At the last performance the audience can hear an entirely invented ending or witness the owners reclaim the pages. Solve the breach without compelling victims to perform their embarrassment.
+A troupe is performing people’s confessions back to them in disguise. The organizer, off-duty porter Fabian, says the words came from abandoned props at a city sale. They are private rehearsal exercises that a rival promised to destroy. Track the traveling prop from the jeweler’s arcade, compare its lining with a costume made at The Cloth Loft, or let an actor recognize her own half-finished verse. At the last performance the audience can hear an entirely invented ending or witness the owners reclaim the pages. Solve the breach without compelling victims to perform their embarrassment.
 
 ## One unplanned stop
 
@@ -126,25 +126,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Min teaches a tune that sounds pompous played quickly and tender played slowly.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Otto teaches a tune that sounds pompous played quickly and tender played slowly.
 
-**T02 · Decline both openings.** Leave Sela Orrin to pursue the named prerequisites in Clocks and news. Play The Three Axles Company or The Mask That Fits Two Faces with its own cause.
+**T02 · Decline both openings.** Leave Isadora Ravel to pursue the named prerequisites in Clocks and news. Play The Three Axles Company or The Mask That Fits Two Faces with its own cause.
 
 **T03 · Choose a different map pin.** Use Tilemakers’ Steps in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Min Var an alliance. Knocks a rhythm on a chair when thinking. Wants soldiers and civilians to share a stage without being mistaken for its author. Has instruments and his own leave, not a unit to command. Plays at the Hearth when off duty; refuses orders from a patron.
+**T04 · Find an unexpected ally.** Offer Otto Ferrant an alliance. Knocks a rhythm on a chair when thinking. Wants soldiers and civilians to share a stage without being mistaken for its author. Has instruments and his own leave, not a unit to command. Plays at the Hearth when off duty; refuses orders from a patron.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Perrin Dove, the subscribing manager. Counts seats on his knuckles. Wants secure winter wages and an audience he can sell. Has scenery and subscribers, no authority over the arcade. Will accept a public random distribution if the artists’ wages are protected by actual subscriptions. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Benedict Noyes, the subscribing manager. Counts seats on his knuckles. Wants secure winter wages and an audience he can sell. Has scenery and subscribers, no authority over the arcade. Will accept a public random distribution if the artists’ wages are protected by actual subscriptions. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** After two voluntary rehearsals an understudy can offer an evening backstage as guest, never grant ownership of a script. Dori will happily share a cheap dinner even with someone who hated the show.
+**T06 · Build a life here.** After two voluntary rehearsals an understudy can offer an evening backstage as guest, never grant ownership of a script. Hector will happily share a cheap dinner even with someone who hated the show.
 
 **T07 · Try an early solution.** Taking it down early can settle the charge; let the company solve wages on its own terms.
 
 **T08 · Lose a lead.** Independent routes are an actor present at both casts’ paid rehearsals, subscribers exchanging their differently priced ribbons, and an underpainting visible by daylight through the unmounted drop. A lost witness closes one route. Audience ridicule can cost trust without making the paint disappear.
 
-**T09 · Leave for a season.** After a full run with enough subscribers Perrin can renew his claim on the arcade; a garrison patron has to sign independently. If Sela leaves, the printed script survives but the second company can publicly disavow it. Playbills travel on the coach road, reports through returning spectators.
+**T09 · Leave for a season.** After a full run with enough subscribers Benedict can renew his claim on the arcade; a garrison patron has to sign independently. If Isadora leaves, the printed script survives but the second company can publicly disavow it. Playbills travel on the coach road, reports through returning spectators.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open Masks for the Western Gate with its own affected people and stakes; Sela can license her own closing verse for one performance with attribution.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open Masks for the Western Gate with its own affected people and stakes; Isadora can license her own closing verse for one performance with attribution.
 
 **T11 · Take the obvious route.** Compare the two performances from ordinary seats, or ask a costume worker to follow who received which ribbon. Follow the first fieldwork into the personal chapter “A season in two voices” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

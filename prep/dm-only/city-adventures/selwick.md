@@ -12,11 +12,11 @@ Selwick is a self-governing port of the Charter Coast on Namarra. The shape of t
 
 Selwick sends representatives to the Assembly of Harbors in Veyport. As trade grows, its delegates want more say in common decisions and more money for naval protection. The older ports in Arden have founding privileges to defend. A householder can put a harbor grievance to a delegate at the Petition Pavement before it goes overseas. To hear what a lost ship means on the home shore, a visitor need only go inland from the piers to the Crew Share House, where families and surviving mariners settle an absent shipmate’s share.
 
-**An afternoon of ordinary life.** Petra teaches children to name a boat by tapping its plank. The children have learned to imitate three ships by kicking the bench.
+**An afternoon of ordinary life.** Milou teaches children to name a boat by tapping its plank. The children have learned to imitate three ships by kicking the bench.
 
-**First opening · Petra Coil.** Petra lays a plank at the weighhouse and points out where someone carved a child's hand just before the old dock disappeared.
+**First opening · Milou Coil.** Milou lays a plank at the weighhouse and points out where someone carved a child's hand just before the old dock disappeared.
 
-**Independent opening · Eila Hook.** Eila offers a look from her skiff at the sill under Old Hook. A net mender is waving from the dry side of a doorway that should be solid rock.
+**Independent opening · Bathsheba Gulliver.** Bathsheba offers a look from her skiff at the sill under Old Hook. A net mender is waving from the dry side of a doorway that should be solid rock.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ Tidal water brings a carved beam from under the old harbor. A sealed lower dock 
 
 ## People to play
 
-**Eila Hook, fisher.** Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing.
+**Bathsheba Gulliver, fisher.** Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing.
 
-**Petra Coil, quay carpenter.** Writes workers’ names on offcuts instead of tallying them as numbers. Wants the names recovered while those families can read them. Has a capable repair crew but no title to the old dock. Would leave a carving behind to save its maker.
+**Milou Coil, quay carpenter.** Writes workers’ names on offcuts instead of tallying them as numbers. Wants the names recovered while those families can read them. Has a capable repair crew but no title to the old dock. Would leave a carving behind to save its maker.
 
-**Anen Bas, berth developer.** Never boasts about empty space, just about the boat that might use it. Wants an exclusive lease and owns lifting gear. Needs both a sound dock and approval by its other users. Will help a rescue in full view of competitors.
+**Ignatius Savoy, berth developer.** Never boasts about empty space, just about the boat that might use it. Wants an exclusive lease and owns lifting gear. Needs both a sound dock and approval by its other users. Will help a rescue in full view of competitors.
 
 ## Chapters
 
@@ -36,11 +36,11 @@ Tidal water brings a carved beam from under the old harbor. A sealed lower dock 
 
 **A house built of offcuts.** A crew’s granddaughter remembers that dockworkers lifted her mother’s whole bed through a hole in the lost quay. Follow her directions to a private home and ask to see its unusual window frame. It identifies a second way to extract trapped people. Publicizing the door may invite new claims her family wants no part of. A rescue route and a jurisdictional precedent can be kept separate.
 
-**A wider struggle.** The proposed restored dock can host a day of repairs for old shallow boats alongside visiting deep-sea crews. Eila will lend one boat; Anen can offer lifting gear; carriers must consent to keep the turning yard clear. A flawless trial can make an exclusive lease unnecessary, while a failed one may support different arrangements.
+**A wider struggle.** The proposed restored dock can host a day of repairs for old shallow boats alongside visiting deep-sea crews. Bathsheba will lend one boat; Ignatius can offer lifting gear; carriers must consent to keep the turning yard clear. A flawless trial can make an exclusive lease unnecessary, while a failed one may support different arrangements.
 
 **A choice the city will remember.** A household still has the key to a door the tide now covers. A berth developer offers a boat and a fee for a public opening while a fisher asks for one quiet visit. Wait for appropriate water, inspect the sill from a permitted boat, or surrender the spectacle for the visit. A family may retrieve something dear and still oppose rebuilding their old street. The key remains theirs.
 
-**The decisive undertaking.** At the council demonstrate a shallow working landing or a safer deeper berth with separate fishing steps. Anen can offer his lifting gear under temporary conditions. Securing two routes before high water can save everything; no arbitrary collapse undoes good preparation.
+**The decisive undertaking.** At the council demonstrate a shallow working landing or a safer deeper berth with separate fishing steps. Ignatius can offer his lifting gear under temporary conditions. Securing two routes before high water can save everything; no arbitrary collapse undoes good preparation.
 
 ## Clues
 
@@ -63,7 +63,7 @@ A seaward notch and a weighhouse stair lead to a divided lower dock. The rear re
 
 ## Clocks and news
 
-Anen must obtain a usable survey, consent and a lease before moving cargo. A bad tide can close the survey day; it cannot create council assent. Crews report findings to their families and to the council when actually asked.
+Ignatius must obtain a usable survey, consent and a lease before moving cargo. A bad tide can close the survey day; it cannot create council assent. Crews report findings to their families and to the council when actually asked.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Preserving both landings gives old and new harbor households a shared approach. Private deep berthing may protect investment at the cost of low-water use. A memorial above a sealed dock honors builders without opening new trade. Each survivor remains a separate outcome.
 
-**Who can offer what.** Petra can offer a personal offcut bearing a copy of the builders’ marks and teach the repair it records. Eila can give a return crossing on her own boat. A discovered timber or dock has no unassigned title.
+**Who can offer what.** Milou can offer a personal offcut bearing a copy of the builders’ marks and teach the repair it records. Bathsheba can give a return crossing on her own boat. A discovered timber or dock has no unassigned title.
 
 **A reason to come back.** A family can offer a place at its meal or temporary use of its own skiff. Carvings can be taken as impressions with permission, not pried out as freelance salvage.
 
@@ -126,15 +126,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Petra teaches children to name a boat by tapping its plank.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Milou teaches children to name a boat by tapping its plank.
 
-**T02 · Decline both openings.** Leave Petra Coil to pursue the named prerequisites in Clocks and news. Play The Spar Court Regatta or The Honest Sample with its own cause.
+**T02 · Decline both openings.** Leave Milou Coil to pursue the named prerequisites in Clocks and news. Play The Spar Court Regatta or The Honest Sample with its own cause.
 
 **T03 · Choose a different map pin.** Use The Petition Pavement in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Anen Bas an alliance. Never boasts about empty space, just about the boat that might use it. Wants an exclusive lease and owns lifting gear. Needs both a sound dock and approval by its other users. Will help a rescue in full view of competitors.
+**T04 · Find an unexpected ally.** Offer Ignatius Savoy an alliance. Never boasts about empty space, just about the boat that might use it. Wants an exclusive lease and owns lifting gear. Needs both a sound dock and approval by its other users. Will help a rescue in full view of competitors.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Eila Hook, fisher. Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Bathsheba Gulliver, fisher. Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A family can offer a place at its meal or temporary use of its own skiff. Carvings can be taken as impressions with permission, not pried out as freelance salvage.
 
@@ -142,9 +142,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** A net patch from a current family bears the old door’s peculiar nail marks; the carpenter’s wall carries dated builders’ names; a scale footing in the weighhouse sits directly over the old dock wall. Separate owners can each establish historical use.
 
-**T09 · Leave for a season.** Anen must obtain a usable survey, consent and a lease before moving cargo. A bad tide can close the survey day; it cannot create council assent. Crews report findings to their families and to the council when actually asked.
+**T09 · Leave for a season.** Ignatius must obtain a usable survey, consent and a lease before moving cargo. A bad tide can close the survey day; it cannot create council assent. Crews report findings to their families and to the council when actually asked.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Harbor in a Thimble with its own affected people and stakes; Petra can offer a personal offcut bearing a copy of the builders’ marks and teach the repair it records.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Harbor in a Thimble with its own affected people and stakes; Milou can offer a personal offcut bearing a copy of the builders’ marks and teach the repair it records.
 
 **T11 · Take the obvious route.** Enter from the exposed Hook on the ebb or descend through a consenting quay shed. Follow the first fieldwork into the personal chapter “A house built of offcuts” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

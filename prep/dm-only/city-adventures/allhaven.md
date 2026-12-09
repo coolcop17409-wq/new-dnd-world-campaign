@@ -12,11 +12,11 @@ Allhaven is a charter city on the Dornal, where cargo coming down from the Grey 
 
 About five centuries ago, founding communities negotiated the charter that still protects their seats in the assembly. Allhaven grants citizenship through residence and civic obligation, but ward representation has hardly kept pace with the streets. Freight families and newer neighborhoods pay taxes and furnish labor alongside the old wards. Smaller founding communities have reasons of their own to fear a change in the settlement. Hear a question put from the Assembly Steps, then walk to Caravan Commons to learn who will have to carry out the answer.
 
-**An afternoon of ordinary life.** Sen keeps a bowl of mismatched game pieces under the bath bench. Visitors can learn one valley’s rules or propose their own. Nothing needs rescuing that afternoon.
+**An afternoon of ordinary life.** Cosimo keeps a bowl of mismatched game pieces under the bath bench. Visitors can learn one valley’s rules or propose their own. Nothing needs rescuing that afternoon.
 
-**First opening · Val Lys.** Val asks a visitor to hold two pieces of a mold. “One is mine. The people who sold the other couldn’t tell you why they fit.”
+**First opening · Magda Dumont.** Magda asks a visitor to hold two pieces of a mold. “One is mine. The people who sold the other couldn’t tell you why they fit.”
 
-**Independent opening · Sen Korrin.** Sen has three polite strangers at the bathhouse who cannot buy even their own tools back. One will demonstrate her tool only if she can take it home afterward.
+**Independent opening · Cosimo Lugani.** Cosimo has three polite strangers at the bathhouse who cannot buy even their own tools back. One will demonstrate her tool only if she can take it home afterward.
 
 ## What is really happening
 
@@ -24,19 +24,19 @@ A convoy arrives carrying the workshops of displaced Grey Steps families. A brok
 
 ## People to play
 
-**Teren Fass, surety broker.** Washes his hands before shaking on anything. Wants exclusive use of the new craftspeople; can pledge his own bay and take losses on one lot. Needs owners to identify their property. Will honor a witnessed release even when it costs him.
+**Giles Bedlow, surety broker.** Washes his hands before shaking on anything. Wants exclusive use of the new craftspeople; can pledge his own bay and take losses on one lot. Needs owners to identify their property. Will honor a witnessed release even when it costs him.
 
-**Val Lys, displaced founder.** Draws a flower beside her maker’s stamp. Wants the apprentices’ tools returned separately from her own. Knows the casts from touch; cannot read the harbor tallies. Will work for someone else if each apprentice can leave freely.
+**Magda Dumont, displaced founder.** Draws a flower beside her maker’s stamp. Wants the apprentices’ tools returned separately from her own. Knows the casts from touch; cannot read the harbor tallies. Will work for someone else if each apprentice can leave freely.
 
-**Sen Korrin, bathhouse host.** Remembers which guest likes cold water. Wants arrivals able to visit without a patron; has benches, witnesses and friends among porters. Cannot give access to a bonded bay. Refuses to broadcast private debts.
+**Cosimo Lugani, bathhouse host.** Remembers which guest likes cold water. Wants arrivals able to visit without a patron; has benches, witnesses and friends among porters. Cannot give access to a bonded bay. Refuses to broadcast private debts.
 
 ## Chapters
 
 **First fieldwork.** Reunite the portable forge by interviewing its users at the baths, or inspect cargo openly at Lower Slip with the actual owners. A mismatched mold reveals the mixed shipment. The porters can stage a working demonstration in the Carters’ Court; the broker can demand a test against his own risk. The apprentices decide who represents them.
 
-**The first independent workshop.** The apprentices want to cast a portable hearth for a new arrival after Val’s forge is restored. An older founder offers a stamp guaranteeing the work, on condition the apprentices sign under her household rather than their own. Meet the families, learn which makers want that safety, and run an open casting at the carters’ court. The first working piece belongs to its makers.
+**The first independent workshop.** The apprentices want to cast a portable hearth for a new arrival after Magda’s forge is restored. An older founder offers a stamp guaranteeing the work, on condition the apprentices sign under her household rather than their own. Meet the families, learn which makers want that safety, and run an open casting at the carters’ court. The first working piece belongs to its makers.
 
-**A wider struggle.** At Lower Slip a neighboring convoy trusts no surety provider after hearing the first dispute. Third-party convoy leader Orla can stop or move her wagons. Demonstrate return of one pledged tool in person, negotiate travel onward, or allow the convoy to berth and speak for itself. The harbor’s treatment of these strangers determines whether the first victory ever becomes normal practice.
+**A wider struggle.** At Lower Slip a neighboring convoy trusts no surety provider after hearing the first dispute. Third-party convoy leader Ernestine can stop or move her wagons. Demonstrate return of one pledged tool in person, negotiate travel onward, or allow the convoy to berth and speak for itself. The harbor’s treatment of these strangers determines whether the first victory ever becomes normal practice.
 
 **A choice the city will remember.** A surety-holder offers to free one workshop’s entire stock if the displaced makers recognize his title to the rest. A founder wants her father’s dies back and will take the bargain alone. Trace the dies by their workmanship, form a cooperative with consenting makers, or escort the founder to collect what she accepted. The person who returns home with a working tool can employ somebody even while the grand case is disputed. A city hearing cannot reverse her own bargain by implication.
 
@@ -63,7 +63,7 @@ The public weighing apron divides toward the roof walk and the lower freight ais
 
 ## Clocks and news
 
-Teren needs two owners and one vessel operator to try his terms at the next unloading. If the first cargo cannot be untangled he loses use of his bay until depositors agree. Bathhouse witnesses spread news through actual carriers.
+Giles needs two owners and one vessel operator to try his terms at the next unloading. If the first cargo cannot be untangled he loses use of his bay until depositors agree. Bathhouse witnesses spread news through actual carriers.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Shared surety establishes a landing with collective risk. A smaller independent forge leaves the families poorer but free. Accepting exclusivity can get workshops running quickly while obliging the apprentices to seek individual releases. Return of particular possessions stays final.
 
-**Who can offer what.** Val owns a pattern and can give the helpers a casting made during a later working shift. The apprentices own their own tools; each recovered one is returned individually. A loan of foundry time needs the actual crew.
+**Who can offer what.** Magda owns a pattern and can give the helpers a casting made during a later working shift. The apprentices own their own tools; each recovered one is returned individually. A loan of foundry time needs the actual crew.
 
 **A reason to come back.** The bath host can reserve a bench at his own table. Returning makers may offer the use of their personal tools on site. Nobody can give away the apprentices’ craft rights or the whole port’s charter privileges.
 
@@ -103,7 +103,7 @@ A chair arrives from the Grey Steps with no claimant and deep tool marks from ge
 
 ### The Charter of Empty Chairs
 
-**Whose city is this?** At Road Peace Hall, ward hostess Lette has set places for twelve people about to lose their right to lodge with the traveling fair. The fair’s elected host, Orro, can cancel one journey and keep his horses fed for a week. A rival innkeeper, Marris, wants the road open year-round even if that ends the traveling households’ last shared season. She has empty rooms, a frontage contract and no right to move a single guest.
+**Whose city is this?** At Road Peace Hall, ward hostess Viola has set places for twelve people about to lose their right to lodge with the traveling fair. The fair’s elected host, Balthus, can cancel one journey and keep his horses fed for a week. A rival innkeeper, Claudine, wants the road open year-round even if that ends the traveling households’ last shared season. She has empty rooms, a frontage contract and no right to move a single guest.
 
 **Rival actions, evidence and news.** By the fair’s next departure, willing hosts can carry a compact between two wards. A sick horse or an unpaid host makes the service smaller. A guest’s clay tally identifies who offered a bed, a doorway bears the old fair mark, and the first traveler who used the route still lives at Drovers' Corner. When the fair leaves, a messenger must actually reach the next stop to spread its practice.
 
@@ -138,15 +138,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Sen keeps a bowl of mismatched game pieces under the bath bench.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Cosimo keeps a bowl of mismatched game pieces under the bath bench.
 
-**T02 · Decline both openings.** Leave Val Lys to pursue the named prerequisites in Clocks and news. Play The Grey Steps Menagerie or The Last Descent with its own cause.
+**T02 · Decline both openings.** Leave Magda Dumont to pursue the named prerequisites in Clocks and news. Play The Grey Steps Menagerie or The Last Descent with its own cause.
 
 **T03 · Choose a different map pin.** Use Charter Exchange in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Sen Korrin an alliance. Remembers which guest likes cold water. Wants arrivals able to visit without a patron; has benches, witnesses and friends among porters. Cannot give access to a bonded bay. Refuses to broadcast private debts.
+**T04 · Find an unexpected ally.** Offer Cosimo Lugani an alliance. Remembers which guest likes cold water. Wants arrivals able to visit without a patron; has benches, witnesses and friends among porters. Cannot give access to a bonded bay. Refuses to broadcast private debts.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Teren Fass, surety broker. Washes his hands before shaking on anything. Wants exclusive use of the new craftspeople; can pledge his own bay and take losses on one lot. Needs owners to identify their property. Will honor a witnessed release even when it costs him. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Giles Bedlow, surety broker. Washes his hands before shaking on anything. Wants exclusive use of the new craftspeople; can pledge his own bay and take losses on one lot. Needs owners to identify their property. Will honor a witnessed release even when it costs him. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** The bath host can reserve a bench at his own table. Returning makers may offer the use of their personal tools on site. Nobody can give away the apprentices’ craft rights or the whole port’s charter privileges.
 
@@ -154,9 +154,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** A founder can fit the negative half of the mold; a porter saw the marked chest unloaded with a different lot; one apprentice’s wax practice impression predates arrival. Each establishes separated title to a specific tool without granting rights over the others.
 
-**T09 · Leave for a season.** Teren needs two owners and one vessel operator to try his terms at the next unloading. If the first cargo cannot be untangled he loses use of his bay until depositors agree. Bathhouse witnesses spread news through actual carriers. If those prerequisites fail, the independent conflict has its own clock. By the fair’s next departure, willing hosts can carry a compact between two wards. A sick horse or an unpaid host makes the service smaller. A guest’s clay tally identifies who offered a bed, a doorway bears the old fair mark, and the first traveler who used the route still lives at Drovers' Corner. When the fair leaves, a messenger must actually reach the next stop to spread its practice.
+**T09 · Leave for a season.** Giles needs two owners and one vessel operator to try his terms at the next unloading. If the first cargo cannot be untangled he loses use of his bay until depositors agree. Bathhouse witnesses spread news through actual carriers. If those prerequisites fail, the independent conflict has its own clock. By the fair’s next departure, willing hosts can carry a compact between two wards. A sick horse or an unpaid host makes the service smaller. A guest’s clay tally identifies who offered a bed, a doorway bears the old fair mark, and the first traveler who used the route still lives at Drovers' Corner. When the fair leaves, a messenger must actually reach the next stop to spread its practice.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Empty Chair at Road Peace Hall with its own affected people and stakes; Val owns a pattern and can give the helpers a casting made during a later working shift.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Empty Chair at Road Peace Hall with its own affected people and stakes; Magda owns a pattern and can give the helpers a casting made during a later working shift.
 
 **T11 · Take the obvious route.** Reunite the portable forge by interviewing its users at the baths, or inspect cargo openly at Lower Slip with the actual owners. Follow the first fieldwork into the personal chapter “The first independent workshop” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

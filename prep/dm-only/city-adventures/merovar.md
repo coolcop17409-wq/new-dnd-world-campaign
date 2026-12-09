@@ -12,11 +12,11 @@ Merovar is Talassar’s leading port on Namarra, with a sheltered trading basin 
 
 Across the sea in Arden sits the Talassari court. The crown appoints officers here, but it depends on people who can finance a cargo, fit out a hull and find a crew. The merchants of Merovar want a voice at court proportionate to the wealth they send across the water. A petition might begin at the Crown Receiver’s Terrace. An understanding of who actually carries the risk of a voyage might begin over stew at the Open Mess, in the hearing of shipwrights and sailors from several ports.
 
-**An afternoon of ordinary life.** Ivet makes people describe the sea they have never seen. The least plausible description becomes the name of the next loaf Kali bakes.
+**An afternoon of ordinary life.** Jacinta makes people describe the sea they have never seen. The least plausible description becomes the name of the next loaf Corazon bakes.
 
-**First opening · Kali Senn.** Kali raps the shape of a keel on the loft floor. A stranger below knocks back a wholly different rhythm. “That isn’t an echo.”
+**First opening · Corazon Ensa.** Corazon raps the shape of a keel on the loft floor. A stranger below knocks back a wholly different rhythm. “That isn’t an echo.”
 
-**Independent opening · Ivet Ras.** Ivet is missing a diver and can show where the bubbles appeared well inside the old cliffside workings. She offers a safer first look from a hatch.
+**Independent opening · Jacinta Abate.** Jacinta is missing a diver and can show where the bubbles appeared well inside the old cliffside workings. She offers a safer first look from a hatch.
 
 ## What is really happening
 
@@ -24,19 +24,19 @@ A delivery crew hears hammer blows from beneath a ship design drawn on the loft 
 
 ## People to play
 
-**Kali Senn, loftwright.** Sees full hull shapes in a handful of shavings. Wants the failed vessel's builders remembered for their rescue design. Has a key to the loft and a tracing of its ribs. Will cut her own floor if a trapped person needs it.
+**Corazon Ensa, loftwright.** Sees full hull shapes in a handful of shavings. Wants the failed vessel's builders remembered for their rescue design. Has a key to the loft and a tracing of its ribs. Will cut her own floor if a trapped person needs it.
 
-**Daro Vale, convoy factor.** Offers double helpings before mentioning contracts. Wants the counterweight for a show of naval strength. Owns hire rights to two merchant hulls, not their crews. Will withdraw a boarding party before killing his own sailors.
+**Lorenzo Mosto, convoy factor.** Offers double helpings before mentioning contracts. Wants the counterweight for a show of naval strength. Owns hire rights to two merchant hulls, not their crews. Will withdraw a boarding party before killing his own sailors.
 
-**Ivet Ras, dock diver.** Counts breaths with a lover’s old tune. Wants one missing diver recovered, and can judge when the tide permits a descent. Has not seen the lower chamber. Knows people in both basins and can ask them to compare signal times.
+**Jacinta Abate, dock diver.** Counts breaths with a lover’s old tune. Wants one missing diver recovered, and can judge when the tide permits a descent. Has not seen the lower chamber. Knows people in both basins and can ask them to compare signal times.
 
 ## Chapters
 
-**First fieldwork.** Dive from the sheltered basin to the buried stern or open the floor under Kali’s traced keel. Reach the trapped diver before examining a forecell in which the original rescue sequence is carved. A rival crew may reach the counterweight first and still lack the small steering shoe needed to use it. Invite them to help lift the hull instead.
+**First fieldwork.** Dive from the sheltered basin to the buried stern or open the floor under Corazon’s traced keel. Reach the trapped diver before examining a forecell in which the original rescue sequence is carved. A rival crew may reach the counterweight first and still lack the small steering shoe needed to use it. Invite them to help lift the hull instead.
 
 **The launch the children built.** The loftwright’s young helpers want to reproduce the discovery as a working scale rescue boat. At Windward Hospitality Court test it in a cistern, then take it to the sheltered basin with a pilot’s permission. A child of the original crew insists the missing shoe had a second purpose; the little boat demonstrates it was meant to release a trapped tow under load. This can substitute for lifting the whole original.
 
-**A wider struggle.** An actual salvage request comes from a crew pinned against the inner harbor wall if local conditions bring a casualty there. Test the recovered cradle with a weighted barrel first or directly trust its sound parts. Kali may sacrifice her prototype to gain time. An early repair prevents disaster on its own merits and does not summon another wreck.
+**A wider struggle.** An actual salvage request comes from a crew pinned against the inner harbor wall if local conditions bring a casualty there. Test the recovered cradle with a weighted barrel first or directly trust its sound parts. Corazon may sacrifice her prototype to gain time. An early repair prevents disaster on its own merits and does not summon another wreck.
 
 **A choice the city will remember.** The only complete keel drawing is on the underside of a loft being dismantled for a convoy. A diver can take a rubbing from below while a shipwright proposes to cut the whole beam out. The former preserves the loft and risks losing the drawing, the latter leaves a crew without work. Find a third joint, preserve only a section, or choose whose consent to seek first. A rescued diver has a claim to speak about the future yard.
 
@@ -44,7 +44,7 @@ A delivery crew hears hammer blows from beneath a ship design drawn on the loft 
 
 ## Clues
 
-Kali’s family loft pattern shows a double receiving cradle; the trapped diver can describe the rescue slings; an earlier pilot’s signal board shows two approach lights used only for a casualty. Any route exposes the original function.
+Corazon’s family loft pattern shows a double receiving cradle; the trapped diver can describe the rescue slings; an earlier pilot’s signal board shows two approach lights used only for a casualty. Any route exposes the original function.
 
 ## Keyed expedition
 
@@ -63,7 +63,7 @@ An upper loft hatch reaches a dry rib tunnel, a harbor stair a tidal stern passa
 
 ## Clocks and news
 
-Daro needs a hull owner, an actual labor crew and the steering shoe. After a working tide he can shift the weight but cannot commandeer an absent ship. A rescue completed first may split his crew’s support. Pilots bring the reports from one harbor to the other.
+Lorenzo needs a hull owner, an actual labor crew and the steering shoe. After a working tide he can shift the weight but cannot commandeer an absent ship. A rescue completed first may split his crew’s support. Pilots bring the reports from one harbor to the other.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 If lifted, the working cradle can rescue later ships by actual arrangement. An armed convoy becomes possible only with owners’ and crews’ participation. Sealing the cliff leaves the rescued diver alive and the mystery of the knocks answered.
 
-**Who can offer what.** Kali can grant a supervised tracing of the recovered vessel’s rescue cradle; Ivet can offer a practice descent in sheltered water with real equipment. The hull and salvage rights stay with their actual owners.
+**Who can offer what.** Corazon can grant a supervised tracing of the recovered vessel’s rescue cradle; Jacinta can offer a practice descent in sheltered water with real equipment. The hull and salvage rights stay with their actual owners.
 
 **A reason to come back.** A loftwright can let visitors study or trace her personal pattern. A pilot can sponsor a trial outing; the Crown Receiver retains actual disposition of any crown-owned wreck goods.
 
@@ -126,27 +126,27 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Ivet makes people describe the sea they have never seen.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Jacinta makes people describe the sea they have never seen.
 
-**T02 · Decline both openings.** Leave Kali Senn to pursue the named prerequisites in Clocks and news. Play The Dinner Before the Voyage or The Saltwind Oven Below with its own cause.
+**T02 · Decline both openings.** Leave Corazon Ensa to pursue the named prerequisites in Clocks and news. Play The Dinner Before the Voyage or The Saltwind Oven Below with its own cause.
 
 **T03 · Choose a different map pin.** Use Inland Factors’ Rooms in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Ivet Ras an alliance. Counts breaths with a lover’s old tune. Wants one missing diver recovered, and can judge when the tide permits a descent. Has not seen the lower chamber. Knows people in both basins and can ask them to compare signal times.
+**T04 · Find an unexpected ally.** Offer Jacinta Abate an alliance. Counts breaths with a lover’s old tune. Wants one missing diver recovered, and can judge when the tide permits a descent. Has not seen the lower chamber. Knows people in both basins and can ask them to compare signal times.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Kali Senn, loftwright. Sees full hull shapes in a handful of shavings. Wants the failed vessel's builders remembered for their rescue design. Has a key to the loft and a tracing of its ribs. Will cut her own floor if a trapped person needs it. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Corazon Ensa, loftwright. Sees full hull shapes in a handful of shavings. Wants the failed vessel's builders remembered for their rescue design. Has a key to the loft and a tracing of its ribs. Will cut her own floor if a trapped person needs it. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A loftwright can let visitors study or trace her personal pattern. A pilot can sponsor a trial outing; the Crown Receiver retains actual disposition of any crown-owned wreck goods.
 
 **T07 · Try an early solution.** Removing the steering shoe early rules out the ram; the rest can be recovery and reconciliation.
 
-**T08 · Lose a lead.** Kali’s family loft pattern shows a double receiving cradle; the trapped diver can describe the rescue slings; an earlier pilot’s signal board shows two approach lights used only for a casualty. Any route exposes the original function.
+**T08 · Lose a lead.** Corazon’s family loft pattern shows a double receiving cradle; the trapped diver can describe the rescue slings; an earlier pilot’s signal board shows two approach lights used only for a casualty. Any route exposes the original function.
 
-**T09 · Leave for a season.** Daro needs a hull owner, an actual labor crew and the steering shoe. After a working tide he can shift the weight but cannot commandeer an absent ship. A rescue completed first may split his crew’s support. Pilots bring the reports from one harbor to the other.
+**T09 · Leave for a season.** Lorenzo needs a hull owner, an actual labor crew and the steering shoe. After a working tide he can shift the weight but cannot commandeer an absent ship. A rescue completed first may split his crew’s support. Pilots bring the reports from one harbor to the other.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Last Convoy Race with its own affected people and stakes; Kali can grant a supervised tracing of the recovered vessel’s rescue cradle; Ivet can offer a practice descent in sheltered water with real equipment.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Last Convoy Race with its own affected people and stakes; Corazon can grant a supervised tracing of the recovered vessel’s rescue cradle; Jacinta can offer a practice descent in sheltered water with real equipment.
 
-**T11 · Take the obvious route.** Dive from the sheltered basin to the buried stern or open the floor under Kali’s traced keel. Follow the first fieldwork into the personal chapter “The launch the children built” or reach the decisive undertaking early. The local decision is explicit in Chapters.
+**T11 · Take the obvious route.** Dive from the sheltered basin to the buried stern or open the floor under Corazon’s traced keel. Follow the first fieldwork into the personal chapter “The launch the children built” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 
 **T12 · Run from the sources.** The Buried Keel: two approach branches, distances and local terrain; named profiles above. Verify the four map names, authority over the offered benefit and current party before resolving opposition.
 

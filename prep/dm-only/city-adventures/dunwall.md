@@ -12,11 +12,11 @@ Dunwall commands a fortified crossing and river port on the lower Dornal. Grain 
 
 Dunwall was a free city until Veyr secured its submission on a promise to preserve the charter. The emergency military administration then suspended the council. The old hall still stands above the market. Petitioners walk across its green, but carriers take manifests and official dispatches to the Bridge Gate Court. Down at the port, grain for civilian households and supplies for the occupying force pass through the same working waterfront. To understand what the change of government has meant, follow a sack or a petition from the market and see whose hands can send it on.
 
-**An afternoon of ordinary life.** At Three Ovens Yard wait for the last bake. Dema lets the children decide which scorched shapes resemble saints and which resemble rats. On a quiet evening both banks laugh at the same loaf.
+**An afternoon of ordinary life.** At Three Ovens Yard wait for the last bake. Ruth lets the children decide which scorched shapes resemble saints and which resemble rats. On a quiet evening both banks laugh at the same loaf.
 
-**First opening · Dema Voss.** Dema sets a sound loaf beside a sour one. “They say I bought the same wheat twice. Which of these do you want to feed your children?”
+**First opening · Ruth Cobbin.** Ruth sets a sound loaf beside a sour one. “They say I bought the same wheat twice. Which of these do you want to feed your children?”
 
-**Independent opening · Enna Tirl.** At the bridge a pilot recognizes her own knot on a supposedly different cargo lot. She invites inspection while the sacks remain in view.
+**Independent opening · Imogen Sayer.** At the bridge a pilot recognizes her own knot on a supposedly different cargo lot. She invites inspection while the sacks remain in view.
 
 ## What is really happening
 
@@ -24,17 +24,17 @@ The same loaf is sold as tax-paid twice on opposite banks. A clearing privilege 
 
 ## People to play
 
-**Dema Voss, oven keeper.** Breaks a loaf before promising its weight. Wants her three ovens to feed the quay families; owns oven time, not the wheat. Knows who brought the flour, not who stamped it. Will reserve her own baking turn for an open weighing.
+**Ruth Cobbin, oven keeper.** Breaks a loaf before promising its weight. Wants her three ovens to feed the quay families; owns oven time, not the wheat. Knows who brought the flour, not who stamped it. Will reserve her own baking turn for an open weighing.
 
-**Harl Sen, clearing contractor.** Calls a monopoly a way to know whom to blame. Has a granary lease and hired counters. Must obtain separate bridge recognition and vessel manifests. Will abandon exclusive tolls to retain a legitimate store lease.
+**Waltram Burling, clearing contractor.** Calls a monopoly a way to know whom to blame. Has a granary lease and hired counters. Must obtain separate bridge recognition and vessel manifests. Will abandon exclusive tolls to retain a legitimate store lease.
 
-**Enna Tirl, ferrier’s daughter and river pilot.** Measures distances in songs. Wants low-water crews heard; can move a sample by her own skiff, not the granary. Will help householders she mistrusts, never knowingly take spoiled grain to the ovens.
+**Imogen Sayer, ferrier’s daughter and river pilot.** Measures distances in songs. Wants low-water crews heard; can move a sample by her own skiff, not the granary. Will help householders she mistrusts, never knowingly take spoiled grain to the ovens.
 
 ## Chapters
 
 **First fieldwork.** Weigh actual flour with bakers or follow a consenting cargo across both banks. Separate a fraudulent countermark from actual spoilage in the quay bay. Competing families can run a test bake or assemble a river consignment outside the proposed privilege. Securing sound grain is an accomplishment even if the contractor survives.
 
-**The midnight bread flotilla.** Raft crews plan a traveling supper that will feed both banks while they can still cross independently. Occupation staff offer to escort only one side. A widow named Ren makes her bread boats visible with candle cups, against the wishes of families who fear being identified. Establish consent and run a real crossing using actual available boats. Making the supper private is an equally defensible victory.
+**The midnight bread flotilla.** Raft crews plan a traveling supper that will feed both banks while they can still cross independently. Occupation staff offer to escort only one side. A widow named Audrey makes her bread boats visible with candle cups, against the wishes of families who fear being identified. Establish consent and run a real crossing using actual available boats. Making the supper private is an equally defensible victory.
 
 **A wider struggle.** When the first sound lot is identified, another buyer can try to monopolize it with an entirely lawful offer. Convince one pantry to take grain still in the ear, use several home ovens or limit the proof to one trapped family’s lot. The contractor loses only the leverage V and the residents actually displace.
 
@@ -44,7 +44,7 @@ The same loaf is sold as tax-paid twice on opposite banks. A clearing privilege 
 
 ## Clues
 
-Two bakers possess different receipts for the same visible sack repair; Enna saw the staying vessel throughout the supposed second voyage; trapped grain in the sealed scale hopper matches the merchant’s disputed first measure. Any one route supports an open test.
+Two bakers possess different receipts for the same visible sack repair; Imogen saw the staying vessel throughout the supposed second voyage; trapped grain in the sealed scale hopper matches the merchant’s disputed first measure. Any one route supports an open test.
 
 ## Keyed expedition
 
@@ -63,7 +63,7 @@ Quayside entry opens onto a high measuring floor or an outside loading walk. Bot
 
 ## Clocks and news
 
-Harl needs bridge recognition before a second collection and boat crews’ cooperation before he can make it routine. One actual market cycle with both supports a trial. Independent bakers can stall it by pooling oven time. Barges carry news only after docking downstream.
+Waltram needs bridge recognition before a second collection and boat crews’ cooperation before he can make it routine. One actual market cycle with both supports a trial. Independent bakers can stall it by pooling oven time. Barges carry news only after docking downstream.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Recognized separate measures give both banks independent buyers. An honest shared scale can remain under occupation and feed both banks. If the levy stands, the ovens can leave a crossing unused and the contractor pays for empty bays. Rescued or spoiled stocks keep their actual condition.
 
-**Who can offer what.** Dema can offer one recovery bake using her own oven and flour the participating households actually supply. Enna can lend her personal skiff for one agreed crossing, losing a paying trip. No charter, tax or cargo changes hands without its owner.
+**Who can offer what.** Ruth can offer one recovery bake using her own oven and flour the participating households actually supply. Imogen can lend her personal skiff for one agreed crossing, losing a paying trip. No charter, tax or cargo changes hands without its owner.
 
 **A reason to come back.** A ferrier may offer use of one seat on one trip and a baker can sponsor a shift at an oven. A functioning cross-bank supper gives ordinary people to greet across the divide even under occupation.
 
@@ -128,23 +128,23 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. At Three Ovens Yard wait for the last bake.
 
-**T02 · Decline both openings.** Leave Dema Voss to pursue the named prerequisites in Clocks and news. Play The Boat That Ran Under the Bridge or A Hull Without a Name with its own cause.
+**T02 · Decline both openings.** Leave Ruth Cobbin to pursue the named prerequisites in Clocks and news. Play The Boat That Ran Under the Bridge or A Hull Without a Name with its own cause.
 
 **T03 · Choose a different map pin.** Use Lamp Steps in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Enna Tirl an alliance. Measures distances in songs. Wants low-water crews heard; can move a sample by her own skiff, not the granary. Will help householders she mistrusts, never knowingly take spoiled grain to the ovens.
+**T04 · Find an unexpected ally.** Offer Imogen Sayer an alliance. Measures distances in songs. Wants low-water crews heard; can move a sample by her own skiff, not the granary. Will help householders she mistrusts, never knowingly take spoiled grain to the ovens.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Dema Voss, oven keeper. Breaks a loaf before promising its weight. Wants her three ovens to feed the quay families; owns oven time, not the wheat. Knows who brought the flour, not who stamped it. Will reserve her own baking turn for an open weighing. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Ruth Cobbin, oven keeper. Breaks a loaf before promising its weight. Wants her three ovens to feed the quay families; owns oven time, not the wheat. Knows who brought the flour, not who stamped it. Will reserve her own baking turn for an open weighing. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A ferrier may offer use of one seat on one trip and a baker can sponsor a shift at an oven. A functioning cross-bank supper gives ordinary people to greet across the divide even under occupation.
 
 **T07 · Try an early solution.** Showing the one lot could not have crossed twice kills the false levy immediately.
 
-**T08 · Lose a lead.** Two bakers possess different receipts for the same visible sack repair; Enna saw the staying vessel throughout the supposed second voyage; trapped grain in the sealed scale hopper matches the merchant’s disputed first measure. Any one route supports an open test.
+**T08 · Lose a lead.** Two bakers possess different receipts for the same visible sack repair; Imogen saw the staying vessel throughout the supposed second voyage; trapped grain in the sealed scale hopper matches the merchant’s disputed first measure. Any one route supports an open test.
 
-**T09 · Leave for a season.** Harl needs bridge recognition before a second collection and boat crews’ cooperation before he can make it routine. One actual market cycle with both supports a trial. Independent bakers can stall it by pooling oven time. Barges carry news only after docking downstream.
+**T09 · Leave for a season.** Waltram needs bridge recognition before a second collection and boat crews’ cooperation before he can make it routine. One actual market cycle with both supports a trial. Independent bakers can stall it by pooling oven time. Barges carry news only after docking downstream.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Occupier’s Wedding with its own affected people and stakes; Dema can offer one recovery bake using her own oven and flour the participating households actually supply.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Occupier’s Wedding with its own affected people and stakes; Ruth can offer one recovery bake using her own oven and flour the participating households actually supply.
 
 **T11 · Take the obvious route.** Weigh actual flour with bakers or follow a consenting cargo across both banks. Follow the first fieldwork into the personal chapter “The midnight bread flotilla” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

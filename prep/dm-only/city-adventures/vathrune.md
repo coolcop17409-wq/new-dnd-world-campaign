@@ -12,11 +12,11 @@ Vathrune is the independent pilgrimage city on the northern Namarra coast where 
 
 Beyond the tomb, Vathrune is a port with pots to deliver, nets to mend and berths that two ships may want at once. Those matters go to the resident council. Delegates from widely separated dragonborn city-states also come here to settle common obligations in the Compact Assembly. Even its elected Vanquisher has no power to govern a Vathrune household or admit someone to the tomb. The physical distance between the foregate, the council gardens and the envoys’ halls is a useful lesson for a visitor deciding whose word they actually need.
 
-**An afternoon of ordinary life.** Nev runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps. On quiet nights he includes one lamp with nothing in it and enjoys the arguments.
+**An afternoon of ordinary life.** Zodan runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps. On quiet nights he includes one lamp with nothing in it and enjoys the arguments.
 
-**First opening · Nev Orr.** Nev lights a household lamp from a cook’s stove. “Which door do you think I have to take this through for it to count?”
+**First opening · Zodan Emberlip.** Zodan lights a household lamp from a cook’s stove. “Which door do you think I have to take this through for it to count?”
 
-**Independent opening · Usha Val.** Usha has been offered a place in the procession ahead of a mourner who wants to stay seated. She asks the household if a delegation may visit their door instead.
+**Independent opening · Ahmika Sagal.** Ahmika has been offered a place in the procession ahead of a mourner who wants to stay seated. She asks the household if a delegation may visit their door instead.
 
 ## What is really happening
 
@@ -24,17 +24,17 @@ During arrangements for a gathering, a celebrant proposes that every public lamp
 
 ## People to play
 
-**Rava Tess, procession celebrant.** Greets a new face by describing its lamp. Wants one visible act of unity and has volunteer bearers. The tomb custodians can exclude them. Will carry a household light if invited, never forge entry permission.
+**Khalida Zekar, procession celebrant.** Greets a new face by describing its lamp. Wants one visible act of unity and has volunteer bearers. The tomb custodians can exclude them. Will carry a household light if invited, never forge entry permission.
 
-**Nev Orr, wick maker.** Touches a spent wick to paper to identify its oil. Wants the market families to host their own lights. Knows every lane used by vendors, not the compact’s negotiations. Will light a pilgrim’s lamp even after an argument.
+**Zodan Emberlip, wick maker.** Touches a spent wick to paper to identify its oil. Wants the market families to host their own lights. Knows every lane used by vendors, not the compact’s negotiations. Will light a pilgrim’s lamp even after an argument.
 
-**Usha Val, a visiting delegate’s aide.** Practices formal phrases on the net menders. Wants the delegation to recognize hospitality offered by ordinary residents. Can introduce a proposal, cannot speak for every member. Will be a guest rather than claim authority.
+**Ahmika Sagal, a visiting delegate’s aide.** Practices formal phrases on the net menders. Wants the delegation to recognize hospitality offered by ordinary residents. Can introduce a proposal, cannot speak for every member. Will be a guest rather than claim authority.
 
 ## Chapters
 
 **First fieldwork.** Spend a night with arriving pilgrims at the hostels or help the residents host a neighborhood lighting at Wick Sellers’ Rise. Test the route with empty lamps and see the seated mourners it would displace. Separate civic feet on a street, custodial authority at the foregate, and compact recognition of a common gesture.
 
-**The night without a central flame.** A resident’s child, Vel, spends one evening trying to have an unlit household lamp welcomed at each of five doors. A mourner can welcome the child without lighting anything. Choose a guest route, arrange company at a difficult doorway, or help keep the child's name out of a delegate’s publicity. The five answers can become the heart of a popular observance.
+**The night without a central flame.** A resident’s child, Panko, spends one evening trying to have an unlit household lamp welcomed at each of five doors. A mourner can welcome the child without lighting anything. Choose a guest route, arrange company at a difficult doorway, or help keep the child's name out of a delegate’s publicity. The five answers can become the heart of a popular observance.
 
 **A wider struggle.** When the visiting delegates request an outdoor vigil, the unlit households can offer their own watchers and blankets. A ceremonial sponsor owns the only canopy normally hired for the court and can reasonably decline the loan. Make a smaller public space from consented awnings, delay until the next visit or let the sponsor choose its terms. Actual sea departures determine who remains to see it.
 
@@ -64,7 +64,7 @@ Arcade and open forecourt join behind a line of wick stalls. From there a low st
 
 ## Clocks and news
 
-Rava needs willing households, a street permit and custodial assent for the original route. The council can grant market space during an actual sitting but cannot order a rite. A member returning across the sea carries only what that member witnessed or agreed.
+Khalida needs willing households, a street permit and custodial assent for the original route. The council can grant market space during an actual sitting but cannot order a rite. A member returning across the sea carries only what that member witnessed or agreed.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -72,7 +72,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A many-door rite gives residents a lasting role. A smaller precinct ceremony lets worshippers keep a private observance. A genuinely voluntary public procession can unite some households without making abstention disloyal. Saved homes and lamps remain in their owners’ hands.
 
-**Who can offer what.** Nev may give a five-cup household lamp he made and host its first lighting. Usha can request one introduction under her delegate’s actual remit. Neither grants entry into the tomb or a compact vote.
+**Who can offer what.** Zodan may give a five-cup household lamp he made and host its first lighting. Ahmika can request one introduction under her delegate’s actual remit. Neither grants entry into the tomb or a compact vote.
 
 **A reason to come back.** A resident household can host an evening and a visiting aide can introduce one delegate. These are distinct gains; neither changes access to Tiamat’s tomb or grants power over the five states.
 
@@ -127,15 +127,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Nev runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Zodan runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps.
 
-**T02 · Decline both openings.** Leave Nev Orr to pursue the named prerequisites in Clocks and news. Play The Sixth Lamp Bearer or The Potter’s Five Handles with its own cause.
+**T02 · Decline both openings.** Leave Zodan Emberlip to pursue the named prerequisites in Clocks and news. Play The Sixth Lamp Bearer or The Potter’s Five Handles with its own cause.
 
 **T03 · Choose a different map pin.** Use Petition Garden in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Usha Val an alliance. Practices formal phrases on the net menders. Wants the delegation to recognize hospitality offered by ordinary residents. Can introduce a proposal, cannot speak for every member. Will be a guest rather than claim authority.
+**T04 · Find an unexpected ally.** Offer Ahmika Sagal an alliance. Practices formal phrases on the net menders. Wants the delegation to recognize hospitality offered by ordinary residents. Can introduce a proposal, cannot speak for every member. Will be a guest rather than claim authority.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Rava Tess, procession celebrant. Greets a new face by describing its lamp. Wants one visible act of unity and has volunteer bearers. The tomb custodians can exclude them. Will carry a household light if invited, never forge entry permission. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Khalida Zekar, procession celebrant. Greets a new face by describing its lamp. Wants one visible act of unity and has volunteer bearers. The tomb custodians can exclude them. Will carry a household light if invited, never forge entry permission. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A resident household can host an evening and a visiting aide can introduce one delegate. These are distinct gains; neither changes access to Tiamat’s tomb or grants power over the five states.
 
@@ -143,9 +143,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** The actual rite custodian can define the foregate limit; the residents can walk a mock procession with their stalls in place; a pilgrim’s lamp carries evidence of a household lighting tradition independent of precinct entry. These are independent ways to defeat the claim that unity requires the central route.
 
-**T09 · Leave for a season.** Rava needs willing households, a street permit and custodial assent for the original route. The council can grant market space during an actual sitting but cannot order a rite. A member returning across the sea carries only what that member witnessed or agreed.
+**T09 · Leave for a season.** Khalida needs willing households, a street permit and custodial assent for the original route. The council can grant market space during an actual sitting but cannot order a rite. A member returning across the sea carries only what that member witnessed or agreed.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Harbor of Small Gods with its own affected people and stakes; Nev may give a five-cup household lamp he made and host its first lighting.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Harbor of Small Gods with its own affected people and stakes; Zodan may give a five-cup household lamp he made and host its first lighting.
 
 **T11 · Take the obvious route.** Spend a night with arriving pilgrims at the hostels or help the residents host a neighborhood lighting at Wick Sellers’ Rise. Follow the first fieldwork into the personal chapter “The night without a central flame” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

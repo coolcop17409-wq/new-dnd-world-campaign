@@ -209,6 +209,34 @@ class QuestWatchdogTests(unittest.TestCase):
 
 
 class CityAdventureCoverageTests(unittest.TestCase):
+    def test_city_cast_names_and_spoken_forms(self):
+        root = q.ROOT
+        with (root / "prep/dm-only/npcs/city-cast.csv").open(newline="") as source:
+            cast = list(csv.DictReader(source))
+        self.assertTrue(cast)
+        for column in ("name", "spoken_name"):
+            values = [person[column].strip().casefold() for person in cast]
+            self.assertNotIn("", values)
+            self.assertEqual(len(values), len(set(values)), "Repeated city " + column)
+
+        names_by_city = {}
+        for person in cast:
+            city = person["city"]
+            self.assertEqual(person["owner"], f"prep/dm-only/city-adventures/{city}.md")
+            names_by_city.setdefault(city, set()).add(person["name"])
+        maps = {p.stem for p in (root / "content/city-maps").glob("*.json")}
+        self.assertEqual(set(names_by_city), maps)
+        for city, names in names_by_city.items():
+            with self.subTest(city=city):
+                text = (root / f"prep/dm-only/city-adventures/{city}.md").read_text()
+                for name in names:
+                    self.assertIn(name, text, f"{city}: missing cast member {name}")
+                profiles = text.split("## People to play\n", 1)[1].split("\n## ", 1)[0]
+                for line in profiles.splitlines():
+                    if line.startswith("**"):
+                        name = line[2:].split(",", 1)[0]
+                        self.assertIn(name, names, f"{city}: unlisted principal {name}")
+
     def test_established_cities_have_local_delivery_and_clock_owners(self):
         root = q.ROOT
         cities = {path.stem for path in (root / "content/city-maps").glob("*.json")}

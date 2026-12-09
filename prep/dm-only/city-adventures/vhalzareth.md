@@ -10,11 +10,11 @@
 
 Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. A public time signal keeps work on seven inhabited ledges in step underground. Bridges and water channels link households that depend on one another for food. A newcomer seeking legitimate trade has a clear starting point in Lantern Exchange. House-issued safe-conducts specify a purpose and permitted routes. An invitation to buy goods on one ledge is a poor basis for strolling up to the guarded doors on another. Noble households answer to competing matrons, while Lolth's priestesses exercise religious authority across household lines. A person approaching the noble terraces encounters that power at a bridge. A person carrying water for the low growing beds encounters it in the allocation of a basin. The people maintaining the outlets include enslaved workers whose skill sustains homes and estates that give them no direct voice in the council. Elsewhere neighbors stretch fuel at common ovens or clear handcart space in neglected galleries. To see something of the city beyond its public audiences, pay attention to who can cross a bridge on their own terms, and who must wait to carry a basket across it for somebody else.
 
-**An afternoon of ordinary life.** Belis keeps a tabletop garden made of chipped bowls. Guests name a ledge after a place they hope to eat again. If a name is dangerous he remembers it and wipes it away.
+**An afternoon of ordinary life.** Vesper keeps a tabletop garden made of chipped bowls. Guests name a ledge after a place they hope to eat again. If a name is dangerous he remembers it and wipes it away.
 
-**First opening · Belis Fen.** At a freely accessible meal Belis sets a portion aside. “Three cups left before the signal. Four came back. Ask me about the cups, not the people.”
+**First opening · Vesper Ulmoth.** At a freely accessible meal Vesper sets a portion aside. “Three cups left before the signal. Four came back. Ask me about the cups, not the people.”
 
-**Independent opening · Tirra Kel.** With a willing local introduction, Tirra produces two assignment chits for one hour. “I can show you the sum. I choose who sees the names.”
+**Independent opening · Silune Avarra.** With a willing local introduction, Silune produces two assignment chits for one hour. “I can show you the sum. I choose who sees the names.”
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ An extra work signal sounds between two normal public signals. A contractor is u
 
 ## People to play
 
-**Tirra Kel, an enslaved measure reader.** Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer.
+**Silune Avarra, an enslaved measure reader.** Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer.
 
-**Vess Zan, an assignment broker.** Compliments the quality of a signature before disputing it. Wants a labor monopoly for his own transfers. Has private chits and two willing overseers; lacks authority over independent houses. Will trade release from a specific indenture he controls to save his post.
+**Xadros Morcant, an assignment broker.** Compliments the quality of a signature before disputing it. Wants a labor monopoly for his own transfers. Has private chits and two willing overseers; lacks authority over independent houses. Will trade release from a specific indenture he controls to save his post.
 
-**Belis Fen, kitchen steward.** Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
+**Vesper Ulmoth, kitchen steward.** Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
 
 ## Chapters
 
 **First fieldwork.** Track the false signal acoustically from admitted market passages or follow one volunteer’s paired meal tokens across shifts. The lower measuring walk reveals a portable resonator, not a fault in the public time signal. To free one group, gain genuine release, accompany workers using only terms they accept, or break the contractor’s control over the hours. Outsider safe-conduct covers named places and purposes only.
 
-**Supper at the wrong hour.** A household that moved under cover of the extra signal now asks Tirra to destroy the cups by which its members were identified. Another asks to keep a set so an absent sibling can find them. Hold two private suppers or let each household mark a different kind of token. A house servant who offers protection can admit one visitor by name, never all displaced people.
+**Supper at the wrong hour.** A household that moved under cover of the extra signal now asks Silune to destroy the cups by which its members were identified. Another asks to keep a set so an absent sibling can find them. Hold two private suppers or let each household mark a different kind of token. A house servant who offers protection can admit one visitor by name, never all displaced people.
 
 **A wider struggle.** A distant family learns about the transfers only if a trusted carrier carries the information. On a later actual shift, gather willing relatives in a legitimately admitted workshop or make a safe, anonymous exchange at the Lantern Exchange. A registered release, a quiet crossing between ledges and reunion with family are separate projects with different authorities.
 
@@ -70,7 +70,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Retiring the signal prevents this particular transfer scheme. A quiet escape can free specific consenting people while leaving the system intact. Public testimony can win a narrower local concession at the cost of attention. No single rescue abolishes Vhalzareth’s institutions or grants strangers unrestricted travel.
 
-**Who can offer what.** Tirra can give the consenting household its own time chits and teach an agreed private recognition rhythm. A meal, temporary shelter, registered release and freedom to leave are distinct. The broker cannot promise anything a receiving house owns.
+**Who can offer what.** Silune can give the consenting household its own time chits and teach an agreed private recognition rhythm. A meal, temporary shelter, registered release and freedom to leave are distinct. The broker cannot promise anything a receiving house owns.
 
 **A reason to come back.** A guest can receive a private meal or remember a chosen name. Erasing a record can cost future discovery while protecting people now. Leave that choice with each affected household; the injured or enslaved have independent aims.
 
@@ -125,15 +125,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Belis keeps a tabletop garden made of chipped bowls.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Vesper keeps a tabletop garden made of chipped bowls.
 
-**T02 · Decline both openings.** Leave Belis Fen to pursue the named prerequisites in Clocks and news. Play The Feast of Unowned Names or Market Without Lamps with its own cause.
+**T02 · Decline both openings.** Leave Vesper Ulmoth to pursue the named prerequisites in Clocks and news. Play The Feast of Unowned Names or Market Without Lamps with its own cause.
 
 **T03 · Choose a different map pin.** Use Awning Cross in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Belis Fen an alliance. Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
+**T04 · Find an unexpected ally.** Offer Vesper Ulmoth an alliance. Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Tirra Kel, an enslaved measure reader. Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Silune Avarra, an enslaved measure reader. Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A guest can receive a private meal or remember a chosen name. Erasing a record can cost future discovery while protecting people now. Leave that choice with each affected household; the injured or enslaved have independent aims.
 
@@ -143,7 +143,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T09 · Leave for a season.** A transfer needs an actual receiving house, two overseers and use of the interval. Without all three the broker can issue chits but cannot move workers. After an actual reassignment news travels via relatives and shared meals; no message leaves the city without a real carrier.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Buyer Who Could Not Hear with its own affected people and stakes; Tirra can give the consenting household its own time chits and teach an agreed private recognition rhythm.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Buyer Who Could Not Hear with its own affected people and stakes; Silune can give the consenting household its own time chits and teach an agreed private recognition rhythm.
 
 **T11 · Take the obvious route.** Track the false signal acoustically from admitted market passages or follow one volunteer’s paired meal tokens across shifts. Follow the first fieldwork into the personal chapter “Supper at the wrong hour” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

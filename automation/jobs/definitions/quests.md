@@ -81,3 +81,7 @@ Apply campaign/continuity/rules-adjudication-integrity.md and the owning QDF-1 i
 ### City campaign coverage in the existing quest rotation
 
 Use the [city register](../../../prep/dm-only/city-adventures/README.md) and [adopted rubric](../../../campaign/continuity/city-adventure-rubric.md) in the existing regional-story, settlement-life, faction and encounter passes. Scope to the current or next eligible city, a changed owner or a genuinely uncovered city. Use the twelve dimensions, mandatory gates and refusal/absence/closure walkthroughs. Improve whichever specific playable deficiency the evidence identifies. Preserve established endings, verified geography, private knowledge, alternative routes and locally funded rewards. New city owners need independent entry actors, a regional faction-plan candidate and a closure news route in the existing catalogues. Recheck actual play when available; no new scheduler or fictional-time advance.
+
+### Names in new city preparation
+
+Before naming a lead, rival, witness or incidental person, use the [city cast and established-name guidance](../../../prep/dm-only/npcs/README.md#choosing-and-recognizing-names). Search established spellings and familiar forms, then read the names of the proposed cast aloud together. Carry the chosen name through the adventure, local source, faction plan and news channel. Preserve existing identities, family ties and accepted history.

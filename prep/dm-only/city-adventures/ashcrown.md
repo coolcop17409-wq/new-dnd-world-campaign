@@ -12,11 +12,11 @@ Ashcrown is an independent dragonborn city-state on Arden’s southern peninsula
 
 The houses tell different parts of the city's history. Rhazek traces its claim to leadership to a commander of the uprising. Drazhun's engineers can show what it takes to keep a wall standing. Sarveth's valley estates contribute supplies, and Kethran brings smaller lineages and outlying households into city affairs. Recognition by the major houses matters when a successor is chosen. On the Day of Open Gates the public courts offer the grand view of Ashcrown's freedom. For a valley family's account of what that freedom costs, the western lodging lanes and their Small Moot are a better place to listen.
 
-**An afternoon of ordinary life.** At the Bench Fountain children press wet hands to warm stone and watch which vanishes first. Dessa will sit through a whole game without explaining anything. She later offers to make a keepsake impression with a willing friend.
+**An afternoon of ordinary life.** At the Bench Fountain children press wet hands to warm stone and watch which vanishes first. Zaruki will sit through a whole game without explaining anything. She later offers to make a keepsake impression with a willing friend.
 
-**First opening · Dessa Ker.** Dessa lets a visitor lay their hand in a cast that has one finger too many. “Two people held the weight there. Find the second wrist.”
+**First opening · Zaruki Volnar.** Zaruki lets a visitor lay their hand in a cast that has one finger too many. “Two people held the weight there. Find the second wrist.”
 
-**Independent opening · Korr’s aunt.** At Fig Court Korr’s aunt unrolls a carrying strap made for the hand missing from the monument’s public face. She asks who ought to receive it.
+**Independent opening · Bronzar’s aunt.** At Fig Court Bronzar’s aunt unrolls a carrying strap made for the hand missing from the monument’s public face. She asks who ought to receive it.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ An apprentice repairing the liberation monument finds a second set of hands carv
 
 ## People to play
 
-**Razh Tor, an exhibition patron of House Rhazek.** Recites names like a litany and remembers his opponents’ children. Wants the observance to unify the state under his family’s account. Has a sculptor and a viewing platform, no claim over the original stone. Will accept a second monument before destroying the first.
+**Arkhos Kedroth, an exhibition patron of House Rhazek.** Recites names like a litany and remembers his opponents’ children. Wants the observance to unify the state under his family’s account. Has a sculptor and a viewing platform, no claim over the original stone. Will accept a second monument before destroying the first.
 
-**Dessa Ker, pattern caster.** Listens with one palm flat on the bench. Wants her grandmother’s crew credited; can cast impressions and identify marks without reading the names. Will not pretend laborers commanded the original uprising.
+**Zaruki Volnar, pattern caster.** Listens with one palm flat on the bench. Wants her grandmother’s crew credited; can cast impressions and identify marks without reading the names. Will not pretend laborers commanded the original uprising.
 
-**Korr Ash, a porter backed by smaller lineages.** Offers a fig before a difficult bargain. Wants the valley crews admitted to the observance. Knows who brought each stone and can gather living descendants. Will protect a rival’s family from misidentification.
+**Bronzar Ulk, a porter backed by smaller lineages.** Offers a fig before a difficult bargain. Wants the valley crews admitted to the observance. Knows who brought each stone and can gather living descendants. Will protect a rival’s family from misidentification.
 
 ## Chapters
 
@@ -36,11 +36,11 @@ An apprentice repairing the liberation monument finds a second set of hands carv
 
 **A quarry full of hands.** At Fig Court, a family lays out six different thumb molds and refuses to identify the youngest impression. It belonged to a child of the losing household who later helped repair the monument. The child’s surviving relative wants the labor honored without having to account for an ancestor's allegiance. Follow the old counterweight cut up the Terrace Steps or bring the impressions to a family supper.
 
-**A wider struggle.** At the Liberation Pillar an outdoor night casting could let the public take personal impressions of both faces. Korr can gather crews, but one skilled caster will quit if she must disclose her lineage. A private casting later sold as the only authentic copy is also possible. Who controls the negative after the exhibition matters as much as who gets to speak.
+**A wider struggle.** At the Liberation Pillar an outdoor night casting could let the public take personal impressions of both faces. Bronzar can gather crews, but one skilled caster will quit if she must disclose her lineage. A private casting later sold as the only authentic copy is also possible. Who controls the negative after the exhibition matters as much as who gets to speak.
 
 **A choice the city will remember.** The lift crews agree to show how the liberation stone was raised. A lineage with a conspicuous place on the monument offers its banner ropes, provided its children may stand under the lift. Put the banner on the ground, credit its makers, or find another way to display the load. A demonstration without that lineage may recover a worker’s name while losing a patron. The next memorial meal can belong to the crews even if the inscription never changes.
 
-**The decisive undertaking.** Dessa can mount a double impression at the observance, help the patron sponsor an explicit second account, or keep the fragile pattern with its makers. Turn the stone in daylight with both crews and the physical evidence can end the dispute before the ceremonies. No route requires prison entry.
+**The decisive undertaking.** Zaruki can mount a double impression at the observance, help the patron sponsor an explicit second account, or keep the fragile pattern with its makers. Turn the stone in daylight with both crews and the physical evidence can end the dispute before the ceremonies. No route requires prison entry.
 
 ## Clues
 
@@ -63,7 +63,7 @@ From a loading court the ascent splits into the public work stair and a counterw
 
 ## Clocks and news
 
-Razh needs the sculptor’s contract and a serviceable platform for a public unveiling. After one week of real workshop use he can invite witnesses; no platform, no unveiling. Withholding casts forces a copy based only on the front. Valley carts carry competing impressions to the next actual moot.
+Arkhos needs the sculptor’s contract and a serviceable platform for a public unveiling. After one week of real workshop use he can invite witnesses; no platform, no unveiling. Withholding casts forces a copy based only on the front. Valley carts carry competing impressions to the next actual moot.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,15 +71,15 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Coauthored monuments distinguish military leadership from ordinary labor. An exclusive public story can coexist with a privately preserved original; destroying the only pattern forecloses future direct impressions. No choice shifts custody of the Crownfire.
 
-**Who can offer what.** Dessa owns her tools and offers a personally cast double impression after the work is recognized. The object identifies both faces for future study. It has no sale price or custodial authority assigned.
+**Who can offer what.** Zaruki owns her tools and offers a personally cast double impression after the work is recognized. The object identifies both faces for future study. It has no sale price or custodial authority assigned.
 
-**A reason to come back.** Dessa can teach an apprentice’s trial impression or share her own bench. No access to Varkhaz or a change in House Rhazek’s succession follows from a public success.
+**A reason to come back.** Zaruki can teach an apprentice’s trial impression or share her own bench. No access to Varkhaz or a change in House Rhazek’s succession follows from a public success.
 
 ## Other adventures
 
 ### The Ash Beneath the Roses
 
-**What draws someone in.** From Red Court Gardens a young dragonborn runner named Sul returns with burns and a living root in his fist. Fresh roots have entered an old casting vault; the ash on them comes from a neglected civic forge, not the Wyrm. A prize founder wants to win an exhibition by reviving the vault before its workers are clear.
+**What draws someone in.** From Red Court Gardens a young dragonborn runner named Tazak returns with burns and a living root in his fist. Fresh roots have entered an old casting vault; the ash on them comes from a neglected civic forge, not the Wyrm. A prize founder wants to win an exhibition by reviving the vault before its workers are clear.
 
 **Opportunities.** Trace the heat through the steep Terrace Steps or excavate the cooled side under the oversight of the Rosebank gardeners. A cracked pattern depicts a relief crew leaving the heat through a drain. The prize founder can help move the planter he donated or insist on supervising it himself. The party decides whether to save the living tree, retrieve trapped people or cut the unattended forge loose.
 
@@ -128,23 +128,23 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. At the Bench Fountain children press wet hands to warm stone and watch which vanishes first.
 
-**T02 · Decline both openings.** Leave Dessa Ker to pursue the named prerequisites in Clocks and news. Play The Ash Beneath the Roses or Copper in the Dust with its own cause.
+**T02 · Decline both openings.** Leave Zaruki Volnar to pursue the named prerequisites in Clocks and news. Play The Ash Beneath the Roses or Copper in the Dust with its own cause.
 
 **T03 · Choose a different map pin.** Use The Market Basin in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Korr Ash an alliance. Offers a fig before a difficult bargain. Wants the valley crews admitted to the observance. Knows who brought each stone and can gather living descendants. Will protect a rival’s family from misidentification.
+**T04 · Find an unexpected ally.** Offer Bronzar Ulk an alliance. Offers a fig before a difficult bargain. Wants the valley crews admitted to the observance. Knows who brought each stone and can gather living descendants. Will protect a rival’s family from misidentification.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Razh Tor, an exhibition patron of House Rhazek. Recites names like a litany and remembers his opponents’ children. Wants the observance to unify the state under his family’s account. Has a sculptor and a viewing platform, no claim over the original stone. Will accept a second monument before destroying the first. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Arkhos Kedroth, an exhibition patron of House Rhazek. Recites names like a litany and remembers his opponents’ children. Wants the observance to unify the state under his family’s account. Has a sculptor and a viewing platform, no claim over the original stone. Will accept a second monument before destroying the first. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Dessa can teach an apprentice’s trial impression or share her own bench. No access to Varkhaz or a change in House Rhazek’s succession follows from a public success.
+**T06 · Build a life here.** Zaruki can teach an apprentice’s trial impression or share her own bench. No access to Varkhaz or a change in House Rhazek’s succession follows from a public success.
 
 **T07 · Try an early solution.** No route requires prison entry.
 
 **T08 · Lose a lead.** A negative mold fits the hidden relief; a retired hauler recognizes the missing hand by its repaired lifting hook; a smaller lineage keeps a practice block bearing all crews’ marks from the same carving. Each survives loss of either other source.
 
-**T09 · Leave for a season.** Razh needs the sculptor’s contract and a serviceable platform for a public unveiling. After one week of real workshop use he can invite witnesses; no platform, no unveiling. Withholding casts forces a copy based only on the front. Valley carts carry competing impressions to the next actual moot.
+**T09 · Leave for a season.** Arkhos needs the sculptor’s contract and a serviceable platform for a public unveiling. After one week of real workshop use he can invite witnesses; no platform, no unveiling. Withholding casts forces a copy based only on the front. Valley carts carry competing impressions to the next actual moot.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Games of the Losing House with its own affected people and stakes; Dessa owns her tools and offers a personally cast double impression after the work is recognized.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Games of the Losing House with its own affected people and stakes; Zaruki owns her tools and offers a personally cast double impression after the work is recognized.
 
 **T11 · Take the obvious route.** Follow the carrying marks from the Pillar to the derrick, compare the hands at the pattern hall, or let the descendants demonstrate their old lifting song. Follow the first fieldwork into the personal chapter “A quarry full of hands” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

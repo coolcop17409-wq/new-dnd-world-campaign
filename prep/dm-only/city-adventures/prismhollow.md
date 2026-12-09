@@ -12,11 +12,11 @@ Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the L
 
 The tools have a geography of their own. Up on the ridge a lens can be checked against a clear horizon. A broken setting can pass between several workshops on Measure Row, and the inherited notes in the Pattern Library may explain why an earlier maker chose that particular curve. The hot, loud work goes on in the vented kiln galleries, while fittings too awkward for the house lanes change hands in the yard lower down. For a traveler buying an instrument, there is a world of difference between hearing an argument for its accuracy and watching it put to use.
 
-**An afternoon of ordinary life.** Miri draws imaginary constellations for the apprentices with names like The Upset Soup Pot. She never tells guests which names she made up until they have contributed one.
+**An afternoon of ordinary life.** Roxane draws imaginary constellations for the apprentices with names like The Upset Soup Pot. She never tells guests which names she made up until they have contributed one.
 
-**First opening · Miri Stell.** Miri hands a guest a simple sight tube and a beautifully framed lens. “Tell me which one moves the chimney when you turn it over.”
+**First opening · Roxane Virel.** Roxane hands a guest a simple sight tube and a beautifully framed lens. “Tell me which one moves the chimney when you turn it over.”
 
-**Independent opening · Wenna Rill.** Wenna’s reflection seems to speak from a closed workroom. An observer at the public gallery can ask it an original question and hear where the faint reply actually comes from.
+**Independent opening · Bijou Pendrell.** Bijou’s reflection seems to speak from a closed workroom. An observer at the public gallery can ask it an original question and hear where the faint reply actually comes from.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ During a public optical trial a maker appears on two different floors at once. O
 
 ## People to play
 
-**Wenna Rill, apprentice lens cutter.** Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone.
+**Bijou Pendrell, apprentice lens cutter.** Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone.
 
-**Tob Ver, instrument sponsor.** Asks spectators to name their favorite failure. Wants the orders placed before a public recalibration. Can buy furnace shifts and post a bond, not overrule the federal court. Will accept public correction if the genuine lens retains a market.
+**Oswald Plumb, instrument sponsor.** Asks spectators to name their favorite failure. Wants the orders placed before a public recalibration. Can buy furnace shifts and post a bond, not overrule the federal court. Will accept public correction if the genuine lens retains a market.
 
-**Miri Stell, ridge watcher.** Waits for the second observation before smiling. Wants reference readings available to competitors. Holds independent sky observations. Won’t release an apprentice’s private notes without asking; happily lets strangers repeat her measurements.
+**Roxane Virel, ridge watcher.** Waits for the second observation before smiling. Wants reference readings available to competitors. Holds independent sky observations. Won’t release an apprentice’s private notes without asking; happily lets strangers repeat her measurements.
 
 ## Chapters
 
@@ -63,7 +63,7 @@ A public balcony and a delivery stair reach opposite ends of an annealing galler
 
 ## Clocks and news
 
-Tob needs a working public demonstration and willing buyers to ship a lot. If Miri posts a reproducible correction before shipment the buyers can delay. Later recalls follow actual sold lots and destinations. Guild reputations move in the mouths of real delegates.
+Oswald needs a working public demonstration and willing buyers to ship a lot. If Roxane posts a reproducible correction before shipment the buyers can delay. Later recalls follow actual sold lots and destinations. Guild reputations move in the mouths of real delegates.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,9 +71,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A shared calibration practice can change how federal buyers trust instruments. Honest licensing may leave both makers in business. A suppressed demonstration can still save the apprentice and warn a specific purchaser. No device grants magic or automatic navigation bonuses.
 
-**Who can offer what.** Wenna can grant a traced copy of her personal calibration wedge or a lesson in testing it. Miri can offer a night at the public observatory by arrangement. The sponsor owns only the instruments he actually bought.
+**Who can offer what.** Bijou can grant a traced copy of her personal calibration wedge or a lesson in testing it. Roxane can offer a night at the public observatory by arrangement. The sponsor owns only the instruments he actually bought.
 
-**A reason to come back.** Miri can invite a guest to an open night or sponsor an independent demonstration. Neither the federation nor a private maker owes royalties without actual terms.
+**A reason to come back.** Roxane can invite a guest to an open night or sponsor an independent demonstration. Neither the federation nor a private maker owes royalties without actual terms.
 
 ## Other adventures
 
@@ -103,9 +103,9 @@ At Terrace Garden makers plant damaged instruments beside flowers that grow to t
 
 ### The Observatory at Noon
 
-**Whose city is this?** Ridge astronomer Pavil has a chance to measure a stellar transit in full daylight. Quarry keeper Orma owns the only clear line through the rock. Glass carrier Idra wants a path preserved to reach her sister’s isolated house. The federation can publish a measurement, but neither science nor a published map gives it a private track.
+**Whose city is this?** Ridge astronomer Ludovic has a chance to measure a stellar transit in full daylight. Quarry keeper Gertrude owns the only clear line through the rock. Glass carrier Thomasine wants a path preserved to reach her sister’s isolated house. The federation can publish a measurement, but neither science nor a published map gives it a private track.
 
-**Rival actions, evidence and news.** A real clear alignment and two independently sighted instruments are necessary for the measurement. Pavil can repeat his preparatory observations while Orma extracts a different seam. A flawed tube, a quarry score and the old surveyor's shadow marks give independent ways to reconstruct the sightline if an instrument disappears. Word travels in a submitted observation with its uncertainty intact.
+**Rival actions, evidence and news.** A real clear alignment and two independently sighted instruments are necessary for the measurement. Ludovic can repeat his preparatory observations while Gertrude extracts a different seam. A flawed tube, a quarry score and the old surveyor's shadow marks give independent ways to reconstruct the sightline if an instrument disappears. Word travels in a submitted observation with its uncertainty intact.
 
 **A third keyed site.** The Slot Observatory is an unplayed extension of East Quarry. From the stair a 25-foot slot faces a reflector; a 30-foot rising ramp reaches a skylit shelf behind it. A helper can interrupt the reflection from the shelf. Workers moving stone below risk being dazzled, so shutter the slit, evacuate the track or postpone. The sky can be measured from either end if the instrument is reversed and calibrated.
 
@@ -138,25 +138,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Miri draws imaginary constellations for the apprentices with names like The Upset Soup Pot.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Roxane draws imaginary constellations for the apprentices with names like The Upset Soup Pot.
 
-**T02 · Decline both openings.** Leave Miri Stell to pursue the named prerequisites in Clocks and news. Play The Maker Who Vanished Between Applause or Night at the Observatory with its own cause.
+**T02 · Decline both openings.** Leave Roxane Virel to pursue the named prerequisites in Clocks and news. Play The Maker Who Vanished Between Applause or Night at the Observatory with its own cause.
 
 **T03 · Choose a different map pin.** Use Terrace Garden in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Miri Stell an alliance. Waits for the second observation before smiling. Wants reference readings available to competitors. Holds independent sky observations. Won’t release an apprentice’s private notes without asking; happily lets strangers repeat her measurements.
+**T04 · Find an unexpected ally.** Offer Roxane Virel an alliance. Waits for the second observation before smiling. Wants reference readings available to competitors. Holds independent sky observations. Won’t release an apprentice’s private notes without asking; happily lets strangers repeat her measurements.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Wenna Rill, apprentice lens cutter. Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Bijou Pendrell, apprentice lens cutter. Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Miri can invite a guest to an open night or sponsor an independent demonstration. Neither the federation nor a private maker owes royalties without actual terms.
+**T06 · Build a life here.** Roxane can invite a guest to an open night or sponsor an independent demonstration. Neither the federation nor a private maker owes royalties without actual terms.
 
 **T07 · Try an early solution.** Recover the apprentice without staging any spectacle if that is the more urgent achievement.
 
 **T08 · Lose a lead.** The simple sight tube measures a different angle; the trapped apprentice can demonstrate the reflection using her skirt and a lamp; a pattern-library negative fits the reversed wedge. Each is physically independent of the sponsor’s test.
 
-**T09 · Leave for a season.** Tob needs a working public demonstration and willing buyers to ship a lot. If Miri posts a reproducible correction before shipment the buyers can delay. Later recalls follow actual sold lots and destinations. Guild reputations move in the mouths of real delegates. If those prerequisites fail, the independent conflict has its own clock. A real clear alignment and two independently sighted instruments are necessary for the measurement. Pavil can repeat his preparatory observations while Orma extracts a different seam. A flawed tube, a quarry score and the old surveyor's shadow marks give independent ways to reconstruct the sightline if an instrument disappears. Word travels in a submitted observation with its uncertainty intact.
+**T09 · Leave for a season.** Oswald needs a working public demonstration and willing buyers to ship a lot. If Roxane posts a reproducible correction before shipment the buyers can delay. Later recalls follow actual sold lots and destinations. Guild reputations move in the mouths of real delegates. If those prerequisites fail, the independent conflict has its own clock. A real clear alignment and two independently sighted instruments are necessary for the measurement. Ludovic can repeat his preparatory observations while Gertrude extracts a different seam. A flawed tube, a quarry score and the old surveyor's shadow marks give independent ways to reconstruct the sightline if an instrument disappears. Word travels in a submitted observation with its uncertainty intact.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Garden of Failures with its own affected people and stakes; Wenna can grant a traced copy of her personal calibration wedge or a lesson in testing it.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Garden of Failures with its own affected people and stakes; Bijou can grant a traced copy of her personal calibration wedge or a lesson in testing it.
 
 **T11 · Take the obvious route.** Reconstruct the duplicate image from the public balcony, or observe through a simple sight tube at the ridge. Follow the first fieldwork into the personal chapter “The buyers’ blind night” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

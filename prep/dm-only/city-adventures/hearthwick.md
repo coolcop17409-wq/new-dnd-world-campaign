@@ -12,11 +12,11 @@ Hearthwick is the market and assembly town of the Honeymeads. The halfling villa
 
 The commonwealth conducts much of its business at walking pace. A dispute described on the Petition Porch can turn on exactly where a hedge runs or who has always reached a bee yard through it. Parties set out from Blossom Common to walk the bounds. A newcomer trying to learn the town might begin with the bakers, who fire bread for the market and leave enough heat for a neighbor’s pie, or the beekeepers who can name the families tending each row of skeps.
 
-**An afternoon of ordinary life.** Nori insists visitors try guessing which pot contains last autumn’s apples. The first is cider, the second stew, the third a small drum she uses for dancing.
+**An afternoon of ordinary life.** Prudence insists visitors try guessing which pot contains last autumn’s apples. The first is cider, the second stew, the third a small drum she uses for dancing.
 
-**First opening · Lena Plum.** Lena holds an apple perfectly still and asks someone to watch the blossom shake above it. The motion comes up from the ground.
+**First opening · Dulcie Tupper.** Dulcie holds an apple perfectly still and asks someone to watch the blossom shake above it. The motion comes up from the ground.
 
-**Independent opening · Nori Fen.** Nori has heard a drover answer from below the pantry. She wants a living voice at the stair while she gets a second ladder.
+**Independent opening · Prudence Tooke.** Prudence has heard a drover answer from below the pantry. She wants a living voice at the stair while she gets a second ladder.
 
 ## What is really happening
 
@@ -24,17 +24,17 @@ Whole flowering trees sag while their roots remain covered, and the beekeepers h
 
 ## People to play
 
-**Lena Plum, beekeeper.** Smells her fingertips before passing a jar. Wants the hives moved by their keepers and knows where the bees avoid ground vibration. Will risk her crop for people but never volunteer someone else’s field.
+**Dulcie Tupper, beekeeper.** Smells her fingertips before passing a jar. Wants the hives moved by their keepers and knows where the bees avoid ground vibration. Will risk her crop for people but never volunteer someone else’s field.
 
-**Bram Pell, press owner.** Offers cider before bad news. Wants his fruit trees spared. Controls a press yard and grain for several carts, not the right to drive danger into other homes. Will sacrifice his oldest press if a rival makes the danger public.
+**Gustav Crump, press owner.** Offers cider before bad news. Wants his fruit trees spared. Controls a press yard and grain for several carts, not the right to drive danger into other homes. Will sacrifice his oldest press if a rival makes the danger public.
 
-**Nori Fen, winter cook.** Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Bram that predates the sinkholes.
+**Prudence Tooke, winter cook.** Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Gustav that predates the sinkholes.
 
 ## Chapters
 
 **First fieldwork.** Trace roots down through the pantry or read the bee-yard flight patterns. Open a ring of empty cellars and discover a missing drover on a shelf above a moving mound. Get him clear, isolate the tunnel, or run a decoy through vacated sheds. The village representatives can grant ground access individually; an assembly vote alone cannot evacuate a home.
 
-**A rootstock of their own.** At the common, a grower called Ev unfolds a map showing how a whole row came from cuttings lent by the winter cooks. After an actual rescue, a broker may offer to buy saved roots before poorer households can regraft. Work with two growers to separate a root that will survive; offer a test harvest only once the season actually permits one.
+**A rootstock of their own.** At the common, a grower called Cuthbert unfolds a map showing how a whole row came from cuttings lent by the winter cooks. After an actual rescue, a broker may offer to buy saved roots before poorer households can regraft. Work with two growers to separate a root that will survive; offer a test harvest only once the season actually permits one.
 
 **A wider struggle.** A family has stored winter food beneath the only safe decoy route. Evacuating the actual sacks consumes labor and delays baiting, but feeding everyone one ordinary meal can free the helpers for a second trip. One successful detour can save the trees and the pantry; the beast is never moved backstage to preserve a dilemma.
 
@@ -63,7 +63,7 @@ A pressyard hatch leads onto a root balcony, a pantry door into a low cellar run
 
 ## Clocks and news
 
-Bram needs permission to clear an orchard and carters to move bait. If the cooks deny access he cannot simply drive a beast into their homes; it follows its own food and terrain. Later harvest effects depend on trees actually lost or saved. News travels with produce.
+Gustav needs permission to clear an orchard and carters to move bait. If the cooks deny access he cannot simply drive a beast into their homes; it follows its own food and terrain. Later harvest effects depend on trees actually lost or saved. News travels with produce.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,9 +71,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Saving both homes and mature trees can restore confidence in mutual stores. Saving people but losing the trees creates a real need for new planting. Deliberately sacrificing a quarter to defend the rest can split the commonwealth politically without undoing the saved lives.
 
-**Who can offer what.** Nori can open her own kitchen as a refuge and Lena can give a graft from her own surviving fruit tree. Any division of orchard stock requires actual growers’ agreement; a saved harvest is not party cash.
+**Who can offer what.** Prudence can open her own kitchen as a refuge and Dulcie can give a graft from her own surviving fruit tree. Any division of orchard stock requires actual growers’ agreement; a saved harvest is not party cash.
 
-**A reason to come back.** Lena can introduce an interested visitor to beekeeping and the cook can give a place at her table. A promise of future cider depends on a real harvest.
+**A reason to come back.** Dulcie can introduce an interested visitor to beekeeping and the cook can give a place at her table. A promise of future cider depends on a real harvest.
 
 ## Other adventures
 
@@ -103,9 +103,9 @@ An old orchard is to be replanted unless someone can identify a last sour apple 
 
 ### The Garden of Stolen Summers
 
-**Whose city is this?** At the Upper Press Yard, Bec Fen learns that grafts from her late mother’s orchard bear fruit at three different times. Presser Ull wants sole rights to the early crop because his family kept it alive through a famine. The Common Bee Yard's keepers, represented by Ina, want a flowering sequence long enough to feed their bees. Each controls only its own trees or hives.
+**Whose city is this?** At the Upper Press Yard, Tabitha Baxter learns that grafts from her late mother’s orchard bear fruit at three different times. Presser Jacob wants sole rights to the early crop because his family kept it alive through a famine. The Common Bee Yard's keepers, represented by Dorothy, want a flowering sequence long enough to feed their bees. Each controls only its own trees or hives.
 
-**Rival actions, evidence and news.** The next grafting season permits one real exchange of cuttings. If nobody intervenes, Ull can close his own branch orchard and Ina can move her own hives when transport allows. Different budding dates, an old beekeeper’s song and the living join under the bark independently establish the shared stock. Winter stories travel with the fruit only if the growers actually send it.
+**Rival actions, evidence and news.** The next grafting season permits one real exchange of cuttings. If nobody intervenes, Jacob can close his own branch orchard and Dorothy can move her own hives when transport allows. Different budding dates, an old beekeeper’s song and the living join under the bark independently establish the shared stock. Winter stories travel with the fruit only if the growers actually send it.
 
 **A third keyed site.** The Three-Roof Press has a 20-foot fruit loft over two working screws and a yard wicket behind the vats. A spur stair gives a 15-foot alternate approach to the cutters’ bench. Stopping one screw lets workers retrieve an old branch sample. Stopping both costs a family's whole press slot. A former grafter can identify the marks from outside the press if she freely visits.
 
@@ -138,25 +138,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Nori insists visitors try guessing which pot contains last autumn’s apples.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Prudence insists visitors try guessing which pot contains last autumn’s apples.
 
-**T02 · Decline both openings.** Leave Lena Plum to pursue the named prerequisites in Clocks and news. Play The Pantry Thief With Six Feet or Bread for the Empty Chair with its own cause.
+**T02 · Decline both openings.** Leave Dulcie Tupper to pursue the named prerequisites in Clocks and news. Play The Pantry Thief With Six Feet or Bread for the Empty Chair with its own cause.
 
 **T03 · Choose a different map pin.** Use Upper Press Yard in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Nori Fen an alliance. Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Bram that predates the sinkholes.
+**T04 · Find an unexpected ally.** Offer Prudence Tooke an alliance. Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Gustav that predates the sinkholes.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Lena Plum, beekeeper. Smells her fingertips before passing a jar. Wants the hives moved by their keepers and knows where the bees avoid ground vibration. Will risk her crop for people but never volunteer someone else’s field. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Dulcie Tupper, beekeeper. Smells her fingertips before passing a jar. Wants the hives moved by their keepers and knows where the bees avoid ground vibration. Will risk her crop for people but never volunteer someone else’s field. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Lena can introduce an interested visitor to beekeeping and the cook can give a place at her table. A promise of future cider depends on a real harvest.
+**T06 · Build a life here.** Dulcie can introduce an interested visitor to beekeeping and the cook can give a place at her table. A promise of future cider depends on a real harvest.
 
 **T07 · Try an early solution.** An early clean kill ends the hunt without another beast.
 
 **T08 · Lose a lead.** A hive keeper can locate successive vibration points; the pantry stores expose a straight run of scraped foundations; a drover saw the fin split the old pen floor. Each provides a separate starting route to the lair.
 
-**T09 · Leave for a season.** Bram needs permission to clear an orchard and carters to move bait. If the cooks deny access he cannot simply drive a beast into their homes; it follows its own food and terrain. Later harvest effects depend on trees actually lost or saved. News travels with produce. If those prerequisites fail, the independent conflict has its own clock. The next grafting season permits one real exchange of cuttings. If nobody intervenes, Ull can close his own branch orchard and Ina can move her own hives when transport allows. Different budding dates, an old beekeeper’s song and the living join under the bark independently establish the shared stock. Winter stories travel with the fruit only if the growers actually send it.
+**T09 · Leave for a season.** Gustav needs permission to clear an orchard and carters to move bait. If the cooks deny access he cannot simply drive a beast into their homes; it follows its own food and terrain. Later harvest effects depend on trees actually lost or saved. News travels with produce. If those prerequisites fail, the independent conflict has its own clock. The next grafting season permits one real exchange of cuttings. If nobody intervenes, Jacob can close his own branch orchard and Dorothy can move her own hives when transport allows. Different budding dates, an old beekeeper’s song and the living join under the bark independently establish the shared stock. Winter stories travel with the fruit only if the growers actually send it.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Apple that Had No Name with its own affected people and stakes; Nori can open her own kitchen as a refuge and Lena can give a graft from her own surviving fruit tree.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Apple that Had No Name with its own affected people and stakes; Prudence can open her own kitchen as a refuge and Dulcie can give a graft from her own surviving fruit tree.
 
 **T11 · Take the obvious route.** Trace roots down through the pantry or read the bee-yard flight patterns. Follow the first fieldwork into the personal chapter “A rootstock of their own” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

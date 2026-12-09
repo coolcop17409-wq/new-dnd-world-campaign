@@ -12,11 +12,11 @@ Stillglade is the place where communities of the Wandering Wood meet in the Moss
 
 On the Delegates’ Green each community speaks on its own behalf. The meeting fits under the eaves of Rain Hall if the weather turns, and orchard households can offer beds when the meeting houses fill. Between gatherings the same clearings supply fruit, seed, baskets and garden hurdles. A traveler who needs a tool mended may have as much reason to talk to the neighbors carrying bundles along the West Beds as to anyone sitting on the green.
 
-**An afternoon of ordinary life.** Meri's evening pleasure is listening to rain hit seven kinds of wattle. She has a favorite, and very little patience for anyone who claims they all sound alike.
+**An afternoon of ordinary life.** Pomona's evening pleasure is listening to rain hit seven kinds of wattle. She has a favorite, and very little patience for anyone who claims they all sound alike.
 
-**First opening · Talla Thim.** Talla invites a guest to take the path as she calls it and stop at the first hurdle she does not remember weaving. No private clearing need be entered.
+**First opening · Elspeth Gullseed.** Elspeth invites a guest to take the path as she calls it and stop at the first hurdle she does not remember weaving. No private clearing need be entered.
 
-**Independent opening · Firi Bale.** Firi has set a place for a healer who arrived at a different kitchen. He will show his guest-side hurdle if the private house need not be named.
+**Independent opening · Coralie Sorrel.** Coralie has set a place for a healer who arrived at a different kitchen. He will show his guest-side hurdle if the private house need not be named.
 
 ## What is really happening
 
@@ -24,15 +24,15 @@ Invited travelers arrive at a kitchen nobody intended to show them. A once-trust
 
 ## People to play
 
-**Firi Bale, former host.** Sets an extra spoon at every meal. Wants reliable care for his partner; owns hurdle pieces from his own clearing, not his neighbors’ routes. Reveals his changes if offered a genuinely usable escort.
+**Coralie Sorrel, former host.** Sets an extra spoon at every meal. Wants reliable care for his partner; owns hurdle pieces from his own clearing, not his neighbors’ routes. Reveals his changes if offered a genuinely usable escort.
 
-**Talla Thim, guide.** Gives directions with her open hands, never one pointing finger. Wants guests welcome without disclosing where everyone sleeps. Knows the intended turns but did not see the weave altered. Will guide a visitor in and personally bring them out.
+**Elspeth Gullseed, guide.** Gives directions with her open hands, never one pointing finger. Wants guests welcome without disclosing where everyone sleeps. Knows the intended turns but did not see the weave altered. Will guide a visitor in and personally bring them out.
 
-**Meri Daw, seed keeper.** Counts empty baskets to know who has eaten. Wants her secluded household left in peace. Can offer materials for a new waiting shelter and quiet companionship. Will not surrender another family’s address.
+**Pomona Hazeldown, seed keeper.** Counts empty baskets to know who has eaten. Wants her secluded household left in peace. Can offer materials for a new waiting shelter and quiet companionship. Will not surrender another family’s address.
 
 ## Chapters
 
-**First fieldwork.** Walk once with two different willing guides, or compare discarded hurdle patterns at the shed. Find Firi's partner by asking for a meeting at a neutral meal, without disclosing their home. A stable receiving place, a rotating escort or a deliberately open path with affected families’ assent can each meet the need.
+**First fieldwork.** Walk once with two different willing guides, or compare discarded hurdle patterns at the shed. Find Coralie's partner by asking for a meeting at a neutral meal, without disclosing their home. A stable receiving place, a rotating escort or a deliberately open path with affected families’ assent can each meet the need.
 
 **The host who can't guide.** A guide has forgotten a familiar turning after an illness. She wants to continue welcoming guests and the healers want a stable neutral receiving table. Let her host a meal at Guests’ Table while a younger guide leads the routes; ask whether she wants her condition public. A visitor can help by becoming a reliable guest, never by mapping hidden homes.
 
@@ -44,7 +44,7 @@ Invited travelers arrive at a kitchen nobody intended to show them. A once-trust
 
 ## Clues
 
-The lashing switches handedness at one junction; a seed basket arrives at a kitchen its carrier has never visited; Firi can reproduce the loop from spare hurdles. Each can establish the error without dispelling the woodland’s protections.
+The lashing switches handedness at one junction; a seed basket arrives at a kitchen its carrier has never visited; Coralie can reproduce the loop from spare hurdles. Each can establish the error without dispelling the woodland’s protections.
 
 ## Keyed expedition
 
@@ -63,15 +63,15 @@ A guest shelter with two marked exits meets a brush lane and a covered kitchen w
 
 ## Clocks and news
 
-Firi changes more routes only with materials and access, never by supernatural reach. Talla can post a guide when another household agrees to cover her work. A long absence may produce an escorted receiving house or a feud depending on local consent. Outsiders hear only what a guide elects to tell them.
+Coralie changes more routes only with materials and access, never by supernatural reach. Elspeth can post a guide when another household agrees to cover her work. A long absence may produce an escorted receiving house or a feud depending on local consent. Outsiders hear only what a guide elects to tell them.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
 ## Legacy and return
 
-A receiving shelter makes care reliable without public home addresses. A knowingly open lane binds only households that agreed to it. A repaired private route ends the immediate breach while leaving Firi to seek other help. His partner retains the choice of visitor.
+A receiving shelter makes care reliable without public home addresses. A knowingly open lane binds only households that agreed to it. A repaired private route ends the immediate breach while leaving Coralie to seek other help. His partner retains the choice of visitor.
 
-**Who can offer what.** Meri can lend materials for one guest shelter and Talla can invite a visitor for a personally guided return. Neither a public map of hidden homes nor permanent rights are offered.
+**Who can offer what.** Pomona can lend materials for one guest shelter and Elspeth can invite a visitor for a personally guided return. Neither a public map of hidden homes nor permanent rights are offered.
 
 **A reason to come back.** A host can invite a guest back to the same table. No invitation is transferable, no universal pass is created and a route revealed by mistake does not become public knowledge for every NPC.
 
@@ -103,9 +103,9 @@ A retired guide invites an old friend to visit without using her former secret n
 
 ### The Seed Nobody Planted
 
-**Whose city is this?** At Seed House, a plant thought lost has flowered in a pot made from three families’ hearth clay. Breeder Yori wants open distribution. Healer Sena fears it will reveal the grove from which a frightened family fled. Potter Om knows his own clay and has only enough pots for one transplanting. The delegates can sponsor a common garden but cannot make any family disclose its clearing.
+**Whose city is this?** At Seed House, a plant thought lost has flowered in a pot made from three families’ hearth clay. Breeder Jessamine wants open distribution. Healer Hibiscus fears it will reveal the grove from which a frightened family fled. Potter Heathcliff knows his own clay and has only enough pots for one transplanting. The delegates can sponsor a common garden but cannot make any family disclose its clearing.
 
-**Rival actions, evidence and news.** Before the next genuine seedfall, Yori can distribute seeds to willing gardeners, Sena can approach individual hosts, and Om can mark pots for return. Pollination marks, the original pot and an elder who remembers how the flowers were cut reveal cultivation independently. A family can send a reply by a trusted host without disclosing its home.
+**Rival actions, evidence and news.** Before the next genuine seedfall, Jessamine can distribute seeds to willing gardeners, Hibiscus can approach individual hosts, and Heathcliff can mark pots for return. Pollination marks, the original pot and an elder who remembers how the flowers were cut reveal cultivation independently. A family can send a reply by a trusted host without disclosing its home.
 
 **A third keyed site.** The indoor Seed Gallery stands off Wattle Yard. A 20-foot potting bench and a 15-foot screened passage meet a damp bed under the roof gap. Mesh doors at either end admit small pollen carriers at different hours. Opening both spoils a controlled cross. Close one door and use the screen, remove the pots first, or leave the experiment to its growers. No route penetrates a hidden dwelling.
 
@@ -138,25 +138,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Meri's evening pleasure is listening to rain hit seven kinds of wattle.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Pomona's evening pleasure is listening to rain hit seven kinds of wattle.
 
-**T02 · Decline both openings.** Leave Talla Thim to pursue the named prerequisites in Clocks and news. Play The House Where the Rain Fell Up or The Green That Moves with its own cause.
+**T02 · Decline both openings.** Leave Elspeth Gullseed to pursue the named prerequisites in Clocks and news. Play The House Where the Rain Fell Up or The Green That Moves with its own cause.
 
 **T03 · Choose a different map pin.** Use Wattle Yard in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Meri Daw an alliance. Counts empty baskets to know who has eaten. Wants her secluded household left in peace. Can offer materials for a new waiting shelter and quiet companionship. Will not surrender another family’s address.
+**T04 · Find an unexpected ally.** Offer Pomona Hazeldown an alliance. Counts empty baskets to know who has eaten. Wants her secluded household left in peace. Can offer materials for a new waiting shelter and quiet companionship. Will not surrender another family’s address.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Firi Bale, former host. Sets an extra spoon at every meal. Wants reliable care for his partner; owns hurdle pieces from his own clearing, not his neighbors’ routes. Reveals his changes if offered a genuinely usable escort. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Coralie Sorrel, former host. Sets an extra spoon at every meal. Wants reliable care for his partner; owns hurdle pieces from his own clearing, not his neighbors’ routes. Reveals his changes if offered a genuinely usable escort. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A host can invite a guest back to the same table. No invitation is transferable, no universal pass is created and a route revealed by mistake does not become public knowledge for every NPC.
 
 **T07 · Try an early solution.** Forcing the location of the partner is neither necessary nor a solution.
 
-**T08 · Lose a lead.** The lashing switches handedness at one junction; a seed basket arrives at a kitchen its carrier has never visited; Firi can reproduce the loop from spare hurdles. Each can establish the error without dispelling the woodland’s protections.
+**T08 · Lose a lead.** The lashing switches handedness at one junction; a seed basket arrives at a kitchen its carrier has never visited; Coralie can reproduce the loop from spare hurdles. Each can establish the error without dispelling the woodland’s protections.
 
-**T09 · Leave for a season.** Firi changes more routes only with materials and access, never by supernatural reach. Talla can post a guide when another household agrees to cover her work. A long absence may produce an escorted receiving house or a feud depending on local consent. Outsiders hear only what a guide elects to tell them. If those prerequisites fail, the independent conflict has its own clock. Before the next genuine seedfall, Yori can distribute seeds to willing gardeners, Sena can approach individual hosts, and Om can mark pots for return. Pollination marks, the original pot and an elder who remembers how the flowers were cut reveal cultivation independently. A family can send a reply by a trusted host without disclosing its home.
+**T09 · Leave for a season.** Coralie changes more routes only with materials and access, never by supernatural reach. Elspeth can post a guide when another household agrees to cover her work. A long absence may produce an escorted receiving house or a feud depending on local consent. Outsiders hear only what a guide elects to tell them. If those prerequisites fail, the independent conflict has its own clock. Before the next genuine seedfall, Jessamine can distribute seeds to willing gardeners, Hibiscus can approach individual hosts, and Heathcliff can mark pots for return. Pollination marks, the original pot and an elder who remembers how the flowers were cut reveal cultivation independently. A family can send a reply by a trusted host without disclosing its home.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Guest Who Wanted to Be Found with its own affected people and stakes; Meri can lend materials for one guest shelter and Talla can invite a visitor for a personally guided return.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Guest Who Wanted to Be Found with its own affected people and stakes; Pomona can lend materials for one guest shelter and Elspeth can invite a visitor for a personally guided return.
 
 **T11 · Take the obvious route.** Walk once with two different willing guides, or compare discarded hurdle patterns at the shed. Follow the first fieldwork into the personal chapter “The host who can't guide” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

@@ -12,11 +12,11 @@ Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks o
 
 Central Command, the Service Directorate and the fortified sacred precinct occupy distinct ground above the river. The Commonwealth traces its authority to the mortal overthrow of Bane, yet military leaders now decide who may safeguard that inheritance. Service can open a career. It also subjects people to scrutiny extending well beyond their work. Across the water, neighbors still hire upper windows to watch a favorite company in a play yard, or send a covered pot to the bread ovens when the loaves come out. Veyrhold is home to those families as surely as it is the seat of the First Marshal.
 
-**An afternoon of ordinary life.** Enor hosts a walk where each child names the river twice: once after what it carries, once after what it takes away. A visitor can participate or listen, without reporting a word to the academy.
+**An afternoon of ordinary life.** Florian hosts a walk where each child names the river twice: once after what it carries, once after what it takes away. A visitor can participate or listen, without reporting a word to the academy.
 
-**First opening · Enor Fel.** Enor leaves a blank space in the school roll. “Should I call on a child I’ve never seen, or the child who’s standing here?” He waits for the child to speak first.
+**First opening · Florian Metz.** Florian leaves a blank space in the school roll. “Should I call on a child I’ve never seen, or the child who’s standing here?” He waits for the child to speak first.
 
-**Independent opening · Dala Vess.** In the remount court, Dala shows the riderless horse that the school says returned with its rider. She wants someone her brother trusts present at his hearing.
+**Independent opening · Greta Hassel.** In the remount court, Greta shows the riderless horse that the school says returned with its rider. She wants someone her brother trusts present at his hearing.
 
 ## What is really happening
 
@@ -24,23 +24,23 @@ Pupils recite a roll of the living that includes parents who never came home. An
 
 ## People to play
 
-**Isven Rull, service instructor.** Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature.
+**Dietrich Vorst, service instructor.** Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature.
 
-**Dala Vess, stable orderly.** Whistles to a horse before talking to its rider. Wants her little brother kept with neighbors he knows. Recognizes mounts by gait but did not witness their riders’ deaths. Will risk a job, not another family’s hiding place.
+**Greta Hassel, stable orderly.** Whistles to a horse before talking to its rider. Wants her little brother kept with neighbors he knows. Recognizes mounts by gait but did not witness their riders’ deaths. Will risk a job, not another family’s hiding place.
 
-**Enor Fel, school reader.** Always asks who is missing from a story. Wants families to choose who reads a name. Keeps classroom slates and can invite parents to a meal. Refuses to put children on a public platform to win a dispute.
+**Florian Metz, school reader.** Always asks who is missing from a story. Wants families to choose who reads a name. Keeps classroom slates and can invite parents to a meal. Refuses to put children on a public platform to win a dispute.
 
 ## Chapters
 
 **First fieldwork.** Compare returning mounts with the academy’s claimed return, or follow two actual placements to different homes. One pupil elected service willingly and will defend the program. Establish the distinction between provision and coerced placement. A closed academy hearing, a public remembrance or direct protection of a named household each changes who will speak.
 
-**The stable of absent riders.** A retired rider, Kes, teaches schoolchildren where to stand around returning horses. A lost service mount comes home without its government saddle but wearing a child’s painted tag. Follow the animal’s recognition of an individual family, or reconstruct the route with willing teamsters at Upper Landing. The saddle was sold to feed actual dependants. Naming the sale and finding the rider are two separate choices.
+**The stable of absent riders.** A retired rider, Wolfram, teaches schoolchildren where to stand around returning horses. A lost service mount comes home without its government saddle but wearing a child’s painted tag. Follow the animal’s recognition of an individual family, or reconstruct the route with willing teamsters at Upper Landing. The saddle was sold to feed actual dependants. Naming the sale and finding the rider are two separate choices.
 
 **A wider struggle.** At the Service Academy a civic debate can be shifted into a real guardianship test. Find one tutor and one household willing to support a child under their own terms. Ask the child who should attend. A sponsor offers to waive housing fees for a term only if the family lets him publicize it; declining does not disqualify them from other willing hosts.
 
 **A choice the city will remember.** A recruit’s sister can identify him alive, but revealing her location would expose other households who conceal deserters. She proposes a mounted demonstration using a horse that remembers its rider. Decide who may attend, which identity becomes public, and whether to stand by her if the horse recoils. Witnesses can protect a family without persuading the academy. A corrected roll creates a precedent, while a protected household can remain beyond the roll altogether.
 
-**The decisive undertaking.** At a posting of placements Dala can stay with her brother if the command withdraws his individual transfer or the school secures a willing alternative. A wider ruling requires testimony from more than one household. An early intervention for one child fully succeeds for that child. Confiscating a ledger cannot by itself feed a family.
+**The decisive undertaking.** At a posting of placements Greta can stay with her brother if the command withdraws his individual transfer or the school secures a willing alternative. A wider ruling requires testimony from more than one household. An early intervention for one child fully succeeds for that child. Confiscating a ledger cannot by itself feed a family.
 
 ## Clues
 
@@ -64,7 +64,7 @@ A drying porch and a feed gallery lead to opposite ends of a training ring. A ra
 
 ## Clocks and news
 
-Rull must secure a commander’s signature and written placements after a school term. If families actually lodge objections before signature, he can seek a narrower pilot. Westbank families hear by signed notice; outsiders hear only through travelers with the parents’ consent.
+Vorst must secure a commander’s signature and written placements after a school term. If families actually lodge objections before signature, he can seek a narrower pilot. Westbank families hear by signed notice; outsiders hear only through travelers with the parents’ consent.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -72,9 +72,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A named family stays together, willing wards retain their chosen placement, and a wider division between voluntary and assigned households can become precedent. If the order stands, willing neighbors may maintain ties without immediate recognition. No outcome unlocks unrelated military intelligence.
 
-**Who can offer what.** Enor can give a family a verified copy of the child's own school record with consent. Dala can introduce a witness to the relevant remount staff. Neither can assign custody or grant military files.
+**Who can offer what.** Florian can give a family a verified copy of the child's own school record with consent. Greta can introduce a witness to the relevant remount staff. Neither can assign custody or grant military files.
 
-**A reason to come back.** Enor can invite V to a school meal. Being a returning guest permits family introductions only when the families themselves agree. Official housing, pensions and missing-person declarations belong to their actual offices.
+**A reason to come back.** Florian can invite V to a school meal. Being a returning guest permits family introductions only when the families themselves agree. Official housing, pensions and missing-person declarations belong to their actual offices.
 
 ## Other adventures
 
@@ -127,25 +127,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Enor hosts a walk where each child names the river twice: once after what it carries, once after what it takes away.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Florian hosts a walk where each child names the river twice: once after what it carries, once after what it takes away.
 
-**T02 · Decline both openings.** Leave Enor Fel to pursue the named prerequisites in Clocks and news. Play The Arsenal’s Third Key or The Empty Cistern with its own cause.
+**T02 · Decline both openings.** Leave Florian Metz to pursue the named prerequisites in Clocks and news. Play The Arsenal’s Third Key or The Empty Cistern with its own cause.
 
 **T03 · Choose a different map pin.** Use Steps Bread Hall in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Enor Fel an alliance. Always asks who is missing from a story. Wants families to choose who reads a name. Keeps classroom slates and can invite parents to a meal. Refuses to put children on a public platform to win a dispute.
+**T04 · Find an unexpected ally.** Offer Florian Metz an alliance. Always asks who is missing from a story. Wants families to choose who reads a name. Keeps classroom slates and can invite parents to a meal. Refuses to put children on a public platform to win a dispute.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Isven Rull, service instructor. Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Dietrich Vorst, service instructor. Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Enor can invite V to a school meal. Being a returning guest permits family introductions only when the families themselves agree. Official housing, pensions and missing-person declarations belong to their actual offices.
+**T06 · Build a life here.** Florian can invite V to a school meal. Being a returning guest permits family introductions only when the families themselves agree. Official housing, pensions and missing-person declarations belong to their actual offices.
 
 **T07 · Try an early solution.** Confiscating a ledger cannot by itself feed a family.
 
 **T08 · Lose a lead.** The supposedly live roster includes a rider whose mount was returned riderless; a willing pupil has both versions of a placement letter; a parent can display an unsigned transfer against the academy’s own signed instruction. None proves the fate of all missing soldiers.
 
-**T09 · Leave for a season.** Rull must secure a commander’s signature and written placements after a school term. If families actually lodge objections before signature, he can seek a narrower pilot. Westbank families hear by signed notice; outsiders hear only through travelers with the parents’ consent.
+**T09 · Leave for a season.** Vorst must secure a commander’s signature and written placements after a school term. If families actually lodge objections before signature, he can seek a narrower pilot. Westbank families hear by signed notice; outsiders hear only through travelers with the parents’ consent.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Petition Nobody Read Aloud with its own affected people and stakes; Enor can give a family a verified copy of the child's own school record with consent.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Petition Nobody Read Aloud with its own affected people and stakes; Florian can give a family a verified copy of the child's own school record with consent.
 
 **T11 · Take the obvious route.** Compare returning mounts with the academy’s claimed return, or follow two actual placements to different homes. Follow the first fieldwork into the personal chapter “The stable of absent riders” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

@@ -66,3 +66,7 @@ G1 covers the underlying conflict and fixed truths. G2 covers the two compatible
 - [The Magister’s Masquerade](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/adventure/adventure-scc-tmm.json)
 - [A Reckoning in Ruins](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/adventure/adventure-scc-arir.json)
 - [Keys from the Golden Vault](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/adventure/adventure-kftgv.json)
+
+## Finding a person at the table
+
+Look up a principal or supporting character by city, full name, spoken name or role in the [city cast](../npcs/city-cast.csv). A short pronunciation hint is included where the spelling allows several readings. Introduce a person through the activity already in the scene. After the introduction, the spoken name is enough. The [established-name guide](../npcs/table-names.md) distinguishes older contacts whose names are already part of campaign history.

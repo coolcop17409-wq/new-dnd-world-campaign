@@ -10,11 +10,11 @@
 
 Gorvath is the inland river capital from which the Iron Dominion feeds armies and governs conquered lands. Gruumsh holds supreme authority. The mortal emperor below him directs appointments and campaigns, and oversees the roads and granaries that keep both a city and an army in provisions. The southern avenue climbs from a market selling estate produce to the guarded courts of the imperial household. Barge families working below the granaries see another side of imperial power. A cargo goes ashore at a stepped landing, passes tally clerks and enters a reserve from which guarded carts emerge. At the Bond Yards, guards assign enslaved people their work and receive the materials they must use. Across the avenue the old clan households have walled gardens in which to speak the names of their dead. The same city also has streets of shared ovens where orc, hobgoblin and goblin families keep different accounts of its past. A river traveler looking for a berth should go to Red Quays. Someone hoping to understand whose voice carries in Gorvath should visit both the Court of Witnessed Oaths and the Bakers’ Green.
 
-**An afternoon of ordinary life.** Den keeps a tray of lopsided loaves for those too proud to ask for the finest. A quiet meal with soldiers and subject laborers can end without anyone denouncing anyone.
+**An afternoon of ordinary life.** Gromek keeps a tray of lopsided loaves for those too proud to ask for the finest. A quiet meal with soldiers and subject laborers can end without anyone denouncing anyone.
 
-**First opening · Den Orra.** Den breaks an army loaf and shows the green shoot inside. “Try growing next year’s field out of the other half.”
+**First opening · Gromek Ursuk.** Gromek breaks an army loaf and shows the green shoot inside. “Try growing next year’s field out of the other half.”
 
-**Independent opening · Kesh Rul.** Kesh, on a working quay, recognizes his carved float on two releases for one load. He wants this cargo checked without asking him to name another crew.
+**Independent opening · Bolgar Urdak.** Bolgar, on a working quay, recognizes his carved float on two releases for one load. He wants this cargo checked without asking him to name another crew.
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ An imperial quartermaster stages a feast to prove a new field army can be suppli
 
 ## People to play
 
-**Vora Krin, quartermaster.** Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public.
+**Kharzug Ironjaw, quartermaster.** Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public.
 
-**Kesh Rul, bargeman under levy.** Carves a bird for every completed trip. Wants his household fed and has a crew with its own river knowledge. Will show one diverted cargo but never identify another crew without consent.
+**Bolgar Urdak, bargeman under levy.** Carves a bird for every completed trip. Wants his household fed and has a crew with its own river knowledge. Will show one diverted cargo but never identify another crew without consent.
 
-**Den Orra, veteran baker.** Can measure a ration by the sound of dough hitting wood. Wants soldiers fed without consuming next year's sowing. Can organize a public test bake and knows which loaves were ceremonial. Will feed hostile veterans as readily as friends.
+**Gromek Ursuk, veteran baker.** Can measure a ration by the sound of dough hitting wood. Wants soldiers fed without consuming next year's sowing. Can organize a public test bake and knows which loaves were ceremonial. Will feed hostile veterans as readily as friends.
 
 ## Chapters
 
 **First fieldwork.** Work a shift in the ovens or trace a seed lot along the river. Separate ceremonial provision from planting stock, then discover the families pledged as sureties for delivery. A public ration test can make officials postpone a march; a private agreement with crews may preserve families while still feeding some units.
 
-**The living ration.** A muster cook named Gath opens her private courtyard to a meal cooked from the purported seed surplus. Bring farmers, soldiers and bargemen to see which grains sprout. One soldier is desperate for the levy because it is the only way he knows to feed his sisters. Exposing the fraud does not feed them; seeking willing kitchen places or taking seed out of the wager does.
+**The living ration.** A muster cook named Morgut opens her private courtyard to a meal cooked from the purported seed surplus. Bring farmers, soldiers and bargemen to see which grains sprout. One soldier is desperate for the levy because it is the only way he knows to feed his sisters. Exposing the fraud does not feed them; seeking willing kitchen places or taking seed out of the wager does.
 
 **A wider struggle.** A barge of real planting grain arrives while the court delays. A sympathetic officer can hide its destination for a single tide but risks the crew. Arrange a public unloading, negotiate separate lots or move only households’ private seed under their own authority. A successfully protected lot cannot be quietly counted again by a clerk who never possessed it.
 
@@ -42,7 +42,7 @@ An imperial quartermaster stages a feast to prove a new field army can be suppli
 
 ## Clues
 
-Independent proof comes from sprouting seed in the ceremonial batch, uniquely marked barge floats seen by Kesh, and the quartermaster’s paired release seals on the same lot. Each supports a material inspection without access to the palace.
+Independent proof comes from sprouting seed in the ceremonial batch, uniquely marked barge floats seen by Bolgar, and the quartermaster’s paired release seals on the same lot. Each supports a material inspection without access to the palace.
 
 ## Keyed expedition
 
@@ -63,7 +63,7 @@ River apron divides into a raised loading gallery or covered cart way, both endi
 
 ## Clocks and news
 
-Vora needs ship space, dry grain and a witnessed issue. A full cycle of loading may permit one dispatch; no grain or boat, no dispatch. Veterans can object before further companies are fed. News moves through actual army or barge traffic with very different accounts.
+Kharzug needs ship space, dry grain and a witnessed issue. A full cycle of loading may permit one dispatch; no grain or boat, no dispatch. Veterans can object before further companies are fed. News moves through actual army or barge traffic with very different accounts.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A delayed campaign preserves seed and angers would-be beneficiaries. Redirecting a convoy may feed households under a larger regime that continues. A mixed issue preserves some seed and opens a real argument over the next levy. None guarantees peace or collective gratitude.
 
-**Who can offer what.** A grower may retain an actual identified seed lot and Den may distribute the bread her own oven produces. Kesh can loan his personal tally float for a specific hearing. Army stores require an authorized issue.
+**Who can offer what.** A grower may retain an actual identified seed lot and Gromek may distribute the bread her own oven produces. Bolgar can loan his personal tally float for a specific hearing. Army stores require an authorized issue.
 
 **A reason to come back.** A baker can reserve a meal, a bargeman can tell actual river news and a household may offer a night indoors. Imperial property or military command needs an actual sovereign grant.
 
@@ -126,25 +126,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Den keeps a tray of lopsided loaves for those too proud to ask for the finest.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Gromek keeps a tray of lopsided loaves for those too proud to ask for the finest.
 
-**T02 · Decline both openings.** Leave Den Orra to pursue the named prerequisites in Clocks and news. Play The Bronze Games or The Hearthkeeper’s Race with its own cause.
+**T02 · Decline both openings.** Leave Gromek Ursuk to pursue the named prerequisites in Clocks and news. Play The Bronze Games or The Hearthkeeper’s Race with its own cause.
 
 **T03 · Choose a different map pin.** Use Bronze Casting Hall in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Den Orra an alliance. Can measure a ration by the sound of dough hitting wood. Wants soldiers fed without consuming next year's sowing. Can organize a public test bake and knows which loaves were ceremonial. Will feed hostile veterans as readily as friends.
+**T04 · Find an unexpected ally.** Offer Gromek Ursuk an alliance. Can measure a ration by the sound of dough hitting wood. Wants soldiers fed without consuming next year's sowing. Can organize a public test bake and knows which loaves were ceremonial. Will feed hostile veterans as readily as friends.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Vora Krin, quartermaster. Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Kharzug Ironjaw, quartermaster. Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A baker can reserve a meal, a bargeman can tell actual river news and a household may offer a night indoors. Imperial property or military command needs an actual sovereign grant.
 
 **T07 · Try an early solution.** No imperial hearing is promised.
 
-**T08 · Lose a lead.** Independent proof comes from sprouting seed in the ceremonial batch, uniquely marked barge floats seen by Kesh, and the quartermaster’s paired release seals on the same lot. Each supports a material inspection without access to the palace.
+**T08 · Lose a lead.** Independent proof comes from sprouting seed in the ceremonial batch, uniquely marked barge floats seen by Bolgar, and the quartermaster’s paired release seals on the same lot. Each supports a material inspection without access to the palace.
 
-**T09 · Leave for a season.** Vora needs ship space, dry grain and a witnessed issue. A full cycle of loading may permit one dispatch; no grain or boat, no dispatch. Veterans can object before further companies are fed. News moves through actual army or barge traffic with very different accounts.
+**T09 · Leave for a season.** Kharzug needs ship space, dry grain and a witnessed issue. A full cycle of loading may permit one dispatch; no grain or boat, no dispatch. Veterans can object before further companies are fed. News moves through actual army or barge traffic with very different accounts.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Statue Looks Down with its own affected people and stakes; A grower may retain an actual identified seed lot and Den may distribute the bread her own oven produces.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Statue Looks Down with its own affected people and stakes; A grower may retain an actual identified seed lot and Gromek may distribute the bread her own oven produces.
 
 **T11 · Take the obvious route.** Work a shift in the ovens or trace a seed lot along the river. Follow the first fieldwork into the personal chapter “The living ration” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

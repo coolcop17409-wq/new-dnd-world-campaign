@@ -12,11 +12,11 @@ Thalanor is the royal settlement of the Elderweald, built on the ground among st
 
 The monarchy directs major defense and diplomacy. To settle a disagreement over land, a royal mediator brings the people affected to the green. A marker, a written record or the testimony of a returning traveler may carry more weight than a confident account from someone who remembers only one season. A visitor who needs passage can meet a host at the Western Guest Court and seek an introduction. The people at Return Hall are especially worth hearing when a stream has shifted or a path remembered from years ago no longer goes where it did.
 
-**An afternoon of ordinary life.** Irra offers to teach visitors a lopsided basket weave that fits a child’s hip perfectly. She asks them to fill it with something the child actually likes.
+**An afternoon of ordinary life.** Ondine offers to teach visitors a lopsided basket weave that fits a child’s hip perfectly. She asks them to fill it with something the child actually likes.
 
-**First opening · Rhen Pell.** Rhen passes around a piece of bark with an axe mark cut from the inside. “My trees can’t tell me who made that. Somebody here can.”
+**First opening · Aldebran Essil.** Aldebran passes around a piece of bark with an axe mark cut from the inside. “My trees can’t tell me who made that. Somebody here can.”
 
-**Independent opening · Irra Fen.** Irra arrives with a basket whose old weave matches a mark just exposed on a buried post. She asks to walk the old carrying rhythm with a willing witness.
+**Independent opening · Ondine Caelia.** Ondine arrives with a basket whose old weave matches a mark just exposed on a buried post. She asks to walk the old carrying rhythm with a willing witness.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ At dawn a circle of trees shows fresh axe cuts made from inside the bark. In a c
 
 ## People to play
 
-**Rhen Pell, village orchard keeper.** Names every tree after a person who once fell out of it. Wants the returning pasture household welcomed without losing the nursery. Has cuttings and living witnesses. Will surrender a row, not consent on behalf of neighbors.
+**Aldebran Essil, village orchard keeper.** Names every tree after a person who once fell out of it. Wants the returning pasture household welcomed without losing the nursery. Has cuttings and living witnesses. Will surrender a row, not consent on behalf of neighbors.
 
-**Sael Orn, crown mediator.** Carries two stools so a hearing always has two sides. Wants a single definitive accord; has a public hearing and access to the old posts. Cannot grant unused land merely because one witness is ancient.
+**Lysander Athil, crown mediator.** Carries two stools so a hearing always has two sides. Wants a single definitive accord; has a public hearing and access to the old posts. Cannot grant unused land merely because one witness is ancient.
 
-**Irra Fen, seasonal basket maker.** Tells the same joke in three slightly different versions. Wants a route back to the gathering clearing and knows its old carrying rhythm. Does not remember who had the autumn pasture right. Will admit what memory has lost.
+**Ondine Caelia, seasonal basket maker.** Tells the same joke in three slightly different versions. Wants a route back to the gathering clearing and knows its old carrying rhythm. Does not remember who had the autumn pasture right. Will admit what memory has lost.
 
 ## Chapters
 
@@ -63,7 +63,7 @@ An orchard wicket branches into a low pruning tunnel and a raised grafting walk.
 
 ## Clocks and news
 
-Sael needs the actual people who use the clearing to turn a hearing into an agreement. After the next genuine seasonal return, another family may add new evidence. Without a gathering no ruling is assumed. News travels with basket makers and visiting mediators.
+Lysander needs the actual people who use the clearing to turn a hearing into an agreement. After the next genuine seasonal return, another family may add new evidence. Without a gathering no ruling is assumed. News travels with basket makers and visiting mediators.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,9 +71,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A layered agreement can preserve pasture, passage and nursery in different seasons. A single imposed boundary risks losing a use someone depended on. Moving the nursery can honor old rights while leaving the keeper to rebuild with willing neighbors. A rescued grafter remains free to decline court.
 
-**Who can offer what.** Rhen can give a sound graft from a tree she owns; Irra can teach a seasonal weave. Permission for another household’s route, pasture or standing tree must come from that household. A royal hearing transfers none automatically.
+**Who can offer what.** Aldebran can give a sound graft from a tree she owns; Ondine can teach a seasonal weave. Permission for another household’s route, pasture or standing tree must come from that household. A royal hearing transfers none automatically.
 
-**A reason to come back.** Irra can teach her own craft and invite a visitor to return at a gathering. No blanket felling, pasture or passage rights are granted by a royal meal.
+**A reason to come back.** Ondine can teach her own craft and invite a visitor to return at a gathering. No blanket felling, pasture or passage rights are granted by a royal meal.
 
 ## Other adventures
 
@@ -103,13 +103,13 @@ An orchard wedding traditionally joins two branches onto one stock. Both familie
 
 ### The Timber That Came Home
 
-**Whose city is this?** A storm-felled tree from a disputed grove floats up against the Market Footbridge. Boat builder Evin intends to finish the only hull big enough for several families together. Weaver Ral sees old marriage knots cut into the trunk. Reserve steward Neth can hold the log at Riverbank Hall but cannot keep workers from losing wages. Each has an urgent use for exactly the same wood.
+**Whose city is this?** A storm-felled tree from a disputed grove floats up against the Market Footbridge. Boat builder Cleon intends to finish the only hull big enough for several families together. Weaver Amaryllis sees old marriage knots cut into the trunk. Reserve steward Orpheon can hold the log at Riverbank Hall but cannot keep workers from losing wages. Each has an urgent use for exactly the same wood.
 
 **Rival actions, evidence and news.** If the bridge needs clearing, a crew with ropes and access may tow the trunk before a ceremony is called. Bark scars, a married couple's matched carving tools and a witnessed spring survey independently locate the original tree. A royal messenger can carry the steward’s account, but a marriage story travels only with those who permit it.
 
 **A third keyed site.** The Marriage Boom has a 25-foot working catwalk and a 20-foot bank approach to the timber jaws. One release sends the trunk into a private catch boom; the opposite release guides it toward the public strand. Secure it from the other bank to keep both options. Working from the water requires actual river conditions; walk the high bank to inspect the carvings in safety.
 
-**Settlement and a later visit.** Build the hull around one living scar, distribute the timber by agreement, or leave the trunk to become a public seat. The royal orchard ruling cannot end a couple's private connection to its tree. Evin can invite one helper aboard on the real launch day even if he declined their solution.
+**Settlement and a later visit.** Build the hull around one living scar, distribute the timber by agreement, or leave the trunk to become a public seat. The royal orchard ruling cannot end a couple's private connection to its tree. Cleon can invite one helper aboard on the real launch day even if he declined their solution.
 
 ## One unplanned stop
 
@@ -138,25 +138,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Irra offers to teach visitors a lopsided basket weave that fits a child’s hip perfectly.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Ondine offers to teach visitors a lopsided basket weave that fits a child’s hip perfectly.
 
-**T02 · Decline both openings.** Leave Rhen Pell to pursue the named prerequisites in Clocks and news. Play The Hunt for the White Basket or The Two Homecomings with its own cause.
+**T02 · Decline both openings.** Leave Aldebran Essil to pursue the named prerequisites in Clocks and news. Play The Hunt for the White Basket or The Two Homecomings with its own cause.
 
 **T03 · Choose a different map pin.** Use Bentwood Yard in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Irra Fen an alliance. Tells the same joke in three slightly different versions. Wants a route back to the gathering clearing and knows its old carrying rhythm. Does not remember who had the autumn pasture right. Will admit what memory has lost.
+**T04 · Find an unexpected ally.** Offer Ondine Caelia an alliance. Tells the same joke in three slightly different versions. Wants a route back to the gathering clearing and knows its old carrying rhythm. Does not remember who had the autumn pasture right. Will admit what memory has lost.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Rhen Pell, village orchard keeper. Names every tree after a person who once fell out of it. Wants the returning pasture household welcomed without losing the nursery. Has cuttings and living witnesses. Will surrender a row, not consent on behalf of neighbors. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Aldebran Essil, village orchard keeper. Names every tree after a person who once fell out of it. Wants the returning pasture household welcomed without losing the nursery. Has cuttings and living witnesses. Will surrender a row, not consent on behalf of neighbors. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Irra can teach her own craft and invite a visitor to return at a gathering. No blanket felling, pasture or passage rights are granted by a royal meal.
+**T06 · Build a life here.** Ondine can teach her own craft and invite a visitor to return at a gathering. No blanket felling, pasture or passage rights are granted by a royal meal.
 
 **T07 · Try an early solution.** A genuine agreement made around a shared row can end the land dispute before any royal hearing.
 
 **T08 · Lose a lead.** Each right is evidenced independently by a surviving seasonal user, matched post notches on opposite sides of the clearing, and a song that schedules coppice work after the herds have passed. One gives a workable path to the lost boundary; none supersedes ongoing voluntary agreements.
 
-**T09 · Leave for a season.** Sael needs the actual people who use the clearing to turn a hearing into an agreement. After the next genuine seasonal return, another family may add new evidence. Without a gathering no ruling is assumed. News travels with basket makers and visiting mediators. If those prerequisites fail, the independent conflict has its own clock. If the bridge needs clearing, a crew with ropes and access may tow the trunk before a ceremony is called. Bark scars, a married couple's matched carving tools and a witnessed spring survey independently locate the original tree. A royal messenger can carry the steward’s account, but a marriage story travels only with those who permit it.
+**T09 · Leave for a season.** Lysander needs the actual people who use the clearing to turn a hearing into an agreement. After the next genuine seasonal return, another family may add new evidence. Without a gathering no ruling is assumed. News travels with basket makers and visiting mediators. If those prerequisites fail, the independent conflict has its own clock. If the bridge needs clearing, a crew with ropes and access may tow the trunk before a ceremony is called. Bark scars, a married couple's matched carving tools and a witnessed spring survey independently locate the original tree. A royal messenger can carry the steward’s account, but a marriage story travels only with those who permit it.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Grafted Marriage with its own affected people and stakes; Rhen can give a sound graft from a tree she owns; Irra can teach a seasonal weave.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Grafted Marriage with its own affected people and stakes; Aldebran can give a sound graft from a tree she owns; Ondine can teach a seasonal weave.
 
 **T11 · Take the obvious route.** Follow the living damage inward from the nursery or compare old cuts with the baskets people kept when they used the clearing. Follow the first fieldwork into the personal chapter “The youngest witness” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

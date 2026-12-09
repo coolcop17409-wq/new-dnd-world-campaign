@@ -12,11 +12,11 @@ Stormhold is an island city-state off southeastern Orath, where a sheltered harb
 
 A different set of roofs stands on Outer Rock. They belong to the prison of Azrakan, the Thunder King. Captivity has made negotiating and keeping an account of a promise important professions here. House Varesh conducts negotiations. House Tazhir preserves testimony and agreements. House Orvek supplies estates and guards whose goods or labor a negotiator may have in mind. Agreements that commit shared resources need broader recognition. A delegation seeking an audience has a reason to climb to Envoys’ Terrace. A person who needs their own words heard and recorded has a reason to seek out Witness Hill first.
 
-**An afternoon of ordinary life.** Off duty, Vesh collects stories of promises that were wonderfully easy to keep. The best earns the last apple slice and an invitation to the next telling.
+**An afternoon of ordinary life.** Off duty, Orzhan collects stories of promises that were wonderfully easy to keep. The best earns the last apple slice and an invitation to the next telling.
 
-**First opening · Vesh An.** Vesh asks a listener to repeat the promise on a visiting captain’s card. “Where in those words did you find a ship to sell?”
+**First opening · Orzhan Dambrek.** Orzhan asks a listener to repeat the promise on a visiting captain’s card. “Where in those words did you find a ship to sell?”
 
-**Independent opening · Ovek Tal.** Ovek finds a diver’s belt hanging on the only hull due out. He needs a second pair of eyes on the water before anyone calls for launch.
+**Independent opening · Balasar Reefscar.** Balasar finds a diver’s belt hanging on the only hull due out. He needs a second pair of eyes on the water before anyone calls for launch.
 
 ## What is really happening
 
@@ -24,17 +24,17 @@ An envoy brings an agreement promising shelter to crews who answer a distress si
 
 ## People to play
 
-**Vesh An, negotiating witness.** Always repeats an undertaking back in plainer words. Wants a durable rescue agreement. Can attest the local copy but cannot bind harbor households. Would lose his office willingly before changing testimony.
+**Orzhan Dambrek, negotiating witness.** Always repeats an undertaking back in plainer words. Wants a durable rescue agreement. Can attest the local copy but cannot bind harbor households. Would lose his office willingly before changing testimony.
 
-**Tora Vel, shipowners’ factor.** Cuts an apple into equal slices while talking about risk. Wants the ship to answer distress calls under her firm's control. Owns a share of its hire, not the hull. Needs an independent owner’s consent.
+**Valkesh Nargol, shipowners’ factor.** Cuts an apple into equal slices while talking about risk. Wants the ship to answer distress calls under her firm's control. Owns a share of its hire, not the hull. Needs an independent owner’s consent.
 
-**Ovek Tal, careening master.** Swears by the marks below the waterline. Wants the crew free to sail together. Can leave the vessel on blocks or make her ready; has never attended a treaty sitting. Will refuse a launch that puts a dependent diver at risk.
+**Balasar Reefscar, careening master.** Swears by the marks below the waterline. Wants the crew free to sail together. Can leave the vessel on blocks or make her ready; has never attended a treaty sitting. Will refuse a launch that puts a dependent diver at risk.
 
 ## Chapters
 
 **First fieldwork.** Take the promises back to their speakers, or inspect the refit and establish what equipment came with the proposed loan. A visiting skipper can arrange a trial rescue at the harbor mouth; the witnesses’ hall can instead hear a deliberately limited claim. Learn that a ship may owe service on a particular occasion without changing owners.
 
-**The harbor without a rescue ship.** On the first eligible later layover a genuine sailor needs a water rescue near the open careening berths. A rival pilot, Ezik, will take the chance if actual crew members take a rope themselves; he refuses a ceremony promising all future sailings. Decide which boat has room for a passenger and which must remain clear. If a ship is already available, use it immediately.
+**The harbor without a rescue ship.** On the first eligible later layover a genuine sailor needs a water rescue near the open careening berths. A rival pilot, Dolmek, will take the chance if actual crew members take a rope themselves; he refuses a ceremony promising all future sailings. Decide which boat has room for a passenger and which must remain clear. If a ship is already available, use it immediately.
 
 **A wider struggle.** A visiting captain offers a floating clinic berth if the agreement permits unconditional shelter but never commandeering a hull. Determine who actually owns the repair cradle when shelter and working access collide. A supervised public rehearsal using an empty vessel proves the difference between berthing rights and title without staging real distress.
 
@@ -64,7 +64,7 @@ A shore cradle leads to the dry-side ladder and a low staging platform. Both fac
 
 ## Clocks and news
 
-Tora can press for service only after a valid distress report or a negotiated exercise. Without an owner or authorized master she cannot sell the ship, regardless of elapsed time. Harbor crews compare actual undertakings after each launch. An envoy takes any agreed wording overseas when a ship finally sails.
+Valkesh can press for service only after a valid distress report or a negotiated exercise. Without an owner or authorized master she cannot sell the ship, regardless of elapsed time. Harbor crews compare actual undertakings after each launch. An envoy takes any agreed wording overseas when a ship finally sails.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -72,7 +72,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A narrow precedent gives later crews meaningful rescue obligations without alienating their vessels. A renewed charter may give the factor a real but revocable commission. Refusal can leave one ship idle while preserving crew independence and the original shelter promise.
 
-**Who can offer what.** The ship’s owner can grant a particular rescued crew passage by agreement, subject to a safe actual sailing. Vesh can attest the precise obligation witnessed; notary reputation has value without a blank letter of authority.
+**Who can offer what.** The ship’s owner can grant a particular rescued crew passage by agreement, subject to a safe actual sailing. Orzhan can attest the precise obligation witnessed; notary reputation has value without a blank letter of authority.
 
 **A reason to come back.** The repair master can permit a guest to join his crew meal and teach the careening song. The history of a harbor promise supplies neither an audience with Azrakan nor powers to negotiate on Stormhold’s behalf.
 
@@ -127,15 +127,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Off duty, Vesh collects stories of promises that were wonderfully easy to keep.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Off duty, Orzhan collects stories of promises that were wonderfully easy to keep.
 
-**T02 · Decline both openings.** Leave Vesh An to pursue the named prerequisites in Clocks and news. Play The Captain on Two Balconies or A Witness with No Voice with its own cause.
+**T02 · Decline both openings.** Leave Orzhan Dambrek to pursue the named prerequisites in Clocks and news. Play The Captain on Two Balconies or A Witness with No Voice with its own cause.
 
 **T03 · Choose a different map pin.** Use Rain Garden in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Ovek Tal an alliance. Swears by the marks below the waterline. Wants the crew free to sail together. Can leave the vessel on blocks or make her ready; has never attended a treaty sitting. Will refuse a launch that puts a dependent diver at risk.
+**T04 · Find an unexpected ally.** Offer Balasar Reefscar an alliance. Swears by the marks below the waterline. Wants the crew free to sail together. Can leave the vessel on blocks or make her ready; has never attended a treaty sitting. Will refuse a launch that puts a dependent diver at risk.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Vesh An, negotiating witness. Always repeats an undertaking back in plainer words. Wants a durable rescue agreement. Can attest the local copy but cannot bind harbor households. Would lose his office willingly before changing testimony. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Orzhan Dambrek, negotiating witness. Always repeats an undertaking back in plainer words. Wants a durable rescue agreement. Can attest the local copy but cannot bind harbor households. Would lose his office willingly before changing testimony. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** The repair master can permit a guest to join his crew meal and teach the careening song. The history of a harbor promise supplies neither an audience with Azrakan nor powers to negotiate on Stormhold’s behalf.
 
@@ -143,7 +143,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** The local witness can repeat the exact object of the promise; a foreign sailor has the separate shipboard copy; the repair contract names the same hull’s owners before and after hire. Each undercuts the title claim. Only a current owner can make a new transfer.
 
-**T09 · Leave for a season.** Tora can press for service only after a valid distress report or a negotiated exercise. Without an owner or authorized master she cannot sell the ship, regardless of elapsed time. Harbor crews compare actual undertakings after each launch. An envoy takes any agreed wording overseas when a ship finally sails.
+**T09 · Leave for a season.** Valkesh can press for service only after a valid distress report or a negotiated exercise. Without an owner or authorized master she cannot sell the ship, regardless of elapsed time. Harbor crews compare actual undertakings after each launch. An envoy takes any agreed wording overseas when a ship finally sails.
 
 **T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Map That Belongs to Two Shores with its own affected people and stakes; The ship’s owner can grant a particular rescued crew passage by agreement, subject to a safe actual sailing.
 

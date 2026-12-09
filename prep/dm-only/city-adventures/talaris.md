@@ -10,11 +10,11 @@
 
 Talaris is Talassar’s royal capital on Arden and the harbor that equips its fleet. There are two waterfronts to understand. In the natural harbor, owners post freight offers, masters sign crews and clerks take declarations beneath the customs arcade. Across the guarded entrance to the naval basin, the crown issues stores and outfits vessels for its own purposes. The same households weave sails, inspect rope and repair hulls for the maritime economy that supports both. Uphill, the treasury and court hear from powerful port families whose ships and revenues the monarch needs. Talassar still trades heavily with the independent Charter Coast. Compensation and naval concessions dating to the Coast's independence make the government of the fleet a matter of treaty as well as royal prerogative. That history touches people far from an audience hall. In Lantern Steps the annual Unanswered Bell remembrance names the ships and crews that never returned. Their families can remember them publicly before the fate of a vessel has been settled in law. Someone looking for passage should start with the owners' offers. Someone looking for an absent sailor has other people to ask.
 
-**An afternoon of ordinary life.** Fenn and Runi build ridiculous boats out of folded cloth at Laurel Walk. The boat that sinks most slowly wins the title of Royal Admirable Disappointment for the afternoon.
+**An afternoon of ordinary life.** Teodoro and Ines build ridiculous boats out of folded cloth at Laurel Walk. The boat that sinks most slowly wins the title of Royal Admirable Disappointment for the afternoon.
 
-**First opening · Fenn Ira.** Fenn ties two identical-looking pilot hitches and asks a spectator to pull them from opposite sides. Only one holds on the naval approach.
+**First opening · Teodoro Nacre.** Teodoro ties two identical-looking pilot hitches and asks a spectator to pull them from opposite sides. Only one holds on the naval approach.
 
-**Independent opening · Runi Sal.** Runi’s two prospective captains arrive for the same departure watch. She lets a witness hear both offers before deciding whose answer to give.
+**Independent opening · Ines Foscari.** Ines’s two prospective captains arrive for the same departure watch. She lets a witness hear both offers before deciding whose answer to give.
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ The royal fleet and merchant captains have each scheduled the same trained harbo
 
 ## People to play
 
-**Maer Cor, dockyard sponsor.** Turns his cup like a ship before making a point. Wants a first-call pilot list and can order local dockyard drills. Needs the pilots physically present; cannot command merchant berths. Will respect a fair trial that proves a foreign pilot’s skill.
+**Leopoldo Barca, dockyard sponsor.** Turns his cup like a ship before making a point. Wants a first-call pilot list and can order local dockyard drills. Needs the pilots physically present; cannot command merchant berths. Will respect a fair trial that proves a foreign pilot’s skill.
 
-**Runi Sal, merchant pilot.** Never points at a channel until asked twice. Wants shared certification and owns a pilot boat. Has local knowledge but cannot prove the training of every applicant. Refuses to risk a loaded merchantman for a demonstration.
+**Ines Foscari, merchant pilot.** Never points at a channel until asked twice. Wants shared certification and owns a pilot boat. Has local knowledge but cannot prove the training of every applicant. Refuses to risk a loaded merchantman for a demonstration.
 
-**Fenn Ira, a Namarra rigger.** Ties knots one handed when nervous. Wants to qualify without surrendering her crew identity. Knows one approach exceedingly well and another hardly at all. Will candidly call for a second pilot.
+**Teodoro Nacre, a Namarra rigger.** Ties knots one handed when nervous. Wants to qualify without surrendering her crew identity. Knows one approach exceedingly well and another hardly at all. Will candidly call for a second pilot.
 
 ## Chapters
 
 **First fieldwork.** At Hawser Court test foreign and local candidates with empty hulls or study departures from the copyists’ stair. Established pilots have different knowledge of the two waterfronts. Stage a paired pilot project, broker separate duty days, or help dockyards train a dedicated navy roster. A grateful navy does not give visitors a ship.
 
-**The other waterfront’s school.** Fenn can ask merchant and naval apprentices to exchange places for a term. A merchant widow, Del, lends a practice hull on the condition her own children can learn but makes no claim that they deserve pilotage. Test a crossing with no cargo in one harbor, then reverse the pairs. Successful teamwork recasts the politics even if the court leaves its formal fleet priorities intact.
+**The other waterfront’s school.** Teodoro can ask merchant and naval apprentices to exchange places for a term. A merchant widow, Beatriz, lends a practice hull on the condition her own children can learn but makes no claim that they deserve pilotage. Test a crossing with no cargo in one harbor, then reverse the pairs. Successful teamwork recasts the politics even if the court leaves its formal fleet priorities intact.
 
 **A wider struggle.** A naval captain has actual authority over one departure and is willing to trade it for prompt dry-dock work. The returning merchant crew has a sick navigator and no obligation to sail at all. Separate whose interests a new timetable serves from whether a vessel can really sail. A private swap can save the season before the royal exercise; victory need not be public.
 
@@ -61,17 +61,17 @@ The dock gate divides toward a sail gallery and a dry hull entry. Both lead to t
 
 ## Clocks and news
 
-Maer needs a free dock, fit crews and actual court backing for exclusive service. A canceled demonstration postpones his proposal rather than creating a naval disaster. A competent pilot who passes may still refuse service. News travels by real departures between the two continents.
+Leopoldo needs a free dock, fit crews and actual court backing for exclusive service. A canceled demonstration postpones his proposal rather than creating a naval disaster. A competent pilot who passes may still refuse service. News travels by real departures between the two continents.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
 ## Legacy and return
 
-Cross-certification changes who can work both harbors. Separate naval training can protect merchant autonomy at genuine training cost. An exclusive roster leaves commerce vulnerable to a second simultaneous departure. Fenn’s earned skills survive any political loss.
+Cross-certification changes who can work both harbors. Separate naval training can protect merchant autonomy at genuine training cost. An exclusive roster leaves commerce vulnerable to a second simultaneous departure. Teodoro’s earned skills survive any political loss.
 
-**Who can offer what.** Runi can sponsor one supervised pilot-boat practice and Fenn may loan her own complete rigging model to a willing learner. Maer can recognize a successful trial within his jurisdiction. Neither gives a ship to a helper.
+**Who can offer what.** Ines can sponsor one supervised pilot-boat practice and Teodoro may loan her own complete rigging model to a willing learner. Leopoldo can recognize a successful trial within his jurisdiction. Neither gives a ship to a helper.
 
-**A reason to come back.** Del can lend the practice hull for a supervised session and Fenn can invite a friend to a shipboard meal. Berths and sea commands require their actual owners. A pilot trained at both waterfronts can remain a valuable recurring contact.
+**A reason to come back.** Beatriz can lend the practice hull for a supervised session and Teodoro can invite a friend to a shipboard meal. Berths and sea commands require their actual owners. A pilot trained at both waterfronts can remain a valuable recurring contact.
 
 ## Other adventures
 
@@ -124,25 +124,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Fenn and Runi build ridiculous boats out of folded cloth at Laurel Walk.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Teodoro and Ines build ridiculous boats out of folded cloth at Laurel Walk.
 
-**T02 · Decline both openings.** Leave Fenn Ira to pursue the named prerequisites in Clocks and news. Play The Royal Boat in a Bottle or The Sailcloth Portrait with its own cause.
+**T02 · Decline both openings.** Leave Teodoro Nacre to pursue the named prerequisites in Clocks and news. Play The Royal Boat in a Bottle or The Sailcloth Portrait with its own cause.
 
 **T03 · Choose a different map pin.** Use Laurel Walk in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Fenn Ira an alliance. Ties knots one handed when nervous. Wants to qualify without surrendering her crew identity. Knows one approach exceedingly well and another hardly at all. Will candidly call for a second pilot.
+**T04 · Find an unexpected ally.** Offer Teodoro Nacre an alliance. Ties knots one handed when nervous. Wants to qualify without surrendering her crew identity. Knows one approach exceedingly well and another hardly at all. Will candidly call for a second pilot.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Maer Cor, dockyard sponsor. Turns his cup like a ship before making a point. Wants a first-call pilot list and can order local dockyard drills. Needs the pilots physically present; cannot command merchant berths. Will respect a fair trial that proves a foreign pilot’s skill. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Leopoldo Barca, dockyard sponsor. Turns his cup like a ship before making a point. Wants a first-call pilot list and can order local dockyard drills. Needs the pilots physically present; cannot command merchant berths. Will respect a fair trial that proves a foreign pilot’s skill. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Del can lend the practice hull for a supervised session and Fenn can invite a friend to a shipboard meal. Berths and sea commands require their actual owners. A pilot trained at both waterfronts can remain a valuable recurring contact.
+**T06 · Build a life here.** Beatriz can lend the practice hull for a supervised session and Teodoro can invite a friend to a shipboard meal. Berths and sea commands require their actual owners. A pilot trained at both waterfronts can remain a valuable recurring contact.
 
 **T07 · Try an early solution.** Resolving the double booking early ends the immediate conflict with full credit.
 
 **T08 · Lose a lead.** Two captains have independently hired the same named pilot; a rope exercise tests the supposedly unqualified applicant's actual responses; the dockyard muster board shows the shortfall occurs at one overlap rather than every watch.
 
-**T09 · Leave for a season.** Maer needs a free dock, fit crews and actual court backing for exclusive service. A canceled demonstration postpones his proposal rather than creating a naval disaster. A competent pilot who passes may still refuse service. News travels by real departures between the two continents.
+**T09 · Leave for a season.** Leopoldo needs a free dock, fit crews and actual court backing for exclusive service. A canceled demonstration postpones his proposal rather than creating a naval disaster. A competent pilot who passes may still refuse service. News travels by real departures between the two continents.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open Letters in the Sail with its own affected people and stakes; Runi can sponsor one supervised pilot-boat practice and Fenn may loan her own complete rigging model to a willing learner.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open Letters in the Sail with its own affected people and stakes; Ines can sponsor one supervised pilot-boat practice and Teodoro may loan her own complete rigging model to a willing learner.
 
 **T11 · Take the obvious route.** At Hawser Court test foreign and local candidates with empty hulls or study departures from the copyists’ stair. Follow the first fieldwork into the personal chapter “The other waterfront’s school” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

@@ -10,11 +10,11 @@
 
 Hearthmeet is Oathmark’s inland assembly town, at a junction where headwater roads bring the uplands within reach of Southwatch and the sea. The voices that carry furthest in its assembly belong to recognized households. A tenant can help clear a channel and an apprentice can help mend a wagon without either gaining a seat in their own right. On Witness Green an outsider can at least hear how a matter is put before the delegates. The water reckoning before the growing season ties this town to people far downstream in Zafira. A marked jar carried from First-Water Steps expresses a pledge of cooperation. How much water will reach an orchard, and whose households must clear a channel to deliver it, still require witnesses and work. In the meantime animals come down to the beck, growers bring grain in from the eastern farms, and carters take loads south. To find company for that trip, try the Market Stone. To understand why households prize a dry kitchen above the flood line, spend time on the west bank.
 
-**An afternoon of ordinary life.** Miri keeps a seat by the kitchen fire for anyone willing to tell a story in which they were spectacularly wrong. She goes first.
+**An afternoon of ordinary life.** Petunia keeps a seat by the kitchen fire for anyone willing to tell a story in which they were spectacularly wrong. She goes first.
 
-**First opening · Miri Pell.** Miri asks a newcomer to sit in a flood guest’s chair, then shows the water mark above the seat. “Where exactly was the promise made?”
+**First opening · Petunia Hobbins.** Petunia asks a newcomer to sit in a flood guest’s chair, then shows the water mark above the seat. “Where exactly was the promise made?”
 
-**Independent opening · Eren Moss.** Eren has an old peg that fits no modern waterline. He offers to walk the old stair with someone carrying the contemporary marker.
+**Independent opening · Quincy Thrush.** Quincy has an old peg that fits no modern waterline. He offers to walk the old stair with someone carrying the contemporary marker.
 
 ## What is really happening
 
@@ -22,11 +22,11 @@ An old hosting oath comes due in a dry year after a displaced household asks to 
 
 ## People to play
 
-**Miri Pell, flood host.** Asks how many bowls a household owns before asking how many people. Wants the old obligation revived and can offer her own kitchen. Remembers the wording, not the old riverbed.
+**Petunia Hobbins, flood host.** Asks how many bowls a household owns before asking how many people. Wants the old obligation revived and can offer her own kitchen. Remembers the wording, not the old riverbed.
 
-**Hadr Tenn, muster marshal.** Calls everyone neighbor, even in an argument. Wants predictable billeting for defenders. Can call volunteers and present a case, not seize a dwelling. Will expose his own proposal to a night in the barn with his men.
+**Hugo Brocket, muster marshal.** Calls everyone neighbor, even in an argument. Wants predictable billeting for defenders. Can call volunteers and present a case, not seize a dwelling. Will expose his own proposal to a night in the barn with his men.
 
-**Eren Moss, pegmaker.** Keeps pegs cut to three generations of standing water. Wants apprentices housed year-round. Has the physical flood record but no vote outside his own household. Will show it if the hosts can explain what the measurements mean.
+**Quincy Thrush, pegmaker.** Keeps pegs cut to three generations of standing water. Wants apprentices housed year-round. Has the physical flood record but no vote outside his own household. Will show it if the hosts can explain what the measurements mean.
 
 ## Chapters
 
@@ -61,7 +61,7 @@ An old riverside common room below the town has an exterior gallery and a silted
 
 ## Clocks and news
 
-Hadr needs actual billets and volunteers to demonstrate a successful muster. A discussion can begin at the next household sitting; enforcement cannot occur merely because time passed. Flood news travels with residents actually displaced or returned.
+Hugo needs actual billets and volunteers to demonstrate a successful muster. A discussion can begin at the next household sitting; enforcement cannot occur merely because time passed. Flood news travels with residents actually displaced or returned.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -69,9 +69,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A renewed voluntary hosting network gives families somewhere real to go. A strict reading preserves one limited obligation. A military interpretation passed by willing households can still leave civilian guests unprovided for. The food offered at one table belongs to those fed.
 
-**Who can offer what.** Miri can donate prepared food for one witnessed hosting trial and reserve one personal guest place. Eren can give the family his original matching test peg. No ongoing food or shelter is promised beyond consenting capacity.
+**Who can offer what.** Petunia can donate prepared food for one witnessed hosting trial and reserve one personal guest place. Quincy can give the family his original matching test peg. No ongoing food or shelter is promised beyond consenting capacity.
 
-**A reason to come back.** Miri can teach a guest the stories attached to each bowl or invite one person to stay after the kitchen closes. The hosts can recognize a contribution of work when it is actually performed.
+**A reason to come back.** Petunia can teach a guest the stories attached to each bowl or invite one person to stay after the kitchen closes. The hosts can recognize a contribution of work when it is actually performed.
 
 ## Other adventures
 
@@ -101,13 +101,13 @@ Two rival cooks serve dishes learned from a traveling household that now asks to
 
 ### The Host With No Threshold
 
-**Whose city is this?** Three unrelated guests separately inherit the right to occupy one room in a flood host’s house. The old owner actually promised successive seasons, not simultaneous beds. Healer Kiri wants a sickroom; mare keeper Uss needs a foaling shelter; newly married Trell wants a first home. The muster will supply one afternoon of labor if an actual shelter is agreed.
+**Whose city is this?** Three unrelated guests separately inherit the right to occupy one room in a flood host’s house. The old owner actually promised successive seasons, not simultaneous beds. Healer Verity wants a sickroom; mare keeper Huckle needs a foaling shelter; newly married Rufus wants a first home. The muster will supply one afternoon of labor if an actual shelter is agreed.
 
 **Rival actions, evidence and news.** At the next changing season any willing claimant can come to the room. The other two hear through households, not through a magical summons. Different wear on the key, the host’s surviving garden calendar and a neighbor’s remembered wedding date establish different portions of the promise. Rain alone proves no default.
 
 **A third keyed site.** The Season Room opens from The Long Paddock. A 25-foot stable passage reaches the shelter. A 15-foot loft above the passage faces a garden wicket. Below the window is a feed shelf supporting the sagging joist. Brace from the stable side and the garden access stays open; remove the shelf first and the claimant in the room must get clear. The existing sound loft can hold supplies, not a second household.
 
-**Settlement and a later visit.** Alternate by season, find two new voluntary hosts or grant one actual occupant longer tenure with the others’ agreement. Hosting reforms from the flood adventure do not take this home away. Trell wants someone to attend the first meal whether the couple wins the room or settles elsewhere.
+**Settlement and a later visit.** Alternate by season, find two new voluntary hosts or grant one actual occupant longer tenure with the others’ agreement. Hosting reforms from the flood adventure do not take this home away. Rufus wants someone to attend the first meal whether the couple wins the room or settles elsewhere.
 
 ## One unplanned stop
 
@@ -136,25 +136,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Miri keeps a seat by the kitchen fire for anyone willing to tell a story in which they were spectacularly wrong.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Petunia keeps a seat by the kitchen fire for anyone willing to tell a story in which they were spectacularly wrong.
 
-**T02 · Decline both openings.** Leave Miri Pell to pursue the named prerequisites in Clocks and news. Play The Horn Beneath the Paddock or The Work Feast with its own cause.
+**T02 · Decline both openings.** Leave Petunia Hobbins to pursue the named prerequisites in Clocks and news. Play The Horn Beneath the Paddock or The Work Feast with its own cause.
 
 **T03 · Choose a different map pin.** Use The Market Stone in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Eren Moss an alliance. Keeps pegs cut to three generations of standing water. Wants apprentices housed year-round. Has the physical flood record but no vote outside his own household. Will show it if the hosts can explain what the measurements mean.
+**T04 · Find an unexpected ally.** Offer Quincy Thrush an alliance. Keeps pegs cut to three generations of standing water. Wants apprentices housed year-round. Has the physical flood record but no vote outside his own household. Will show it if the hosts can explain what the measurements mean.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Miri Pell, flood host. Asks how many bowls a household owns before asking how many people. Wants the old obligation revived and can offer her own kitchen. Remembers the wording, not the old riverbed. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Petunia Hobbins, flood host. Asks how many bowls a household owns before asking how many people. Wants the old obligation revived and can offer her own kitchen. Remembers the wording, not the old riverbed. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Miri can teach a guest the stories attached to each bowl or invite one person to stay after the kitchen closes. The hosts can recognize a contribution of work when it is actually performed.
+**T06 · Build a life here.** Petunia can teach a guest the stories attached to each bowl or invite one person to stay after the kitchen closes. The hosts can recognize a contribution of work when it is actually performed.
 
 **T07 · Try an early solution.** If all affected families already made an agreement, the marshal cannot manufacture a claim over it.
 
 **T08 · Lose a lead.** Old seating pegs preserve the high mark; three elderly families remember which rooms they shared; the stone’s water-worn face points across the current rather than along it. Any one offers a path to locating the old obligation.
 
-**T09 · Leave for a season.** Hadr needs actual billets and volunteers to demonstrate a successful muster. A discussion can begin at the next household sitting; enforcement cannot occur merely because time passed. Flood news travels with residents actually displaced or returned. If those prerequisites fail, the independent conflict has its own clock. At the next changing season any willing claimant can come to the room. The other two hear through households, not through a magical summons. Different wear on the key, the host’s surviving garden calendar and a neighbor’s remembered wedding date establish different portions of the promise. Rain alone proves no default.
+**T09 · Leave for a season.** Hugo needs actual billets and volunteers to demonstrate a successful muster. A discussion can begin at the next household sitting; enforcement cannot occur merely because time passed. Flood news travels with residents actually displaced or returned. If those prerequisites fail, the independent conflict has its own clock. At the next changing season any willing claimant can come to the room. The other two hear through households, not through a magical summons. Different wear on the key, the host’s surviving garden calendar and a neighbor’s remembered wedding date establish different portions of the promise. Rain alone proves no default.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Last Seat at the Feast with its own affected people and stakes; Miri can donate prepared food for one witnessed hosting trial and reserve one personal guest place.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Last Seat at the Feast with its own affected people and stakes; Petunia can donate prepared food for one witnessed hosting trial and reserve one personal guest place.
 
 **T11 · Take the obvious route.** Rebuild the old waterline with the pegs or listen to displaced households across supper tables. Follow the first fieldwork into the personal chapter “The house with no high step” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

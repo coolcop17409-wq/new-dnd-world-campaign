@@ -12,11 +12,11 @@ Frostbound is a dragonborn city-state in a steep valley of northwestern Arden. E
 
 High Hall overlooks this climb. House Skarven traces its standing to the organizers of the hunt that captured Iskora, the white Great Wyrm. The hunt took several houses, and keeping the Winter Fang in remote mountain custody still does. House Ivrak supplies experienced keepers. House Theskar’s lower-valley stores and transport help keep people provisioned through winter. For the city’s account of its own beginnings, go up to Hunt Hall. For a judgement about the cost of a winter supply journey, ask the people handling the loads below.
 
-**An afternoon of ordinary life.** Ruv keeps warm stones for cold hands at Westfold Court. Ask who gets the largest: usually the neighbor who chopped the least wood because he spent the morning mending everyone’s mittens.
+**An afternoon of ordinary life.** Ysolda keeps warm stones for cold hands at Westfold Court. Ask who gets the largest: usually the neighbor who chopped the least wood because he spent the morning mending everyone’s mittens.
 
-**First opening · Ruv Iren.** Ruv asks two guests to carry a bench through Westfold Court while a sledge passes. She wants them to discover where the third family is supposed to stand.
+**First opening · Ysolda Rekkar.** Ysolda asks two guests to carry a bench through Westfold Court while a sledge passes. She wants them to discover where the third family is supposed to stand.
 
-**Independent opening · Vel Hask.** Vel brings a rubbed iron runner to the exchange. It matches a scraped entrance that the lists say holds both the sled and the people waiting behind it.
+**Independent opening · Ugroth Iceheel.** Ugroth brings a rubbed iron runner to the exchange. It matches a scraped entrance that the lists say holds both the sled and the people waiting behind it.
 
 ## What is really happening
 
@@ -24,17 +24,17 @@ A winter rehearsal assigns every low-valley household a place in a few central h
 
 ## People to play
 
-**Skar Ed, transport foreman.** Counts loads aloud, never faces. Wants one chain of dispatch and privately fears a repeat of his father’s failed rescue. Has willing teamsters and one shed, cannot commandeer an inhabited hall.
+**Kadrum Snowmantle, transport foreman.** Counts loads aloud, never faces. Wants one chain of dispatch and privately fears a repeat of his father’s failed rescue. Has willing teamsters and one shed, cannot commandeer an inhabited hall.
 
-**Ruv Iren, Westfold hall keeper.** Moves a bench before a guest asks. Wants families able to shelter together; knows door widths and who needs a hand on stairs. Won’t give a stranger a list of vulnerable households. Will stage an anonymous drill.
+**Ysolda Rekkar, Westfold hall keeper.** Moves a bench before a guest asks. Wants families able to shelter together; knows door widths and who needs a hand on stairs. Won’t give a stranger a list of vulnerable households. Will stage an anonymous drill.
 
-**Vel Hask, sledge maker.** Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
+**Ugroth Iceheel, sledge maker.** Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
 
 ## Chapters
 
 **First fieldwork.** Walk one volunteer family’s real route through Shelter Stairs. Alternatively load a sledge at Valley Measure and measure its turning space in the hall. In the first rehearsal the two parties meet at a doorway that admits either a bed or the grain sled, not both. Build distributed shelters, cut the transport demand, or recruit non-crew hosts.
 
-**The winter household.** At East Load Houses a runner called Hesh shares his father's soup with a friend who no longer remembers the shelter signals. Give the friend an accessible part in a rehearsal, build a route identifiable by touch or recruit a specific host at Westfold Court. A sledge that clears an empty stair can still block this family. Ask them to make the test on their terms.
+**The winter household.** At East Load Houses a runner called Ulfar shares his father's soup with a friend who no longer remembers the shelter signals. Give the friend an accessible part in a rehearsal, build a route identifiable by touch or recruit a specific host at Westfold Court. A sledge that clears an empty stair can still block this family. Ask them to make the test on their terms.
 
 **A wider struggle.** Before the second trial, a private granary offers a warm lower hall if it can reserve the first food deliveries. Compare what the hall holds under a genuine full load, and let families decide whether access tied to deliveries is acceptable. A willing network of three kitchen halls undermines the monopoly without any expedition into the mountains.
 
@@ -63,7 +63,7 @@ The dry porch gives onto a narrow covered stair or open sled track. Both reach t
 
 ## Clocks and news
 
-Skar needs host consent and a witnessed load count to get a formal drill. A week of actual preparation can produce a list, not beds. If weather remains mild, the scheduled trial can expose the problem without anyone freezing; shortages require real conditions. Teamsters tell actual winter news at the exchanges.
+Kadrum needs host consent and a witnessed load count to get a formal drill. A week of actual preparation can produce a list, not beds. If weather remains mild, the scheduled trial can expose the problem without anyone freezing; shortages require real conditions. Teamsters tell actual winter news at the exchanges.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,9 +71,9 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Distributed shelters give small households recognized hosting roles. A properly counted central plan speeds some trips and divides other families. If the proposal lapses, personal hosts can still make real arrangements. The rescue and the policy are independently resolvable.
 
-**Who can offer what.** Vel owns a set of used but sound runner irons and may give them for a named neighborhood shelter sled after a successful test. Ruv can open her own table. Nothing grants access to Iskora.
+**Who can offer what.** Ugroth owns a set of used but sound runner irons and may give them for a named neighborhood shelter sled after a successful test. Ysolda can open her own table. Nothing grants access to Iskora.
 
-**A reason to come back.** Ruv offers visiting rights at her table, Hesh an introduction to the children’s trail game. If V invests, title and actual spending require separate accepted terms. All stages fit the lower city.
+**A reason to come back.** Ysolda offers visiting rights at her table, Ulfar an introduction to the children’s trail game. If V invests, title and actual spending require separate accepted terms. All stages fit the lower city.
 
 ## Other adventures
 
@@ -126,25 +126,25 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Ruv keeps warm stones for cold hands at Westfold Court.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Ysolda keeps warm stones for cold hands at Westfold Court.
 
-**T02 · Decline both openings.** Leave Ruv Iren to pursue the named prerequisites in Clocks and news. Play The Herd Under Hunt Hall or The Sledge That Sings with its own cause.
+**T02 · Decline both openings.** Leave Ysolda Rekkar to pursue the named prerequisites in Clocks and news. Play The Herd Under Hunt Hall or The Sledge That Sings with its own cause.
 
 **T03 · Choose a different map pin.** Use Hunt Hall in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Vel Hask an alliance. Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
+**T04 · Find an unexpected ally.** Offer Ugroth Iceheel an alliance. Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Skar Ed, transport foreman. Counts loads aloud, never faces. Wants one chain of dispatch and privately fears a repeat of his father’s failed rescue. Has willing teamsters and one shed, cannot commandeer an inhabited hall. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Kadrum Snowmantle, transport foreman. Counts loads aloud, never faces. Wants one chain of dispatch and privately fears a repeat of his father’s failed rescue. Has willing teamsters and one shed, cannot commandeer an inhabited hall. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Ruv offers visiting rights at her table, Hesh an introduction to the children’s trail game. If V invests, title and actual spending require separate accepted terms. All stages fit the lower city.
+**T06 · Build a life here.** Ysolda offers visiting rights at her table, Ulfar an introduction to the children’s trail game. If V invests, title and actual spending require separate accepted terms. All stages fit the lower city.
 
 **T07 · Try an early solution.** A single central hall can work if its advocates surrender the fictitious places.
 
 **T08 · Lose a lead.** A scratched runner records the turning limit; the signed roster lists the same sledge as a shelter and a freighter; the hall keeper can fit real occupants to the supposed beds. Any one supplies a decisive, repeatable demonstration.
 
-**T09 · Leave for a season.** Skar needs host consent and a witnessed load count to get a formal drill. A week of actual preparation can produce a list, not beds. If weather remains mild, the scheduled trial can expose the problem without anyone freezing; shortages require real conditions. Teamsters tell actual winter news at the exchanges.
+**T09 · Leave for a season.** Kadrum needs host consent and a witnessed load count to get a formal drill. A week of actual preparation can produce a list, not beds. If weather remains mild, the scheduled trial can expose the problem without anyone freezing; shortages require real conditions. Teamsters tell actual winter news at the exchanges.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Race Down the Singing Stair with its own affected people and stakes; Vel owns a set of used but sound runner irons and may give them for a named neighborhood shelter sled after a successful test.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Race Down the Singing Stair with its own affected people and stakes; Ugroth owns a set of used but sound runner irons and may give them for a named neighborhood shelter sled after a successful test.
 
 **T11 · Take the obvious route.** Walk one volunteer family’s real route through Shelter Stairs. Follow the first fieldwork into the personal chapter “The winter household” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

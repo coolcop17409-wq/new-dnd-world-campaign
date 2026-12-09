@@ -10,11 +10,11 @@
 
 Harrowdelve is Kheldorn’s royal capital, built on opposite shelves of a chasm in the Ironspine. The crown receives petitioners high on the west bank. Across the gap, fortified clan halls command their own crews and watches. The people who keep the stone bridges sound make a city out of those separate holdings. Look at the edge of Bridge Market. Even when traders are pressed for room, porters leave a way through for rescue crews. Rope and hands wait on the eastern side, and neighbors prepare return meals on the west. Skirmishes with the Iron Dominion affect the frontier passes and outlying farms. In the capital their effects are felt at a family table where a displaced relative needs a place, or on the Royal Shelf where a household must decide whether to press its claim to an exposed holding. To inquire after kin, try Moradin’s Terrace or the rooms inside the southern wall. To take a heavy load across the city, ask first at the Ore Steps. The widest market street and the right freight road are not always the same.
 
-**An afternoon of ordinary life.** Torr teaches children a song for taking turns on a ladder. He also sings it over dominoes, to the great annoyance of everyone who knows what comes next.
+**An afternoon of ordinary life.** Magnus teaches children a song for taking turns on a ladder. He also sings it over dominoes, to the great annoyance of everyone who knows what comes next.
 
-**First opening · Torr Hem.** Torr puts an empty litter on a guest’s shoulder. “We can carry treasure over either span. See which takes a breathing dwarf.”
+**First opening · Magnus Brekke.** Magnus puts an empty litter on a guest’s shoulder. “We can carry treasure over either span. See which takes a breathing dwarf.”
 
-**Independent opening · Brenna Lode.** Brenna asks for someone on the opposite ledge to call when her plumb line stops moving. It never stops on both sides at once.
+**Independent opening · Torhild Ninefathom.** Torhild asks for someone on the opposite ledge to call when her plumb line stops moving. It never stops on both sides at once.
 
 ## What is really happening
 
@@ -22,17 +22,17 @@ The two sides of the chasm send opposite orders about an old relief span used wh
 
 ## People to play
 
-**Brenna Lode, clan surveyor.** Makes everyone chalk where they stood before they tell their story. Wants the west anchor freed. Owns the survey frame, needs consent to reach the east chamber and has no power to close the principal bridge.
+**Torhild Ninefathom, clan surveyor.** Makes everyone chalk where they stood before they tell their story. Wants the west anchor freed. Owns the survey frame, needs consent to reach the east chamber and has no power to close the principal bridge.
 
-**Torr Hem, rescue captain.** Stops arguments to count heads. Wants a route for people who cannot climb the upper stair. Commands a rescue team for a shift and can lend litters. Refuses to use casualties as proof.
+**Magnus Brekke, rescue captain.** Stops arguments to count heads. Wants a route for people who cannot climb the upper stair. Commands a rescue team for a shift and can lend litters. Refuses to use casualties as proof.
 
-**Uld Kar, salvage master.** Tests a stone with the back of a fingernail. Wants a private access grant for undertaking the risk. Has lifting crews and a storage lease. His own widowed sister lives on the threatened shelf; he will shelter her neighbors if asked plainly.
+**Bors Holmgard, salvage master.** Tests a stone with the back of a fingernail. Wants a private access grant for undertaking the risk. Has lifting crews and a storage lease. His own widowed sister lives on the threatened shelf; he will shelter her neighbors if asked plainly.
 
 ## Chapters
 
-**First fieldwork.** Rescue a worker from the sagging transfer deck or walk the rescue route carrying a loaded litter. Across the chasm, compare two plumb readings taken from independent shelves. The fault moves one anchor but not the other. Build a short local crossing, release the dangerous span, or recruit Uld under bounded terms; each saves different access.
+**First fieldwork.** Rescue a worker from the sagging transfer deck or walk the rescue route carrying a loaded litter. Across the chasm, compare two plumb readings taken from independent shelves. The fault moves one anchor but not the other. Build a short local crossing, release the dangerous span, or recruit Bors under bounded terms; each saves different access.
 
-**The house on the moving shelf.** At Roadkin Hall a miner’s widow, Ina, insists the line on every plan passes through her kitchen. Share a meal while levelmakers mark two walls, then ask which possessions she will entrust to outsiders. She has seen one doorway open itself despite no measurable movement on the opposite bank. Her home can be a temporary survey station only with her consent.
+**The house on the moving shelf.** At Roadkin Hall a miner’s widow, Bodil, insists the line on every plan passes through her kitchen. Share a meal while levelmakers mark two walls, then ask which possessions she will entrust to outsiders. She has seen one doorway open itself despite no measurable movement on the opposite bank. Her home can be a temporary survey station only with her consent.
 
 **A wider struggle.** A clan offers to house the stranded neighborhood if its rescue symbol is cut into the new crossing. Compare carrying litters in silence with the clan’s ceremonial procession. A maker has a workable smaller bridge that can be built in two separate shifts; timely help can win a crossing without a bargain over monuments. Actual labor and materials remain necessary.
 
@@ -61,7 +61,7 @@ Market entry divides into a sheltered survey balcony or the old span deck. Both 
 
 ## Clocks and news
 
-After an actual movement is measured Brenna can petition to close the relief span. Uld needs a lease and a workforce to monopolize the replacement; refusal leaves salvage unused. Torr can establish a limited carrying line with enough willing bearers. Actual shifts and returning teams carry news.
+After an actual movement is measured Torhild can petition to close the relief span. Bors needs a lease and a workforce to monopolize the replacement; refusal leaves salvage unused. Magnus can establish a limited carrying line with enough willing bearers. Actual shifts and returning teams carry news.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -69,7 +69,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 An independent rescue route gives the side of the chasm that maintained it a lasting voice. A private crossing can move people sooner but bind future access to negotiated terms. If the span is condemned before anyone crosses, accept that safety as a complete achievement.
 
-**Who can offer what.** Torr can train a helper in the rescue calls during real working shifts and lend a tagged litter for one rescue. Brenna can give her own duplicate bridge survey. No hold grants land or command.
+**Who can offer what.** Magnus can train a helper in the rescue calls during real working shifts and lend a tagged litter for one rescue. Torhild can give her own duplicate bridge survey. No hold grants land or command.
 
 **A reason to come back.** The rescue house can invite V to learn a call and show up for an actual voluntary shift. A friend can share a guest shelf; no one grants a clan vote or ownership of the chasm.
 
@@ -124,15 +124,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Torr teaches children a song for taking turns on a ladder.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Magnus teaches children a song for taking turns on a ladder.
 
-**T02 · Decline both openings.** Leave Torr Hem to pursue the named prerequisites in Clocks and news. Play The Meal Beneath the Bridge or A Table Across the Gap with its own cause.
+**T02 · Decline both openings.** Leave Magnus Brekke to pursue the named prerequisites in Clocks and news. Play The Meal Beneath the Bridge or A Table Across the Gap with its own cause.
 
 **T03 · Choose a different map pin.** Use South Bins in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Uld Kar an alliance. Tests a stone with the back of a fingernail. Wants a private access grant for undertaking the risk. Has lifting crews and a storage lease. His own widowed sister lives on the threatened shelf; he will shelter her neighbors if asked plainly.
+**T04 · Find an unexpected ally.** Offer Bors Holmgard an alliance. Tests a stone with the back of a fingernail. Wants a private access grant for undertaking the risk. Has lifting crews and a storage lease. His own widowed sister lives on the threatened shelf; he will shelter her neighbors if asked plainly.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Brenna Lode, clan surveyor. Makes everyone chalk where they stood before they tell their story. Wants the west anchor freed. Owns the survey frame, needs consent to reach the east chamber and has no power to close the principal bridge. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Torhild Ninefathom, clan surveyor. Makes everyone chalk where they stood before they tell their story. Wants the west anchor freed. Owns the survey frame, needs consent to reach the east chamber and has no power to close the principal bridge. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** The rescue house can invite V to learn a call and show up for an actual voluntary shift. A friend can share a guest shelf; no one grants a clan vote or ownership of the chasm.
 
@@ -140,9 +140,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** The survey frame shows displacement; an east-side rescuer saw a stair move while the opposite ledge stayed still; two dated stone pads at the exchange no longer fit their fitting rod. No clue requires standing under the span.
 
-**T09 · Leave for a season.** After an actual movement is measured Brenna can petition to close the relief span. Uld needs a lease and a workforce to monopolize the replacement; refusal leaves salvage unused. Torr can establish a limited carrying line with enough willing bearers. Actual shifts and returning teams carry news.
+**T09 · Leave for a season.** After an actual movement is measured Torhild can petition to close the relief span. Bors needs a lease and a workforce to monopolize the replacement; refusal leaves salvage unused. Magnus can establish a limited carrying line with enough willing bearers. Actual shifts and returning teams carry news.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Return Hall Duel with its own affected people and stakes; Torr can train a helper in the rescue calls during real working shifts and lend a tagged litter for one rescue.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Return Hall Duel with its own affected people and stakes; Magnus can train a helper in the rescue calls during real working shifts and lend a tagged litter for one rescue.
 
 **T11 · Take the obvious route.** Rescue a worker from the sagging transfer deck or walk the rescue route carrying a loaded litter. Follow the first fieldwork into the personal chapter “The house on the moving shelf” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

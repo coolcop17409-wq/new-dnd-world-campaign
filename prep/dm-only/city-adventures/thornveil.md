@@ -12,11 +12,11 @@ Thornveil is a dragonborn city-state in a watered pocket of the foothills on Nam
 
 Thornveil also lives by what it can learn. House Sareth receives correspondence and controls formal audiences. House Namaris brings scholars into contact with envoys and merchants who can check a story against experience beyond the ridges. House Velkhar supervises access to the prison of Sythrava, the green Great Wyrm, in the enclosure northeast of town. For a traveller with a message, the steps at Petition Court are the obvious destination. For someone with a question about whether an account is true, the conversations at Scholars’ Close offer another starting point.
 
-**An afternoon of ordinary life.** Thornveil readers challenge each other to tell a complete story in the time it takes to peel a pear. Tesh usually wins by eating the evidence.
+**An afternoon of ordinary life.** Thornveil readers challenge each other to tell a complete story in the time it takes to peel a pear. Bastun usually wins by eating the evidence.
 
-**First opening · Urel Nim.** Urel holds a dry cup under a stream with water plainly running above it. “Come back after the orchard gate changes. Bring the same cup.”
+**First opening · Oshai Telhun.** Oshai holds a dry cup under a stream with water plainly running above it. “Come back after the orchard gate changes. Bring the same cup.”
 
-**Independent opening · Tesh Varn.** Tesh invites a guest to time a release beside his own tree while a public reader recites the contrary schedule.
+**Independent opening · Bastun Kabir.** Bastun invites a guest to time a release beside his own tree while a public reader recites the contrary schedule.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ Three delegations offer incompatible accounts of which terrace receives the firs
 
 ## People to play
 
-**Sera Nesh, a public reader.** Starts every claim with the name of a witness except her own. Wants a permanent chair hearing water testimony. Has copies, petitioners and a dated model. Needs actual witnesses to make the hearing stand.
+**Tamzura Azem, a public reader.** Starts every claim with the name of a witness except her own. Wants a permanent chair hearing water testimony. Has copies, petitioners and a dated model. Needs actual witnesses to make the hearing stand.
 
-**Tesh Varn, orchard keeper.** Can peel a pear in one strip. Wants water at fruit set, including for poorer trees outside his household plot. Controls his own gate. Will open it for a timed trial but not while a child is down-channel.
+**Bastun Kabir, orchard keeper.** Can peel a pear in one strip. Wants water at fruit set, including for poorer trees outside his household plot. Controls his own gate. Will open it for a timed trial but not while a child is down-channel.
 
-**Urel Nim, harbor dipper.** Hears an empty vessel by the echo. Wants enough usable water for the people sleeping near the harbor. Can gather crews at different hours; has never been admitted to the prison and knows nothing of its arrangements.
+**Oshai Telhun, harbor dipper.** Hears an empty vessel by the echo. Wants enough usable water for the people sleeping near the harbor. Can gather crews at different hours; has never been admitted to the prison and knows nothing of its arrangements.
 
 ## Chapters
 
@@ -36,7 +36,7 @@ Three delegations offer incompatible accounts of which terrace receives the firs
 
 **An orchard carried in bowls.** Families send single water bowls to the market well so the advocates can see what a reserve really means. A boat owner tips his bowl into a sick neighbor’s tree. Does that become precedent, generosity or evidence against his crew? Witnesses can tour the orchard with the harbor dippers or watch a release from two places at once. Each must decide what they actually saw.
 
-**A wider struggle.** A merchant sells replicas of the flawed reader’s model to visiting envoys. An envoy named Keshe will send a correction on her actual next sailing if shown a witnessed test. She may prefer a simpler policy than the one the households agree. Give her access to the lower dippers without converting their testimony into a prison negotiation.
+**A wider struggle.** A merchant sells replicas of the flawed reader’s model to visiting envoys. An envoy named Damayra will send a correction on her actual next sailing if shown a witnessed test. She may prefer a simpler policy than the one the households agree. Give her access to the lower dippers without converting their testimony into a prison negotiation.
 
 **A choice the city will remember.** A reed choir needs a steady current to play the music for a burial, precisely when an orchard keeper has a claim to water. The mourners will shorten their song if they can hear the last note together. Take the dispute into the cistern, arrange smaller releases in two places, or accept the cost of a dry performance. One local use of water can change through friendship before public control of the gates changes hands.
 
@@ -63,17 +63,17 @@ The measuring lip splits toward a high inspection gallery and a lower dry feeder
 
 ## Clocks and news
 
-A reading becomes an allocation only after affected water users attend and those controlling the gates agree. Sera can convene a hearing after a full cycle of observations. An empty harbor vessel may win sympathy but is no proof of cause. Witnesses or visiting traders carry any actual ruling.
+A reading becomes an allocation only after affected water users attend and those controlling the gates agree. Tamzura can convene a hearing after a full cycle of observations. An empty harbor vessel may win sympathy but is no proof of cause. Witnesses or visiting traders carry any actual ruling.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
 ## Legacy and return
 
-A reserve favors the harbor during drought; rotation gives orchard households predictability; leaving the gates independent makes consent matter at each shortfall. Exposing the omission can end Sera’s ambitions without settling the distribution or discrediting genuine witnesses.
+A reserve favors the harbor during drought; rotation gives orchard households predictability; leaving the gates independent makes consent matter at each shortfall. Exposing the omission can end Tamzura’s ambitions without settling the distribution or discrediting genuine witnesses.
 
-**Who can offer what.** Tesh can give a graft from his own tree and teach its care. Urel can arrange an introduction to a willing harbor crew. A water allotment requires the actual affected users; the city owns no automatic right to others’ trees.
+**Who can offer what.** Bastun can give a graft from his own tree and teach its care. Oshai can arrange an introduction to a willing harbor crew. A water allotment requires the actual affected users; the city owns no automatic right to others’ trees.
 
-**A reason to come back.** Tesh can invite a returning guest to help graft a tree. Sera can open a public reading table on days she hosts. Neither speaks for the custodians of Sythrava.
+**A reason to come back.** Bastun can invite a returning guest to help graft a tree. Tamzura can open a public reading table on days she hosts. Neither speaks for the custodians of Sythrava.
 
 ## Other adventures
 
@@ -103,9 +103,9 @@ At Petitioners’ Square two sisters arrive in the same traveling cloak. One ask
 
 ### The Orchard Behind the Veil
 
-**Whose city is this?** At Pear Court a young keeper, Eshel, opens the first fruit of her inheritance and finds a ceramic name-token sealed in its old graft. Three orchard families used trees as a private memorial during a period of grief. Reader Vanna wants the surviving trees declared sacred. Ferrier Uzh hopes to take the stories to another shore. One surviving family wants its name to stay in the tree.
+**Whose city is this?** At Pear Court a young keeper, Rohana, opens the first fruit of her inheritance and finds a ceramic name-token sealed in its old graft. Three orchard families used trees as a private memorial during a period of grief. Reader Belkira wants the surviving trees declared sacred. Ferrier Kuzan hopes to take the stories to another shore. One surviving family wants its name to stay in the tree.
 
-**Rival actions, evidence and news.** Vanna needs two consenting households to put the proposition to her own readers. Uzh needs a vessel, assent to carry any testimony, and a real departure. A maker’s stamp can identify the pottery, a pruned branch shows the old incision, and an elder remembers burying a blank token. An unmarked name is never evidence of disloyalty.
+**Rival actions, evidence and news.** Belkira needs two consenting households to put the proposition to her own readers. Kuzan needs a vessel, assent to carry any testimony, and a real departure. A maker’s stamp can identify the pottery, a pruned branch shows the old incision, and an elder remembers burying a blank token. An unmarked name is never evidence of disloyalty.
 
 **A third keyed site.** The Splayed Tree House stands inside a producing orchard near Old Orchard Lane. A 20-foot packing aisle and a 15-foot ladder reach two faces of the ancient graft. A roof brace is bearing the weight of a split limb. Lower the limb onto a waiting cart before lifting the brace, climb the sound trellis to see through the gap, or leave every token in place. The tree need not die for anyone to remember.
 
@@ -140,23 +140,23 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Thornveil readers challenge each other to tell a complete story in the time it takes to peel a pear.
 
-**T02 · Decline both openings.** Leave Urel Nim to pursue the named prerequisites in Clocks and news. Play The Library of Green Shadows or A Reader in the Rain with its own cause.
+**T02 · Decline both openings.** Leave Oshai Telhun to pursue the named prerequisites in Clocks and news. Play The Library of Green Shadows or A Reader in the Rain with its own cause.
 
 **T03 · Choose a different map pin.** Use Pear Court in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Urel Nim an alliance. Hears an empty vessel by the echo. Wants enough usable water for the people sleeping near the harbor. Can gather crews at different hours; has never been admitted to the prison and knows nothing of its arrangements.
+**T04 · Find an unexpected ally.** Offer Oshai Telhun an alliance. Hears an empty vessel by the echo. Wants enough usable water for the people sleeping near the harbor. Can gather crews at different hours; has never been admitted to the prison and knows nothing of its arrangements.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Sera Nesh, a public reader. Starts every claim with the name of a witness except her own. Wants a permanent chair hearing water testimony. Has copies, petitioners and a dated model. Needs actual witnesses to make the hearing stand. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Tamzura Azem, a public reader. Starts every claim with the name of a witness except her own. Wants a permanent chair hearing water testimony. Has copies, petitioners and a dated model. Needs actual witnesses to make the hearing stand. Apply Clocks and news before others learn of any confrontation.
 
-**T06 · Build a life here.** Tesh can invite a returning guest to help graft a tree. Sera can open a public reading table on days she hosts. Neither speaks for the custodians of Sythrava.
+**T06 · Build a life here.** Bastun can invite a returning guest to help graft a tree. Tamzura can open a public reading table on days she hosts. Neither speaks for the custodians of Sythrava.
 
 **T07 · Try an early solution.** A decisive full-day test grants the truth immediately; agreeing how to distribute scarcity is a separate choice.
 
 **T08 · Lose a lead.** Old Orchard Lane has the fresh cut; the harbor dippers’ tally shows a delay that reverses with the watch; an apprentice can reconstruct the discarded turning tile from library tracings. None requires a statement from a dragon.
 
-**T09 · Leave for a season.** A reading becomes an allocation only after affected water users attend and those controlling the gates agree. Sera can convene a hearing after a full cycle of observations. An empty harbor vessel may win sympathy but is no proof of cause. Witnesses or visiting traders carry any actual ruling. If those prerequisites fail, the independent conflict has its own clock. Vanna needs two consenting households to put the proposition to her own readers. Uzh needs a vessel, assent to carry any testimony, and a real departure. A maker’s stamp can identify the pottery, a pruned branch shows the old incision, and an elder remembers burying a blank token. An unmarked name is never evidence of disloyalty.
+**T09 · Leave for a season.** A reading becomes an allocation only after affected water users attend and those controlling the gates agree. Tamzura can convene a hearing after a full cycle of observations. An empty harbor vessel may win sympathy but is no proof of cause. Witnesses or visiting traders carry any actual ruling. If those prerequisites fail, the independent conflict has its own clock. Belkira needs two consenting households to put the proposition to her own readers. Kuzan needs a vessel, assent to carry any testimony, and a real departure. A maker’s stamp can identify the pottery, a pruned branch shows the old incision, and an elder remembers burying a blank token. An unmarked name is never evidence of disloyalty.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open An Audience for the Wrong Sister with its own affected people and stakes; Tesh can give a graft from his own tree and teach its care.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open An Audience for the Wrong Sister with its own affected people and stakes; Bastun can give a graft from his own tree and teach its care.
 
 **T11 · Take the obvious route.** Follow a measured release through the orchard or stay at the lower cistern through a whole change of watch. Follow the first fieldwork into the personal chapter “An orchard carried in bowls” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

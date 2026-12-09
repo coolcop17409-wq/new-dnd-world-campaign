@@ -12,11 +12,11 @@ Waymeet is the assembly town of the Unbarred March, a frontier republic whose fo
 
 The March has several places to take up such a matter. The assembly hears grievances in the long hall just off the roads. At a watch supper the person who saw a blocked lane may be sitting across from the neighbors who use it every morning. On a raising day the same families gather at the green, fit a frame in the communal yard and carry the pieces out to the site. Through traffic has brought the town together often enough for those public spaces to earn their keep between meetings.
 
-**An afternoon of ordinary life.** Jory offers a stool at the framing floor to anyone willing to whittle a crooked toy straight. The crooked ones go to a child who insists they travel faster.
+**An afternoon of ordinary life.** Watson offers a stool at the framing floor to anyone willing to whittle a crooked toy straight. The crooked ones go to a child who insists they travel faster.
 
-**First opening · Jory Kett.** Jory asks a guest to carry a folding fair frame across a lane. The frame fits the old sockets perfectly, a full yard inside a private kitchen.
+**First opening · Watson Halberd.** Watson asks a guest to carry a folding fair frame across a lane. The frame fits the old sockets perfectly, a full yard inside a private kitchen.
 
-**Independent opening · Rella Dain.** Rella has a garden gate that opens onto the middle of an advertised public way. She would like someone to walk the route with a laden cart before the fair.
+**Independent opening · Sybil Hext.** Sybil has a garden gate that opens onto the middle of an advertised public way. She would like someone to walk the route with a laden cart before the fair.
 
 ## What is really happening
 
@@ -24,11 +24,11 @@ A traveling fair opens to find its main road replaced by a fence of occupied hom
 
 ## People to play
 
-**Jory Kett, framing master.** Sets a plumb line down before joining an argument. Wants a straight common way and fears shaming the families who bought frames from him. Has joints and numbered timbers, no land title.
+**Watson Halberd, framing master.** Sets a plumb line down before joining an argument. Wants a straight common way and fears shaming the families who bought frames from him. Has joints and numbered timbers, no land title.
 
-**Rella Dain, kitchen plot holder.** Places the smallest chair at the head of her table. Wants her children’s house and the public path both respected. Knows the position of one former frame and can host a market supper. Refuses to speak for absent travelers.
+**Sybil Hext, kitchen plot holder.** Places the smallest chair at the head of her table. Wants her children’s house and the public path both respected. Knows the position of one former frame and can host a market supper. Refuses to speak for absent travelers.
 
-**Amon Veld, land agent.** Compliments people on knowing the worth of their labor. Wants rent on fair days; owns four actual frames, not the charter. Will exchange a frame for a real lease elsewhere if its owner agrees.
+**Prosper Monton, land agent.** Compliments people on knowing the worth of their labor. Wants rent on fair days; owns four actual frames, not the charter. Will exchange a frame for a real lease elsewhere if its owner agrees.
 
 ## Chapters
 
@@ -38,7 +38,7 @@ A traveling fair opens to find its main road replaced by a fence of occupied hom
 
 **A wider struggle.** On the next genuine market day, an elderly grower slowly drives the road everyone claimed open. Walk beside her and let her set the pace. A narrow but legal corridor may still exclude the very wagons that built the fair. Demonstrating a workable alternative can change the assembly’s vote, but no certificate moves a fence without its owners or lawful authority.
 
-**A choice the city will remember.** An old fair couple’s last dance crosses the floor now standing inside Rella’s kitchen. They have spent years learning it together and will not perform a shortened version. Move the boards back for an afternoon, ask the household to invite them in, or help the fair learn a new figure. The road’s future need not depend on this dance; whose threshold the dancers cross will stay in the neighbors’ memories.
+**A choice the city will remember.** An old fair couple’s last dance crosses the floor now standing inside Sybil’s kitchen. They have spent years learning it together and will not perform a shortened version. Move the boards back for an afternoon, ask the household to invite them in, or help the fair learn a new figure. The road’s future need not depend on this dance; whose threshold the dancers cross will stay in the neighbors’ memories.
 
 **The decisive undertaking.** At market opening choose between moving the fair stalls, reconstructing the older route or demonstrating a public claim before the assembly. A fair held successfully through an independently secured corridor is a genuine victory even if title remains contested.
 
@@ -63,7 +63,7 @@ A stable porch and a low brook culvert lead to a sunken court under a redundant 
 
 ## Clocks and news
 
-Amon needs all intervening frame owners and fair organizers to accept his terms before he can collect. One refused frame breaks the chain. Jory can demonstrate a move only after an owner agrees and a dry working day occurs. Caravans take the settled practice beyond town.
+Prosper needs all intervening frame owners and fair organizers to accept his terms before he can collect. One refused frame breaks the chain. Watson can demonstrate a move only after an owner agrees and a dry working day occurs. Caravans take the settled practice beyond town.
 
 Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 One permanently agreed corridor protects travel; a seasonal frame-moving custom preserves flexible homes; an expensive alternative benefits the agent while leaving other routes open to future negotiation. The charter’s broader meaning remains in the polity’s hands.
 
-**Who can offer what.** Jory can grant a supervised shift on his own framing floor and give a helper a set of his own joint pegs. Rella can open her gate for a particular trial. Both may refuse permanent rights or undisclosed commercial use.
+**Who can offer what.** Watson can grant a supervised shift on his own framing floor and give a helper a set of his own joint pegs. Sybil can open her gate for a particular trial. Both may refuse permanent rights or undisclosed commercial use.
 
 **A reason to come back.** The kitchen-plot household can host a guest for the fair. A lasting claim to a stall, rent or land needs the owner and real agreed terms. An open route remains a public gain after the last curtain.
 
@@ -103,13 +103,13 @@ Children build a little market in the framing yard and charge tolls in stones. W
 
 ### The Unfinished Mile
 
-**Whose city is this?** At the Caravan Yard, mapmaker Asta has drawn a mile of road that her dying father walked every morning but that no complete stranger can reproduce. Watch veteran Pel recognizes a patrol circuit; widow Renn recognizes a series of private calls on isolated neighbors. They both want the map and neither owns the people it names. A new carrier guild wants to sell guided walks before the next fair.
+**Whose city is this?** At the Caravan Yard, mapmaker Meridian has drawn a mile of road that her dying father walked every morning but that no complete stranger can reproduce. Watch veteran Alphonse recognizes a patrol circuit; widow Blanche recognizes a series of private calls on isolated neighbors. They both want the map and neither owns the people it names. A new carrier guild wants to sell guided walks before the next fair.
 
-**Rival actions, evidence and news.** If four households consent, Asta can publish an anonymous loop. Pel can only show patrol sections actually public; Renn can convene a supper even if the loop never opens. A worn shoe, the changing height of a garden bell and recorded bread deliveries establish different segments. A traveling guide can repeat only the route that person has actually walked.
+**Rival actions, evidence and news.** If four households consent, Meridian can publish an anonymous loop. Alphonse can only show patrol sections actually public; Blanche can convene a supper even if the loop never opens. A worn shoe, the changing height of a garden bell and recorded bread deliveries establish different segments. A traveling guide can repeat only the route that person has actually walked.
 
 **A third keyed site.** The Bell Loft beside Brook Road Stables has a 30-foot outer stair and a 15-foot hay ramp to the same gallery. Four bell pulls cross a roof hatch; one rings a private kitchen. Trace them visibly from the loft, post someone at each consenting door, or leave a cord unidentified. An unused loft door exits onto the yard, avoiding the private threshold entirely.
 
-**Settlement and a later visit.** Print a public mile, keep a private visiting circle or let each home name just one neighbor. A fair road from the principal adventure may cross a single stretch by permission. Asta wants company walking the mile once before anything is sold. That journey can be the whole evening.
+**Settlement and a later visit.** Print a public mile, keep a private visiting circle or let each home name just one neighbor. A fair road from the principal adventure may cross a single stretch by permission. Meridian wants company walking the mile once before anything is sold. That journey can be the whole evening.
 
 ## One unplanned stop
 
@@ -138,15 +138,15 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
 
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Jory offers a stool at the framing floor to anyone willing to whittle a crooked toy straight.
+**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Watson offers a stool at the framing floor to anyone willing to whittle a crooked toy straight.
 
-**T02 · Decline both openings.** Leave Jory Kett to pursue the named prerequisites in Clocks and news. Play The Festival at the End of the Brook or The Green Oak Promise with its own cause.
+**T02 · Decline both openings.** Leave Watson Halberd to pursue the named prerequisites in Clocks and news. Play The Festival at the End of the Brook or The Green Oak Promise with its own cause.
 
 **T03 · Choose a different map pin.** Use Waymeet Market in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Amon Veld an alliance. Compliments people on knowing the worth of their labor. Wants rent on fair days; owns four actual frames, not the charter. Will exchange a frame for a real lease elsewhere if its owner agrees.
+**T04 · Find an unexpected ally.** Offer Prosper Monton an alliance. Compliments people on knowing the worth of their labor. Wants rent on fair days; owns four actual frames, not the charter. Will exchange a frame for a real lease elsewhere if its owner agrees.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Jory Kett, framing master. Sets a plumb line down before joining an argument. Wants a straight common way and fears shaming the families who bought frames from him. Has joints and numbered timbers, no land title. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Watson Halberd, framing master. Sets a plumb line down before joining an argument. Wants a straight common way and fears shaming the families who bought frames from him. Has joints and numbered timbers, no land title. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** The kitchen-plot household can host a guest for the fair. A lasting claim to a stall, rent or land needs the owner and real agreed terms. An open route remains a public gain after the last curtain.
 
@@ -154,9 +154,9 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T08 · Lose a lead.** A continuous peg line survives under the newer stalls; a market elder remembers the Brook Road turn before the last flood; the frame maker’s matching numerals fit the older corner posts. Each establishes movement without invalidating household tenure.
 
-**T09 · Leave for a season.** Amon needs all intervening frame owners and fair organizers to accept his terms before he can collect. One refused frame breaks the chain. Jory can demonstrate a move only after an owner agrees and a dry working day occurs. Caravans take the settled practice beyond town. If those prerequisites fail, the independent conflict has its own clock. If four households consent, Asta can publish an anonymous loop. Pel can only show patrol sections actually public; Renn can convene a supper even if the loop never opens. A worn shoe, the changing height of a garden bell and recorded bread deliveries establish different segments. A traveling guide can repeat only the route that person has actually walked.
+**T09 · Leave for a season.** Prosper needs all intervening frame owners and fair organizers to accept his terms before he can collect. One refused frame breaks the chain. Watson can demonstrate a move only after an owner agrees and a dry working day occurs. Caravans take the settled practice beyond town. If those prerequisites fail, the independent conflict has its own clock. If four households consent, Meridian can publish an anonymous loop. Alphonse can only show patrol sections actually public; Blanche can convene a supper even if the loop never opens. A worn shoe, the changing height of a garden bell and recorded bread deliveries establish different segments. A traveling guide can repeat only the route that person has actually walked.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Roadside Parliament of Children with its own affected people and stakes; Jory can grant a supervised shift on his own framing floor and give a helper a set of his own joint pegs.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Roadside Parliament of Children with its own affected people and stakes; Watson can grant a supervised shift on his own framing floor and give a helper a set of his own joint pegs.
 
 **T11 · Take the obvious route.** Trace the old sockets along the boundary walk or demonstrate how a frame moves at the communal floor. Follow the first fieldwork into the personal chapter “The wandering theater comes home” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 
