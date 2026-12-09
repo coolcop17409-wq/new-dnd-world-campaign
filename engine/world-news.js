@@ -52,7 +52,7 @@
     for(const scene of entry.quest_delivery.scenes){
       const additions=[...closures.values()].filter(c=>c.scene===scene.event);
       for(const c of additions){req(!state.pending.some(p=>p.closure===c.closure)&&!state.delivered.some(p=>p.closures.includes(c.closure)),"Repeated quest closure news obligation");state.pending.push({closure:c.closure,arc:c.arc,day:c.day})}
-      const triggers=scene.triggers||[],r=rows.get(scene.event),eligible=state.pending.length&&(additions.length||triggers.some(t=>["arrival","return","planning","rest","npc"].includes(t))&&scene.focus==="open");
+      const triggers=scene.triggers||[],r=rows.get(scene.event),eligible=state.pending.length&&(additions.length||triggers.some(t=>["arrival","return","planning","rest"].includes(t))&&scene.focus==="open");
       if(!eligible&&!r)continue;
       req(r&&state.pending.length&&events.has(scene.event),"Quest completion/next compatible scene requires news review");
       used.add(scene.event);

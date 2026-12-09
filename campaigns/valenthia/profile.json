@@ -48,5 +48,9 @@
   ],
   "recovery_root": "automation/recovery/chunks",
   "active_recovery": "automation/recovery/active.json",
-  "boundary_root": "automation/recovery/boundaries"
+  "boundary_root": "automation/recovery/boundaries",
+  "news_catalog": "prep/dm-only/quest-delivery/arcs.csv",
+  "news_channels": "prep/dm-only/quest-delivery/news-channels.csv",
+  "boundary_index": "automation/recovery/boundary-index.json",
+  "history_page_size": 64
 }

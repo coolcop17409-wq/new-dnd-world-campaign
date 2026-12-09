@@ -7,7 +7,7 @@
   req(obj(profile)&&profile.schema_version===1&&id(profile.campaign_id)&&id(profile.player_id)&&Array.isArray(profile.required_actor_ids)&&profile.required_actor_ids.includes(profile.player_id)&&new Set(profile.required_actor_ids).size===profile.required_actor_ids.length&&profile.required_actor_ids.every(id)&&nn(profile.rest_progress_limit)&&profile.rest_progress_limit>0,"Invalid campaign profile");
   profile=clone(profile);
   const pathOK=p=>typeof p==="string"&&p.length>0&&!p.startsWith("/")&&!p.includes("\\")&&!p.split("/").some(x=>x==="."||x==="..");
-  req([profile.live_root,profile.activation_path,profile.owner_checkpoint,profile.recovery_root,profile.active_recovery,profile.boundary_root,...profile.scheme_paths,...profile.context_paths,...profile.owner_prefixes].every(pathOK),"Invalid campaign source routing");
+  req([profile.live_root,profile.activation_path,profile.owner_checkpoint,profile.recovery_root,profile.active_recovery,profile.boundary_root,profile.news_catalog,profile.news_channels,profile.boundary_index,...profile.scheme_paths,...profile.context_paths,...profile.owner_prefixes].every(pathOK),"Invalid campaign source routing");
   const root=profile.live_root,headPath=root+"/current.json",historyPath=root+"/history-index.json",activationPath=profile.activation_path;
   const schemePaths=profile.scheme_paths,prefixes=profile.owner_prefixes;
   const ownerPath=p=>typeof p==="string"&&prefixes.some(x=>p.startsWith(x))&&!p.includes("\\")&&!p.split("/").some(x=>x===".."||x==="."||!x);

@@ -1,4 +1,4 @@
-(function createLiveWriter(P,R,A,W){
+(function createLiveWriter(P,R,A,W,I,C){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -6,7 +6,8 @@
     const ref=await transport.readRef(branch),tree=await transport.readTree(ref);
     req(hex(ref)&&tree&&hex(tree.sha)&&tree.files,"Exact branch tree required");
     async function read(path){const f=await transport.readFile(path,ref);req(f&&f.sha===tree.files[path]&&typeof f.content==="string","Pinned file mismatch "+path);return f}
-    const activation=JSON.parse((await read(P.activationPath)).content),h=JSON.parse((await read(P.headPath)).content);
+    const [actFile,headFile,historyFile]=await Promise.all([read(P.activationPath),read(P.headPath),includeHistory?read(P.historyPath):Promise.resolve(null)]);
+    const activation=JSON.parse(actFile.content),h=JSON.parse(headFile.content);
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
     req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
@@ -14,7 +15,7 @@
       req(activation.profile_blob===tree.files[activation.profile_path],"Campaign profile pin changed");
       req(eq(JSON.parse((await read(activation.profile_path)).content),P.profile),"Campaign profile differs from trusted connector");
     }
-    const history=includeHistory?JSON.parse((await read(P.historyPath)).content):null;
+    const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     return {ref,tree,read,activation,head:h,history};
   }
@@ -61,6 +62,12 @@
         if(c.outcome==="reused"){const p=c.source.split("#")[0];if(!context.evidence_files[p])context.evidence_files[p]=await b.read(p)}
       }
     }
+    const reports=(entry.runtime_v2?.news_review||[]).filter(r=>r.outcome==="delivered").map(r=>r.report);
+    if(reports.length){
+      context.news_catalog=await b.read(P.profile.news_catalog);
+      const paths=[...new Set(reports.map(n=>n?.source_path).filter(Boolean))].filter(p=>!context.evidence_files[p]);
+      for(const p of paths)context.evidence_files[p]=await b.read(p);
+    }
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
     const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
@@ -68,8 +75,7 @@
     const tree=await transport.createTree(b.tree.sha,elements);
     const commit=await transport.createCommit(b.ref,tree,(h.mode==="fixture"?"SYNTHETIC ONLY: ":"Accepted play: ")+entry.request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Ref rejected: inspect exact prior outcome before any retry");
-    const published=await transport.readTree(commit);
-    const [original,headFile]=await Promise.all([transport.readFile(path,commit),transport.readFile(P.headPath,commit)]);
+    const [published,original,headFile]=await Promise.all([transport.readTree(commit),transport.readFile(path,commit),transport.readFile(P.headPath,commit)]);
     req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),plan.head),"Atomic transaction readback mismatch");
     req(eq(P.fingerprint(published.files),plan.head.recovery),"Published recovery index mismatch");
     // Later unrelated maintenance commits do not invalidate the already verified durable turn.
@@ -82,19 +88,45 @@
     const pending=P.pending(b.head,m[1]);if(!pending.length)return {status:"already_projected"};
     const boundary=P.boundary(b.head,m[1],request_id,reason),path=(P.profile.boundary_root+"/")+request_id+".json";
     if(Object.hasOwn(b.tree.files,path)){const f=await b.read(path);req(eq(JSON.parse(f.content),boundary),"Conflicting immutable boundary");return {status:"durable",path,commit:b.ref}}
-    // An existing boundary with any of this pending prefix prevents duplicate submission.
-    for(const p of Object.keys(b.tree.files).filter(p=>p.startsWith((P.profile.boundary_root+"/"))&&p.endsWith(".json"))){
-      const f=JSON.parse((await b.read(p)).content);
-      if(f.source_checkpoint===boundary.source_checkpoint&&f.records.some(r=>pending.some(t=>t.path===r.path)))return {status:"earlier_boundary_exists",path:p};
+    // Reuse only an exact boundary-inventory index; rebuild from immutable originals on drift.
+    let index=null;
+    if(Object.hasOwn(b.tree.files,P.profile.boundary_index)){index=JSON.parse((await b.read(P.profile.boundary_index)).content)}
+    if(!I.valid(index,b.tree.files,P.profile)){
+      const paths=Object.keys(I.pins(b.tree.files,P.profile)),files={};
+      for(const p of paths)files[p]=await b.read(p);
+      index=I.build(files,b.tree.files,P.profile);
     }
-    const content=P.json(boundary),tree=await transport.createTree(b.tree.sha,[{path,mode:"100644",type:"blob",content}]),commit=await transport.createCommit(b.ref,tree,"Queue existing accepted projection "+request_id);
+    const prior=I.overlap(index,boundary,pending);
+    if(prior)return {status:"earlier_boundary_exists",path:prior.path};
+    const content=P.json(boundary),indexContent=P.json(I.append(index,path,boundary,transport.hashBlob(content)));
+    const tree=await transport.createTree(b.tree.sha,[{path,mode:"100644",type:"blob",content},{path:P.profile.boundary_index,mode:"100644",type:"blob",content:indexContent}]),commit=await transport.createCommit(b.ref,tree,"Queue existing accepted projection "+request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Boundary ref rejected");
-    const f=await transport.readFile(path,commit);req(f.content===content,"Boundary readback mismatch");
+    const [f,idx]=await Promise.all([transport.readFile(path,commit),transport.readFile(P.profile.boundary_index,commit)]);req(f.content===content&&idx.content===indexContent,"Boundary/index readback mismatch");
     return {status:"durable",path,commit};
+  }
+  async function projectionStatus(transport,branch){
+    const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    return {ref:b.ref,revision:b.head.revision,checkpoint:b.head.checkpoint,owner_checkpoint:m[1],...I.pendingPlan(b.head,P.pending(b.head,m[1]))};
+  }
+  async function historyPage(transport,branch,after=0,limit=P.profile.history_page_size){
+    const b=await base(transport,branch,false);return I.historyPage(b.head,after,limit,P.profile.history_page_size);
+  }
+  async function planHistorySegments(transport,branch){
+    const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    return I.segmentPlan(b.head,m[1],P.profile.history_page_size);
+  }
+  async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
+    const b=await base(transport,branch,false),h=b.head;
+    req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
+    req(Array.isArray(regions)&&regions.every(s=>typeof s==="string"&&s.length),"Actual regional scope required");
+    const [channels,catalog]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog)]);
+    const major=new Set(A.csv(catalog.content).filter(a=>a.scale==="major").map(a=>a.id));
+    const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)||x==="any-connected-settlement"));
+    return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
   }
   async function commitTurnHot(transport,branch,entry){
     const {head,...receipt}=await commitTurn(transport,branch,entry);
-    return {...receipt,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length};
+    return {...receipt,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,commitTurn,commitTurnHot,queueBoundary};
+  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,composeTurn:C.compose};
 })
