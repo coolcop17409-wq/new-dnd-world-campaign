@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=ATLAS-SOURCES-PR63-20261209 | owner=opened-pr63-ce4faad8 | claimed_UTC=2026-12-09T20:27:22.960Z | expires_UTC=2026-12-09T20:42:22.960Z | scope=atlas master source links and Site release | recovery=automation/jobs/results/JOB-SCHEDULED-ATLAS-20261209.json
+CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-SOURCES-PR63-20261209 | released_UTC=2026-12-09T20:31:10.861Z | recovery=automation/jobs/results/JOB-SCHEDULED-ATLAS-20261209.json
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.

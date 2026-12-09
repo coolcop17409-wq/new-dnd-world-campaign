@@ -5,18 +5,19 @@
   "mode": "scheduled",
   "pr_number": 63,
   "request_sha": "a5c8e4f7b43331f3b00476108429fbd1da95e465",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr63-ce4faad8",
-  "claim_expires_at": "2026-12-09T20:50:50.007Z",
+  "claim_expires_at": "2026-12-09T20:31:10.861Z",
   "started_at": "2026-12-09T20:21:50.007Z",
   "advances_gameplay": false,
   "phase_commits": {
     "claim": "90052b501af6c0a7b86bcc6831038c2099dc7333",
-    "writer_claim": "76b9b3845eb9cf2906e07144b5747cf4e70d30b1"
+    "writer_claim": "76b9b3845eb9cf2906e07144b5747cf4e70d30b1",
+    "owner_release": "5ea769d4ac7713a605b5b0dc4ad87811aa818976"
   },
-  "summary": "Published and verified edition 75 source-reference correction for 15 existing regional entries. Legacy derivative identities remain unavailable; no gameplay change.",
-  "phase": "verified_master_and_site_release",
+  "summary": "Published and verified atlas edition75, restoring two missing source-reference keys for15 existing Silverward/Wayfarer entries. Original world image, city images, descriptions, pins and gameplay unchanged. Overall partial solely because three legacy standalone world exports remain inaccessible.",
+  "phase": "interactive_release_verified_legacy_derivatives_blocked",
   "master": {
     "library_file_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
     "file_id": "file_000000000a8c81f8be86a4515049479e",
@@ -33,5 +34,113 @@
     "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site",
     "audience": "owner_private",
     "hosted_html_sha256": "d3fab697e7f82ca977a16be82d8e0405945c719457a22554c16d37bf561bba6c"
-  }
+  },
+  "completed_at": "2026-12-09T20:31:10.861Z",
+  "tested_sha": "b2d36be7c7310d3e88aeba5c019f333da0efa5f9",
+  "commands": [
+    {
+      "command": "python3 automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "result": "1564 descriptions match current independent review hashes; range 86–100."
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py <master> <existing-site> --records-dir content/city-maps; same command --check",
+      "exit_code": 0,
+      "result": "Candidate and readback master hash verified. All 34 city records and 35 images unchanged; only the two source-dictionary additions affect hosted index.html."
+    },
+    {
+      "command": "Python structural/source audit against trusted checkout",
+      "exit_code": 0,
+      "result": "329 unique regional entries, valid parents, no parent cycles, in-bounds pins, all regional prose equals editorial owners. All 83 used source keys and 42 distinct repository targets verified after correction. Initial audit found atlasSilverward/atlasWayfarer missing for 15 entries; repaired only those keys."
+    },
+    {
+      "command": "XML parse of actual browser-downloaded Frostbound overlay SVG",
+      "exit_code": 0,
+      "result": "14541 bytes; SHA256 27e2c2374ded357fe59359771cee7ddda3fc7218563403162c9128f16a63acd9; Iskora named with separate off-city inset."
+    }
+  ],
+  "browser_verification": {
+    "world": true,
+    "cities": true,
+    "polities": true,
+    "journeys": true,
+    "cross_atlas_search_opens_city_landmark": true,
+    "city_picker": true,
+    "world_to_city": true,
+    "city_to_world": true,
+    "frostbound_remote_prison_inset": true,
+    "svg_download": true,
+    "published_silverward_and_wayfarer_entries_open": true,
+    "limits": "Representative interactions and one actual city SVG export; not an exhaustive browser check of every city export."
+  },
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "request_sha_matches_marker": true,
+    "definition_pin_matches": true,
+    "production_enabled": true,
+    "atlas_enabled": true,
+    "smoke_complete_verified": true,
+    "profile_and_registry_pins_match": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_expected_head": true,
+    "claim_readback_verified": true,
+    "writer_initial": "IDLE",
+    "writer_release": "IDLE after scoped publication",
+    "no_auto_merge": true
+  },
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition": "b64f6c16105aa8a00e187cfb10fb4774ee5d5011",
+    "config": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "smoke": "fc3b3ea7cbaabc00166a58fbdb0aa5d940764369",
+    "live_current": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "owner_checkpoint": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "latest_original": "5f53f74d71971cdbe6afa64948a016187ced554d",
+    "atlas_index_after": "03da488bf18e29b392ab2922abe02ed13bb21082",
+    "assets_after": "a997fd2ec4fc9eacee342005f56830c1c29ee39d"
+  },
+  "current_scope": {
+    "accepted_day": 462,
+    "owner_coverage_day": 462,
+    "runtime_pending_count": 0,
+    "regional_publication_coverage_day": 454,
+    "description_edition": 74,
+    "master_edition": 75,
+    "geographic_review_disposition": "SILARETH-FINAL-APPROACH reviewed: temporary rockfall, encounter and unscouted bypass do not establish a new permanent route, surveyed location, arrival or access right. Existing descriptions retain explicit Day454 scope. No new geographic edition or time advancement.",
+    "handoff_queue": "One atlas request has an existing complete receipt; no unclaimed lane handoff.",
+    "pending_handoffs": "Existing estate/market effects remain with their owners unless matched to actual disclosure. No blanket ACK, private content export or service-right expansion. C266/C279/VISIT236/D334/D356/D404/D430 scopes reviewed; earlier accepted effects retain existing scoped ACKs."
+  },
+  "changed_owner_paths": [
+    "content/atlas-index.json",
+    "assets/README.md"
+  ],
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/5ea769d4ac7713a605b5b0dc4ad87811aa818976/content/atlas-index.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/5ea769d4ac7713a605b5b0dc4ad87811aa818976/assets/README.md",
+    "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site"
+  ],
+  "phase_verified": {
+    "master": true,
+    "site_deployment": true,
+    "source_reference_correction": true,
+    "github_release_readback": true,
+    "legacy_standalone_derivatives": false
+  },
+  "blocker": {
+    "type": "legacy_derivative_identity_unavailable",
+    "files": [
+      "libfile_9b506d61a5208191aaa86f32100ecfe0",
+      "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+      "libfile_58d6beffe2c481918bffb5c188806a48"
+    ],
+    "observed": "Current Library reads report each exact record is not visible. Prior recovery evidence remains in assets/README.md. No replacement identities created and no prior partial job rerun.",
+    "interactive_publication_blocked": false
+  },
+  "next_trigger": "Explicit authorized resume after original derivative records become accessible, or explicit authorization for replacement identities. Preserve verified master75/Site version6 and skip all completed publication effects."
 }
