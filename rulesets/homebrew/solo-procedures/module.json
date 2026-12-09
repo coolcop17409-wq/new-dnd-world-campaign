@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "solo-procedures",
+  "settings": {
+    "solo_procedures": {
+      "dm_rules": "campaign/continuity/rules-dm-procedures.md",
+      "quest_rules": "campaign/continuity/rules-quest-design.md",
+      "integrity_rules": "campaign/continuity/rules-adjudication-integrity.md",
+      "scope": "source_grounded"
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-dm-procedures.md",
+      "anchors": [
+        "Play, agency and dice",
+        "Gameplay-first creative direction",
+        "OOC-DM-INDEPENDENCE-20261208-001"
+      ]
+    },
+    {
+      "path": "campaign/continuity/rules-quest-design.md",
+      "anchors": [
+        "Played-experience quality review",
+        "OOC-WORLD-NEWS-20261208-001"
+      ]
+    }
+  ],
+  "notes": "Optional reusable solo-DM procedure; read scope carefully. No mechanical override, automatic player delegation, plot-specific knowledge, or transfer of V's actual history. Detailed narrative policies remain owner instructions, not executable game mechanics."
+}

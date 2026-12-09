@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "item-recharge",
+  "settings": {
+    "item_recharge": {
+      "dawn_event": "long_rest"
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "anchors": [
+        "OOC-D394-DAWN-RECHARGE-LONG-REST-001",
+        "OOC-D394-SENDING-STONES-LONG-REST-001"
+      ]
+    },
+    {
+      "path": "campaign/continuity/rules-travel-communication.md",
+      "anchors": [
+        "Current Sending Stones rule"
+      ]
+    }
+  ],
+  "notes": "Normal per-dawn game-mechanical recharge moves to a qualifying completed Long Rest, including both matched stone pairs. Preserve actual recharge die, cap, attunement/custody, use and separate pairs; do not simulate extra dawns or automatically refresh an acquired depleted item."
+}

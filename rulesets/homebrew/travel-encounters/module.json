@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "travel-encounters",
+  "settings": {
+    "travel": {
+      "die_sides": 100,
+      "rates": {
+        "patrolled": [
+          7,
+          3
+        ],
+        "trade": [
+          15,
+          7
+        ],
+        "frontier": [
+          30,
+          20
+        ],
+        "remote": [
+          40,
+          30
+        ],
+        "monster": [
+          50,
+          40
+        ]
+      },
+      "max_consecutive_days": 2,
+      "leg_cap_numerator": 7,
+      "leg_cap_denominator": 10,
+      "single_day_exception": true,
+      "rolling_window_days": 10,
+      "rolling_window_cap": 7,
+      "one_per_day": true,
+      "skip_secured_night": true
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-travel-communication.md",
+      "anchors": [
+        "TRAVEL ENCOUNTER D100",
+        "OOC-SITUATION-VARIETY-D390-001",
+        "OOC-DYNAMIC-ENCOUNTER-REACHABILITY-D384-001"
+      ]
+    }
+  ],
+  "notes": "Ordinary travel only; known enemies, authored encounters and independent events not suppressed. Set risk before real rolls. One encounter per day, protected quiet day after two, floor 70% on known multi-day legs; one-day exception, open-ended rolling ten-day cap. Dynamic creature/situation selection retains own source-bound engine. No reroll or artificial leg split."
+}

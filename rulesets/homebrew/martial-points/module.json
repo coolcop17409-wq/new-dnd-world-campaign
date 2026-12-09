@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "martial-points",
+  "settings": {
+    "martial": {
+      "pool_name": "Martial Points",
+      "classes": [
+        "Barbarian",
+        "Fighter",
+        "Monk",
+        "Rogue"
+      ],
+      "points_per_class_level": 1,
+      "recovery": [
+        "short",
+        "long"
+      ],
+      "catalogue_path": "rulesets/homebrew/martial-points/exploits.json"
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "anchors": [
+        "V: attacks, psionics and martial homebrew",
+        "Day281 explicit Figure It Out correction"
+      ]
+    },
+    {
+      "path": "trackers/csv/v/v-martial.csv",
+      "anchors": [
+        "MARTIAL EXPLOITS (SOURCE REFERENCE)"
+      ]
+    },
+    {
+      "path": "trackers/csv/fenar/fenar-features.csv",
+      "anchors": [
+        "MARTIAL POINTS & EXPLOITS"
+      ]
+    }
+  ],
+  "notes": "Enrollment is explicit for each actor; not every martial actor automatically gains this system. Existing V/Fenar pools remain owner values. The PDF 20-charge representation is not live resource. All adopted costs/statuses from V-Martial and latest D281 correction; Fenar's older +2 copy is superseded. No grant of Battle Master maneuvers or superiority dice by this module.",
+  "depends_on": []
+}

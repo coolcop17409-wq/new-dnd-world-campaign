@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "weighted-resting",
+  "settings": {
+    "rest": {
+      "mode": "weighted_overnight",
+      "progress_limit": 6,
+      "short_minutes": {
+        "wilderness": 480,
+        "secure_town": 240
+      },
+      "reborn_short_minutes": {
+        "wilderness": 240,
+        "secure_town": 120
+      },
+      "reborn_motionless": true,
+      "wilderness_units": 1,
+      "secure_town_units": 2,
+      "wilderness_damage_resets": true,
+      "wilderness_significant_adventuring_spend_resets": true,
+      "routine_administrative_communication_exempt": true
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "anchors": [
+        "Rest and recovery",
+        "LATEST EXPLICIT PLAYER RULING DAY205",
+        "D238-241-RETHWYN-SECURE-LONGREST-001",
+        "Day180 OOC correction",
+        "Day172"
+      ]
+    }
+  ],
+  "notes": "Consecutive qualifying overnights only; 6 wild, 3 secure, or mixed to 6. Actual secure classification and qualifying rest are DM evidence; a roof alone does not qualify. Ordinary day travel without damage/significant adventuring spend can preserve wilderness progress; routine administrative communication exempt. Earlier seven-night, 30-minute and 4-minute SR rules are superseded prospectively; already accepted rests stand. Actual actor feature recovery and spending still require actual authorization and sources."
+}

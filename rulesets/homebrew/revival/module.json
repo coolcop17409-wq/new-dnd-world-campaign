@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "revival",
+  "settings": {
+    "revival": {
+      "initial_dc": 10,
+      "success_increment": 2,
+      "ties_succeed": true,
+      "failure_requires": "Wish"
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "anchors": [
+        "Health and revival"
+      ]
+    }
+  ],
+  "notes": "Actual resurrection spell/conditions/expense and unresolved timing remain source-grounded. No roll unless an actual eligible revival attempt. No automatic resurrection."
+}

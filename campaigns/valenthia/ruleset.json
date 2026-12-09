@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "valenthia-2014-homebrew",
+  "campaign_id": "valenthia",
+  "base": "rulesets/dnd5e-2014/base.json",
+  "setting": "world/setting-rules/new-unnamed-world.json",
+  "modules": [
+    "rulesets/homebrew/weighted-resting/module.json",
+    "rulesets/homebrew/martial-points/module.json",
+    "rulesets/homebrew/revival/module.json",
+    "rulesets/homebrew/rage-duration/module.json",
+    "rulesets/homebrew/item-recharge/module.json",
+    "rulesets/homebrew/travel-encounters/module.json",
+    "rulesets/homebrew/economic-policy/module.json",
+    "rulesets/homebrew/solo-procedures/module.json"
+  ],
+  "character_overrides": "campaigns/valenthia/character-overrides.json",
+  "status": "active-selection",
+  "notes": "All previously adopted mechanics retained. Later explicit rulings and accepted play outrank old copies; changes to compiled rules require guarded pin/activation refresh and actual owner authorization."
+}

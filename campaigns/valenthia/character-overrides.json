@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "campaign_id": "valenthia",
+  "characters": {
+    "v": {
+      "martial_enrolled": true,
+      "pre_short_rest": {
+        "psi_recovery": true,
+        "second_wind": true
+      },
+      "reborn_short_rest": true,
+      "selected_standard_maneuvers": {
+        "source": "Tasha's Cauldron of Everything (2020), 2014-compatible",
+        "names": [
+          "Quick Toss",
+          "Commanding Presence",
+          "Tactical Assessment"
+        ],
+        "resource": "Superiority Dice",
+        "separate_from_martial_points": true
+      },
+      "rules": [
+        {
+          "id": "v-sword-channel",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "V: attacks, psionics and martial homebrew",
+          "summary": "Inherited tangible floating silver sword channels all weapon/supernatural attacks; nonattack psionics need no sword; no extra mechanical benefit."
+        },
+        {
+          "id": "v-archery-psychic",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Explicit Archery exception",
+          "summary": "+2 ranged/thrown psionic attacks only."
+        },
+        {
+          "id": "v-whispers",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Day171 player ruling",
+          "summary": "Psychic Whispers includes non-language creatures; their responses are limited to emotions/instincts/impressions."
+        },
+        {
+          "id": "v-darts",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Day182",
+          "summary": "Unlimited untracked physical dart ammunition; Quick Toss still uses a Superiority Die and not native Psychic Blade."
+        },
+        {
+          "id": "v-underwater",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "UNDERWATER PSYCHIC BLADES",
+          "summary": "Only underwater disadvantage removed for Psychic Blades; other conditions remain."
+        },
+        {
+          "id": "v-post-combat-pickup",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "POST-COMBAT MAGICAL THROWN-ITEM RECOVERY",
+          "summary": "Routine safe recovery of actual owned physical thrown magic items; no auto-return or dangerous action."
+        },
+        {
+          "id": "v-psionic-order",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "D416-V-KNACK-BEFORE-PAST-LIFE-RESOURCE-ORDER-CORRECTION-001",
+          "summary": "Use latest explicit scoped resource order and authority; don't invent spending."
+        },
+        {
+          "id": "v-delegations",
+          "source": "campaign/continuity/rules-dm-procedures.md",
+          "anchor": "Play, agency and dice",
+          "summary": "Latest exact V dice delegation and standing routine Help only; not unlimited action, speech or spend."
+        },
+        {
+          "id": "v-divinity",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Cosmology and demigod progression",
+          "summary": "Specific Severing and inherited identity; no free divine features."
+        },
+        {
+          "id": "v-anchor-collection",
+          "source": "campaign/continuity/rules-travel-communication.md",
+          "anchor": "OOC-D397-STANDING-TELEPORT-ANCHOR-EXCHANGE-001",
+          "summary": "Existing site/object collection policy; actual custody/departure evidence required."
+        }
+      ]
+    },
+    "fenar": {
+      "martial_enrolled": true,
+      "reborn_short_rest": false,
+      "pre_short_rest": {},
+      "rules": [
+        {
+          "id": "fenar-rage",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "D246-FENAR-RAGE-RECOVERY-REMOVED-001",
+          "summary": "Retired Rage Recovery absent; normal Rage and Shift long-rest recharge; preserve actual current counters."
+        },
+        {
+          "id": "fenar-claw-flavor",
+          "source": "trackers/csv/fenar/fenar-features.csv",
+          "anchor": "PREFERRED COMBAT",
+          "summary": "Double-Claw Rend is mechanically greataxe, one attack; distinct Beast Claws and Longtooth fangs."
+        },
+        {
+          "id": "fenar-tactics",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Standing combat priorities",
+          "summary": "Independent tactics, Outrageous Athleticism when applicable, Reckless when appropriate; legal action economy."
+        },
+        {
+          "id": "fenar-scent",
+          "source": "trackers/csv/fenar/fenar-features.csv",
+          "anchor": "Keen Smell / Vaishnavi scent",
+          "summary": "Smell-dependent advantage and recognized trace only; no fixed range or automatic success."
+        },
+        {
+          "id": "fenar-divinity",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Cosmology and demigod progression",
+          "summary": "Specific hereditary Severing; no extra celestial form."
+        }
+      ]
+    },
+    "cirren": {
+      "martial_enrolled": false,
+      "reborn_short_rest": false,
+      "pre_short_rest": {},
+      "rules": [
+        {
+          "id": "cirren-guidance",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "GUIDANCE — STANDING PLAYER REMINDER",
+          "summary": "Proactively consider eligible actual Guidance; touch, action, consent, concentration and other conditions."
+        },
+        {
+          "id": "cirren-divinity",
+          "source": "campaign/continuity/rules-combat-recovery.md",
+          "anchor": "Cosmology and demigod progression",
+          "summary": "Specific Severing and self-divinity; preserve chosen Knowledge Cleric features."
+        }
+      ]
+    },
+    "mara": {
+      "martial_enrolled": false,
+      "reborn_short_rest": false,
+      "pre_short_rest": {},
+      "rules": []
+    }
+  },
+  "instance_procedures": [
+    {
+      "path": "campaign/continuity/rules-estate-economy.md",
+      "scope": "All specific estate policies, wages, contracts, accounts, authorized spending, tax and shop records; do not inherit by enabling economy."
+    },
+    {
+      "path": "campaign/continuity/rules-dm-procedures.md",
+      "scope": "Actual delegated player choices, campaign tone, current tactical orders and established NPC independence; not universal class features."
+    },
+    {
+      "path": "campaign/continuity/rules-quest-design.md",
+      "scope": "V's campaign spine and specific storyline readiness only."
+    },
+    {
+      "path": "campaign/continuity/rules-travel-communication.md",
+      "scope": "Actual V/Tamsin and V/Meret pairs, estate anchors, travel history and actual route facts; no transfer to other campaign."
+    }
+  ],
+  "notes": "Character-specific permissions and selected build details, not automatically conferred by base modules. Live level, actual current resources, inventory, relationship, conditions and delegation updates remain in owning records. No change to accepted history."
+}

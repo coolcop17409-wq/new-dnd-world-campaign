@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "rage-duration",
+  "settings": {
+    "rage": {
+      "duration_minutes": 10,
+      "ends_on_inactivity": false,
+      "recharge": "long"
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "anchors": [
+        "BARBARIAN RAGE HOUSE RULE",
+        "D246-FENAR-RAGE-RECOVERY-REMOVED-001"
+      ]
+    }
+  ],
+  "notes": "All other applicable 2014 requirements/ending conditions remain. No active/passive Fenar Rage Recovery, no universal extension of other features."
+}

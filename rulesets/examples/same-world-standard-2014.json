@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "same-world-standard-2014",
+  "campaign_id": "same-world-standard-fixture",
+  "base": "rulesets/dnd5e-2014/base.json",
+  "setting": "world/setting-rules/new-unnamed-world.json",
+  "modules": [],
+  "character_overrides": null,
+  "status": "synthetic-only",
+  "notes": "Same shared world physics and calendar, ordinary 2014 mechanics and no Valenthia-specific permissions or martial system."
+}

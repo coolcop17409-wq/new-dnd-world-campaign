@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "new-unnamed-world",
+  "scope": "setting",
+  "parameters": {
+    "calendar": {
+      "days_per_year": 360,
+      "workweek_days": 6
+    },
+    "healing_potions": false,
+    "teleportation": {
+      "permanent_circle_ward_miles": 1,
+      "long_distance_over_feet": 500,
+      "associated_object_days": 180
+    },
+    "source_limits": {
+      "ordinary_cross_species_reproduction": false,
+      "ordinary_clerics_of_dead_gods_lose_magic": true
+    }
+  },
+  "source_rules": [
+    {
+      "path": "world/politics/foundations-divinity.md",
+      "sections": [
+        "Species and reproduction",
+        "Gods, the Convergence and divine death"
+      ],
+      "note": "Specific lineage and demigod exceptions are campaign/character records, not a universal grant."
+    },
+    {
+      "path": "world/politics/languages-magic-trade.md",
+      "sections": [
+        "Magic everyday society and trade",
+        "Homing-bird courier services"
+      ],
+      "note": "No healing potions; established magic, travel, infrastructure and knowledge limits."
+    },
+    {
+      "path": "campaign/continuity/rules-travel-communication.md",
+      "sections": [
+        "OOC-D431-CIRCLE-WARD-001",
+        "OOC-D397-STANDING-TELEPORT-ANCHOR-EXCHANGE-001",
+        "Communication and messenger birds"
+      ],
+      "note": "Ward rules are setting-wide; specific estate anchor collection orders are V-specific."
+    },
+    {
+      "path": "campaign/continuity/rules-estate-economy.md",
+      "sections": [
+        "D356-WT-G2G-TAX-LEDGER-003"
+      ],
+      "note": "360-day year/six-day workweek; actual Tower tax schedules and accounts stay instance-specific."
+    }
+  ],
+  "notes": "Same-world campaigns explicitly select this setting layer. Removing a campaign homebrew module does not automatically remove world canon. Changing setting physics requires separate owner authorization and a setting variant. These are source-grounded rules, not a complete automated world simulator."
+}

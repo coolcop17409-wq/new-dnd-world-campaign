@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "standard-2014",
+  "campaign_id": "standard-fixture",
+  "base": "rulesets/dnd5e-2014/base.json",
+  "setting": null,
+  "modules": [],
+  "character_overrides": null,
+  "status": "synthetic-only",
+  "notes": "Standard core example; no custom modules or setting-specific restrictions. A same-world campaign may explicitly select new-unnamed-world setting with no mechanical modules."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "id": "economic-policy",
+  "settings": {
+    "economy": {
+      "basis": "Grain Into Gold-inspired",
+      "economic_rules": "campaign/continuity/rules-estate-economy.md",
+      "quest_funding_rules": "campaign/continuity/rules-quest-design.md",
+      "scope": "source_grounded"
+    }
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-estate-economy.md",
+      "anchors": [
+        "Grain Into Gold",
+        "D231-ESTATE-NO-RESERVES-001"
+      ]
+    },
+    {
+      "path": "campaign/continuity/rules-quest-design.md",
+      "anchors": [
+        "Quest rewards grounded in the economy"
+      ]
+    }
+  ],
+  "notes": "No universal assumed income or arbitrary reward minimum. Instance-specific wages, tax policies, no-reserves orders, business authority, actual accounts and event-specific variance are source-grounded and cannot transfer to another player."
+}

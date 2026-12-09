@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "dnd5e-2014",
+  "edition": "2014",
+  "parameters": {
+    "rest": {
+      "mode": "standard",
+      "progress_limit": 1,
+      "short_minutes": {
+        "wilderness": 60,
+        "secure_town": 60
+      },
+      "reborn_short_minutes": null,
+      "reborn_motionless": false,
+      "minimum_long_minutes": 480,
+      "minimum_sleep_minutes": 360,
+      "max_light_activity_minutes": 120,
+      "min_interval_minutes": 1440
+    },
+    "martial": null,
+    "revival": null,
+    "rage": {
+      "duration_minutes": 1,
+      "ends_on_inactivity": true,
+      "recharge": "long"
+    },
+    "item_recharge": {
+      "dawn_event": "dawn"
+    },
+    "travel": null,
+    "economy": null,
+    "solo_procedures": null
+  },
+  "sources": [
+    "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/adventuring",
+    "https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes"
+  ],
+  "notes": "2014 core rules; permitted later 2014-compatible supplements are selected separately. Class/species exceptions and spell/item details remain source-specific. No homebrew by default."
+}
