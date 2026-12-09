@@ -25,3 +25,5 @@ Latest accepted D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-
   "reachable": []
 }
 -->
+
+Source verification: PR61 quest pass at main e0175c557f37af701bcfa505ebea8419c3f68305; pinned openHot confirms revision0, current blob93cc728a85407c96ed2e9781b33f2cde1c2d4972 and no pending projection. No new accepted play. Distant editorial work adds no actor, clue or news to this scene.
