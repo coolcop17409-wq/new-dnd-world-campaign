@@ -12,8 +12,26 @@
   "started_at": "2026-12-09T20:21:50.007Z",
   "advances_gameplay": false,
   "phase_commits": {
-    "claim": "90052b501af6c0a7b86bcc6831038c2099dc7333"
+    "claim": "90052b501af6c0a7b86bcc6831038c2099dc7333",
+    "writer_claim": "76b9b3845eb9cf2906e07144b5747cf4e70d30b1"
   },
-  "summary": "Edition 74 validated; two missing source lookup keys found for 15 entries. Scoped source-link repair in progress.",
-  "phase": "repair_source_keys"
+  "summary": "Published and verified edition 75 source-reference correction for 15 existing regional entries. Legacy derivative identities remain unavailable; no gameplay change.",
+  "phase": "verified_master_and_site_release",
+  "master": {
+    "library_file_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "file_id": "file_000000000a8c81f8be86a4515049479e",
+    "version": 75,
+    "sha256": "0f703665c9d193e0475953a195891b97a0b5e403b871d1cadbd5d863abdd00e4",
+    "readback_verified": true
+  },
+  "site": {
+    "project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_4bd4cb3112b48191b3d25bfda5cc8c9f",
+    "deployment_id": "appgdep_6b19ba0106bc8191b194a9c9b3b4f2f3",
+    "source_commit": "14a485bedcb0dbadced97e405abaf8b9b1359677",
+    "status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site",
+    "audience": "owner_private",
+    "hosted_html_sha256": "d3fab697e7f82ca977a16be82d8e0405945c719457a22554c16d37bf561bba6c"
+  }
 }

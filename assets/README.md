@@ -11,6 +11,8 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
+**Edition 75 · Source-reference correction · December 9, 2026.** Restored the two missing Silverward and Wayfarer source lookup keys used by 15 regional entries, pointing to their adopted public geography. The private Site and existing master were saved and independently verified. Descriptions, names, pins, base artwork, city records and regional Day 454 coverage are unchanged. The current Day 462 handoff was reviewed: temporary trail obstacles and an unscouted alternative do not establish a new permanent route or arrival. [Run evidence](../automation/jobs/results/JOB-SCHEDULED-ATLAS-20261209.json). The legacy standalone derivative blocker below remains open.
+
 **Edition 74 · Atlas descriptions · December 9, 2026.** All 1,564 descriptions received independent editorial review, including the 34 city profiles, 402 districts, 600 city locations, 179 polities, seven geographic overviews, 329 regional records and 13 journey introductions. The world map’s regional selector and the city overview and reading controls open the longer profiles. [Editorial standard and current records](../content/atlas-editorial/)
 
 **Atlas navigation.** The [city directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=cities) groups 34 illustrated plans by region. Within each city, the gazetteer groups entries by district. The [political directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=polities) organizes 29 major states and 150 minor polities by region and political status. The [journey directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=journeys) links 13 journey notes and 14 world-register routes to their mapped places. City and prison bookmarks also work from earlier editions.
@@ -23,7 +25,7 @@ Open a city from its directory card, the world gazetteer or an atlas search resu
 
 [Download all city maps and transparent overlays](https://chatgpt.com/library?file_id=libfile_0a4501de30dc81919ffecee24643c03e&account_id=personal) · [City register and release metadata](../content/atlas-index.json) · [City-specific JSON records](../content/city-maps/) · [Publication procedure](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas)
 
-The verified standalone master has SHA-256 `b3189ee99ca7bb60fd3440fb1d6150e43a026dcdca9d278057c2fdac202e307c`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
+The verified standalone master has SHA-256 `0f703665c9d193e0475953a195891b97a0b5e403b871d1cadbd5d863abdd00e4`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
 
 ### Earlier Orsaven edition
 
