@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-MANUAL-V3-VERIFY-SHOPS-20261208-01",
+  "lane": "shops",
+  "mode": "manual",
+  "pr_number": 62,
+  "request_sha": "e4f206c85b649e656cafa31f0701df30245cca97",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "pr62-b116a206-f402-11f1-903c-658150ff22e3",
+  "started_at": "2026-12-09T19:00:38Z",
+  "claim_expires_at": "2026-12-09T19:28:00Z",
+  "advances_gameplay": false
+}
