@@ -39,8 +39,8 @@
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
   },
-  "connector_bundle_ref": "d36c885e7f503e3fcb7c7865cb9119118616fedf",
-  "connector_bundle_blob": "a96af48c53eae44c30248c238ac6a15b75fab4df",
+  "connector_bundle_ref": "c397612d900b2cc2627a9731c8e5348c541a3af0",
+  "connector_bundle_blob": "f35c7589318e638922819ae65d0f3f7bac51a963",
   "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "deployment_scope": "source_backed_operational_runtime",
   "deployment_gates": {
@@ -58,7 +58,7 @@
   "legacy_exhaustive_gates_note": "Historical exhaustive-automation goals are preserved separately; false values are not claimed verified. Active source-backed deployment uses existing authoritative domain records and source-grounded DM adjudication rather than requiring exhaustive historical normalization or a calculator for every rule. No real accepted main turn has been played or tested.",
   "first_actual_main_turn": "not_played; no synthetic main event",
   "profile_path": "campaigns/valenthia/profile.json",
-  "profile_blob": "bc8b69dfce12d9dadb52129915349a998f0234fd",
-  "runtime_interface": "hot_v1",
-  "refinement_note": "Read-only hot/due interfaces preserve the original atomic writer and full persisted state; actual new main gameplay remains unobserved."
+  "profile_blob": "a82e65549bf50e8738d3878b318f0876c1867225",
+  "runtime_interface": "hot_v2_news",
+  "refinement_note": "Source-backed hot state, causal closure news, explicit effect composition, bounded history and exact projection pickup. Current state unchanged; real accepted main turn and downstream projection remain unobserved."
 }

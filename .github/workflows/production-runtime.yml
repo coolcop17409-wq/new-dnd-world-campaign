@@ -1,7 +1,7 @@
 name: Production runtime migration validation
 on:
   push:
-    branches: [main, 'runtime-v2/production-fixture-*', 'architecture/refinement-*']
+    branches: [main, 'runtime-v2/production-fixture-*', 'architecture/refinement-*', 'architecture/continuation-*']
     paths: ['engine/**','campaigns/valenthia/profile.json','automation/domain_watermarks.py','automation/test_domain_watermarks.py','automation/jobs/domain-validation.json','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
   workflow_dispatch:
 permissions:
@@ -22,6 +22,8 @@ jobs:
         run: node engine/compile-production.mjs
       - name: Exercise production reducer and actual baseline
         run: node engine/test-production.mjs
+      - name: Exercise news lifecycle, composer, and bounded projection indexes
+        run: node engine/test-continuation.mjs
       - name: Test original and projection against actual prior transport history
         env:
           GITHUB_TOKEN: ${{ github.token }}
