@@ -5,7 +5,7 @@
   "state": "Stormhold",
   "region": "Orath",
   "parent_world_name": "Stormhold",
-  "summary": "Slate roofs climb from the sheltered island harbor to treaty courts on the cliff. The people who unload the ships, keep the agreements and supply the guards each have a different stake in the city.",
+  "summary": "Stormhold is an island city-state off southeastern Orath, where a sheltered harbor feeds a town built up the face of a cliff. From the landing stairs, a carrier can have a load weighed, divide it for the climb and take it to the stalls of Mastmarket. People on Blue Stair see sails from between the houses. Higher up, slate roofs and garden walls give guests somewhere out of the salt wind before they meet their hosts.\n\nA different set of roofs stands on Outer Rock. They belong to the prison of Azrakan, the Thunder King. Captivity has made negotiating and keeping an account of a promise important professions here. House Varesh conducts negotiations. House Tazhir preserves testimony and agreements. House Orvek supplies estates and guards whose goods or labor a negotiator may have in mind. Agreements that commit shared resources need broader recognition. A delegation seeking an audience has a reason to climb to Envoys’ Terrace. A person who needs their own words heard and recorded has a reason to seek out Witness Hill first.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -31,7 +31,7 @@
     {
       "id": "outer-rock",
       "name": "Outer Rock",
-      "description": "A roofed stronghold occupies a separate western crag. Civilians reach the public boundary by a single bridge. This precinct holds Azrakan, the Thunder King.",
+      "description": "Outer Rock is the separate western crag on which Stormhold keeps Azrakan. The roofed stronghold has a single bridge to its public boundary at Rockhead Gate. Looking along the bridge, one can understand why the prison has a name distinct from the treaty courts in town. Negotiators and witnesses have business on the inhabited cliff even when the great gate stays shut.",
       "polygon": [
         [
           108,
@@ -82,7 +82,7 @@
     {
       "id": "witness-hill",
       "name": "Witness Hill",
-      "description": "Sheltered galleries give petitioners a place to wait while copies and testimony are compared.",
+      "description": "Witness Hill is Stormhold’s quarter for hearing testimony and comparing accounts of agreements. House Tazhir keeps records on which others rely when different parties recall a promise differently. Roofed galleries leave space for petitioners to wait while copies are compared. Someone who wants testimony deposited can go to the court below the Hall of Copies. Someone waiting to be heard can stay within earshot at the fountain.",
       "polygon": [
         [
           622,
@@ -138,7 +138,7 @@
     {
       "id": "envoys-terrace",
       "name": "Envoys’ Terrace",
-      "description": "Garden walls shelter visiting delegations from the salt wind.",
+      "description": "Envoys’ Terrace accommodates visiting delegations on the cliff above the harbor. House Varesh conducts formal negotiations, while the guest courts give people from different parties separate lodgings behind garden walls. Wind is a practical consideration on this height. The sheltered court and the connecting walk make it possible to meet a fellow delegate without descending through the civic streets.",
       "polygon": [
         [
           972,
@@ -182,7 +182,7 @@
     {
       "id": "house-gardens",
       "name": "House Gardens",
-      "description": "Large households maintain sheltered gardens on the upper cliff and kitchens against the outer wall.",
+      "description": "House Gardens is an upper-cliff residential quarter where large households fit kitchens against the outer wall and cultivate the sheltered ground within. Roofs and walls serve more than one purpose in this wind. At Rain Garden, runoff from the roofs gathers in a stone basin beside the paths. It is a useful contrast to the exposed working piers down the cliff.",
       "polygon": [
         [
           1201,
@@ -233,7 +233,7 @@
     {
       "id": "blue-gables",
       "name": "Blue Gables",
-      "description": "Narrow halls and rambling tenements sit shoulder to shoulder below the upper terraces.",
+      "description": "Blue Gables is the residential slope of narrow halls and sprawling tenements below the terrace houses. High and low town share a view of the water here. A turn on Blue Stair lets a resident see an arriving sail before going down to the waterfront. For a visitor on foot it is a good place to watch for a ship without standing among the cargo.",
       "polygon": [
         [
           346,
@@ -292,7 +292,7 @@
     {
       "id": "mastmarket",
       "name": "Mastmarket",
-      "description": "Traders rent frontages around the broad market square between the upper streets and the waterfront.",
+      "description": "Mastmarket is where goods from the harbor reach the trade streets above the waterfront. Traders rent fronts around the broad square at Saltmarket Cross, where fish, foreign goods and rolls of canvas change hands. Carriers come up with divided loads. The lower end has room for small carts to turn, a useful limit to remember before promising to collect a bulky purchase.",
       "polygon": [
         [
           518,
@@ -355,7 +355,7 @@
     {
       "id": "shoreward-lanes",
       "name": "Shoreward Lanes",
-      "description": "Worn stone alleys wind between the hill houses and the southern gate.",
+      "description": "Shoreward Lanes is the winding route between the hill houses and Stormhold’s southern gate. It is also a place to do waterfront business away from the quays. At Blue-Roof Hall porters and chandlers take rooms for a day at a time. Someone arranging a delivery can meet them here without trying to keep a conversation going on the crowded stairs.",
       "polygon": [
         [
           934,
@@ -418,7 +418,7 @@
     {
       "id": "leeward-ward",
       "name": "Leeward Ward",
-      "description": "Back gardens give a patch of shelter to homes packed tightly behind the sea wall.",
+      "description": "Leeward Ward is the close-built residential quarter behind Stormhold’s sea wall. Back gardens occupy the little strips of shelter between houses, and neighbors share a planted yard at Cliffside Close. For someone walking the windy island streets, the turn behind the wall offers an immediate explanation for the shape of the neighborhood.",
       "polygon": [
         [
           217,
@@ -485,7 +485,7 @@
     {
       "id": "inner-quays",
       "name": "Inner Quays",
-      "description": "Landing stairs and short piers serve the working waterfront below the market.",
+      "description": "The Inner Quays are the working landings beneath Mastmarket. Short piers and stone stairs bring cargo off the water, but the next leg of its journey is a climb. At Harbor Scales carriers weigh what has landed and divide it into loads they can manage on the way up. Look for the scales here if freight is to be carried inland.",
       "polygon": [
         [
           386,
@@ -568,7 +568,7 @@
     {
       "id": "wrights-basin",
       "name": "Wrights’ Basin",
-      "description": "Shipwrights work around a protected tidal basin under the southern walls.",
+      "description": "Wrights’ Basin is the sheltered tidal shipyard under the southern walls. Inside it, shipwrights can bring a boat alongside stone steps and use low water to reach the hull. A master seeking repairs has a reason to come to this basin rather than take up a cargo berth at the Inner Quays. The state of the tide matters as much as the distance between them.",
       "polygon": [
         [
           318,
@@ -619,7 +619,7 @@
     {
       "id": "landfall-yard",
       "name": "Landfall Yard",
-      "description": "The island approach meets a walled enclosure full of sheds, cart standings and forage.",
+      "description": "Landfall Yard receives the island’s supply traffic inside a walled enclosure. Sheds, forage and space for carts meet at the bridge gate. House Orvek contributes estates and guards to Stormhold, so commitments made in the treaty courts can mean actual freight in this yard. The size of a load and the feed for the team are a carrier’s immediate concerns here.",
       "polygon": [
         [
           1081,
@@ -679,7 +679,7 @@
         236
       ],
       "category": "Gate",
-      "description": "The landward gate marks the public limit on the rock approach.",
+      "description": "Rockhead Gate marks the public end of the crossing to Azrakan’s prison. From the landward approach, the roofs on the western crag are in plain sight across the bridge. A visitor bringing a matter for Stormhold’s negotiators should seek Envoys’ Terrace. This gate answers a different question about how far a visitor may go.",
       "status": "design",
       "zone": "outer-rock",
       "origin": "design",
@@ -697,7 +697,7 @@
         193
       ],
       "category": "Archive",
-      "description": "Public testimony can be deposited in the court below the row of slate-roofed galleries.",
+      "description": "The Hall of Copies keeps the records against which a contested account can be checked. Members of the public may deposit testimony in the court below its slate-roofed galleries. For a witness who expects other people to put a different construction on a promise, that distinction between speaking and leaving a record matters.",
       "status": "design",
       "zone": "witness-hill",
       "origin": "design",
@@ -715,7 +715,7 @@
         133
       ],
       "category": "Diplomacy",
-      "description": "Separate lodgings share this enclosed court above the harbor.",
+      "description": "Windward Guest Court gathers several delegations’ lodgings around one enclosed court above the harbor. Each party can withdraw to its own quarters yet still meet the others outside in shelter from the salt wind. It is an easier rendezvous for visiting speakers than a crowded landing stair.",
       "status": "design",
       "zone": "envoys-terrace",
       "origin": "design",
@@ -733,7 +733,7 @@
         168
       ],
       "category": "Garden",
-      "description": "Paths circle a stone basin that takes the runoff from the roofs.",
+      "description": "Rain Garden takes runoff from the upper-cliff roofs into a stone basin. Paths curve around the water in the shelter of the household gardens. When rain comes off the slates, the basin makes the relation between planted ground and the surrounding houses especially easy to see.",
       "status": "design",
       "zone": "house-gardens",
       "origin": "design",
@@ -751,7 +751,7 @@
         298
       ],
       "category": "Neighborhood",
-      "description": "A turn on this long stair gives residents their first view of the sails coming in.",
+      "description": "Blue Stair is the long residential climb with a sightline to the harbor at its bend. People coming out of the tightly packed halls can catch sight of sails there. If you are waiting for an arrival, find the turn before committing yourself to the rest of the descent.",
       "status": "design",
       "zone": "blue-gables",
       "origin": "design",
@@ -769,7 +769,7 @@
         461
       ],
       "category": "Market",
-      "description": "Fish, canvas and foreign wares change hands around the broad stepped square.",
+      "description": "Saltmarket Cross is the stepped square where the waterfront fish trade meets sellers of canvas and foreign wares. Its width gives traders room to lay things out after the steep haul from the quays. A buyer can inspect a roll here and ask about carrying it away at the Cart Stance below.",
       "status": "design",
       "zone": "mastmarket",
       "origin": "design",
@@ -787,7 +787,7 @@
         484
       ],
       "category": "Public hall",
-      "description": "Porters and chandlers rent the hall’s side rooms by the day.",
+      "description": "Blue-Roof Hall rents side rooms by the day to porters and chandlers. It gives people whose work follows the ships a place to meet on shore without keeping a permanent office. A traveller arranging supplies or the carrying of a load can ask for the trade at the hall.",
       "status": "design",
       "zone": "shoreward-lanes",
       "origin": "design",
@@ -805,7 +805,7 @@
         641
       ],
       "category": "Courtyard",
-      "description": "Households share a planted courtyard tucked behind the west wall.",
+      "description": "Cliffside Close gives several households a shared planted courtyard behind the west wall. The same wall that shields the houses shelters the plants, and the doors open onto ground the neighbors can use together. A resident giving directions can send a caller to the close rather than out onto the exposed cliff.",
       "status": "design",
       "zone": "leeward-ward",
       "origin": "design",
@@ -823,7 +823,7 @@
         565
       ],
       "category": "Commerce",
-      "description": "Carriers weigh landed cargo before splitting loads for the climb.",
+      "description": "Harbor Scales is where a landed cargo gets its weight before carriers divide it for the hill. A single parcel on a boat can become several loads on the climb to Mastmarket. For anyone arranging delivery, this is the place to find out how much carrying the purchase actually entails.",
       "status": "design",
       "zone": "inner-quays",
       "origin": "design",
@@ -841,7 +841,7 @@
         869
       ],
       "category": "Shipyard",
-      "description": "Boats lie alongside the stone steps for repairs at low water.",
+      "description": "Careening Steps gives the shipwrights access to boats at low water. A hull alongside the stone changes height against the steps as the tide falls, putting work within reach that was under water earlier. Anyone bringing in a boat for repair has a reason to ask about the tide before choosing an arrival time.",
       "status": "design",
       "zone": "wrights-basin",
       "origin": "design",
@@ -859,7 +859,7 @@
         741
       ],
       "category": "Warehouse",
-      "description": "Large supply sheds face an open yard within easy reach of the bridge gate.",
+      "description": "Causeway Stores holds supplies close to the bridge gate. Broad sheds face an open yard where carts can stand with the goods they bring in. The stores are a practical meeting point for someone receiving bulk freight, before it is divided and carried into narrower streets.",
       "status": "design",
       "zone": "landfall-yard",
       "origin": "design",
@@ -877,7 +877,7 @@
         208
       ],
       "category": "Courtyard",
-      "description": "Scribes and petitioners can wait within earshot of the nearby witness galleries.",
+      "description": "The Fountain Court is the waiting place for scribes and petitioners on Witness Hill. It lies within earshot of the galleries, close enough to step out of the line of traffic and still hear when one is wanted. Bring testimony to the Hall of Copies and use this court if the comparison takes time.",
       "status": "design",
       "zone": "witness-hill",
       "origin": "design",
@@ -895,7 +895,7 @@
         162
       ],
       "category": "Garden",
-      "description": "A straight garden alley connects the terrace houses above the civic streets.",
+      "description": "The Long Walk is a straight garden alley between the terrace houses. Above the twisting civic streets, it gives guests a direct route from one lodging to another. A delegation split between houses can arrange to meet along the walk before approaching the public courts.",
       "status": "design",
       "zone": "envoys-terrace",
       "origin": "design",
@@ -913,7 +913,7 @@
         480
       ],
       "category": "Transport",
-      "description": "Carriers can turn their shortest carts at the lower end of the market.",
+      "description": "The Cart Stance is the turning place at the lower edge of Mastmarket. Even here there is room only for short carts to swing round. A carrier dividing a load at Harbor Scales has good reason to account for this last turn before attempting the market climb.",
       "status": "design",
       "zone": "mastmarket",
       "origin": "design",
@@ -931,7 +931,7 @@
         739
       ],
       "category": "Gate",
-      "description": "Toll clerks and carters share the gateward side of the walled yard.",
+      "description": "The Inner Bridge Gate controls entry into the walled supply yard. Toll clerks work on the gateward side alongside the carters coming in, with the Causeway Stores close at hand. Freight questions belong at this bridge gate. Rockhead Gate across town marks the public limit at the prison.",
       "status": "design",
       "zone": "landfall-yard",
       "origin": "design",
@@ -950,7 +950,7 @@
         221
       ],
       "category": "Great Wyrm prison",
-      "description": "Azrakan is held on Outer Rock, the fortified crag west of the city. From the bridge, visitors can see Rockhead Gate and the roofs of the stronghold. The custodians still negotiate limited concessions with the captive.",
+      "description": "Azrakan’s prison occupies Outer Rock, the fortified crag west of Stormhold. The blue Great Wyrm was captured while retreating after Tiamat’s fall. Across one bridge, Rockhead Gate marks the end of the public approach. The roofs of the stronghold are visible beyond it.\n\nThe Thunder King can still negotiate with his custodians. In the city, a promise made in one house’s audience can have consequences for a different house supplying guards or stores. This is why a cliff town with a dragon prison also makes room for witnesses and for independent copies of agreements. To understand what custody asks of Stormhold, the public galleries on Witness Hill are as revealing as the view of the gate.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

@@ -5,7 +5,7 @@
   "state": "Charter Coast",
   "region": "Arden",
   "parent_world_name": "Veyport",
-  "summary": "The Assembly of Harbors meets in Veyport. Merchant households and guilds bid for ship space along its quays while the elected admiral negotiates for vessels and crews.",
+  "summary": "Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors. Each member port governs its own waterfront. What brings delegates together here is business a single port cannot settle alone, from common tariffs to relations with Talassar and the ships required for common service. The elected admiral can ask a shipowner to spare a vessel. A crew still has to consider who will pay for its time and what becomes of its earnings if someone fails to return. At Muster Leases Court those questions have owners, crews and a particular sailing in view. At the Petition Arcade beside the assembly, dockworkers can press a case on the delegates, although work on the waterfront carries less political weight than a great merchant household or guild. The republic won its independence from Talassar after a dispute over naval taxes and foreign trade. Sailors and shipwrights fought for it alongside the councils. Follow the canal bridges from the old commercial gardens to the working slips and it is easy to see how differently those families live with the settlement today.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "founders-gardens",
       "name": "Founders’ Gardens",
-      "description": "Old commercial houses keep narrow gardens inside the western wall. Their servants reach the market by the same bridges as the shipyard hands.",
+      "description": "Old commercial houses keep narrow gardens inside the western wall. Their servants reach the market by the same bridges as the shipyard hands. Shipowners can bargain in private at the Pear Court. Their servants go out to do the shopping on bridges crowded with people who will build and man the ships under discussion. The closeness of those routes makes the distance between a private garden conversation and an ordinary maritime wage particularly visible.",
       "polygon": [
         [
           72,
@@ -81,7 +81,7 @@
     {
       "id": "bellwater-bend",
       "name": "Bellwater Bend",
-      "description": "Shops turn their doors toward the crossings of the crooked western canal. Tenants haul baskets to the main thoroughfare in handcarts.",
+      "description": "Shops turn their doors toward the crossings of the crooked western canal. Tenants haul baskets to the main thoroughfare in handcarts. At Seven Shutters Hall several chandlers can serve ships' pursers from the same long frontage. Nobody needs a wide quay for the small supplies a handcart can manage. Someone equipping a vessel piecemeal can do a surprising amount of business along the crooked canal.",
       "polygon": [
         [
           212,
@@ -132,7 +132,7 @@
     {
       "id": "the-north-ledger",
       "name": "The North Ledger",
-      "description": "Countinghouses crowd the land between the northern wall and the canal. Pack trains enter at first light with high-value goods.",
+      "description": "Countinghouses crowd the land between the northern wall and the canal. Pack trains enter at first light with high-value goods. The Gate Weighhouse lets people see the weight of a bale before it vanishes into private storage. For a merchant unpacking a train of expensive goods, the witnesses to that first measurement matter. For a guard or carrier, getting the next laden animal in from the gate matters just as much.",
       "polygon": [
         [
           320,
@@ -171,7 +171,7 @@
     {
       "id": "saltmakers-bank",
       "name": "Saltmakers’ Bank",
-      "description": "Dense courtyard houses share the strips beside the western canal. Drying lofts hang above doors barely wide enough for a barrel.",
+      "description": "Dense courtyard houses share the strips beside the western canal. Drying lofts hang above doors barely wide enough for a barrel. A water barrel is a substantial object in these close courts. At Twin Pump Court crews can fill one without hauling it through a succession of narrow doorways. The people waiting for water exchange news of sailings downstairs while usable storage space extends into the lofts over their heads.",
       "polygon": [
         [
           49,
@@ -218,7 +218,7 @@
     {
       "id": "old-hull-yards",
       "name": "Old Hull Yards",
-      "description": "Short building slips force hulls out stern first. The curving lanes behind the sheds are full of blocks, caulking irons and coils of hemp.",
+      "description": "Short building slips force hulls out stern first. The curving lanes behind the sheds are full of blocks, caulking irons and coils of hemp. At Broad Keel Slip a crew can turn a hull on blocks for repair, but getting it out again still depends on a short building slip. Workers using the streets behind it must give both gear and neighbors room. Ask about the size of the hull before bringing work to these yards.",
       "polygon": [
         [
           44,
@@ -269,7 +269,7 @@
     {
       "id": "crosswater",
       "name": "Crosswater",
-      "description": "Stevedores take the short bridges between rented rooms, riverside workshops and the outer yards. Every crossing is a place to hire a hand.",
+      "description": "Stevedores take the short bridges between rented rooms, riverside workshops and the outer yards. Every crossing is a place to hire a hand. A hiring conversation can take place on a bridge before either party reaches a formal exchange. At Bridgefoot Kitchen the covered bench serves a gang coming on in the rain. Those small conveniences matter to people who may have rented a room on one bank and found their day's work on the other.",
       "polygon": [
         [
           256,
@@ -324,7 +324,7 @@
     {
       "id": "the-long-ledger",
       "name": "The Long Ledger",
-      "description": "The narrow center spine between river and canal houses merchants’ archives, ink sellers and independent brokers.",
+      "description": "The narrow center spine between river and canal houses merchants’ archives, ink sellers and independent brokers. Tally Court has a public face where a factor chalks an offer and an indoor one where a finished agreement can be settled. A seller looking for a competing offer can work the narrow streets on foot. The merchants’ archives along this strip are valuable precisely because promises here do not all end on a slate.",
       "polygon": [
         [
           648,
@@ -371,7 +371,7 @@
     {
       "id": "admiral-s-reach",
       "name": "Admiral’s Reach",
-      "description": "The elected admiral’s agents seek contributions among ship owners close to the assembly. Crews gather along the roads to compare offers.",
+      "description": "The elected admiral’s agents seek contributions among ship owners close to the assembly. Crews gather along the roads to compare offers. A contribution to the fleet takes a ship out of somebody's ordinary trade. At Muster Leases Court, owners and the people doing the sailing have reasons to ask about the term. Delegates nearby can agree on a common obligation much more readily when someone can say which ships and crews are available to meet it.",
       "polygon": [
         [
           934,
@@ -418,7 +418,7 @@
     {
       "id": "assembly-bank",
       "name": "Assembly Bank",
-      "description": "Public stairs, arcades and commercial halls cluster around the Assembly of Harbors. Delegates can walk down to the water between sittings.",
+      "description": "Public stairs, arcades and commercial halls cluster around the Assembly of Harbors. Delegates can walk down to the water between sittings. Crew representatives and guilds can approach delegates at the Petition Arcade before a matter is settled in the assembly. Merchant houses and influential guilds have the stronger political voice. Walking between the water and the chamber brings a delegate past many of the people whose labor will put a decision into practice.",
       "polygon": [
         [
           612,
@@ -481,7 +481,7 @@
     {
       "id": "exchange-quays",
       "name": "Exchange Quays",
-      "description": "Long-roofed auction halls turn directly onto deep-water wharves. A cargo can be weighed, auctioned and shifted into storage along one street.",
+      "description": "Long-roofed auction halls turn directly onto deep-water wharves. A cargo can be weighed, auctioned and shifted into storage along one street. An auction need not hold a wagon across the quay while every interested party inspects the whole load. Brokers spread samples inside the Long Auction Hall. A buyer can see the goods under cover, agree on a lot and still be within a short walk of the vessel that brought it in.",
       "polygon": [
         [
           612,
@@ -540,7 +540,7 @@
     {
       "id": "east-canal",
       "name": "East Canal",
-      "description": "Dynasty houses with private landings back onto a busy belt of taverns and tenements. Streets run with the canal until a bridge forces them to turn.",
+      "description": "Dynasty houses with private landings back onto a busy belt of taverns and tenements. Streets run with the canal until a bridge forces them to turn. A dispatch can travel the same stretch of canal as a merchant with a private landing or a visitor boarding at the public stair. Access looks very different from those two doorways. For passengers without a household connection, Canal Pilots' Stair is the place to ask about a narrow boat.",
       "polygon": [
         [
           1147,
@@ -591,7 +591,7 @@
     {
       "id": "the-outer-exchange",
       "name": "The Outer Exchange",
-      "description": "The newer eastern harbor handles mixed cargo and overflow from the main exchange. Its residents supply food, berths and repairs to visiting crews.",
+      "description": "The newer eastern harbor handles mixed cargo and overflow from the main exchange. Its residents supply food, berths and repairs to visiting crews. A vessel waiting for repairs still has people to shelter and feed. Stranded Berth House gives the newer harbor a role beyond moving excess cargo. A crew can be offered a bunk here while its master works out whether a damaged ship will take its next paying load.",
       "polygon": [
         [
           1359,
@@ -654,7 +654,7 @@
         259
       ],
       "category": "Estate",
-      "description": "A walled garden court gives ship owners a quiet place to bargain within earshot of the western bells.",
+      "description": "A walled garden court gives ship owners a quiet place to bargain within earshot of the western bells. Private negotiation suits an owner who wants to talk through a lease before exposing the offer to a wider market. Anyone aiming to compare publicly available freight instead has better reason to go to Tally Court. The western bells carry across two very different ways of finding business.",
       "status": "design",
       "zone": "founders-gardens",
       "origin": "design",
@@ -672,7 +672,7 @@
         292
       ],
       "category": "Guildhall",
-      "description": "A long row of small shutters opens onto the counters where chandlers take orders from ships’ pursers.",
+      "description": "A long row of small shutters opens onto the counters where chandlers take orders from ships’ pursers. A purser can bring the list of things a ship still needs to several suppliers without leaving the canal bend. The shuttered frontage puts the person placing an order face to face with someone who can fill it. Smaller purchases can reach the thoroughfare by handcart.",
       "status": "design",
       "zone": "bellwater-bend",
       "origin": "design",
@@ -690,7 +690,7 @@
         138
       ],
       "category": "Commerce",
-      "description": "A covered scale lets the public witness the weighing of bales before they pass into private storage.",
+      "description": "A covered scale lets the public witness the weighing of bales before they pass into private storage. An arriving carrier can see the bale weighed in the presence of the people who will take it indoors. Where a load is both valuable and easy to divide, agreement at this point can spare a seller a dispute afterward. Come to the scale while the goods are still together.",
       "status": "design",
       "zone": "the-north-ledger",
       "origin": "design",
@@ -708,7 +708,7 @@
         509
       ],
       "category": "Public works",
-      "description": "Two independent pumps serve a yard where crews fill water barrels and trade news of expected sailings.",
+      "description": "Two independent pumps serve a yard where crews fill water barrels and trade news of expected sailings. A ship cannot put to sea on news alone, and its crew needs a water source it can reach with a full barrel. The extra pump and the clear yard make good sense in Saltmakers’ Bank, where many doors are scarcely wide enough for the cask.",
       "status": "design",
       "zone": "saltmakers-bank",
       "origin": "design",
@@ -726,7 +726,7 @@
         842
       ],
       "category": "Shipyard",
-      "description": "A wide working slip beside parallel sheds gives repair gangs space to turn a hull on its blocks.",
+      "description": "A wide working slip beside parallel sheds gives repair gangs space to turn a hull on its blocks. Moving the hull lets the repairers reach work that would remain hidden against the blocks. The short slips in this part of Veyport fix how the vessel can leave once the job is done. An owner seeking a berth should discuss both operations with the people who know the yard.",
       "status": "design",
       "zone": "old-hull-yards",
       "origin": "design",
@@ -744,7 +744,7 @@
         573
       ],
       "category": "Social",
-      "description": "A public oven and a covered bench serve dock gangs coming on shift in the rain.",
+      "description": "A public oven and a covered bench serve dock gangs coming on shift in the rain. The oven is useful to people whose meals depend on when a shift begins. Waiting under the roof can also put a worker in sight of a gang crossing the bridge in search of another hand. Food, dry seating and access to work occupy the same small patch of Crosswater.",
       "status": "design",
       "zone": "crosswater",
       "origin": "design",
@@ -762,7 +762,7 @@
         174
       ],
       "category": "Commerce",
-      "description": "Factors chalk the day’s freight offers beside the arcade and settle their final accounts indoors.",
+      "description": "Factors chalk the day’s freight offers beside the arcade and settle their final accounts indoors. A trader can read the public slate before making an offer or going indoors. That order of business lets a smaller seller compare rates with larger factors. A price chalked in the arcade and a concluded bargain in the counting room are different stages of the same sale.",
       "status": "design",
       "zone": "the-long-ledger",
       "origin": "design",
@@ -780,7 +780,7 @@
         184
       ],
       "category": "Naval",
-      "description": "Owners and crews negotiate how long a ship can be spared for common service.",
+      "description": "Owners and crews negotiate how long a ship can be spared for common service. A ship under lease cannot simultaneously earn freight on another route. Owners have an interest in limiting its absence, crews in knowing what they are signing for, and the admiral in obtaining enough vessels to meet the assembly's promises. Asking about the term makes that difference plain.",
       "status": "design",
       "zone": "admiral-s-reach",
       "origin": "design",
@@ -798,7 +798,7 @@
         451
       ],
       "category": "Government",
-      "description": "Delegates of the member ports meet here over tariffs, diplomacy, ships and treaty obligations. Each port retains its own local government.",
+      "description": "Delegates of the member ports meet here over tariffs, diplomacy, ships and treaty obligations. Each port retains its own local government. The elected admiral depends on hulls, crews and funding the member ports can provide. Talassar still claims the compensation and naval concessions agreed at independence, giving an argument about a single vessel consequences well beyond its home harbor. A petitioner should know whether the question concerns local port business or a common obligation before looking for a delegate here.",
       "status": "established",
       "zone": "assembly-bank",
       "origin": "existing",
@@ -816,7 +816,7 @@
         451
       ],
       "category": "Civic",
-      "description": "Crews and guilds make their case to delegates beneath a shaded run of shops.",
+      "description": "Crews and guilds make their case to delegates beneath a shaded run of shops. A dockworker can describe what a levy would cost the people loading ships, even where the final vote belongs to someone from a prosperous port household. The arcade's value lies in that access before the delegates disappear into the chamber. An audience here gives a grievance a hearing without guaranteeing its success.",
       "status": "design",
       "zone": "assembly-bank",
       "origin": "design",
@@ -834,7 +834,7 @@
         548
       ],
       "category": "Commerce",
-      "description": "The covered floor gives brokers room to spread sample lots clear of the wagons coming up from the quays.",
+      "description": "The covered floor gives brokers room to spread sample lots clear of the wagons coming up from the quays. A buyer can handle a sample while the rest of the consignment waits for weighing or storage. From one street it is possible to follow an entire change of ownership. The hall's roof and clear floor keep that scrutiny possible when the waterfront is crowded.",
       "status": "design",
       "zone": "exchange-quays",
       "origin": "design",
@@ -852,7 +852,7 @@
         284
       ],
       "category": "Navigation",
-      "description": "A public stair connects the bank road with the narrow boats that carry pilots, dispatches and passengers.",
+      "description": "A public stair connects the bank road with the narrow boats that carry pilots, dispatches and passengers. Visitors can reach a small boat here without an invitation to one of the private landings that back onto East Canal. Dispatch carriers share the stair with paying travelers. For a message or a passenger that needs to move along the canal, this is a practical point of departure.",
       "status": "design",
       "zone": "east-canal",
       "origin": "design",
@@ -870,7 +870,7 @@
         438
       ],
       "category": "Hospitality",
-      "description": "Temporary bunks and a shared meal give sailors a place to sleep while a damaged vessel is assessed.",
+      "description": "Temporary bunks and a shared meal give sailors a place to sleep while a damaged vessel is assessed. The shared maritime custom of a berth for the stranded makes the crew's needs a matter for the port, even while the shipowner is arguing over repairs or salvage. A sailor put ashore here has somewhere to eat and lie down before knowing when, or on which vessel, they will next work.",
       "status": "design",
       "zone": "the-outer-exchange",
       "origin": "design",

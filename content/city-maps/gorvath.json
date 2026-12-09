@@ -5,7 +5,7 @@
   "state": "Iron Dominion",
   "region": "Arden",
   "parent_world_name": "Gorvath",
-  "summary": "An inland river feeds the heart of the Iron Dominion. The palace, sacred courts and military storeyards draw on a working city of farmers, carriers, craftspeople, conquered households and founding clans.",
+  "summary": "Gorvath is the inland river capital from which the Iron Dominion feeds armies and governs conquered lands. Gruumsh holds supreme authority. The mortal emperor below him directs appointments and campaigns, and oversees the roads and granaries that keep both a city and an army in provisions. The southern avenue climbs from a market selling estate produce to the guarded courts of the imperial household. Barge families working below the granaries see another side of imperial power. A cargo goes ashore at a stepped landing, passes tally clerks and enters a reserve from which guarded carts emerge. At the Bond Yards, guards assign enslaved people their work and receive the materials they must use. Across the avenue the old clan households have walled gardens in which to speak the names of their dead. The same city also has streets of shared ovens where orc, hobgoblin and goblin families keep different accounts of its past. A river traveler looking for a berth should go to Red Quays. Someone hoping to understand whose voice carries in Gorvath should visit both the Court of Witnessed Oaths and the Bakers’ Green.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "crown-enclosure",
       "name": "Crown Enclosure",
-      "description": "The imperial household occupies the walled enclosure at the head of the south avenue. Processions and deliveries use different gates.",
+      "description": "The imperial household occupies the walled enclosure at the head of the south avenue. Processions and deliveries use different gates. A grain consignment and a delegation can arrive on the same avenue and cease to share a road at its head. Visitors seeking a hearing go toward the public audience hall, through a succession of guarded courts. Control over who may proceed helps keep the emperor's household distinct from the many people who supply it.",
       "polygon": [
         [
           625,
@@ -85,7 +85,7 @@
     {
       "id": "ash-court",
       "name": "Ash Court",
-      "description": "A ceremonial enclosure serves Gruumsh's priesthood and the founding clans. Public rites draw mourners as well as soldiers.",
+      "description": "A ceremonial enclosure serves Gruumsh's priesthood and the founding clans. Public rites draw mourners as well as soldiers. At the Court of Witnessed Oaths a promise gains force from the people who hear it. Priests and clan households both have standing here. A visitor attending a rite can see which obligations a family chooses to acknowledge aloud, and how much of the empire's ceremonial life concerns people who will never march.",
       "polygon": [
         [
           606,
@@ -124,7 +124,7 @@
     {
       "id": "command-steps",
       "name": "Command Steps",
-      "description": "Broad steps join the processional avenue to military courts. Messengers and supply officers cross the yards long after a parade has dispersed.",
+      "description": "Broad steps join the processional avenue to military courts. Messengers and supply officers cross the yards long after a parade has dispersed. At the Muster Court the question is how many soldiers a commander can actually assemble. At the nearby storeyards it is how many can be fed. Watching the officers move between these concerns explains why a marching column's preparations continue after the crowds on the avenue have gone home.",
       "polygon": [
         [
           760,
@@ -167,7 +167,7 @@
     {
       "id": "first-hearths",
       "name": "First Hearths",
-      "description": "The founding clans keep old compounds and memorial gardens behind green walls. Each household maintains a different list of honored dead.",
+      "description": "The founding clans keep old compounds and memorial gardens behind green walls. Each household maintains a different list of honored dead. A name spoken in the Hearthkeepers’ Garden belongs to a particular family’s memory. Another compound may prize a different ancestor. The old clans retain advantages in land and senior appointments, and these household remembrances help explain why an impressive imperial title does not settle questions of standing among them.",
       "polygon": [
         [
           227,
@@ -222,7 +222,7 @@
     {
       "id": "north-causeway",
       "name": "North Causeway",
-      "description": "A gate road serving imperial traffic runs between older houses, carters' lodgings and smiths' yards.",
+      "description": "A gate road serving imperial traffic runs between older houses, carters' lodgings and smiths' yards. The road does two sorts of work at once. A rider can change mounts for imperial business while a carter seeks a bed or a smith in the houses along the same approach. North Road Stables is a useful landmark for travelers who need to leave early by the north gate.",
       "polygon": [
         [
           627,
@@ -277,7 +277,7 @@
     {
       "id": "braziers-close",
       "name": "Braziers' Close",
-      "description": "Military workshops rise around furnace yards on the seam between the imperial courts and supply districts.",
+      "description": "Military workshops rise around furnace yards on the seam between the imperial courts and supply districts. A wagon wheel fitting leaving Bronze Casting Hall may matter to a supply officer as much as a chest of arms. The workers must shape replacements for gear already in service. Anyone following an army along its roads sees the result long after the heat and noise of this quarter are out of earshot.",
       "polygon": [
         [
           872,
@@ -324,7 +324,7 @@
     {
       "id": "stores-of-the-eye",
       "name": "Stores of the Eye",
-      "description": "Walled grain reserves stand close to the quay. Gate guards count the cartloads leaving as carefully as those entering.",
+      "description": "Walled grain reserves stand close to the quay. Gate guards count the cartloads leaving as carefully as those entering. The Eastern Grain Rounds receive the harvest of surrounding estates. The same bins can supply bread in Gorvath or provisions for a march. A barge crew delivering grain has little say in that choice, and the guarded outward loads show where authority over the harvest changes hands.",
       "polygon": [
         [
           1036,
@@ -363,7 +363,7 @@
     {
       "id": "red-quays",
       "name": "Red Quays",
-      "description": "The waterfront turns south around the curve of the city. Cargo crews, tally clerks and barge families find work along the stepped landings.",
+      "description": "The waterfront turns south around the curve of the city. Cargo crews, tally clerks and barge families find work along the stepped landings. Near Barge Factors' Court a carrier can secure a berth and find a crew within sight of the storeyards. Families who live by the river and clerks who record each load meet on the same steps. One wants a clear landing before the next hull arrives, the other an accurate tally before this one leaves.",
       "polygon": [
         [
           1122,
@@ -414,7 +414,7 @@
     {
       "id": "eastward-barracks",
       "name": "Eastward Barracks",
-      "description": "Parade yards and narrow barrack blocks take up much of the eastern approach. Nearby streets supply harness, food and repairs.",
+      "description": "Parade yards and narrow barrack blocks take up much of the eastern approach. Nearby streets supply harness, food and repairs. Units bound for the road or a boat can form at East Drill Square. Householders along the approach have customers when a unit prepares to leave, often for the unglamorous things a parade conceals, from a meal to a sound strap. A traveler seeking such repairs has good reason to come east.",
       "polygon": [
         [
           1044,
@@ -457,7 +457,7 @@
     {
       "id": "seven-ovens",
       "name": "Seven Ovens",
-      "description": "Old neighborhoods bend around shared ovens and small clan courts. Orc, hobgoblin and goblin households keep distinct histories here.",
+      "description": "Old neighborhoods bend around shared ovens and small clan courts. Orc, hobgoblin and goblin households keep distinct histories here. At the Bakers’ Green a customer buying a flat loaf stands among people whose families remember different sides of the Dominion's rise. A shared oven settles the practical question of where to bake. It leaves room at the same table for quite different stories about the clans and their empire.",
       "polygon": [
         [
           162,
@@ -504,7 +504,7 @@
     {
       "id": "the-potmarket",
       "name": "The Potmarket",
-      "description": "Potters, small traders and former soldiers crowd the streets west of the avenue. Local wares share shopfronts with goods brought upriver.",
+      "description": "Potters, small traders and former soldiers crowd the streets west of the avenue. Local wares share shopfronts with goods brought upriver. A kiln owner setting out local vessels at West Pot Square sells alongside traders who have paid to bring their goods upriver. A buyer can compare their work in one walk around the green. Former soldiers are among the people earning a living in this crowded quarter of the capital.",
       "polygon": [
         [
           170,
@@ -555,7 +555,7 @@
     {
       "id": "bond-yards",
       "name": "Bond Yards",
-      "description": "Walled labor yards occupy the southwest quarter. Their gates separate the living quarters of enslaved workers from the adjoining streets.",
+      "description": "Walled labor yards occupy the southwest quarter. Their gates separate the living quarters of enslaved workers from the adjoining streets. Consignments arriving at Southwest Work Court have people waiting to turn them into finished work. Those people have no corresponding freedom to follow the goods out through the gates. Seen from outside, the guarded division between homes and street makes the place slavery occupies in Gorvath's economy unmistakable.",
       "polygon": [
         [
           137,
@@ -602,7 +602,7 @@
     {
       "id": "low-kilns",
       "name": "Low Kilns",
-      "description": "Narrow lanes below the storeyards house dock laborers and industrial workers. Their passageways carry little of the breeze that reaches the noble gardens.",
+      "description": "Narrow lanes below the storeyards house dock laborers and industrial workers. Their passageways carry little of the breeze that reaches the noble gardens. On Coppers' Lane the price of firing metal is shared by people whose workshops have very little space. The workers who unload the quays and make Gorvath's small goods come home to the same still air. A buyer needing a piece repaired can ask here among the small furnaces.",
       "polygon": [
         [
           776,
@@ -653,7 +653,7 @@
     {
       "id": "avenue-market",
       "name": "Avenue Market",
-      "description": "A line of open stalls breaks the ceremonial avenue just above the southern wards. Estate produce and soldiers' provisions change hands side by side.",
+      "description": "A line of open stalls breaks the ceremonial avenue just above the southern wards. Estate produce and soldiers' provisions change hands side by side. Canvas stalls fill gaps beside permanent booths at South Victualing Market. A household buying supper and someone provisioning soldiers can draw on the same harvest, even as cartloads pass into guarded reserves elsewhere. The southern wards offer a clearer view of that competition than the formal avenue uphill.",
       "polygon": [
         [
           694,
@@ -704,7 +704,7 @@
         297
       ],
       "category": "Government",
-      "description": "A succession of guarded courts separates the public audience hall from the imperial household.",
+      "description": "A succession of guarded courts separates the public audience hall from the imperial household. The emperor directs the Dominion's government and conquests under Gruumsh. A request concerning stores or an appointment belongs in the public audience system. An invitation into one court says little about access to the next. From the approach a petitioner can watch supplies reach the enclosure by an entirely different gate.",
       "status": "design",
       "zone": "crown-enclosure",
       "origin": "design",
@@ -722,7 +722,7 @@
         524
       ],
       "category": "Temple",
-      "description": "Witnesses assemble in the long forecourt to hear oaths to clan and priesthood.",
+      "description": "Witnesses assemble in the long forecourt to hear oaths to clan and priesthood. A public promise here has listeners who can remember exactly what was said. Mourners and soldiers both use Ash Court, and the families represented in the gathering matter alongside the priests who hear the words. Attend to the witnesses if an oath is meant to bind more than its speaker.",
       "status": "design",
       "zone": "ash-court",
       "origin": "design",
@@ -740,7 +740,7 @@
         520
       ],
       "category": "Military",
-      "description": "Officers receive unit rolls in a paved enclosure off the central avenue.",
+      "description": "Officers receive unit rolls in a paved enclosure off the central avenue. The roll turns a body of uniformed people visible on the avenue into a unit a supply officer must provide for. An observer wanting to distinguish a ceremonial gathering from the everyday work of maintaining the army can see the latter continue here after the procession disperses.",
       "status": "design",
       "zone": "command-steps",
       "origin": "design",
@@ -758,7 +758,7 @@
         227
       ],
       "category": "Memorial",
-      "description": "Visitors bring names to be spoken at the household hearths bordering this garden.",
+      "description": "Visitors bring names to be spoken at the household hearths bordering this garden. The surrounding compounds keep their own lists of honored dead. Visiting relatives can learn which name belongs at which hearth before joining the remembrance. What sounds from the street like one glorious clan history has as many tellers as there are households around the garden.",
       "status": "design",
       "zone": "first-hearths",
       "origin": "design",
@@ -776,7 +776,7 @@
         137
       ],
       "category": "Travel",
-      "description": "Riders can change mounts in the lodging yards between the north gate and the palace.",
+      "description": "Riders can change mounts in the lodging yards between the north gate and the palace. A messenger headed for court and a rider looking for the north road both need a sound horse. The same yard serves the traffic in either direction. A carter requiring lodgings or a smith can ask along the causeway while the team is being seen to.",
       "status": "design",
       "zone": "north-causeway",
       "origin": "design",
@@ -794,7 +794,7 @@
         248
       ],
       "category": "Workshop",
-      "description": "Workers cast heavy fittings and replacement pieces for the army's wagons.",
+      "description": "Workers cast heavy fittings and replacement pieces for the army's wagons. A heavy wagon can be ready in every other respect and still unable to leave without one sound fitting. The hall is an apt stop for someone interested in how the Dominion keeps freight moving. The answer begins with the people working at the furnaces of Braziers' Close.",
       "status": "design",
       "zone": "braziers-close",
       "origin": "design",
@@ -812,7 +812,7 @@
         446
       ],
       "category": "Warehouse",
-      "description": "Rows of enclosed bins hold grain from the surrounding estates for the capital and its armies.",
+      "description": "Rows of enclosed bins hold grain from the surrounding estates for the capital and its armies. Barge crews unload within reach of the walled reserves. At the gate, counting continues after delivery, as guards tally the loads issued for another destination. Whoever controls those outward carts can decide how much of the estates' harvest reaches a household and how much goes on campaign.",
       "status": "design",
       "zone": "stores-of-the-eye",
       "origin": "design",
@@ -830,7 +830,7 @@
         582
       ],
       "category": "Harbor",
-      "description": "Carriers bargain for crews and berths where two quays meet beneath the storeyards.",
+      "description": "Carriers bargain for crews and berths where two quays meet beneath the storeyards. An arriving crew can seek its next berth before going back down to the stepped landings. Someone looking to travel by river can ask who still has space here. A position beneath the grain stores puts the court close to employers who can fill a boat by themselves.",
       "status": "design",
       "zone": "red-quays",
       "origin": "design",
@@ -848,7 +848,7 @@
         334
       ],
       "category": "Military",
-      "description": "The long raised square serves units preparing to leave Gorvath by boat or road.",
+      "description": "The long raised square serves units preparing to leave Gorvath by boat or road. Harness suppliers and repairers in the surrounding streets have a good view of the preparations. A customer needing the same work may find it easier to ask which team is leaving and when, rather than trying to get the attention of an officer on the square.",
       "status": "design",
       "zone": "eastward-barracks",
       "origin": "design",
@@ -866,7 +866,7 @@
         328
       ],
       "category": "Market",
-      "description": "Bakers sell flat loaves under a stand of trees beside the busiest cross street.",
+      "description": "Bakers sell flat loaves under a stand of trees beside the busiest cross street. Someone coming through Seven Ovens can buy a meal here without seeking introduction to a clan household. The loaves come from a neighborhood that shares ovens across families with quite different histories. For the price of bread, a visitor can spend a little time on their common ground.",
       "status": "design",
       "zone": "seven-ovens",
       "origin": "design",
@@ -884,7 +884,7 @@
         514
       ],
       "category": "Market",
-      "description": "Kiln owners and river traders rent stalls in and around the old green.",
+      "description": "Kiln owners and river traders rent stalls in and around the old green. Household wares made in Gorvath can be set beside pieces brought upriver. A buyer can talk to a kiln owner about a vessel that needs replacing or to a trader about something rarely made in the city. The place to start depends on which sort of pot broke.",
       "status": "design",
       "zone": "the-potmarket",
       "origin": "design",
@@ -902,7 +902,7 @@
         651
       ],
       "category": "Labor yard",
-      "description": "A guarded yard receives work assignments and consignments of raw materials.",
+      "description": "A guarded yard receives work assignments and consignments of raw materials. The people waiting for work here are enslaved. A load enters through the gate as a consignment, while the households required to work it live behind that same boundary. A visitor tracing a finished good back to its maker encounters a guard’s authority before reaching the person who made it.",
       "status": "design",
       "zone": "bond-yards",
       "origin": "design",
@@ -920,7 +920,7 @@
         768
       ],
       "category": "Craft",
-      "description": "Small-scale metalworkers share fuel and furnace time along a close-packed row of workshops.",
+      "description": "Small-scale metalworkers share fuel and furnace time along a close-packed row of workshops. A customer carrying a small repair through the Low Kilns can ask who next has time at the furnace. The answer depends on the neighbors as well as the craftworker. Their arrangement makes metalwork possible in a lane where few shops could maintain enough fuel and space on their own.",
       "status": "design",
       "zone": "low-kilns",
       "origin": "design",
@@ -938,7 +938,7 @@
         668
       ],
       "category": "Market",
-      "description": "Canvas stalls are packed into the spaces between the road and the permanent booths.",
+      "description": "Canvas stalls are packed into the spaces between the road and the permanent booths. Estate produce comes here to feed both residents and soldiers. Someone buying a meal can see what the harvest means at stall scale, a few provisions carried away on foot. At Stores of the Eye, guards count goods from the same country by the cartload.",
       "status": "design",
       "zone": "avenue-market",
       "origin": "design",

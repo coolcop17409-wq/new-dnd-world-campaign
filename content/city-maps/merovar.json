@@ -5,7 +5,7 @@
   "state": "Talassar",
   "region": "Namarra",
   "parent_world_name": "Merovar",
-  "summary": "Merovar faces Lastlight across the sea. Its merchant houses outfit ships, finance cargoes and seek a greater voice at Talassar’s court across the water.",
+  "summary": "Merovar is Talassar’s leading port on Namarra, with a sheltered trading basin facing the crossing to Lastlight and working yards cut into the cliff beside it. The two harbors do different business. In one, pilots and factors work out whether a proposed crossing can accommodate passengers, provisions and paying cargo. In the other, timber comes in by water and spends time seasoning above the spray before a shipwright will use it. From the point between them a lookout can get news to either side faster than someone going round the city on foot.\n\nAcross the sea in Arden sits the Talassari court. The crown appoints officers here, but it depends on people who can finance a cargo, fit out a hull and find a crew. The merchants of Merovar want a voice at court proportionate to the wealth they send across the water. A petition might begin at the Crown Receiver’s Terrace. An understanding of who actually carries the risk of a voyage might begin over stew at the Open Mess, in the hearing of shipwrights and sailors from several ports.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "saltwind-steps",
       "name": "Saltwind Steps",
-      "description": "Older houses climb the western wall in close rows. Shipwrights and sailmakers take the steep lanes down to their work.",
+      "description": "Older houses climb the western wall in close rows. Shipwrights and sailmakers take the steep lanes down to their work. Along the slope the bakers send quite different loaves to the same waterfront. There is fresh bread for a crew still ashore and biscuit for people who cannot count on seeing another oven for the length of a crossing.",
       "polygon": [
         [
           138,
@@ -73,7 +73,7 @@
     {
       "id": "the-enclosed-court",
       "name": "The Enclosed Court",
-      "description": "A prosperous trading household occupies a walled court above the western basin. Its neighbors rent storage rooms to visiting factors.",
+      "description": "A prosperous trading household occupies a walled court above the western basin. Its neighbors rent storage rooms to visiting factors. For a visiting factor the distinction between the rented store and the counting room can be important. A small sealed sample can be carried in to the Cypress Countinghouse and considered in the shade while the bulk of the goods stay under cover.",
       "polygon": [
         [
           271,
@@ -108,7 +108,7 @@
     {
       "id": "the-high-road",
       "name": "The High Road",
-      "description": "Shops and lodging houses line the approach from the main northern gate. Cart traffic splits here between the two basins.",
+      "description": "Shops and lodging houses line the approach from the main northern gate. Cart traffic splits here between the two basins. At the Inland Factors’ Rooms a carrier can take a bed and arrange onward delivery before committing a loaded wagon to either basin. A turn towards the deep freight berths serves quite different customers from the road down towards the shipyards.",
       "polygon": [
         [
           448,
@@ -151,7 +151,7 @@
     {
       "id": "crown-terrace",
       "name": "Crown Terrace",
-      "description": "The crown maintains an administrative presence among the port’s wealthiest merchants. Terraced gardens frame the climb to a formal public entrance.",
+      "description": "The crown maintains an administrative presence among the port’s wealthiest merchants. Terraced gardens frame the climb to a formal public entrance. The officers here can receive a petition for the crown and send a packet by sea. Merchants may supply the cargoes and even the ship carrying it, but a good berth in Merovar and a hearing at the court in Arden are different things.",
       "polygon": [
         [
           788,
@@ -198,7 +198,7 @@
     {
       "id": "east-garden-houses",
       "name": "East Garden Houses",
-      "description": "Elevated compounds overlook the harbor. Merchant families entertain captains here or retreat from the work of the countinghouses below.",
+      "description": "Elevated compounds overlook the harbor. Merchant families entertain captains here or retreat from the work of the countinghouses below. For an overseas family waiting to sail, shaded rooms in a hospitality court have a practical value that the view alone scarcely conveys. A captain received here can talk about the onward passage at some distance from brokers negotiating over the cargo below.",
       "polygon": [
         [
           1055,
@@ -249,7 +249,7 @@
     {
       "id": "the-scale-streets",
       "name": "The Scale Streets",
-      "description": "Short commercial blocks between the road and the quays house brokers, weighers and public notaries. Doors open immediately onto the crowded streets.",
+      "description": "Short commercial blocks between the road and the quays house brokers, weighers and public notaries. Doors open immediately onto the crowded streets. The Stamped Weights give buyers a point of comparison independent of an individual trader's scale. On the way from quay to countinghouse a carrier can settle how much is actually in a consignment before someone starts to argue what it is worth.",
       "polygon": [
         [
           471,
@@ -300,7 +300,7 @@
     {
       "id": "the-lastlight-quays",
       "name": "The Lastlight Quays",
-      "description": "The western basin serves deep-loaded trading vessels. Carriers keep the approaches to the quays clear for runs bound across the water to Lastlight.",
+      "description": "The western basin serves deep-loaded trading vessels. Carriers keep the approaches to the quays clear for runs bound across the water to Lastlight. Here the timing of a ship’s departure reaches far beyond the waterfront. Grain and other provisions sent across to Lastlight may be destined for its kitchens, while the people seeking passage have to compete for room with cargo earning freight.",
       "polygon": [
         [
           351,
@@ -367,7 +367,7 @@
     {
       "id": "chandlers-rise",
       "name": "Chandlers’ Rise",
-      "description": "Small shops between the western wall and water sell rope, sailcloth, baskets and hot food. Rooms above hold crews between voyages.",
+      "description": "Small shops between the western wall and water sell rope, sailcloth, baskets and hot food. Rooms above hold crews between voyages. A crew looking for a missing coil of rope can buy it here and eat while the riggers finish preparing it. Beds over the shops keep people between voyages close to the lines, boats and work they will need when recalled.",
       "polygon": [
         [
           67,
@@ -426,7 +426,7 @@
     {
       "id": "west-breakwater-ward",
       "name": "West Breakwater Ward",
-      "description": "A long inhabited spur shelters the western basin. Warehouses crowd the quay while the outer wall meets the swell.",
+      "description": "A long inhabited spur shelters the western basin. Warehouses crowd the quay while the outer wall meets the swell. The raised thresholds at Whitecap Stores mark how far the weather can reach into a working day. Hemp or grain stored here needs protection from water even when the vessel waiting for it is lying safely inside the basin.",
       "polygon": [
         [
           138,
@@ -489,7 +489,7 @@
     {
       "id": "two-harbor-point",
       "name": "Two-Harbor Point",
-      "description": "The central headland separates commercial water from the eastern working basin. Signals and pilots move swiftly between the two sides.",
+      "description": "The central headland separates commercial water from the eastern working basin. Signals and pilots move swiftly between the two sides. A message from the Signal House can beat a messenger following the warehouse streets between basins. For a pilot, knowing which side of the point needs a boat can be more useful than learning that a ship somewhere in the harbor is ready.",
       "polygon": [
         [
           822,
@@ -552,7 +552,7 @@
     {
       "id": "cliffship-yards",
       "name": "Cliffship Yards",
-      "description": "Stone-backed building yards and boat sheds step down the eastern cliff. Timber comes in by water and is seasoned high above the spray.",
+      "description": "Stone-backed building yards and boat sheds step down the eastern cliff. Timber comes in by water and is seasoned high above the spray. At the Great Mould Loft a shipwright first works out the curve a hull should take. Timber must reach these upper floors sound and seasoned before anyone starts lowering planks to the slips, a reason the city needs dry ground as well as a deep basin.",
       "polygon": [
         [
           1260,
@@ -611,7 +611,7 @@
     {
       "id": "pierward",
       "name": "Pierward",
-      "description": "The small harbor streets supply crews in the eastern basin. Bakers, coopers and traders share the last level ground below the gardens.",
+      "description": "The small harbor streets supply crews in the eastern basin. Bakers, coopers and traders share the last level ground below the gardens. A cooper's barrel or a baker’s loaf can go straight down to a working boat from here. For a traveler looking to talk with the people who built a vessel, the common tables of the Open Mess are closer to the yards than the wealthy garden houses.",
       "polygon": [
         [
           1006,
@@ -674,7 +674,7 @@
         282
       ],
       "category": "Public kitchen",
-      "description": "Three joined bakeries send biscuit and fresh loaves downhill in slatted handcarts.",
+      "description": "Three joined bakeries send biscuit and fresh loaves downhill in slatted handcarts. A crew taking bread down to a waiting ship has a choice between fresh loaves for an immediate meal and biscuit for time at sea. The steep route also favors a small slatted cart that a worker can handle in the old lanes.",
       "status": "design",
       "zone": "saltwind-steps",
       "origin": "design",
@@ -692,7 +692,7 @@
         187
       ],
       "category": "Commerce",
-      "description": "Brokers meet in the shade while porters move sealed samples from the street into the counting room.",
+      "description": "Brokers meet in the shade while porters move sealed samples from the street into the counting room. A carried sample lets the people paying for a cargo inspect it without unloading the whole consignment into a private court. Visiting factors can rent storage nearby while the brokers sit down over the terms.",
       "status": "design",
       "zone": "the-enclosed-court",
       "origin": "design",
@@ -710,7 +710,7 @@
         166
       ],
       "category": "Hospitality",
-      "description": "Carriers can book a bed, rent a locked stall and arrange a delivery without entering either dock district.",
+      "description": "Carriers can book a bed, rent a locked stall and arrange a delivery without entering either dock district. An inland team can stop near the gate and settle both the security of its goods and who will take them onward. A driver unfamiliar with Merovar need not take a wagon down to the wrong basin to discover where it belongs.",
       "status": "design",
       "zone": "the-high-road",
       "origin": "design",
@@ -728,7 +728,7 @@
         164
       ],
       "category": "Government",
-      "description": "Appointed officers receive carriers and merchants in a shaded outer court; royal packets leave by sea.",
+      "description": "Appointed officers of the Talassari crown receive carriers and merchants in this shaded outer court. A petition or report for the royal court in Arden must still travel in a packet by sea. Even a merchant who can settle a bargain in a single visit to a countinghouse has to allow for that crossing.",
       "status": "design",
       "zone": "crown-terrace",
       "origin": "design",
@@ -746,7 +746,7 @@
         220
       ],
       "category": "Estate",
-      "description": "Overseas guests are met in a garden court with shaded rooms for families awaiting passage.",
+      "description": "Overseas guests are met in a garden court with shaded rooms for families awaiting passage. Families can meet a captain before making for the crowded quays with their baggage. The sheltered garden gives an overseas guest a place to wait when the ship and the people paying for its voyage are still arranging a crossing.",
       "status": "design",
       "zone": "east-garden-houses",
       "origin": "design",
@@ -764,7 +764,7 @@
         330
       ],
       "category": "Commerce",
-      "description": "A covered yard keeps public test weights beside the traders’ own scales.",
+      "description": "A covered yard keeps public test weights beside the traders’ own scales. A buyer can bring a doubtful measure here and set it against a known weight before closing the bargain. Keeping the weights under cover matters in streets where several brokers may all have used their own scales on the same cargo.",
       "status": "design",
       "zone": "the-scale-streets",
       "origin": "design",
@@ -782,7 +782,7 @@
         461
       ],
       "category": "Navigation",
-      "description": "Pilots and factors compare proposed crossings before committing passengers, provisions and paid cargo.",
+      "description": "The Convoy Berth Exchange is where pilots and factors plan the crossing from Merovar to Lastlight. A traveler can ask whether a sailing has space for a person as well as for the paid freight. A supplier with provisions faces the same question from the other side of the bargain.",
       "status": "design",
       "zone": "the-lastlight-quays",
       "origin": "design",
@@ -800,7 +800,7 @@
         538
       ],
       "category": "Workshop",
-      "description": "Riggers lay out rope beneath an open-sided loft tall enough to dry wet lines.",
+      "description": "The Spliced Eye is a riggers’ yard under an open-sided loft in Chandlers’ Rise. They lay wet rope out at length to dry. A sailor bringing in a doubtful line can inspect it alongside the worker who will make the splice, before putting it back aboard.",
       "status": "design",
       "zone": "chandlers-rise",
       "origin": "design",
@@ -818,7 +818,7 @@
         748
       ],
       "category": "Warehouse",
-      "description": "Raised thresholds keep sacks of grain and coils of hemp clear of water thrown over the outer wall.",
+      "description": "Raised thresholds keep sacks of grain and coils of hemp clear of water thrown over the outer wall. Grain and hemp can both lose their value long before a wave has settled back below the wall. A carrier meeting a cargo here should look on the raised, landward side for the sacks and coils that stayed dry through the swell.",
       "status": "design",
       "zone": "west-breakwater-ward",
       "origin": "design",
@@ -836,7 +836,7 @@
         655
       ],
       "category": "Navigation",
-      "description": "Lookouts carry word to boats on either side of the stone point without waiting for a circuit of the city.",
+      "description": "Lookouts at the Two-Harbor Signal House pass word to boats in both of Merovar’s basins. Their stone point interrupts the walk along the waterfront, but gives them a view to either side. A pilot at the commercial quays can learn whether the call for a boat came from the loaded traders nearby or the shipwrights across the point.",
       "status": "design",
       "zone": "two-harbor-point",
       "origin": "design",
@@ -854,7 +854,7 @@
         550
       ],
       "category": "Shipyard",
-      "description": "Shipwrights lay out full-size hull curves in a long building above the tide. Planks can be lowered directly to the slips.",
+      "description": "Shipwrights lay out full-size hull curves in a long building above the tide. Planks can be lowered directly to the slips. Full-size curves give the builders a common shape against which to fit the timber before it reaches the hull. A visitor can follow the work down toward the slips, from a dry floor above the spray to planks being lowered into place.",
       "status": "design",
       "zone": "cliffship-yards",
       "origin": "design",
@@ -872,7 +872,7 @@
         407
       ],
       "category": "Social",
-      "description": "An inn yard serves stew at long tables where shipwrights and mariners of several ports exchange news.",
+      "description": "An inn yard serves stew at long tables where shipwrights and mariners of several ports exchange news. A traveler bound for another port can hear about both the passage and the condition of the hull over one bowl. A shipwright who worked on a boat may be eating beside a mariner who has actually sailed in it.",
       "status": "design",
       "zone": "pierward",
       "origin": "design",

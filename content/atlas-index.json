@@ -3,19 +3,19 @@
   "mode": "source_locator_index",
   "master": {
     "library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
-    "sha256": "18b0507038559e72682abf8895caa3663d6b4106561351581a209eb9492e3db9",
+    "sha256": "b3189ee99ca7bb60fd3440fb1d6150e43a026dcdca9d278057c2fdac202e307c",
     "review": "ATLAS-D454-GREYREACH-THORNMERE-ILVARAN-001",
     "coverage_day": 454,
     "exact_names_sha256": "1911169204bd5467d12d1a020b8af665eaa9ea2b299dbc4eb502632977d9bf72",
     "exact_names_fnv32": "7aefe821",
     "source": "assets/README.md",
-    "edition": 73,
+    "edition": 74,
     "site": {
       "project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
       "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
-      "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_0c7e8a93a7bc8191bb21119e878a4f7a",
-      "source_commit": "74d3de26bd518c090776cdad5962134822cca6f0",
-      "deployment_id": "appgdep_6b19ae58fff08191a4bfa923e5bea43c"
+      "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_e5e8d8f3b2bc819180aeca2d22c06e16",
+      "source_commit": "9ae1fb7bd3c59f26fb4e1a7988ac5a4af8270306",
+      "deployment_id": "appgdep_6b19b44fa2548191b5bb2eeaffc6add7"
     },
     "city_maps": {
       "orsaven": {
@@ -27,7 +27,8 @@
         "world_entry": "Orsaven",
         "data_path": "content/city-maps/orsaven.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=orsaven",
-        "base_image_sha256": "5489e713305e36daffb2afbf64c3bcc644669dea51ce062ebe47beb57fa5c494"
+        "base_image_sha256": "5489e713305e36daffb2afbf64c3bcc644669dea51ce062ebe47beb57fa5c494",
+        "description_edition": 74
       },
       "allhaven": {
         "source": "city-plates",
@@ -38,7 +39,8 @@
         "world_entry": "Allhaven",
         "data_path": "content/city-maps/allhaven.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=allhaven",
-        "base_image_sha256": "643406c3a8171bb306673c64e57c3a9373876be8343c4905c05d6355878b469a"
+        "base_image_sha256": "643406c3a8171bb306673c64e57c3a9373876be8343c4905c05d6355878b469a",
+        "description_edition": 74
       },
       "ashcrown": {
         "source": "city-plates",
@@ -55,7 +57,8 @@
           "location": "varkhaz-prison",
           "zone": "crown-wall",
           "display": "city-precinct"
-        }
+        },
+        "description_edition": 74
       },
       "bellhaven": {
         "source": "city-plates",
@@ -66,7 +69,8 @@
         "world_entry": "Bellhaven",
         "data_path": "content/city-maps/bellhaven.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=bellhaven",
-        "base_image_sha256": "70ed19b1b8912d0b5aee18d8904f91312fccc8aba71807fe1871037a7cea2bf2"
+        "base_image_sha256": "70ed19b1b8912d0b5aee18d8904f91312fccc8aba71807fe1871037a7cea2bf2",
+        "description_edition": 74
       },
       "blackweir": {
         "source": "city-plates",
@@ -83,7 +87,8 @@
           "location": "mordrath-prison",
           "zone": "outer-works",
           "display": "city-precinct"
-        }
+        },
+        "description_edition": 74
       },
       "caer-veylan": {
         "source": "city-plates",
@@ -94,7 +99,8 @@
         "world_entry": "Caer Veylan",
         "data_path": "content/city-maps/caer-veylan.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=caer-veylan",
-        "base_image_sha256": "f6255c6a4c3673164279eae047f1808843b20873c2199f634aa1992bc08a5bdc"
+        "base_image_sha256": "f6255c6a4c3673164279eae047f1808843b20873c2199f634aa1992bc08a5bdc",
+        "description_edition": 74
       },
       "caereth": {
         "source": "city-plates",
@@ -105,7 +111,8 @@
         "world_entry": "Caereth",
         "data_path": "content/city-maps/caereth.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=caereth",
-        "base_image_sha256": "4b604f59e3275475fa857eaeb366dbc51b0c6900c09d24e933919862acea8ff3"
+        "base_image_sha256": "4b604f59e3275475fa857eaeb366dbc51b0c6900c09d24e933919862acea8ff3",
+        "description_edition": 74
       },
       "dawnrest": {
         "source": "city-plates",
@@ -116,7 +123,8 @@
         "world_entry": "Dawnrest",
         "data_path": "content/city-maps/dawnrest.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=dawnrest",
-        "base_image_sha256": "ba2403738b38248f751415343e644fed25c1eece989b30697f021a45e5ca92a1"
+        "base_image_sha256": "ba2403738b38248f751415343e644fed25c1eece989b30697f021a45e5ca92a1",
+        "description_edition": 74
       },
       "dunrath": {
         "source": "city-plates",
@@ -127,7 +135,8 @@
         "world_entry": "Dunrath",
         "data_path": "content/city-maps/dunrath.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=dunrath",
-        "base_image_sha256": "29c56403d2f00f589caaf950f53bf9072211352d3073215c59582487def9c8ed"
+        "base_image_sha256": "29c56403d2f00f589caaf950f53bf9072211352d3073215c59582487def9c8ed",
+        "description_edition": 74
       },
       "dunwall": {
         "source": "city-plates",
@@ -138,7 +147,8 @@
         "world_entry": "Dunwall Crossing",
         "data_path": "content/city-maps/dunwall.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=dunwall",
-        "base_image_sha256": "a260ddd6e9284284626ca9c82c6d3153506b73e15aac010352f16f79bbba0888"
+        "base_image_sha256": "a260ddd6e9284284626ca9c82c6d3153506b73e15aac010352f16f79bbba0888",
+        "description_edition": 74
       },
       "embercrown": {
         "source": "city-plates",
@@ -149,7 +159,8 @@
         "world_entry": "Embercrown",
         "data_path": "content/city-maps/embercrown.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=embercrown",
-        "base_image_sha256": "070fa849150bc7018de32a0f6138f85141e25c3ee5d26788841cccdab675ce6a"
+        "base_image_sha256": "070fa849150bc7018de32a0f6138f85141e25c3ee5d26788841cccdab675ce6a",
+        "description_edition": 74
       },
       "frostbound": {
         "source": "city-plates",
@@ -166,7 +177,8 @@
           "location": "iskora-prison",
           "zone": "outlying-mountains",
           "display": "regional-inset"
-        }
+        },
+        "description_edition": 74
       },
       "gorvath": {
         "source": "city-plates",
@@ -177,7 +189,8 @@
         "world_entry": "Gorvath",
         "data_path": "content/city-maps/gorvath.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=gorvath",
-        "base_image_sha256": "a01462503bc5467fd378d280c1a971e1b210393675678ab936b2d934145e5095"
+        "base_image_sha256": "a01462503bc5467fd378d280c1a971e1b210393675678ab936b2d934145e5095",
+        "description_edition": 74
       },
       "harrowdelve": {
         "source": "city-plates",
@@ -188,7 +201,8 @@
         "world_entry": "Harrowdelve",
         "data_path": "content/city-maps/harrowdelve.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=harrowdelve",
-        "base_image_sha256": "fc31e57e04a91fe572e51193a80160d79912ec2d9315f7bd2c97bfd0087aa736"
+        "base_image_sha256": "fc31e57e04a91fe572e51193a80160d79912ec2d9315f7bd2c97bfd0087aa736",
+        "description_edition": 74
       },
       "hearthmeet": {
         "source": "city-plates",
@@ -199,7 +213,8 @@
         "world_entry": "Hearthmeet",
         "data_path": "content/city-maps/hearthmeet.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=hearthmeet",
-        "base_image_sha256": "ae20b8d5bc52621f639c99571c14134ba8ddba943283e1cd9be1a14b83febd8f"
+        "base_image_sha256": "ae20b8d5bc52621f639c99571c14134ba8ddba943283e1cd9be1a14b83febd8f",
+        "description_edition": 74
       },
       "hearthwick": {
         "source": "city-plates",
@@ -210,7 +225,8 @@
         "world_entry": "Hearthwick",
         "data_path": "content/city-maps/hearthwick.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=hearthwick",
-        "base_image_sha256": "858d989f3ecb7f223670fa0d051024298cbc9f5e654446ec86aa0adedce53fce"
+        "base_image_sha256": "858d989f3ecb7f223670fa0d051024298cbc9f5e654446ec86aa0adedce53fce",
+        "description_edition": 74
       },
       "ilarath": {
         "source": "city-plates",
@@ -221,7 +237,8 @@
         "world_entry": "Ilarath",
         "data_path": "content/city-maps/ilarath.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=ilarath",
-        "base_image_sha256": "ebac0f89ff057d903e221f22610d1f1427d87a179169017a9dcb441a42c45644"
+        "base_image_sha256": "ebac0f89ff057d903e221f22610d1f1427d87a179169017a9dcb441a42c45644",
+        "description_edition": 74
       },
       "kithring": {
         "source": "city-plates",
@@ -232,7 +249,8 @@
         "world_entry": "Kithring",
         "data_path": "content/city-maps/kithring.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=kithring",
-        "base_image_sha256": "87690ddb3b7ffad3507c48a40855ccdd2138fca7f7b55250e3cc1669669cb09b"
+        "base_image_sha256": "87690ddb3b7ffad3507c48a40855ccdd2138fca7f7b55250e3cc1669669cb09b",
+        "description_edition": 74
       },
       "merovar": {
         "source": "city-plates",
@@ -243,7 +261,8 @@
         "world_entry": "Merovar",
         "data_path": "content/city-maps/merovar.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=merovar",
-        "base_image_sha256": "d8e9ee8356f88658dd151af261739d0cd85b9a63e551cc937e5885cd9483a988"
+        "base_image_sha256": "d8e9ee8356f88658dd151af261739d0cd85b9a63e551cc937e5885cd9483a988",
+        "description_edition": 74
       },
       "prismhollow": {
         "source": "city-plates",
@@ -254,7 +273,8 @@
         "world_entry": "Prismhollow",
         "data_path": "content/city-maps/prismhollow.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=prismhollow",
-        "base_image_sha256": "1adc1a42620cfb2f02c8448b2d2837f00f66a2cbc755e2053c40bb1b2a6ca43c"
+        "base_image_sha256": "1adc1a42620cfb2f02c8448b2d2837f00f66a2cbc755e2053c40bb1b2a6ca43c",
+        "description_edition": 74
       },
       "sarazir": {
         "source": "city-plates",
@@ -265,7 +285,8 @@
         "world_entry": "Sarazir",
         "data_path": "content/city-maps/sarazir.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=sarazir",
-        "base_image_sha256": "3b6a263fa8cf76e3d2e2f9c205fa2e760b45c917ab7507c86c46beda27eabb52"
+        "base_image_sha256": "3b6a263fa8cf76e3d2e2f9c205fa2e760b45c917ab7507c86c46beda27eabb52",
+        "description_edition": 74
       },
       "selwick": {
         "source": "city-plates",
@@ -276,7 +297,8 @@
         "world_entry": "Selwick",
         "data_path": "content/city-maps/selwick.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=selwick",
-        "base_image_sha256": "28c8a5d60007a31f30172b6767c28946f2d27d84a931d39696196e4d9e9e8ca2"
+        "base_image_sha256": "28c8a5d60007a31f30172b6767c28946f2d27d84a931d39696196e4d9e9e8ca2",
+        "description_edition": 74
       },
       "sevenarches": {
         "source": "city-plates",
@@ -287,7 +309,8 @@
         "world_entry": "Sevenarches",
         "data_path": "content/city-maps/sevenarches.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=sevenarches",
-        "base_image_sha256": "4e2117923b1b77dfcb170a2839943bfb5ececc5616e38069031babfccbde2bcd"
+        "base_image_sha256": "4e2117923b1b77dfcb170a2839943bfb5ececc5616e38069031babfccbde2bcd",
+        "description_edition": 74
       },
       "southwatch": {
         "source": "city-plates",
@@ -298,7 +321,8 @@
         "world_entry": "Southwatch",
         "data_path": "content/city-maps/southwatch.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=southwatch",
-        "base_image_sha256": "fa637b37166476667d1073753ecb0eeb4f0f7e0d768e11896959f6ff363ad32d"
+        "base_image_sha256": "fa637b37166476667d1073753ecb0eeb4f0f7e0d768e11896959f6ff363ad32d",
+        "description_edition": 74
       },
       "stillglade": {
         "source": "city-plates",
@@ -309,7 +333,8 @@
         "world_entry": "Stillglade",
         "data_path": "content/city-maps/stillglade.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=stillglade",
-        "base_image_sha256": "d263e0b659a419b456195109996d25889af84099485755aaabcecbf9305b205f"
+        "base_image_sha256": "d263e0b659a419b456195109996d25889af84099485755aaabcecbf9305b205f",
+        "description_edition": 74
       },
       "stormhold": {
         "source": "city-plates",
@@ -326,7 +351,8 @@
           "location": "azrakan-prison",
           "zone": "outer-rock",
           "display": "city-precinct"
-        }
+        },
+        "description_edition": 74
       },
       "talaris": {
         "source": "city-plates",
@@ -337,7 +363,8 @@
         "world_entry": "Talaris",
         "data_path": "content/city-maps/talaris.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=talaris",
-        "base_image_sha256": "7c00e735453243afff8e167e949325d4c29f1e4142d2dee51d56ac40e938924b"
+        "base_image_sha256": "7c00e735453243afff8e167e949325d4c29f1e4142d2dee51d56ac40e938924b",
+        "description_edition": 74
       },
       "thalanor": {
         "source": "city-plates",
@@ -348,7 +375,8 @@
         "world_entry": "Thalanor",
         "data_path": "content/city-maps/thalanor.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=thalanor",
-        "base_image_sha256": "dbc4b79321c9a9da5e38d4b89b397485200fddb17f8fb670cf83876851973fd6"
+        "base_image_sha256": "dbc4b79321c9a9da5e38d4b89b397485200fddb17f8fb670cf83876851973fd6",
+        "description_edition": 74
       },
       "thornveil": {
         "source": "city-plates",
@@ -365,7 +393,8 @@
           "location": "sythrava-prison",
           "zone": "ridge-enclosure",
           "display": "city-precinct"
-        }
+        },
+        "description_edition": 74
       },
       "vathrune": {
         "source": "city-plates",
@@ -376,7 +405,8 @@
         "world_entry": "Vathrune",
         "data_path": "content/city-maps/vathrune.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=vathrune",
-        "base_image_sha256": "f65f3134745ea5790a6ca465562bb32ee4588cd5f797c4898f384f86fe1ab31c"
+        "base_image_sha256": "f65f3134745ea5790a6ca465562bb32ee4588cd5f797c4898f384f86fe1ab31c",
+        "description_edition": 74
       },
       "veyport": {
         "source": "city-plates",
@@ -387,7 +417,8 @@
         "world_entry": "Veyport",
         "data_path": "content/city-maps/veyport.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=veyport",
-        "base_image_sha256": "084e25805612c75982867b0ee1b230781d6c150ac0d3bdf0d57e1f442bb6f12d"
+        "base_image_sha256": "084e25805612c75982867b0ee1b230781d6c150ac0d3bdf0d57e1f442bb6f12d",
+        "description_edition": 74
       },
       "veyrhold": {
         "source": "city-plates",
@@ -398,7 +429,8 @@
         "world_entry": "Veyrhold",
         "data_path": "content/city-maps/veyrhold.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=veyrhold",
-        "base_image_sha256": "9b4e92e1d90207406d6421995eb893a80f687e24250314a4b33baf95609dea64"
+        "base_image_sha256": "9b4e92e1d90207406d6421995eb893a80f687e24250314a4b33baf95609dea64",
+        "description_edition": 74
       },
       "vhalzareth": {
         "source": "city-plates",
@@ -409,7 +441,8 @@
         "world_entry": "Vhalzareth",
         "data_path": "content/city-maps/vhalzareth.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=vhalzareth",
-        "base_image_sha256": "bb9d51d7c23da0b90c3b7a95efaaec60ced5bc03c150070c3cfad79c05634112"
+        "base_image_sha256": "bb9d51d7c23da0b90c3b7a95efaaec60ced5bc03c150070c3cfad79c05634112",
+        "description_edition": 74
       },
       "waymeet": {
         "source": "city-plates",
@@ -420,13 +453,14 @@
         "world_entry": "Waymeet",
         "data_path": "content/city-maps/waymeet.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=waymeet",
-        "base_image_sha256": "944912c5004c9b9aaea8d49b76e2d8c7e895c8aa92f0b03c7658bf668ecc2451"
+        "base_image_sha256": "944912c5004c9b9aaea8d49b76e2d8c7e895c8aa92f0b03c7658bf668ecc2451",
+        "description_edition": 74
       }
     },
     "city_edition": "CITY-PLATES-20261209-001",
     "city_asset_pack": {
       "library_id": "libfile_0a4501de30dc81919ffecee24643c03e",
-      "sha256": "cda680663019c464f892972d792631274200eaf1384b27d31c7abbc4c3f0d150"
+      "sha256": "7b6825458725ae65f646f2c0534fad6d9b6c5d6ea3bb8551491f4a70ace4ab42"
     },
     "navigation": {
       "edition": 73,
@@ -438,6 +472,26 @@
       },
       "search": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=search",
       "city_prisons": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=cities&collection=prisons"
+    },
+    "descriptions": {
+      "edition": 74,
+      "standard": "content/atlas-editorial/README.md",
+      "independent_reviews": "content/atlas-editorial/reviews/",
+      "counts": {
+        "city_overviews": 34,
+        "districts": 402,
+        "city_locations": 600,
+        "major_states": 29,
+        "minor_polities": 150,
+        "geographic_overviews": 7,
+        "regional_register": 329,
+        "journey_introductions": 13
+      },
+      "reviewed": 1564,
+      "score_range": [
+        86,
+        100
+      ]
     }
   },
   "entries": {

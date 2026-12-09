@@ -5,7 +5,7 @@
   "state": "Talassar",
   "region": "Arden",
   "parent_world_name": "Talaris",
-  "summary": "Talassar’s royal court overlooks a working harbor. Fleet contracts, overseas cargo and the crown’s treasury all compete for the same stretch of waterfront.",
+  "summary": "Talaris is Talassar’s royal capital on Arden and the harbor that equips its fleet. There are two waterfronts to understand. In the natural harbor, owners post freight offers, masters sign crews and clerks take declarations beneath the customs arcade. Across the guarded entrance to the naval basin, the crown issues stores and outfits vessels for its own purposes. The same households weave sails, inspect rope and repair hulls for the maritime economy that supports both. Uphill, the treasury and court hear from powerful port families whose ships and revenues the monarch needs. Talassar still trades heavily with the independent Charter Coast. Compensation and naval concessions dating to the Coast's independence make the government of the fleet a matter of treaty as well as royal prerogative. That history touches people far from an audience hall. In Lantern Steps the annual Unanswered Bell remembrance names the ships and crews that never returned. Their families can remember them publicly before the fate of a vessel has been settled in law. Someone looking for passage should start with the owners' offers. Someone looking for an absent sailor has other people to ask.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "crown-heights",
       "name": "Crown Heights",
-      "description": "Royal audiences, treasury business and naval patronage draw petitioners up from the quays. The last approach winds through a belt of planted courts.",
+      "description": "Royal audiences, treasury business and naval patronage draw petitioners up from the quays. The last approach winds through a belt of planted courts. From the limestone court a petitioner can see the masts of vessels the crown must equip, tax or call into service. Port families have reason to press their interests here, and sailors’ households live with the outcome. The route through the planted courts leaves time to find an introduction before reaching the guarded inner range.",
       "polygon": [
         [
           131,
@@ -77,7 +77,7 @@
     {
       "id": "laurel-terrace",
       "name": "Laurel Terrace",
-      "description": "Aristocratic houses line the slope below the royal walls. Formal gardens break into narrow lanes of tenants’ homes at the bottom.",
+      "description": "Aristocratic houses line the slope below the royal walls. Formal gardens break into narrow lanes of tenants’ homes at the bottom. An audience seeker can wait on Laurel Walk where people with influential households pass on their way uphill. Follow the slope down and the gardens give way to people renting rooms on much narrower streets. Those two uses of the same hillside give a good measure of the reach of a waterfront fortune.",
       "polygon": [
         [
           123,
@@ -128,7 +128,7 @@
     {
       "id": "northgate-lanes",
       "name": "Northgate Lanes",
-      "description": "Merchants arriving by road break up their loads beneath the high city wall. Lodgings, stables and suppliers fill the old gate approaches.",
+      "description": "Merchants arriving by road break up their loads beneath the high city wall. Lodgings, stables and suppliers fill the old gate approaches. Drivers can water a whole team at the Four Mules while goods are divided for the town. A visitor bringing a cartload from an inland farm must learn which share belongs on the open quays and which is bound for inspection on the Windward Road. Suppliers here know the roads between them.",
       "polygon": [
         [
           397,
@@ -171,7 +171,7 @@
     {
       "id": "scribes-ridges",
       "name": "Scribes’ Ridges",
-      "description": "Money changers, scriveners and clerks keep rooms above the water. Stepped lanes shorten the walk between countinghouse and palace.",
+      "description": "Money changers, scriveners and clerks keep rooms above the water. Stepped lanes shorten the walk between countinghouse and palace. A copyist can prepare a letter on the stair and, for a further fee, carry it downhill. Someone with business at both port and court can buy back much of the climb. The rented desks make expertise available to people who have no clerk of their own.",
       "polygon": [
         [
           410,
@@ -226,7 +226,7 @@
     {
       "id": "shipowners-walk",
       "name": "Shipowners’ Walk",
-      "description": "Stone courts behind the waterfront house ship owners and naval factors. Patrols and freight runners use the same north-south streets.",
+      "description": "Stone courts behind the waterfront house ship owners and naval factors. Patrols and freight runners use the same north-south streets. A berth advertised at Blue Slate Exchange is only part of a vessel’s preparation. A master still needs people willing to sail, and the navy has claims on labor and hulls of its own. Anyone signing for a voyage should establish what service and term the offer actually covers.",
       "polygon": [
         [
           740,
@@ -273,7 +273,7 @@
     {
       "id": "the-crescent-quays",
       "name": "The Crescent Quays",
-      "description": "Wharves curve around the head of the natural harbor. Customs sheds and public scales occupy the strip between the carriage road and the water.",
+      "description": "Wharves curve around the head of the natural harbor. Customs sheds and public scales occupy the strip between the carriage road and the water. A merchant with a declaration goes to the landward side of the Royal Customs House while crews wait in the seaward arcade. That separation makes sense when goods, papers and a waiting team must all meet at the same quay. Start with the public scales if the quantity itself is in doubt.",
       "polygon": [
         [
           481,
@@ -340,7 +340,7 @@
     {
       "id": "shipwrights-bank",
       "name": "Shipwrights’ Bank",
-      "description": "Timber yards and crowded shipwrights’ housing share the bank below the palace. A vessel under repair can take up an entire street end.",
+      "description": "Timber yards and crowded shipwrights’ housing share the bank below the palace. A vessel under repair can take up an entire street end. At Hawser Court, even a length of rope needs a long straight run of working ground. Families living beside the yards feel the demands of a repair in how they get home around a hull or a stretched line. Ask the riggers here about the heavy warps a ship requires.",
       "polygon": [
         [
           177,
@@ -391,7 +391,7 @@
     {
       "id": "lantern-steps",
       "name": "Lantern Steps",
-      "description": "Homes and inexpensive boarding rooms press against the southwest wall. At dusk, lamps mark the turns up from the outlying piers.",
+      "description": "Homes and inexpensive boarding rooms press against the southwest wall. At dusk, lamps mark the turns up from the outlying piers. At the Unanswered Bell Steps the annual harbor remembrance makes room for families whose missing kin have never been declared dead. A sailor seeking inexpensive lodging can follow the lamps up from the piers. Along the way the stairs record a different cost of sailing than anything listed at the freight exchange.",
       "polygon": [
         [
           143,
@@ -450,7 +450,7 @@
     {
       "id": "sailcloth-ward",
       "name": "Sailcloth Ward",
-      "description": "Weavers, suppliers and households in naval service occupy the large eastern landward neighborhoods. Their wagons descend directly to the guarded basin.",
+      "description": "Weavers, suppliers and households in naval service occupy the large eastern landward neighborhoods. Their wagons descend directly to the guarded basin. Buyers open the cloth in daylight before sealing it for fleet stores. A flaw visible in a single panel can become a difficulty for an entire crew once it is sewn into a sail. The guarded basin depends on judgments made in household workshops some distance from the water.",
       "polygon": [
         [
           970,
@@ -501,7 +501,7 @@
     {
       "id": "the-naval-basin",
       "name": "The Naval Basin",
-      "description": "Restricted quays and broad work sheds give the crown a separate naval establishment. The basin opens through a narrow guarded entry.",
+      "description": "Restricted quays and broad work sheds give the crown a separate naval establishment. The basin opens through a narrow guarded entry. At West Basin Stores a cart can deliver on the landward side while goods leave toward a ship through another door. Visitors looking to book ordinary passage should use the open commercial waterfront. A supplier working for the fleet needs to establish which stores will actually receive the consignment.",
       "polygon": [
         [
           1144,
@@ -572,7 +572,7 @@
     {
       "id": "the-outer-arsenal",
       "name": "The Outer Arsenal",
-      "description": "Support workshops and heavy stores occupy the eastern seaward headland. Roads approach inland of the exposed breakwater.",
+      "description": "Support workshops and heavy stores occupy the eastern seaward headland. Roads approach inland of the exposed breakwater. The capstans built and repaired here make it possible to shift a hull whose weight would defeat a gang working by hand. The headland keeps that heavy work near the water while giving the mechanics a landward approach. For gear that moves the ship itself, the Capstan Yard is the relevant trade.",
       "polygon": [
         [
           1126,
@@ -643,7 +643,7 @@
     {
       "id": "the-windward-road",
       "name": "The Windward Road",
-      "description": "Walled streets between inland farms and the royal basin give carriers their last staging ground before their loads are inspected.",
+      "description": "Walled streets between inland farms and the royal basin give carriers their last staging ground before their loads are inspected. Drovers at the Provisioners' Paddock move early enough to clear the way for long timber loads. Both live animals and spars need more room to turn than an ordinary market cart. A supplier coming in from the farms should first ask what is due to move along the road that day.",
       "polygon": [
         [
           1254,
@@ -706,7 +706,7 @@
         172
       ],
       "category": "Government",
-      "description": "The sovereign holds court in the limestone compound above the port. Approaching on foot gives visitors time to see how far the fleet’s masts extend.",
+      "description": "The sovereign holds court in the limestone compound above the port. Approaching on foot gives visitors time to see how far the fleet’s masts extend. The monarch needs revenue, crews and ships from powerful port cities on both Arden and Namarra. The Charter Coast’s independence left a treaty governing compensation and naval concessions, even as its merchants continued to trade here. A shipowner walking up from the waterfront to press a claim has much at stake. So do the crews waiting below to learn what service their vessel owes.",
       "status": "established",
       "zone": "crown-heights",
       "origin": "existing",
@@ -724,7 +724,7 @@
         148
       ],
       "category": "Government",
-      "description": "The royal treasury occupies an inner range close to the court and its guarded road.",
+      "description": "The royal treasury occupies an inner range close to the court and its guarded road. A navy ordered into service at the court must still be paid for. Revenue from the ports matters along this short guarded approach, and Talassar's treaty claims on the Charter Coast have a financial side as well as a naval one. An audience and the money to carry out its result are separate matters.",
       "status": "established",
       "zone": "crown-heights",
       "origin": "existing",
@@ -742,7 +742,7 @@
         361
       ],
       "category": "Garden",
-      "description": "A broad path through the garden terraces gives petitioners a place to wait for an audience.",
+      "description": "A broad path through the garden terraces gives petitioners a place to wait for an audience. A caller waiting below the royal walls can see who else has climbed through the gardens that day. For someone hoping for an introduction, that shared wait is part of court business. Tenant homes begin farther down the same slope, where a royal audience is a rather more distant prospect.",
       "status": "design",
       "zone": "laurel-terrace",
       "origin": "design",
@@ -760,7 +760,7 @@
         151
       ],
       "category": "Inn",
-      "description": "A large yard lets handlers water and unyoke a team clear of the road.",
+      "description": "A large yard lets handlers water and unyoke a team clear of the road. In Northgate Lanes a queue of laden teams can shut a narrow approach. The inn's yard gives a driver time to rest the animals while a merchant arranges the next leg into town. It is a practical meeting place for passengers arriving from the farms by road.",
       "status": "design",
       "zone": "northgate-lanes",
       "origin": "design",
@@ -778,7 +778,7 @@
         305
       ],
       "category": "Commerce",
-      "description": "Copyists rent sheltered desks along the stair and carry dispatches downhill for an additional fee.",
+      "description": "Copyists rent sheltered desks along the stair and carry dispatches downhill for an additional fee. Someone who can explain a job but cannot draft a serviceable letter can bring the matter to a desk on the stairs. The fee for taking the finished dispatch down to the waterfront is a separate bargain. Knowing that lets a customer choose between money and another climb.",
       "status": "design",
       "zone": "scribes-ridges",
       "origin": "design",
@@ -796,7 +796,7 @@
         233
       ],
       "category": "Commerce",
-      "description": "Owners post freight offers beside the inn where masters sign crews.",
+      "description": "Owners post freight offers beside the inn where masters sign crews. A visitor can compare freight space on the slate with the work of signing a crew nearby. An attractive carrying offer has little value until a vessel can actually sail. Speak to the owner about space and to the master about the people and voyage behind the offer.",
       "status": "design",
       "zone": "shipowners-walk",
       "origin": "design",
@@ -814,7 +814,7 @@
         402
       ],
       "category": "Customs",
-      "description": "Clerks receive cargo declarations on the landward side while crews wait under the seaward arcade.",
+      "description": "Clerks receive cargo declarations on the landward side while crews wait under the seaward arcade. The two sides of the building let a merchant carry papers without making a waiting crew abandon its cargo. Public scales stand along the same strip of waterfront. A dispute about a load’s weight can therefore be dealt with while it is still possible to inspect the goods.",
       "status": "design",
       "zone": "the-crescent-quays",
       "origin": "design",
@@ -832,7 +832,7 @@
         520
       ],
       "category": "Workshop",
-      "description": "Riggers stretch, twist and inspect line in a yard long enough to handle a ship’s principal warps.",
+      "description": "Riggers stretch, twist and inspect line in a yard long enough to handle a ship’s principal warps. A principal warp has to hold a vessel as it is hauled into place. Spreading the line out lets the riggers inspect more than its ends. Anyone arranging a major repair can see here why even an item coiled small enough to carry needs so much city ground to make.",
       "status": "design",
       "zone": "shipwrights-bank",
       "origin": "design",
@@ -850,7 +850,7 @@
         701
       ],
       "category": "Memorial",
-      "description": "Residents gather here at the annual harbor remembrance to name missing crews and ships.",
+      "description": "Residents gather here at the annual harbor remembrance to name missing crews and ships. Under the shared Unanswered Bell custom, speaking a name in remembrance does not require a legal declaration of death. Families can therefore stand together on these steps even when what happened at sea remains unknown. The ceremony makes space for an absence that a cargo account or a list of arrivals cannot resolve.",
       "status": "design",
       "zone": "lantern-steps",
       "origin": "design",
@@ -868,7 +868,7 @@
         223
       ],
       "category": "Commerce",
-      "description": "Sailcloth is unfolded in the daylight here before sealed lots go down to fleet stores.",
+      "description": "Sailcloth is unfolded in the daylight here before sealed lots go down to fleet stores. Buyers can see how a panel lies before it becomes part of a large sail. A weaver with a question about a rejected lot has reason to raise it while the cloth is still open here. After delivery to the guarded basin, the work is in different hands.",
       "status": "design",
       "zone": "sailcloth-ward",
       "origin": "design",
@@ -886,7 +886,7 @@
         361
       ],
       "category": "Naval",
-      "description": "The crown outfits its fleet in the long sheds along the head of the enclosed basin.",
+      "description": "The crown outfits its fleet in the long sheds along the head of the enclosed basin. A ship made ready in these sheds has already drawn on inland timber, cloth checked in daylight and stores issued across the basin. The crown's separate establishment concentrates the final work under royal authority. For anyone seeking commercial repairs to a private hull, Shipwrights’ Bank is the more useful starting point.",
       "status": "design",
       "zone": "the-naval-basin",
       "origin": "design",
@@ -904,7 +904,7 @@
         492
       ],
       "category": "Warehouse",
-      "description": "Fleet stores are issued through a landward door for carts and a second door facing the water.",
+      "description": "Fleet stores are issued through a landward door for carts and a second door facing the water. From one end a provisioner sees wagons arriving by the landward road. From the other a crew sees supplies coming down to a ship. Keeping those movements apart saves loading space in the restricted basin, where fitting out one hull must leave room to supply the next.",
       "status": "design",
       "zone": "the-naval-basin",
       "origin": "design",
@@ -922,7 +922,7 @@
         704
       ],
       "category": "Workshop",
-      "description": "Mechanics assemble and repair the wooden gear that hauls naval hulls and cargo into position.",
+      "description": "Mechanics assemble and repair the wooden gear that hauls naval hulls and cargo into position. The condition of the hauling gear can determine whether a sound crew can bring a ship to its working berth. This is where to take a question about the machinery behind the pull. The riggers who supply the long lines themselves work across at Hawser Court.",
       "status": "design",
       "zone": "the-outer-arsenal",
       "origin": "design",
@@ -940,7 +940,7 @@
         241
       ],
       "category": "Market",
-      "description": "Drovers bring meat animals through at first light, before the ship timber begins to move.",
+      "description": "Drovers bring meat animals through at first light, before the ship timber begins to move. An animal startled in the middle of a timber train is bad news for both lots. The early movement leaves the heavier freight room to approach the basin later. Someone coming by road to supply a fleet contract should arrange their arrival with those different loads in mind.",
       "status": "design",
       "zone": "the-windward-road",
       "origin": "design",

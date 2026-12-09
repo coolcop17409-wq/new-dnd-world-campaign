@@ -5,7 +5,7 @@
   "state": "Oathmark",
   "region": "Arden",
   "parent_world_name": "Hearthmeet",
-  "summary": "Headwater roads bring upland households and coastward traffic to Oathmark’s assembly town. Market yards, water crossings and public meeting places shape its center.",
+  "summary": "Hearthmeet is Oathmark’s inland assembly town, at a junction where headwater roads bring the uplands within reach of Southwatch and the sea. The voices that carry furthest in its assembly belong to recognized households. A tenant can help clear a channel and an apprentice can help mend a wagon without either gaining a seat in their own right. On Witness Green an outsider can at least hear how a matter is put before the delegates. The water reckoning before the growing season ties this town to people far downstream in Zafira. A marked jar carried from First-Water Steps expresses a pledge of cooperation. How much water will reach an orchard, and whose households must clear a channel to deliver it, still require witnesses and work. In the meantime animals come down to the beck, growers bring grain in from the eastern farms, and carters take loads south. To find company for that trip, try the Market Stone. To understand why households prize a dry kitchen above the flood line, spend time on the west bank.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "the-household-green",
       "name": "The Household Green",
-      "description": "Assembly buildings share a green with ordinary households. Representatives are drawn from recognized households, and their neighbors meet them on the same streets.",
+      "description": "Assembly buildings share a green with ordinary households. Representatives are drawn from recognized households, and their neighbors meet them on the same streets. A neighbor can give testimony at Witness Green before a delegate goes indoors. Who speaks there and who finally represents the household can be two different people. For a newcomer hoping to raise a practical matter about a road or watercourse, that distinction is worth learning before the assembly sits.",
       "polygon": [
         [
           279,
@@ -81,7 +81,7 @@
     {
       "id": "the-hall-close",
       "name": "The Hall Close",
-      "description": "Community halls and kitchens overlook a broad, irregular public space. Provisions arrive by the upland road and can be shared on feast days.",
+      "description": "Community halls and kitchens overlook a broad, irregular public space. Provisions arrive by the upland road and can be shared on feast days. Contributing households can bring food for the Work Feast Yard as well as labor for the repair itself. People who have been handling the same heavy task eat in sight of the hall where obligations are debated. A person can carry a substantial share of the work without an independent assembly seat.",
       "polygon": [
         [
           520,
@@ -136,7 +136,7 @@
     {
       "id": "ridge-gate",
       "name": "Ridge Gate",
-      "description": "Stone plots beneath the northern wall house carters, messengers and families with upland connections. The gate road skirts the working court.",
+      "description": "Stone plots beneath the northern wall house carters, messengers and families with upland connections. The gate road skirts the working court. Inside the Muster Court an upland household can lay out the tack and stores it has brought for inspection. The ordinary work of keeping animals and carts fit therefore has a public consequence. For a traveler seeking people familiar with the inland roads, these houses offer a better beginning than the coastward freight sheds.",
       "polygon": [
         [
           573,
@@ -175,7 +175,7 @@
     {
       "id": "the-upper-beck",
       "name": "The Upper Beck",
-      "description": "A narrow stream separates the northern homes from the east road. Crossing points cluster around small workshops.",
+      "description": "A narrow stream separates the northern homes from the east road. Crossing points cluster around small workshops. Wheelwrights depend on the seasoned pieces that come out of the Pegmakers’ Yard. A seemingly small road repair can bring a carter, a workshop and an upland household to the same stream crossing. Stock ready at the gate can save a loaded wagon a long wait.",
       "polygon": [
         [
           819,
@@ -226,7 +226,7 @@
     {
       "id": "fieldsward",
       "name": "Fieldsward",
-      "description": "Granaries, stables and working plots stand close to the road out to the productive eastern farms.",
+      "description": "Granaries, stables and working plots stand close to the road out to the productive eastern farms. At the raised Stone Granary farmers can unload on one side and townspeople buy on the other. It is possible to trace a sack from a working plot into Hearthmeet without following it through the busy livestock crossing. The neighborhood gives growers room to bring animals as well as produce alongside the stores.",
       "polygon": [
         [
           1042,
@@ -277,7 +277,7 @@
     {
       "id": "three-roads-market",
       "name": "Three Roads Market",
-      "description": "Inland pack trains and southbound freighters meet at a wide open crossing. Separate patches of beaten ground serve livestock, provisions and tools.",
+      "description": "Inland pack trains and southbound freighters meet at a wide open crossing. Separate patches of beaten ground serve livestock, provisions and tools. The Market Stone stands high enough to be seen over the benches. People traveling on foot can look for an onward wagon there while the drovers keep animals in their own part of the crossing. A whole upland load may leave here divided among several carriers heading for the coast.",
       "polygon": [
         [
           596,
@@ -332,7 +332,7 @@
     {
       "id": "west-beckside",
       "name": "West Beckside",
-      "description": "Dwellings occupy the space between an older stream and the market road. Approaches to the bridge are kept clear for animals coming down to water.",
+      "description": "Dwellings occupy the space between an older stream and the market road. Approaches to the bridge are kept clear for animals coming down to water. The Flood Hosts’ Kitchen gives this bank a second purpose when water rises over lower ground. Dry shelves and common kettles can feed work parties as well as people who have left their homes. Keeping a bridge approach clear today leaves usable ground for both neighbors and animals tomorrow.",
       "polygon": [
         [
           128,
@@ -391,7 +391,7 @@
     {
       "id": "drovers-fold",
       "name": "Drovers’ Fold",
-      "description": "Freight yards and stables spread across the southwest. Fences and small gates separate livestock from the wagons headed for the coast.",
+      "description": "Freight yards and stables spread across the southwest. Fences and small gates separate livestock from the wagons headed for the coast. The Long Paddock can hold a herd while the working teams are shod in the lane beside it. A driver with a tired animal can get help without running the whole herd through Three Roads Market. The small gates let the next southbound wagon move on in the meantime.",
       "polygon": [
         [
           141,
@@ -446,7 +446,7 @@
     {
       "id": "headwater-row",
       "name": "Headwater Row",
-      "description": "Household workshops and tightly packed homes line the southward road. The stream bank provides a common place to inspect the water after rain.",
+      "description": "Household workshops and tightly packed homes line the southward road. The stream bank provides a common place to inspect the water after rain. First-Water Steps belongs to daily life along this bank long before a marked jar is carried downstream at the reckoning. People who see the level after rain have something concrete to tell a delegate. Downstream households in Zafira have reason to care what these upstream neighbors have seen.",
       "polygon": [
         [
           788,
@@ -513,7 +513,7 @@
     {
       "id": "coast-road-yards",
       "name": "Coast Road Yards",
-      "description": "The eastern market quarter handles bulk loads and wagon repairs. Supplies for the southern harbors are gathered behind long sheds.",
+      "description": "The eastern market quarter handles bulk loads and wagon repairs. Supplies for the southern harbors are gathered behind long sheds. The Southbound Wagon Court handles the awkward moment when an inland carter’s load is too large, or too small, for a team heading to Southwatch. A carrier can redistribute goods beside the sheds while a repairer tends the wagon. Direct access to the sea begins with these unremarkable exchanges inland.",
       "polygon": [
         [
           1088,
@@ -572,7 +572,7 @@
         164
       ],
       "category": "Civic",
-      "description": "Delegates hear testimony on the green before carrying a matter into an assembly hall.",
+      "description": "Delegates hear testimony on the green before carrying a matter into an assembly hall. Public testimony gives tenants and newcomers a chance to be heard even where the right to sit in assembly rests with recognized households. Someone concerned about a diversion can hear the account of a neighbor who actually saw the water change before the matter goes behind the hall doors.",
       "status": "design",
       "zone": "the-household-green",
       "origin": "design",
@@ -590,7 +590,7 @@
         284
       ],
       "category": "Government",
-      "description": "Household delegates gather beneath the long roof with benches for relatives, petitioners and observers.",
+      "description": "Household delegates gather beneath the long roof with benches for relatives, petitioners and observers. Look at who is on a delegate’s bench and who stands beside it. A relative might have made the repair or supplied the provisions under discussion while another household member speaks. The seating makes the political meaning of household recognition particularly easy to understand here.",
       "status": "design",
       "zone": "the-hall-close",
       "origin": "design",
@@ -608,7 +608,7 @@
         392
       ],
       "category": "Public kitchen",
-      "description": "A common yard takes ovens, trestles and barrels when the contributing households gather after collective labor.",
+      "description": "A common yard takes ovens, trestles and barrels when the contributing households gather after collective labor. Preparing a meal is itself part of the contribution. The people who hauled provisions up from the road and those who cleared a channel both need feeding. A visitor can understand a good deal about Oathmark's idea of public service by noticing whose work continues after the trestles are set.",
       "status": "design",
       "zone": "the-hall-close",
       "origin": "design",
@@ -626,7 +626,7 @@
         187
       ],
       "category": "Militia",
-      "description": "Households can bring wagons, tack and stores for inspection in the yard.",
+      "description": "Households can bring wagons, tack and stores for inspection in the yard. Ridge Gate residents and upland families can reach the court without taking heavily loaded teams through the market. An inspection lets neighbors discover whether what a household promises to bring can actually make the journey. The condition of a strap or wheel has consequences beyond its owner.",
       "status": "design",
       "zone": "ridge-gate",
       "origin": "design",
@@ -644,7 +644,7 @@
         210
       ],
       "category": "Workshop",
-      "description": "The yard supplies wheelwrights with seasoned pegs and leaves road hardware ready by its gate.",
+      "description": "The yard supplies wheelwrights with seasoned pegs and leaves road hardware ready by its gate. A broken fitting on the east road can hold a team up as completely as a failed axle. The small workshop beside the beck is a sensible first stop for a wheelwright looking for a particular piece. The timber has already had the time a waiting carter cannot spare.",
       "status": "design",
       "zone": "the-upper-beck",
       "origin": "design",
@@ -662,7 +662,7 @@
         340
       ],
       "category": "Warehouse",
-      "description": "Grain can be unloaded from the field side and resold from the town side of this raised storehouse.",
+      "description": "Grain can be unloaded from the field side and resold from the town side of this raised storehouse. The two faces keep a laden team out of the way of someone collecting just enough for a household. An eastern grower can come to the store directly from the working plots, while a grocer can approach from Hearthmeet and meet the same harvest already under cover.",
       "status": "design",
       "zone": "fieldsward",
       "origin": "design",
@@ -680,7 +680,7 @@
         535
       ],
       "category": "Market",
-      "description": "Carriers arrange shared wagons around a stone marker visible above the market benches.",
+      "description": "Carriers arrange shared wagons around a stone marker visible above the market benches. The marker gives an upland traveler and a coastbound driver an unambiguous meeting point among separate stretches of livestock, tools and provisions. When a party has only one chest, arranging a share of a wagon here can spare it the trouble of hiring a whole team.",
       "status": "design",
       "zone": "three-roads-market",
       "origin": "design",
@@ -698,7 +698,7 @@
         384
       ],
       "category": "Public kitchen",
-      "description": "Common kettles and high dry shelves serve work parties and families sheltering above flooded ground.",
+      "description": "Common kettles and high dry shelves serve work parties and families sheltering above flooded ground. Safe-ground households have an obligation of hospitality during floods. The height of a shelf can make that obligation possible when a low-lying family's food is wet. Someone coming to help might be most usefully employed at the kettles, where displaced people and working crews both need a meal.",
       "status": "design",
       "zone": "west-beckside",
       "origin": "design",
@@ -716,7 +716,7 @@
         681
       ],
       "category": "Caravanserai",
-      "description": "Drovers can rest an entire herd in fenced sections while the teams are shod in the adjoining lane.",
+      "description": "Drovers can rest an entire herd in fenced sections while the teams are shod in the adjoining lane. Separable enclosures give a drover somewhere to hold the animals that are already rested while a team still needs attention. An onward wagon can use the coast road without being held behind a herd. Timing the stop here is part of getting animals through Hearthmeet in good order.",
       "status": "design",
       "zone": "drovers-fold",
       "origin": "design",
@@ -734,7 +734,7 @@
         650
       ],
       "category": "Public works",
-      "description": "At the annual reckoning, a marked jar can be filled from the steps and carried downstream as a pledge of cooperation.",
+      "description": "At the annual reckoning, a marked jar can be filled from the steps and carried downstream as a pledge of cooperation. The jar’s markings can name a tributary or household to those receiving it. For downstream farmers that sign matters, but it cannot settle the next disagreement over a diversion. The earlier work of inspecting channels and hearing witnesses gives the gift its practical setting.",
       "status": "design",
       "zone": "headwater-row",
       "origin": "design",
@@ -752,7 +752,7 @@
         571
       ],
       "category": "Caravanserai",
-      "description": "Long yards give carriers room to redistribute loads before taking the route toward Southwatch.",
+      "description": "Long yards give carriers room to redistribute loads before taking the route toward Southwatch. The important question in this yard is what actually fits on a particular team. Southwatch's harbor depends on loads being made up here long before a ship can take them. If a chest must go south without its owner, look for the carters handling the redistribution.",
       "status": "design",
       "zone": "coast-road-yards",
       "origin": "design",

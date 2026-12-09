@@ -5,7 +5,7 @@
   "state": "Vhalzareth",
   "region": "Underdark",
   "parent_world_name": "Vhalzareth",
-  "summary": "Seven inhabited ledges divide the drow capital beneath southeastern Namarra. The public crossings join noble terraces, temple schools and merchant courts to the homes and working galleries that sustain them.",
+  "summary": "Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. A public time signal keeps work on seven inhabited ledges in step underground. Bridges and water channels link households that depend on one another for food. A newcomer seeking legitimate trade has a clear starting point in Lantern Exchange. House-issued safe-conducts specify a purpose and permitted routes. An invitation to buy goods on one ledge is a poor basis for strolling up to the guarded doors on another. Noble households answer to competing matrons, while Lolth's priestesses exercise religious authority across household lines. A person approaching the noble terraces encounters that power at a bridge. A person carrying water for the low growing beds encounters it in the allocation of a basin. The people maintaining the outlets include enslaved workers whose skill sustains homes and estates that give them no direct voice in the council. Elsewhere neighbors stretch fuel at common ovens or clear handcart space in neglected galleries. To see something of the city beyond its public audiences, pay attention to who can cross a bridge on their own terms, and who must wait to carry a basket across it for somebody else.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "high-web",
       "name": "High Web",
-      "description": "Noble compounds stand above the lower city. Each bridge ends at a defensible threshold where the household receiving a visitor can see who accompanies them.",
+      "description": "Noble compounds stand above the lower city. Each bridge ends at a defensible threshold where the household receiving a visitor can see who accompanies them. The houses that meet in the Council of Matrons also govern their own estates and clients. Arriving on a bridge with a merchant's escort is a visible declaration of association before anyone speaks. Wait at the Garden Gate for the receiving household. Crossing to another threshold may bring a different authority into the conversation.",
       "polygon": [
         [
           30,
@@ -109,7 +109,7 @@
     {
       "id": "veiled-sanctum",
       "name": "Veiled Sanctum",
-      "description": "Public temples, religious schools and priests’ residences occupy the eastern heights. Courtyards provide several distinct places to wait, petition or watch a procession.",
+      "description": "Public temples, religious schools and priests’ residences occupy the eastern heights. Courtyards provide several distinct places to wait, petition or watch a procession. School Terrace is a place of instruction and recitation, while Violet Forecourt gathers people in view of public temple doors. The distinction matters to a petitioner looking for a hearing. Priestesses exercise religious authority across house lines, and the audience who sees an approach can reach well beyond a single household.",
       "polygon": [
         [
           940,
@@ -188,7 +188,7 @@
     {
       "id": "many-steps",
       "name": "Many Steps",
-      "description": "Common households rent rooms above workshops and narrow lanes. Shared kitchens make scarce fuel stretch further, and deliveries pass hand to hand up the steeper stairs.",
+      "description": "Common households rent rooms above workshops and narrow lanes. Shared kitchens make scarce fuel stretch further, and deliveries pass hand to hand up the steeper stairs. At Stepside Kitchens, basket after basket can reach one bank of ovens without every household having to keep its own fire. At Rim Stair, a turn in the stone gives carriers somewhere to set a load down. These small pieces of shared space make the difference between a habitable neighborhood and a row of inaccessible rooms.",
       "polygon": [
         [
           20,
@@ -279,7 +279,7 @@
     {
       "id": "lantern-exchange",
       "name": "Lantern Exchange",
-      "description": "Trading halls, auctions and protected guest quarters fill this broad ledge. A foreign trader’s safe-conduct states who issued it and which purposes and routes it covers.",
+      "description": "Trading halls, auctions and protected guest quarters fill this broad ledge. A foreign trader’s safe-conduct states who issued it and which purposes and routes it covers. The Registry gives a visitor a way to establish the scope of that protection before setting out. Near Awning Cross, an escort, a porter and a bidder may have very different freedoms despite sharing the same narrow walk. A room or a good price on this ledge confers little authority elsewhere in the city.",
       "polygon": [
         [
           646,
@@ -394,7 +394,7 @@
     {
       "id": "cisterns",
       "name": "Cisterns",
-      "description": "Masonry dams hold water on stepped levels. Enslaved workers and other crews keep the channels running, while those assigning deliveries depend on their knowledge.",
+      "description": "Masonry dams hold water on stepped levels. Enslaved workers and other crews keep the channels running, while those assigning deliveries depend on their knowledge. A water carrier watching the upper pool can tell when the supply changes. The worker at the lower outlets knows where it can actually be sent. Neither necessarily decides whose household or growing estate receives a share. A visitor trying to understand a shortage should learn to distinguish the labor of distribution from the power to order it.",
       "polygon": [
         [
           32,
@@ -485,7 +485,7 @@
     {
       "id": "low-gardens",
       "name": "Low Gardens",
-      "description": "Beds, growing sheds and livestock pens occupy the ledge below the exchange. Produce moves uphill through narrow crossings, while bulk stores sit close to the cultivation terraces.",
+      "description": "Beds, growing sheds and livestock pens occupy the ledge below the exchange. Produce moves uphill through narrow crossings, while bulk stores sit close to the cultivation terraces. At the mushroom beds workers sort cuttings at the ends of the rows. Enclosures close to feed and processing sheds keep a different part of the food economy on the same ledge. Every load that climbs to the Exchange has already cost someone water, growing space and labor that a buyer up there seldom sees.",
       "polygon": [
         [
           348,
@@ -608,7 +608,7 @@
     {
       "id": "unclaimed",
       "name": "Unclaimed",
-      "description": "Families live and work in galleries left beyond dependable official protection. Worn stairs connect occupied rooms, abandoned workings and small patches of usable ground.",
+      "description": "Families live and work in galleries left beyond dependable official protection. Worn stairs connect occupied rooms, abandoned workings and small patches of usable ground. Gallery Common gives several sets of neighbors a place to work in sight of each other, and a reclaimed platform can hold a whole row of handcarts clear of the stairs. The name speaks to the weakness of formal protection. The people maintaining those rooms and platforms have long-standing claims on one another’s attention.",
       "polygon": [
         [
           1042,
@@ -723,7 +723,7 @@
         358,
         180
       ],
-      "description": "A narrow forecourt overlooks the bridge approach. Waiting here leaves the arriving party visible to the households above.",
+      "description": "A narrow forecourt overlooks the bridge approach. Waiting here leaves the arriving party visible to the households above. The gate marks a household threshold in High Web. An arriving caller can be seen with their escort before either is admitted, so the choice of company matters. A safe-conduct for commerce in Lantern Exchange should be checked for its actual reach before bringing business to this bridge.",
       "status": "design",
       "zone": "high-web",
       "origin": "design",
@@ -741,7 +741,7 @@
         308,
         136
       ],
-      "description": "A chain of planted courts separates the public approach from the great houses’ private doors.",
+      "description": "A chain of planted courts separates the public approach from the great houses’ private doors. Moving through the gardens brings a caller successively closer to the households that govern their own estates and clients. The sequence gives occupants time to receive some arrivals and leave others waiting. A commercial acquaintance on the Exchange does not by itself make the last door a public one.",
       "status": "design",
       "zone": "high-web",
       "origin": "design",
@@ -759,7 +759,7 @@
         1326,
         178
       ],
-      "description": "The entrance court is laid out to hold a crowd in sight of the public temple doors.",
+      "description": "The entrance court is laid out to hold a crowd in sight of the public temple doors. People who gather here can witness both a procession and a petitioner's arrival. That visibility matters in a society where a priestess's authority reaches across noble house lines. The public forecourt is a sensible place to wait for a religious observance or ask where a request may be heard.",
       "status": "design",
       "zone": "veiled-sanctum",
       "origin": "design",
@@ -777,7 +777,7 @@
         1102,
         192
       ],
-      "description": "Low ranges enclose an open court used for instruction and formal recitation.",
+      "description": "Low ranges enclose an open court used for instruction and formal recitation. A listener at the edge can hear a lesson given before a group, one of the public faces of religious education in the Veiled Sanctum. Someone who has business with a temple should distinguish these teaching courts from the audience gathering at the temple doors in Violet Forecourt.",
       "status": "design",
       "zone": "veiled-sanctum",
       "origin": "design",
@@ -795,7 +795,7 @@
         324,
         406
       ],
-      "description": "Ovens share one sheltered landing. Delivery baskets crowd the steps before the cooks open their shutters.",
+      "description": "Ovens share one sheltered landing. Delivery baskets crowd the steps before the cooks open their shutters. Each oven can use fuel for several families, and the gathered baskets represent meals that would otherwise have to be carried up individually. A carrier finding the landing full should leave cooks a way to their shutters. The whole arrangement depends on people sharing both heat and room.",
       "status": "design",
       "zone": "many-steps",
       "origin": "design",
@@ -813,7 +813,7 @@
         522,
         500
       ],
-      "description": "Carriers pause on an elbow of the stairs before taking loads across the next bridge.",
+      "description": "Carriers pause on an elbow of the stairs before taking loads across the next bridge. Loads often pass from hand to hand on the steep parts of Many Steps. The bend gives a carrier somewhere to turn a basket, shift its weight or hand it on without stopping traffic on the bridge. Someone planning a delivery should think about its width as well as its weight.",
       "status": "design",
       "zone": "many-steps",
       "origin": "design",
@@ -831,7 +831,7 @@
         1026,
         506
       ],
-      "description": "House-issued safe-conducts are registered in the Exchange. Entries distinguish the holder, purpose and permitted routes.",
+      "description": "House-issued safe-conducts are registered in the Exchange. Entries distinguish the holder, purpose and permitted routes. A visiting merchant should be able to say which house answers for their stay before asking an escort to move goods beyond the trading ledge. The entry gives a practical basis for settling what a particular errand permits. It does not extend that permission simply because another profitable deal presents itself.",
       "status": "design",
       "zone": "lantern-exchange",
       "origin": "design",
@@ -849,7 +849,7 @@
         998,
         392
       ],
-      "description": "Striped awnings pinch the main trading walk into several narrow channels where porters, bidders and escorts converge.",
+      "description": "Striped awnings pinch the main trading walk into several narrow channels where porters, bidders and escorts converge. It is possible to lose sight of a consignment within a few strides, simply because two laden porters cannot pass abreast beneath an awning. Agreeing on a meeting place before entering the crush saves a needless search. A trader moving farther on still needs the right house protection.",
       "status": "design",
       "zone": "lantern-exchange",
       "origin": "design",
@@ -867,7 +867,7 @@
         196,
         614
       ],
-      "description": "The large basin feeds outlets along its lower arcade. Queues of water carriers can see when the level changes.",
+      "description": "The large basin feeds outlets along its lower arcade. Queues of water carriers can see when the level changes. A household waiting on a delivery reads the level as a promise or a worry. Crews below must still bring that water through the right outlets, under allocations made by people with more power than the carriers in the queue. Seeing water here and receiving it at home are distinct things.",
       "status": "design",
       "zone": "cisterns",
       "origin": "design",
@@ -885,7 +885,7 @@
         184,
         808
       ],
-      "description": "A narrow walk between basins gives crews access to the lower outlets.",
+      "description": "A narrow walk between basins gives crews access to the lower outlets. The distribution staff may decide where a share is supposed to go. The workers moving between these outlets must know how to get it there. A question about a discrepancy between an assigned delivery and the water that actually arrived begins with that practical distinction.",
       "status": "design",
       "zone": "cisterns",
       "origin": "design",
@@ -903,7 +903,7 @@
         644,
         784
       ],
-      "description": "Workers carry cutting baskets along narrow beds. The paths widen just enough for sorting at the ends of the rows.",
+      "description": "Workers carry cutting baskets along narrow beds. The paths widen just enough for sorting at the ends of the rows. Produce can be checked and divided at the row ends before anyone carries a basket onto the narrow uphill crossings. Buyers see the result at Lantern Exchange. Down among the beds the scarce things are water, growing material and room to work without damaging the next crop.",
       "status": "design",
       "zone": "low-gardens",
       "origin": "design",
@@ -921,7 +921,7 @@
         1010,
         860
       ],
-      "description": "Enclosures beside the growing terraces keep livestock within reach of feed and processing sheds.",
+      "description": "Enclosures beside the growing terraces keep livestock within reach of feed and processing sheds. Keeping animals alongside the Low Gardens' stores shortens the distance workers have to carry heavy feed. It also lets an estate send a prepared consignment uphill instead of driving live animals through a crowded trading walk. A buyer looking for the source of a lot should inquire on this ledge.",
       "status": "design",
       "zone": "low-gardens",
       "origin": "design",
@@ -939,7 +939,7 @@
         1318,
         714
       ],
-      "description": "Several occupied galleries share this open landing where neighbors meet and work in sight of one another.",
+      "description": "Several occupied galleries share this open landing where neighbors meet and work in sight of one another. In a part of the city without dependable official protection, being seen by neighbors has practical value. Someone seeking the people who maintain an occupied passage can find them sharing tasks on the landing, even where there is no formal office to receive the question.",
       "status": "design",
       "zone": "unclaimed",
       "origin": "design",
@@ -957,7 +957,7 @@
         1270,
         928
       ],
-      "description": "Reclaimed platforms hold the benches and handcarts that would obstruct the narrower galleries.",
+      "description": "Reclaimed platforms hold the benches and handcarts that would obstruct the narrower galleries. The work surface and the parking space are both made out of disused workings. That leaves the stairs open for neighbors carrying supplies home. A visitor looking for someone who can mend a handcart has a better chance among the visible benches than in a long-abandoned gallery.",
       "status": "design",
       "zone": "unclaimed",
       "origin": "design",
@@ -974,7 +974,7 @@
       "category": "District",
       "zone": "high-web",
       "xy": null,
-      "description": "Elevated fortified noble compounds and guarded bridges.",
+      "description": "High Web is the public approach to the capital’s fortified noble houses. Look for Garden Gate when bringing a household matter up from the lower ledges. The bridges let a receiving house see both a caller and the company they have chosen before deciding who goes farther.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "High Web",
@@ -988,7 +988,7 @@
       "category": "District",
       "zone": "veiled-sanctum",
       "xy": null,
-      "description": "Public temples, schools and priestly residences.",
+      "description": "Veiled Sanctum is the religious and teaching quarter on the capital's eastern heights. A procession or petition brings people to Violet Forecourt in sight of the temple doors. The instructional courts sit apart, so a caller seeking a priestly audience need not interrupt a class to find the public approach.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Veiled Sanctum",
@@ -1002,7 +1002,7 @@
       "category": "District",
       "zone": "many-steps",
       "xy": null,
-      "description": "Common households, workshops, shrines and kitchens.",
+      "description": "Many Steps is the neighborhood of rented rooms, small shrines and workshops spread over the city's steep stairs. A meal at the common kitchens depends on several households sharing enough fuel for one set of ovens. The loads resting at Rim Stair show what the climb adds to nearly every delivery.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Many Steps",
@@ -1016,7 +1016,7 @@
       "category": "District",
       "zone": "lantern-exchange",
       "xy": null,
-      "description": "Market, warehouses, inns and trading halls.",
+      "description": "Lantern Exchange is the trading ledge where visitors can seek an inn, an auction or a warehouse within the terms of a house's protection. The Safe-Conduct Registry is a useful first stop before hiring a porter for a different ledge. The permission to do business depends on who, where and for what purpose.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Lantern Exchange",
@@ -1030,7 +1030,7 @@
       "category": "District",
       "zone": "cisterns",
       "xy": null,
-      "description": "Water storage, maintenance and distribution.",
+      "description": "The Cisterns supply the inhabited ledges with water. A change visible to the carriers in the upper pool is only one part of what a household farther down experiences. Delivery also depends on the crews at the lower outlets and on who has authority to assign the water stored above them.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Cisterns",
@@ -1044,7 +1044,7 @@
       "category": "District",
       "zone": "low-gardens",
       "xy": null,
-      "description": "Cultivation, processing and livestock estates.",
+      "description": "Low Gardens is the ledge that grows and processes food beneath the public exchange. Mushrooms are sorted near the beds, and workers keep livestock close to feed and sheds. A buyer trying to understand the cost of bringing a full basket to market should look at the narrow crossings the carriers must climb.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Low Gardens",
@@ -1058,7 +1058,7 @@
       "category": "District",
       "zone": "unclaimed",
       "xy": null,
-      "description": "Communities in neglected galleries and workings.",
+      "description": "Unclaimed is a neighborhood in neglected workings outside dependable official protection. Follow the occupied landings to distinguish a working community from an abandoned gallery. The Common gives neighbors a place to meet, while the benches and handcarts in Old Barrow Yard show what people have made useful again.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Unclaimed",

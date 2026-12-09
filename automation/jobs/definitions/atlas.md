@@ -18,6 +18,10 @@ COMMIT_ECONOMY_V1 — For your scoped scheduled specialty work, preserve every g
 
 RUNTIME_V2_PROJECTION — Owner-authorized production migration 2026-12-08. Read engine/activation.json. When active, campaigns/valenthia/live/current.json plus exact immutable originals establish latest accepted scene/day; campaign/continuity/campaign-state.md is separately posted owner coverage. Use engine/LIVE_RUNTIME.md. Never overwrite, advance, or rewind the live head from a specialist job. Read only relevant owner records and pending atomic effects, distinguish latest accepted time from verified coverage. For affected unresolved owner effects, use existing exact causal projection/receipt and source validators before applying dependent operations; no duplicate posting, reroll, or inferred event. Preserve the existing lane's ownership, cadence, private knowledge and preparation-only restrictions. New runtime_turns on a play-sync request carry exact typed effects; character candidate projection may use engine/project-characters.py and existing validators. Current state is immediately durable even if projection remains pending. A recurring run never completes all future maintenance. No new scheduled task or gameplay.
 
+## Review new and materially revised descriptions
+
+Apply the [player-facing atlas standard](../../../content/atlas-editorial/README.md) before publication. Compare source facts and map relationships, independently review the final prose and run `python automation/check_atlas_descriptions.py`. Keep city JSON, regional and political prose, review hashes, the master and its exports synchronized. A missing source or failed test returns that entry for revision.
+
 ## Publish the interactive atlas
 
 For scheduled, manual and resumed atlas work, publish changed player-facing editions to the existing **Solo DnD World Atlas** Site. Use the project ID and browser URL in `content/atlas-index.json` → `master.site`. The same target applies to world-map and city-map edits. Keep its owner-private audience and the existing Library master ID. Use the active GitHub-dispatched Work executor with its Library and Sites connections.

@@ -5,7 +5,7 @@
   "state": "Ashcrown",
   "region": "Arden",
   "parent_world_name": "Ashcrown",
-  "summary": "Valley farms support a walled capital beneath the old stronghold on Arden’s southern peninsula. Its public courts commemorate liberation, while engineers, supply houses and outlying households keep the city working.",
+  "summary": "Ashcrown is an independent dragonborn city-state on Arden’s southern peninsula, built below the fortress where its former sovereign, Varkhaz the Crownfire, remains imprisoned. You enter from the valley farms. A cart crossing the river passes between the towers of Bridgegate and can turn aside for the grain sheds. Someone coming on foot for an observance can keep climbing, through the crooked Bronze Market and the shops of Crownway, until a long flight of steps brings the liberation monument into view. The fortress is higher still.\n\nThe houses tell different parts of the city's history. Rhazek traces its claim to leadership to a commander of the uprising. Drazhun's engineers can show what it takes to keep a wall standing. Sarveth's valley estates contribute supplies, and Kethran brings smaller lineages and outlying households into city affairs. Recognition by the major houses matters when a successor is chosen. On the Day of Open Gates the public courts offer the grand view of Ashcrown's freedom. For a valley family's account of what that freedom costs, the western lodging lanes and their Small Moot are a better place to listen.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -31,7 +31,7 @@
     {
       "id": "crown-wall",
       "name": "Crown Wall",
-      "description": "The towering outer masonry at the northern edge belongs to the old fortified seat. Only the public-facing extent is drawn. This precinct holds Varkhaz, the Crownfire.",
+      "description": "Crown Wall is the city-facing edge of Varkhaz’s old stronghold, a stretch of immense masonry above the northern streets. The Closed Portal gives people on the paved approach a measure of the fortress even with its doors shut. For families walking up to the Liberation Courts, the wall is the physical evidence behind the observance. The rebels took their sovereign’s own seat, and Ashcrown still has to keep it.",
       "polygon": [
         [
           332,
@@ -134,7 +134,7 @@
     {
       "id": "the-liberation-courts",
       "name": "The Liberation Courts",
-      "description": "Garden courts and ceremonial halls flank the monument where the public observances take place.",
+      "description": "The Liberation Courts are Ashcrown’s public ceremonial precinct. Halls and planted walks open onto the square where the city gathers to commemorate the uprising. House Rhazek, whose leading lineage claims descent from its principal commander, has good reason to care how that story is told here. Join the gathering below the pillar to hear the public account, or take the garden walk to see who has come to listen.",
       "polygon": [
         [
           467,
@@ -230,7 +230,7 @@
     {
       "id": "engineers-rise",
       "name": "Engineers’ Rise",
-      "description": "Lifting frames, workshops and stacks of building stone fill a walled work court.",
+      "description": "Engineers’ Rise is House Drazhun’s working quarter for builders and keepers. Stacks of stone wait in a walled yard within reach of the lifting frames. A mason can compare a replacement joint at the Hall of Patterns before a crew puts its weight on the derrick. Anyone looking for an informed account of Ashcrown’s masonry will find people here whose hands have to make the pieces fit.",
       "polygon": [
         [
           95,
@@ -290,7 +290,7 @@
     {
       "id": "the-copper-yard",
       "name": "The Copper Yard",
-      "description": "Long, red-roofed ranges enclose mustering space below the eastern ridge.",
+      "description": "The Copper Yard is the garrison quarter below Ashcrown’s eastern ridge. Red-roofed ranges leave the center clear for a muster. From the barracks frontage a passerby can see troops gathered in the open, while the bays of East Range keep instruction going under cover. The public approach offers a view of city service well apart from the ceremonies farther uphill.",
       "polygon": [
         [
           1091,
@@ -345,7 +345,7 @@
     {
       "id": "old-red-ward",
       "name": "Old Red Ward",
-      "description": "Small houses cling to the west side of the older settlement. The tree-shaded square doubles as a meeting place.",
+      "description": "Old Red Ward is the older residential neighborhood on the western side of Ashcrown. The houses stand close enough for a little open ground and a patch of shade to matter. Fig Court serves as the neighbors’ meeting place. Someone calling on a household can arrange to meet in the square instead of searching among the packed rooflines.",
       "polygon": [
         [
           190,
@@ -396,7 +396,7 @@
     {
       "id": "crownway",
       "name": "Crownway",
-      "description": "Packed shop lanes bend around the central approach from the market to the ceremonial precinct.",
+      "description": "Crownway is the old town’s shopping route between Bronze Market and the ceremonial hill. Its crowded lanes bend around the central approach, putting shop doors directly in the path of people going up for an observance. Follow the rise through Observance Gate to reach the public monument. Coming downhill brings a visitor back to the stalls and water basin.",
       "polygon": [
         [
           495,
@@ -471,7 +471,7 @@
     {
       "id": "east-bench",
       "name": "East Bench",
-      "description": "Close-set households climb toward terraced gardens along the eastern wall.",
+      "description": "East Bench is a residential rise against the eastern wall, where crowded house fronts give way to terraced gardens. Carrying water means negotiating the climb as well as the weight. The open turning space at Bench Fountain makes the arrangement of the surrounding lanes easier to understand. Following the houses uphill takes a walker toward the planted terraces.",
       "polygon": [
         [
           994,
@@ -534,7 +534,7 @@
     {
       "id": "bronze-market",
       "name": "Bronze Market",
-      "description": "Housefronts, stands and permanently roofed stalls form a crooked ring around a central water basin.",
+      "description": "Bronze Market is Ashcrown’s main exchange for shopkeepers and travelling sellers. Its shape follows a water basin, with a crooked ring of house fronts, stands and roofed stalls around the steps. A shopper can circle the basin to compare what has come in, then follow Crownway uphill. The distinction between a permanent shop and a seller’s stand matters if you mean to come back tomorrow.",
       "polygon": [
         [
           551,
@@ -601,7 +601,7 @@
     {
       "id": "petitioners-ward",
       "name": "Petitioners’ Ward",
-      "description": "Families from the valley find lodging and speaking space on the western side of the market.",
+      "description": "Petitioners’ Ward gives families from the valley somewhere to lodge and speak on the western side of the market. House Kethran represents smaller lineages and outlying settlements whose contributions help sustain the capital. Their families have concerns that can get lost at a formal observance. At the Small Moot there is room for the people affected by a levy or repair to speak to each other.",
       "polygon": [
         [
           155,
@@ -665,7 +665,7 @@
     {
       "id": "kiln-hollow",
       "name": "Kiln Hollow",
-      "description": "Workshops share a strip of crowded housing with merchants who distribute their wares.",
+      "description": "Kiln Hollow houses craftspeople and the merchants who carry their wares into trade. Workshop doors and crowded living quarters share the same short stretch of streets. Around Potters’ Well, a visitor can look for someone who makes a piece of pottery or for someone who can distribute a load of it. Patterned ceramics are one of the dragonborn’s familiar household arts.",
       "polygon": [
         [
           937,
@@ -724,7 +724,7 @@
     {
       "id": "the-valley-stores",
       "name": "The Valley Stores",
-      "description": "Valley produce passes through sheds and a granary yard inside the outer wall.",
+      "description": "The Valley Stores receive farm produce just inside Ashcrown’s outer wall. Carriers can settle an awkward load under the cart-shed roofs before taking grain to the round towers. House Sarveth’s standing in the capital rests partly on the valley estates and supply it finances. The granary yard shows the practical reason estate households want a voice in the city’s spending.",
       "polygon": [
         [
           780,
@@ -788,7 +788,7 @@
     {
       "id": "bridgegate",
       "name": "Bridgegate",
-      "description": "Gate crews and carters share bed, board and stabling here. The south gate opens directly onto the river bridge.",
+      "description": "Bridgegate is the southern entry and lodging quarter where the river crossing delivers the valley road to Ashcrown. Carters need stabling, food and a bed within reach of their teams. Gate crews share the neighborhood. For someone arriving with an animal or a wagon, it makes sense to stop here before taking on the crowded bends of the market streets.",
       "polygon": [
         [
           564,
@@ -851,7 +851,7 @@
     {
       "id": "rosebank-terraces",
       "name": "Rosebank Terraces",
-      "description": "Fields and walled farm compounds line the valley road beyond the city.",
+      "description": "The Rosebank Terraces are the farms along the valley road outside Ashcrown. Strip fields and walled farm compounds share the slopes, with changes in level that a walker notices at the Terrace Steps. Produce gathered at the grange can travel across the river to the Valley Stores. Walk the road between them to see how little separates the capital’s granary yard from a working field.",
       "polygon": [
         [
           1094,
@@ -918,7 +918,7 @@
         63
       ],
       "category": "Gate",
-      "description": "Processions see the great portal from the paved approach below.",
+      "description": "The Closed Portal is the great gate in the northern fortress wall. A procession can reach the paved approach and see the doors above it. That is the public view of Varkhaz’s stronghold. To follow the history of the people who captured him, turn to the courts and pillar below.",
       "status": "design",
       "zone": "crown-wall",
       "origin": "design",
@@ -936,7 +936,7 @@
         228
       ],
       "category": "Monument",
-      "description": "The stone pillar stands at the head of a long stair looking down over Ashcrown.",
+      "description": "The Liberation Pillar stands at the head of the long public stair. It commemorates the uprising that put Varkhaz in his own fortress prison. From the top, the city spreads out below the monument. From the foot, it is the people climbing together for an observance who give the pillar its scale.",
       "status": "design",
       "zone": "the-liberation-courts",
       "origin": "design",
@@ -954,7 +954,7 @@
         262
       ],
       "category": "Workshop",
-      "description": "Masons lift replacement blocks on the timber frame in the western works yard.",
+      "description": "The Stone Derrick is the timber lifting frame in the western works yard. Masons use it to move the replacement blocks that a team could scarcely shift by hand. Viewed beside the stacked stone, the frame gives a better sense of what one repair costs in time and people than a finished wall can.",
       "status": "design",
       "zone": "engineers-rise",
       "origin": "design",
@@ -972,7 +972,7 @@
         218
       ],
       "category": "Military",
-      "description": "The public frontage of the barracks looks onto the main military yard.",
+      "description": "Copper Muster Court is the assembly ground in front of the barracks. Its open center gives the garrison room to form up, with the covered ranges around it. The public frontage makes a convenient place to see a muster while leaving the yard itself to the troops using it.",
       "status": "design",
       "zone": "the-copper-yard",
       "origin": "design",
@@ -990,7 +990,7 @@
         364
       ],
       "category": "Neighborhood",
-      "description": "A small paved square provides some shade between the crowded rooflines.",
+      "description": "Fig Court is a paved neighborhood square where the households of Old Red Ward gather in the shade. People can stand and talk here without filling one of the narrow residential lanes. Look for the break in the western rooflines when arranging to meet someone on this side of town.",
       "status": "design",
       "zone": "old-red-ward",
       "origin": "design",
@@ -1008,7 +1008,7 @@
         338
       ],
       "category": "Gate",
-      "description": "The tall gate marks the rise from the old town to the public monument.",
+      "description": "Observance Gate marks the climb from the old town to Ashcrown’s public monument. People coming up through the Crownway shops pass beneath it on the way to the Liberation Courts. It is an especially useful landmark here, where the streets bend and another, closed gate stands much higher in the fortress wall.",
       "status": "design",
       "zone": "crownway",
       "origin": "design",
@@ -1026,7 +1026,7 @@
         398
       ],
       "category": "Waterworks",
-      "description": "A small open court around the fountain gives water carriers room to turn.",
+      "description": "Bench Fountain supplies a small open court on the residential climb. The space around it lets water carriers turn with their loads before they go back into the close-set lanes. It also gives a newcomer a place to pause and get their bearings without holding up someone carrying water uphill.",
       "status": "design",
       "zone": "east-bench",
       "origin": "design",
@@ -1044,7 +1044,7 @@
         494
       ],
       "category": "Market",
-      "description": "Shopkeepers and travelling sellers set up around the stepped basin.",
+      "description": "The Market Basin is the stepped watering place around which Bronze Market’s trade gathers. Travelling sellers set up alongside shopkeepers who work from the same frontage day after day. The basin is a useful meeting point for a buyer who wants to see several stalls before deciding where to spend.",
       "status": "design",
       "zone": "bronze-market",
       "origin": "design",
@@ -1062,7 +1062,7 @@
         515
       ],
       "category": "Public hall",
-      "description": "A paved and planted meeting place sits inside a turn of the lane.",
+      "description": "The Small Moot is a meeting place for valley households in the lodging quarter. Inside a turn of the lane, paving and planting leave space to stand together clear of market traffic. A visitor interested in how a city demand lands on an outlying settlement can begin by listening here.",
       "status": "design",
       "zone": "petitioners-ward",
       "origin": "design",
@@ -1080,7 +1080,7 @@
         551
       ],
       "category": "Waterworks",
-      "description": "The square well and walled garden sit a short walk from the workshop doors.",
+      "description": "Potters’ Well stands between the workshops and a walled garden in Kiln Hollow. Its square mouth is close enough to the shop doors to spare workers a long carry through the neighborhood. For someone trying to find a potter among the merchants’ premises, the well is the useful landmark.",
       "status": "design",
       "zone": "kiln-hollow",
       "origin": "design",
@@ -1098,7 +1098,7 @@
         647
       ],
       "category": "Warehouse",
-      "description": "A cluster of round grain towers overlooks the yard where carriers unload.",
+      "description": "The Round Granaries hold grain brought in from the valley farms. Their cluster of towers overlooks the open unloading yard, so the last stage of a journey from the fields is visible from the stores. For a carrier bringing grain, these towers are the destination beyond the cart sheds.",
       "status": "design",
       "zone": "the-valley-stores",
       "origin": "design",
@@ -1116,7 +1116,7 @@
         741
       ],
       "category": "Gate",
-      "description": "The paired gate towers frame the road that crosses the water to the farms.",
+      "description": "Bridgegate Arch is Ashcrown’s twin-towered gate on the river bridge. From the fields it frames the entrance to the city. From inside, it picks out the road to the Rosebank farms. The stabling and lodgings nearby give a driver somewhere to leave a team before continuing uphill on foot.",
       "status": "design",
       "zone": "bridgegate",
       "origin": "design",
@@ -1134,7 +1134,7 @@
         842
       ],
       "category": "Farmland",
-      "description": "A large farmstead gathers in produce from the strip fields around it.",
+      "description": "Rosebank Grange gathers produce from the strip fields around its farmstead. The walled compound gives the surrounding terraces a common destination before a load continues toward Ashcrown. For a traveller tracing the capital’s provisions back to their growers, the grange is a better stopping place than the tower yards inside the walls.",
       "status": "design",
       "zone": "rosebank-terraces",
       "origin": "design",
@@ -1152,7 +1152,7 @@
         222
       ],
       "category": "Garden",
-      "description": "Visitors can linger beneath the planted walk beside the ceremonial square.",
+      "description": "The Red Court Gardens provide a shaded walk beside Ashcrown’s ceremonial square. The trees give people a place to stay when they step out of a public gathering. A visitor who wants to meet someone near the Liberation Pillar can wait along the planted walk without blocking the procession on the stair.",
       "status": "design",
       "zone": "the-liberation-courts",
       "origin": "design",
@@ -1170,7 +1170,7 @@
         211
       ],
       "category": "Guildhall",
-      "description": "Inspectors and builders compare full-size joinery patterns in the long hall.",
+      "description": "The Hall of Patterns is where builders and inspectors compare full-size models of timber joints. A disputed fit can be laid out at the size it will actually bear weight. The long hall is a sensible first stop for a craftsperson with a question about a frame, before a block goes up at the Stone Derrick.",
       "status": "design",
       "zone": "engineers-rise",
       "origin": "design",
@@ -1188,7 +1188,7 @@
         215
       ],
       "category": "Military",
-      "description": "A row of covered bays gives the garrison a dry place for drill and instruction.",
+      "description": "East Range gives the garrison dry, covered bays for drill and instruction. A lesson that needs a small group can carry on under the long roof while the larger Copper Muster Court stays clear. From the frontage, the difference between instruction and a full muster is easy to see.",
       "status": "design",
       "zone": "the-copper-yard",
       "origin": "design",
@@ -1206,7 +1206,7 @@
         669
       ],
       "category": "Transport",
-      "description": "Drovers settle their loads under the long roofs just east of the gate approach.",
+      "description": "Valley Cart Shed gives drovers a covered place to settle their loads just east of the gate approach. A load that has shifted on the river crossing can be put right here before it goes into the granary yard. The long roofs leave the gate itself clear for the next team.",
       "status": "design",
       "zone": "the-valley-stores",
       "origin": "design",
@@ -1224,7 +1224,7 @@
         812
       ],
       "category": "Road",
-      "description": "A short change of grade separates working fields from the walled farm gardens.",
+      "description": "Terrace Steps marks the change of level between the working fields and the walled farm gardens. It is a short rise on foot, but a useful distinction for anyone seeking a household rather than its strip of farmland. Rosebank’s close-set fields look much less alike from the steps.",
       "status": "design",
       "zone": "rosebank-terraces",
       "origin": "design",
@@ -1243,7 +1243,7 @@
         52
       ],
       "category": "Great Wyrm prison",
-      "description": "The northern Crown Wall encloses the fortified seat from which Varkhaz once ruled. After the wyrm helped slay Tiamat, the rebels took the stronghold and imprisoned their wounded sovereign there. The Closed Portal faces the city.",
+      "description": "Varkhaz’s prison is the fortress from which the red Great Wyrm once ruled. After the five wyrms slew Tiamat, rebels captured the wounded Crownfire in his own seat. His former subjects built an independent city below him. From the paved approach it is still possible to look up at the Closed Portal as the people who lived under his rule once did.\n\nThe Liberation Pillar commemorates the victory. The replacement blocks on Drazhun’s lifting frames tell the rest of the story. Custody passes from one generation of dragonborn to the next, along with the labor, skill and valley supplies needed to sustain it. The public monuments are open to interpretation. The stronghold is closed.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

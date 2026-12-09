@@ -5,7 +5,7 @@
   "state": "Crownsunder",
   "region": "Orath",
   "parent_world_name": "Caereth",
-  "summary": "The royal citadel looks down a straight muster road, but most of Caereth trades in twisting older streets. The rival court gathers inside the walls while stableyards, smithies and households keep the eastern approaches supplied.",
+  "summary": "Caereth is the fortified inland capital of Crownsunder. The royal stronghold rises above a straight muster road, but the city does much of its business in crooked older streets. Horses coming in from the eastern approaches need oats, shoes and a place to stand. Court households need table linen, mended clasps and a courier who can find the right door. At the Commercial Exchange, a cook and a courtier can bring two very different blades to the same cutler.\n\nCrownsunder owes its existence to the succession war with Ossent about eighty years ago. Its monarch claims the old throne by hereditary right and must renew guarantees to the nobles and towns under the Articles of Recognition. Which household can vouch for a caller matters on Crown Rock. Down at Long Vigil Chapel, a bereaved family makes its own decision about whom to invite, even when kin fought on different sides. For court business, begin with the receiving courtyard or the household arranging the visit. For the condition of the eastern road, the drivers, patrols and farriers near the gate have first-hand experience that the high court seldom sees.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "crown-rock",
       "name": "Crown Rock",
-      "description": "The palace occupies its own rocky enclosure. Formal visits pass through the outer receiving court before a chamber or an audience is offered.",
+      "description": "Crown Rock houses Crownsunder’s royal court inside a separate enclosure above Caereth. Formal visitors gather first in the outer receiving courtyard, where staff can establish whom they are meeting and which witnesses have been invited. Even arrival by the supervised circle brings a traveler into that sequence. A household with standing at court can arrange a meeting, but the appointment governs how far that party may go.",
       "polygon": [
         [
           548,
@@ -89,7 +89,7 @@
     {
       "id": "court-district",
       "name": "Court district",
-      "description": "Town houses keep their formal gardens behind stone walls. A household may receive callers here even when its lands and retainers are far away.",
+      "description": "The Court District is where noble households maintain a working presence in Caereth, sometimes several days’ travel from their lands and retainers. Stone walls enclose the gardens and receiving rooms. Lady Elara Rethwyn can transact city business from her townhouse while her rural manor remains a separate destination southwest of the capital. For a caller carrying news, it matters which household heard it and at which door.",
       "polygon": [
         [
           860,
@@ -140,7 +140,7 @@
     {
       "id": "northwest-road-ward",
       "name": "Northwest Road Ward",
-      "description": "The road toward the uplands skirts the citadel rock. Inn yards rent stalls for animals that will take the gentler roads around the ridges.",
+      "description": "Northwest Road Ward prepares travelers for the uplands on the road skirting the citadel rock. Inn yards offer room for animals, and packers can trade the carrying capacity of a wagon for the footing of riding or pack animals. A party crossing the ridges must decide what can follow on the gentler roads and what it needs to take up the steeper approach.",
       "polygon": [
         [
           201,
@@ -191,7 +191,7 @@
     {
       "id": "chapel-close",
       "name": "Chapel Close",
-      "description": "Town craftsmen and courtiers need the same mourners' cloth and funeral lights. The quieter streets behind the chapel give families somewhere to receive guests.",
+      "description": "Chapel Close is a quarter of vigils and care, set back from the more public approaches to Caereth’s court. Craftspeople and courtiers alike need mourners’ cloth and funeral lights. Families use the quieter streets behind the chapel to receive guests, deciding for themselves whom to include in a remembrance. A woven band can tell a visitor that someone is keeping vigil without giving a stranger permission to join it.",
       "polygon": [
         [
           250,
@@ -238,7 +238,7 @@
     {
       "id": "petitioners-rise",
       "name": "Petitioners' Rise",
-      "description": "The slope below the citadel is crowded with messengers, petition writers and people waiting to visit the palace. An open square breaks the climb.",
+      "description": "Petitioners’ Rise gathers the people who need a hearing on Crown Rock. Messengers climb past petition writers, and waiting families can step out of the flow at the open square. At Petition Hall, clerks receive signed requests and pass the names of returning visitors up to court. A caller can put business into the proper hands on the slope before attempting the guarded approach above.",
       "polygon": [
         [
           488,
@@ -285,7 +285,7 @@
     {
       "id": "lance-yards",
       "name": "Lance Yards",
-      "description": "Long stable blocks shelter a worn exercise yard. Riders entering from the main avenue dismount before crossing the horse lanes.",
+      "description": "Lance Yards is Caereth’s working cavalry quarter, with long stables around an exercise ground worn by repeated drills. Horses enter from the main avenue, and riders dismount before crossing the horse lanes. A formation practicing turns at a walk shows how much room even a slow-moving group requires. Someone leading a fresh mount through the yards needs to leave that room clear.",
       "polygon": [
         [
           553,
@@ -328,7 +328,7 @@
     {
       "id": "muster-court",
       "name": "Muster Court",
-      "description": "The barrack roofs frame a second open court east of the avenue. Veterans' families, saddlers and porters trade near its gates.",
+      "description": "Muster Court supplies the companies quartered east of Caereth’s main avenue. Barrack roofs frame an open court, while saddlers, porters and veterans’ families trade near the gates. Old Muster Hall is where information about equipment and deliveries comes together. A merchant trying to establish which company needs an item has a reason to speak first to the people who distribute it.",
       "polygon": [
         [
           742,
@@ -375,7 +375,7 @@
     {
       "id": "court-stitchers",
       "name": "Court Stitchers",
-      "description": "Small courtyards south of the noble gardens shelter crafts that depend on formal visits: cloth repairs, silver settings, footmen's coats and table linen.",
+      "description": "Court Stitchers makes and mends the things that let Caereth’s great households receive guests. In little courts south of the noble gardens, skilled hands repair a silver setting, turn out a footman’s coat or put table linen back in order. Weaver’s Court is within walking distance of the Rethwyn city house. The short distance between a formal reception and the sewing shop makes sense to anyone who has ever needed a last-minute repair.",
       "polygon": [
         [
           876,
@@ -426,7 +426,7 @@
     {
       "id": "eastwatch",
       "name": "Eastwatch",
-      "description": "The eastern gate stands on the fortified road. Supply carts and patrol horses rub shoulders with families crossing on foot to visit farms beyond the wall.",
+      "description": "Caereth’s Eastwatch ward serves the fortified road at the city’s eastern gate. A patrol taking horses out, a supply carter coming in and a family visiting a farm beyond the wall all use the same approach. Drivers ask the officers actually on duty about interruptions. In a capital alert to Veyr, this is one place to distinguish an order affecting today’s journey from news traveling by rumor.",
       "polygon": [
         [
           1121,
@@ -485,7 +485,7 @@
     {
       "id": "bankfoot",
       "name": "Bankfoot",
-      "description": "Rigging yards occupy the narrow strip inside the west wall. Their work ranges from river tackle to hoists used on stone buildings.",
+      "description": "Bankfoot is the narrow rigging district inside Caereth’s western wall. River tackle and the hoists that masons use on stone buildings call for many of the same skills. Rope, braces and awkward lengths of scaffold have to be handled where a crew can safely lift them. A builder seeking help can describe the weight and the lift in question before choosing between a rigging crew and a scaffold supplier.",
       "polygon": [
         [
           100,
@@ -528,7 +528,7 @@
     {
       "id": "lantern-streets",
       "name": "Lantern Streets",
-      "description": "House fronts bend around the old working lanes. Lamplighters, couriers and clock repairers can finish an entire round between here and the muster road.",
+      "description": "Lantern Streets serves the working rounds through Caereth’s older lanes. House fronts follow the bends, making a lamp at the right corner more useful than a straight line on a plan. Couriers, lamplighters and clock repairers pass between these streets and the muster road. A lantern that fails to burn its allotted interval calls for different work from a pane that simply needs new glass.",
       "polygon": [
         [
           264,
@@ -579,7 +579,7 @@
     {
       "id": "commercial-exchange",
       "name": "Commercial exchange",
-      "description": "Wagons turn in the open square. Covered stalls sell food and cloth beside cutlers who maintain kitchen tools as readily as a courtier's blade.",
+      "description": "Caereth’s Commercial Exchange brings wagon traffic, covered food and cloth stalls, trade contacts and dispatch clerks together around an open turning square. Cutlers see to kitchen tools as well as fencing blades. Freight factors meet clients among the everyday buyers. A person with goods to send can compare weights, speak to a factor and arrange an onward message here, each a different step in getting the load where it needs to go.",
       "polygon": [
         [
           553,
@@ -630,7 +630,7 @@
     {
       "id": "stableward",
       "name": "Stableward",
-      "description": "Little inner yards open onto the road within reach of both the livestock market and the southern gate. Coachmakers work under high shelter roofs.",
+      "description": "Stableward houses Caereth’s coachmakers and carriers between the livestock market and the southern gate. The little yards opening off the road have shelter roofs tall enough to work on a coach. A driver can compare the cost of repairing the vehicle with the difficulty of dividing the baggage among pack animals. Both questions are familiar to people earning their living from this approach.",
       "polygon": [
         [
           753,
@@ -677,7 +677,7 @@
     {
       "id": "beast-fair",
       "name": "Beast Fair",
-      "description": "Pens fill the foot of the eastern wall. Grain dealers and butcher families rent different parts of the market, and animals have room to turn off the road.",
+      "description": "Beast Fair is the livestock quarter at the foot of the eastern wall. Pens let drovers take animals clear of the road while butcher families and grain dealers use different parts of the market. A buyer must reckon what an animal will eat as well as what it will fetch. The walk between a feed dealer and the Lower Cattle Pens is part of making an informed bargain.",
       "polygon": [
         [
           1083,
@@ -724,7 +724,7 @@
     {
       "id": "bellows-row",
       "name": "Bellows Row",
-      "description": "Founders, blade fitters and tinkers share roof space near the southern wall. Forges vent above the tightly packed street.",
+      "description": "Bellows Row serves Caereth’s southern traffic with forge work. Founders, blade fitters and tinkers share roofs, their fires venting above close-built streets. In the Public Shoe Forge the next job may arrive on the feet of a horse or on the rim of a cartwheel. Passing between the livestock fair and the gate gives drivers a chance to put right wear they would otherwise carry out onto the road.",
       "polygon": [
         [
           753,
@@ -771,7 +771,7 @@
     {
       "id": "southgate-steps",
       "name": "Southgate Steps",
-      "description": "Stepped terraces feed foot traffic around the main road. Porters favor the quieter stair streets while wagons crowd the open gate approach.",
+      "description": "Southgate Steps carries people around the wagons massed at Caereth’s southern approach. Stepped streets make an awkward route for wheeled freight but give porters quieter ways through the terraces. The district’s boot repairers have customers who earn their living on those stairs. A messenger needing lighter everyday soles and a porter whose boots must hold under a load have different things to ask of a cobbler.",
       "polygon": [
         [
           387,
@@ -830,7 +830,7 @@
         121
       ],
       "category": "Royal palace",
-      "description": "The Crownsunder dynasty holds court on the enclosed heights above the city.",
+      "description": "Caereth palace is the fortified seat of the dynasty that claims the throne of Ossent by hereditary right. The monarch’s own authority in Crownsunder rests in part on guarantees renewed to nobles and towns under the Articles of Recognition. Those obligations help explain why a great household’s introduction matters to a visitor coming up Crown Rock. On Day 315, Elara’s household arranged a private council-chamber appointment with Crown officials for the party and its accompanying witnesses. The invitation covered that audience, with reception in the guarded outer court.",
       "status": "established",
       "zone": "crown-rock",
       "origin": "existing",
@@ -849,7 +849,7 @@
         259
       ],
       "category": "Palace courtyard",
-      "description": "Visitors gather in the guarded outer court. Reception staff arrange onward access.",
+      "description": "The Outer Royal Receiving Courtyard is the first stop for formal visitors to the palace on Crown Rock. Reception staff establish who is expected and arrange access to the next chamber. For a party bringing witnesses, this is where the terms of a household’s appointment become a real distinction between those who can proceed and those who must wait.",
       "status": "established",
       "zone": "crown-rock",
       "origin": "existing",
@@ -867,7 +867,7 @@
         244
       ],
       "category": "Palace chamber",
-      "description": "The supervised arrival chamber opens off the receiving courtyard. Planned arrivals are coordinated with palace security.",
+      "description": "The Crown Arrival Chamber houses Caereth’s supervised inbound circle off the outer royal receiving courtyard. Palace security asks for advance coordination of planned arrivals. V and Elara arrived here from Blackthorn on Day 404, were identified by the guards and continued through reception under escort. Coming by magic still leaves a visitor with the ordinary business of being received.",
       "status": "established",
       "zone": "crown-rock",
       "origin": "existing",
@@ -885,7 +885,7 @@
         193
       ],
       "category": "Residence",
-      "description": "Lady Elara Rethwyn maintains a city household here. Her rural manor stands a separate journey southwest of Caereth.",
+      "description": "The Rethwyn city house is Lady Elara’s townhouse in Caereth’s court district. A household here can arrange visits to court and receive callers in the capital while its estate and staff remain in the countryside. Anyone carrying news or seeking Elara in person should distinguish this door from the rural manor several road days to the southwest.",
       "status": "established",
       "zone": "court-district",
       "origin": "existing",
@@ -904,7 +904,7 @@
         185
       ],
       "category": "Residence",
-      "description": "Halewood receives visitors by arrangement. The Rethwyn city house lies within walking distance.",
+      "description": "Rennic Halewood receives callers by arrangement at this private Caereth residence. It lies within walking distance of the Rethwyn city house, a useful relationship when arranging two household visits in the capital. Knowing how to make the walk leaves the separate matter of whether and when the host will receive a caller.",
       "status": "established",
       "zone": "court-district",
       "origin": "existing",
@@ -922,7 +922,7 @@
         230
       ],
       "category": "Lodging",
-      "description": "Packers heading northwest can swap a wagon team for riding or pack animals before leaving the walls.",
+      "description": "Upland Carters’ Inn helps packers change how they carry a load before leaving Caereth by the northwestern road. A wagon team can be exchanged for riding or pack animals. The inn yard gives a party space to discover which pieces of baggage will fit the next stage before the road starts to climb.",
       "status": "design",
       "zone": "northwest-road-ward",
       "origin": "design",
@@ -940,7 +940,7 @@
         394
       ],
       "category": "Chapel",
-      "description": "Families bring woven bands here when keeping a vigil. Household custom determines who is invited to stand with them.",
+      "description": "Long Vigil Chapel receives families keeping watch for their dead. Woven bands are brought to the vigil, and household custom determines who is invited to stand with the mourners. In a country where the succession war divided kin as well as kingdoms, being received at a remembrance can carry a meaning that cannot be inferred from the colors of a band alone.",
       "status": "design",
       "zone": "chapel-close",
       "origin": "design",
@@ -958,7 +958,7 @@
         364
       ],
       "category": "Hospice",
-      "description": "The hospice provides patient care and nursing supplies to residents across Caereth.",
+      "description": "Mercy Steps Hospice provides patient care and nursing supplies to Caereth’s residents. A family caring for someone at home has reason to ask after the hospice even when it is able to receive its own guests. Its work was identified in the city inquiry on Day 228. The precise street address remains unconfirmed.",
       "status": "established",
       "zone": "chapel-close",
       "origin": "existing",
@@ -977,7 +977,7 @@
         341
       ],
       "category": "Government",
-      "description": "Clerks receive signed petitions and relay the names of returning visitors to the court.",
+      "description": "Petition Hall receives signed requests for the royal court and gives returning visitors a place to have their names relayed. A household coming up the Rise can approach these clerks with the business and names ready. The people waiting in the square depend on what the hall passes on to the court above.",
       "status": "design",
       "zone": "petitioners-rise",
       "origin": "design",
@@ -995,7 +995,7 @@
         396
       ],
       "category": "Workshop",
-      "description": "Locksmiths maintain locks and strongboxes for the court and other customers.",
+      "description": "Courtlock Repairs maintains locks and strongboxes for Caereth’s court and for other customers. A locked chest that must travel and a strongbox that stays in a household both depend on sound fittings. The business was identified in the Day 228 city inquiry. Its particular shopfront remains unconfirmed.",
       "status": "established",
       "zone": "petitioners-rise",
       "origin": "existing",
@@ -1014,7 +1014,7 @@
         471
       ],
       "category": "Training yard",
-      "description": "Riders work on maintaining formation at a walk before giving horses room for faster drills.",
+      "description": "The Cavalry Exercise Yard is where Caereth’s riders practice keeping formation. Work begins at a walk before the horses have room to move faster. To someone crossing the Lance Yards, the space left between ranks may look like a gap in traffic until the horses turn into it together.",
       "status": "design",
       "zone": "lance-yards",
       "origin": "design",
@@ -1032,7 +1032,7 @@
         416
       ],
       "category": "Military hall",
-      "description": "Lists of equipment and deliveries come through here before supplies can be distributed among the companies.",
+      "description": "Old Muster Hall receives the equipment lists and delivery information needed to supply Caereth’s companies. A load at the gate is only part of the story. Someone here has to match it to the company waiting for it before porters can move the right pieces through the barrack court.",
       "status": "design",
       "zone": "muster-court",
       "origin": "design",
@@ -1050,7 +1050,7 @@
         498
       ],
       "category": "Workshop",
-      "description": "A precision shop repairs watch lanterns and night glasses for ordinary customers.",
+      "description": "Nightglass Optics is a precision repair shop for watch lanterns and night glasses. It serves ordinary customers as well as people whose work requires good vision on watch. Someone with damaged optics can ask for the business by name. The Day 228 inquiry established the trade, while its exact address remains open.",
       "status": "established",
       "zone": "muster-court",
       "origin": "existing",
@@ -1069,7 +1069,7 @@
         346
       ],
       "category": "Artisans’ court",
-      "description": "A small enclosed craft court within walking distance of the Rethwyn city house.",
+      "description": "Weaver’s Court is a small enclosed craft court serving Caereth’s household trades. The Copper Thimble fronts onto it, giving visitors a recognizable destination for sewing work. On Day 227 the party walked here from Elara’s city house, a useful measure of the connection between the artisans and the households they serve.",
       "status": "established",
       "zone": "court-stitchers",
       "origin": "existing",
@@ -1088,7 +1088,7 @@
         356
       ],
       "category": "Sewing shop",
-      "description": "The sewing shop fronts Weaver’s Court.",
+      "description": "The Copper Thimble is the sewing shop fronting Weaver’s Court. Court Stitchers supplies coats and table linen as well as repairs, so a caller can come to the sewing bench with the garment or cloth that needs attention. The court gives a more useful direction than merely asking for the garment trades.",
       "status": "established",
       "zone": "court-stitchers",
       "origin": "existing",
@@ -1106,7 +1106,7 @@
         350
       ],
       "category": "Jeweler",
-      "description": "The jeweler replaces worn clasps and repairs silver that has stayed in a household for generations.",
+      "description": "Gilt Thread Repairs is a Caereth jeweler who replaces worn clasps and repairs family silver. The piece may have been in a household much longer than its current owner has been alive. A customer can bring the original fittings to discuss what can be kept. The party learned the business’s name on Day 314, but its address remains unrecorded.",
       "status": "established",
       "zone": "court-stitchers",
       "origin": "existing",
@@ -1125,7 +1125,7 @@
         473
       ],
       "category": "City gate",
-      "description": "The fortified gate opens onto Crownsunder's eastern road. Local drivers ask on-duty officers about interruptions before setting out.",
+      "description": "Eastern Watch Gate controls the fortified road out of Caereth. Patrol horses and supply carts go through among families visiting the nearby farms. Drivers can ask the officers on duty about interruptions before leaving cover of the walls. A current instruction at this gate matters more to the day’s journey than a general rumor about war.",
       "status": "design",
       "zone": "eastwatch",
       "origin": "design",
@@ -1143,7 +1143,7 @@
         485
       ],
       "category": "Workshop",
-      "description": "Its crews supply tow ropes, lifting tackle and replacement fittings.",
+      "description": "Westbank Rigging supplies tow ropes, lifting tackle and their replacement fittings. A crew hauling alongside water and masons raising stone both need to explain the load the gear must take. The Day 228 inquiry identified Westbank as an independent Caereth business. Its street address remains unconfirmed.",
       "status": "established",
       "zone": "bankfoot",
       "origin": "existing",
@@ -1162,7 +1162,7 @@
         466
       ],
       "category": "Builders' yard",
-      "description": "Masons rent braces and rigging here, and arrange for work crews to collect long pieces from the yard.",
+      "description": "Highspan Scaffold Yard rents braces and rigging to Caereth’s masons. Long members have to be collected by a crew with room to carry them, so transport is part of arranging the hire. The business was identified on Day 228. Confirm the collection point before sending a wagon, since its precise premises are unrecorded.",
       "status": "established",
       "zone": "bankfoot",
       "origin": "existing",
@@ -1181,7 +1181,7 @@
         475
       ],
       "category": "Workshop",
-      "description": "The watchmaker repairs small clockwork and lamps set to burn for a measured interval.",
+      "description": "Copper Dial Watchmaker repairs small clockwork and lamps designed to burn for a measured interval. A lantern whose timing has gone awry gives its owner a reason to consult a watchmaker even with the glass intact. The Day 228 inquiry established this business in Caereth. Its street address is unconfirmed.",
       "status": "established",
       "zone": "lantern-streets",
       "origin": "existing",
@@ -1200,7 +1200,7 @@
         489
       ],
       "category": "Lamplighter",
-      "description": "The shop replaces broken glass for public and household lanterns.",
+      "description": "Lantern & Lens fits replacement glass to public and household lanterns in Caereth. A lamplighter on a round and a resident carrying a single damaged lantern can both make use of that work. The business is known from the Day 228 inquiry, though its precise street address remains open.",
       "status": "established",
       "zone": "lantern-streets",
       "origin": "existing",
@@ -1219,7 +1219,7 @@
         628
       ],
       "category": "Cutler",
-      "description": "Kitchen knives share bench space with fencing blades brought in for maintenance.",
+      "description": "Thistlepoint Cutlery maintains the blades used in Caereth’s kitchens alongside fencing blades brought to the bench. A customer provisioning a household can have a working edge examined while visiting the food stalls at the exchange. The mix of work puts the dinner and the formal appearance at court on the same craftsperson’s table.",
       "status": "established",
       "zone": "commercial-exchange",
       "origin": "existing",
@@ -1237,7 +1237,7 @@
         593
       ],
       "category": "Courier",
-      "description": "Dispatch clerks arrange city and onward deliveries.",
+      "description": "The Commercial Courier Desk arranges messages within Caereth and onward by available carriers. On Day 228, a dispatch went by an Orsaven-homed pigeon. Other legs used a Tarnford connection and local runner toward Blackthorn, or an ordinary courier from Orsaven toward Miregate. Ask about the whole chain and when receipt can be checked. Dispatch on one leg does not establish delivery at the far end.",
       "status": "established",
       "zone": "commercial-exchange",
       "origin": "existing",
@@ -1256,7 +1256,7 @@
         606
       ],
       "category": "Guildhall",
-      "description": "The guild holds public meetings in a hall beside its courtyard and records room.",
+      "description": "The chartered guild meets in public at this hall in Caereth’s exchange. A courtyard adjoins the records room. On Day 315 the organizer arranged for the party to consult the quartermaster there. A visitor can attend a public meeting and ask about the proper contact, while access to the guild’s records and armory remains in its own hands.",
       "status": "established",
       "zone": "commercial-exchange",
       "origin": "existing",
@@ -1275,7 +1275,7 @@
         616
       ],
       "category": "Market",
-      "description": "Merchants use the common set of weights when selling folded bolts too long to lay out in the stalls.",
+      "description": "The Cloth Scales provide a common set of weights for merchants at Caereth’s exchange. Long bolts can stay folded when there is no room to lay them through a covered stall. Buyer and seller can agree the measured quantity here before a porter carries the cloth into the crowded streets.",
       "status": "design",
       "zone": "commercial-exchange",
       "origin": "design",
@@ -1293,7 +1293,7 @@
         714
       ],
       "category": "Coach yard",
-      "description": "Drivers bring coaches here for repairs and arrange pack transport or space for baggage.",
+      "description": "King’s Road Carters handles coach repairs, pack transport and space for baggage. A driver arriving with a damaged coach can weigh the delay for repairs against moving the passengers’ kit by another means. Its services were identified during the Day 228 inquiry. The premises themselves have no confirmed street address.",
       "status": "established",
       "zone": "stableward",
       "origin": "existing",
@@ -1312,7 +1312,7 @@
         716
       ],
       "category": "Livestock market",
-      "description": "Sellers move stock between pens while buyers compare feed costs with the condition of the animals.",
+      "description": "The Lower Cattle Pens keep stock within reach of buyers at Caereth’s Beast Fair. Sellers move animals between pens while butcher families and other buyers look at their condition. Checking the price of feed as well as the animal can change what it is worth to take one home.",
       "status": "design",
       "zone": "beast-fair",
       "origin": "design",
@@ -1330,7 +1330,7 @@
         820
       ],
       "category": "Smithy",
-      "description": "Carters queue for shoeing and rim work on their way between the fair and the southern gate.",
+      "description": "The Public Shoe Forge works on both horse shoes and wheel rims. Drivers between Beast Fair and the southern gate queue here for one or the other. A loose rim has different demands from a horse needing a new shoe, even when both problems arrive with the same cart.",
       "status": "design",
       "zone": "bellows-row",
       "origin": "design",
@@ -1348,7 +1348,7 @@
         797
       ],
       "category": "Boot shop",
-      "description": "The cobbler fits and repairs hard-wearing boots for stair porters and messengers.",
+      "description": "Stairwright’s Last fits and repairs the tough boots used by Caereth’s stair porters and messengers. A sole doing repeated climbs under a load wears its own account of the Southgate Steps. Bringing the worn pair gives the cobbler a pattern for the fit and a guide to where the next repair must hold.",
       "status": "established",
       "zone": "southgate-steps",
       "origin": "existing",
@@ -1366,7 +1366,7 @@
         740
       ],
       "category": "Boot shop",
-      "description": "Couriers bring their everyday shoes here for repairs and softer soles.",
+      "description": "Quiet Heel Bootworks repairs everyday courier shoes and fits softer soles. A messenger wanting comfortable footwear for repeated rounds has reason to ask for this business as well as the bootmakers serving heavy-load porters. Its name is established in Caereth from Day 228. The exact street address remains unrecorded.",
       "status": "established",
       "zone": "southgate-steps",
       "origin": "existing",
@@ -1384,7 +1384,7 @@
       "category": "District",
       "zone": "court-district",
       "xy": null,
-      "description": "The district containing Elara’s city residence.",
+      "description": "Caereth’s Court District gathers the city residences of noble households, including Lady Elara Rethwyn’s townhouse. A caller can follow up on an introduction here without making the much longer journey to her rural manor. Hospitality, knowledge and people belong to particular households, even when a family owns homes in both places.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Court district",
@@ -1398,7 +1398,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Coach route southwest from the city, narrowing to an estate track at the rural end. The party made the return northeast by coach from dawn Day 226 to late afternoon Day 227, with one roadside overnight. On the southwest return, the coach left Caereth at midday on Day 229, camped twice and reached the rural manor late on the morning of Day 231. On Days 313–314 the party again took the coach northeast and reached Elara’s Caereth residence late on the second afternoon. The northeast coach journey on Days 384–385 ended at the Rethwyn city house late on the second afternoon.",
+      "description": "The coach road southwest from Caereth narrows to an estate track as it approaches Rethwyn’s rural manor. Leaving the manor at dawn on Day 226, the party spent one night on the road and reached Caereth late the following afternoon, Day 227. The southwest coach left the city at midday on Day 229, stopped for two nights and reached the manor late in the morning on Day 231. On Days 313–314 and again on Days 384–385, the northeast coach reached Elara’s city house late on the second afternoon. Departure time matters when arranging to be received at either house.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Caereth–manor farm road",
@@ -1412,7 +1412,7 @@
       "category": "District",
       "zone": "commercial-exchange",
       "xy": null,
-      "description": "Caereth’s market and exchange district. The party met river freight factor Mila Sarn here on Day 229 morning.",
+      "description": "The Commercial Exchange is where Caereth’s market traffic meets the freight trade. River freight factor Mila Sarn met the party here on the morning of Day 229. The exchange gives someone with goods to move a place to ask about carriage, compare terms and make contact with the people who can arrange the next stage.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Commercial exchange",
@@ -1426,7 +1426,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open.",
+      "description": "Greywall Masonry Consortium is a Caereth builder that has considered dressed Blackthorn stone. Selda Berrow discussed sound grade samples, available material and the price of delivering the stone to the city. A supplier approaching Greywall has a concrete set of questions to prepare for. The earlier discussions establish a trade contact. A new shipment still needs its own order, and the premises remain unplaced.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Greywall Masonry Consortium",
@@ -1440,7 +1440,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open.",
+      "description": "Crownstep Restoration Atelier considers premium architectural stone for conservation work in Caereth. Tavren Fells has looked for a suitable cut and finish, subject to a sample and workable carriage terms. A supplier with a small choice lot has a different customer here from a builder buying ordinary dressed stone. Its precise premises and any future purchase remain open.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Crownstep Restoration Atelier",
@@ -1454,7 +1454,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open.",
+      "description": "Westgate Wheelwrights is a Caereth trade contact for ordinary sawn construction timber. Mira Cett has discussed the straightness and moisture of the wood and what the load would cost delivered. Those are useful matters to establish before offering a lot. Earlier talks did not guarantee a future order, and the name alone gives no confirmed shop address.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Westgate Wheelwrights",

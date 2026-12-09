@@ -11,7 +11,9 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
-**Edition 73 · Atlas navigation · December 9, 2026.** The [city directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=cities) groups 34 illustrated plans by region. Within each city, the gazetteer groups entries by district. The [political directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=polities) organizes 29 major states and 150 minor polities by region and political status. The [journey directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=journeys) links 13 journey notes and 14 world-register routes to their mapped places. City and prison bookmarks also work from earlier editions.
+**Edition 74 · Atlas descriptions · December 9, 2026.** All 1,564 descriptions received independent editorial review, including the 34 city profiles, 402 districts, 600 city locations, 179 polities, seven geographic overviews, 329 regional records and 13 journey introductions. The world map’s regional selector and the city overview and reading controls open the longer profiles. [Editorial standard and current records](../content/atlas-editorial/)
+
+**Atlas navigation.** The [city directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=cities) groups 34 illustrated plans by region. Within each city, the gazetteer groups entries by district. The [political directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=polities) organizes 29 major states and 150 minor polities by region and political status. The [journey directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=journeys) links 13 journey notes and 14 world-register routes to their mapped places. City and prison bookmarks also work from earlier editions.
 
 **Great Wyrm prisons.** The atlas includes 34 settlements, 402 districts and outlying precincts, 600 location records and 573 landmark pins. Each custodial city has a **Wyrm prison** layer and a **Locate prison** button. Ashcrown, Stormhold, Thornveil and Blackweir show the prison compounds on their city plans. Frostbound shows Iskora’s remote prison in a separate mountain inset. The same seals and outlines appear in the downloadable overlays. The five captive identities follow the [custodial states reference](../world/politics/dragonborn-vathrune.md).
 
@@ -21,7 +23,7 @@ Open a city from its directory card, the world gazetteer or an atlas search resu
 
 [Download all city maps and transparent overlays](https://chatgpt.com/library?file_id=libfile_0a4501de30dc81919ffecee24643c03e&account_id=personal) · [City register and release metadata](../content/atlas-index.json) · [City-specific JSON records](../content/city-maps/) · [Publication procedure](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas)
 
-The verified standalone master has SHA-256 `18b0507038559e72682abf8895caa3663d6b4106561351581a209eb9492e3db9`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
+The verified standalone master has SHA-256 `b3189ee99ca7bb60fd3440fb1d6150e43a026dcdca9d278057c2fdac202e307c`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
 
 ### Earlier Orsaven edition
 

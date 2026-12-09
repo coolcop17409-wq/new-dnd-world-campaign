@@ -5,7 +5,7 @@
   "state": "Veyran Commonwealth",
   "region": "Orath",
   "parent_world_name": "Veyrhold",
-  "summary": "Inland on the Veyr River, the streets of the older city kink and fork where the planned boulevards run straight. Grain, boat timber and labor reach the quays from both banks while the Commonwealth's central institutions occupy higher ground.",
+  "summary": "Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River. A barge arriving with grain or timber reaches a city that eats, builds and keeps its accounts by the waterfront. The old streets fork around earlier house plots. At the bridges they meet boulevards broad enough for troops to change formation. Follow a delivery from a quay to a ministry and both halves of the city come into view. The porter needs the landing, the baker needs the grain, and the provision clerk needs a signed tally before the accounts will balance.\n\nCentral Command, the Service Directorate and the fortified sacred precinct occupy distinct ground above the river. The Commonwealth traces its authority to the mortal overthrow of Bane, yet military leaders now decide who may safeguard that inheritance. Service can open a career. It also subjects people to scrutiny extending well beyond their work. Across the water, neighbors still hire upper windows to watch a favorite company in a play yard, or send a covered pot to the bread ovens when the loaves come out. Veyrhold is home to those families as surely as it is the seat of the First Marshal.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "command-heights",
       "name": "Command Heights",
-      "description": "A stone ramp links the central avenue to a broad compound overlooking the river. Officers, petitioners and supply clerks use separate courts.",
+      "description": "Command Heights is the seat of Veyr’s military government. The stone ramp climbs from the central avenue to a compound with separate courts for officers, supply clerks and petitioners. A person delivering a dispatch has business on the approach before entering any upper court. The separation is worth understanding in a capital where civil accounts and appointments ultimately answer to military authority.",
       "polygon": [
         [
           770,
@@ -81,7 +81,7 @@
     {
       "id": "directorate-enclosure",
       "name": "Directorate Enclosure",
-      "description": "The Service Directorate's courtyards occupy a separate part of the heights. Ordinary visitors arrive by the public-facing lower entrance.",
+      "description": "Directorate Enclosure houses the Service Directorate apart from the central command compound. Its public-facing entrance lies below the inner courts. In a state that makes a citizen’s standing depend heavily on service, the distinction between the department overseeing political reliability and the commanders directing armies matters. For an ordinary visitor the lower approach is where that institution first has a face.",
       "polygon": [
         [
           1026,
@@ -128,7 +128,7 @@
     {
       "id": "upper-temple-ward",
       "name": "Upper Temple Ward",
-      "description": "A walled religious precinct has its own way down to the administrative street. Its walls separate daily city traffic from the ceremonies inside.",
+      "description": "Upper Temple Ward encloses Veyrhold’s fortified sacred precinct above the administrative street. The Commonwealth marks the mortal overthrow of Bane as its founding liberation, and the military state claims authority to safeguard that memory. Ceremonies take place within the walled ground while work continues along its own way down to the street. A visitor approaching the gates sees how much public space Veyr assigns to remembering a god’s defeat.",
       "polygon": [
         [
           1307,
@@ -179,7 +179,7 @@
     {
       "id": "ministries-row",
       "name": "Ministries Row",
-      "description": "Long chambers and inner courts face the parade boulevard. The paved frontages accommodate waiting carts without obstructing the formations passing outside.",
+      "description": "Ministries Row turns events along the river into the daily business of Veyr’s civil administration. Long chambers face the parade boulevard, with paving wide enough for a waiting cart to stand aside. A water-level mark from the bridge goes to the River Works Office. A missing load of grain raises a different question at the Provision Accounts Hall, where clerks need the warehouse tally as well as the wagon count.",
       "polygon": [
         [
           969,
@@ -226,7 +226,7 @@
     {
       "id": "parade-avenue",
       "name": "Parade Avenue",
-      "description": "The spine of the planned city crosses an older eastbound route. Sellers congregate at the crossings where spectators and off-duty soldiers must wait.",
+      "description": "Parade Avenue is the broad axis of planned Veyrhold. An older road cuts across it on the way east, and formations need room to turn at the crossing. Sellers find customers among spectators, working drivers and off-duty soldiers caught there together. The same piece of ground can offer a good view of a public procession and an inconvenient delay to someone carrying a delivery from the bridge.",
       "polygon": [
         [
           627,
@@ -281,7 +281,7 @@
     {
       "id": "academy-courts",
       "name": "Academy Courts",
-      "description": "Teaching halls and barrack yards lie immediately off the avenue. Candidates pass tradespeople coming to repair harness, bedding or roof tile.",
+      "description": "Academy Courts trains the Commonwealth’s future officers and engineers just off the parade avenue. Lessons move from a classroom into a barrack yard where orders can be practiced under observation. A candidate crossing the court passes tradespeople who mend the tiled roofs, bedding and harness the academy needs. In a city that prizes service, those two routes into the yard lead to very different careers.",
       "polygon": [
         [
           948,
@@ -332,7 +332,7 @@
     {
       "id": "officers-gardens",
       "name": "Officers' Gardens",
-      "description": "Houses on the east bank stand back from the slope in hedged plots. Domestic staff use the gardens' back lanes to reach the workers' market.",
+      "description": "Officers’ Gardens houses military households on hedged plots above the east bank. Front approaches leave room between houses, while domestic workers use the back lanes to reach the market. A hired garden room can serve a family supper, music lesson or officers’ dinner. Seen from the kitchen side, the social life of the heights depends on the people carrying provisions up the slope.",
       "polygon": [
         [
           1261,
@@ -383,7 +383,7 @@
     {
       "id": "bricklayers-steps",
       "name": "Bricklayers' Steps",
-      "description": "The older houses below the academy climb the bank in uneven rows. A family can walk to the arsenal, the river sheds or the ministry kitchens.",
+      "description": "Bricklayers’ Steps houses working families on the uneven rows below the academy. From one front door a worker can reach the arsenal, river sheds or ministry kitchens on foot. At Steps Bread Hall, neighbors bring covered pots when the morning bread comes out. The common ovens give households with very different employers a practical reason to meet in their own ward.",
       "polygon": [
         [
           908,
@@ -430,7 +430,7 @@
     {
       "id": "furnace-bank",
       "name": "Furnace Bank",
-      "description": "Kilns and workshops crowd the inside of the river bend. Fuel and heavy blanks come off barges close to the gates of the yard.",
+      "description": "Furnace Bank is Veyrhold’s riverside manufacturing district. Barges bring fuel and heavy blanks close to the workshop yards on the inside of the bend. Finished fittings can be stored under cover in the State Arsenal Yard until a cart is ready. For foundry workers taking a break, the covered tables in the local kitchen offer something quite specific the furnaces cannot give them, a meal away from the dust.",
       "polygon": [
         [
           819,
@@ -481,7 +481,7 @@
     {
       "id": "lower-freight-quays",
       "name": "Lower Freight Quays",
-      "description": "Long warehouses line the narrow left bank. The two ends of a building can serve boat and wagon in the same hour.",
+      "description": "Lower Freight Quays handles bulk cargo on the narrow left bank. A long warehouse can receive a boat at one end while a wagon waits at the other. Freight handlers need the public weighhouse to settle the charge for moving bales between the two. Someone following a consignment should first establish whether the heavy work is still at the river stairs or already at the lower gate.",
       "polygon": [
         [
           768,
@@ -536,7 +536,7 @@
     {
       "id": "upper-wharf-street",
       "name": "Upper Wharf Street",
-      "description": "The older west-bank quays handle mixed cargo. Stairs between the storehouses climb to the weavers' and instrument makers' shops.",
+      "description": "Upper Wharf Street handles mixed cargo and passengers on the older west-bank quays. Shallow-draft boats use the steps by the upper bridge. From there a carrier with a bundle can climb between the storehouses to the workshops of weavers and instrument makers. A trader dealing in a few valuable pieces has a different journey through Veyrhold from a wagonload of grain at the lower quays.",
       "polygon": [
         [
           461,
@@ -583,7 +583,7 @@
     {
       "id": "old-market-wards",
       "name": "Old Market Wards",
-      "description": "Guilds compete for the widest frontages on an old street that angles toward the bridge. Side lanes still follow the outlines of earlier house plots.",
+      "description": "The Old Market Wards are Veyrhold’s established trading streets on the way to the bridge. Guilds compete over broad frontages on a street that bends around earlier house plots. A bolt of cloth takes more space to show than many of the narrower shops can spare. At the Old Cloth Hall a factor can hire a table and let a buyer see the goods laid out without bringing street traffic to a standstill.",
       "polygon": [
         [
           157,
@@ -634,7 +634,7 @@
     {
       "id": "coldwell-ward",
       "name": "Coldwell Ward",
-      "description": "The western terraces are tightly inhabited even near the walls. Coldwater sellers do their rounds among small courtyards and rented rooms.",
+      "description": "Coldwell Ward houses tenants around small courts on Veyrhold’s crowded western terraces. Coldwater sellers make their rounds here even close to the walls, and the paved Upper Coldwell keeps mud out of the buckets people haul uphill. For a traveler after the climb, the well is an easy place to understand why the cost of carrying water can matter as much as the water itself.",
       "polygon": [
         [
           132,
@@ -689,7 +689,7 @@
     {
       "id": "lantern-playhouses",
       "name": "Lantern Playhouses",
-      "description": "Performers hire courts and rooms amid the western city's houses. The same streets support day schools and copyists when the stages are quiet.",
+      "description": "Lantern Playhouses is a west-bank neighborhood where companies hire rooms and courts for performances. Between shows, schools and copyists use the same streets. Neighbors living above the Players’ Yard can rent a window when a favorite company appears. For people deciding how to spend an evening, the better question here is who is playing in which yard, since the stage itself can move.",
       "polygon": [
         [
           108,
@@ -740,7 +740,7 @@
     {
       "id": "old-baths-quarter",
       "name": "Old Baths Quarter",
-      "description": "Public buildings break up a tightly built residential district on the lower west bank. Teachers and artisans use the shaded courts for their work.",
+      "description": "Old Baths Quarter supplies shared rooms and courts in a densely housed part of the lower west bank. A resident can buy admission to the baths, stop at the hand basin or reach a school where the older pupils practice commercial accounts. The shaded courts also give teachers and artisans working room outside small homes. The public buildings make the district useful at quite different points in a family’s day.",
       "polygon": [
         [
           195,
@@ -787,7 +787,7 @@
     {
       "id": "bridge-end",
       "name": "Bridge End",
-      "description": "The street behind the lower crossing houses repair crews and warehouse hands. Sheds front the water; homes crowd onto slightly higher ground.",
+      "description": "Bridge End houses the carpenters who repair the lower crossing and the hands working the neighboring warehouses. Water-facing sheds stand below homes crowded onto slightly higher ground. Long timbers for the bridge have to be kept within reach of the crews but above the river. The carpenters’ shed is the place to look for the people who understand a damaged railing from the working end.",
       "polygon": [
         [
           442,
@@ -846,7 +846,7 @@
         162
       ],
       "category": "Military headquarters",
-      "description": "Veyran central command directs the state's military administration from this hilltop precinct.",
+      "description": "Central Command is the hilltop seat of the Commonwealth’s military administration. The First Marshal directs national policy, campaigns and senior appointments. The Council of Commanders chooses the Marshal, approves major commitments and can remove a leader who loses its support. Different courts receive officers, supply officials and petitioners coming up the ramp. A visitor watching those separate streams can see why a matter of grain deliveries passes through different hands from a decision to send an army.",
       "status": "established",
       "zone": "command-heights",
       "origin": "existing",
@@ -864,7 +864,7 @@
         224
       ],
       "category": "Public approach",
-      "description": "Couriers present dispatches at the buildings on the approach before entering the upper court.",
+      "description": "Command Ramp is the working approach between Parade Avenue and the upper command court. Couriers present dispatches at buildings on the way up. Being expected with a message gives a caller a particular stop on the ramp. From the avenue, the distinction between delivering it and being admitted to the upper court is easy to overlook.",
       "status": "design",
       "zone": "command-heights",
       "origin": "design",
@@ -882,7 +882,7 @@
         173
       ],
       "category": "Government",
-      "description": "This is the headquarters of the Commonwealth's Service Directorate. The map marks its exterior and approach.",
+      "description": "Service Directorate Headquarters is the seat of the Commonwealth institution concerned with political reliability across civilian and military life. It occupies its own enclosure, with a lower entrance facing ordinary visitors. In a state that gives standing through service, an inquiry from this office carries consequences for a career and household. Public business begins on the approach to these courts.",
       "status": "established",
       "zone": "directorate-enclosure",
       "origin": "existing",
@@ -900,7 +900,7 @@
         222
       ],
       "category": "Religious precinct",
-      "description": "The state's fortified religious precinct stands on the heights above the city. Visitors approach the exterior gates.",
+      "description": "The Fortified Sacred Precinct preserves Bane’s stationary hand in the Veyran capital. Bane retreated to his own people after another god had wounded him. Civilians, soldiers and defectors killed him, an event Veyr remembers as the First Mortal Godslaying. From the exterior gates a visitor can see the importance Veyr gives to custody of that history. The military government’s claim to safeguard mortal freedom still draws on an act in which people beyond the army took part.",
       "status": "established",
       "zone": "upper-temple-ward",
       "origin": "existing",
@@ -918,7 +918,7 @@
         342
       ],
       "category": "Public works",
-      "description": "Water-level marks and bridge maintenance requests from both banks come to the same petition window.",
+      "description": "The River Works Office receives water-level reports and requests for bridge repairs from both banks of the Veyr. Its common petition window gives a quay worker and a householder above a crossing a place to bring observations about the same river. Identifying the bank and bridge makes a report useful to the clerks.",
       "status": "design",
       "zone": "ministries-row",
       "origin": "design",
@@ -936,7 +936,7 @@
         336
       ],
       "category": "Government",
-      "description": "Granary clerks here reconcile wagon loads against signed warehouse tallies.",
+      "description": "Provision Accounts Hall compares incoming wagon loads with the signed tallies kept by Veyrhold’s granaries. A driver knows what was on the wagon, and a warehouse clerk knows what was received. Putting the two accounts side by side is the work done here before anyone can say a delivery balances.",
       "status": "design",
       "zone": "ministries-row",
       "origin": "design",
@@ -954,7 +954,7 @@
         408
       ],
       "category": "Public square",
-      "description": "A broad intersection lets formations change direction. On ordinary days the same space takes delivery carts and pedestrians from the bridge.",
+      "description": "Parade Cross is the broad turning place where troops on the main avenue meet traffic from the bridge. Its width allows a formation to change direction. On an ordinary day that space belongs to delivery carts and pedestrians, whose paths reveal the older eastbound road beneath the capital’s planned street pattern.",
       "status": "design",
       "zone": "parade-avenue",
       "origin": "design",
@@ -972,7 +972,7 @@
         469
       ],
       "category": "Academy",
-      "description": "Lecture rooms open onto a drill yard where future officers and engineers practice the orders taught inside.",
+      "description": "The Service Academy prepares officers and engineers in teaching rooms opening directly onto a drill yard. An order given in a lecture can be tried almost immediately in formation. In Veyr, a service career can confer standing, giving a student’s performance before instructors a significance that reaches well beyond the day’s exercise.",
       "status": "design",
       "zone": "academy-courts",
       "origin": "design",
@@ -990,7 +990,7 @@
         480
       ],
       "category": "Military yard",
-      "description": "Grooms walk animals around the packed perimeter while quartermasters inspect the riders' tack.",
+      "description": "Remount Court gives Veyrhold’s grooms and quartermasters room to examine horses and equipment together. Grooms walk the animals around the packed perimeter while the riders’ tack is inspected. To judge whether a team is ready for duty, it helps to see the horse in motion as well as the fit of the gear.",
       "status": "design",
       "zone": "academy-courts",
       "origin": "design",
@@ -1008,7 +1008,7 @@
         624
       ],
       "category": "Meeting house",
-      "description": "A hired garden room serves for family suppers, officers' association dinners and music lessons.",
+      "description": "The Eastbank Garden Room is a room for hire among the officers’ houses. A family can use it for supper, an association for dinner, or a teacher for music lessons. Different guests can cross the same garden on very different business, one reason a familiar uniform outside offers little guide to what is going on within.",
       "status": "design",
       "zone": "officers-gardens",
       "origin": "design",
@@ -1026,7 +1026,7 @@
         601
       ],
       "category": "Food market",
-      "description": "A line of ovens shares one broad loading door. Families leave covered pots here when the bakers take out the morning loaves.",
+      "description": "Steps Bread Hall bakes the morning loaves for the households below the academy. Once the bread comes out, neighbors bring covered pots through the broad loading door to use the ovens’ remaining heat. The time to come with a family dinner is set by the bakers’ work.",
       "status": "design",
       "zone": "bricklayers-steps",
       "origin": "design",
@@ -1044,7 +1044,7 @@
         755
       ],
       "category": "Arsenal",
-      "description": "Long buildings take deliveries of finished fittings and store them under cover before carts collect the loads.",
+      "description": "State Arsenal Yard receives finished fittings and holds them under cover until carts collect them. Heavy material reaches the surrounding Furnace Bank workshops by barge. For a carrier sent to collect a finished order, the arsenal’s store buildings mark a different stage of the work from the furnaces receiving blanks at the river.",
       "status": "design",
       "zone": "furnace-bank",
       "origin": "design",
@@ -1062,7 +1062,7 @@
         804
       ],
       "category": "Eating house",
-      "description": "Deep covered tables give shift workers a place to eat away from the dust of the foundries.",
+      "description": "The Furnace Workers’ Kitchen feeds people between shifts at the foundries. Deep covered tables give them room to eat away from the dust that follows fuel and metal through Furnace Bank. A person looking to talk to someone during a break can understand the attraction of getting clear of the working yards first.",
       "status": "design",
       "zone": "furnace-bank",
       "origin": "design",
@@ -1080,7 +1080,7 @@
         873
       ],
       "category": "Warehouses",
-      "description": "Public scales settle the charge for bales moved between the river stairs and the road through the lower gate.",
+      "description": "The Freight Weighhouse sets the weight used to charge for moving bales between Veyrhold’s river stairs and the road through the lower gate. A carrier can settle that figure on public scales. The result concerns the cost of handling the load even when buyer and seller have already agreed its price.",
       "status": "design",
       "zone": "lower-freight-quays",
       "origin": "design",
@@ -1098,7 +1098,7 @@
         263
       ],
       "category": "River landing",
-      "description": "Shallow-draft vessels deliver passengers and market bundles to the steps beside the upper bridge.",
+      "description": "Upper Landing serves shallow-draft vessels at the steps near the upper bridge. Passengers and small market bundles come ashore together. For someone heading to the workshops above Upper Wharf Street, the stairs between the storehouses begin the next leg of the journey immediately after the boat.",
       "status": "design",
       "zone": "upper-wharf-street",
       "origin": "design",
@@ -1116,7 +1116,7 @@
         326
       ],
       "category": "Trade hall",
-      "description": "Factors hire covered tables to unroll cloth and compare colors without blocking the narrow streets.",
+      "description": "Old Cloth Hall rents covered tables to cloth factors in Veyrhold’s old market. Merchants unroll lengths and compare colors without taking up a street already narrowed by its older house plots. A customer choosing material for a large piece can inspect the width and color together before the bolt is folded away.",
       "status": "design",
       "zone": "old-market-wards",
       "origin": "design",
@@ -1134,7 +1134,7 @@
         181
       ],
       "category": "Public water",
-      "description": "Stone paving around the ward well keeps mud out of buckets while travelers refill after the climb.",
+      "description": "Upper Coldwell supplies water on Veyrhold’s western terraces. Stone paving keeps mud from running into buckets around the wellhead. A traveler can refill here after the climb, while a resident still has the work of carrying the full bucket along the tight courts to a rented room.",
       "status": "design",
       "zone": "coldwell-ward",
       "origin": "design",
@@ -1152,7 +1152,7 @@
         500
       ],
       "category": "Playhouse",
-      "description": "A deep courtyard takes a portable stage. Neighbors rent out upper windows when a favorite company appears.",
+      "description": "Lantern Players’ Yard takes a portable stage in a deep residential courtyard. When a popular company appears, neighbors hire out the upper windows as places to watch. A visitor choosing a view is also choosing whom to pay, since the people with a window have a stake in the evening’s performance alongside the players.",
       "status": "design",
       "zone": "lantern-playhouses",
       "origin": "design",
@@ -1170,7 +1170,7 @@
         641
       ],
       "category": "Public bath",
-      "description": "An open court in the bath complex sells entrance tokens and keeps a basin for those who only need to wash their hands.",
+      "description": "Cistern Court receives visitors to the old west-bank baths. Entrance tokens are sold in the open court, where a separate basin serves people who only need to wash their hands. A worker between jobs can stop for a rinse without setting aside the time for a full visit.",
       "status": "design",
       "zone": "old-baths-quarter",
       "origin": "design",
@@ -1188,7 +1188,7 @@
         684
       ],
       "category": "School",
-      "description": "Older pupils copy merchants' accounts while the youngest work through their letters aloud.",
+      "description": "Westbank School teaches letters and the practical writing used by Veyrhold’s merchants. The youngest pupils sound out letters while older children copy accounts. Hearing both lessons from the same court gives a visitor a sense of how the first reading practice can become the skill needed behind a shop counter.",
       "status": "design",
       "zone": "old-baths-quarter",
       "origin": "design",
@@ -1206,7 +1206,7 @@
         762
       ],
       "category": "Workshop",
-      "description": "Long timbers, spare railings and lifting tackle are kept above the waterline beside the bridge crews' berths.",
+      "description": "The Bridge Carpenters’ Shed holds the long timbers, spare railings and lifting tackle used on the lower crossing. The materials are stored above the waterline beside the crews’ berths. Someone bringing word of damage can look for the workers here, while the report to the city goes onward to the River Works Office.",
       "status": "design",
       "zone": "bridge-end",
       "origin": "design",

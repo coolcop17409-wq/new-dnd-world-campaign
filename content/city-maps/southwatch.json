@@ -5,7 +5,7 @@
   "state": "Oathmark",
   "region": "Arden",
   "parent_world_name": "Southwatch",
-  "summary": "A sheltered inlet on Oathmark’s southern coast gives Southwatch direct routes to Lastlight and other Serean ports. Harbor work and upland freight share the town’s quays and labor.",
+  "summary": "Southwatch is Oathmark’s seaport on the Serean Sea. A sheltered southern inlet gives the federation a direct crossing to Lastlight and access to other ports without sending its goods through Zafira. Cargo from the headwaters comes by wagon. In the Caravan Ward it can be broken into smaller lots, stored at West Basin or taken to the deep berths, all before a ship is ready to receive it. Fishing families work a shallower cove where a boat can beach near its owner’s door. Those two stretches of shore make very different demands on people who share an assembly. Merchants want money spent on harbors and shipping. Inland households need safe roads and frontier protection, and their teams put the goods on Southwatch’s quays in the first place. In Household Close the people entitled to speak for recognized households can hear both cases. Someone traveling toward Hearthmeet should look for an experienced handler at Harness Court. Someone hoping to sail for Lastlight should find out from the pilots at the Serean Quays which ships are actually making the crossing.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "caravan-ward",
       "name": "Caravan Ward",
-      "description": "A broad, early bend of the inland road gives teamsters room to rest and break up their loads. Long sheds open directly into cart courts.",
+      "description": "A broad, early bend of the inland road gives teamsters room to rest and break up their loads. Long sheds open directly into cart courts. A team arriving from Hearthmeet may carry goods for more than one vessel. Harness Court gives drivers somewhere to look after the animals while the cargo changes hands. This is the end of an inland stage of travel and a good place to find company going back up the road.",
       "polygon": [
         [
           123,
@@ -81,7 +81,7 @@
     {
       "id": "the-headland-commons",
       "name": "The Headland Commons",
-      "description": "Homes and working gardens climb the high ground behind the assembly. Lanes lead to the protected shoreline pools below.",
+      "description": "Homes and working gardens climb the high ground behind the assembly. Lanes lead to the protected shoreline pools below. The High Well sits above the tide. Lower streets receive its water by cart, a daily connection between households up here and crews near the sea. A visitor walking between gardens and shoreline pools can see why a sheltered inlet and a dependable supply of drinking water are different blessings.",
       "polygon": [
         [
           371,
@@ -132,7 +132,7 @@
     {
       "id": "household-close",
       "name": "Household Close",
-      "description": "Assembly buildings above the market draw representatives from the recognized households. The broad paths let people gather outside when the meeting room is full.",
+      "description": "Assembly buildings above the market draw representatives from the recognized households. The broad paths let people gather outside when the meeting room is full. A carter hearing from friends in the market can come up to the paths and speak to a delegate on the way inside. A sailor need not secure a place in the crowded room to learn who has turned up from the coast. Much of the conversation is already under way by the time the assembly meets.",
       "polygon": [
         [
           632,
@@ -183,7 +183,7 @@
     {
       "id": "the-twin-inlets",
       "name": "The Twin Inlets",
-      "description": "Narrow creeks reach under bridges almost to the market. Boat repairers and suppliers take advantage of calm water alongside the main thoroughfare.",
+      "description": "Narrow creeks reach under bridges almost to the market. Boat repairers and suppliers take advantage of calm water alongside the main thoroughfare. At the Watermarket a skiff can bring in a basket with little of the expense of a deep berth. The main road gives the same market access to pack animals. For someone arranging a local delivery rather than an overseas cargo, these small creeks open more choices than the great piers.",
       "polygon": [
         [
           635,
@@ -242,7 +242,7 @@
     {
       "id": "garden-steps",
       "name": "Garden Steps",
-      "description": "Compact merchant houses alternate with orchards and shared gardens. Stepped paths descend toward the overseas quays.",
+      "description": "Compact merchant houses alternate with orchards and shared gardens. Stepped paths descend toward the overseas quays. Packets landed from the sea are carried up to the Inland Letter House among these gardens. The stepped lanes let a merchant household remain close to messages from both directions without keeping its door on a crowded quay. Ask here about correspondence bound for the headwaters.",
       "polygon": [
         [
           940,
@@ -297,7 +297,7 @@
     {
       "id": "haulers-market",
       "name": "Haulers’ Market",
-      "description": "The roads from the inland gate converge around long market buildings. Wagon traffic pauses here before turning toward the narrow wharf road.",
+      "description": "The roads from the inland gate converge around long market buildings. Wagon traffic pauses here before turning toward the narrow wharf road. Covered trading space lets carriers contract for a single chest or fill a whole cart. Arranging that division before entering the confined approach to the ships saves everyone a queue. A traveler with a small parcel can deal here with people whose teams already have a reason to go inland.",
       "polygon": [
         [
           266,
@@ -352,7 +352,7 @@
     {
       "id": "west-basin-stores",
       "name": "West Basin Stores",
-      "description": "Shoreward warehouses shelter the goods that must wait between a wagon’s arrival and a vessel’s departure. Steep spur lanes serve small piers.",
+      "description": "Shoreward warehouses shelter the goods that must wait between a wagon’s arrival and a vessel’s departure. Steep spur lanes serve small piers. Keeping goods dry at Split Beam Warehouse can be decisive where wet sailcloth arrives alongside dry freight. A driver need not occupy a narrow pier until a vessel is ready. Household income on these steep lanes depends on giving someone else's cargo a safe place to wait.",
       "polygon": [
         [
           517,
@@ -407,7 +407,7 @@
     {
       "id": "fishhook-cove",
       "name": "Fishhook Cove",
-      "description": "A shallow pocket harbor shelters the local fishing fleet. Smokehouses occupy its landward lanes and boats beach close to their owners’ doors.",
+      "description": "A shallow pocket harbor shelters the local fishing fleet. Smokehouses occupy its landward lanes and boats beach close to their owners’ doors. At the Basket Auction a catch can go from beach to sale in a person's arms. A buyer looking for fresh fish should come down to this shallow cove. Someone supplying an overseas vessel may prefer to speak to the people smoking the catch in the lanes behind it.",
       "polygon": [
         [
           136,
@@ -478,7 +478,7 @@
     {
       "id": "serean-quays",
       "name": "Serean Quays",
-      "description": "The deeper shore berths overseas ships. Pilots and crew bosses gather at the heads of the piers when a sail comes in from Lastlight.",
+      "description": "The deeper shore berths overseas ships. Pilots and crew bosses gather at the heads of the piers when a sail comes in from Lastlight. Lastlight Landing serves passengers and manageable loads. Larger ships need the deeper berths and the people who know the inlet well enough to bring them in. News heard at the pier heads has a practical source, the pilots and crew bosses waiting to see what a particular sail will bring.",
       "polygon": [
         [
           837,
@@ -537,7 +537,7 @@
     {
       "id": "the-frame-yards",
       "name": "The Frame Yards",
-      "description": "Long sheds and open slips fill the eastern shore. Owners have space to repair damaged hulls without tying up a deep cargo berth.",
+      "description": "Long sheds and open slips fill the eastern shore. Owners have space to repair damaged hulls without tying up a deep cargo berth. The Open Frame Hall allows carpenters to raise a frame under cover and move it toward the water. A ship can occupy a considerable length of shore while its damaged timbers are replaced. Keeping that work here lets the overseas berths continue receiving people and cargo.",
       "polygon": [
         [
           965,
@@ -616,7 +616,7 @@
     {
       "id": "ridgeward",
       "name": "Ridgeward",
-      "description": "Repair crews, fishers and sailors share the crowded heights beyond the shipyards. Main lanes connect this quarter to the gardens and the public market.",
+      "description": "Repair crews, fishers and sailors share the crowded heights beyond the shipyards. Main lanes connect this quarter to the gardens and the public market. The Returning Banks Kitchen serves hot food when night labor ends. These streets also stand above homes exposed to high water. A resident can spend one evening feeding a tired shipwright and another making space for a family from below as the water rises.",
       "polygon": [
         [
           1183,
@@ -691,7 +691,7 @@
         228
       ],
       "category": "Caravanserai",
-      "description": "Carters stable teams, mend collars and find handlers who know the road to Hearthmeet.",
+      "description": "Carters stable teams, mend collars and find handlers who know the road to Hearthmeet. A passage inland begins with the condition of a team as much as with a place on a cart. While collars are off, drivers can compare road conditions with someone who has just come from the headwaters. It is a practical place to find onward company.",
       "status": "design",
       "zone": "caravan-ward",
       "origin": "design",
@@ -709,7 +709,7 @@
         169
       ],
       "category": "Public works",
-      "description": "Householders share a stone well above the tidal reach and carry water to lower streets by cart.",
+      "description": "Householders share a stone well above the tidal reach and carry water to lower streets by cart. Drinking water has to travel downhill through Southwatch even when there is seawater almost at the doorstep. A carrier and a householder meet here over the same stone rim. Ships, gardens and steep settlement lanes look rather different after following a full water cart down the slope.",
       "status": "design",
       "zone": "the-headland-commons",
       "origin": "design",
@@ -727,7 +727,7 @@
         151
       ],
       "category": "Government",
-      "description": "Household representatives meet within walking distance of both coasters and inland carriers.",
+      "description": "Household representatives meet within walking distance of both coasters and inland carriers. The harbor merchants' case for pier spending can be heard alongside a carrier’s account of the inland track that brought goods to it. Delegates represent recognized households, so a person working at the quays may need a household voice to carry that experience into the meeting.",
       "status": "design",
       "zone": "household-close",
       "origin": "design",
@@ -745,7 +745,7 @@
         330
       ],
       "category": "Market",
-      "description": "Skiffs deliver baskets by water while yards on either side admit carts and pack animals.",
+      "description": "Skiffs deliver baskets by water while yards on either side admit carts and pack animals. A basket can pass from one sort of carrier to another without going to the deep-water quays. That makes the narrow creeks useful to someone supplying a few households as well as to people moving cargo onward. The bridges above serve the road side of the same exchange.",
       "status": "design",
       "zone": "the-twin-inlets",
       "origin": "design",
@@ -763,7 +763,7 @@
         207
       ],
       "category": "Commerce",
-      "description": "Couriers leave letters for household contacts on the headwater roads and collect packets brought in by sea.",
+      "description": "Couriers leave letters for household contacts on the headwater roads and collect packets brought in by sea. A message for an inland relative can leave the overseas cargo route here and continue in the hands of someone who knows the headwater households. Visitors looking after correspondence have a reason to climb into Garden Steps even if they have no business at a merchant's private house.",
       "status": "design",
       "zone": "garden-steps",
       "origin": "design",
@@ -781,7 +781,7 @@
         502
       ],
       "category": "Market",
-      "description": "Freighters book space for an entire cart or a single chest under the covered market roof.",
+      "description": "Freighters book space for an entire cart or a single chest under the covered market roof. The price of space matters differently to a merchant moving an entire cargo and to a household trying to send one box. This covered meeting place gives both a chance to find a carrier before the wagons turn down the narrow road to the wharves.",
       "status": "design",
       "zone": "haulers-market",
       "origin": "design",
@@ -799,7 +799,7 @@
         640
       ],
       "category": "Warehouse",
-      "description": "Two entrances let dry goods and damp sailcloth be stored on opposite sides of the same yard.",
+      "description": "Two entrances let dry goods and damp sailcloth be stored on opposite sides of the same yard. Putting a wet roll through one entrance can keep an entire lot of dry goods fit for sale behind the other. A carter unloading ahead of a ship's arrival should find out which side is receiving the cargo before backing into the yard.",
       "status": "design",
       "zone": "west-basin-stores",
       "origin": "design",
@@ -817,7 +817,7 @@
         696
       ],
       "category": "Fish market",
-      "description": "The catch is sold by the basket from a narrow court above the beach, close enough to carry the fish in by hand.",
+      "description": "The catch is sold by the basket from a narrow court above the beach, close enough to carry the fish in by hand. Fishers can bring a fresh catch off the boat without hiring a cart. A customer may see who landed it and whether it is headed for a household or for the smokers in the lanes behind. For once the shortest stretch of the supply chain is also the easiest to follow.",
       "status": "design",
       "zone": "fishhook-cove",
       "origin": "design",
@@ -835,7 +835,7 @@
         643
       ],
       "category": "Landing",
-      "description": "Passengers and lighter cargo come ashore on a wharf used for the crossing to Lastlight.",
+      "description": "Passengers and lighter cargo come ashore on a wharf used for the crossing to Lastlight. Pilots and crew bosses gather nearby when ships approach. For a passenger it is worth asking both where to embark and who is making the trip. A familiar wharf name identifies a route, while the people at the pier know what is actually sailing.",
       "status": "design",
       "zone": "serean-quays",
       "origin": "design",
@@ -853,7 +853,7 @@
         635
       ],
       "category": "Shipyard",
-      "description": "Hull frames are raised under broad rafters and hauled down to the working edge of the inlet.",
+      "description": "Hull frames are raised under broad rafters and hauled down to the working edge of the inlet. A damaged vessel needs working room long after it can no longer carry paying cargo. The hall gives its carpenters and owners that room away from the deeper landing places. Watching a frame travel from roof to water explains why the eastern shore belongs to the repair trades.",
       "status": "design",
       "zone": "the-frame-yards",
       "origin": "design",
@@ -871,7 +871,7 @@
         468
       ],
       "category": "Social",
-      "description": "A public room serves hot meals to night workers and makes space for displaced families when high water reaches lower streets.",
+      "description": "A public room serves hot meals to night workers and makes space for displaced families when high water reaches lower streets. The same room feeds people coming off a shift at an awkward hour and receives neighbors whose usual kitchens are flooded. For a family climbing up from the waterfront, a hot meal and a stretch of dry floor can be a more immediate need than a berth in the harbor.",
       "status": "design",
       "zone": "ridgeward",
       "origin": "design",

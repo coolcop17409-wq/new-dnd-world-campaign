@@ -5,7 +5,7 @@
   "state": "Wandering Wood",
   "region": "Namarra",
   "parent_world_name": "Stillglade",
-  "summary": "Stillglade is a delegates’ gathering place in the Mossmere Uplands. Its clearings are small enough to miss from a ridge. Guests learn the paths between inhabited places from a host, and each community keeps charge of its own affairs.",
+  "summary": "Stillglade is the place where communities of the Wandering Wood meet in the Mossmere Uplands. From a ridge one might see orchards, a few roofs and an open strip of grass, then miss the next inhabited clearing altogether. The forest gnomes protect their settlements with misleading paths and illusions. A guest is received by a host, learns which paths are open and waits for a guide at the long table. That welcome also means the host can decide how much of the wood a stranger sees.\n\nOn the Delegates’ Green each community speaks on its own behalf. The meeting fits under the eaves of Rain Hall if the weather turns, and orchard households can offer beds when the meeting houses fill. Between gatherings the same clearings supply fruit, seed, baskets and garden hurdles. A traveler who needs a tool mended may have as much reason to talk to the neighbors carrying bundles along the West Beds as to anyone sitting on the green.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "hazel-court",
       "name": "Hazel Court",
-      "description": "An open strip of grass and several low buildings give visiting delegates somewhere to meet without imposing on a single household.",
+      "description": "An open strip of grass and several low buildings give visiting delegates somewhere to meet without imposing on a single household. The visiting communities speak in their own names. A person hoping to reach more than one of them can seek a hearing on the Delegates’ Green, or find the same company under the long roof if the rain comes down.",
       "polygon": [
         [
           338,
@@ -93,7 +93,7 @@
     {
       "id": "upper-orchard",
       "name": "Upper Orchard",
-      "description": "A few households share sunny beds and fruit trees on higher land. Gardeners can put up guests when the small meeting houses fill.",
+      "description": "A few households share sunny beds and fruit trees on higher land. Gardeners can put up guests when the small meeting houses fill. A guest billeted up here gets to see what travels between meetings. Seed dried and sorted in the orchard goes down to the Seed House for exchange, often in the same hands that carry news back to a more distant clearing.",
       "polygon": [
         [
           169,
@@ -144,7 +144,7 @@
     {
       "id": "guest-clearing",
       "name": "Guest Clearing",
-      "description": "Broad, low roofs stand around a patch of open ground. Visitors meet their hosts here before going to the delegates’ green.",
+      "description": "Broad, low roofs stand around a patch of open ground. Visitors meet their hosts here before going to the delegates’ green. A guest can wait under a roof and share food before asking to be taken on. Paths in the Wandering Wood can close with the season, and an invitation to one community does not give a stranger the right to wander through the next.",
       "polygon": [
         [
           1091,
@@ -191,7 +191,7 @@
     {
       "id": "wattle-end",
       "name": "Wattle End",
-      "description": "Woven fences, cottage gardens and a cluster of working roofs sit at the edge of close-grown trees. Coppice workers sort young poles beside their homes.",
+      "description": "Woven fences, cottage gardens and a cluster of working roofs sit at the edge of close-grown trees. Coppice workers sort young poles beside their homes. The source of a garden fence is often in sight of the fence itself. Young poles from managed trees reach the Wattle Yard beside the cottages, where a gardener can show the maker the opening that needs a new hurdle.",
       "polygon": [
         [
           983,
@@ -246,7 +246,7 @@
     {
       "id": "west-beds",
       "name": "West Beds",
-      "description": "Small garden strips slope toward a stream. A narrow working path lets someone carry reeds or a repaired tool between houses without crossing the beds.",
+      "description": "Small garden strips slope toward a stream. A narrow working path lets someone carry reeds or a repaired tool between houses without crossing the beds. Someone carrying poles soon learns to follow the working path along the edge of the strips. The shed keeps cut rods dry enough to sort without taking over another household's beds when an order for hurdles comes in.",
       "polygon": [
         [
           184,
@@ -297,7 +297,7 @@
     {
       "id": "lower-gardens",
       "name": "Lower Gardens",
-      "description": "A few gardens occupy a pocket of light below the rest of the settlement. Nearby households clear the open beds together and leave the surrounding canopy standing.",
+      "description": "A few gardens occupy a pocket of light below the rest of the settlement. Nearby households clear the open beds together and leave the surrounding canopy standing. These families share the work that makes a small patch of sunlight productive. The tools change hands above the beds. Someone coming to help can find the household already working there without opening a new path through the trees.",
       "polygon": [
         [
           1091,
@@ -356,7 +356,7 @@
         522
       ],
       "category": "Assembly",
-      "description": "People sit on the ground or under the eaves when the weather turns. Each visiting community speaks for itself.",
+      "description": "The Delegates’ Green is a strip of grass kept available for business between the woodland communities. Each speaks for itself. A guest hoping to be heard by several can meet their delegates in one place, whether the circle is on the grass or drawn in under the eaves.",
       "status": "established",
       "zone": "hazel-court",
       "origin": "existing",
@@ -374,7 +374,7 @@
         420
       ],
       "category": "Shelter",
-      "description": "The long roof above the green gives a wet-weather gathering enough room to stay together.",
+      "description": "The long roof above the green gives a wet-weather gathering enough room to stay together. A rainstorm need not break a gathering into separate households. Speakers, listeners and guests can all follow one another under the same roof and carry on the discussion while the green takes the rain.",
       "status": "design",
       "zone": "hazel-court",
       "origin": "design",
@@ -392,7 +392,7 @@
         102
       ],
       "category": "Agriculture",
-      "description": "Once seed is dry, neighbors bring it here to sort and exchange across the uplands.",
+      "description": "Once seed is dry, neighbors bring it here to sort and exchange across the uplands. A grower can bring dry seed and compare it with what another household has saved in a different clearing. The exchange lets planting material travel through the uplands even when an outsider would have trouble finding either garden alone.",
       "status": "design",
       "zone": "upper-orchard",
       "origin": "design",
@@ -410,7 +410,7 @@
         215
       ],
       "category": "Hospitality",
-      "description": "One long building gives travelers a place to share a meal and wait for a guide.",
+      "description": "One long building gives travelers a place to share a meal and wait for a guide. People arriving from outside can eat and find their host here before setting out towards the green. Waiting at the table gives the guide a chance to explain which guest paths are open and whose clearing the group is about to enter.",
       "status": "design",
       "zone": "guest-clearing",
       "origin": "design",
@@ -428,7 +428,7 @@
         532
       ],
       "category": "Workshop",
-      "description": "Gardeners and hurdle makers work close together and reuse the cuttings from one another’s work.",
+      "description": "Gardeners and hurdle makers work close together and reuse the cuttings from one another’s work. Young poles can become a garden hurdle a few steps from the beds it will protect. A gardener with a broken panel can show the damage to the people sorting rods and put the sound cuttings back into use.",
       "status": "design",
       "zone": "wattle-end",
       "origin": "design",
@@ -446,7 +446,7 @@
         768
       ],
       "category": "Workshop",
-      "description": "This roof shelters cut rods while households work their way through orders for baskets and hurdles.",
+      "description": "This roof shelters cut rods while households work their way through orders for baskets and hurdles. Keeping the cut rods under cover gives the workers a stock to select by length and bend. A visitor carrying a basket to mend can bring it along the working path instead of crossing the garden strips by the stream.",
       "status": "design",
       "zone": "west-beds",
       "origin": "design",
@@ -464,7 +464,7 @@
         788
       ],
       "category": "Garden",
-      "description": "Several families tend the enclosed strip nearest the cottages and share tools at its upper end.",
+      "description": "Several families tend the enclosed strip nearest the cottages, where a break in the canopy lets light reach the beds. Garden tools are kept at its upper end. Fetching one there gives a neighbor a chance to see which beds need another pair of hands.",
       "status": "design",
       "zone": "lower-gardens",
       "origin": "design",

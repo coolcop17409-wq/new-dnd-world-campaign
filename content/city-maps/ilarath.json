@@ -5,7 +5,7 @@
   "state": "Ilvaran",
   "region": "Orath",
   "parent_world_name": "Ilarath",
-  "summary": "A stream descends through this basin in the Silareth Ridges. Noble garden enclosures, teaching courts and tightly packed lanes occupy different terraces. The main approach reaches a busy foreign market before climbing to the inner city.",
+  "summary": "Ilarath is the seat of Ilvaran’s hereditary crown in a forested basin of the Silareth Ridges. The valley roads bring merchants and their packers to the lower gateways. Beyond the market, the price of carrying a box depends on which terrace it must reach. A lens traveling between a glassworker’s bench and its buyer has to survive the same gradients that give the city its cascades, polishing wheels and stepped gardens. The people who tend the channels keep the homes and workshops below them supplied.\n\nAt the higher courts, noble standing depends on learning, stewardship and the work a household chooses to support. At the college a pupil can test a little arch before being entrusted with a real terrace. In the Archival Gardens, a naturalist can walk out of a reading room with a written description and examine the living specimen. Long lives make an unusual sort of audience possible at the Circle of Replies, where listeners may remember a piece to which a musician now answers. Foreign visitors have a place to hire carriers and find lodgings at the South Gate Market. An invitation further in is a different matter, and each household has its own threshold.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "crown-terrace",
       "name": "Crown Terrace",
-      "description": "A long pale roof stands above the meeting of roads from the high terraces. The courtiers who live here compete for reputation through learning, patronage and stewardship.",
+      "description": "Crown Terrace is the upper meeting place of Ilvaran’s court and the households that attend it. Roads from the high terraces come together below the long pale roof of the Basin Audience Hall. A noble may win standing through the stewardship of a garden or the training of a gifted pupil as well as through descent. Visitors bringing business to the crown can name the particular work or interest that brought them uphill.",
       "polygon": [
         [
           842,
@@ -77,7 +77,7 @@
     {
       "id": "older-houses",
       "name": "Older Houses",
-      "description": "Short loops of road connect garden walls, gateways and ancestral residences. Generations of kin can live here while pursuing very different trades in the lower city.",
+      "description": "Older Houses gathers ancestral residences along short loops of road between garden walls. People of several generations can belong to one household while making their living in very different trades elsewhere in the city. A gateway therefore tells a caller less than the name on an invitation. At Pearl Arch Court the steward can direct a visitor to the family actually receiving them.",
       "polygon": [
         [
           252,
@@ -140,7 +140,7 @@
     {
       "id": "mist-courts",
       "name": "Mist Courts",
-      "description": "The old water road curves through secluded courtyards high above the market. Residents hear the upper cascades before they see the stream below.",
+      "description": "Mist Courts is a secluded neighborhood along the old high water road. Its courtyards let residents hear water descending long before they see it below the walls. Teachers bring small classes to the sheltered Cascade Galleries to study what that moving water does to the light. A visitor can understand their choice of classroom simply by pausing beneath the arches.",
       "polygon": [
         [
           378,
@@ -195,7 +195,7 @@
     {
       "id": "winter-teaching-court",
       "name": "Winter Teaching Court",
-      "description": "Cloisters enclose teaching gardens, lecture rooms and workshop doors. Students can move between teachers as their interests or patrons allow.",
+      "description": "Winter Teaching Court gives Ilarath’s masters and pupils gardens, lecture rooms and work spaces under one run of cloisters. A pupil may travel between teachers as interest and patronage allow. A public demonstration in the quadrangle offers one way to meet a craft. The Stone Model Hall shows what follows, when an apprentice must make water run through a small channel before a tutor will trust the design on a lived-in terrace.",
       "polygon": [
         [
           332,
@@ -246,7 +246,7 @@
     {
       "id": "archival-gardens",
       "name": "Archival Gardens",
-      "description": "Geometric beds surround the reading pavilion. Gardeners and keepers preserve specimens and manuscripts, and record the changing relationships between the two.",
+      "description": "The Archival Gardens keep a written and a living collection together. Geometric beds surround a reading pavilion, and gardeners work alongside the people who care for the manuscripts. An old description can be carried outside and compared with the plant it names. A visitor studying a specimen gains the use of the collection’s long memory, while the gardeners can see when the words no longer fit what grows.",
       "polygon": [
         [
           983,
@@ -297,7 +297,7 @@
     {
       "id": "sunward-houses",
       "name": "Sunward Houses",
-      "description": "Guarded approaches curl around a handful of quiet residential courts. Small workshops near the gates maintain inlaid doors, worn paving and old roof ornaments.",
+      "description": "Sunward Houses is an enclave of residential courts entered by guarded approaches. Keeping an old house in use gives the little workshops at its gates steady work on inlaid doors, uneven paving and roof ornaments. The shared court at Gnomon Walk reveals another obligation of ownership. Its stone markers serve the adjoining households, which maintain the ground across which the shadows move.",
       "polygon": [
         [
           1189,
@@ -348,7 +348,7 @@
     {
       "id": "gate-of-streams",
       "name": "Gate of Streams",
-      "description": "A narrow shelf runs from the eastern valley road to the upper terraces. Water descending beside the gate powers small polishing wheels farther downhill.",
+      "description": "Gate of Streams brings the eastern valley road onto a narrow shelf below Ilarath’s upper terraces. Carriers are received at the outer gateway before taking the climbing roads. Beside them the stream makes the journey in the opposite direction, supplying small polishing wheels downhill. The same change in height that makes a load costly to carry gives a glassworker power at the bench.",
       "polygon": [
         [
           1244,
@@ -407,7 +407,7 @@
     {
       "id": "answering-court",
       "name": "Answering Court",
-      "description": "A round paved court, its covered arcade and houses along the approach are built for listening. A new performance can answer a work first heard here generations ago.",
+      "description": "Answering Court is a performance district built around the custom of replying to an earlier work. The round paving and covered arcade draw listeners from the houses along the approach. A melody first played generations ago can still be recognizable when a performer takes it up again. A newcomer who asks what piece is being answered may hear a detail that the rest of the court already knows by heart.",
       "polygon": [
         [
           946,
@@ -462,7 +462,7 @@
     {
       "id": "west-approach",
       "name": "West Approach",
-      "description": "The western pass narrows before the gateway. Local carpenters, guides and porters occupy the short streets below the gates.",
+      "description": "West Approach houses the people who help traffic through Ilarath’s western pass. As the road narrows toward the gateway, carpenters, guides and porters work in the short streets below it. Someone bringing an awkward case up from the valley can arrange the next carry here before entering the steeper residential lanes inside.",
       "polygon": [
         [
           117,
@@ -517,7 +517,7 @@
     {
       "id": "glasscutters-fall",
       "name": "Glasscutters' Fall",
-      "description": "Workshop roofs step downhill through small pockets of trees. The gentler lanes carry boxed lenses and fragile tableware toward the markets.",
+      "description": "Glasscutters’ Fall makes lenses and tableware in workshops stepped among trees. A lane gentle enough to carry a box of finished glass is an asset even when a steeper one looks shorter. Buyers at Polishers’ Bench Court can hold a piece to the same light the maker used. Packers taking it to market have a different reason to study the slope before they set out.",
       "polygon": [
         [
           124,
@@ -572,7 +572,7 @@
     {
       "id": "bridge-gardens",
       "name": "Bridge Gardens",
-      "description": "Paths on the stepped western bank join two stream crossings. Residents maintain pockets of woodland between garden pavilions and homes.",
+      "description": "Bridge Gardens connects two crossings on the stepped western bank. Residents maintain pockets of woodland among the pavilions and houses, giving the paths along the stream a different character from the market approach. At the Water-Listeners’ Lodge, sketching, teaching and remembering a former maker all draw on the same stretch of water and the continuing work of the people living beside it.",
       "polygon": [
         [
           573,
@@ -623,7 +623,7 @@
     {
       "id": "southward-artisans",
       "name": "Southward Artisans",
-      "description": "Rows of low houses and workshops climb from the middle road. Specialist makers teach pupils over years, giving these crowded lanes influence far beyond the basin.",
+      "description": "Southward Artisans is a neighborhood of small houses and specialist workshops climbing from Ilarath’s middle road. A pupil may spend years learning to make a repair that will keep an older object in use. A visitor with a damaged instrument case can bring a sample to the Inlayers’ Common Hall and discuss the grain before a price. Much of the district’s reputation travels out of the basin in work small enough to carry.",
       "polygon": [
         [
           224,
@@ -674,7 +674,7 @@
     {
       "id": "lower-water-steps",
       "name": "Lower Water Steps",
-      "description": "The stream crosses the inner road more than once in this lower reach. Houses and garden plots share a sequence of catch basins and public steps.",
+      "description": "Lower Water Steps distributes the stream through catch basins beside homes and garden plots. The inner road crosses the water more than once, giving walkers a close view of the work required to keep the channels clear. At Basin Water Hall the caretakers store the lifting gear and spare channels that let one basin be cleaned as the rest of the neighborhood goes on using the water.",
       "polygon": [
         [
           556,
@@ -725,7 +725,7 @@
     {
       "id": "eastwork-lanes",
       "name": "Eastwork Lanes",
-      "description": "Old rental houses overlook the lanes between the eastern gardens and the main approach. Fine cloth, everyday shoes and tools leave through the same busy doorways.",
+      "description": "Eastwork Lanes is an older rental quarter serving the eastern gardens and the main approach to Ilarath. Cloth, shoes and working tools come out of the same crowded rows. The sheltered fronts of Pale Tile Walk let a customer compare fine colors before taking a purchase into different light. The hands that supply an ancestral house’s furnishings may belong to people renting rooms on these lanes.",
       "polygon": [
         [
           998,
@@ -776,7 +776,7 @@
     {
       "id": "south-gate-market",
       "name": "South Gate Market",
-      "description": "An outer neighborhood fills the strip between the two main gateways. Foreign merchants can find lodgings, trade contacts and carriers here on arriving in the basin.",
+      "description": "South Gate Market welcomes freight and travelers between Ilarath’s two main gateways. Foreign merchants can find lodging, make trade contacts and unload a pack animal here before attempting the inner terraces. Valley Carriers’ Court posts prices by destination. The name of a house that has agreed to see a merchant and the cost of carrying its goods uphill are useful things to settle before leaving the market.",
       "polygon": [
         [
           393,
@@ -855,7 +855,7 @@
         158
       ],
       "category": "Royal hall",
-      "description": "Courtiers receive visiting delegations on the terrace and arrange audiences according to the business they bring.",
+      "description": "Basin Audience Hall receives delegations at Ilvaran’s royal court. Courtiers on the high terrace arrange audiences according to the business visitors bring. A line of descent carries weight here, as do a house’s learning, its patrons and its care for homes and gardens that may outlive several human generations. A delegation climbing from the valley can prepare by identifying whose stewardship or craft its proposal concerns.",
       "status": "design",
       "zone": "crown-terrace",
       "origin": "design",
@@ -873,7 +873,7 @@
         130
       ],
       "category": "Residence court",
-      "description": "Two generations' additions meet at these arches. A steward receives callers whose invitations name a particular household.",
+      "description": "Pearl Arch Court is a receiving court among Ilarath’s ancestral houses. Two generations’ additions meet at the arches. A steward checks which household an invitation names before directing a caller further in. To a visitor the joined stone may look like one frontage, while to its residents the distinction between the two households remains quite clear.",
       "status": "design",
       "zone": "older-houses",
       "origin": "design",
@@ -891,7 +891,7 @@
         224
       ],
       "category": "Garden gallery",
-      "description": "Sheltered arches offer a place to study the changing light on scattered water. Teachers book them for small classes.",
+      "description": "Cascade Galleries shelters small classes looking at light on falling water. Teachers book the arches in advance. A student can stand in one place and watch a patch of reflected light scatter and gather again below. The constant sound of the upper cascades is part of the lesson before anyone takes a seat.",
       "status": "design",
       "zone": "mist-courts",
       "origin": "design",
@@ -909,7 +909,7 @@
         368
       ],
       "category": "College",
-      "description": "Covered walks run along the teaching rooms. Public demonstrations use the open court when weather permits.",
+      "description": "The College Quadrangle gives pupils a covered walk between the teaching rooms and a court for public demonstrations in fair weather. Someone weighing different teachers can watch a piece of work being done here. The open paving lets the public see a method that would be hard to follow across a crowded workbench.",
       "status": "design",
       "zone": "winter-teaching-court",
       "origin": "design",
@@ -927,7 +927,7 @@
         395
       ],
       "category": "Workshop",
-      "description": "Apprentices test small-scale arches and water channels here before their tutors trust them with a terrace commission.",
+      "description": "Stone Model Hall is where apprentices test arches and channels in miniature before undertaking a terrace commission. An arch has to carry its weight, and a channel has to send water where the pupil says it will go. A tutor can judge both effects here before the work reaches a garden that people depend on.",
       "status": "design",
       "zone": "winter-teaching-court",
       "origin": "design",
@@ -945,7 +945,7 @@
         331
       ],
       "category": "Library",
-      "description": "Naturalists consult the collection here and carry descriptions into the surrounding beds to compare them with living plants.",
+      "description": "Garden Reading Pavilion holds the manuscripts that accompany the specimens in the Archival Gardens. A naturalist can consult the written account, walk out into the beds and compare the living plant with its description. The short walk between the two makes it possible to examine a disagreement while both pieces of evidence are at hand.",
       "status": "design",
       "zone": "archival-gardens",
       "origin": "design",
@@ -963,7 +963,7 @@
         171
       ],
       "category": "Garden",
-      "description": "Slender stone markers cast their shadows over a shared paved court maintained by the adjoining households.",
+      "description": "Gnomon Walk is a paved court that tells time by the shadows of slender stone markers. The houses around it share the work of maintaining the paving. A resident can watch the shadows move across a familiar line, and a visitor can see a piece of precision work built into an ordinary shared space.",
       "status": "design",
       "zone": "sunward-houses",
       "origin": "design",
@@ -981,7 +981,7 @@
         323
       ],
       "category": "City gate",
-      "description": "Carriers entering by the wooded valley are met at the outer gateway before using the terrace roads.",
+      "description": "Eastern Valley Gate receives carriers coming into Ilarath from the wooded valley. They are met here before heading up the terrace roads. A merchant with fragile wares can stop at this first change in level to find out where the load must go and who will take it there.",
       "status": "design",
       "zone": "gate-of-streams",
       "origin": "design",
@@ -999,7 +999,7 @@
         495
       ],
       "category": "Performance court",
-      "description": "Listeners sit around the circular paving. Performers take turns responding to the pattern or melody of an earlier piece.",
+      "description": "The Circle of Replies is the round performance space in which a musician or other performer takes a turn answering an earlier pattern. Listeners sit around the paving with the work they remember in mind. For a first-time visitor, asking what came before can turn an unfamiliar phrase into a conversation across generations.",
       "status": "design",
       "zone": "answering-court",
       "origin": "design",
@@ -1017,7 +1017,7 @@
         261
       ],
       "category": "City gate",
-      "description": "The road from the west enters through the arch below the sloping residential lanes.",
+      "description": "Western Valley Gate marks the point where the road out of the pass enters the sloping residential lanes of Ilarath. Guides and porters work on the approach below. Travelers can arrange help on that side of the arch while there is still room to sort who will carry what uphill.",
       "status": "design",
       "zone": "west-approach",
       "origin": "design",
@@ -1035,7 +1035,7 @@
         436
       ],
       "category": "Workshop",
-      "description": "Craftspeople polish glass and fine metal at benches facing the light. Buyers wait in the little court to inspect the finish.",
+      "description": "Polishers’ Bench Court gives glassworkers and fine-metal workers benches facing the light. Buyers wait in the court to inspect the finish. Turning a piece under the same light that revealed a scratch to its maker is a useful last step before wrapping it for the walk down to the markets.",
       "status": "design",
       "zone": "glasscutters-fall",
       "origin": "design",
@@ -1053,7 +1053,7 @@
         409
       ],
       "category": "Garden hall",
-      "description": "A small garden hall opens to the stream. People meet here to sketch, teach or remember someone whose work they still maintain.",
+      "description": "Water-Listeners’ Lodge is a garden hall open to the stream between the western crossings. Some people come to sketch or teach, others to remember a person whose work they continue to maintain. For anyone interested in an older garden composition, the people who care for it now can be as valuable to seek out as its original design.",
       "status": "design",
       "zone": "bridge-gardens",
       "origin": "design",
@@ -1071,7 +1071,7 @@
         570
       ],
       "category": "Craft hall",
-      "description": "Visitors bring samples of cracked furniture, door panels or instrument cases to match the grain before a repair is priced.",
+      "description": "Inlayers’ Common Hall assesses repairs to furniture, door panels and instrument cases. Makers compare the grain before quoting a price. A visitor with a cracked panel can bring the piece or a suitable sample. A close match matters on a household object that may stay in use through more than one generation of owners.",
       "status": "design",
       "zone": "southward-artisans",
       "origin": "design",
@@ -1089,7 +1089,7 @@
         612
       ],
       "category": "Public water",
-      "description": "Caretakers store lifting gear here and keep spare channels to divert water while a basin is cleaned.",
+      "description": "Basin Water Hall stores the equipment for maintaining the neighborhood’s catch basins. Caretakers keep lifting gear and spare channels here so the stream can be diverted during cleaning. A resident asking about a change in the water reaching a garden has a particular crew and storehouse to consult.",
       "status": "design",
       "zone": "lower-water-steps",
       "origin": "design",
@@ -1107,7 +1107,7 @@
         594
       ],
       "category": "Craft market",
-      "description": "The sheltered shopfronts provide enough light to compare finished cloth, glazes and dyed thread.",
+      "description": "Pale Tile Walk is a stretch of sheltered shopfronts used for comparing colors in finished cloth, glazes and dyed thread. The light is good enough to see pieces together before taking them away. Someone matching a replacement thread to older work has reason to bring a sample into this part of Eastwork Lanes.",
       "status": "design",
       "zone": "eastwork-lanes",
       "origin": "design",
@@ -1125,7 +1125,7 @@
         868
       ],
       "category": "Transport",
-      "description": "Packers unload before sending a carrier up to the specialist houses. Prices are posted for porterage to each major terrace.",
+      "description": "Valley Carriers’ Court transfers packs to the people who carry goods up to Ilarath’s specialist houses. Porterage prices are posted by major terrace. A merchant can unload, identify the receiving house and reckon the uphill charge here before agreeing what a shipment is worth delivered.",
       "status": "design",
       "zone": "south-gate-market",
       "origin": "design",
@@ -1143,7 +1143,7 @@
         896
       ],
       "category": "City gate",
-      "description": "Market carts and arriving visitors pass beneath an outer gate before reaching the main city wall.",
+      "description": "Lower Gate is the outer entrance to Ilarath’s market neighborhood. Arriving visitors and market carts pass under it before they reach the main city wall. Those whose business is a bed, a carrier or a contact at the South Gate Market can begin making arrangements between the two entrances.",
       "status": "design",
       "zone": "south-gate-market",
       "origin": "design",

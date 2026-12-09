@@ -5,7 +5,7 @@
   "state": "Elderweald",
   "region": "Namarra",
   "parent_world_name": "Thalanor",
-  "summary": "Ground-level halls and inhabited clearings follow a wandering stream through the Elderweald’s royal forest basin. Long-held path, pasture and gathering rights shape the city alongside the monarchy.",
+  "summary": "Thalanor is the royal settlement of the Elderweald, built on the ground among streams, orchards and inhabited clearings in a broad forest basin. One can follow a handcart from a stand of cut poles to the market bridges without learning who has the right to fell the next tree. A path may belong to people passing through for a season, a pasture to an old village and a gathering place to several households. An unknown wood elf can have less claim to use a clearing than a human whose family has tended it for generations.\n\nThe monarchy directs major defense and diplomacy. To settle a disagreement over land, a royal mediator brings the people affected to the green. A marker, a written record or the testimony of a returning traveler may carry more weight than a confident account from someone who remembers only one season. A visitor who needs passage can meet a host at the Western Guest Court and seek an introduction. The people at Return Hall are especially worth hearing when a stream has shifted or a path remembered from years ago no longer goes where it did.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "royal-green",
       "name": "Royal Green",
-      "description": "Meeting houses stand around a shared clearing. The monarchy coordinates diplomacy and major defense, while a royal mediator hears disputes among the parties whose rights are involved.",
+      "description": "Meeting houses stand around a shared clearing. The monarchy coordinates diplomacy and major defense, while a royal mediator hears disputes among the parties whose rights are involved. The Witness Green gives witnesses from different clearings room to speak in one another’s hearing. Anyone asking for access that another community holds should expect the affected people to be involved, however close the meeting is to the monarch’s own hall.",
       "polygon": [
         [
           628,
@@ -125,7 +125,7 @@
     {
       "id": "fallsmeet",
       "name": "Fallsmeet",
-      "description": "A narrow footbridge spans the stream below a small fall. Homes and paths stand back from the water, leaving room for fishers and for banks that shift with the season.",
+      "description": "A narrow footbridge spans the stream below a small fall. Homes and paths stand back from the water, leaving room for fishers and for banks that shift with the season. An angler and a person carrying a basket both gain from a narrow crossing, but neither has cause to fix every yard of streambank in place. Someone who remembers an older path ought to ask which landing has stayed firm this season.",
       "polygon": [
         [
           436,
@@ -196,7 +196,7 @@
     {
       "id": "leafwrights-walk",
       "name": "Leafwrights’ Walk",
-      "description": "Small workshops occupy clearings beside the stream roads. Apprentices can move wood, leather and finished goods between households without felling the mature trees that divide the courts.",
+      "description": "Small workshops occupy clearings beside the stream roads. Apprentices can move wood, leather and finished goods between households without felling the mature trees that divide the courts. At Bentwood Yard a length of wood can be valued precisely for having grown crooked. Households making different goods can exchange such a piece along the stream road, keeping their work close together and the mature trees between them standing.",
       "polygon": [
         [
           82,
@@ -263,7 +263,7 @@
     {
       "id": "old-orchard",
       "name": "Old Orchard",
-      "description": "Homes face gardens, fruit rows and grazing clearings behind the western banks. Paths skirt individual plots where an old right of passage still matters at harvest.",
+      "description": "Homes face gardens, fruit rows and grazing clearings behind the western banks. Paths skirt individual plots where an old right of passage still matters at harvest. Harvest brings the ordinary traffic of an old footpath right up against a household counting its fruit. The common path beside the Ring Orchard gives people a place to meet, weigh and divide a crop while accounting for the claims that came before it.",
       "polygon": [
         [
           108,
@@ -334,7 +334,7 @@
     {
       "id": "western-guest-court",
       "name": "Western Guest Court",
-      "description": "Horse yards and lodging ranges give visiting parties a base close to the west road. Hosts can provide introductions to households with rights in a particular clearing.",
+      "description": "Horse yards and lodging ranges give visiting parties a base close to the west road. Hosts can provide introductions to households with rights in a particular clearing. A traveler can leave a horse at the paddock, explain the intended journey to a host and find out which household or seasonal community should be consulted. That introduction is worth having before following an inviting path out of the court.",
       "polygon": [
         [
           194,
@@ -393,7 +393,7 @@
     {
       "id": "returning-walk",
       "name": "Returning Walk",
-      "description": "Roads from the northern ridge join a loose chain of halls and household courts. Hosts here welcome returning travelers and share knowledge of changed paths.",
+      "description": "Roads from the northern ridge join a loose chain of halls and household courts. Hosts here welcome returning travelers and share knowledge of changed paths. At Return Hall an account of a washed-out bank or an altered boundary can reach the people about to use it. This keeps the welcome offered to a traveler useful to the households doing the welcoming as well.",
       "polygon": [
         [
           894,
@@ -468,7 +468,7 @@
     {
       "id": "east-seedgrounds",
       "name": "East Seedgrounds",
-      "description": "Planted terraces rise to the road at the edge of the forest. The stream, fruit ground and kitchen plots support households with overlapping seasonal rights.",
+      "description": "Planted terraces rise to the road at the edge of the forest. The stream, fruit ground and kitchen plots support households with overlapping seasonal rights. At the Upper Nursery a young tree occupies a small bed, but the place where it is eventually set out may carry claims to pasture or gathering much older than the sapling. The people working these terraces know which paths a loaded basket can use.",
       "polygon": [
         [
           1100,
@@ -547,7 +547,7 @@
     {
       "id": "market-bridges",
       "name": "Market Bridges",
-      "description": "Several paths converge on the stream where short crossings connect markets to the eastern hills. Parcels, baskets and visitors move by hand through this busy reach.",
+      "description": "Several paths converge on the stream where short crossings connect markets to the eastern hills. Parcels, baskets and visitors move by hand through this busy reach. Baskets and parcels can pass a person on the span more easily than two parties can stop and talk there. People arrange their business on the landings or take it to the covered market on higher ground, freeing the crossings for households coming in behind them.",
       "polygon": [
         [
           542,
@@ -642,7 +642,7 @@
     {
       "id": "coppice-bank",
       "name": "Coppice Bank",
-      "description": "A patchwork of tree stands and occupied yards follows the middle stream. Neighbors know which stands are cut in rotation and where wood must be left for later use.",
+      "description": "A patchwork of tree stands and occupied yards follows the middle stream. Neighbors know which stands are cut in rotation and where wood must be left for later use. At the yard by the working roof, bundles can be sorted for a handcart to market. A newcomer buying poles can ask which stand supplied them. The answer identifies both the work just done and the ground that must be left alone next season.",
       "polygon": [
         [
           926,
@@ -721,7 +721,7 @@
     {
       "id": "weavers-bank",
       "name": "Weavers’ Bank",
-      "description": "Homes and small shops occupy the denser eastern clearings. Drying yards and household looms supply the seasonal hangings that give gatherings their color.",
+      "description": "Homes and small shops occupy the denser eastern clearings. Drying yards and household looms supply the seasonal hangings that give gatherings their color. The Dyewalk runs among the houses whose looms need space for more than weaving. A length of cloth can occupy a yard through washing and drying before a gathering ever sees it hung, giving the celebrations of the whole basin a distinctly local source.",
       "polygon": [
         [
           1100,
@@ -788,7 +788,7 @@
     {
       "id": "south-watergate",
       "name": "South Watergate",
-      "description": "The south road meets a crossing and enters the town beside the stream. The gate keeps carts on firm ground while walkers can take smaller paths upstream.",
+      "description": "The south road reaches the town at a crossing beside the stream. Loaded farm carts keep to the firm approach at the gate. On foot, a visitor can turn upstream instead and follow smaller paths into the occupied clearings. Riverbank Hall gives travelers somewhere to wait for one another when the weather turns wet.",
       "polygon": [
         [
           504,
@@ -871,7 +871,7 @@
         926,
         372
       ],
-      "description": "An open approach lets delegations arrive together and witnesses wait within earshot of the common green.",
+      "description": "The Royal Gathering Hall brings delegations into the common green together. The crown can speak for the kingdom in diplomacy or defense. Here in the basin a household with an inherited right still has to be heard, and witnesses waiting outside remain within call while an agreement is discussed.",
       "status": "design",
       "zone": "royal-green",
       "origin": "design",
@@ -889,7 +889,7 @@
         820,
         452
       ],
-      "description": "Affected households, seasonal communities and royal mediators can meet in the open among the halls.",
+      "description": "Affected households, seasonal communities and royal mediators can meet in the open among the halls. Someone who knows a forest path by use may have no written grant to produce. Here they can describe its course in front of a household with a competing claim, with each party present to hear the answer.",
       "status": "design",
       "zone": "royal-green",
       "origin": "design",
@@ -907,7 +907,7 @@
         622,
         206
       ],
-      "description": "The short span connects the upper clearings where the stream is narrow enough to cross without a ferry.",
+      "description": "The short span connects the upper clearings where the stream is narrow enough to cross without a ferry. People on foot can get between the upper clearings without following a cart all the way down to the South Watergate. Below the fall the stream still changes its banks, so recognizing the short span is more useful than relying on an old waterside track.",
       "status": "design",
       "zone": "fallsmeet",
       "origin": "design",
@@ -925,7 +925,7 @@
         210,
         412
       ],
-      "description": "Split timber is worked under a long low roof, with a yard for sorting pieces by their natural bend.",
+      "description": "Split timber is worked under a long low roof, with a yard for sorting pieces by their natural bend. A hoop, a handle and a straight board make quite different demands on a piece of timber. Sorting the pieces before they travel to other household workshops lets a craftsperson choose the grain and curve while there is still a choice to make.",
       "status": "design",
       "zone": "leafwrights-walk",
       "origin": "design",
@@ -943,7 +943,7 @@
         290,
         572
       ],
-      "description": "Rows bend around established trees and meet a common path where fruit can be weighed and divided.",
+      "description": "Rows bend around established trees and meet a common path where fruit can be weighed and divided. An old right of way brings walkers past the household plots even while fruit is being picked. Meeting at the common path lets people weigh and divide a harvest in sight of one another without sending everybody through the rows.",
       "status": "design",
       "zone": "old-orchard",
       "origin": "design",
@@ -961,7 +961,7 @@
         334,
         716
       ],
-      "description": "Travelers water and unsaddle their horses inside the low range before taking the walking paths inland.",
+      "description": "Travelers water and unsaddle their horses inside the low range before taking the walking paths inland. A mounted party can arrive by the west road, see the animals watered and then visit the narrower clearings on foot. Hosts in the surrounding guest ranges can say whose agreement the next stretch of a journey will require.",
       "status": "design",
       "zone": "western-guest-court",
       "origin": "design",
@@ -979,7 +979,7 @@
         958,
         238
       ],
-      "description": "A tall timber roof shelters a long common room where visitors can meet their hosts and exchange travel news.",
+      "description": "A tall timber roof shelters a long common room where visitors can meet their hosts and exchange travel news. Returning travelers bring observations of real use to people who have stayed in the basin. A change to a bank or a path can alter someone's walk to pasture, and the long room gives the traveler a chance to explain exactly where it happened.",
       "status": "design",
       "zone": "returning-walk",
       "origin": "design",
@@ -997,7 +997,7 @@
         1240,
         160
       ],
-      "description": "Terraced planting beds supply young trees and useful shrubs. Short paths allow gardeners to carry baskets without crossing other plots.",
+      "description": "Terraced planting beds supply young trees and useful shrubs. Short paths allow gardeners to carry baskets without crossing other plots. People buying young trees can see what has taken on the terraced ground before arranging to move it. The paths between the beds make carrying a basket possible even when the next strip belongs to a different household.",
       "status": "design",
       "zone": "east-seedgrounds",
       "origin": "design",
@@ -1015,7 +1015,7 @@
         732,
         602
       ],
-      "description": "Households bring goods over the narrow span from both banks. Meetings take place on the landings where there is room to stop.",
+      "description": "Households bring goods over the narrow span from both banks. Meetings take place on the landings where there is room to stop. A person meeting a seller should name the landing as well as the bridge. Baskets coming from opposite banks can keep crossing while the two parties stop on firm ground to inspect a bundle or agree on its weight.",
       "status": "design",
       "zone": "market-bridges",
       "origin": "design",
@@ -1033,7 +1033,7 @@
         598,
         610
       ],
-      "description": "Covered counters line a small lane on higher ground above the crossing.",
+      "description": "Covered counters line a small lane on higher ground above the crossing. The covered counters let someone put a load down and compare several offerings away from the traffic on the footbridge below. Goods that several households have carried by hand can change hands here without everyone having to hold up the next crossing.",
       "status": "design",
       "zone": "market-bridges",
       "origin": "design",
@@ -1051,7 +1051,7 @@
         972,
         598
       ],
-      "description": "Small stacks wait beside a working roof. Bundles can go by handcart to the neighboring market bridges.",
+      "description": "Small stacks wait beside a working roof. Bundles can go by handcart to the neighboring market bridges. Buyers can inspect bundles while they are still stacked by the working roof. The short trip to the bridges makes a handcart practical and gives small households a way to take their share to market without cutting a wagon road into the trees.",
       "status": "design",
       "zone": "coppice-bank",
       "origin": "design",
@@ -1069,7 +1069,7 @@
         1186,
         636
       ],
-      "description": "The road threads between small households with working yards where dyed lengths can be washed and hung to dry.",
+      "description": "The road threads between small households with working yards where dyed lengths can be washed and hung to dry. A neighbor following a piece of cloth through the bank can see where one household’s weaving needs another’s room for washing or drying. The working yards explain how such large lengths come out of houses tucked into small forest clearings.",
       "status": "design",
       "zone": "weavers-bank",
       "origin": "design",
@@ -1087,7 +1087,7 @@
         654,
         928
       ],
-      "description": "The twin posts mark the road crossing from the basin farms into the inhabited clearings.",
+      "description": "Two posts mark the South Road Gate where farm traffic enters the inhabited clearings. With a load to take to market, use the cart crossing on firm ground. On foot, the stream gives access to smaller upstream paths with their own local users and rights.",
       "status": "design",
       "zone": "south-watergate",
       "origin": "design",
@@ -1105,7 +1105,7 @@
         706,
         810
       ],
-      "description": "A long riverside roof gives neighbors a dry meeting place when the road is muddy.",
+      "description": "A long riverside roof gives neighbors a dry meeting place when the road is muddy. A neighbor waiting on someone from the farms can stand under the same roof as walkers arriving by the water. In wet weather it is a much easier place to settle a meeting than a slippery patch at the gate or a narrow stream crossing.",
       "status": "design",
       "zone": "south-watergate",
       "origin": "design",

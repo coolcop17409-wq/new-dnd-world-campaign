@@ -5,7 +5,7 @@
   "state": "Unbarred March",
   "region": "Namarra",
   "parent_world_name": "Waymeet",
-  "summary": "Several roads share one market green at Waymeet. The frontier republic’s charter protects open ways and common land, so hosts, farmers and caravanners all have a stake in how the approaches are used.",
+  "summary": "Waymeet is the assembly town of the Unbarred March, a frontier republic whose founding charter keeps roads and common ground open. At its market the farm stalls stand along the approaches so that a traveler can still get a wagon through the middle. Toward the edge of town the right of passage becomes narrower and more personal. A path runs along the end of somebody's kitchen plot, and a garden gate can open onto the route of a boundary inspection. Keeping a way open to newcomers can put it at odds with an older use of the same ground.\n\nThe March has several places to take up such a matter. The assembly hears grievances in the long hall just off the roads. At a watch supper the person who saw a blocked lane may be sitting across from the neighbors who use it every morning. On a raising day the same families gather at the green, fit a frame in the communal yard and carry the pieces out to the site. Through traffic has brought the town together often enough for those public spaces to earn their keep between meetings.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "common-green",
       "name": "Common Green",
-      "description": "Worn cart tracks cross the edge of a planted green, leaving space for open-air business when the stalls are up. On a raising day neighbors meet here before walking out to the site.",
+      "description": "Worn cart tracks cross the edge of a planted green, leaving space for open-air business when the stalls are up. On a raising day neighbors meet here before walking out to the site. The worn tracks and the placement of the stalls show a newcomer where a loaded wagon can pass. The Green Oak gives people assembling on foot a rendezvous clear of its wheels before a raising party goes out together.",
       "polygon": [
         [
           584,
@@ -89,7 +89,7 @@
     {
       "id": "assembly-yard",
       "name": "Assembly Yard",
-      "description": "The long hall and its forecourt sit just off the through roads. An open grievance hearing is easy to find from either the market or the caravan ground.",
+      "description": "The long hall and its forecourt sit just off the through roads. An open grievance hearing is easy to find from either the market or the caravan ground. Someone with a grievance can reach the open court without having to find a private sponsor's house. A disputed road or enclosure is meaningful testimony here because the March has pledged to keep both open ways and common land.",
       "polygon": [
         [
           876,
@@ -144,7 +144,7 @@
     {
       "id": "eastward-beds",
       "name": "Eastward Beds",
-      "description": "Kitchen gardens and orchard plots provide produce close to the market. Public footpaths thread the plot ends rather than forcing walkers onto the cart road.",
+      "description": "Kitchen gardens and orchard plots provide produce close to the market. Public footpaths thread the plot ends rather than forcing walkers onto the cart road. Families can deliver greens to the assembly kitchens along the ends of their beds. Walkers benefit from the public path, and growers benefit when visitors follow it instead of taking a shorter line through what will be somebody's dinner.",
       "polygon": [
         [
           1213,
@@ -203,7 +203,7 @@
     {
       "id": "wagon-ground",
       "name": "Wagon Ground",
-      "description": "Drovers and traveling sellers can turn rigs and spare teams in a broad dirt court. Long sheds around the edge give wheelwrights dry work space.",
+      "description": "Drovers and traveling sellers can turn rigs and spare teams in a broad dirt court. Long sheds around the edge give wheelwrights dry work space. A wheelwright can see a damaged wagon under shelter while the rest of a caravan unhitches in the court. This is the sensible place to sort out a balky team before entering the much tighter turns at the market fork.",
       "polygon": [
         [
           937,
@@ -258,7 +258,7 @@
     {
       "id": "watch-common",
       "name": "Watch Common",
-      "description": "An open practice field and a yard of low sheds let local watches drill and store gear. Supper on a practice night gives people somewhere to bring problems from the roads.",
+      "description": "An open practice field and a yard of low sheds let local watches drill and store gear. Supper on a practice night gives people somewhere to bring problems from the roads. The Practice Field takes the drilling and the Watch Yard the repairs. Afterward, at supper, a carter can describe a difficulty on a road to people who know its regular users and can judge whether it needs a public hearing.",
       "polygon": [
         [
           845,
@@ -313,7 +313,7 @@
     {
       "id": "raising-yard",
       "name": "Raising Yard",
-      "description": "A common work yard gives neighbors somewhere to dress posts and lay out frames. The houses around it can send help without closing their doors for a day.",
+      "description": "A common work yard gives neighbors somewhere to dress posts and lay out frames. The houses around it can send help without closing their doors for a day. A frame set out here can travel in pieces to wherever it is needed. Dressing the posts among the houses makes a communal raising possible for neighbors who have their own kitchens, gardens and customers to see to.",
       "polygon": [
         [
           353,
@@ -364,7 +364,7 @@
     {
       "id": "brookside-road",
       "name": "Brookside Road",
-      "description": "The approach to the stream crossing is a good place to water stock, buy feed and hire a carter. Lanes branch away from the water to keep house doors above wet ground.",
+      "description": "The approach to the stream crossing is a good place to water stock, buy feed and hire a carter. Lanes branch away from the water to keep house doors above wet ground. Someone who must leave a horse can settle its keep near the junction before going farther on foot. For anyone still driving, the branch away from the wet ground offers a useful distinction between a house lane and the watering approach.",
       "polygon": [
         [
           169,
@@ -427,7 +427,7 @@
     {
       "id": "northbound",
       "name": "Northbound",
-      "description": "Homes and small businesses line the northern approach. Garden gates open straight onto paths used by commoners checking hedges, rights of way and drainage.",
+      "description": "Homes and small businesses line the northern approach. Garden gates open straight onto paths used by commoners checking hedges, rights of way and drainage. A charter right is easiest to understand where a hedge, a wet ditch and a traveled path occupy the same narrow space. At the Boundary Walk Fork a visitor can find the people going out to see for themselves what has become of a public way.",
       "polygon": [
         [
           369,
@@ -502,7 +502,7 @@
         389
       ],
       "category": "Market",
-      "description": "Farm families and traveling merchants set up along the approaches so people can pass through the middle.",
+      "description": "Farm families and traveling merchants set up along the approaches so people can pass through the middle. Open passage is a founding obligation here. A farmer needs space to sell a crop, but the lane through the stalls must still carry a stranger's cart. The edges of the green are the place to stop and bargain.",
       "status": "design",
       "zone": "common-green",
       "origin": "design",
@@ -520,7 +520,7 @@
         440
       ],
       "category": "Meeting place",
-      "description": "The little stand of trees gives people a place to find one another when the stalls are crowded.",
+      "description": "The little stand of trees gives people a place to find one another when the stalls are crowded. A party heading to a raising can gather first under the trees and count its hands before walking out together. A traveler meeting a carter has the same advantage when a row of similar-looking wagons fills the green.",
       "status": "design",
       "zone": "common-green",
       "origin": "design",
@@ -538,7 +538,7 @@
         358
       ],
       "category": "Government",
-      "description": "The frontier assembly sits in the long timber hall. Waiting speakers and neighbors gather in its open court.",
+      "description": "The March Assembly Hall receives the frontier republic’s open grievances just off the through roads. A resident whose garden path is at issue can bring the matter into the same timber hall as the people claiming passage. Waiting in the court makes it possible to hear both before the assembly sits.",
       "status": "established",
       "zone": "assembly-yard",
       "origin": "existing",
@@ -556,7 +556,7 @@
         328
       ],
       "category": "Agriculture",
-      "description": "Rectangular beds supply greens to the houses and kitchens beside the assembly.",
+      "description": "Rectangular beds supply greens to the houses and kitchens beside the assembly. Someone walking from the beds to the kitchens can keep a basket level along the public paths at the plot ends. Those small journeys explain why an open path can matter to a household as much as the broad road beside it.",
       "status": "design",
       "zone": "eastward-beds",
       "origin": "design",
@@ -574,7 +574,7 @@
         594
       ],
       "category": "Transport",
-      "description": "Wagons unhitch around the open court while their teams are watered and their harness is checked.",
+      "description": "Wagons unhitch around the open court while their teams are watered and their harness is checked. There is space to unhitch a second team or inspect a worn strap without leaving the next wagon standing on the approach. The market remains a place to sell supplies, while the yard gives a caravan somewhere to put itself back in traveling order.",
       "status": "design",
       "zone": "wagon-ground",
       "origin": "design",
@@ -592,7 +592,7 @@
         778
       ],
       "category": "Militia",
-      "description": "The open strip beside the sheds leaves room for a village company to practice together.",
+      "description": "The open strip beside the sheds leaves room for a village company to practice together. A village watch can assemble by the sheds and practice without blocking the road through the common. Someone bringing news from an approach can find the company here, or wait until practice ends and the supper tables bring neighbors together.",
       "status": "design",
       "zone": "watch-common",
       "origin": "design",
@@ -610,7 +610,7 @@
         737
       ],
       "category": "Public hall",
-      "description": "Benches, shelter and a repair space sit at the edge of the practice field.",
+      "description": "Benches, shelter and a repair space sit at the edge of the practice field. A watch member with damaged gear can work under shelter within earshot of the rest of the company. The field suits a drill, but the benches offer a better place to sit down with someone who has seen trouble on a road.",
       "status": "design",
       "zone": "watch-common",
       "origin": "design",
@@ -628,7 +628,7 @@
         594
       ],
       "category": "Workshop",
-      "description": "A house frame can be set out at full size in the yard and hauled away in numbered pieces.",
+      "description": "A house frame can be set out at full size in the yard and hauled away in numbered pieces. Numbering the pieces lets the neighbors do the measuring among the houses, then carry the frame away and put it together at the raising site. People who can spare labor for only part of the work can still contribute here.",
       "status": "design",
       "zone": "raising-yard",
       "origin": "design",
@@ -646,7 +646,7 @@
         492
       ],
       "category": "Transport",
-      "description": "The buildings near the junction let a traveler arrange stabling before taking a laden wagon into the market.",
+      "description": "The buildings near the junction let a traveler arrange stabling before taking a laden wagon into the market. The junction puts water and feed within reach before the crowded market turns. A loaded driver can ask about a fresh animal or a carter here and keep the other wagons moving while terms are settled.",
       "status": "design",
       "zone": "brookside-road",
       "origin": "design",
@@ -664,7 +664,7 @@
         297
       ],
       "category": "Crossroads",
-      "description": "The fork serves walkers setting out to check the roads and paths that the founding charter holds open.",
+      "description": "The fork serves walkers setting out to check the roads and paths that the founding charter holds open. A walker leaving the northern houses can follow the charter paths from this junction and inspect the hedges and drainage as well as the road itself. It is a useful place to meet someone who knows where a public way actually runs.",
       "status": "design",
       "zone": "northbound",
       "origin": "design",
