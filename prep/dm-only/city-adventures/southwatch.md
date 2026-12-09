@@ -32,7 +32,7 @@ A ship arrives carrying families with household pledges from Southwatch sailors 
 
 **First fieldwork.** Trace old pledges through the Inland Letter House or host a meal with the people who remember making them. The High Well committee has space for water allotments but no power to assign beds. Decide who can offer permanent homes and what to do for visitors who want only a safe return crossing.
 
-**The house that made two promises.** At the returning banks kitchen, a hostess named Charity learns both sailors her family pledged a bed to are alive. One secretly only wants a place to sleep before sailing back. A long-term believer in the port guarantee sees that as a test case and wants publicity. Meet them away from the landing; a private return passage can be the more generous result.
+**The house that made two promises.** At the returning banks kitchen, a hostess named Nasrin learns both sailors her family pledged a bed to are alive. One secretly only wants a place to sleep before sailing back. A long-term believer in the port guarantee sees that as a test case and wants publicity. Meet them away from the landing; a private return passage can be the more generous result.
 
 **A wider struggle.** Ship families can trial a guest house under several independent hosts instead of a citizenship condition at the harbor gate. A merchant offers to cover bread for one sitting, not an annual allowance. A meal, a sleeping place and a legal harbor claim are different achievements. Which survives when the next ship actually arrives depends on those who pledged it.
 

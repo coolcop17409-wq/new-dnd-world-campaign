@@ -16,7 +16,7 @@ High Hall overlooks this climb. House Skarven traces its standing to the organiz
 
 **First opening · Ysolda Rekkar.** Ysolda asks two guests to carry a bench through Westfold Court while a sledge passes. She wants them to discover where the third family is supposed to stand.
 
-**Independent opening · Ugroth Iceheel.** Ugroth brings a rubbed iron runner to the exchange. It matches a scraped entrance that the lists say holds both the sled and the people waiting behind it.
+**Independent opening · Ugroth Nuldan.** Ugroth brings a rubbed iron runner to the exchange. It matches a scraped entrance that the lists say holds both the sled and the people waiting behind it.
 
 ## What is really happening
 
@@ -28,7 +28,7 @@ A winter rehearsal assigns every low-valley household a place in a few central h
 
 **Ysolda Rekkar, Westfold hall keeper.** Moves a bench before a guest asks. Wants families able to shelter together; knows door widths and who needs a hand on stairs. Won’t give a stranger a list of vulnerable households. Will stage an anonymous drill.
 
-**Ugroth Iceheel, sledge maker.** Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
+**Ugroth Nuldan, sledge maker.** Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
 
 ## Chapters
 
@@ -132,7 +132,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T03 · Choose a different map pin.** Use Hunt Hall in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Ugroth Iceheel an alliance. Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
+**T04 · Find an unexpected ally.** Offer Ugroth Nuldan an alliance. Rubs an iron runner before agreeing to a trial. Wants the wagons tested loaded, has timber and apprentices. Knows where a runner catches but not who drafted the plan. Will let his own new sled fail publicly.
 
 **T05 · Oppose a local power.** Test the actual leverage in this profile: Kadrum Snowmantle, transport foreman. Counts loads aloud, never faces. Wants one chain of dispatch and privately fears a repeat of his father’s failed rescue. Has willing teamsters and one shed, cannot commandeer an inhabited hall. Apply Clocks and news before others learn of any confrontation.
 

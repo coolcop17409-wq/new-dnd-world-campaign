@@ -103,7 +103,7 @@ An orchard wedding traditionally joins two branches onto one stock. Both familie
 
 ### The Timber That Came Home
 
-**Whose city is this?** A storm-felled tree from a disputed grove floats up against the Market Footbridge. Boat builder Cleon intends to finish the only hull big enough for several families together. Weaver Amaryllis sees old marriage knots cut into the trunk. Reserve steward Orpheon can hold the log at Riverbank Hall but cannot keep workers from losing wages. Each has an urgent use for exactly the same wood.
+**Whose city is this?** A storm-felled tree from a disputed grove floats up against the Market Footbridge. Boat builder Cleon intends to finish the only hull big enough for several families together. Weaver Amaryllis sees old marriage knots cut into the trunk. Reserve steward Otharel can hold the log at Riverbank Hall but cannot keep workers from losing wages. Each has an urgent use for exactly the same wood.
 
 **Rival actions, evidence and news.** If the bridge needs clearing, a crew with ropes and access may tow the trunk before a ceremony is called. Bark scars, a married couple's matched carving tools and a witnessed spring survey independently locate the original tree. A royal messenger can carry the steward’s account, but a marriage story travels only with those who permit it.
 

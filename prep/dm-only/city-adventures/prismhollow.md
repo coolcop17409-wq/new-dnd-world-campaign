@@ -16,7 +16,7 @@ The tools have a geography of their own. Up on the ridge a lens can be checked a
 
 **First opening · Roxane Virel.** Roxane hands a guest a simple sight tube and a beautifully framed lens. “Tell me which one moves the chimney when you turn it over.”
 
-**Independent opening · Bijou Pendrell.** Bijou’s reflection seems to speak from a closed workroom. An observer at the public gallery can ask it an original question and hear where the faint reply actually comes from.
+**Independent opening · Tibbet Pendrell.** Tibbet’s reflection seems to speak from a closed workroom. An observer at the public gallery can ask it an original question and hear where the faint reply actually comes from.
 
 ## What is really happening
 
@@ -24,7 +24,7 @@ During a public optical trial a maker appears on two different floors at once. O
 
 ## People to play
 
-**Bijou Pendrell, apprentice lens cutter.** Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone.
+**Tibbet Pendrell, apprentice lens cutter.** Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone.
 
 **Oswald Plumb, instrument sponsor.** Asks spectators to name their favorite failure. Wants the orders placed before a public recalibration. Can buy furnace shifts and post a bond, not overrule the federal court. Will accept public correction if the genuine lens retains a market.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A shared calibration practice can change how federal buyers trust instruments. Honest licensing may leave both makers in business. A suppressed demonstration can still save the apprentice and warn a specific purchaser. No device grants magic or automatic navigation bonuses.
 
-**Who can offer what.** Bijou can grant a traced copy of her personal calibration wedge or a lesson in testing it. Roxane can offer a night at the public observatory by arrangement. The sponsor owns only the instruments he actually bought.
+**Who can offer what.** Tibbet can grant a traced copy of her personal calibration wedge or a lesson in testing it. Roxane can offer a night at the public observatory by arrangement. The sponsor owns only the instruments he actually bought.
 
 **A reason to come back.** Roxane can invite a guest to an open night or sponsor an independent demonstration. Neither the federation nor a private maker owes royalties without actual terms.
 
@@ -146,7 +146,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T04 · Find an unexpected ally.** Offer Roxane Virel an alliance. Waits for the second observation before smiling. Wants reference readings available to competitors. Holds independent sky observations. Won’t release an apprentice’s private notes without asking; happily lets strangers repeat her measurements.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Bijou Pendrell, apprentice lens cutter. Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Tibbet Pendrell, apprentice lens cutter. Describes every color by what it would sound like. Wants her own pattern credited. Has the unfinished reference wedge; does not know who moved the standard. Will destroy her personal lens to rescue someone. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** Roxane can invite a guest to an open night or sponsor an independent demonstration. Neither the federation nor a private maker owes royalties without actual terms.
 
@@ -156,7 +156,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T09 · Leave for a season.** Oswald needs a working public demonstration and willing buyers to ship a lot. If Roxane posts a reproducible correction before shipment the buyers can delay. Later recalls follow actual sold lots and destinations. Guild reputations move in the mouths of real delegates. If those prerequisites fail, the independent conflict has its own clock. A real clear alignment and two independently sighted instruments are necessary for the measurement. Ludovic can repeat his preparatory observations while Gertrude extracts a different seam. A flawed tube, a quarry score and the old surveyor's shadow marks give independent ways to reconstruct the sightline if an instrument disappears. Word travels in a submitted observation with its uncertainty intact.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Garden of Failures with its own affected people and stakes; Bijou can grant a traced copy of her personal calibration wedge or a lesson in testing it.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Garden of Failures with its own affected people and stakes; Tibbet can grant a traced copy of her personal calibration wedge or a lesson in testing it.
 
 **T11 · Take the obvious route.** Reconstruct the duplicate image from the public balcony, or observe through a simple sight tube at the ridge. Follow the first fieldwork into the personal chapter “The buyers’ blind night” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

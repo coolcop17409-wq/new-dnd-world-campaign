@@ -14,7 +14,7 @@ Beyond the tomb, Vathrune is a port with pots to deliver, nets to mend and berth
 
 **An afternoon of ordinary life.** Zodan runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps. On quiet nights he includes one lamp with nothing in it and enjoys the arguments.
 
-**First opening · Zodan Emberlip.** Zodan lights a household lamp from a cook’s stove. “Which door do you think I have to take this through for it to count?”
+**First opening · Zodan Irkesh.** Zodan lights a household lamp from a cook’s stove. “Which door do you think I have to take this through for it to count?”
 
 **Independent opening · Ahmika Sagal.** Ahmika has been offered a place in the procession ahead of a mourner who wants to stay seated. She asks the household if a delegation may visit their door instead.
 
@@ -26,7 +26,7 @@ During arrangements for a gathering, a celebrant proposes that every public lamp
 
 **Khalida Zekar, procession celebrant.** Greets a new face by describing its lamp. Wants one visible act of unity and has volunteer bearers. The tomb custodians can exclude them. Will carry a household light if invited, never forge entry permission.
 
-**Zodan Emberlip, wick maker.** Touches a spent wick to paper to identify its oil. Wants the market families to host their own lights. Knows every lane used by vendors, not the compact’s negotiations. Will light a pilgrim’s lamp even after an argument.
+**Zodan Irkesh, wick maker.** Touches a spent wick to paper to identify its oil. Wants the market families to host their own lights. Knows every lane used by vendors, not the compact’s negotiations. Will light a pilgrim’s lamp even after an argument.
 
 **Ahmika Sagal, a visiting delegate’s aide.** Practices formal phrases on the net menders. Wants the delegation to recognize hospitality offered by ordinary residents. Can introduce a proposal, cannot speak for every member. Will be a guest rather than claim authority.
 
@@ -34,7 +34,7 @@ During arrangements for a gathering, a celebrant proposes that every public lamp
 
 **First fieldwork.** Spend a night with arriving pilgrims at the hostels or help the residents host a neighborhood lighting at Wick Sellers’ Rise. Test the route with empty lamps and see the seated mourners it would displace. Separate civic feet on a street, custodial authority at the foregate, and compact recognition of a common gesture.
 
-**The night without a central flame.** A resident’s child, Panko, spends one evening trying to have an unlit household lamp welcomed at each of five doors. A mourner can welcome the child without lighting anything. Choose a guest route, arrange company at a difficult doorway, or help keep the child's name out of a delegate’s publicity. The five answers can become the heart of a popular observance.
+**The night without a central flame.** A resident’s child, Tovu, spends one evening trying to have an unlit household lamp welcomed at each of five doors. A mourner can welcome the child without lighting anything. Choose a guest route, arrange company at a difficult doorway, or help keep the child's name out of a delegate’s publicity. The five answers can become the heart of a popular observance.
 
 **A wider struggle.** When the visiting delegates request an outdoor vigil, the unlit households can offer their own watchers and blankets. A ceremonial sponsor owns the only canopy normally hired for the court and can reasonably decline the loan. Make a smaller public space from consented awnings, delay until the next visit or let the sponsor choose its terms. Actual sea departures determine who remains to see it.
 
@@ -129,7 +129,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Zodan runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps.
 
-**T02 · Decline both openings.** Leave Zodan Emberlip to pursue the named prerequisites in Clocks and news. Play The Sixth Lamp Bearer or The Potter’s Five Handles with its own cause.
+**T02 · Decline both openings.** Leave Zodan Irkesh to pursue the named prerequisites in Clocks and news. Play The Sixth Lamp Bearer or The Potter’s Five Handles with its own cause.
 
 **T03 · Choose a different map pin.** Use Petition Garden in One unplanned stop; its entered description supplies the activity and the limits of access.
 

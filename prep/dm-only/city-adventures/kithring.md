@@ -24,7 +24,7 @@ A cavern collapse inside the city displaces the people who maintain the spaces b
 
 **Frida Koppel, displaced pierwright.** Offers a sleeping place under her bench before discussing politics. Wants families kept together and knows which bridges can bear a common hall. Will refuse permanent office to finish a repair.
 
-**Knut Eisen, a hold delegate.** Sets out seven pebbles before bargaining. Wants the bridge workers attached to his hold and can offer one winter hall. Needs the other holds for any change in the compact. Will take guests individually without making that a political settlement.
+**Knut Brold, a hold delegate.** Sets out seven pebbles before bargaining. Wants the bridge workers attached to his hold and can offer one winter hall. Needs the other holds for any change in the compact. Will take guests individually without making that a political settlement.
 
 **Hannelore Kesselbach, caravan host.** Carries a cup from each hold and none of them match. Wants the right to remain a shared host. Knows which families rotate work among holds. Her inn has finite beds and she knows little about structural risk.
 
@@ -101,7 +101,7 @@ Seven musical phrases announce the arrival of the holds. A caravan child adds an
 
 ### When the Lake Returned a Hall
 
-**Whose city is this?** A lakeward shop shutters for the first time in living memory. Behind it stands a disputed stone lintel from a founding home. Diver Gudrun can reach the lost room below; guild speaker Rudolph has a lifting team and wants a common museum; a private family led by Wilma wants its ancestor’s door hung in a living house. Each side needs what the others control.
+**Whose city is this?** A lakeward shop shutters for the first time in living memory. Behind it stands a disputed stone lintel from a founding home. Diver Gudrun can reach the lost room below; guild speaker Skeldin has a lifting team and wants a common museum; a private family led by Wilma wants its ancestor’s door hung in a living house. Each side needs what the others control.
 
 **Rival actions, evidence and news.** One real low-water season and a competent crew can expose the timber cradle. Gudrun can make a quiet rubbing sooner with permission to cross the store. A charred sill, seven independently cut wedge marks, and a family lullaby naming the opening sequence reconstruct its use. The museum can open empty if the family refuses. A departing trader must actually carry an impression before outsiders hear.
 

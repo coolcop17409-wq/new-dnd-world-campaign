@@ -24,7 +24,7 @@ Pupils recite a roll of the living that includes parents who never came home. An
 
 ## People to play
 
-**Dietrich Vorst, service instructor.** Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature.
+**Rudek Vorst, service instructor.** Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature.
 
 **Greta Hassel, stable orderly.** Whistles to a horse before talking to its rider. Wants her little brother kept with neighbors he knows. Recognizes mounts by gait but did not witness their riders’ deaths. Will risk a job, not another family’s hiding place.
 
@@ -135,7 +135,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T04 · Find an unexpected ally.** Offer Florian Metz an alliance. Always asks who is missing from a story. Wants families to choose who reads a name. Keeps classroom slates and can invite parents to a meal. Refuses to put children on a public platform to win a dispute.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Dietrich Vorst, service instructor. Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Rudek Vorst, service instructor. Corrects a student’s posture before he answers. Wants a permanent guardianship bureau. Controls cadet messengers and school placements, but no power to find missing soldiers. Needs a district commander’s signature. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** Florian can invite V to a school meal. Being a returning guest permits family introductions only when the families themselves agree. Official housing, pensions and missing-person declarations belong to their actual offices.
 

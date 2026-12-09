@@ -14,7 +14,7 @@ Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors. Each mem
 
 **First opening · Bianca Pirro.** Bianca holds out two credentials, both with the same seal. “Tell me what you think I was sent to promise. Then let the other captain read hers.”
 
-**Independent opening · Wenceslas Morillon.** Wenceslas offers his own crew for a single tow while refusing the agent’s permanent contract. He can take a witness to the actual waiting boat.
+**Independent opening · Basko Morillon.** Basko offers his own crew for a single tow while refusing the agent’s permanent contract. He can take a witness to the actual waiting boat.
 
 ## What is really happening
 
@@ -26,7 +26,7 @@ Two captains bring authentic credentials for the same distant harbor to the same
 
 **Bianca Pirro, first envoy.** Draws the shape of the stranded vessel before discussing policy. Wants immediate relief and has a narrow mandate. Her daughter serves on the second envoy’s ship. Will accept help that carries no future subsidy.
 
-**Wenceslas Morillon, second envoy.** Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
+**Basko Morillon, second envoy.** Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
 
 ## Chapters
 
@@ -68,7 +68,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A narrow vote saves the vessel without binding future taxpayers. Shared towage establishes a loose cooperative; a chartered operator gets only the terms actually approved. Captains can continue to disagree without either credential being false.
 
-**Who can offer what.** Wenceslas can pledge his crew for one agreed tow only if its members and owner actually assent. Bianca can give a helper her chart of the berth approaches, a copy made for her own use. No blanket ship-service award.
+**Who can offer what.** Basko can pledge his crew for one agreed tow only if its members and owner actually assent. Bianca can give a helper her chart of the berth approaches, a copy made for her own use. No blanket ship-service award.
 
 **A reason to come back.** Bianca can offer a seat at a captains’ supper. An apprentice thanked in public may teach a guest to read the local tide board. An assembly seat and permanent towage rights remain for their proper institutions.
 
@@ -141,7 +141,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T03 · Choose a different map pin.** Use The Petition Arcade in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Wenceslas Morillon an alliance. Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
+**T04 · Find an unexpected ally.** Offer Basko Morillon an alliance. Keeps two watches, one perpetually wrong. Wants his harbor free of future dues; can testify to the later sitting but did not witness the original distress. Will lend his own crew for one tow.
 
 **T05 · Oppose a local power.** Test the actual leverage in this profile: Nicolau Lobo, towage agent. Offers a chair with his best sightline. Wants a long contract while captains are alarmed. Has hired tugs for the current season only; needs renewed votes and real boat owners. Apply Clocks and news before others learn of any confrontation.
 
@@ -153,7 +153,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T09 · Leave for a season.** Nicolau needs a shipowner, signatures and the actual sitting before he can bid exclusive service. A messenger returning with clarification takes real sailing time; a local limited rescue can happen sooner. Pilots pass news by manifest, crews by firsthand stories. If those prerequisites fail, the independent conflict has its own clock. After two actual tides at the trial berth, test the boat’s tow and loading. Gaspar needs a willing tug, Heloise needs patients who choose to board, Solange needs her crew’s time. A waterline mark, an older patient's account and a caulker’s pressure test independently show why the boat originally failed. A sailing crew can only report the trial its members saw.
 
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Auction of Lost Trades with its own affected people and stakes; Wenceslas can pledge his crew for one agreed tow only if its members and owner actually assent.
+**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Auction of Lost Trades with its own affected people and stakes; Basko can pledge his crew for one agreed tow only if its members and owner actually assent.
 
 **T11 · Take the obvious route.** Inspect the seals and wording at the hall or rehearse an actual tow with port pilots at the stair. Follow the first fieldwork into the personal chapter “The price of a stranded berth” or reach the decisive undertaking early. The local decision is explicit in Chapters.
 

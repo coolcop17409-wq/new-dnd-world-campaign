@@ -16,7 +16,7 @@ Selwick sends representatives to the Assembly of Harbors in Veyport. As trade gr
 
 **First opening · Milou Coil.** Milou lays a plank at the weighhouse and points out where someone carved a child's hand just before the old dock disappeared.
 
-**Independent opening · Bathsheba Gulliver.** Bathsheba offers a look from her skiff at the sill under Old Hook. A net mender is waving from the dry side of a doorway that should be solid rock.
+**Independent opening · Gavina Sallo.** Gavina offers a look from her skiff at the sill under Old Hook. A net mender is waving from the dry side of a doorway that should be solid rock.
 
 ## What is really happening
 
@@ -24,7 +24,7 @@ Tidal water brings a carved beam from under the old harbor. A sealed lower dock 
 
 ## People to play
 
-**Bathsheba Gulliver, fisher.** Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing.
+**Gavina Sallo, fisher.** Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing.
 
 **Milou Coil, quay carpenter.** Writes workers’ names on offcuts instead of tallying them as numbers. Wants the names recovered while those families can read them. Has a capable repair crew but no title to the old dock. Would leave a carving behind to save its maker.
 
@@ -36,7 +36,7 @@ Tidal water brings a carved beam from under the old harbor. A sealed lower dock 
 
 **A house built of offcuts.** A crew’s granddaughter remembers that dockworkers lifted her mother’s whole bed through a hole in the lost quay. Follow her directions to a private home and ask to see its unusual window frame. It identifies a second way to extract trapped people. Publicizing the door may invite new claims her family wants no part of. A rescue route and a jurisdictional precedent can be kept separate.
 
-**A wider struggle.** The proposed restored dock can host a day of repairs for old shallow boats alongside visiting deep-sea crews. Bathsheba will lend one boat; Ignatius can offer lifting gear; carriers must consent to keep the turning yard clear. A flawless trial can make an exclusive lease unnecessary, while a failed one may support different arrangements.
+**A wider struggle.** The proposed restored dock can host a day of repairs for old shallow boats alongside visiting deep-sea crews. Gavina will lend one boat; Ignatius can offer lifting gear; carriers must consent to keep the turning yard clear. A flawless trial can make an exclusive lease unnecessary, while a failed one may support different arrangements.
 
 **A choice the city will remember.** A household still has the key to a door the tide now covers. A berth developer offers a boat and a fee for a public opening while a fisher asks for one quiet visit. Wait for appropriate water, inspect the sill from a permitted boat, or surrender the spectacle for the visit. A family may retrieve something dear and still oppose rebuilding their old street. The key remains theirs.
 
@@ -71,7 +71,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 Preserving both landings gives old and new harbor households a shared approach. Private deep berthing may protect investment at the cost of low-water use. A memorial above a sealed dock honors builders without opening new trade. Each survivor remains a separate outcome.
 
-**Who can offer what.** Milou can offer a personal offcut bearing a copy of the builders’ marks and teach the repair it records. Bathsheba can give a return crossing on her own boat. A discovered timber or dock has no unassigned title.
+**Who can offer what.** Milou can offer a personal offcut bearing a copy of the builders’ marks and teach the repair it records. Gavina can give a return crossing on her own boat. A discovered timber or dock has no unassigned title.
 
 **A reason to come back.** A family can offer a place at its meal or temporary use of its own skiff. Carvings can be taken as impressions with permission, not pried out as freelance salvage.
 
@@ -134,7 +134,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T04 · Find an unexpected ally.** Offer Ignatius Savoy an alliance. Never boasts about empty space, just about the boat that might use it. Wants an exclusive lease and owns lifting gear. Needs both a sound dock and approval by its other users. Will help a rescue in full view of competitors.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Bathsheba Gulliver, fisher. Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Gavina Sallo, fisher. Knows a person by the way they uncoil a net. Wants fishing boats able to land at low water. Can guide a shallow skiff at the Hook, not deep-draft ships. Will support new access if families keep a working landing. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A family can offer a place at its meal or temporary use of its own skiff. Carvings can be taken as impressions with permission, not pried out as freelance salvage.
 

@@ -84,4 +84,4 @@ Use the [city register](../../../prep/dm-only/city-adventures/README.md) and [ad
 
 ### Names in new city preparation
 
-Before naming a lead, rival, witness or incidental person, use the [city cast and established-name guidance](../../../prep/dm-only/npcs/README.md#choosing-and-recognizing-names). Search established spellings and familiar forms, then read the names of the proposed cast aloud together. Carry the chosen name through the adventure, local source, faction plan and news channel. Preserve existing identities, family ties and accepted history.
+Before naming a lead, rival, witness or incidental person, use the [city cast and established-name guidance](../../../prep/dm-only/npcs/README.md#choosing-and-recognizing-names). Use the person’s established ancestry, family, home community or migration history when choosing a name. For visitors, check what the adventure actually says about their origin. Search established spellings and familiar forms, then read the names of the proposed cast aloud together. Carry the chosen name through the adventure, local source, faction plan and news channel. Preserve existing identities, family ties and accepted history.

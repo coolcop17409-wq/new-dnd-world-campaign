@@ -24,7 +24,7 @@ An extra work signal sounds between two normal public signals. A contractor is u
 
 **Silune Avarra, an enslaved measure reader.** Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer.
 
-**Xadros Morcant, an assignment broker.** Compliments the quality of a signature before disputing it. Wants a labor monopoly for his own transfers. Has private chits and two willing overseers; lacks authority over independent houses. Will trade release from a specific indenture he controls to save his post.
+**Xadros Irzun, an assignment broker.** Compliments the quality of a signature before disputing it. Wants a labor monopoly for his own transfers. Has private chits and two willing overseers; lacks authority over independent houses. Will trade release from a specific indenture he controls to save his post.
 
 **Vesper Ulmoth, kitchen steward.** Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
 

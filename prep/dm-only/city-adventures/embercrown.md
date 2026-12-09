@@ -14,7 +14,7 @@ Embercrown is the royal capital of Aundar, a gold dwarven kingdom whose househol
 
 **First opening · Griselda Aurhammer.** Griselda taps two identical-looking test bars, puts them in someone’s hands and asks which she should let the apprentices stand beside at the pour.
 
-**Independent opening · Dagobert Hollberg.** A valley donor wants to know whether the metal from his mother’s kettle will call people to a rescue or command them to work. He still has its lid.
+**Independent opening · Brodun Hollberg.** A valley donor wants to know whether the metal from his mother’s kettle will call people to a rescue or command them to work. He still has its lid.
 
 ## What is really happening
 
@@ -26,7 +26,7 @@ A commemorative bell is to be cast from returned household metal. A court stewar
 
 **Albrecht Kupfer, royal steward.** Keeps his sleeves rolled up even at court. Wants a compulsory call after a valley failed to send aid. Has ceremonial sponsorship, needs actual donor consent for the proposed inscription.
 
-**Dagobert Hollberg, valley donor.** Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
+**Brodun Hollberg, valley donor.** Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
 
 ## Chapters
 
@@ -69,7 +69,7 @@ Advance a step only when its elapsed time, people, means and opposition allow it
 
 A mutual-aid bell lets villages call help without yielding their labor rights. A royal service bell carries the narrower consent actually gained. A chorus places the ability to call aid in several hands. Whatever was returned to a family remains theirs.
 
-**Who can offer what.** Griselda can present a signed, sound test bell and permit a learner to attend one casting shift. Dagobert can return one identifiable household object only with its owner's consent. A crown grant has no place on this funding card.
+**Who can offer what.** Griselda can present a signed, sound test bell and permit a learner to attend one casting shift. Brodun can return one identifiable household object only with its owner's consent. A crown grant has no place on this funding card.
 
 **A reason to come back.** A founder can share a bench and a donor can return her own metal. Royal patronage requires the authorized sponsor. An original bell sung back by valley choirs is a societal reward with a real source.
 
@@ -130,7 +130,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T03 · Choose a different map pin.** Use The Green Well in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Dagobert Hollberg an alliance. Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
+**T04 · Find an unexpected ally.** Offer Brodun Hollberg an alliance. Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
 
 **T05 · Oppose a local power.** Test the actual leverage in this profile: Griselda Aurhammer, founder. Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw. Apply Clocks and news before others learn of any confrontation.
 

@@ -22,7 +22,7 @@ An imperial quartermaster stages a feast to prove a new field army can be suppli
 
 ## People to play
 
-**Kharzug Ironjaw, quartermaster.** Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public.
+**Kharzug Tamarok, quartermaster.** Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public.
 
 **Bolgar Urdak, bargeman under levy.** Carves a bird for every completed trip. Wants his household fed and has a crew with its own river knowledge. Will show one diverted cargo but never identify another crew without consent.
 
@@ -134,7 +134,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T04 · Find an unexpected ally.** Offer Gromek Ursuk an alliance. Can measure a ration by the sound of dough hitting wood. Wants soldiers fed without consuming next year's sowing. Can organize a public test bake and knows which loaves were ceremonial. Will feed hostile veterans as readily as friends.
 
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Kharzug Ironjaw, quartermaster. Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public. Apply Clocks and news before others learn of any confrontation.
+**T05 · Oppose a local power.** Test the actual leverage in this profile: Kharzug Tamarok, quartermaster. Eats last and writes down what was left. Wants the field issue certified before a rival takes her office. Controls a warehouse allocation, not the emperor. Will postpone a muster if its real supply would collapse in public. Apply Clocks and news before others learn of any confrontation.
 
 **T06 · Build a life here.** A baker can reserve a meal, a bargeman can tell actual river news and a household may offer a night indoors. Imperial property or military command needs an actual sovereign grant.
 

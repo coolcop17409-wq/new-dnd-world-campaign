@@ -14,7 +14,7 @@ On the southeastern reef a roofed stronghold holds Mordrath, the Hollow Maw. Hou
 
 **An afternoon of ordinary life.** Satara will teach a guest to whistle through a clenched peg. The best notes happen sitting down on the steps when nobody is trying. A second lesson can lead to meeting the people who actually want to live afloat.
 
-**First opening · Satara Coquina.** Satara invites a resident to eat supper on the bare caisson and notice how far the gangway moves when six people stand up.
+**First opening · Satara Rothak.** Satara invites a resident to eat supper on the bare caisson and notice how far the gangway moves when six people stand up.
 
 **Independent opening · Druzhek Urd.** Druzhek lays two nominally identical blocks in the Basin Garden. One splits under his thumb and the yard is about to load twenty more.
 
@@ -26,7 +26,7 @@ A half-finished caisson at the slip looks like a blunt-nosed ship. The builders 
 
 **Zugor Ekryn, a quarry contractor.** Lays three samples in ascending order before speaking. Wants a permanent order for heavy stone. Can supply test blocks and carts; cannot claim common harbor water. Will surrender the order rather than swear unsound blocks are sound under a witnessed trial.
 
-**Satara Coquina, a caulker.** Shakes hands with the clean one. Wants families to live aboard and has the willing builders’ labor. Knows the caisson’s seams, not the harbor depth. Refuses a beautiful plan without a way off during a storm.
+**Satara Rothak, a caulker.** Shakes hands with the clean one. Wants families to live aboard and has the willing builders’ labor. Knows the caisson’s seams, not the harbor depth. Refuses a beautiful plan without a way off during a storm.
 
 **Druzhek Urd, an inspector.** Names the worker who showed him a defect. Wants a defensible breakwater and has authority to report on the works, not spend the estates’ contributions. Will help Satara test a landing though he doubts her design.
 
@@ -140,7 +140,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Satara will teach a guest to whistle through a clenched peg.
 
-**T02 · Decline both openings.** Leave Satara Coquina to pursue the named prerequisites in Clocks and news. Play The Reef in the Kitchen or The Guest Keel with its own cause.
+**T02 · Decline both openings.** Leave Satara Rothak to pursue the named prerequisites in Clocks and news. Play The Reef in the Kitchen or The Guest Keel with its own cause.
 
 **T03 · Choose a different map pin.** Use Exchange Fountain in One unplanned stop; its entered description supplies the activity and the limits of access.
 

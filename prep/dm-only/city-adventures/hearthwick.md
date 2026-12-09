@@ -16,7 +16,7 @@ The commonwealth conducts much of its business at walking pace. A dispute descri
 
 **First opening · Dulcie Tupper.** Dulcie holds an apple perfectly still and asks someone to watch the blossom shake above it. The motion comes up from the ground.
 
-**Independent opening · Prudence Tooke.** Prudence has heard a drover answer from below the pantry. She wants a living voice at the stair while she gets a second ladder.
+**Independent opening · Prudence Nettleshaw.** Prudence has heard a drover answer from below the pantry. She wants a living voice at the stair while she gets a second ladder.
 
 ## What is really happening
 
@@ -28,7 +28,7 @@ Whole flowering trees sag while their roots remain covered, and the beekeepers h
 
 **Gustav Crump, press owner.** Offers cider before bad news. Wants his fruit trees spared. Controls a press yard and grain for several carts, not the right to drive danger into other homes. Will sacrifice his oldest press if a rival makes the danger public.
 
-**Prudence Tooke, winter cook.** Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Gustav that predates the sinkholes.
+**Prudence Nettleshaw, winter cook.** Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Gustav that predates the sinkholes.
 
 ## Chapters
 
@@ -144,7 +144,7 @@ Use the occupants and access described on the map when the party chooses this st
 
 **T03 · Choose a different map pin.** Use Upper Press Yard in One unplanned stop; its entered description supplies the activity and the limits of access.
 
-**T04 · Find an unexpected ally.** Offer Prudence Tooke an alliance. Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Gustav that predates the sinkholes.
+**T04 · Find an unexpected ally.** Offer Prudence Nettleshaw an alliance. Keeps track of missing neighbors by their favorite crusts. Wants the cellar families out and has the kitchen ladders. Knows old pantry doors, not the animal’s behavior. Has a standing grudge against Gustav that predates the sinkholes.
 
 **T05 · Oppose a local power.** Test the actual leverage in this profile: Dulcie Tupper, beekeeper. Smells her fingertips before passing a jar. Wants the hives moved by their keepers and knows where the bees avoid ground vibration. Will risk her crop for people but never volunteer someone else’s field. Apply Clocks and news before others learn of any confrontation.
 

@@ -34,7 +34,7 @@ The first time a visitor calls across the model basin, a child on the opposite w
 
 **First fieldwork.** Borrow the lodge bowls to distinguish a reflected voice from a deliberate rehearsal; or invite carriers at the gate to answer the model with a rhythm they invent themselves. Each demonstration wins a different audience. In the model hall, a dislodged section fits the wrong valley perfectly: someone turned the marked stone over. A neighboring delegation can withdraw, demand a new hearing or help stage a blind test.
 
-**The night choir.** Melisma, a court musician, has stopped sleeping in her own house. Visitors have begun attributing the answers she gives at rehearsal to dead relatives. At Pearl Arch Court let three households ask different questions simultaneously. Only the choir’s audible words return; a wrong answer can comfort someone who recognizes it as a shared memory. Melisma will testify only if she can choose whom to sing for afterward.
+**The night choir.** Osmeril, a court musician, has stopped sleeping in her own house. Visitors have begun attributing the answers she gives at rehearsal to dead relatives. At Pearl Arch Court let three households ask different questions simultaneously. Only the choir’s audible words return; a wrong answer can comfort someone who recognizes it as a shared memory. Osmeril will testify only if she can choose whom to sing for afterward.
 
 **A wider struggle.** A valley offers its own scale model to replace the court’s. Transport it from Valley Carriers' Court without turning away the families using the footpaths. Two rival witnesses can carry opposite halves and discover the join themselves. Doing so gives them political ownership of the finding and makes them harder for Aurelian to dismiss.
 
@@ -79,9 +79,9 @@ If a public test succeeds, valley delegations can challenge the model openly. A 
 
 ### The Stone Milky Way
 
-**What draws someone in.** At Gnomon Walk, apprentice Mintaka counts a sixth star on a five-star floor diagram. Nearby, a visitor has vanished. Someone has been lifting pearl tiles to sell a buried star mosaic a piece at a time; a noble buyer wants an intact pattern to give a dying parent as a final sky.
+**What draws someone in.** At Gnomon Walk, apprentice Vauno counts a sixth star on a five-star floor diagram. Nearby, a visitor has vanished. Someone has been lifting pearl tiles to sell a buried star mosaic a piece at a time; a noble buyer wants an intact pattern to give a dying parent as a final sky.
 
-**Opportunities.** Follow grit on a courtier’s shoes to a bench at the Cascade Galleries, or have Mintaka reproduce the old stellar transit in the College Quadrangle. Both lead to a raised gallery through which the mosaic can be reached from above. The missing visitor broke through a loosened tile and can answer a soft question. Further digging can bring down the floor above the music class.
+**Opportunities.** Follow grit on a courtier’s shoes to a bench at the Cascade Galleries, or have Vauno reproduce the old stellar transit in the College Quadrangle. Both lead to a raised gallery through which the mosaic can be reached from above. The missing visitor broke through a loosened tile and can answer a soft question. Further digging can bring down the floor above the music class.
 
 **At the site.** Lucero, the buyer, knows who sold two tiles but not who is below. He offers to return both if the family can see the stars once. A Phase Spider nests under the dislodged floor and withdraws between attacks. Leave by the balcony arch while it is absent or hold the balcony until the visitor can climb free.
 
@@ -89,7 +89,7 @@ If a public test succeeds, valley delegations can challenge the model openly. A 
 
 ### The Inlayer’s Missing Blue
 
-Maker Onyx finds one panel in an apprentice exhibition turning white in sunlight. Compare work at the College Quadrangle, follow the reserve stones at Inlayers' Common Hall, then choose whether to display a failing panel as a lesson or replace it with the apprentice’s consent. The rival entrant has the only matching offcut and wants credit, not victory. The apprentice keeps authorship either way.
+Maker Seluard finds one panel in an apprentice exhibition turning white in sunlight. Compare work at the College Quadrangle, follow the reserve stones at Inlayers' Common Hall, then choose whether to display a failing panel as a lesson or replace it with the apprentice’s consent. The rival entrant has the only matching offcut and wants credit, not victory. The apprentice keeps authorship either way.
 
 ### A Meal on the Wrong Terrace
 
