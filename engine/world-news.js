@@ -1,4 +1,4 @@
-(function createWorldNews(R,A,W){
+(function createWorldNews(R,A,W,F){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o&&Object.hasOwn(o,k),text=x=>typeof x==="string"&&x.trim().length>0;
   const empty=()=>({schema_version:1,pending:[],delivered:[]});
@@ -8,7 +8,7 @@
     req(s&&s.schema_version===1&&Array.isArray(s.pending)&&Array.isArray(s.delivered),"Invalid world-news cursor");
     const ids=new Set(),reports=new Set();
     for(const x of s.pending){req(text(x.closure)&&text(x.arc)&&Number.isSafeInteger(x.day)&&!ids.has(x.closure)&&(!own(x,"next_trigger")||text(x.next_trigger)&&text(x.reason)&&text(x.last_review_scene)),"Invalid/duplicate pending quest closure");ids.add(x.closure)}
-    for(const x of s.delivered){req(text(x.news_id)&&text(x.source_event)&&text(x.heard_event)&&text(x.arc)&&Array.isArray(x.closures)&&x.closures.length&&!reports.has(x.news_id),"Invalid/duplicate delivered world news");reports.add(x.news_id);for(const id of x.closures){req(text(id)&&!ids.has(id),"Quest closure delivered twice");ids.add(id)}}
+    for(const x of s.delivered){req(text(x.news_id)&&text(x.source_event)&&text(x.heard_event)&&text(x.arc)&&Array.isArray(x.closures)&&(x.closures.length||x.ordinary===true)&&!reports.has(x.news_id),"Invalid/duplicate delivered world news");reports.add(x.news_id);for(const id of x.closures){req(text(id)&&!ids.has(id),"Quest closure delivered twice");ids.add(id)}}
     return s;
   }
   function closureRows(entry,events){
@@ -58,7 +58,9 @@
       for(const c of additions){req(!state.pending.some(p=>p.closure===c.closure)&&!state.delivered.some(p=>p.closures.includes(c.closure)),"Repeated quest closure news obligation");state.pending.push({closure:c.closure,arc:c.arc,day:c.day})}
       const triggers=scene.triggers||[],r=rows.get(scene.event),eligible=state.pending.length&&(additions.length||triggers.some(t=>["arrival","return","planning","rest"].includes(t))&&scene.focus==="open");
       if(!eligible&&!r)continue;
-      req(r&&state.pending.length&&events.has(scene.event),"Quest completion/next compatible scene requires news review");
+      const ordinary=r?.scope==="ordinary";
+      req(r&&(state.pending.length||ordinary)&&events.has(scene.event),"Quest completion/next compatible scene requires news review");
+      if(ordinary)req(scene.focus==="open"&&triggers.some(t=>["arrival","return","planning","rest","journey","npc"].includes(t))&&r.outcome==="delivered","Ordinary news requires a compatible actual open scene and delivery");
       used.add(scene.event);
       req(["delivered","deferred","protected"].includes(r.outcome)&&text(r.reason),"News review needs actual disposition and reason");
       if(r.outcome!=="delivered"){
@@ -72,13 +74,17 @@
       req(n.heard_event===scene.event||(scene.checks||[]).some(c=>(c.event||scene.event)===n.heard_event)||(scene.untracked||[]).includes(n.heard_event),"Report must be linked to the actual scene");
       const heard=A.moment(n.heard_at);req(heard>=stamp(head.state.clock)&&heard<=stamp(entry.runtime_v2.clock)&&Math.floor(heard/1440)===scene.day,"News heard outside played interval");
       const catalog=context.news_catalog;req(catalog&&catalog.sha===tree[profile.news_catalog],"Missing exact major-arc register");
-      req(A.csv(catalog.content).some(a=>a.id===n.arc&&a.scale==="major"),"Closure news must develop a major registered arc");
+      const major=A.csv(catalog.content).some(a=>a.id===n.arc&&a.scale==="major");
+      req(major||ordinary&&n.arc==="world","Closure news must develop a major registered arc");
+      if(ordinary){req(F&&F.categories.includes(n.category),"Ordinary news needs an explicit supported world-event category");if(n.certainty!=="rumor")req(Array.isArray(n.hops)&&n.hops.length,"Ordinary factual news needs actual information hops")}
+      if(n.hops!==undefined){req(F,"Information network validator unavailable");F.validate(n)}
       req(n.news_id===n.arc+":"+n.source_event&&!state.delivered.some(x=>x.news_id===n.news_id||x.source_event===n.source_event),"Repeated news is not a new development");
       source(n,entry,head,history,events,tree,context,profile);
       const resolved=state.pending.filter(c=>c.arc!==n.arc);
-      req(resolved.length>0,"Closure news must concern another major arc or separately registered sequel");
-      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:resolved.map(c=>c.closure)});
-      const done=new Set(resolved.map(c=>c.closure));state.pending=state.pending.filter(c=>!done.has(c.closure));
+      const credited=major?resolved:[];
+      req(credited.length>0||ordinary,"Closure news must concern another major arc or separately registered sequel");
+      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:credited.map(c=>c.closure),...(ordinary?{ordinary:true,category:n.category}:{})});
+      const done=new Set(credited.map(c=>c.closure));state.pending=state.pending.filter(c=>!done.has(c.closure));
     }
     req(used.size===rows.size,"News review outside actual eligible scene");
     validate(state);return R.equal(state,prior)?head.world_news:state;
