@@ -1,4 +1,4 @@
-(function createProduction(R,S,A,W,profile){
+(function createProduction(R,S,A,W,profile,N){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -63,6 +63,7 @@
     req(cp===h.checkpoint&&h.turns.length===h.revision,"Head revision/turn chain mismatch");
     req(eq(h.new_event_ids,h.turns.flatMap(t=>t.event_ids)),"Event index differs from exact turn receipts");
     if(h.revision)req(h.turns.at(-1).last_event_id===h.last_event_id,"Last event mismatch");
+    if(h.world_news!==undefined){req(N,"World-news validator missing");N.validate(h.world_news)}
     exactJson(h);return h;
   }
   function validateHistory(history,h){
@@ -214,6 +215,8 @@
     if(stamp(v.clock)!==stamp(head.state.clock)||entry.npc_review){const source=schemeSnapshot(head,tree,context);next.state.schemes=source.schemes;next.scheme_pins=source.pins}
     reviewWorld(next.state,entry,evidence.events,tree,context,history,head);
     for(const op of v.operations)applyOperation(next.state,op,entry,evidence.events,tree);
+    if(N){const news=N.apply(head,entry,evidence.events,history,tree,context,profile);if(news!==undefined)next.world_news=news}
+    if(v.sync_reason!==undefined)req(["combat_end","significant_exploration","qualifying_rest","major_transaction","quest_milestone","npc_milestone","substantive_exchanges","explicit_sync","pause","chat_handoff"].includes(v.sync_reason),"Unknown genuine sync reason");
     next.state.clock=clone(v.clock);req(next.state.scene.pending===entry.pending_action,"Current packet must preserve exact pending action");
     if(head.state.scene.id!==next.state.scene.id)req(v.operations.some(o=>o.path.length===1&&o.path[0]==="scene"),"New scene requires complete source-grounded scene packet");
     next.revision++;next.checkpoint=entry.destination_checkpoint;next.last_event_id=entry.events.at(-1).event_id;next.new_event_ids.push(...evidence.events.keys());next.new_rng_batch_ids.push(...evidence.batches);
@@ -224,6 +227,7 @@
     req(hex(blob)&&!own(tree,prepared.path),"Missing/overlapping original blob");
     const h=clone(prepared.next),e=prepared.entry;
     h.turns.push({request_id:e.request_id,path:prepared.path,blob,digest:prepared.digest,source_checkpoint:e.source_checkpoint,destination_checkpoint:e.destination_checkpoint,last_event_id:h.last_event_id,event_ids:e.events.map(x=>x.event_id),npc_review:e.npc_review||null,owner_paths:[...new Set(e.events.flatMap(x=>x.owner_paths))].sort()});
+    if(e.runtime_v2.sync_reason)h.turns.at(-1).sync_reason=e.runtime_v2.sync_reason;
     h.recovery=fingerprint({...tree,[prepared.path]:blob});validateHead(h);
     return {head:h,tree_elements:[{path:prepared.path,mode:"100644",type:"blob",sha:blob},{path:headPath,mode:"100644",type:"blob",content:json(h)}]};
   }
@@ -239,7 +243,7 @@
   function pendingFacts(head,ownerCheckpoint){const ids=new Set(pending(head,ownerCheckpoint).flatMap(t=>t.event_ids));return Object.values(head.state.domain_facts).filter(f=>ids.has(f.event_id)).map(clone)}
   function route(head,tree,ownerCheckpoint){
     validateHead(head);req(eq(fingerprint(tree),head.recovery),"Unindexed or altered recovery; do not resume from stale head");
-    return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original};
+    return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
   return {profile,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
 })
