@@ -357,21 +357,60 @@ def delivery_watchdog(api, cfg, now):
             raise ValueError("delivery fence readback mismatch")
         if retry and load(api, cmd_path, commit)[0] != command_doc:
             raise ValueError("delivery retry command readback mismatch")
-        close_error = None
-        try:
-            api.call("PATCH", f"pulls/{pr['number']}", {"state": "closed",
-                     "body": "Unclaimed delivery timed out; fenced on main. Never merge or reopen. "
-                             + f"Result: {result_path(rid)}. Retry: {retry or 'explicit review required'}."})
-        except Exception as exc:
-            # Terminal fence remains valid; the original PR cannot block again.
-            close_error = f"HTTP {exc.code}" if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
+        # PR closure itself can wake the Work subscriber. Never close the
+        # fenced original immediately before opening a replacement: a close
+        # wake may consume the worker's attention before the new PR exists.
+        # The durable terminal receipt is the fence, not PR state.
         recovery = {"request_id": rid, "pr_number": pr["number"], "fence_commit": commit,
-                    "retry_request_id": retry, "transport_close_error": close_error}
+                    "retry_request_id": retry, "transport_cleanup": "deferred_until_idle"}
         if retry:
             outcome = queue(api, cfg, lane, retry, "manual", rid, now)
             outcome["delivery_recovery"] = recovery
             return outcome
         return {"status": "blocked_delivery_timeout", **recovery}
+    return None
+
+def cleanup_idle_delivery_fence(api):
+    """Close at most one fenced PR, only on an otherwise idle dispatch pass.
+    No replacement or unrelated new PR is opened in the same invocation.
+    """
+    rows = list(all_open_jobs(api))
+    candidates = []
+    for pr in rows:
+        title = pr.get("title", "")
+        if not title.startswith(PREFIX):
+            raise ValueError("unexpected job namespace PR")
+        rid = title[len(PREFIX):]
+        receipt, _ = load(api, result_path(rid))
+        if not receipt or receipt.get("status") not in TERMINAL:
+            return None
+        if receipt.get("delivery_status") == "unclaimed_timeout":
+            candidates.append((pr, rid, receipt))
+    for pr, rid, receipt in candidates:
+        req, req_sha = load(api, request_path(rid))
+        head = pr.get("head", {})
+        base_ref = pr.get("base", {})
+        if (not req or req.get("request_id") != rid or receipt.get("request_id") != rid
+                or receipt.get("status") != "blocked" or receipt.get("verified") is not False
+                or receipt.get("pr_number") != pr["number"] or receipt.get("request_sha") != req_sha
+                or pr.get("draft") is not True or head.get("ref") != "campaign-job/" + rid.lower()
+                or base_ref.get("ref") != "main"
+                or (head.get("repo") or {}).get("full_name") != api.repo
+                or (base_ref.get("repo") or {}).get("full_name") != api.repo):
+            raise ValueError("cannot safely retire unverified delivery fence")
+        retry = receipt.get("retry_request_id")
+        if retry:
+            next_result, _ = load(api, result_path(retry))
+            if not next_result or next_result.get("status") not in TERMINAL:
+                continue
+        marker, _ = load(api, f"{ROOT}/transport/{rid}.json", head["sha"])
+        if marker != {"schema_version":1, "request_id":rid, "request_sha":req_sha,
+                      "request_path":request_path(rid)}:
+            raise ValueError("cannot retire mismatched marker")
+        api.call("PATCH", f"pulls/{pr['number']}", {"state":"closed",
+                 "body":"Unclaimed delivery was fenced on main; cleanup on an idle dispatcher pass. Never merge or reopen. "
+                        + f"Result: {result_path(rid)}. Retry: {retry or 'explicit review required'}."})
+        return {"status":"idle_delivery_cleanup","request_id":rid,"pr_number":pr["number"]}
     return None
 
 def dispatch(api, event_name, event, now):
@@ -411,7 +450,7 @@ def dispatch(api, event_name, event, now):
         if receipt and receipt.get("status") in TERMINAL:
             continue
         return queue(api, cfg, lane, rid, "scheduled", now=now)
-    return {"status": "no_due_job"}
+    return cleanup_idle_delivery_fence(api) or {"status": "no_due_job"}
 
 def main():
     REPORT.parent.mkdir(parents=True, exist_ok=True)

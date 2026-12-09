@@ -165,7 +165,9 @@ class JobsTest(unittest.TestCase):
         self.assertEqual(original["status"], "blocked")
         self.assertFalse(original["verified"])
         self.assertEqual(original["retry_request_id"], retry)
-        self.assertEqual(self.api.prs[1]["state"], "closed")
+        self.assertEqual(self.api.prs[1]["state"], "open")
+        self.assertEqual(outcome["delivery_recovery"]["transport_cleanup"], "deferred_until_idle")
+        self.assertIsNone(jobs.cleanup_idle_delivery_fence(self.api))
         req, _ = jobs.load(self.api, jobs.request_path(retry))
         self.assertEqual(req["retry_of"], rid)
         self.assertEqual(jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=later)["status"],"terminal")
@@ -176,6 +178,13 @@ class JobsTest(unittest.TestCase):
         self.assertIsNone(exhausted["retry_request_id"])
         self.assertEqual(len(self.api.prs),3)
         self.assertEqual(jobs.queue(self.api,self.cfg,"shops","JOB-MANUAL-NEXT","manual",now=later)["status"],"dispatched_not_completed")
+        # The pending next job prevents a close wake from being sent.
+        self.assertIsNone(jobs.cleanup_idle_delivery_fence(self.api))
+        self.api.write("main",self.api.head("main"),{jobs.result_path("JOB-MANUAL-NEXT"):jobs.dumps({"status":"complete"})},"fixture result")
+        cleaned = jobs.cleanup_idle_delivery_fence(self.api)
+        self.assertEqual(cleaned["status"],"idle_delivery_cleanup")
+        self.assertEqual(self.api.prs[1]["state"],"closed")
+        self.assertEqual(len(self.api.prs),4)
 
     def test_claimed_or_concurrent_work_is_never_retried(self):
         self.smoke()
