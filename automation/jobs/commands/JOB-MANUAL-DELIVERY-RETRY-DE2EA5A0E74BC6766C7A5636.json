@@ -1,0 +1,7 @@
+{
+  "advances_gameplay": false,
+  "id": "JOB-MANUAL-DELIVERY-RETRY-DE2EA5A0E74BC6766C7A5636",
+  "lane": "quests",
+  "retry_of": "JOB-MANUAL-V3-VERIFY-QUESTS-20261208-01",
+  "schema_version": 1
+}

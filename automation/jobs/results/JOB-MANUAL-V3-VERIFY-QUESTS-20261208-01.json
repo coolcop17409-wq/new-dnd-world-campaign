@@ -1,0 +1,22 @@
+{
+  "advances_gameplay": false,
+  "blocker": "No central claim or result after two hours. Underlying delivery cause unknown.",
+  "changed_owner_paths": [],
+  "commands": [],
+  "completed_at": "2026-12-09T17:23:07.951571+00:00",
+  "delivery_status": "unclaimed_timeout",
+  "lane": "quests",
+  "mode": "manual",
+  "next_trigger": "JOB-MANUAL-DELIVERY-RETRY-DE2EA5A0E74BC6766C7A5636",
+  "owner_refs": [],
+  "phase_commits": {},
+  "pr_number": 60,
+  "request_id": "JOB-MANUAL-V3-VERIFY-QUESTS-20261208-01",
+  "request_sha": "d20d8276ea874c292001771fea6c70f28398213f",
+  "retry_request_id": "JOB-MANUAL-DELIVERY-RETRY-DE2EA5A0E74BC6766C7A5636",
+  "schema_version": 1,
+  "source_commit": "903d73e20677ed59070cc78a99275256d6c53ddb",
+  "status": "blocked",
+  "summary": "Delivery timed out without a durable worker claim; no specialist execution certified.",
+  "verified": false
+}
