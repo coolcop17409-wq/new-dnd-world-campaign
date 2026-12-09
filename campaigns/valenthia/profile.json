@@ -62,5 +62,22 @@
   "shared_content_root": "content",
   "timeline_root": "campaigns/valenthia",
   "ruleset_path": "campaigns/valenthia/ruleset.json",
-  "ruleset_id": "valenthia-2014-homebrew"
+  "ruleset_id": "valenthia-2014-homebrew",
+  "effective_rule_sources": [
+    "campaign/continuity/rules.md",
+    "campaign/continuity/rules-combat-recovery.md",
+    "campaign/continuity/rules-travel-communication.md",
+    "campaign/continuity/rules-dm-procedures.md",
+    "campaign/continuity/rules-quest-design.md",
+    "campaign/continuity/rules-estate-economy.md",
+    "campaign/continuity/rules-adjudication-integrity.md",
+    "runtime/LIVE_DM_FAST_PATH.md",
+    "runtime/SCOPED_RULES_INDEX.md",
+    "world/politics/foundations-divinity.md",
+    "world/politics/languages-magic-trade.md",
+    "trackers/csv/v/v-martial.csv",
+    "trackers/csv/fenar/fenar-features.csv"
+  ],
+  "experience_path": "campaigns/valenthia/experience.json",
+  "instance_manifest_path": "campaigns/valenthia/timeline-manifest.json"
 }

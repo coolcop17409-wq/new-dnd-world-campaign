@@ -204,6 +204,7 @@
     req(hex(base)&&eq(fingerprint(tree),head.recovery),"Unindexed recovery exists or original changed; reconcile before play");
     const evidence=checkOriginal(entry,head,history,base,tree),v=entry.runtime_v2;
     req(obj(v)&&v.schema_version===1&&v.expected_revision===head.revision&&v.predecessor===head.last_event_id&&obj(v.clock)&&Array.isArray(v.operations)&&Array.isArray(v.dispositions)&&Array.isArray(v.roll_uses),"Missing runtime transaction or stale revision");
+    if(context.effective_ruleset)req(eq(v.ruleset,context.effective_ruleset),"Effective rule version mismatch");
     checkTime(entry.destination_checkpoint,v.clock);
     req(v.player_decision&&["explicit","standing","none","correction"].includes(v.player_decision.kind)&&txt(v.player_decision.evidence),"Missing player authority evidence");
     const uses=new Set();for(const r of v.roll_uses){req(obj(r)&&evidence.rolls.has(r.ref)&&!uses.has(r.ref)&&evidence.events.has(r.event_id)&&txt(r.calculation)&&txt(r.rule_source),"Raw roll must be accounted exactly once");uses.add(r.ref)}req(uses.size===evidence.rolls.size,"Unaccounted executed dice");
@@ -230,6 +231,7 @@
     const h=clone(prepared.next),e=prepared.entry;
     h.turns.push({request_id:e.request_id,path:prepared.path,blob,digest:prepared.digest,source_checkpoint:e.source_checkpoint,destination_checkpoint:e.destination_checkpoint,last_event_id:h.last_event_id,event_ids:e.events.map(x=>x.event_id),npc_review:e.npc_review||null,owner_paths:[...new Set(e.events.flatMap(x=>x.owner_paths))].sort()});
     if(e.runtime_v2.sync_reason)h.turns.at(-1).sync_reason=e.runtime_v2.sync_reason;
+    if(e.runtime_v2.ruleset?.effective_sha256)h.turns.at(-1).effective_rules_sha256=e.runtime_v2.ruleset.effective_sha256;
     h.recovery=fingerprint({...tree,[prepared.path]:blob});validateHead(h);
     return {head:h,tree_elements:[{path:prepared.path,mode:"100644",type:"blob",sha:blob},{path:headPath,mode:"100644",type:"blob",content:json(h)}]};
   }

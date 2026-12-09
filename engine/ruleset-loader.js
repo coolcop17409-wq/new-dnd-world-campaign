@@ -80,6 +80,18 @@
     req(activation.ruleset_path===rules.selection_path&&activation.ruleset_id===rules.id&&equal(activation.ruleset_pins,expected),"Activation ruleset selection or pins differ");
     req(Object.entries(expected).every(([p,h])=>tree[p]===h),"Selected ruleset sources changed; refresh approved ruleset activation before play");return true;
   }
+  // Exact selected bytes plus the controlling detailed rule/engine versions.
+  // Source revisions are not retroactive; old accepted originals retain their receipts.
+  function effectiveReceipt(profile,rules,files,activation,tree,hashBlob,hash){
+    verifyActivation(profile,rules,files,activation,tree,hashBlob);
+    const selected=pins(files,hashBlob),paths=profile.effective_rule_sources;
+    req(Array.isArray(paths)&&paths.length&&new Set(paths).size===paths.length&&paths.every(path),"Explicit effective rule source inventory required");
+    const detail=Object.fromEntries([...paths].sort().map(p=>{req(/^[a-f0-9]{40}$/.test(tree[p]||""),"Missing exact detailed rule source "+p);return [p,tree[p]]}));
+    req(path(activation.profile_path)&&tree[activation.profile_path]===activation.profile_blob&&/^[a-f0-9]{40}$/.test(activation.profile_blob),"Profile identity missing");
+    req(/^[a-f0-9]{40}$/.test(activation.connector_bundle_blob)&&tree["engine/connector-bundle.js"]===activation.connector_bundle_blob,"Executable bundle identity changed");
+    const body={schema_version:2,campaign_id:profile.campaign_id,id:rules.id,selection_pin:selected[rules.selection_path],selected_pins:selected,detailed_rule_pins:detail,engine_blob:activation.connector_bundle_blob,profile_blob:activation.profile_blob};
+    return {...body,effective_sha256:hash(body)};
+  }
   function describe(r){return {id:r.id,campaign_id:r.campaign_id,edition:r.edition,setting:r.world?.id||null,modules:[...r.modules],rest_mode:r.parameters.rest.mode,rest_progress_limit:r.parameters.rest.progress_limit,martial_enabled:r.parameters.martial!==null,revival_enabled:r.parameters.revival!==null,character_override_ids:Object.keys(r.characters),source_paths:[...r.source_paths]}}
-  return {compile,collect,profileCheck,pins,verifyActivation,describe};
+  return {compile,collect,profileCheck,pins,verifyActivation,effectiveReceipt,describe};
 })

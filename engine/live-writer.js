@@ -17,7 +17,7 @@
     }
     req(K&&ruleFiles,"Selected rule loader is missing");
     K.verifyActivation(P.profile,P.rules,ruleFiles,activation,tree.files,transport.hashBlob);
-    const ruleReceipt={id:P.rules.id,selection_pin:tree.files[P.rules.selection_path]};
+    const ruleReceipt=K.effectiveReceipt(P.profile,P.rules,ruleFiles,activation,tree.files,transport.hashBlob,P.hash);
     const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     if(activation.recovery_partition_index===true)H.verifyPartitions(tree.files,P.profile,transport.hashBlob,P.json,h.recovery);
@@ -26,7 +26,7 @@
   async function open(transport,branch,requested=[]){
     const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
-    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...requested])];
+    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...P.profile.effective_rule_sources,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
     return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
   }
@@ -48,7 +48,7 @@
     return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
   function turnPins(head,entry,tree){
-    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...entry.events.flatMap(e=>e.owner_paths||[])])];
+    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...P.profile.effective_rule_sources,...entry.events.flatMap(e=>e.owner_paths||[])])];
     return Object.fromEntries(paths.map(p=>[p,tree[p]||null]));
   }
   async function commitTurn(transport,branch,entry){
@@ -77,6 +77,7 @@
       const paths=[...new Set(reports.map(n=>n?.source_path).filter(Boolean))].filter(p=>!context.evidence_files[p]);
       for(const p of paths)context.evidence_files[p]=await b.read(p);
     }
+    context.effective_ruleset=b.ruleReceipt;
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
     const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
