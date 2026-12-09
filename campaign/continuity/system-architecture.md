@@ -1,6 +1,6 @@
 # Integrated campaign architecture — OOC-D462-INTEGRATED-CAMPAIGN-SYSTEMS-20261208-001
 
-Owner-approved 2026-12-08. This is the functional map, not another source of campaign truth or a new scheduler. Existing domain owners, source priorities, 2014 mechanics, immutable originals, independent NPCs and the player's actual decisions remain binding. Implementation is shared by the existing live DM and five GitHub-dispatched specialist lanes.
+Owner-approved 2026-12-08. This is the functional map, not another source of campaign truth or a new scheduler. Existing domain owners, source priorities, 2014 mechanics, immutable originals, independent NPCs and the player's actual decisions remain binding. Implementation is shared by the active source-backed runtime, live DM and five GitHub-dispatched specialist lanes. Read engine/activation.json for actual mode; engine/LIVE_RUNTIME.md is the operative live-state interface.
 
 | Engine | Owns and consumes | Existing execution |
 | --- | --- | --- |
@@ -8,10 +8,10 @@ Owner-approved 2026-12-08. This is the functional map, not another source of cam
 | Simulation | Game time, independent NPC/faction decisions, communication, events: data/npcs/, private schemes and event evidence. | Live elapsed-time procedure; quest lane prepares, maintenance reconciles. |
 | Economy | Estates, taxes, trade and shop turnover: estate and market journals. | Estate/shop lanes through actual accepted time; live authorized decisions. |
 | Adventure | Plot, quests, exploration, keyed places and encounter selection: prep/dm-only/, quests.md, QDF-1, dynamic-v3. | Quest lane and live delivery; no pre-rolls. |
-| Character | V resources and companion motives/relationships: tracker baselines, character journal, NPC owners. | Live adjudication and verified owner posting. |
+| Character | V resources and companion motives/relationships: tracker baselines, character journal, NPC owners. | Live adjudication and atomic current counters; verified typed owner projection. |
 | Gameplay Director | The quality and momentum of the next actual scene: rules-dm-procedures and LIVE_DM_FAST_PATH. | A responsibility of the live DM, not a second narrator, state owner or separate worker. |
 | Rules | 2014 sources, approved house rules, genuine RNG, tactics, progression and limitations: rules*.md. | Live adjudication and scoped validation. |
-| Persistence | Original evidence, event owners, checkpoints, caches, dashboard, automation and repair. | Immutable per-response chunk, real boundary, verified causal sync; checkpoint last. |
+| Persistence | Original evidence, event owners, checkpoints, caches, dashboard, automation and repair. | Atomic accepted original + current playable head; separate verified domain projection and legacy coverage checkpoint last. |
 
 Three clocks: immediate actions/rounds; elapsed fictional days (only accepted play advances them, independent actors within that interval); real-world maintenance (no new game time). A prepared opportunity, scheduled check, accepted action, published owner and derived view are distinct stages. The scheduler keeps its existing five lanes and timings. No extra daily job, per-turn administrative gate or duplicate event ledger.
 
@@ -28,3 +28,6 @@ P0: repair known source-path/provenance/schema/RNG/overlay failures independentl
 P1: live director routing, lived settlement prep, voluntary companion relationships and keyed discovery opportunities are integrated into the existing rules and actual unplayed regional owners; judge impact in subsequent play.
 P2: organization-level plans use named actor schemes and evidence; regional events have an independent cause, prerequisites, bounded effects and actual elapsed-time/communication gate; quality review uses the existing ledger.
 P3: this map consolidates responsibilities without renaming authorities or rebuilding the application. Future portability is a design goal, not a claim of a completed software engine.
+
+## Production ownership distinction
+Active live state owns the actual current pause and immediately changed game state. Existing source-backed domain records retain detailed facts, rules and history. The old checkpoint is owner coverage, not a second live state. Exact accepted events and operations are atomically durable; delayed owner projections never require reconstructing the next playable turn. Source-grounded manual adjudication remains available for unimplemented mechanics without inventing missing data. See engine/LIVE_RUNTIME.md.
