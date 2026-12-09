@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-MANUAL-DELIVERY-RETRY-DE2EA5A0E74BC6766C7A5636",
+  "lane": "quests",
+  "mode": "manual",
+  "pr_number": 61,
+  "request_sha": "76f73b7e8be53f82a9a3a9c29a3904ff05c8bc41",
+  "retry_of": "JOB-MANUAL-V3-VERIFY-QUESTS-20261208-01",
+  "original_fence_blob": "a258ab6c8f2761070d5edf11887dbc59913a489c",
+  "status": "running",
+  "verified": false,
+  "started_at": "2026-12-09T17:26:24Z",
+  "claim_expires_at": "2026-12-09T17:55:00Z",
+  "claim_owner": "pr61-474f9074-f3f5-11f1-9073-f9d2ab126726",
+  "advances_gameplay": false
+}
