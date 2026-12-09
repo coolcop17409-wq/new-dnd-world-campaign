@@ -2,6 +2,7 @@
 import argparse
 import csv
 import io
+import hashlib
 import json
 import re
 import subprocess
@@ -13,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = Path("prep/dm-only/quest-delivery")
 PACKET = ROOT / "runtime/QUEST_DELIVERY.md"
+CACHE_PATH = Path("runtime/QUEST_DELIVERY_CACHE.json")
 TRIGGERS = {"npc", "arrival", "closure", "return", "rest", "journey", "planning"}
 INACTIVE = {"deferred", "declined", "closed"}
 PLAY = {"introduced", "accepted", "discovered", "progress", "deferred", "declined", "resumed", "closed"}
@@ -226,8 +228,8 @@ def review(entry, receipt, state, hooks, area, clock):
     return end_area, end
 
 
-def suffix(baseline, checkpoint):
-    commit = baseline["cutover_commit"]
+def suffix(baseline, checkpoint, since_commit=None):
+    commit = since_commit or baseline["cutover_commit"]
     need(re.fullmatch("[0-9a-f]{40}", commit), "invalid adoption commit")
     entries = {}
     changes = git("diff", "--name-status", "--no-renames", commit, "--", "automation/recovery/chunks").splitlines()
@@ -243,7 +245,7 @@ def suffix(baseline, checkpoint):
         entries[rid] = e
     # Explicit accepted corrections may select a replacement at a fork. Keep both originals.
     correction = ROOT / FOLDER / "supersessions.json"
-    if correction.exists():
+    if correction.exists() and since_commit is None:
         for rid, row in jsonfile(correction).items():
             need(rid in entries and row["replacement"] in entries and rid != row["replacement"]
                  and row["basis"].strip(), f"unresolved supersession {rid}")
@@ -266,19 +268,61 @@ def suffix(baseline, checkpoint):
     return ordered
 
 
-def evaluate():
+def cache_digest(value):
+    return hashlib.sha256(json.dumps(value,sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
+
+
+def cache_pins(ref):
+    # Pinned historical hook revisions are immutable Git objects; any catalogue,
+    # repair/supersession, or replay-code change invalidates the cached prefix.
+    result=git("ls-tree","-r",ref,"--",str(FOLDER),"automation/quest_delivery.py","automation/recovery_format.py")
+    return {line.split("\t",1)[1]:line.split("\t",1)[0].split()[2] for line in result.splitlines() if "\t" in line}
+
+
+def reusable_cache(arcs):
+    try:
+        if not (ROOT/CACHE_PATH).is_file():
+            return None
+        cache=jsonfile(CACHE_PATH)
+        payload=cache["payload"]
+        need(cache["schema_version"]==1 and cache["digest"]==cache_digest(payload),"cache checksum")
+        source=payload["source_commit"]
+        current=git("rev-parse","HEAD")
+        need(re.fullmatch("[0-9a-f]{40}",source),"cache source identity")
+        subprocess.run(["git","-C",str(ROOT),"merge-base","--is-ancestor",source,current],check=True,capture_output=True)
+        need(not git("status","--porcelain","--",str(FOLDER),"automation/quest_delivery.py","automation/recovery/chunks"),"uncommitted source change")
+        need(payload["pins"]==cache_pins(source)==cache_pins(current),"catalogue/replay dependencies changed")
+        need(set(payload["state"])==set(arcs) and strings(payload["seen_events"]) and day_of(payload["checkpoint"])==payload["clock"],"cache shape")
+        scope(payload["area"])
+        # Verify no prior immutable original changed or disappeared. New files
+        # are replayed from the exact cached checkpoint, not from a guessed day.
+        changes=git("diff","--name-status","--no-renames",source,"--","automation/recovery/chunks")
+        need(all(line.split("\t",1)[0]=="A" for line in changes.splitlines()),"immutable prefix changed")
+        return payload
+    except (OSError,KeyError,TypeError,ValueError,subprocess.CalledProcessError):
+        return None
+
+
+def evaluate(use_cache=False, write_cache=False):
     arcs, hooks, edges = catalogue()
     state = {arc: fresh() for arc in arcs}
     base = jsonfile(FOLDER / "baseline.json")
     clock, area = base["day"], scope(base)
     checkpoint = jsonfile(base["anchor"])["destination_checkpoint"]
     need(clock == day_of(checkpoint), "wrong initial clock")
-    for row in sorted(base["records"], key=lambda r: r["day"]):
-        event_source(row["source"])
-        need(row["arc"] in state and row["day"] <= clock, "invalid historical snapshot")
-        update(state[row["arc"]], row["outcome"], row["source"], row["day"], "verified opening inventory")
-    seen_events = set()
-    for entry in suffix(base, checkpoint):
+    cached=reusable_cache(arcs) if use_cache else None
+    if cached:
+        state,area,clock,checkpoint=cached["state"],cached["area"],cached["clock"],cached["checkpoint"]
+        seen_events=set(cached["seen_events"])
+        entries=suffix(base,checkpoint,since_commit=cached["source_commit"])
+    else:
+        for row in sorted(base["records"], key=lambda r: r["day"]):
+            event_source(row["source"])
+            need(row["arc"] in state and row["day"] <= clock, "invalid historical snapshot")
+            update(state[row["arc"]], row["outcome"], row["source"], row["day"], "verified opening inventory")
+        seen_events=set()
+        entries=suffix(base,checkpoint)
+    for entry in entries:
         rid = entry["request_id"]
         try:
             eids = [e["event_id"] for e in entry["events"]]
@@ -304,6 +348,10 @@ def evaluate():
         except (KeyError, TypeError, ValueError) as exc:
             raise ValueError(f"{rid}: {exc}; repair from accepted evidence") from exc
         checkpoint = entry["destination_checkpoint"]
+    if write_cache:
+        ref=git("rev-parse","HEAD")
+        payload=dict(source_commit=ref,pins=cache_pins(ref),state=state,area=area,clock=clock,checkpoint=checkpoint,seen_events=sorted(seen_events))
+        (ROOT/CACHE_PATH).write_text(json.dumps(dict(schema_version=1,payload=payload,digest=cache_digest(payload)),indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
     return arcs, hooks, edges, state, area, clock, checkpoint
 
 
@@ -355,8 +403,14 @@ def main():
     parser.add_argument("--write", action="store_true", help="refresh the compact current-region file")
     parser.add_argument("--actions", action="store_true", help="annotate diagnostic thresholds in GitHub Actions")
     parser.add_argument("--report", action="store_true", help="include the full private arc-by-arc tracking record")
+    parser.add_argument("--incremental",action="store_true",help="reuse an exact verified immutable-prefix cache; full replay on invalidation")
+    parser.add_argument("--verify-cache",action="store_true",help="compare incremental and full replay results without treating the cache as canon")
     args = parser.parse_args()
-    arcs, hooks, edges, state, area, clock, checkpoint = evaluate()
+    if args.verify_cache:
+        full=evaluate()
+        incremental=evaluate(use_cache=True)
+        need(cache_digest(full)==cache_digest(incremental),"incremental/full quest delivery mismatch")
+    arcs, hooks, edges, state, area, clock, checkpoint = evaluate(use_cache=args.incremental,write_cache=args.write)
     result = packet(arcs, hooks, edges, state, area, clock, checkpoint)
     if args.write:
         PACKET.write_text(result)

@@ -25,9 +25,9 @@ jobs:
       - name: Exercise synthetic delivery transitions
         run: python3 -m unittest automation.test_quest_delivery -v
       - name: Replay accepted evidence and check coverage
-        run: python3 -m automation.quest_delivery --write --actions --report
+        run: python3 -m automation.quest_delivery --incremental --write --actions --report
       - name: Summarize the current region for the quest worker
         run: cat runtime/QUEST_DELIVERY.md >> "$GITHUB_STEP_SUMMARY"
       - name: Publish the derived queue if the checked main head is still current
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: python3 automation/publish_generated.py runtime/QUEST_DELIVERY.md
+        run: python3 automation/publish_generated.py runtime/QUEST_DELIVERY.md runtime/QUEST_DELIVERY_CACHE.json
