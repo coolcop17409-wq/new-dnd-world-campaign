@@ -5,10 +5,127 @@
   "mode": "manual",
   "pr_number": 62,
   "request_sha": "e4f206c85b649e656cafa31f0701df30245cca97",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "pr62-b116a206-f402-11f1-903c-658150ff22e3",
   "started_at": "2026-12-09T19:00:38Z",
-  "claim_expires_at": "2026-12-09T19:28:00Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-09T19:02:30Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-09T19:02:30Z",
+  "tested_sha": "48bd088aea74b27f07b7e6554eae4c56280cff92",
+  "summary": "Verified bounded shops pass through Day462 11:00. No elapsed due reviews, new accepted market commitments or pending shops queue work. No turnover, dice, stock, price, custody, gameplay or owner changes needed. Existing conditional contacts and consumer handoffs retained.",
+  "phase_commits": {
+    "claim": "73ac5040e53269536b341a8e1f50ae7e30c591fa"
+  },
+  "validation": {
+    "same_repository_draft_main_marker_only": true,
+    "request_pin": "e4f206c85b649e656cafa31f0701df30245cca97",
+    "definition_pin": "a76f77750b5645a6a188800af1996fe3b80aea7e",
+    "marker_pin": "c6e5f7bb98ab0373f97e8149d88cd7d68b9aadab",
+    "profile_pin": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_gate": true,
+    "writer": "IDLE throughout; no owner batch required",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_projection": 0,
+    "market_events": 693,
+    "dealers": 199,
+    "stock_lots": 188,
+    "due_reviews": 0,
+    "earliest_next_day": 463,
+    "shops_handoff": "HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001 terminal complete, preserved",
+    "recovery_since_last_market": "No immutable original changes since18fed2635ac0c4bfb237862e51eca2e66713501e",
+    "market_delta": "Since verified813659e14cf43f004d090af42040251943795b52 only ADMIN-MARKET-D462-20261207-01 administrative status text changed; no stock/dealer/rule/template/candidate changes",
+    "commitments": "Existing fulfilled D353/D416 commission evidence preserved, no duplicate deposits/balances/delivery or new firm order; pending consumer tokens not equated to new fulfillment",
+    "atlas": "v70 city atlas observed; regional coverage throughD454 and current actual unarrived homeward scene preserved; no new market access or arrival inferred"
+  },
+  "commands": [
+    {
+      "command": "python3 automation/magic_shop_review_queue.py --campaign-day 462",
+      "result": "PASS due_count0; preview only"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope shops --phase final",
+      "result": "PASS no findings"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain shops",
+      "result": "PASS; actual source-pinned shops receipt rechecked against remote main before publication"
+    },
+    {
+      "command": "python3 -m unittest automation.test_estate_ledger.EstateLedgerScenarioTests.test_magic_shop_review_queue_uses_confirmed_day_without_resolving_turnover -v",
+      "result": "1 relevant queue regression passed; no estate replay"
+    },
+    {
+      "command": "inline CSV uniqueness/date assertions and git historical source comparison",
+      "result": "693 unique event IDs; earliest next due463; originals unchanged since prior market source"
+    }
+  ],
+  "source_pins": {
+    "automation/domain_watermarks.py": "608c545c18652d42f638c9963a0b8bf630784ad3",
+    "automation/jobs/domain-validation.json": "18cd5a6ef9a78cd88a30a7a1e0fe72af9e854b9f",
+    "automation/magic_shop_review_queue.py": "65298ba131f38127defd0a99453a752799057637",
+    "automation/sync_validate.py": "87686a80b529284ccf4d59331286996d70541893",
+    "campaign/continuity/rules-adjudication-integrity.md": "a5f68ad29743c30f2e23dc9cf7912d640468a5fe",
+    "campaign/continuity/rules-combat-recovery.md": "c6706c269f072229f383be39a61cf5244322a70a",
+    "campaign/continuity/rules-dm-procedures.md": "db690c3cfa61b3222a5e879b8c8a60f223ccc335",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaign/continuity/rules-quest-design.md": "5e5ba2d58a6fa6b5089d77d65737e214423ecd85",
+    "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
+    "campaign/continuity/rules.md": "8d695de1c085ccfcc1376206ba9e439e23d6e0a8",
+    "campaigns/instance-registry.json": "1278635727c1e00435f34113e5cda0891798ca47",
+    "campaigns/valenthia/atlas-discovery.json": "1c103fb32de67d6f95dd88619d5fb3bc374100fc",
+    "campaigns/valenthia/character-overrides.json": "c15753399e7c5dbc82a82a7fffa5304b69ef32b6",
+    "campaigns/valenthia/experience.json": "ed4bb836183ccc75ab08b42195a8ea66fe2267c7",
+    "campaigns/valenthia/profile.json": "3684026169db00997d665c5ff459a34f95464afe",
+    "campaigns/valenthia/ruleset.json": "ca969553ad4d81b0358d69abd82a1345ecb5e88f",
+    "content/adventure-templates/index.json": "df852a1625dd6e147536fbd87c0fcef4839ff8f9",
+    "engine/actions.js": "b83afadb6e7fe538357183f44844750461a75226",
+    "engine/instances.js": "1cbc5d09d4ef7c20e953ab9f2bbbfd029fbc5d7b",
+    "engine/mechanics.js": "a21abb76e8ab71fdfe6f109e8cc895a2ead195bf",
+    "engine/player-view.js": "21b4a1070cd8178d83e3d5d83ebba734ac230b8e",
+    "engine/ruleset-loader.js": "f4eace147864272416f5f0529aa3cd40ae24d0f5",
+    "rulesets/README.md": "e1c7b2b70d52f94f066b65e749d0aa0e237000a4",
+    "rulesets/dnd5e-2014/base.json": "cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d",
+    "rulesets/examples/same-world-standard-2014.json": "a71124e280dd5a545cfb94173b24ab9b9365c551",
+    "rulesets/examples/standard-2014.json": "80cb4aa5a76e2bbedcdef3530e98c523cd4c8711",
+    "rulesets/homebrew/economic-policy/module.json": "4b60834f4f4510d1afb40c79722581f850a21a26",
+    "rulesets/homebrew/item-recharge/module.json": "8cc662114c4e9d65ad7a808f56bdecdb7f853750",
+    "rulesets/homebrew/martial-points/exploits.json": "e5d200736c52928c814b4666520482aecbffdd8f",
+    "rulesets/homebrew/martial-points/module.json": "d88e43075c067ce719484f299d62b87a0914104d",
+    "rulesets/homebrew/rage-duration/module.json": "2e54b2c47b81591cc7d4d4f7936d50e38aca7b00",
+    "rulesets/homebrew/revival/module.json": "b0b6d1ff5b651a85e9f489f5e3c190d5bb0a0962",
+    "rulesets/homebrew/solo-procedures/module.json": "df2e646216f170107e627de4c7c0be364a88679d",
+    "rulesets/homebrew/travel-encounters/module.json": "3f90737ca02b1ecbd577bb997d974b95d2205f6d",
+    "rulesets/homebrew/weighted-resting/module.json": "e67808b043a47637a4344695d2747db17dd5542e",
+    "rulesets/portable-adjudication.md": "b307c21d04eaac5c0f7ca98d628ee882e4a2921f",
+    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "trackers/csv/magic-shops/events.csv": "da8fba939bda20a38803f8722a1460139f897b51",
+    "trackers/csv/magic-shops/restock-candidates.csv": "b8addb036484432a00af18cf78a2ab69d04af3ec",
+    "trackers/csv/magic-shops/rules.csv": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
+    "trackers/csv/magic-shops/v-design-references.csv": "1a25be6b55321d2546e1a44da8a753bc689f20e0",
+    "world/baselines/README.md": "482ca11a2229f5aebc46bafed1c3eb5cc63b38ee",
+    "world/baselines/new-unnamed-world-v1.json": "b638b537774f92b10381bdca3dc2b4eded52e9b9",
+    "world/economy-models/grain-into-gold-inspired-v1.json": "87973df15712ea6469116ae2894155ad3590004f",
+    "world/setting-rules/new-unnamed-world.json": "661324034b5e24fc31fdbc44810c6bcb268422eb"
+  },
+  "owner_refs": [
+    "trackers/csv/magic-shops/rules.csv",
+    "trackers/csv/magic-shops/dealers.csv",
+    "trackers/csv/magic-shops/stock.csv",
+    "trackers/csv/magic-shops/events.csv",
+    "trackers/csv/magic-shops/templates.csv",
+    "trackers/csv/magic-shops/restock-candidates.csv"
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Actual accepted market inquiry/commitment/source change or campaign Day463 due reviews; future time not advanced.",
+  "limitations": [
+    "Existing private/live-DM and historical consumer tokens retained unless matching evidence independently closes their exact leg; no claim every historical handoff is closed.",
+    "Source catalogue and candidate pool reused unchanged, not newly researched or expanded.",
+    "Historical migration evidence remains outside this bounded market validation."
+  ]
 }

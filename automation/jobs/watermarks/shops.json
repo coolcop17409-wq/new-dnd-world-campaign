@@ -2,7 +2,7 @@
   "schema_version": 1,
   "domain": "shops",
   "status": "PASS",
-  "validated_commit": "4c52af19ad133270920c57c6b2d00ea957322f74",
+  "validated_commit": "48bd088aea74b27f07b7e6554eae4c56280cff92",
   "covered_request": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
   "source_pins": {
     "automation/domain_watermarks.py": "608c545c18652d42f638c9963a0b8bf630784ad3",
@@ -50,7 +50,7 @@
     "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
     "trackers/csv/magic-shops/v-design-references.csv": "1a25be6b55321d2546e1a44da8a753bc689f20e0",
     "world/baselines/README.md": "482ca11a2229f5aebc46bafed1c3eb5cc63b38ee",
-    "world/baselines/new-unnamed-world-v1.json": "57f177c7c7ad78a6d635e775c45c789161c693a4",
+    "world/baselines/new-unnamed-world-v1.json": "b638b537774f92b10381bdca3dc2b4eded52e9b9",
     "world/economy-models/grain-into-gold-inspired-v1.json": "87973df15712ea6469116ae2894155ad3590004f",
     "world/setting-rules/new-unnamed-world.json": "661324034b5e24fc31fdbc44810c6bcb268422eb"
   },
