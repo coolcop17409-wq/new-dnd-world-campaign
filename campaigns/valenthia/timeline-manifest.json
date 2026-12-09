@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "campaign_id": "valenthia",
+  "shared_read_only": [
+    "world/",
+    "content/adventure-patterns.md",
+    "engine/mechanics.js"
+  ],
+  "mixed_source_policy": "Existing world/politics contains dated Valenthia evidence; use established general canon only for another timeline. Do not inherit current events, NPC relationships, or property by directory alone.",
+  "instance_owners": [
+    "campaigns/valenthia/live/",
+    "automation/recovery/chunks/",
+    "campaign/continuity/",
+    "data/npcs/",
+    "data/characters/",
+    "data/estate/",
+    "trackers/csv/",
+    "prep/dm-only/"
+  ],
+  "instance_preparation": [
+    "prep/dm-only/world-development/",
+    "prep/dm-only/quest-delivery/"
+  ],
+  "source_policy": "Source-backed compatibility paths remain unchanged. A separate campaign must supply disjoint live, original and mutable owner routes and its own exact baseline/profile.",
+  "no_gameplay": true
+}
