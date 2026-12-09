@@ -4,6 +4,9 @@
 
 This is a storage optimization only, never permission for another player action, RNG, resource expense, NPC outcome or game-time passage. Immutable GitHub files are public repository records (DM labels restrict in-game revelation, not access).
 
+## Production runtime writer (activation-gated)
+If engine/activation.json says active, the per-response original below is saved in the same guarded commit as campaigns/valenthia/live/current.json through engine/LIVE_RUNTIME.md and the pinned connector. The original format, exact dice gate, immutable path, boundary digest, bridge and existing verified owner projection remain binding. The old create_file-only path below is legacy fallback only when active runtime is disabled through verified rollback. No direct create_file gameplay writes while active.
+
 ## Per-response fast path after a verified v2 cutover
 
 1. Resolve the live turn from verified rules, actual executed dice and independent NPC agency. Preserve the exact original accepted-play event envelope, including `request_id`, `base_commit`, checkpoints, `source_evidence`, `pending_action`, dependencies, and every event's before/after/owner-path fields. Validate using `automation.recovery_chunks.chunk_content` and `automation.recovery_journal.check`.

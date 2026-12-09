@@ -2,6 +2,9 @@
 
 Owner authorization, 2026-11-21: automatically hand off already accepted play at natural sync boundaries; no repeated player prompt. This lane records existing outcomes, never creates gameplay. The background worker may apply supported accepted changes to main through guarded commits, but must not merge a PR. Repair proposals retain their separate no-auto-apply rules.
 
+## Active Runtime v2 projection (mode-gated)
+When engine/activation.json is active, the live writer atomically saves the original and current.json. This lane projects exact accepted outcomes into the existing owners; it does not determine the current playable pause. Use engine/LIVE_RUNTIME.md, exact runtime_turns, the source-verified Day462 cutoff anchor in engine/legacy-cutoff.json, and existing verification/claim procedures. The manual reconciliation receipt is an actual completed predecessor, not a fabricated prior PR. Use engine/project-characters.py for supported candidate legs, then validate with existing owner replay. Preserve unhandled source-specific legs. Do not write current.json. Existing older immutable transports remain unchanged.
+
 ## Chunk-mode input (when mode.json says chunked)
 
 The live DM records individual immutable accepted-play chunks and an ordered, checksum-verified boundary manifest per `automation/recovery/CHUNKS.md`. The independent chunk-bridge workflow creates a legacy-compatible `active.json` **only at that boundary** and directly submits the exact `[CAMPAIGN-SYNC]` transport to the same background worker using trusted `automation.auto_sync_submit.submit`. Don't ask the live DM to batch historical files or merge PRs. An incomplete/unsynced legacy journal blocks the bridge. The worker's existing owner/checkpoint-last and verified-only cleanup applies unchanged.
