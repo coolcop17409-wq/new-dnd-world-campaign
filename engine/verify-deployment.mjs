@@ -1,0 +1,40 @@
+import {readFileSync} from "node:fs";
+import {execFileSync} from "node:child_process";
+import {createHash} from "node:crypto";
+const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
+const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),P=load("production.js")(R,S,A,W);
+const req=(x,m)=>{if(!x)throw Error(m)},git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
+const treeAt=ref=>Object.fromEntries(git("ls-tree","-r","-z",ref).split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]}));
+const act=j(P.activationPath),head=j(P.headPath),history=j(P.historyPath),tree=treeAt("HEAD");
+if(act.mode==="fixture"){console.log("DEPLOYMENT_FIXTURE_ISOLATED");process.exit(0)}
+req(["shadow","active"].includes(act.mode),"Unexpected deployment mode");
+const cfg=act.mode==="active"?act:act.production_candidate;
+req(cfg.entrypoint===P.headPath&&cfg.history_blob===tree[P.historyPath],"Deployment/history identity mismatch");
+const bundle=git("show",cfg.connector_bundle_ref+":engine/connector-bundle.js");
+const blob=createHash("sha1").update("blob "+Buffer.byteLength(bundle)+"\0").update(bundle).digest("hex");
+req(blob===cfg.connector_bundle_blob&&tree["engine/connector-bundle.js"]===blob,"Trusted connector blob differs from deployed code");
+P.validateHead(head);P.validateHistory(history,head);
+const owner=read("campaign/continuity/campaign-state.md").match(/CURRENT EXACT PLAYED CHECKPOINT — (\S+); latest event (\S+)\./);
+req(owner,"Missing owner coverage checkpoint");
+const route=P.route(head,tree,owner[1]);
+const baselineTree=treeAt(head.baseline_commit);
+const originals=Object.entries(baselineTree).filter(([p])=>/^automation\/recovery\/chunks\/.*\.json$/.test(p));
+req(originals.length===history.recovery.count&&originals.every(([p,sha])=>tree[p]===sha),"Historical originals changed");
+for(const t of head.turns){
+ req(tree[t.path]===t.blob,"Live original blob mismatch");
+ const e=j(t.path);
+ req(e.runtime_v2?.fixture!==true&&P.hash(e)===t.digest&&e.request_id===t.request_id&&e.source_checkpoint===t.source_checkpoint&&e.destination_checkpoint===t.destination_checkpoint&&R.equal(e.events.map(x=>x.event_id),t.event_ids),"Live original/projection proof mismatch");
+}
+if(head.revision===0){
+ req(owner[1]===head.checkpoint&&owner[2]===head.last_event_id&&route.pending_count===0,"Migration changed accepted pause");
+ req(R.checkPins(head.baseline_sources,tree).ok&&R.checkPins(head.scheme_pins,tree).ok,"Migration sources changed");
+ const dashboard=j("dashboard/dashboard.json");
+ const ids={Valenthia:"v",Cirren:"cirren",Fenar:"fenar"};for(const row of dashboard.party){const a=head.state.actors[ids[row.name]];req(a.hp.current===Number(row.hp)&&a.hp.max===Number(row.max_hp)&&a.ac===Number(row.ac)&&a.purse_cp===row.purse_cp,"Party projection mismatch")}
+ req(head.state.supplies.ration_days===12&&head.state.supplies.feed_days===16&&head.state.combat===null&&head.state.clock.day===462&&head.state.clock.minute===660,"Baseline tactical/time counters changed");
+ req(j("automation/recovery/active.json").entries.length===0&&read("campaign/continuity/readme.md").includes("CAMPAIGN_WRITER | state=IDLE"),"Migration writer not idle");
+}
+for(const lane of ["atlas","estates","quests","shops","maintenance"]){const text=read("automation/jobs/definitions/"+lane+".md");req(text.includes("RUNTIME_V2_PROJECTION")&&text.includes("current.json")&&text.includes("Never overwrite"),"Missing job route "+lane)}
+for(const p of ["README.md","AGENTS.md","campaign/continuity/readme.md","runtime/LIVE_DM_FAST_PATH.md","automation/recovery/CHUNKS.md","automation/handoffs/play-sync/README.md","migration/ONGOING_UPDATE_PROTOCOL.md"]){req(read(p).includes("engine/LIVE_RUNTIME.md"),"Missing active routing "+p)}
+req(j("automation/jobs/config.json").production_enabled===true&&Object.values(j("automation/jobs/config.json").jobs).every(x=>x.enabled),"Existing job disabled");
+if(act.mode==="active")req(act.new_event_writes_on_main===true&&head.mode==="active"&&act.deployment_gates&&Object.values(act.deployment_gates).every(x=>x===true),"Production gate not satisfied");
+console.log("PRODUCTION_DEPLOYMENT "+JSON.stringify({status:"PASS",mode:act.mode,checkpoint:head.checkpoint,revision:head.revision,owner_checkpoint:owner[1],pending:route.pending_count,historical_originals:originals.length,live_originals:head.turns.length,job_lanes:5,connector_blob:blob,gameplay_advanced:false}));

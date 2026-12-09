@@ -2,9 +2,9 @@ name: Runtime v2 shadow regression
 on:
   push:
     branches: [main, 'runtime-v2/**']
-    paths: ['engine/**', 'campaigns/**', 'content/**', 'assets/atlas-locators.tsv', '.github/workflows/runtime-v2.yml']
+    paths: ['engine/**', 'campaigns/**', '!campaigns/valenthia/live/current.json', 'content/**', 'assets/atlas-locators.tsv', '.github/workflows/runtime-v2.yml']
   pull_request:
-    paths: ['engine/**', 'campaigns/**', 'content/**', 'assets/atlas-locators.tsv', '.github/workflows/runtime-v2.yml']
+    paths: ['engine/**', 'campaigns/**', '!campaigns/valenthia/live/current.json', 'content/**', 'assets/atlas-locators.tsv', '.github/workflows/runtime-v2.yml']
   workflow_dispatch:
 permissions:
   contents: read

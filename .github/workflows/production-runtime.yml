@@ -2,7 +2,7 @@ name: Production runtime migration validation
 on:
   push:
     branches: [main, 'runtime-v2/production-fixture-*']
-    paths: ['engine/**','campaigns/valenthia/live/**','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
+    paths: ['engine/**','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -34,6 +34,8 @@ jobs:
           if test -f reports/runtime-v2/production/fixture-entry.json; then
             python3 engine/test-project-characters.py
           fi
+      - name: Verify gated production deployment and all five job routes
+        run: node engine/verify-deployment.mjs
       - name: Verify existing legacy transport regressions
         run: python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q
       - name: Preserve exact baseline and fixture reports
