@@ -1,4 +1,4 @@
-(function createProduction(R,S,A,W,profile,N,rules){
+(function createProduction(R,S,A,W,profile,N,rules,Actions){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -205,6 +205,7 @@
     const evidence=checkOriginal(entry,head,history,base,tree),v=entry.runtime_v2;
     req(obj(v)&&v.schema_version===1&&v.expected_revision===head.revision&&v.predecessor===head.last_event_id&&obj(v.clock)&&Array.isArray(v.operations)&&Array.isArray(v.dispositions)&&Array.isArray(v.roll_uses),"Missing runtime transaction or stale revision");
     if(context.effective_ruleset)req(eq(v.ruleset,context.effective_ruleset),"Effective rule version mismatch");
+    if(v.action_plan!==undefined){req(Actions,"Executable action verifier unavailable");Actions.verify(head,entry,tree)}
     checkTime(entry.destination_checkpoint,v.clock);
     req(v.player_decision&&["explicit","standing","none","correction"].includes(v.player_decision.kind)&&txt(v.player_decision.evidence),"Missing player authority evidence");
     const uses=new Set();for(const r of v.roll_uses){req(obj(r)&&evidence.rolls.has(r.ref)&&!uses.has(r.ref)&&evidence.events.has(r.event_id)&&txt(r.calculation)&&txt(r.rule_source),"Raw roll must be accounted exactly once");uses.add(r.ref)}req(uses.size===evidence.rolls.size,"Unaccounted executed dice");
