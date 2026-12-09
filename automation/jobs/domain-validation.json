@@ -156,6 +156,12 @@
     "automation/jobs/domain-validation.json",
     "automation/domain_watermarks.py",
     "campaigns/valenthia/profile.json",
-    "campaign/continuity/rules*.md"
+    "campaign/continuity/rules*.md",
+    "rulesets/**",
+    "world/setting-rules/**",
+    "campaigns/valenthia/ruleset.json",
+    "campaigns/valenthia/character-overrides.json",
+    "engine/ruleset-loader.js",
+    "engine/mechanics.js"
   ]
 }

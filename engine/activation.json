@@ -39,8 +39,8 @@
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
   },
-  "connector_bundle_ref": "83acc81e254bfb92fce16d68c0220b9395dcf4e7",
-  "connector_bundle_blob": "9aa4e810ffde5ded347dd1938d5fc112a3ce6556",
+  "connector_bundle_ref": "7be5a1378360597cd24ade911738f98eebc9b162",
+  "connector_bundle_blob": "1087c1a8549631b67bb8301788a69e212bf4c9ae",
   "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "deployment_scope": "source_backed_operational_runtime",
   "deployment_gates": {
@@ -58,10 +58,27 @@
   "legacy_exhaustive_gates_note": "Historical exhaustive-automation goals are preserved separately; false values are not claimed verified. Active source-backed deployment uses existing authoritative domain records and source-grounded DM adjudication rather than requiring exhaustive historical normalization or a calculator for every rule. No real accepted main turn has been played or tested.",
   "first_actual_main_turn": "not_played; no synthetic main event",
   "profile_path": "campaigns/valenthia/profile.json",
-  "profile_blob": "12bf7e47d3ef5678ec1bf3889d5f82364d5261c8",
-  "runtime_interface": "hot_v3_world",
-  "refinement_note": "Partitioned recovery index, incremental quest watchdog, conditional world interfaces and explicit mechanics. Main current state remains unchanged. Real live turn and downstream projection gates remain open.",
+  "profile_blob": "e65caca339086c5169801457e7f4e975d8b4e85f",
+  "runtime_interface": "hot_v4_ruleset",
+  "refinement_note": "Explicit selected 2014 core, world canon, eight optional modules, per-actor overrides and canonical martial catalogue; guarded exact ruleset source selection and reproducible connector. No game time or accepted state changed; real main-turn/downstream parity still unobserved.",
   "recovery_partition_index": true,
   "history_compaction_enabled": false,
-  "history_compaction_gate": "Exact synthetic compact/hydrate and continuation tests plus first actual downstream owner projection and consumer parity review before enabling physical compaction on main; no eligible real pages at current revision."
+  "history_compaction_gate": "Exact synthetic compact/hydrate and continuation tests plus first actual downstream owner projection and consumer parity review before enabling physical compaction on main; no eligible real pages at current revision.",
+  "ruleset_path": "campaigns/valenthia/ruleset.json",
+  "ruleset_id": "valenthia-2014-homebrew",
+  "ruleset_pins": {
+    "campaigns/valenthia/character-overrides.json": "c15753399e7c5dbc82a82a7fffa5304b69ef32b6",
+    "campaigns/valenthia/ruleset.json": "ca969553ad4d81b0358d69abd82a1345ecb5e88f",
+    "rulesets/dnd5e-2014/base.json": "cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d",
+    "rulesets/homebrew/economic-policy/module.json": "4b60834f4f4510d1afb40c79722581f850a21a26",
+    "rulesets/homebrew/item-recharge/module.json": "8cc662114c4e9d65ad7a808f56bdecdb7f853750",
+    "rulesets/homebrew/martial-points/exploits.json": "e5d200736c52928c814b4666520482aecbffdd8f",
+    "rulesets/homebrew/martial-points/module.json": "d88e43075c067ce719484f299d62b87a0914104d",
+    "rulesets/homebrew/rage-duration/module.json": "2e54b2c47b81591cc7d4d4f7936d50e38aca7b00",
+    "rulesets/homebrew/revival/module.json": "b0b6d1ff5b651a85e9f489f5e3c190d5bb0a0962",
+    "rulesets/homebrew/solo-procedures/module.json": "df2e646216f170107e627de4c7c0be364a88679d",
+    "rulesets/homebrew/travel-encounters/module.json": "3f90737ca02b1ecbd577bb997d974b95d2205f6d",
+    "rulesets/homebrew/weighted-resting/module.json": "e67808b043a47637a4344695d2747db17dd5542e",
+    "world/setting-rules/new-unnamed-world.json": "661324034b5e24fc31fdbc44810c6bcb268422eb"
+  }
 }

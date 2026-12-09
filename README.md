@@ -33,3 +33,6 @@ Use activation-pinned openHot / composeTurn / commitTurnHot in engine/LIVE_RUNTI
 
 ### Current v3 interface
 The active bundle also exposes source-pinned world-development catalogues, explicit mechanics helpers, ordinary causal news, recovery partition integrity and guarded history compaction. See engine/LIVE_RUNTIME.md; older migration/fixture instructions are historical only. The current profile and timeline manifest separate shared setting references from instance-specific state. No second live campaign or physical main compaction is implied.
+
+### Explicit ruleset selection — OOC-RULESET-ISOLATION-20261208-001
+The active profile selects [Valenthia's ruleset](campaigns/valenthia/ruleset.json), with a separate 2014 core, shared world canon, optional homebrew modules and this instance's character overrides. [Ruleset architecture](rulesets/README.md). Use the activation-pinned connector's ruleset()/mechanics; never infer homebrew from another campaign's profile. Existing current state and original accepted history remain untouched. Reusable rules do not confer V's lineage, current resources, tactical permissions, property or plot. No unapproved mechanical change.

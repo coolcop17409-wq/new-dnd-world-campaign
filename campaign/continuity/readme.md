@@ -34,3 +34,6 @@ Published master through Day 454; derivative publication is blocked on missing L
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
 CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-P0-PR53-20261208 | released_UTC=2026-12-08T22:22:47Z | recovery=automation/jobs/results/JOB-MANUAL-INTEGRATED-P0-D462-20261208-01.json
+
+## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
+The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.

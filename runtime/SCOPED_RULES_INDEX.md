@@ -21,3 +21,6 @@ All detailed RULES remain authoritative in their existing owning files. The head
 | Routine market inquiry vs purchase | `rules-dm-procedures.md` → `## Fast magic-item inquiry`; actual shop tables only at genuine locale inquiry |
 
 Prioritize exact newer player rulings and event corrections over any general rule excerpt. Cache source + section during the scene; reopen only if a material discrepancy or new mechanic arises.
+
+## Selected modules — OOC-RULESET-ISOLATION-20261208-001
+Use the exact active ruleset receipt and `runtime.mechanics.rules` for selected parameters. Scoped detail: weighted-resting/revival/rage-duration/item-recharge modules → rules-combat-recovery.md; martial-points → shared exploits.json plus approved detailed sections; travel-encounters → rules-travel-communication.md and existing dynamic generator; economy/solo-procedures → existing owning procedure only; world setting → world/setting-rules/ and source politics; character exceptions → this campaign's character-overrides.json and actual owner. Standard campaign selection does not inherit these modules or specific permissions. Do not treat configuration as evidence of completed rest or spend.
