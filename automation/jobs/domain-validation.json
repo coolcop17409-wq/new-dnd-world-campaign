@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "domains": {
+    "continuity": {
+      "selectors": [
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "automation/recovery/active.json"
+      ],
+      "validators": [
+        [
+          "python3",
+          "-m",
+          "automation.sync_validate",
+          "--scope",
+          "checkpoint",
+          "--phase",
+          "final"
+        ]
+      ],
+      "dependency_selectors": [
+        "automation/sync_validate.py",
+        "automation/build_play_packet.py"
+      ]
+    },
+    "characters": {
+      "selectors": [
+        "data/characters/**",
+        "trackers/csv/v/**",
+        "trackers/csv/cirren/**",
+        "trackers/csv/fenar/**",
+        "campaign/continuity/inventory.md"
+      ],
+      "validators": [
+        [
+          "python3",
+          "-m",
+          "automation.sync_validate",
+          "--scope",
+          "characters",
+          "--phase",
+          "owners"
+        ]
+      ],
+      "dependency_selectors": [
+        "automation/sync_validate.py",
+        "automation/build_dashboard.py",
+        "automation/tracker_validate.py",
+        "engine/project-characters.py"
+      ]
+    },
+    "npcs": {
+      "selectors": [
+        "data/npcs/**",
+        "prep/dm-only/npcs/**",
+        "campaign/continuity/npcs*.md",
+        "runtime/NPC_ACTIVE.md",
+        "runtime/SCENE_CACHE.md"
+      ],
+      "validators": [
+        [
+          "python3",
+          "-m",
+          "automation.build_npc_active",
+          "--check"
+        ]
+      ],
+      "dependency_selectors": [
+        "automation/build_npc_active.py",
+        "automation/npc_scheme_review.py"
+      ]
+    },
+    "quests": {
+      "selectors": [
+        "campaign/continuity/quests.md",
+        "prep/dm-only/**",
+        "runtime/QUEST_DELIVERY.md"
+      ],
+      "validators": [
+        [
+          "python3",
+          "-m",
+          "automation.quest_delivery"
+        ]
+      ],
+      "dependency_selectors": [
+        "automation/quest_delivery.py",
+        "automation/recovery_format.py"
+      ]
+    },
+    "estates": {
+      "selectors": [
+        "data/estate/**",
+        "trackers/csv/property/**"
+      ],
+      "validators": [
+        [
+          "python3",
+          "automation/blackthorn_operations.py"
+        ],
+        [
+          "python3",
+          "automation/estate_ledger.py"
+        ]
+      ],
+      "dependency_selectors": [
+        "automation/estate_ledger.py",
+        "automation/blackthorn*.py",
+        "automation/routine_accruals.py",
+        "reports/blackthorn-operations.json"
+      ]
+    },
+    "shops": {
+      "selectors": [
+        "trackers/csv/magic-shops/**"
+      ],
+      "validators": [
+        [
+          "python3",
+          "-m",
+          "automation.sync_validate",
+          "--scope",
+          "shops",
+          "--phase",
+          "final"
+        ]
+      ],
+      "dependency_selectors": [
+        "automation/sync_validate.py",
+        "automation/magic_shop_review_queue.py"
+      ]
+    },
+    "world_atlas": {
+      "selectors": [
+        "world/**",
+        "assets/**"
+      ],
+      "validators": [],
+      "dependency_selectors": []
+    },
+    "rules": {
+      "selectors": [
+        "campaign/continuity/rules*.md"
+      ],
+      "validators": [],
+      "dependency_selectors": []
+    }
+  },
+  "global_dependencies": [
+    "automation/jobs/domain-validation.json",
+    "automation/domain_watermarks.py",
+    "campaigns/valenthia/profile.json",
+    "campaign/continuity/rules*.md"
+  ]
+}
