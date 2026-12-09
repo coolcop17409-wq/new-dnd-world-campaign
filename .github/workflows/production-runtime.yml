@@ -1,0 +1,40 @@
+name: Production runtime migration validation
+on:
+  push:
+    branches: [main, 'runtime-v2/production-fixture-*']
+    paths: ['engine/**','campaigns/valenthia/live/**','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  production-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compile source-verified baseline candidate
+        if: ${{ hashFiles('campaigns/valenthia/live/current.json') == '' }}
+        run: node engine/compile-production.mjs
+      - name: Exercise production reducer and actual baseline
+        run: node engine/test-production.mjs
+      - name: Test original and projection against actual prior transport history
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if test -f reports/runtime-v2/production/fixture-entry.json; then
+            python3 engine/test-production-compat.py
+          fi
+      - name: Verify existing legacy transport regressions
+        run: python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q
+      - name: Preserve exact baseline and fixture reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-runtime-validation
+          path: reports/runtime-v2/production/
+          if-no-files-found: ignore
+          retention-days: 7
