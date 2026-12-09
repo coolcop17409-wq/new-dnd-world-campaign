@@ -1,0 +1,975 @@
+{
+  "schema_version": 2,
+  "city_id": "frostbound",
+  "city_name": "Frostbound",
+  "state": "Frostbound",
+  "region": "Arden",
+  "parent_world_name": "Frostbound",
+  "summary": "A steep-sided valley on northwestern Arden shelters Frostbound. Closely packed houses climb away from a lower gate where grain, timber and fodder can still move when the high tracks disappear under snow.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3dc7c6d5cf5471dc6a076e9cece634b92e6d064c81762f203c36bbd9120b07a1",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "high-hall",
+      "name": "High Hall",
+      "description": "The high spur holds the ceremonial hall, its own walled forecourt and sheltered service buildings.",
+      "polygon": [
+        [
+          699,
+          62
+        ],
+        [
+          840,
+          42
+        ],
+        [
+          862,
+          16
+        ],
+        [
+          958,
+          15
+        ],
+        [
+          1000,
+          36
+        ],
+        [
+          1038,
+          143
+        ],
+        [
+          1001,
+          214
+        ],
+        [
+          932,
+          262
+        ],
+        [
+          820,
+          285
+        ],
+        [
+          713,
+          233
+        ],
+        [
+          682,
+          172
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Skarven",
+      "anchor": [
+        868,
+        156
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "westfold",
+      "name": "Westfold",
+      "description": "Household courts and narrow roofed stores follow the bends of the western ridge.",
+      "polygon": [
+        [
+          217,
+          244
+        ],
+        [
+          289,
+          174
+        ],
+        [
+          450,
+          111
+        ],
+        [
+          488,
+          151
+        ],
+        [
+          475,
+          208
+        ],
+        [
+          554,
+          271
+        ],
+        [
+          602,
+          334
+        ],
+        [
+          508,
+          374
+        ],
+        [
+          433,
+          380
+        ],
+        [
+          332,
+          360
+        ],
+        [
+          227,
+          360
+        ],
+        [
+          198,
+          316
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        371,
+        252
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-east-eyrie",
+      "name": "The East Eyrie",
+      "description": "Hill families share a high enclosed terrace and a crowded route down to the town.",
+      "polygon": [
+        [
+          1095,
+          153
+        ],
+        [
+          1215,
+          183
+        ],
+        [
+          1303,
+          251
+        ],
+        [
+          1322,
+          298
+        ],
+        [
+          1286,
+          334
+        ],
+        [
+          1195,
+          348
+        ],
+        [
+          1095,
+          330
+        ],
+        [
+          1038,
+          279
+        ],
+        [
+          1043,
+          216
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1160,
+        255
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "watch-terrace",
+      "name": "Watch Terrace",
+      "description": "A public hall backs against the rock below the high spur and faces the route down to the market.",
+      "polygon": [
+        [
+          624,
+          327
+        ],
+        [
+          713,
+          302
+        ],
+        [
+          770,
+          292
+        ],
+        [
+          843,
+          307
+        ],
+        [
+          928,
+          322
+        ],
+        [
+          969,
+          365
+        ],
+        [
+          949,
+          426
+        ],
+        [
+          865,
+          460
+        ],
+        [
+          796,
+          441
+        ],
+        [
+          748,
+          413
+        ],
+        [
+          679,
+          411
+        ],
+        [
+          624,
+          381
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Ivrak",
+      "anchor": [
+        854,
+        380
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "windbreak-ward",
+      "name": "Windbreak Ward",
+      "description": "Old walls and short rows of houses catch the worst of the wind above the west workshops.",
+      "polygon": [
+        [
+          127,
+          373
+        ],
+        [
+          210,
+          354
+        ],
+        [
+          304,
+          376
+        ],
+        [
+          393,
+          380
+        ],
+        [
+          479,
+          400
+        ],
+        [
+          554,
+          387
+        ],
+        [
+          619,
+          378
+        ],
+        [
+          667,
+          424
+        ],
+        [
+          630,
+          454
+        ],
+        [
+          539,
+          473
+        ],
+        [
+          442,
+          494
+        ],
+        [
+          352,
+          479
+        ],
+        [
+          263,
+          459
+        ],
+        [
+          164,
+          431
+        ],
+        [
+          101,
+          440
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        397,
+        434
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "ironfold",
+      "name": "Ironfold",
+      "description": "Craft halls with broad roofs follow the town wall; sheds and quarriers’ houses fill the gaps.",
+      "polygon": [
+        [
+          57,
+          487
+        ],
+        [
+          152,
+          441
+        ],
+        [
+          247,
+          471
+        ],
+        [
+          332,
+          482
+        ],
+        [
+          352,
+          511
+        ],
+        [
+          303,
+          550
+        ],
+        [
+          214,
+          572
+        ],
+        [
+          111,
+          556
+        ],
+        [
+          54,
+          529
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        153,
+        503
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-trade-hollow",
+      "name": "The Trade Hollow",
+      "description": "The town’s broadest open square sits halfway between the freight gate and the high hall.",
+      "polygon": [
+        [
+          682,
+          426
+        ],
+        [
+          743,
+          423
+        ],
+        [
+          808,
+          461
+        ],
+        [
+          879,
+          487
+        ],
+        [
+          865,
+          541
+        ],
+        [
+          919,
+          565
+        ],
+        [
+          866,
+          613
+        ],
+        [
+          766,
+          630
+        ],
+        [
+          696,
+          612
+        ],
+        [
+          650,
+          568
+        ],
+        [
+          641,
+          511
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        747,
+        531
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "stream-ward",
+      "name": "Stream Ward",
+      "description": "Housing and merchant kitchens line the watercourse on both sides of a stone crossing.",
+      "polygon": [
+        [
+          974,
+          498
+        ],
+        [
+          1072,
+          469
+        ],
+        [
+          1175,
+          455
+        ],
+        [
+          1276,
+          473
+        ],
+        [
+          1366,
+          515
+        ],
+        [
+          1441,
+          509
+        ],
+        [
+          1485,
+          564
+        ],
+        [
+          1470,
+          627
+        ],
+        [
+          1385,
+          667
+        ],
+        [
+          1267,
+          701
+        ],
+        [
+          1163,
+          671
+        ],
+        [
+          1104,
+          634
+        ],
+        [
+          1008,
+          621
+        ],
+        [
+          954,
+          566
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1257,
+        584
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-stores",
+      "name": "Lower Stores",
+      "description": "Long store roofs and wind-sheltered yards serve the lower-valley supply traffic.",
+      "polygon": [
+        [
+          166,
+          689
+        ],
+        [
+          278,
+          645
+        ],
+        [
+          432,
+          634
+        ],
+        [
+          544,
+          629
+        ],
+        [
+          691,
+          643
+        ],
+        [
+          723,
+          673
+        ],
+        [
+          703,
+          759
+        ],
+        [
+          599,
+          793
+        ],
+        [
+          511,
+          808
+        ],
+        [
+          356,
+          792
+        ],
+        [
+          230,
+          768
+        ],
+        [
+          169,
+          732
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Theskar",
+      "anchor": [
+        537,
+        714
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "freightgate",
+      "name": "Freightgate",
+      "description": "Teamsters, lodgers and the gate watch share the lee of the lower wall.",
+      "polygon": [
+        [
+          719,
+          683
+        ],
+        [
+          805,
+          648
+        ],
+        [
+          926,
+          653
+        ],
+        [
+          997,
+          695
+        ],
+        [
+          1048,
+          759
+        ],
+        [
+          986,
+          809
+        ],
+        [
+          872,
+          820
+        ],
+        [
+          814,
+          846
+        ],
+        [
+          700,
+          854
+        ],
+        [
+          682,
+          829
+        ],
+        [
+          688,
+          781
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        804,
+        746
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "barley-terraces",
+      "name": "Barley Terraces",
+      "description": "The valley opens just enough for fenced plots, sheds and winter access tracks below the walls.",
+      "polygon": [
+        [
+          126,
+          858
+        ],
+        [
+          214,
+          826
+        ],
+        [
+          321,
+          830
+        ],
+        [
+          395,
+          850
+        ],
+        [
+          444,
+          839
+        ],
+        [
+          473,
+          868
+        ],
+        [
+          439,
+          931
+        ],
+        [
+          349,
+          948
+        ],
+        [
+          244,
+          929
+        ],
+        [
+          121,
+          909
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        305,
+        884
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "hunt-hall",
+      "name": "Hunt Hall",
+      "district": "high-hall",
+      "xy": [
+        883,
+        136
+      ],
+      "category": "Civic hall",
+      "description": "Assemblies gather beneath the long ridge of the roof above the town.",
+      "status": "design",
+      "zone": "high-hall",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "westfold-court",
+      "name": "Westfold Court",
+      "district": "westfold",
+      "xy": [
+        303,
+        305
+      ],
+      "category": "Courtyard",
+      "description": "Neighbors stack cleared snow away from the shared lane that passes the central hall.",
+      "status": "design",
+      "zone": "westfold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "eyrie-close",
+      "name": "Eyrie Close",
+      "district": "the-east-eyrie",
+      "xy": [
+        1201,
+        263
+      ],
+      "category": "Courtyard",
+      "description": "Guarded house fronts and a communal yard occupy a shelf in the rock.",
+      "status": "design",
+      "zone": "the-east-eyrie",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "keepers-muster-hall",
+      "name": "Keepers’ Muster Hall",
+      "district": "watch-terrace",
+      "xy": [
+        774,
+        349
+      ],
+      "category": "Public hall",
+      "description": "The town-side hall gives off-duty keepers and relief parties a gathering place.",
+      "status": "design",
+      "zone": "watch-terrace",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "shelter-stairs",
+      "name": "Shelter Stairs",
+      "district": "windbreak-ward",
+      "xy": [
+        410,
+        449
+      ],
+      "category": "Neighborhood",
+      "description": "The turn of the steps protects a small cluster of doorways from drifting snow.",
+      "status": "design",
+      "zone": "windbreak-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "sledge-iron-yard",
+      "name": "Sledge-Iron Yard",
+      "district": "ironfold",
+      "xy": [
+        200,
+        501
+      ],
+      "category": "Workshop",
+      "description": "Smiths set steel runners and repair battered hauling gear in the yard.",
+      "status": "design",
+      "zone": "ironfold",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "valley-measure",
+      "name": "Valley Measure",
+      "district": "the-trade-hollow",
+      "xy": [
+        762,
+        554
+      ],
+      "category": "Market",
+      "description": "An open place at the heart of the market gives grain sellers room to compare measures.",
+      "status": "design",
+      "zone": "the-trade-hollow",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "coldwater-bridge",
+      "name": "Coldwater Bridge",
+      "district": "stream-ward",
+      "xy": [
+        1218,
+        556
+      ],
+      "category": "Bridge",
+      "description": "A short stone span hangs above the narrow run of meltwater.",
+      "status": "design",
+      "zone": "stream-ward",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-covered-granary",
+      "name": "The Covered Granary",
+      "district": "lower-stores",
+      "xy": [
+        501,
+        732
+      ],
+      "category": "Warehouse",
+      "description": "Packers can unload from the yard along the full length of the grain shed.",
+      "status": "design",
+      "zone": "lower-stores",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "road-gate",
+      "name": "Road Gate",
+      "district": "freightgate",
+      "xy": [
+        756,
+        823
+      ],
+      "category": "Gate",
+      "description": "A pair of stone towers encloses the entrance from the lower-valley freight road.",
+      "status": "design",
+      "zone": "freightgate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "winter-furrows",
+      "name": "Winter Furrows",
+      "district": "barley-terraces",
+      "xy": [
+        214,
+        880
+      ],
+      "category": "Farmland",
+      "description": "Stone boundaries keep the strip plots distinct when the paths are covered in snow.",
+      "status": "design",
+      "zone": "barley-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hunt-forecourt",
+      "name": "Hunt Forecourt",
+      "district": "high-hall",
+      "xy": [
+        877,
+        200
+      ],
+      "category": "Courtyard",
+      "description": "The small enclosed forecourt gives households shelter while waiting to enter the hall.",
+      "status": "design",
+      "zone": "high-hall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-winter-exchange",
+      "name": "The Winter Exchange",
+      "district": "the-trade-hollow",
+      "xy": [
+        857,
+        534
+      ],
+      "category": "Commerce",
+      "description": "A timber-fronted hall beside the market shelters trade from the weather.",
+      "status": "design",
+      "zone": "the-trade-hollow",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-load-houses",
+      "name": "East Load Houses",
+      "district": "lower-stores",
+      "xy": [
+        608,
+        665
+      ],
+      "category": "Warehouse",
+      "description": "Teamsters sort incoming freight at the higher yard before sending it to store.",
+      "status": "design",
+      "zone": "lower-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-field-shed",
+      "name": "The Field Shed",
+      "district": "barley-terraces",
+      "xy": [
+        281,
+        862
+      ],
+      "category": "Farmland",
+      "description": "A modest shed gives field workers somewhere to keep scarce timber and tools dry.",
+      "status": "design",
+      "zone": "barley-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

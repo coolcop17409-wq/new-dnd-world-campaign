@@ -1,0 +1,1269 @@
+{
+  "schema_version": 2,
+  "city_id": "blackweir",
+  "city_name": "Blackweir",
+  "state": "Blackweir",
+  "region": "Broken Isles",
+  "parent_world_name": "Blackweir",
+  "summary": "Stone, timber and shipping meet in the lee of a jagged island. From the quarry benches to the covered slipways, Blackweir’s trades depend on careful grading, good pilots and roads that survive the salt.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "444448ee5f4db56ca6b2b4d4ac56181074980047eeff5ecc018b1015f37252d1",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "the-quarry-benches",
+      "name": "The Quarry Benches",
+      "description": "Broad working shelves step into the basalt above the city. The lowest bench opens directly onto the cart road.",
+      "polygon": [
+        [
+          169,
+          126
+        ],
+        [
+          272,
+          77
+        ],
+        [
+          333,
+          74
+        ],
+        [
+          427,
+          91
+        ],
+        [
+          465,
+          152
+        ],
+        [
+          458,
+          205
+        ],
+        [
+          499,
+          215
+        ],
+        [
+          455,
+          248
+        ],
+        [
+          387,
+          278
+        ],
+        [
+          309,
+          267
+        ],
+        [
+          255,
+          242
+        ],
+        [
+          192,
+          228
+        ],
+        [
+          152,
+          202
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Mezhar",
+      "anchor": [
+        334,
+        171
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "works-hill",
+      "name": "Works Hill",
+      "description": "Meeting halls and orderly planted courts command the upper slope above the working harbor.",
+      "polygon": [
+        [
+          541,
+          103
+        ],
+        [
+          596,
+          56
+        ],
+        [
+          674,
+          47
+        ],
+        [
+          740,
+          66
+        ],
+        [
+          759,
+          136
+        ],
+        [
+          756,
+          205
+        ],
+        [
+          703,
+          225
+        ],
+        [
+          673,
+          268
+        ],
+        [
+          630,
+          275
+        ],
+        [
+          565,
+          247
+        ],
+        [
+          530,
+          219
+        ],
+        [
+          502,
+          169
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Vordak",
+      "anchor": [
+        624,
+        166
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-contractor-courts",
+      "name": "The Contractor Courts",
+      "description": "The upper end of the central ridge holds walled gardens and the yards of prosperous contractors.",
+      "polygon": [
+        [
+          771,
+          96
+        ],
+        [
+          831,
+          101
+        ],
+        [
+          915,
+          122
+        ],
+        [
+          952,
+          170
+        ],
+        [
+          938,
+          236
+        ],
+        [
+          894,
+          250
+        ],
+        [
+          826,
+          253
+        ],
+        [
+          746,
+          232
+        ],
+        [
+          762,
+          199
+        ],
+        [
+          757,
+          126
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        834,
+        178
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-quarry-road",
+      "name": "The Quarry Road",
+      "description": "The old haul road descends through narrow housing and support workshops below the quarry entrance.",
+      "polygon": [
+        [
+          250,
+          330
+        ],
+        [
+          313,
+          296
+        ],
+        [
+          409,
+          284
+        ],
+        [
+          462,
+          234
+        ],
+        [
+          501,
+          226
+        ],
+        [
+          568,
+          256
+        ],
+        [
+          607,
+          284
+        ],
+        [
+          573,
+          330
+        ],
+        [
+          481,
+          341
+        ],
+        [
+          433,
+          394
+        ],
+        [
+          343,
+          419
+        ],
+        [
+          241,
+          423
+        ],
+        [
+          210,
+          390
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        342,
+        357
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "drainfall-ward",
+      "name": "Drainfall Ward",
+      "description": "Small shops press close along the stone-lined channel that carries rainwater down from the high wards.",
+      "polygon": [
+        [
+          637,
+          314
+        ],
+        [
+          699,
+          287
+        ],
+        [
+          776,
+          271
+        ],
+        [
+          856,
+          261
+        ],
+        [
+          900,
+          274
+        ],
+        [
+          882,
+          332
+        ],
+        [
+          836,
+          387
+        ],
+        [
+          817,
+          428
+        ],
+        [
+          797,
+          482
+        ],
+        [
+          742,
+          526
+        ],
+        [
+          693,
+          522
+        ],
+        [
+          688,
+          492
+        ],
+        [
+          727,
+          453
+        ],
+        [
+          786,
+          411
+        ],
+        [
+          794,
+          374
+        ],
+        [
+          766,
+          343
+        ],
+        [
+          694,
+          358
+        ],
+        [
+          644,
+          357
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        825,
+        324
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "shedwater",
+      "name": "Shedwater",
+      "description": "A working harbor of slips, timber stands and roofed sheds occupies the eastern cove.",
+      "polygon": [
+        [
+          1124,
+          281
+        ],
+        [
+          1190,
+          256
+        ],
+        [
+          1299,
+          265
+        ],
+        [
+          1352,
+          296
+        ],
+        [
+          1389,
+          344
+        ],
+        [
+          1413,
+          423
+        ],
+        [
+          1370,
+          465
+        ],
+        [
+          1304,
+          468
+        ],
+        [
+          1233,
+          444
+        ],
+        [
+          1124,
+          436
+        ],
+        [
+          1035,
+          403
+        ],
+        [
+          1003,
+          375
+        ],
+        [
+          1057,
+          341
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Mezhar",
+      "anchor": [
+        1276,
+        357
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "timber-quays",
+      "name": "Timber Quays",
+      "description": "Long sheds and rafts of stacked timber line the working wharves, close to the covered shipways.",
+      "polygon": [
+        [
+          852,
+          454
+        ],
+        [
+          989,
+          419
+        ],
+        [
+          1040,
+          417
+        ],
+        [
+          1111,
+          446
+        ],
+        [
+          1183,
+          467
+        ],
+        [
+          1217,
+          498
+        ],
+        [
+          1192,
+          540
+        ],
+        [
+          1127,
+          566
+        ],
+        [
+          1074,
+          554
+        ],
+        [
+          1058,
+          517
+        ],
+        [
+          977,
+          512
+        ],
+        [
+          872,
+          515
+        ],
+        [
+          851,
+          573
+        ],
+        [
+          822,
+          590
+        ],
+        [
+          800,
+          575
+        ],
+        [
+          803,
+          510
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1118,
+        508
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-stone-exchange",
+      "name": "The Stone Exchange",
+      "description": "Stone merchants, carriers and tradespeople meet at the open square on the town’s cross-slope road.",
+      "polygon": [
+        [
+          384,
+          436
+        ],
+        [
+          455,
+          407
+        ],
+        [
+          527,
+          397
+        ],
+        [
+          601,
+          408
+        ],
+        [
+          654,
+          388
+        ],
+        [
+          728,
+          383
+        ],
+        [
+          768,
+          377
+        ],
+        [
+          763,
+          415
+        ],
+        [
+          708,
+          451
+        ],
+        [
+          682,
+          487
+        ],
+        [
+          627,
+          500
+        ],
+        [
+          598,
+          521
+        ],
+        [
+          524,
+          510
+        ],
+        [
+          468,
+          502
+        ],
+        [
+          378,
+          477
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        564,
+        459
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-rows",
+      "name": "Lower Rows",
+      "description": "Dense workers’ housing fills the slope between the market and the garden strips at the western wall.",
+      "polygon": [
+        [
+          172,
+          434
+        ],
+        [
+          252,
+          420
+        ],
+        [
+          358,
+          425
+        ],
+        [
+          364,
+          482
+        ],
+        [
+          464,
+          514
+        ],
+        [
+          567,
+          529
+        ],
+        [
+          568,
+          572
+        ],
+        [
+          495,
+          589
+        ],
+        [
+          401,
+          597
+        ],
+        [
+          323,
+          590
+        ],
+        [
+          237,
+          582
+        ],
+        [
+          164,
+          561
+        ],
+        [
+          129,
+          527
+        ],
+        [
+          127,
+          473
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        274,
+        504
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-west-plots",
+      "name": "The West Plots",
+      "description": "Enclosed gardens and stone houses share a narrow shelf behind the sea wall.",
+      "polygon": [
+        [
+          111,
+          530
+        ],
+        [
+          155,
+          564
+        ],
+        [
+          252,
+          587
+        ],
+        [
+          309,
+          606
+        ],
+        [
+          329,
+          649
+        ],
+        [
+          324,
+          698
+        ],
+        [
+          249,
+          715
+        ],
+        [
+          161,
+          691
+        ],
+        [
+          120,
+          645
+        ],
+        [
+          101,
+          595
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Tareth",
+      "anchor": [
+        231,
+        645
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "inner-haven",
+      "name": "Inner Haven",
+      "description": "Fishing boats and small traders land inside the long sheltering arm of the old harbor.",
+      "polygon": [
+        [
+          315,
+          710
+        ],
+        [
+          375,
+          698
+        ],
+        [
+          433,
+          673
+        ],
+        [
+          473,
+          634
+        ],
+        [
+          547,
+          609
+        ],
+        [
+          591,
+          600
+        ],
+        [
+          598,
+          632
+        ],
+        [
+          547,
+          652
+        ],
+        [
+          479,
+          699
+        ],
+        [
+          505,
+          738
+        ],
+        [
+          539,
+          771
+        ],
+        [
+          602,
+          805
+        ],
+        [
+          588,
+          843
+        ],
+        [
+          501,
+          855
+        ],
+        [
+          444,
+          821
+        ],
+        [
+          362,
+          814
+        ],
+        [
+          333,
+          773
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        424,
+        746
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-sea-gate",
+      "name": "The Sea Gate",
+      "description": "Traffic leaves the inner wall for the island causeway through a stone gate.",
+      "polygon": [
+        [
+          742,
+          607
+        ],
+        [
+          793,
+          587
+        ],
+        [
+          825,
+          604
+        ],
+        [
+          836,
+          656
+        ],
+        [
+          880,
+          673
+        ],
+        [
+          920,
+          677
+        ],
+        [
+          952,
+          676
+        ],
+        [
+          985,
+          698
+        ],
+        [
+          989,
+          729
+        ],
+        [
+          952,
+          763
+        ],
+        [
+          912,
+          762
+        ],
+        [
+          895,
+          743
+        ],
+        [
+          935,
+          709
+        ],
+        [
+          909,
+          690
+        ],
+        [
+          857,
+          688
+        ],
+        [
+          802,
+          680
+        ],
+        [
+          750,
+          666
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Ulvek",
+      "anchor": [
+        789,
+        637
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "outer-works",
+      "name": "Outer Works",
+      "description": "A single roofed enclosure stands on an outer reef. Public cartography shows its walls and approach.",
+      "polygon": [
+        [
+          1224,
+          731
+        ],
+        [
+          1269,
+          706
+        ],
+        [
+          1339,
+          702
+        ],
+        [
+          1387,
+          722
+        ],
+        [
+          1428,
+          763
+        ],
+        [
+          1432,
+          825
+        ],
+        [
+          1390,
+          871
+        ],
+        [
+          1312,
+          891
+        ],
+        [
+          1226,
+          864
+        ],
+        [
+          1190,
+          816
+        ],
+        [
+          1189,
+          770
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1316,
+        792
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "lower-dressing-floor",
+      "name": "Lower Dressing Floor",
+      "district": "the-quarry-benches",
+      "xy": [
+        327,
+        204
+      ],
+      "category": "Quarry",
+      "description": "Stonecutters dress blocks at a level floor below the rough face of the quarry.",
+      "status": "design",
+      "zone": "the-quarry-benches",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "works-hall",
+      "name": "Works Hall",
+      "district": "works-hill",
+      "xy": [
+        691,
+        171
+      ],
+      "category": "Civic hall",
+      "description": "Representatives of the works gather beneath the long pale roof inside the upper wall.",
+      "status": "design",
+      "zone": "works-hill",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-basin-garden",
+      "name": "The Basin Garden",
+      "district": "the-contractor-courts",
+      "xy": [
+        894,
+        172
+      ],
+      "category": "Garden",
+      "description": "A sheltered walled court offers a rare quiet retreat from the quay traffic.",
+      "status": "design",
+      "zone": "the-contractor-courts",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-teamsters-turn",
+      "name": "The Teamsters’ Turn",
+      "district": "the-quarry-road",
+      "xy": [
+        450,
+        340
+      ],
+      "category": "Transport",
+      "description": "At a turn in the grade, the road broadens just enough for a waiting team.",
+      "status": "design",
+      "zone": "the-quarry-road",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-spill-stair",
+      "name": "The Spill Stair",
+      "district": "drainfall-ward",
+      "xy": [
+        809,
+        421
+      ],
+      "category": "Waterworks",
+      "description": "Shallow drops break the fall of water in a lined channel before it reaches the harbor.",
+      "status": "design",
+      "zone": "drainfall-ward",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-great-slipway",
+      "name": "The Great Slipway",
+      "district": "shedwater",
+      "xy": [
+        1210,
+        385
+      ],
+      "category": "Shipyard",
+      "description": "A high open-fronted roof shelters a hull as shipwrights shape its ribs.",
+      "status": "design",
+      "zone": "shedwater",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-timber-stage",
+      "name": "The Timber Stage",
+      "district": "timber-quays",
+      "xy": [
+        1006,
+        476
+      ],
+      "category": "Warehouse",
+      "description": "Carriers can move straight from the landing to sheltered stacks along the quay.",
+      "status": "design",
+      "zone": "timber-quays",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "exchange-fountain",
+      "name": "Exchange Fountain",
+      "district": "the-stone-exchange",
+      "xy": [
+        611,
+        472
+      ],
+      "category": "Market",
+      "description": "The basin marks the open part of the square where dealers inspect samples.",
+      "status": "design",
+      "zone": "the-stone-exchange",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-bread-steps",
+      "name": "The Bread Steps",
+      "district": "lower-rows",
+      "xy": [
+        381,
+        545
+      ],
+      "category": "Neighborhood",
+      "description": "Householders buy their loaves from lane-front shops at the bend in the stone steps.",
+      "status": "design",
+      "zone": "lower-rows",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-kitchen-strips",
+      "name": "The Kitchen Strips",
+      "district": "the-west-plots",
+      "xy": [
+        166,
+        616
+      ],
+      "category": "Garden",
+      "description": "Low boundaries stand between the narrow plots along the western wall.",
+      "status": "design",
+      "zone": "the-west-plots",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hook-quay",
+      "name": "Hook Quay",
+      "district": "inner-haven",
+      "xy": [
+        484,
+        739
+      ],
+      "category": "Harbor",
+      "description": "Several short jetties serve small boats on the inner side of the harbor arm.",
+      "status": "design",
+      "zone": "inner-haven",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "causeway-gate",
+      "name": "Causeway Gate",
+      "district": "the-sea-gate",
+      "xy": [
+        951,
+        701
+      ],
+      "category": "Gate",
+      "description": "The double towers stand over the public end of the bridge.",
+      "status": "design",
+      "zone": "the-sea-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "outer-portal",
+      "name": "Outer Portal",
+      "district": "outer-works",
+      "xy": [
+        1233,
+        806
+      ],
+      "category": "Gate",
+      "description": "The bridge meets the face of an isolated, closed works compound.",
+      "status": "design",
+      "zone": "outer-works",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stone-road-head",
+      "name": "Stone Road Head",
+      "district": "the-quarry-benches",
+      "xy": [
+        418,
+        245
+      ],
+      "category": "Transport",
+      "description": "Carts queue where the graded bench meets the turn down into town.",
+      "status": "design",
+      "zone": "the-quarry-benches",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "outer-fitting-shed",
+      "name": "Outer Fitting Shed",
+      "district": "shedwater",
+      "xy": [
+        1326,
+        370
+      ],
+      "category": "Workshop",
+      "description": "Joiners finish deck fittings under a long roof close to the slipways.",
+      "status": "design",
+      "zone": "shedwater",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "samples-hall",
+      "name": "Samples Hall",
+      "district": "the-stone-exchange",
+      "xy": [
+        538,
+        468
+      ],
+      "category": "Commerce",
+      "description": "A roofed hall off the square gives stone dealers a dry working surface.",
+      "status": "design",
+      "zone": "the-stone-exchange",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "plank-landing",
+      "name": "Plank Landing",
+      "district": "timber-quays",
+      "xy": [
+        1155,
+        516
+      ],
+      "category": "Harbor",
+      "description": "Seasoned planks can be carried here from the racks without crossing the main market lane.",
+      "status": "design",
+      "zone": "timber-quays",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "world-blackweir-reefs",
+      "name": "Blackweir reefs",
+      "origin": "existing",
+      "status": "established",
+      "category": "Water",
+      "zone": null,
+      "xy": null,
+      "description": "A serious shipwreck hazard where the relevant southward Greyreach current bears toward Blackweir. No exact reef extent, safe channel or regional coordinate is established.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Blackweir reefs",
+      "regional_note": "A serious shipwreck hazard where the relevant southward Greyreach current bears toward Blackweir. No exact reef extent, safe channel or regional coordinate is established."
+    }
+  ]
+}

@@ -1,0 +1,1090 @@
+{
+  "schema_version": 2,
+  "city_id": "allhaven",
+  "city_name": "Allhaven",
+  "state": "Allhaven",
+  "region": "Orath",
+  "parent_world_name": "Allhaven",
+  "summary": "The Dornal links highland caravans to the lowland wharves. Wards with protected seats in the charter assembly share crowded streets with newer neighborhoods whose taxes and service have outgrown their representation.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "643406c3a8171bb306673c64e57c3a9373876be8343c4905c05d6355878b469a",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "charter-market",
+      "name": "Charter Market",
+      "description": "Awning rows leave a clear way across the square for handcarts. Notices for the next public sitting go up beside the grain scales.",
+      "polygon": [
+        [
+          538,
+          389
+        ],
+        [
+          691,
+          389
+        ],
+        [
+          737,
+          440
+        ],
+        [
+          753,
+          481
+        ],
+        [
+          722,
+          543
+        ],
+        [
+          645,
+          563
+        ],
+        [
+          568,
+          532
+        ],
+        [
+          522,
+          481
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        643,
+        472
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "assembly-steps",
+      "name": "Assembly Steps",
+      "description": "The riverside hall and its approaches stay busy between sittings. A petition heard here can touch several different wards' charters.",
+      "polygon": [
+        [
+          730,
+          476
+        ],
+        [
+          826,
+          471
+        ],
+        [
+          868,
+          481
+        ],
+        [
+          882,
+          538
+        ],
+        [
+          791,
+          553
+        ],
+        [
+          728,
+          532
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        816,
+        510
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "northern-caravan-ward",
+      "name": "Northern Caravan Ward",
+      "description": "Terraced house plots and gates connect the northern road to the inner market. Courtyards provide room to unpack animals and re-sort mixed loads.",
+      "polygon": [
+        [
+          154,
+          203
+        ],
+        [
+          257,
+          136
+        ],
+        [
+          361,
+          92
+        ],
+        [
+          473,
+          123
+        ],
+        [
+          444,
+          227
+        ],
+        [
+          359,
+          260
+        ],
+        [
+          246,
+          246
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        351,
+        180
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "crossbow-lane",
+      "name": "Crossbow Lane",
+      "description": "On these steep lanes, workshops occupy upper steps and shopfronts fill the lower terraces. The watch leaves enough space on the corners for incoming carts.",
+      "polygon": [
+        [
+          103,
+          299
+        ],
+        [
+          154,
+          223
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          369,
+          264
+        ],
+        [
+          418,
+          328
+        ],
+        [
+          338,
+          369
+        ],
+        [
+          243,
+          354
+        ],
+        [
+          163,
+          354
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        178,
+        293
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "founders-close",
+      "name": "Founders' Close",
+      "description": "Old town houses face private gardens in a bend of the inner road. Councillors hear from their neighbors long before a question reaches the assembly.",
+      "polygon": [
+        [
+          452,
+          215
+        ],
+        [
+          479,
+          135
+        ],
+        [
+          657,
+          164
+        ],
+        [
+          690,
+          230
+        ],
+        [
+          651,
+          316
+        ],
+        [
+          538,
+          337
+        ],
+        [
+          467,
+          289
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        565,
+        241
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "highbank-gardens",
+      "name": "Highbank Gardens",
+      "description": "Leafy lanes climb away from the river to merchant residences with walled orchards. Lower terraces send fruit and cuttings into the markets.",
+      "polygon": [
+        [
+          829,
+          164
+        ],
+        [
+          968,
+          119
+        ],
+        [
+          1152,
+          88
+        ],
+        [
+          1275,
+          90
+        ],
+        [
+          1309,
+          154
+        ],
+        [
+          1255,
+          230
+        ],
+        [
+          1115,
+          257
+        ],
+        [
+          960,
+          238
+        ],
+        [
+          860,
+          246
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1149,
+        168
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-stonewrights",
+      "name": "Upper Stonewrights",
+      "description": "Master builders share a long strip of old gardens with the workshops that serve the bridge. Masons bargain by model and by chalk mark.",
+      "polygon": [
+        [
+          863,
+          260
+        ],
+        [
+          983,
+          244
+        ],
+        [
+          1091,
+          266
+        ],
+        [
+          1240,
+          240
+        ],
+        [
+          1362,
+          205
+        ],
+        [
+          1418,
+          263
+        ],
+        [
+          1275,
+          284
+        ],
+        [
+          1134,
+          334
+        ],
+        [
+          989,
+          338
+        ],
+        [
+          906,
+          338
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        969,
+        294
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridge-bread-market",
+      "name": "Bridge Bread Market",
+      "description": "A street of bakehouses and eating rooms takes much of its custom from the Dornal crossing. Flour comes upstream while bread goes out by handcart.",
+      "polygon": [
+        [
+          848,
+          360
+        ],
+        [
+          978,
+          344
+        ],
+        [
+          1115,
+          340
+        ],
+        [
+          1218,
+          327
+        ],
+        [
+          1230,
+          372
+        ],
+        [
+          1135,
+          414
+        ],
+        [
+          1020,
+          395
+        ],
+        [
+          891,
+          409
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1139,
+        373
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "pilgrims-mosaic",
+      "name": "Pilgrims' Mosaic",
+      "description": "Shrines, meeting rooms and public baths fit between tightly built streets. Festival processions have to negotiate their route with shopkeepers each year.",
+      "polygon": [
+        [
+          1044,
+          417
+        ],
+        [
+          1160,
+          386
+        ],
+        [
+          1283,
+          366
+        ],
+        [
+          1424,
+          383
+        ],
+        [
+          1438,
+          516
+        ],
+        [
+          1333,
+          539
+        ],
+        [
+          1230,
+          526
+        ],
+        [
+          1126,
+          539
+        ],
+        [
+          1044,
+          496
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1288,
+        448
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastbank-wharves",
+      "name": "Eastbank Wharves",
+      "description": "River sheds run back from the quays to the uphill streets. Boat owners prefer to buy space near a warehouse with a clear cart entrance.",
+      "polygon": [
+        [
+          942,
+          524
+        ],
+        [
+          1055,
+          508
+        ],
+        [
+          1149,
+          551
+        ],
+        [
+          1267,
+          545
+        ],
+        [
+          1467,
+          563
+        ],
+        [
+          1465,
+          635
+        ],
+        [
+          1399,
+          707
+        ],
+        [
+          1293,
+          752
+        ],
+        [
+          1152,
+          688
+        ],
+        [
+          1020,
+          628
+        ],
+        [
+          960,
+          598
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1292,
+        647
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-weighhouses",
+      "name": "West Weighhouses",
+      "description": "Guild yards, scale houses and covered markets occupy the block between the western approach and the chief trading square.",
+      "polygon": [
+        [
+          310,
+          435
+        ],
+        [
+          402,
+          427
+        ],
+        [
+          531,
+          444
+        ],
+        [
+          531,
+          481
+        ],
+        [
+          584,
+          545
+        ],
+        [
+          515,
+          590
+        ],
+        [
+          412,
+          573
+        ],
+        [
+          326,
+          522
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        440,
+        505
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "caravan-commons",
+      "name": "Caravan Commons",
+      "description": "Families who work the Dornal road have built around a succession of older greens. Meals and housing are easier to find here than a seat in the assembly.",
+      "polygon": [
+        [
+          104,
+          430
+        ],
+        [
+          229,
+          429
+        ],
+        [
+          292,
+          460
+        ],
+        [
+          318,
+          530
+        ],
+        [
+          261,
+          579
+        ],
+        [
+          149,
+          563
+        ],
+        [
+          69,
+          588
+        ],
+        [
+          65,
+          505
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        210,
+        497
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "southgate-rows",
+      "name": "Southgate Rows",
+      "description": "Many short lanes draw labor toward the southern gates. Yard markets sell meals, patched clothing and secondhand tack to people bound for either bank.",
+      "polygon": [
+        [
+          92,
+          668
+        ],
+        [
+          212,
+          631
+        ],
+        [
+          350,
+          671
+        ],
+        [
+          389,
+          720
+        ],
+        [
+          326,
+          801
+        ],
+        [
+          272,
+          885
+        ],
+        [
+          127,
+          833
+        ],
+        [
+          66,
+          745
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        220,
+        752
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "garden-courts",
+      "name": "Garden Courts",
+      "description": "Courtyards behind the southern trading streets combine rented dwellings, small shrines and market gardens. Neighbors meet outdoors to hear agreements read aloud.",
+      "polygon": [
+        [
+          402,
+          635
+        ],
+        [
+          481,
+          603
+        ],
+        [
+          591,
+          607
+        ],
+        [
+          710,
+          609
+        ],
+        [
+          731,
+          673
+        ],
+        [
+          694,
+          717
+        ],
+        [
+          605,
+          774
+        ],
+        [
+          495,
+          763
+        ],
+        [
+          401,
+          722
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        527,
+        684
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "southbank-freight-ward",
+      "name": "Southbank Freight Ward",
+      "description": "Grain, timber and river tools fill the sheds between the quay and the southern road. Timber-framed dwellings overlook the loading yards.",
+      "polygon": [
+        [
+          743,
+          751
+        ],
+        [
+          814,
+          710
+        ],
+        [
+          912,
+          682
+        ],
+        [
+          986,
+          720
+        ],
+        [
+          1041,
+          737
+        ],
+        [
+          1175,
+          808
+        ],
+        [
+          1183,
+          831
+        ],
+        [
+          1041,
+          855
+        ],
+        [
+          951,
+          866
+        ],
+        [
+          820,
+          883
+        ],
+        [
+          730,
+          880
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        903,
+        778
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "charter-exchange",
+      "name": "Charter Exchange",
+      "district": "charter-market",
+      "xy": [
+        637,
+        465
+      ],
+      "category": "Market",
+      "description": "Exchange clerks weigh samples and put river agents in touch with the caravans carrying their cargo uphill.",
+      "status": "design",
+      "zone": "charter-market",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "market-fountain",
+      "name": "Market Fountain",
+      "district": "charter-market",
+      "xy": [
+        664,
+        479
+      ],
+      "category": "Public water",
+      "description": "Stallholders draw water before the awnings go up. Drovers wait here for the order in which their wagons may enter.",
+      "status": "design",
+      "zone": "charter-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "charter-assembly",
+      "name": "Charter Assembly",
+      "district": "assembly-steps",
+      "xy": [
+        833,
+        502
+      ],
+      "category": "Government",
+      "description": "Founding communities hold guaranteed representation in the shared assembly. Residents can bring common business here.",
+      "status": "established",
+      "zone": "assembly-steps",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "witness-stairs",
+      "name": "Witness Stairs",
+      "district": "assembly-steps",
+      "xy": [
+        777,
+        526
+      ],
+      "category": "Civic court",
+      "description": "Interpreters and witnesses meet on the steps before giving testimony in the charter courts.",
+      "status": "design",
+      "zone": "assembly-steps",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "grey-steps-carters-court",
+      "name": "Grey Steps Carters' Court",
+      "district": "northern-caravan-ward",
+      "xy": [
+        319,
+        195
+      ],
+      "category": "Transport",
+      "description": "Carters from different highland passes trade road news while harness makers replace worn traces.",
+      "status": "design",
+      "zone": "northern-caravan-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "drovers-corner",
+      "name": "Drovers' Corner",
+      "district": "crossbow-lane",
+      "xy": [
+        250,
+        318
+      ],
+      "category": "Market",
+      "description": "Pack frames, woven panniers and short lengths of replacement rope hang outside the repair booths.",
+      "status": "design",
+      "zone": "crossbow-lane",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "courtyard-of-sureties",
+      "name": "Courtyard of Sureties",
+      "district": "founders-close",
+      "xy": [
+        573,
+        259
+      ],
+      "category": "Civic court",
+      "description": "A covered walk gives witnesses shelter while interpreters read out sureties for merchants who speak different languages.",
+      "status": "design",
+      "zone": "founders-close",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "orchard-stair",
+      "name": "Orchard Stair",
+      "district": "highbank-gardens",
+      "xy": [
+        1032,
+        188
+      ],
+      "category": "Gardens",
+      "description": "A broad paved stair gives porters and gardeners access to terraces behind the trading houses.",
+      "status": "design",
+      "zone": "highbank-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "limehouse-walk",
+      "name": "Limehouse Walk",
+      "district": "upper-stonewrights",
+      "xy": [
+        1057,
+        295
+      ],
+      "category": "Crafts",
+      "description": "Stone samples and measured sections line the shaded side of a run of workshops.",
+      "status": "design",
+      "zone": "upper-stonewrights",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bakers-court",
+      "name": "Bakers' Court",
+      "district": "bridge-bread-market",
+      "xy": [
+        983,
+        377
+      ],
+      "category": "Food market",
+      "description": "Journeymen sell the early loaves here while the bridge porters wait to hear which holds are unloading.",
+      "status": "design",
+      "zone": "bridge-bread-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "round-court-baths",
+      "name": "Round Court Baths",
+      "district": "pilgrims-mosaic",
+      "xy": [
+        1172,
+        469
+      ],
+      "category": "Public bath",
+      "description": "Changing rooms encircle the tiled central hall. Merchants buy a wash for their drivers along with their own admission.",
+      "status": "design",
+      "zone": "pilgrims-mosaic",
+      "origin": "design",
+      "color": "#9c6177",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "longroof-bonded-sheds",
+      "name": "Longroof Bonded Sheds",
+      "district": "eastbank-wharves",
+      "xy": [
+        1206,
+        618
+      ],
+      "category": "Warehouses",
+      "description": "Tall roof spans let boat crews set valuable loads inside before the buyers and tally clerks arrive.",
+      "status": "design",
+      "zone": "eastbank-wharves",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lower-slip",
+      "name": "Lower Slip",
+      "district": "eastbank-wharves",
+      "xy": [
+        1364,
+        690
+      ],
+      "category": "River landing",
+      "description": "A graded slip descends between the sheds for boats too shallow to use the high quay.",
+      "status": "design",
+      "zone": "eastbank-wharves",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stone-beam-hall",
+      "name": "Stone Beam Hall",
+      "district": "west-weighhouses",
+      "xy": [
+        467,
+        525
+      ],
+      "category": "Guildhall",
+      "description": "The scales here can weigh a bale without breaking its lashing. Merchants pay an independent clerk to witness the figure.",
+      "status": "design",
+      "zone": "west-weighhouses",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "road-peace-hall",
+      "name": "Road Peace Hall",
+      "district": "caravan-commons",
+      "xy": [
+        137,
+        555
+      ],
+      "category": "Common hall",
+      "description": "Drovers gather beneath the hall's eaves to agree on departure order and settle small claims before the next ascent.",
+      "status": "design",
+      "zone": "caravan-commons",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gate-waggoners-inn",
+      "name": "Gate Waggoners' Inn",
+      "district": "southgate-rows",
+      "xy": [
+        250,
+        805
+      ],
+      "category": "Lodging",
+      "description": "A deep yard can take loaded wagons off the street. The covered galleries sleep drivers and late-arriving passengers.",
+      "status": "design",
+      "zone": "southgate-rows",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "witness-green",
+      "name": "Witness Green",
+      "district": "garden-courts",
+      "xy": [
+        582,
+        725
+      ],
+      "category": "Public square",
+      "description": "A paved circuit around the little green gives speakers and interpreters room to be heard above the nearby workshops.",
+      "status": "design",
+      "zone": "garden-courts",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "dornal-freight-hall",
+      "name": "Dornal Freight Hall",
+      "district": "southbank-freight-ward",
+      "xy": [
+        872,
+        811
+      ],
+      "category": "Trade hall",
+      "description": "Freight families pool space in the long hall and hire river hands from its doors.",
+      "status": "design",
+      "zone": "southbank-freight-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

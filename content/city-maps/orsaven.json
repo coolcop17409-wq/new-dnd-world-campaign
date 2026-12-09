@@ -1,0 +1,2944 @@
+{
+  "schema_version": 1,
+  "city_id": "orsaven",
+  "city_name": "Orsaven",
+  "parent_world_name": "Orsaven",
+  "edition": "ORSAVEN-CITY-MAP-20261209-001",
+  "base_image": {
+    "library_file_id": "libfile_53f34b738cd88191a6f4acf18256de54",
+    "sha256": "5489e713305e36daffb2afbf64c3bcc644669dea51ce062ebe47beb57fa5c494",
+    "width": 1086,
+    "height": 1448
+  },
+  "coordinate_plane": {
+    "width": 1056,
+    "height": 1408,
+    "units": "schematic image units",
+    "north": "up",
+    "scale": "unestablished; no feet/miles conversion"
+  },
+  "provenance": {
+    "world_atlas_version": 69,
+    "world_atlas_sha256": "a2b654652c5dec074deea92a6100bd98690529496f8d4788b298f0c5afecb490",
+    "geography_source": "world/politics/geography-seats.md",
+    "geography_sha": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
+    "scope": "Owner-approved base art and city overlay design only; no gameplay or regional geography advances."
+  },
+  "districts": [
+    {
+      "id": "north-quay",
+      "name": "North Quay",
+      "kind": "Harbor",
+      "color": "#2f8390",
+      "polygon": [
+        [
+          151,
+          106
+        ],
+        [
+          172,
+          75
+        ],
+        [
+          193,
+          87
+        ],
+        [
+          236,
+          109
+        ],
+        [
+          249,
+          174
+        ],
+        [
+          215,
+          210
+        ],
+        [
+          185,
+          252
+        ],
+        [
+          156,
+          290
+        ],
+        [
+          112,
+          280
+        ],
+        [
+          92,
+          252
+        ],
+        [
+          107,
+          198
+        ],
+        [
+          125,
+          155
+        ]
+      ],
+      "anchor": [
+        161,
+        184
+      ],
+      "description": "Northern commercial landing, joiners and small waterfront businesses. The old name is established; this city-plan boundary is newly assigned.",
+      "existing_name": "North Quay",
+      "parent": "freight",
+      "status": "Established district; newly drawn boundary"
+    },
+    {
+      "id": "northgate",
+      "name": "Northwall Ward",
+      "kind": "Residential",
+      "color": "#748a54",
+      "polygon": [
+        [
+          193,
+          87
+        ],
+        [
+          219,
+          56
+        ],
+        [
+          273,
+          32
+        ],
+        [
+          329,
+          35
+        ],
+        [
+          405,
+          61
+        ],
+        [
+          440,
+          67
+        ],
+        [
+          441,
+          175
+        ],
+        [
+          249,
+          174
+        ],
+        [
+          236,
+          109
+        ]
+      ],
+      "anchor": [
+        330,
+        105
+      ],
+      "description": "Older northern residential blocks, neighborhood markets and houses along the north road. A new district name based on the visible north wall and broad streets.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "green",
+      "name": "Green Court Ward",
+      "kind": "Residential",
+      "color": "#6d915a",
+      "polygon": [
+        [
+          249,
+          174
+        ],
+        [
+          441,
+          175
+        ],
+        [
+          450,
+          306
+        ],
+        [
+          401,
+          355
+        ],
+        [
+          315,
+          388
+        ],
+        [
+          239,
+          399
+        ],
+        [
+          207,
+          363
+        ],
+        [
+          156,
+          290
+        ],
+        [
+          185,
+          252
+        ],
+        [
+          215,
+          210
+        ]
+      ],
+      "anchor": [
+        326,
+        257
+      ],
+      "description": "Mixed townhouses and garden courts west of the great north avenue; a residential and local-trade ward.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "avenue",
+      "name": "Kingsway Ward",
+      "kind": "Commercial",
+      "color": "#b98a42",
+      "polygon": [
+        [
+          441,
+          67
+        ],
+        [
+          598,
+          90
+        ],
+        [
+          621,
+          90
+        ],
+        [
+          610,
+          175
+        ],
+        [
+          603,
+          315
+        ],
+        [
+          450,
+          306
+        ],
+        [
+          441,
+          175
+        ]
+      ],
+      "anchor": [
+        522,
+        204
+      ],
+      "description": "Broad north avenue, merchant houses, upscale shops and regular blocks of the newer expansion.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "scholars",
+      "name": "Lamplight Ward",
+      "kind": "Learning",
+      "color": "#736a9c",
+      "polygon": [
+        [
+          621,
+          90
+        ],
+        [
+          698,
+          102
+        ],
+        [
+          765,
+          123
+        ],
+        [
+          838,
+          159
+        ],
+        [
+          900,
+          195
+        ],
+        [
+          854,
+          244
+        ],
+        [
+          744,
+          277
+        ],
+        [
+          729,
+          349
+        ],
+        [
+          671,
+          327
+        ],
+        [
+          603,
+          315
+        ],
+        [
+          610,
+          175
+        ]
+      ],
+      "anchor": [
+        730,
+        201
+      ],
+      "description": "Planned northern institutions, scholars’ residences, workshops and colleges. The observatory placement is schematic; its established uphill route remains controlling.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "eastgate",
+      "name": "Eastgate Ward",
+      "kind": "Commercial",
+      "color": "#b59152",
+      "polygon": [
+        [
+          900,
+          195
+        ],
+        [
+          922,
+          235
+        ],
+        [
+          935,
+          309
+        ],
+        [
+          962,
+          397
+        ],
+        [
+          975,
+          434
+        ],
+        [
+          918,
+          452
+        ],
+        [
+          822,
+          433
+        ],
+        [
+          778,
+          379
+        ],
+        [
+          729,
+          349
+        ],
+        [
+          744,
+          277
+        ],
+        [
+          854,
+          244
+        ]
+      ],
+      "anchor": [
+        866,
+        326
+      ],
+      "description": "Eastern coach approaches, commercial streets and travel services; the Caereth road enters from the east.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "east-terrace",
+      "name": "Gardenwall Ward",
+      "kind": "Nobility",
+      "color": "#54866c",
+      "polygon": [
+        [
+          822,
+          433
+        ],
+        [
+          918,
+          452
+        ],
+        [
+          975,
+          434
+        ],
+        [
+          986,
+          531
+        ],
+        [
+          1000,
+          627
+        ],
+        [
+          1014,
+          694
+        ],
+        [
+          922,
+          704
+        ],
+        [
+          920,
+          634
+        ],
+        [
+          883,
+          585
+        ],
+        [
+          818,
+          559
+        ]
+      ],
+      "anchor": [
+        922,
+        535
+      ],
+      "description": "Spacious estates and garden compounds in the later eastern expansion, between the inner and outer walls.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "east-square",
+      "name": "East Market Ward",
+      "kind": "Commercial",
+      "color": "#b98e4e",
+      "polygon": [
+        [
+          922,
+          704
+        ],
+        [
+          1014,
+          694
+        ],
+        [
+          1004,
+          804
+        ],
+        [
+          1005,
+          880
+        ],
+        [
+          984,
+          955
+        ],
+        [
+          907,
+          929
+        ],
+        [
+          900,
+          854
+        ],
+        [
+          920,
+          794
+        ]
+      ],
+      "anchor": [
+        960,
+        796
+      ],
+      "description": "Eastern gate market and dense streets connecting the main public road to the south.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "south-garden",
+      "name": "Southgarden Ward",
+      "kind": "Residential",
+      "color": "#62916d",
+      "polygon": [
+        [
+          907,
+          929
+        ],
+        [
+          984,
+          955
+        ],
+        [
+          966,
+          1041
+        ],
+        [
+          947,
+          1108
+        ],
+        [
+          917,
+          1158
+        ],
+        [
+          861,
+          1191
+        ],
+        [
+          811,
+          1200
+        ],
+        [
+          749,
+          1249
+        ],
+        [
+          718,
+          1200
+        ],
+        [
+          706,
+          1140
+        ],
+        [
+          717,
+          1097
+        ],
+        [
+          733,
+          1033
+        ],
+        [
+          788,
+          1007
+        ],
+        [
+          830,
+          970
+        ]
+      ],
+      "anchor": [
+        861,
+        1086
+      ],
+      "description": "Later southern expansion around public gardens, smaller estates and established residential streets.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "southgate",
+      "name": "Southgate Ward",
+      "kind": "Residential",
+      "color": "#a47a51",
+      "polygon": [
+        [
+          717,
+          1097
+        ],
+        [
+          706,
+          1140
+        ],
+        [
+          718,
+          1200
+        ],
+        [
+          749,
+          1249
+        ],
+        [
+          739,
+          1256
+        ],
+        [
+          657,
+          1291
+        ],
+        [
+          579,
+          1316
+        ],
+        [
+          525,
+          1344
+        ],
+        [
+          462,
+          1357
+        ],
+        [
+          415,
+          1352
+        ],
+        [
+          408,
+          1238
+        ],
+        [
+          493,
+          1187
+        ],
+        [
+          567,
+          1108
+        ],
+        [
+          641,
+          1083
+        ]
+      ],
+      "anchor": [
+        635,
+        1200
+      ],
+      "description": "Dense southern residential growth, inns, service trades and the land route toward Miregate.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "bridgeward",
+      "name": "Bridgeward",
+      "kind": "Residential",
+      "color": "#ac785a",
+      "polygon": [
+        [
+          330,
+          961
+        ],
+        [
+          407,
+          945
+        ],
+        [
+          451,
+          996
+        ],
+        [
+          511,
+          1034
+        ],
+        [
+          567,
+          1108
+        ],
+        [
+          493,
+          1187
+        ],
+        [
+          408,
+          1238
+        ],
+        [
+          415,
+          1352
+        ],
+        [
+          373,
+          1331
+        ],
+        [
+          340,
+          1301
+        ],
+        [
+          296,
+          1261
+        ],
+        [
+          257,
+          1210
+        ],
+        [
+          270,
+          1130
+        ],
+        [
+          301,
+          1050
+        ]
+      ],
+      "anchor": [
+        378,
+        1143
+      ],
+      "description": "Working households, cooperages and streets leading to the southwestern fortified crossing.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "south-works",
+      "name": "Tanners’ Ward",
+      "kind": "Industry",
+      "color": "#a15c4d",
+      "polygon": [
+        [
+          451,
+          996
+        ],
+        [
+          520,
+          987
+        ],
+        [
+          575,
+          1044
+        ],
+        [
+          632,
+          1024
+        ],
+        [
+          701,
+          978
+        ],
+        [
+          733,
+          1033
+        ],
+        [
+          717,
+          1097
+        ],
+        [
+          641,
+          1083
+        ],
+        [
+          567,
+          1108
+        ],
+        [
+          511,
+          1034
+        ]
+      ],
+      "anchor": [
+        626,
+        1052
+      ],
+      "description": "Crowded workshops, craft yards and working-class streets along old defensive lines. New map name, not a historic pollution or ownership claim.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "old-crown",
+      "name": "Old Crown Ward",
+      "kind": "Nobility",
+      "color": "#906a9f",
+      "polygon": [
+        [
+          401,
+          355
+        ],
+        [
+          450,
+          306
+        ],
+        [
+          603,
+          315
+        ],
+        [
+          671,
+          327
+        ],
+        [
+          729,
+          349
+        ],
+        [
+          778,
+          379
+        ],
+        [
+          795,
+          432
+        ],
+        [
+          763,
+          473
+        ],
+        [
+          704,
+          447
+        ],
+        [
+          633,
+          430
+        ],
+        [
+          544,
+          428
+        ],
+        [
+          493,
+          463
+        ],
+        [
+          446,
+          483
+        ],
+        [
+          425,
+          429
+        ],
+        [
+          374,
+          401
+        ]
+      ],
+      "anchor": [
+        590,
+        368
+      ],
+      "description": "Historic aristocratic ward, household compounds and royal institutions, including the established Belgrave–Rethwyn remembrance and Veldrake townhouse.",
+      "existing_name": "Old Crown Ward",
+      "parent": null,
+      "status": "Established district; newly drawn boundary"
+    },
+    {
+      "id": "palace",
+      "name": "Royal Palace Precinct",
+      "kind": "Government",
+      "color": "#bf8c3a",
+      "polygon": [
+        [
+          446,
+          483
+        ],
+        [
+          493,
+          463
+        ],
+        [
+          544,
+          428
+        ],
+        [
+          633,
+          430
+        ],
+        [
+          704,
+          447
+        ],
+        [
+          763,
+          473
+        ],
+        [
+          777,
+          536
+        ],
+        [
+          766,
+          603
+        ],
+        [
+          739,
+          636
+        ],
+        [
+          682,
+          665
+        ],
+        [
+          603,
+          677
+        ],
+        [
+          525,
+          657
+        ],
+        [
+          473,
+          633
+        ],
+        [
+          423,
+          600
+        ],
+        [
+          414,
+          558
+        ]
+      ],
+      "anchor": [
+        604,
+        555
+      ],
+      "description": "Palace, formal grounds and receiving courts. The map does not establish public access, interior layout or exact security arrangements.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "bell",
+      "name": "Three Bells Ward",
+      "kind": "Commercial",
+      "color": "#b58652",
+      "polygon": [
+        [
+          315,
+          388
+        ],
+        [
+          374,
+          401
+        ],
+        [
+          425,
+          429
+        ],
+        [
+          446,
+          483
+        ],
+        [
+          414,
+          558
+        ],
+        [
+          423,
+          600
+        ],
+        [
+          381,
+          648
+        ],
+        [
+          302,
+          616
+        ],
+        [
+          235,
+          581
+        ],
+        [
+          249,
+          515
+        ],
+        [
+          274,
+          460
+        ]
+      ],
+      "anchor": [
+        333,
+        501
+      ],
+      "description": "Historic mixed streets around Three Bells Square, older shops, inns and household trades.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "silk",
+      "name": "Western silk market",
+      "kind": "Industry",
+      "color": "#af6378",
+      "polygon": [
+        [
+          235,
+          581
+        ],
+        [
+          302,
+          616
+        ],
+        [
+          381,
+          648
+        ],
+        [
+          420,
+          707
+        ],
+        [
+          427,
+          771
+        ],
+        [
+          369,
+          818
+        ],
+        [
+          300,
+          797
+        ],
+        [
+          242,
+          752
+        ],
+        [
+          219,
+          689
+        ],
+        [
+          222,
+          636
+        ]
+      ],
+      "anchor": [
+        303,
+        698
+      ],
+      "description": "Established silk-market workshop area, workers’ lodgings, public stair and separately owned covered arcade. This is the new schematic city-plan extent.",
+      "existing_name": "Western silk market",
+      "parent": null,
+      "status": "Established district; newly drawn boundary"
+    },
+    {
+      "id": "crownward",
+      "name": "Crownward",
+      "kind": "Government",
+      "color": "#877599",
+      "polygon": [
+        [
+          423,
+          600
+        ],
+        [
+          473,
+          633
+        ],
+        [
+          525,
+          657
+        ],
+        [
+          603,
+          677
+        ],
+        [
+          682,
+          665
+        ],
+        [
+          739,
+          636
+        ],
+        [
+          772,
+          690
+        ],
+        [
+          795,
+          752
+        ],
+        [
+          773,
+          816
+        ],
+        [
+          724,
+          870
+        ],
+        [
+          637,
+          899
+        ],
+        [
+          599,
+          908
+        ],
+        [
+          541,
+          882
+        ],
+        [
+          479,
+          843
+        ],
+        [
+          427,
+          771
+        ],
+        [
+          420,
+          707
+        ],
+        [
+          381,
+          648
+        ]
+      ],
+      "anchor": [
+        587,
+        760
+      ],
+      "description": "Historic civic and institutional center with public squares, court and religious buildings. Crownward is an established city locality; the extent is new.",
+      "existing_name": "Crownward",
+      "parent": null,
+      "status": "Established district; newly drawn boundary"
+    },
+    {
+      "id": "temple",
+      "name": "Cloister Ward",
+      "kind": "Religion",
+      "color": "#638f8a",
+      "polygon": [
+        [
+          763,
+          473
+        ],
+        [
+          795,
+          432
+        ],
+        [
+          822,
+          433
+        ],
+        [
+          818,
+          559
+        ],
+        [
+          883,
+          585
+        ],
+        [
+          920,
+          634
+        ],
+        [
+          922,
+          704
+        ],
+        [
+          920,
+          794
+        ],
+        [
+          900,
+          854
+        ],
+        [
+          907,
+          929
+        ],
+        [
+          830,
+          970
+        ],
+        [
+          788,
+          1007
+        ],
+        [
+          733,
+          1033
+        ],
+        [
+          701,
+          978
+        ],
+        [
+          680,
+          914
+        ],
+        [
+          637,
+          899
+        ],
+        [
+          724,
+          870
+        ],
+        [
+          773,
+          816
+        ],
+        [
+          795,
+          752
+        ],
+        [
+          772,
+          690
+        ],
+        [
+          739,
+          636
+        ],
+        [
+          766,
+          603
+        ],
+        [
+          777,
+          536
+        ]
+      ],
+      "anchor": [
+        847,
+        731
+      ],
+      "description": "Religious, scholarly and residential compounds in the eastern inner-city arc. A separate public district, not a single church’s property.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "market",
+      "name": "Old Market Ward",
+      "kind": "Commercial",
+      "color": "#c49d55",
+      "polygon": [
+        [
+          242,
+          752
+        ],
+        [
+          300,
+          797
+        ],
+        [
+          369,
+          818
+        ],
+        [
+          427,
+          771
+        ],
+        [
+          479,
+          843
+        ],
+        [
+          541,
+          882
+        ],
+        [
+          520,
+          987
+        ],
+        [
+          451,
+          996
+        ],
+        [
+          407,
+          945
+        ],
+        [
+          330,
+          961
+        ],
+        [
+          302,
+          870
+        ],
+        [
+          265,
+          818
+        ]
+      ],
+      "anchor": [
+        403,
+        870
+      ],
+      "description": "Dense central market streets with stalls, inns, cloth and craft businesses. Contains the established Old Crown Market as a point.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "artisans",
+      "name": "Hammer Court",
+      "kind": "Industry",
+      "color": "#a66854",
+      "polygon": [
+        [
+          541,
+          882
+        ],
+        [
+          599,
+          908
+        ],
+        [
+          637,
+          899
+        ],
+        [
+          680,
+          914
+        ],
+        [
+          701,
+          978
+        ],
+        [
+          632,
+          1024
+        ],
+        [
+          575,
+          1044
+        ],
+        [
+          520,
+          987
+        ]
+      ],
+      "anchor": [
+        608,
+        964
+      ],
+      "description": "Inner southern craft quarter along the old wall, with small shops, courts and labor housing.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    },
+    {
+      "id": "west-quay",
+      "name": "West Quay",
+      "kind": "Harbor",
+      "color": "#387e8b",
+      "polygon": [
+        [
+          156,
+          290
+        ],
+        [
+          207,
+          363
+        ],
+        [
+          239,
+          399
+        ],
+        [
+          274,
+          460
+        ],
+        [
+          249,
+          515
+        ],
+        [
+          235,
+          581
+        ],
+        [
+          222,
+          636
+        ],
+        [
+          219,
+          689
+        ],
+        [
+          202,
+          703
+        ],
+        [
+          160,
+          697
+        ],
+        [
+          137,
+          651
+        ],
+        [
+          135,
+          605
+        ],
+        [
+          149,
+          570
+        ],
+        [
+          167,
+          502
+        ],
+        [
+          181,
+          457
+        ],
+        [
+          187,
+          416
+        ],
+        [
+          172,
+          375
+        ],
+        [
+          128,
+          342
+        ],
+        [
+          112,
+          307
+        ]
+      ],
+      "anchor": [
+        180,
+        521
+      ],
+      "description": "Central commercial waterfront: bonded stores, ferry business, exchange access and freight yards. Existing quay name; new boundary.",
+      "existing_name": "West Quay",
+      "parent": "freight",
+      "status": "Established district; newly drawn boundary"
+    },
+    {
+      "id": "south-quay",
+      "name": "South Quay",
+      "kind": "Harbor",
+      "color": "#43868d",
+      "polygon": [
+        [
+          219,
+          689
+        ],
+        [
+          242,
+          752
+        ],
+        [
+          265,
+          818
+        ],
+        [
+          302,
+          870
+        ],
+        [
+          330,
+          961
+        ],
+        [
+          301,
+          1050
+        ],
+        [
+          270,
+          1130
+        ],
+        [
+          257,
+          1210
+        ],
+        [
+          204,
+          1228
+        ],
+        [
+          161,
+          1202
+        ],
+        [
+          126,
+          1169
+        ],
+        [
+          150,
+          1113
+        ],
+        [
+          160,
+          1064
+        ],
+        [
+          177,
+          1018
+        ],
+        [
+          190,
+          973
+        ],
+        [
+          195,
+          921
+        ],
+        [
+          177,
+          865
+        ],
+        [
+          170,
+          817
+        ],
+        [
+          166,
+          765
+        ],
+        [
+          160,
+          697
+        ],
+        [
+          202,
+          703
+        ]
+      ],
+      "anchor": [
+        222,
+        995
+      ],
+      "description": "Southern bonded freight, large warehouses, repair yards and quay workshops. Existing quay name; newly assigned extent.",
+      "existing_name": "South Quay",
+      "parent": "freight",
+      "status": "Established district; newly drawn boundary"
+    },
+    {
+      "id": "freight",
+      "name": "Western freight district",
+      "kind": "Harbor",
+      "color": "#2f8390",
+      "polygon": null,
+      "anchor": [
+        130,
+        445
+      ],
+      "description": "Established freight and exchange district encompassing the mapped quay wards. Its commercial waterway is separate from the Miregate River and has no recorded proper name.",
+      "existing_name": "Western freight district",
+      "parent": null,
+      "status": "Established district; newly drawn boundary",
+      "children": [
+        "north-quay",
+        "west-quay",
+        "south-quay"
+      ]
+    },
+    {
+      "id": "island",
+      "name": "Riverfort",
+      "kind": "Government",
+      "color": "#667d92",
+      "polygon": [
+        [
+          57,
+          1279
+        ],
+        [
+          89,
+          1254
+        ],
+        [
+          136,
+          1268
+        ],
+        [
+          166,
+          1303
+        ],
+        [
+          160,
+          1336
+        ],
+        [
+          127,
+          1371
+        ],
+        [
+          89,
+          1363
+        ],
+        [
+          54,
+          1338
+        ]
+      ],
+      "anchor": [
+        106,
+        1312
+      ],
+      "description": "A fortified river island visible on the approved artwork. New map designation; precise ownership and strategic history are not yet specified.",
+      "existing_name": null,
+      "parent": null,
+      "status": "New map designation"
+    }
+  ],
+  "locations": [
+    {
+      "id": "existing-001",
+      "name": "Old Crown Ward",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "old-crown",
+      "description": "Historic ward associated with the Belgrave–Rethwyn remembrance.",
+      "world_name": "Old Crown Ward",
+      "placement": "district boundary; newly assigned",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-002",
+      "name": "Three Bells Square",
+      "origin": "existing",
+      "category": "Square",
+      "xy": [
+        338,
+        539
+      ],
+      "zone": "bell",
+      "description": "Public square where House Belgrave exhibited the Harrowfield Saber.",
+      "world_name": "Three Bells Square",
+      "placement": "new schematic city position",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-003",
+      "name": "Western freight district",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "freight",
+      "description": "City district containing freight and exchange business.",
+      "world_name": "Western freight district",
+      "placement": "district boundary; newly assigned",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-004",
+      "name": "Harrowgate Yard",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        179,
+        558
+      ],
+      "zone": "west-quay",
+      "description": "Bonded freight yard involved in the salvage investigation.",
+      "world_name": "Harrowgate Yard",
+      "placement": "new schematic city position",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-005",
+      "name": "Western silk market",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "silk",
+      "description": "Workshop and market area with a public stair and a private covered arcade.",
+      "world_name": "Western silk market",
+      "placement": "district boundary; newly assigned",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-006",
+      "name": "Copper Hart",
+      "origin": "existing",
+      "category": "Inn",
+      "xy": [
+        882,
+        361
+      ],
+      "zone": "eastgate",
+      "description": "An Orsaven inn and correspondence address. On Day 324 the party lodged here and stabled its four horses. Ask at the inn about rooms and stabling for a return visit.",
+      "world_name": "Copper Hart",
+      "placement": "new schematic city position",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-007",
+      "name": "West Quay",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "west-quay",
+      "description": "Waterfront site in the two-fire investigation.",
+      "world_name": "West Quay",
+      "placement": "district boundary; newly assigned",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-008",
+      "name": "Bluewater warehouse",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        170,
+        605
+      ],
+      "zone": "west-quay",
+      "description": "Warehouse in the freight investigation.",
+      "world_name": "Bluewater warehouse",
+      "placement": "new schematic city position",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-009",
+      "name": "Southbank Repairs",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        198,
+        1148
+      ],
+      "zone": "south-quay",
+      "description": "Salvage contractor’s premises.",
+      "world_name": "Southbank Repairs",
+      "placement": "new schematic city position",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-010",
+      "name": "Lower Waterworks",
+      "origin": "existing",
+      "category": "Infrastructure",
+      "xy": [
+        225,
+        1190
+      ],
+      "zone": "south-quay",
+      "description": "Site of the apprentice rescue and damaged gate.",
+      "world_name": "Lower Waterworks",
+      "placement": "new schematic city position",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-011",
+      "name": "Saint Orlan’s",
+      "origin": "existing",
+      "category": "Religion",
+      "xy": [
+        394,
+        674
+      ],
+      "zone": "silk",
+      "description": "City institution at the center of the records inquiry.",
+      "world_name": "Saint Orlan’s",
+      "placement": "new schematic city position",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-012",
+      "name": "Gilded Heron",
+      "origin": "existing",
+      "category": "Social",
+      "xy": [
+        688,
+        388
+      ],
+      "zone": "old-crown",
+      "description": "The rooftop venue the party visited in the city.",
+      "world_name": "Gilded Heron",
+      "placement": "new schematic city position",
+      "source_key": "a3"
+    },
+    {
+      "id": "existing-013",
+      "name": "Crownward",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "crownward",
+      "description": "City location of the Quenwood inquiry.",
+      "world_name": "Crownward",
+      "placement": "district boundary; newly assigned",
+      "source_key": "a4"
+    },
+    {
+      "id": "existing-014",
+      "name": "Osprey Lane",
+      "origin": "existing",
+      "category": "Street",
+      "xy": [
+        650,
+        704
+      ],
+      "zone": "crownward",
+      "description": "Street where Tavian Brune kept his apothecary.",
+      "world_name": "Osprey Lane",
+      "placement": "new schematic city position",
+      "source_key": "a4"
+    },
+    {
+      "id": "existing-015",
+      "name": "Sedgewick courtyard",
+      "origin": "existing",
+      "category": "Residence",
+      "xy": [
+        702,
+        755
+      ],
+      "zone": "crownward",
+      "description": "City courtyard visited in the investigation.",
+      "world_name": "Sedgewick courtyard",
+      "placement": "new schematic city position",
+      "source_key": "a4"
+    },
+    {
+      "id": "existing-016",
+      "name": "The Ninth Shelf",
+      "origin": "existing",
+      "category": "Learning",
+      "xy": [
+        553,
+        701
+      ],
+      "zone": "crownward",
+      "description": "Map and manuscript seller.",
+      "world_name": "The Ninth Shelf",
+      "placement": "new schematic city position",
+      "source_key": "a5"
+    },
+    {
+      "id": "existing-017",
+      "name": "The Folded Stage",
+      "origin": "existing",
+      "category": "Social",
+      "xy": [
+        383,
+        780
+      ],
+      "zone": "silk",
+      "description": "Performance venue discovered in the city.",
+      "world_name": "The Folded Stage",
+      "placement": "new schematic city position",
+      "source_key": "a5"
+    },
+    {
+      "id": "existing-018",
+      "name": "Left-Hand Glove",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        356,
+        553
+      ],
+      "zone": "bell",
+      "description": "Petronel Clove’s fencing and maskmaking establishment near Three Bells.",
+      "world_name": "Left-Hand Glove",
+      "placement": "new schematic city position",
+      "source_key": "a5"
+    },
+    {
+      "id": "existing-019",
+      "name": "Wren’s Table",
+      "origin": "existing",
+      "category": "Social",
+      "xy": [
+        471,
+        700
+      ],
+      "zone": "crownward",
+      "description": "Dining room visited by V, Mara and Elara.",
+      "world_name": "Wren’s Table",
+      "placement": "new schematic city position",
+      "source_key": "a5"
+    },
+    {
+      "id": "existing-020",
+      "name": "Workers’ drying gallery",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        285,
+        670
+      ],
+      "zone": "silk",
+      "description": "Gallery where the party heard the workers’ music.",
+      "world_name": "Workers’ drying gallery",
+      "placement": "new schematic city position",
+      "source_key": "a5"
+    },
+    {
+      "id": "existing-021",
+      "name": "Riverwalk",
+      "origin": "existing",
+      "category": "Street",
+      "xy": [
+        196,
+        463
+      ],
+      "zone": "west-quay",
+      "description": "Orsaven’s riverside promenade.",
+      "world_name": "Riverwalk",
+      "placement": "new schematic city position",
+      "source_key": "a5"
+    },
+    {
+      "id": "existing-022",
+      "name": "Marigold Playhouse",
+      "origin": "existing",
+      "category": "Social",
+      "xy": [
+        409,
+        851
+      ],
+      "zone": "market",
+      "description": "Theater visited on Day 170.",
+      "world_name": "Marigold Playhouse",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-023",
+      "name": "Cooper’s Yard",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        376,
+        1126
+      ],
+      "zone": "bridgeward",
+      "description": "Yard in the theater investigation.",
+      "world_name": "Cooper’s Yard",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-024",
+      "name": "Red Wheel warehouse",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        233,
+        913
+      ],
+      "zone": "south-quay",
+      "description": "Wool warehouse identified by its red-wheel gate.",
+      "world_name": "Red Wheel warehouse",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-025",
+      "name": "Royal mews",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        656,
+        469
+      ],
+      "zone": "palace",
+      "description": "The Crown’s griffon mews.",
+      "world_name": "Royal mews",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-026",
+      "name": "Arsenal pay hall",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        672,
+        839
+      ],
+      "zone": "crownward",
+      "description": "Public pay hall connected with the pensioners’ protest.",
+      "world_name": "Arsenal pay hall",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-027",
+      "name": "Orsaven Exchange",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        215,
+        502
+      ],
+      "zone": "west-quay",
+      "description": "Merchant exchange and reception venue.",
+      "world_name": "Orsaven Exchange",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-028",
+      "name": "Royal Treasury",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        555,
+        502
+      ],
+      "zone": "palace",
+      "description": "Ossent Crown treasury.",
+      "world_name": "Royal Treasury",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-029",
+      "name": "Old Crown Market",
+      "origin": "existing",
+      "category": "Square",
+      "xy": [
+        425,
+        875
+      ],
+      "zone": "market",
+      "description": "Market visited in Orsaven.",
+      "world_name": "Old Crown Market",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-030",
+      "name": "Western gate infirmary",
+      "origin": "existing",
+      "category": "Religion",
+      "xy": [
+        324,
+        1261
+      ],
+      "zone": "bridgeward",
+      "description": "Dispatch point for the western hospice-road relay.",
+      "world_name": "Western gate infirmary",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-031",
+      "name": "Western District Watch Annex",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        247,
+        746
+      ],
+      "zone": "silk",
+      "description": "City Watch offices.",
+      "world_name": "Western District Watch Annex",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-032",
+      "name": "Burial hillside",
+      "origin": "existing",
+      "category": "Unplaced",
+      "xy": null,
+      "zone": null,
+      "description": "Keeper-tended burial ground in the Orsaven area. Distinct from the ground north of Rethwyn manor.",
+      "world_name": "Burial hillside",
+      "placement": "exact city location remains open",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-033",
+      "name": "North Quay",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "north-quay",
+      "description": "Orsaven’s commercial quay, including the North Quay joiners.",
+      "world_name": "North Quay",
+      "placement": "district boundary; newly assigned",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-034",
+      "name": "South Quay",
+      "origin": "existing",
+      "category": "District",
+      "xy": null,
+      "zone": "south-quay",
+      "description": "Bonded cargo district named in the city and freight records.",
+      "world_name": "South Quay",
+      "placement": "district boundary; newly assigned",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-035",
+      "name": "Vossick’s coach yard",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        904,
+        384
+      ],
+      "zone": "eastgate",
+      "description": "Orsaven yard used for the party’s carriage purchase.",
+      "world_name": "Vossick’s coach yard",
+      "placement": "new schematic city position",
+      "source_key": "a6"
+    },
+    {
+      "id": "existing-036",
+      "name": "Orsaven courthouse",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        678,
+        776
+      ],
+      "zone": "crownward",
+      "description": "City court where the Quenwood case came to trial.",
+      "world_name": "Orsaven courthouse",
+      "placement": "new schematic city position",
+      "source_key": "q"
+    },
+    {
+      "id": "existing-037",
+      "name": "The Bent Sounding Line",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        171,
+        518
+      ],
+      "zone": "west-quay",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "The Bent Sounding Line",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-038",
+      "name": "The Spare Axle",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        912,
+        334
+      ],
+      "zone": "eastgate",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "The Spare Axle",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-039",
+      "name": "Margin & Seal",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        575,
+        363
+      ],
+      "zone": "old-crown",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Margin & Seal",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-040",
+      "name": "North Quay Glazier",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        164,
+        237
+      ],
+      "zone": "north-quay",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "North Quay Glazier",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-041",
+      "name": "Reedbank Sail Loft",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        198,
+        421
+      ],
+      "zone": "west-quay",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Reedbank Sail Loft",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-042",
+      "name": "Gatehouse Instrument Repair",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        855,
+        307
+      ],
+      "zone": "eastgate",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Gatehouse Instrument Repair",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-043",
+      "name": "Ember Crust Bakehouse",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        322,
+        243
+      ],
+      "zone": "green",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Ember Crust Bakehouse",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-044",
+      "name": "Surveyor’s Rule",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        756,
+        229
+      ],
+      "zone": "scholars",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Surveyor’s Rule",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-045",
+      "name": "Two Spindles Clothiers",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        320,
+        728
+      ],
+      "zone": "silk",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Two Spindles Clothiers",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-046",
+      "name": "Lark Street Letter Writer",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        487,
+        253
+      ],
+      "zone": "avenue",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Lark Street Letter Writer",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-047",
+      "name": "Breakwater Smithy",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        164,
+        790
+      ],
+      "zone": "south-quay",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Breakwater Smithy",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-048",
+      "name": "Last Turn Boot Repair",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        852,
+        1122
+      ],
+      "zone": "south-garden",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Last Turn Boot Repair",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-049",
+      "name": "Copper Nose Kennels",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        920,
+        404
+      ],
+      "zone": "eastgate",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Copper Nose Kennels",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-050",
+      "name": "Switchback Saddlery",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        702,
+        1230
+      ],
+      "zone": "southgate",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Switchback Saddlery",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-051",
+      "name": "Old Arch Scaffold Yard",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        577,
+        1000
+      ],
+      "zone": "artisans",
+      "description": "Orsaven business listed in the city dealer register.",
+      "world_name": "Old Arch Scaffold Yard",
+      "placement": "new schematic city position",
+      "source_key": "market"
+    },
+    {
+      "id": "existing-052",
+      "name": "Bellmont Trading House",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        224,
+        532
+      ],
+      "zone": "west-quay",
+      "description": "Trading house whose inventory was used to identify goods in the freight investigation.",
+      "world_name": "Bellmont Trading House",
+      "placement": "new schematic city position",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-053",
+      "name": "Exchange Hall",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        222,
+        507
+      ],
+      "zone": "west-quay",
+      "description": "The Exchange’s venue for the Lowland Contracts Reception. The public commercial records area was open to the party’s inquiries on Day 327.",
+      "world_name": "Exchange Hall",
+      "placement": "new schematic city position",
+      "source_key": "states"
+    },
+    {
+      "id": "existing-054",
+      "name": "Three Bells carters’ yard",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        316,
+        555
+      ],
+      "zone": "bell",
+      "description": "Blue-shuttered yard referenced in the Day 165 investigation.",
+      "world_name": "Three Bells carters’ yard",
+      "placement": "new schematic city position",
+      "source_key": "a4"
+    },
+    {
+      "id": "existing-055",
+      "name": "Orsaven’s principal trade channel",
+      "origin": "existing",
+      "category": "Water",
+      "xy": [
+        62,
+        543
+      ],
+      "zone": null,
+      "description": "Orsaven’s protected commercial waterway belongs to a separate river system from the Miregate. For Miregate Keep, take the southern road from Orsaven. The capital’s principal channel has no recorded proper name.",
+      "world_name": "Orsaven’s principal trade channel",
+      "placement": "new schematic city position",
+      "source_key": "geo"
+    },
+    {
+      "id": "existing-056",
+      "name": "Orsaven map room",
+      "origin": "existing",
+      "category": "Learning",
+      "xy": [
+        592,
+        717
+      ],
+      "zone": "crownward",
+      "description": "The collection keeper holds the original post-Convergence survey of the collapsed western crossing. On Day 325 the party consulted it under supervision and received an authenticated copy. The street address is unrecorded.",
+      "world_name": "Orsaven map room",
+      "placement": "new schematic city position",
+      "source_key": "keeper325"
+    },
+    {
+      "id": "existing-057",
+      "name": "Orsaven royal land-records office",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        525,
+        732
+      ],
+      "zone": "crownward",
+      "description": "The Crown register for the western service-house parcel is held here. The office recorded the conditional instrument on Day 326. On Day 347 it issued separate conditional recovery instruments for the western tower and ancestral seat. Each permits inspection, preservation and safe recovery within the verified scope. Final deeds depend on disposable parcel, safe access or isolation of hazards, and protection of resident, public and competing rights. The Silverward service-house instrument retains its own terms. Surrounding lands and mineral rights remain outside these grants.",
+      "world_name": "Orsaven royal land-records office",
+      "placement": "new schematic city position",
+      "source_key": "grant326"
+    },
+    {
+      "id": "existing-058",
+      "name": "Royal Palace of Orsaven",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        603,
+        550
+      ],
+      "zone": "palace",
+      "description": "The party met a royal councillor in a private audience chamber on Day 326 following an invitation.",
+      "world_name": "Royal Palace of Orsaven",
+      "placement": "new schematic city position",
+      "source_key": "pal326"
+    },
+    {
+      "id": "existing-059",
+      "name": "Orsaven shipwright’s yard",
+      "origin": "existing",
+      "category": "Industry",
+      "xy": [
+        154,
+        1138
+      ],
+      "zone": "south-quay",
+      "description": "A working boatyard on the city’s main commercial river. The quay stair leads to the service chamber for the skiff pen. On Day 326 the shipwright’s daughter offered to pilot or collect the party downstream on a future crossing by arrangement.",
+      "world_name": "Orsaven shipwright’s yard",
+      "placement": "new schematic city position",
+      "source_key": "yard326"
+    },
+    {
+      "id": "existing-060",
+      "name": "Orsaven passenger ferry landing",
+      "origin": "existing",
+      "category": "Transport",
+      "xy": [
+        137,
+        638
+      ],
+      "zone": "west-quay",
+      "description": "The ferry paymaster works at the ordinary landing’s counting office. The party visited on Day 326.",
+      "world_name": "Orsaven passenger ferry landing",
+      "placement": "new schematic city position",
+      "source_key": "ferry326"
+    },
+    {
+      "id": "existing-061",
+      "name": "Assessment landing",
+      "origin": "existing",
+      "category": "Transport",
+      "xy": [
+        177,
+        666
+      ],
+      "zone": "west-quay",
+      "description": "Public steps overlook the lower landing and its fenders from about 25 feet above. The party watched a ferry transfer here on Day 326 and followed the public towpath to Riverside Storehouse No. 1.",
+      "world_name": "Assessment landing",
+      "placement": "new schematic city position",
+      "source_key": "steps326"
+    },
+    {
+      "id": "existing-062",
+      "name": "Riverside Storehouse No. 1",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        174,
+        680
+      ],
+      "zone": "west-quay",
+      "description": "First of the two privately leased riverside stores reached from the assessment landing by public towpath. Its loading entrance faces the waterfront; the rear service entrance opens onto the uphill street.",
+      "world_name": "Riverside Storehouse No. 1",
+      "placement": "new schematic city position",
+      "source_key": "steps326"
+    },
+    {
+      "id": "existing-063",
+      "name": "Riverside Storehouse No. 2",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        177,
+        692
+      ],
+      "zone": "west-quay",
+      "description": "The second storehouse stands 150 feet farther along the public towpath from No. 1. Its loading bay is visible from outside.",
+      "world_name": "Riverside Storehouse No. 2",
+      "placement": "new schematic city position",
+      "source_key": "two326"
+    },
+    {
+      "id": "existing-064",
+      "name": "Uphill counting shop",
+      "origin": "existing",
+      "category": "Commerce",
+      "xy": [
+        202,
+        679
+      ],
+      "zone": "west-quay",
+      "description": "About 200 feet uphill from Riverside Storehouse No. 1. Ask at the public counter for Orren Vaskel, the route broker. His rented office is upstairs. The party attended a meeting there by arrangement on Day 328.",
+      "world_name": "Uphill counting shop",
+      "placement": "new schematic city position",
+      "source_key": "counter326"
+    },
+    {
+      "id": "existing-065",
+      "name": "House Veldrake townhouse",
+      "origin": "existing",
+      "category": "Residence",
+      "xy": [
+        476,
+        378
+      ],
+      "zone": "old-crown",
+      "description": "A townhouse in Orsaven’s Old Crown Ward. House Veldrake received visitors in its reception room on Day 327. Jorveth Sallow met the party later that day in a private business room by appointment.",
+      "world_name": "House Veldrake townhouse",
+      "placement": "new schematic city position",
+      "source_key": "veldrake327"
+    },
+    {
+      "id": "existing-066",
+      "name": "Tavosk’s public petition office",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        231,
+        522
+      ],
+      "zone": "west-quay",
+      "description": "Noldren Tavosk receives commercial callers at his public petition office in the Exchange district. On Day 327 the party presented a letter of introduction there.",
+      "world_name": "Tavosk’s public petition office",
+      "placement": "new schematic city position",
+      "source_key": "tavosk327"
+    },
+    {
+      "id": "existing-067",
+      "name": "Sabine Okoro's Concord office",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        546,
+        377
+      ],
+      "zone": "old-crown",
+      "description": "Sabine Okoro's established Concord office in Orsaven handles confidential correspondence and can serve as a neutral private meeting venue. The party visited it twice on Day 368 while Cirren received and answered Tobin's invitation. Its exact street is unrecorded, so it is a searchable Orsaven return point rather than a separate regional pin.",
+      "world_name": "Sabine Okoro's Concord office",
+      "placement": "new schematic city position",
+      "source_key": "sabine368"
+    },
+    {
+      "id": "existing-068",
+      "name": "West Common",
+      "origin": "existing",
+      "category": "Outlying",
+      "xy": null,
+      "zone": null,
+      "description": "From the city’s west gate, follow the trade road six miles, then the grass drove two miles to the west wool-gate. The party walked the approach in three hours on Day 370. Inside the common, the northern bank and ramp climb to a stone lookout about 15 feet high. The sheep road runs in a sunken cut along the south side.",
+      "world_name": "West Common",
+      "placement": "outside city map",
+      "source_key": "west370"
+    },
+    {
+      "id": "existing-069",
+      "name": "Astronomers’ Fall observatory",
+      "origin": "existing",
+      "category": "Learning",
+      "xy": [
+        751,
+        142
+      ],
+      "zone": "scholars",
+      "description": "An Orsaven observatory about two city miles uphill from Breakwater. Its safe public exterior entrance stands at the foot of an intact maintenance stair that reaches the archive floor without passing through the guardian chamber.",
+      "world_name": "Astronomers’ Fall observatory",
+      "placement": "new schematic city position",
+      "source_key": "atlasD429Orsaven"
+    },
+    {
+      "id": "existing-070",
+      "name": "Orsaven Crown arrival chamber",
+      "origin": "existing",
+      "category": "Government",
+      "xy": [
+        611,
+        473
+      ],
+      "zone": "palace",
+      "description": "A guarded permanent inbound teleportation circle stands in an arrival chamber off the palace’s outer receiving complex. V knows the sequence for eligible arrival under palace security; onward access and passenger permission remain controlled.",
+      "world_name": "Orsaven Crown arrival chamber",
+      "placement": "new schematic city position",
+      "source_key": "atlasD429Orsaven"
+    },
+    {
+      "id": "design-001",
+      "name": "Northgate",
+      "origin": "design",
+      "category": "Transport",
+      "xy": [
+        627,
+        91
+      ],
+      "zone": "scholars",
+      "description": "The principal northern wall gate and road approach.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-002",
+      "name": "East Gate",
+      "origin": "design",
+      "category": "Transport",
+      "xy": [
+        1010,
+        701
+      ],
+      "zone": "east-square",
+      "description": "Gate on the principal east–west road; eastern approach from Caereth is established, exact plan position is new.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-003",
+      "name": "South Gate",
+      "origin": "design",
+      "category": "Transport",
+      "xy": [
+        822,
+        1207
+      ],
+      "zone": "south-garden",
+      "description": "Gate opening toward the southern land roads; the Miregate journey remains overland.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-004",
+      "name": "Western gate",
+      "origin": "design",
+      "category": "Transport",
+      "xy": [
+        336,
+        1297
+      ],
+      "zone": "bridgeward",
+      "description": "The established western gate, placed at the southwest crossing approach; the onward westbound route is outside this image.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-005",
+      "name": "Riverfort Keep",
+      "origin": "design",
+      "category": "Government",
+      "xy": [
+        106,
+        1300
+      ],
+      "zone": "island",
+      "description": "Fortified island compound shown on the artwork; no special garrison or political ownership established.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-006",
+      "name": "Kingsway",
+      "origin": "design",
+      "category": "Street",
+      "xy": [
+        447,
+        178
+      ],
+      "zone": "avenue",
+      "description": "Broad north avenue through the planned city extension.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-007",
+      "name": "Kingsway Fountain",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        616,
+        177
+      ],
+      "zone": "scholars",
+      "description": "Visible circular fountain and intersection in the northern planned wards.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-008",
+      "name": "Northwall Green",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        319,
+        88
+      ],
+      "zone": "northgate",
+      "description": "Enclosed green and garden beside the northern wall.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-009",
+      "name": "Lamplight College",
+      "origin": "design",
+      "category": "Learning",
+      "xy": [
+        752,
+        202
+      ],
+      "zone": "scholars",
+      "description": "Large northern courtyard complex designated for scholarly use; institutional leadership remains open.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-010",
+      "name": "Eastgate Market",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        882,
+        282
+      ],
+      "zone": "eastgate",
+      "description": "Public trade square and adjacent commercial streets in the eastern approach.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-011",
+      "name": "East Gate Parade",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        963,
+        700
+      ],
+      "zone": "east-square",
+      "description": "Broad plaza just inside the eastern wall gate.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-012",
+      "name": "Gardenwall Court",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        859,
+        516
+      ],
+      "zone": "east-terrace",
+      "description": "Enclosed garden court among the eastern estates.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-013",
+      "name": "Southgarden Fountain",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        776,
+        1038
+      ],
+      "zone": "south-garden",
+      "description": "Visible fountain plaza at the junction of southern avenues.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-014",
+      "name": "Southgarden Park",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        757,
+        1146
+      ],
+      "zone": "south-garden",
+      "description": "Large formal garden complex in the southern ward.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-015",
+      "name": "Old Crown Gate",
+      "origin": "design",
+      "category": "Transport",
+      "xy": [
+        448,
+        332
+      ],
+      "zone": "old-crown",
+      "description": "Gate through an older inner wall.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-016",
+      "name": "Palace Receiving Court",
+      "origin": "design",
+      "category": "Government",
+      "xy": [
+        608,
+        445
+      ],
+      "zone": "palace",
+      "description": "Outer palace receiving complex; controlled admission, not a public shortcut into the palace.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-017",
+      "name": "Crown Gardens",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        628,
+        618
+      ],
+      "zone": "palace",
+      "description": "Formal palace gardens shown within the royal enclosure; access not assumed.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-018",
+      "name": "Crownward Grand Square",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        600,
+        847
+      ],
+      "zone": "crownward",
+      "description": "Major central civic plaza between monumental buildings.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-019",
+      "name": "Cloister Gardens",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        798,
+        861
+      ],
+      "zone": "temple",
+      "description": "Walled garden and religious/institutional precinct; specific ownership unassigned.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-020",
+      "name": "The Lantern Court",
+      "origin": "design",
+      "category": "Square",
+      "xy": [
+        386,
+        260
+      ],
+      "zone": "green",
+      "description": "Neighborhood court in the northern residential streets.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-021",
+      "name": "South Quay Customs Yard",
+      "origin": "design",
+      "category": "Government",
+      "xy": [
+        223,
+        957
+      ],
+      "zone": "south-quay",
+      "description": "Large waterfront yard suitable for ordinary freight inspection; no authority or tariff change established.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-022",
+      "name": "Silk Market Public Stair",
+      "origin": "design",
+      "category": "Transport",
+      "xy": [
+        256,
+        722
+      ],
+      "zone": "silk",
+      "description": "Public stair in the established silk-market area; schematic new placement.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-023",
+      "name": "Silk Market Covered Arcade",
+      "origin": "design",
+      "category": "Commerce",
+      "xy": [
+        289,
+        743
+      ],
+      "zone": "silk",
+      "description": "Established separately owned covered arcade, represented by a schematic location; ownership details unchanged.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-024",
+      "name": "Hammer Court Workshops",
+      "origin": "design",
+      "category": "Industry",
+      "xy": [
+        589,
+        946
+      ],
+      "zone": "artisans",
+      "description": "Cluster of craft buildings near the older wall.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-025",
+      "name": "Bridgeward Carters’ Court",
+      "origin": "design",
+      "category": "Commerce",
+      "xy": [
+        364,
+        1202
+      ],
+      "zone": "bridgeward",
+      "description": "Carters’ and service-trade court near the southwestern crossing approach.",
+      "placement": "new map designation; no played visit implied"
+    },
+    {
+      "id": "design-026",
+      "name": "Southern River Yard",
+      "origin": "design",
+      "category": "Industry",
+      "xy": [
+        204,
+        1101
+      ],
+      "zone": "south-quay",
+      "description": "Large waterfront repair and storage buildings.",
+      "placement": "new map designation; no played visit implied"
+    }
+  ],
+  "notes": [
+    "All prior atlas place text and parent identities remain unchanged.",
+    "New pin positions and zone boundaries are schematic design assignments, not previously surveyed facts.",
+    "The western gate placement is schematic: the artwork ends at a fortified river island, not a complete westbound crossing.",
+    "West Common is eight road miles beyond the west gate and is outside this image. The burial hillside remains unplaced.",
+    "The known observatory uphill route and storehouse distances control over image spacing.",
+    "Orsaven’s principal trade channel remains unnamed and separate from the Miregate River."
+  ]
+}

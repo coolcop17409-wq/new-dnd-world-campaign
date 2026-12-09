@@ -1,0 +1,902 @@
+{
+  "schema_version": 2,
+  "city_id": "selwick",
+  "city_name": "Selwick",
+  "state": "Charter Coast",
+  "region": "Namarra",
+  "parent_world_name": "Selwick",
+  "summary": "Selwick governs its own harbor and sends representatives to Veyport. Its growing trade gives local delegates a reason to press the older ports for naval spending and greater representation.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "28c8a5d60007a31f30172b6767c28946f2d27d84a931d39696196e4d9e9e8ca2",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "old-hook",
+      "name": "Old Hook",
+      "description": "The first wharves follow the ragged line of the shore. Small coastal boats still take advantage of its sheltered corners to unload near the fish stalls.",
+      "polygon": [
+        [
+          146,
+          195
+        ],
+        [
+          271,
+          182
+        ],
+        [
+          369,
+          161
+        ],
+        [
+          428,
+          177
+        ],
+        [
+          497,
+          238
+        ],
+        [
+          538,
+          310
+        ],
+        [
+          468,
+          366
+        ],
+        [
+          369,
+          346
+        ],
+        [
+          297,
+          312
+        ],
+        [
+          220,
+          284
+        ],
+        [
+          125,
+          261
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        361,
+        249
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "lightkeepers-rise",
+      "name": "Lightkeepers’ Rise",
+      "description": "Small houses climb the seaward approach to an enclosed institutional quarter. Couriers can move quickly between the old harbor and council hill.",
+      "polygon": [
+        [
+          407,
+          141
+        ],
+        [
+          489,
+          95
+        ],
+        [
+          668,
+          79
+        ],
+        [
+          722,
+          102
+        ],
+        [
+          689,
+          197
+        ],
+        [
+          643,
+          233
+        ],
+        [
+          530,
+          276
+        ],
+        [
+          476,
+          212
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        557,
+        173
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "founders-lane",
+      "name": "Founders’ Lane",
+      "description": "Tightly curved streets mark the older merchant settlement. Stores change hands, but their narrow entrances still follow the first cart tracks.",
+      "polygon": [
+        [
+          486,
+          351
+        ],
+        [
+          558,
+          287
+        ],
+        [
+          676,
+          246
+        ],
+        [
+          717,
+          261
+        ],
+        [
+          722,
+          356
+        ],
+        [
+          676,
+          392
+        ],
+        [
+          637,
+          435
+        ],
+        [
+          553,
+          425
+        ],
+        [
+          471,
+          451
+        ],
+        [
+          438,
+          412
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        600,
+        353
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-council-close",
+      "name": "The Council Close",
+      "description": "The local council meets among open courts and arcades. Merchants can address a local officeholder here before a larger issue goes to Veyport.",
+      "polygon": [
+        [
+          786,
+          251
+        ],
+        [
+          868,
+          220
+        ],
+        [
+          1014,
+          220
+        ],
+        [
+          1083,
+          256
+        ],
+        [
+          1062,
+          340
+        ],
+        [
+          1073,
+          417
+        ],
+        [
+          1024,
+          471
+        ],
+        [
+          906,
+          471
+        ],
+        [
+          791,
+          451
+        ],
+        [
+          768,
+          358
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        903,
+        340
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "orchard-wall",
+      "name": "Orchard Wall",
+      "description": "Merchant houses and walled fruit gardens occupy the quieter stretch below the north wall. Their streets connect directly to the council quarter.",
+      "polygon": [
+        [
+          1027,
+          84
+        ],
+        [
+          1144,
+          77
+        ],
+        [
+          1341,
+          108
+        ],
+        [
+          1403,
+          154
+        ],
+        [
+          1362,
+          220
+        ],
+        [
+          1254,
+          233
+        ],
+        [
+          1129,
+          200
+        ],
+        [
+          1060,
+          197
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1260,
+        166
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "new-merchants-gardens",
+      "name": "New Merchants’ Gardens",
+      "description": "Regular streets and landscaped squares give wealthy families room to expand. The workshops that supply these houses lie a few turns farther east.",
+      "polygon": [
+        [
+          1111,
+          233
+        ],
+        [
+          1229,
+          253
+        ],
+        [
+          1372,
+          238
+        ],
+        [
+          1400,
+          312
+        ],
+        [
+          1403,
+          417
+        ],
+        [
+          1313,
+          420
+        ],
+        [
+          1226,
+          453
+        ],
+        [
+          1096,
+          428
+        ],
+        [
+          1108,
+          358
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1213,
+        348
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-four-piers",
+      "name": "The Four Piers",
+      "description": "Long quays take overseas cargo straight into matching banks of warehouses. Traffic moves inland through a few heavily used junctions.",
+      "polygon": [
+        [
+          351,
+          471
+        ],
+        [
+          433,
+          453
+        ],
+        [
+          492,
+          471
+        ],
+        [
+          499,
+          558
+        ],
+        [
+          509,
+          607
+        ],
+        [
+          504,
+          696
+        ],
+        [
+          509,
+          763
+        ],
+        [
+          474,
+          819
+        ],
+        [
+          394,
+          824
+        ],
+        [
+          397,
+          776
+        ],
+        [
+          297,
+          773
+        ],
+        [
+          300,
+          730
+        ],
+        [
+          397,
+          730
+        ],
+        [
+          397,
+          699
+        ],
+        [
+          315,
+          699
+        ],
+        [
+          323,
+          650
+        ],
+        [
+          394,
+          650
+        ],
+        [
+          394,
+          617
+        ],
+        [
+          317,
+          614
+        ],
+        [
+          315,
+          573
+        ],
+        [
+          394,
+          571
+        ],
+        [
+          394,
+          535
+        ],
+        [
+          320,
+          535
+        ],
+        [
+          320,
+          489
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        448,
+        594
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-arcades",
+      "name": "The Arcades",
+      "description": "Warehouses give way to trade courts where cargoes can be seen and sampled in person. Rented rooms look down on the traffic.",
+      "polygon": [
+        [
+          527,
+          463
+        ],
+        [
+          668,
+          440
+        ],
+        [
+          745,
+          466
+        ],
+        [
+          822,
+          489
+        ],
+        [
+          878,
+          532
+        ],
+        [
+          842,
+          591
+        ],
+        [
+          763,
+          576
+        ],
+        [
+          712,
+          530
+        ],
+        [
+          640,
+          540
+        ],
+        [
+          566,
+          591
+        ],
+        [
+          527,
+          594
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        594,
+        506
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "lantern-streets",
+      "name": "Lantern Streets",
+      "description": "Dense residential blocks house the hands who built the new quays and keep them running. Inland squares provide a little daylight and a public pump.",
+      "polygon": [
+        [
+          609,
+          602
+        ],
+        [
+          681,
+          548
+        ],
+        [
+          737,
+          586
+        ],
+        [
+          822,
+          620
+        ],
+        [
+          950,
+          648
+        ],
+        [
+          1027,
+          643
+        ],
+        [
+          1080,
+          663
+        ],
+        [
+          1057,
+          740
+        ],
+        [
+          988,
+          794
+        ],
+        [
+          876,
+          801
+        ],
+        [
+          783,
+          776
+        ],
+        [
+          707,
+          727
+        ],
+        [
+          607,
+          709
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        877,
+        717
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "oxcart-gate",
+      "name": "Oxcart Gate",
+      "description": "Freight sheds line the southern approach from the farms. Drays park inland of the quays until a berth runner fetches them.",
+      "polygon": [
+        [
+          517,
+          732
+        ],
+        [
+          607,
+          730
+        ],
+        [
+          691,
+          748
+        ],
+        [
+          765,
+          794
+        ],
+        [
+          852,
+          824
+        ],
+        [
+          852,
+          878
+        ],
+        [
+          696,
+          893
+        ],
+        [
+          563,
+          876
+        ],
+        [
+          515,
+          847
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        611,
+        808
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-makers-wall",
+      "name": "The Makers’ Wall",
+      "description": "The outer workshops serve outgoing ships and the farms behind the city. Larger roofs mark broad work floors, timber stores and shared yards.",
+      "polygon": [
+        [
+          1134,
+          630
+        ],
+        [
+          1260,
+          614
+        ],
+        [
+          1357,
+          545
+        ],
+        [
+          1408,
+          530
+        ],
+        [
+          1403,
+          684
+        ],
+        [
+          1306,
+          771
+        ],
+        [
+          1203,
+          845
+        ],
+        [
+          1088,
+          873
+        ],
+        [
+          1055,
+          806
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1206,
+        726
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-hook-steps",
+      "name": "The Hook Steps",
+      "district": "old-hook",
+      "xy": [
+        335,
+        261
+      ],
+      "category": "Landing",
+      "description": "Low steps give shallow boats a place to land at different states of the tide.",
+      "status": "design",
+      "zone": "old-hook",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lightkeepers-court",
+      "name": "Lightkeepers’ Court",
+      "district": "lightkeepers-rise",
+      "xy": [
+        573,
+        131
+      ],
+      "category": "Navigation",
+      "description": "Pilot families keep signal gear in a sheltered court where damp flags and ropes can dry.",
+      "status": "design",
+      "zone": "lightkeepers-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-brass-scale",
+      "name": "The Brass Scale",
+      "district": "founders-lane",
+      "xy": [
+        584,
+        366
+      ],
+      "category": "Commerce",
+      "description": "A public set of tested weights serves merchants who need a second measure before closing a deal.",
+      "status": "design",
+      "zone": "founders-lane",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "council-of-selwick",
+      "name": "Council of Selwick",
+      "district": "the-council-close",
+      "xy": [
+        929,
+        305
+      ],
+      "category": "Government",
+      "description": "The member port governs its own affairs here and sends representatives to the Assembly of Harbors.",
+      "status": "established",
+      "zone": "the-council-close",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-petition-pavement",
+      "name": "The Petition Pavement",
+      "district": "the-council-close",
+      "xy": [
+        932,
+        387
+      ],
+      "category": "Civic",
+      "description": "Public business spills from the hall into a paved square where delegates can hear crews and householders.",
+      "status": "design",
+      "zone": "the-council-close",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-three-orchard-houses",
+      "name": "The Three Orchard Houses",
+      "district": "orchard-wall",
+      "xy": [
+        1216,
+        156
+      ],
+      "category": "Estate",
+      "description": "Three courtyard houses share a garden wall and a carriage turnout wide enough for visiting factors.",
+      "status": "design",
+      "zone": "orchard-wall",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bellflower-court",
+      "name": "Bellflower Court",
+      "district": "new-merchants-gardens",
+      "xy": [
+        1211,
+        348
+      ],
+      "category": "Estate",
+      "description": "The estate courtyard opens under a covered passage so guests can alight in shelter.",
+      "status": "design",
+      "zone": "new-merchants-gardens",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "four-piers-weighhouse",
+      "name": "Four Piers Weighhouse",
+      "district": "the-four-piers",
+      "xy": [
+        451,
+        637
+      ],
+      "category": "Warehouse",
+      "description": "A covered scale and a row of tally desks let merchants clear goods while the next vessel is unloading.",
+      "status": "design",
+      "zone": "the-four-piers",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-sample-arcade",
+      "name": "The Sample Arcade",
+      "district": "the-arcades",
+      "xy": [
+        640,
+        492
+      ],
+      "category": "Commerce",
+      "description": "Brokers set out folded cloth, graded grain and stoppered oil jars beneath the colonnade.",
+      "status": "design",
+      "zone": "the-arcades",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "crew-share-house",
+      "name": "Crew Share House",
+      "district": "lantern-streets",
+      "xy": [
+        783,
+        671
+      ],
+      "category": "Guildhall",
+      "description": "Mariners and their families meet here to arrange the agreed absent share for a lost crewmember’s dependents.",
+      "status": "design",
+      "zone": "lantern-streets",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-teamsters-yard",
+      "name": "The Teamsters’ Yard",
+      "district": "oxcart-gate",
+      "xy": [
+        632,
+        804
+      ],
+      "category": "Caravanserai",
+      "description": "A freighter can hire a second team or stable an animal while cargo is being weighed.",
+      "status": "design",
+      "zone": "oxcart-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-spar-court",
+      "name": "The Spar Court",
+      "district": "the-makers-wall",
+      "xy": [
+        1226,
+        730
+      ],
+      "category": "Workshop",
+      "description": "Carpenters season and trim smaller masts in a long, open yard protected by the wall.",
+      "status": "design",
+      "zone": "the-makers-wall",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

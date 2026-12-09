@@ -1,0 +1,953 @@
+{
+  "schema_version": 2,
+  "city_id": "talaris",
+  "city_name": "Talaris",
+  "state": "Talassar",
+  "region": "Arden",
+  "parent_world_name": "Talaris",
+  "summary": "Talassar’s royal court overlooks a working harbor. Fleet contracts, overseas cargo and the crown’s treasury all compete for the same stretch of waterfront.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7c00e735453243afff8e167e949325d4c29f1e4142d2dee51d56ac40e938924b",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-heights",
+      "name": "Crown Heights",
+      "description": "Royal audiences, treasury business and naval patronage draw petitioners up from the quays. The last approach winds through a belt of planted courts.",
+      "polygon": [
+        [
+          131,
+          131
+        ],
+        [
+          241,
+          82
+        ],
+        [
+          376,
+          90
+        ],
+        [
+          402,
+          187
+        ],
+        [
+          389,
+          259
+        ],
+        [
+          312,
+          317
+        ],
+        [
+          212,
+          264
+        ],
+        [
+          123,
+          223
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        296,
+        194
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "laurel-terrace",
+      "name": "Laurel Terrace",
+      "description": "Aristocratic houses line the slope below the royal walls. Formal gardens break into narrow lanes of tenants’ homes at the bottom.",
+      "polygon": [
+        [
+          123,
+          236
+        ],
+        [
+          215,
+          276
+        ],
+        [
+          282,
+          317
+        ],
+        [
+          353,
+          289
+        ],
+        [
+          364,
+          340
+        ],
+        [
+          307,
+          440
+        ],
+        [
+          215,
+          420
+        ],
+        [
+          120,
+          428
+        ],
+        [
+          64,
+          387
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        164,
+        343
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "northgate-lanes",
+      "name": "Northgate Lanes",
+      "description": "Merchants arriving by road break up their loads beneath the high city wall. Lodgings, stables and suppliers fill the old gate approaches.",
+      "polygon": [
+        [
+          397,
+          92
+        ],
+        [
+          535,
+          61
+        ],
+        [
+          732,
+          79
+        ],
+        [
+          719,
+          184
+        ],
+        [
+          614,
+          233
+        ],
+        [
+          479,
+          248
+        ],
+        [
+          402,
+          218
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        541,
+        150
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "scribes-ridges",
+      "name": "Scribes’ Ridges",
+      "description": "Money changers, scriveners and clerks keep rooms above the water. Stepped lanes shorten the walk between countinghouse and palace.",
+      "polygon": [
+        [
+          410,
+          253
+        ],
+        [
+          486,
+          261
+        ],
+        [
+          630,
+          248
+        ],
+        [
+          707,
+          215
+        ],
+        [
+          707,
+          323
+        ],
+        [
+          637,
+          366
+        ],
+        [
+          515,
+          369
+        ],
+        [
+          412,
+          397
+        ],
+        [
+          346,
+          438
+        ],
+        [
+          366,
+          346
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        449,
+        321
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "shipowners-walk",
+      "name": "Shipowners’ Walk",
+      "description": "Stone courts behind the waterfront house ship owners and naval factors. Patrols and freight runners use the same north-south streets.",
+      "polygon": [
+        [
+          740,
+          84
+        ],
+        [
+          896,
+          90
+        ],
+        [
+          957,
+          143
+        ],
+        [
+          940,
+          238
+        ],
+        [
+          886,
+          348
+        ],
+        [
+          765,
+          366
+        ],
+        [
+          727,
+          320
+        ],
+        [
+          730,
+          200
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        837,
+        205
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-crescent-quays",
+      "name": "The Crescent Quays",
+      "description": "Wharves curve around the head of the natural harbor. Customs sheds and public scales occupy the strip between the carriage road and the water.",
+      "polygon": [
+        [
+          481,
+          407
+        ],
+        [
+          584,
+          381
+        ],
+        [
+          689,
+          369
+        ],
+        [
+          806,
+          374
+        ],
+        [
+          901,
+          356
+        ],
+        [
+          947,
+          376
+        ],
+        [
+          909,
+          440
+        ],
+        [
+          806,
+          428
+        ],
+        [
+          704,
+          425
+        ],
+        [
+          614,
+          438
+        ],
+        [
+          515,
+          486
+        ],
+        [
+          463,
+          525
+        ],
+        [
+          425,
+          517
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        524,
+        436
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "shipwrights-bank",
+      "name": "Shipwrights’ Bank",
+      "description": "Timber yards and crowded shipwrights’ housing share the bank below the palace. A vessel under repair can take up an entire street end.",
+      "polygon": [
+        [
+          177,
+          443
+        ],
+        [
+          307,
+          451
+        ],
+        [
+          397,
+          404
+        ],
+        [
+          461,
+          394
+        ],
+        [
+          420,
+          507
+        ],
+        [
+          443,
+          553
+        ],
+        [
+          369,
+          596
+        ],
+        [
+          251,
+          609
+        ],
+        [
+          161,
+          556
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        275,
+        527
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "lantern-steps",
+      "name": "Lantern Steps",
+      "description": "Homes and inexpensive boarding rooms press against the southwest wall. At dusk, lamps mark the turns up from the outlying piers.",
+      "polygon": [
+        [
+          143,
+          563
+        ],
+        [
+          251,
+          620
+        ],
+        [
+          356,
+          607
+        ],
+        [
+          420,
+          579
+        ],
+        [
+          453,
+          620
+        ],
+        [
+          433,
+          673
+        ],
+        [
+          374,
+          745
+        ],
+        [
+          394,
+          806
+        ],
+        [
+          243,
+          827
+        ],
+        [
+          138,
+          755
+        ],
+        [
+          102,
+          668
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        269,
+        726
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "sailcloth-ward",
+      "name": "Sailcloth Ward",
+      "description": "Weavers, suppliers and households in naval service occupy the large eastern landward neighborhoods. Their wagons descend directly to the guarded basin.",
+      "polygon": [
+        [
+          970,
+          154
+        ],
+        [
+          1088,
+          146
+        ],
+        [
+          1175,
+          128
+        ],
+        [
+          1254,
+          164
+        ],
+        [
+          1213,
+          269
+        ],
+        [
+          1101,
+          317
+        ],
+        [
+          1011,
+          374
+        ],
+        [
+          947,
+          353
+        ],
+        [
+          914,
+          305
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1044,
+        245
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-naval-basin",
+      "name": "The Naval Basin",
+      "description": "Restricted quays and broad work sheds give the crown a separate naval establishment. The basin opens through a narrow guarded entry.",
+      "polygon": [
+        [
+          1144,
+          389
+        ],
+        [
+          1213,
+          325
+        ],
+        [
+          1331,
+          320
+        ],
+        [
+          1418,
+          328
+        ],
+        [
+          1464,
+          371
+        ],
+        [
+          1467,
+          530
+        ],
+        [
+          1408,
+          571
+        ],
+        [
+          1390,
+          548
+        ],
+        [
+          1403,
+          509
+        ],
+        [
+          1403,
+          407
+        ],
+        [
+          1229,
+          404
+        ],
+        [
+          1190,
+          453
+        ],
+        [
+          1188,
+          556
+        ],
+        [
+          1129,
+          556
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1403,
+        368
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-outer-arsenal",
+      "name": "The Outer Arsenal",
+      "description": "Support workshops and heavy stores occupy the eastern seaward headland. Roads approach inland of the exposed breakwater.",
+      "polygon": [
+        [
+          1126,
+          576
+        ],
+        [
+          1208,
+          579
+        ],
+        [
+          1203,
+          635
+        ],
+        [
+          1298,
+          653
+        ],
+        [
+          1377,
+          635
+        ],
+        [
+          1408,
+          573
+        ],
+        [
+          1434,
+          568
+        ],
+        [
+          1454,
+          689
+        ],
+        [
+          1403,
+          788
+        ],
+        [
+          1295,
+          824
+        ],
+        [
+          1211,
+          781
+        ],
+        [
+          1103,
+          753
+        ],
+        [
+          1068,
+          727
+        ],
+        [
+          1085,
+          689
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1325,
+        726
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-windward-road",
+      "name": "The Windward Road",
+      "description": "Walled streets between inland farms and the royal basin give carriers their last staging ground before their loads are inspected.",
+      "polygon": [
+        [
+          1254,
+          143
+        ],
+        [
+          1341,
+          187
+        ],
+        [
+          1423,
+          236
+        ],
+        [
+          1449,
+          300
+        ],
+        [
+          1334,
+          284
+        ],
+        [
+          1234,
+          302
+        ],
+        [
+          1147,
+          340
+        ],
+        [
+          1114,
+          338
+        ],
+        [
+          1172,
+          287
+        ],
+        [
+          1234,
+          261
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1305,
+        227
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "royal-court-of-talassar",
+      "name": "Royal Court of Talassar",
+      "district": "crown-heights",
+      "xy": [
+        259,
+        172
+      ],
+      "category": "Government",
+      "description": "The sovereign holds court in the limestone compound above the port. Approaching on foot gives visitors time to see how far the fleet’s masts extend.",
+      "status": "established",
+      "zone": "crown-heights",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "royal-treasury",
+      "name": "Royal Treasury",
+      "district": "crown-heights",
+      "xy": [
+        325,
+        148
+      ],
+      "category": "Government",
+      "description": "The royal treasury occupies an inner range close to the court and its guarded road.",
+      "status": "established",
+      "zone": "crown-heights",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "laurel-walk",
+      "name": "Laurel Walk",
+      "district": "laurel-terrace",
+      "xy": [
+        236,
+        361
+      ],
+      "category": "Garden",
+      "description": "A broad path through the garden terraces gives petitioners a place to wait for an audience.",
+      "status": "design",
+      "zone": "laurel-terrace",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-four-mules",
+      "name": "The Four Mules",
+      "district": "northgate-lanes",
+      "xy": [
+        538,
+        151
+      ],
+      "category": "Inn",
+      "description": "A large yard lets handlers water and unyoke a team clear of the road.",
+      "status": "design",
+      "zone": "northgate-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-copyists-stair",
+      "name": "The Copyists’ Stair",
+      "district": "scribes-ridges",
+      "xy": [
+        530,
+        305
+      ],
+      "category": "Commerce",
+      "description": "Copyists rent sheltered desks along the stair and carry dispatches downhill for an additional fee.",
+      "status": "design",
+      "zone": "scribes-ridges",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "blue-slate-exchange",
+      "name": "Blue Slate Exchange",
+      "district": "shipowners-walk",
+      "xy": [
+        804,
+        233
+      ],
+      "category": "Commerce",
+      "description": "Owners post freight offers beside the inn where masters sign crews.",
+      "status": "design",
+      "zone": "shipowners-walk",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "royal-customs-house",
+      "name": "Royal Customs House",
+      "district": "the-crescent-quays",
+      "xy": [
+        724,
+        402
+      ],
+      "category": "Customs",
+      "description": "Clerks receive cargo declarations on the landward side while crews wait under the seaward arcade.",
+      "status": "design",
+      "zone": "the-crescent-quays",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hawser-court",
+      "name": "Hawser Court",
+      "district": "shipwrights-bank",
+      "xy": [
+        315,
+        520
+      ],
+      "category": "Workshop",
+      "description": "Riggers stretch, twist and inspect line in a yard long enough to handle a ship’s principal warps.",
+      "status": "design",
+      "zone": "shipwrights-bank",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-unanswered-bell-steps",
+      "name": "The Unanswered Bell Steps",
+      "district": "lantern-steps",
+      "xy": [
+        251,
+        701
+      ],
+      "category": "Memorial",
+      "description": "Residents gather here at the annual harbor remembrance to name missing crews and ships.",
+      "status": "design",
+      "zone": "lantern-steps",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "clothbuyers-court",
+      "name": "Clothbuyers’ Court",
+      "district": "sailcloth-ward",
+      "xy": [
+        1062,
+        223
+      ],
+      "category": "Commerce",
+      "description": "Sailcloth is unfolded in the daylight here before sealed lots go down to fleet stores.",
+      "status": "design",
+      "zone": "sailcloth-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "royal-dockyards",
+      "name": "Royal Dockyards",
+      "district": "the-naval-basin",
+      "xy": [
+        1300,
+        361
+      ],
+      "category": "Naval",
+      "description": "The crown outfits its fleet in the long sheds along the head of the enclosed basin.",
+      "status": "design",
+      "zone": "the-naval-basin",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "west-basin-stores",
+      "name": "West Basin Stores",
+      "district": "the-naval-basin",
+      "xy": [
+        1155,
+        492
+      ],
+      "category": "Warehouse",
+      "description": "Fleet stores are issued through a landward door for carts and a second door facing the water.",
+      "status": "design",
+      "zone": "the-naval-basin",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "capstan-yard",
+      "name": "Capstan Yard",
+      "district": "the-outer-arsenal",
+      "xy": [
+        1306,
+        704
+      ],
+      "category": "Workshop",
+      "description": "Mechanics assemble and repair the wooden gear that hauls naval hulls and cargo into position.",
+      "status": "design",
+      "zone": "the-outer-arsenal",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-provisioners-paddock",
+      "name": "The Provisioners’ Paddock",
+      "district": "the-windward-road",
+      "xy": [
+        1316,
+        241
+      ],
+      "category": "Market",
+      "description": "Drovers bring meat animals through at first light, before the ship timber begins to move.",
+      "status": "design",
+      "zone": "the-windward-road",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

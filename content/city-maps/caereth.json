@@ -1,0 +1,1464 @@
+{
+  "schema_version": 2,
+  "city_id": "caereth",
+  "city_name": "Caereth",
+  "state": "Crownsunder",
+  "region": "Orath",
+  "parent_world_name": "Caereth",
+  "summary": "The royal citadel looks down a straight muster road, but most of Caereth trades in twisting older streets. The rival court gathers inside the walls while stableyards, smithies and households keep the eastern approaches supplied.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4b604f59e3275475fa857eaeb366dbc51b0c6900c09d24e933919862acea8ff3",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-rock",
+      "name": "Crown Rock",
+      "description": "The palace occupies its own rocky enclosure. Formal visits pass through the outer receiving court before a chamber or an audience is offered.",
+      "polygon": [
+        [
+          548,
+          63
+        ],
+        [
+          607,
+          34
+        ],
+        [
+          774,
+          34
+        ],
+        [
+          819,
+          93
+        ],
+        [
+          836,
+          199
+        ],
+        [
+          811,
+          288
+        ],
+        [
+          748,
+          323
+        ],
+        [
+          631,
+          307
+        ],
+        [
+          579,
+          271
+        ],
+        [
+          538,
+          216
+        ],
+        [
+          545,
+          150
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        680,
+        172
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "court-district",
+      "name": "Court district",
+      "description": "Town houses keep their formal gardens behind stone walls. A household may receive callers here even when its lands and retainers are far away.",
+      "polygon": [
+        [
+          860,
+          70
+        ],
+        [
+          992,
+          60
+        ],
+        [
+          1071,
+          79
+        ],
+        [
+          1169,
+          63
+        ],
+        [
+          1252,
+          102
+        ],
+        [
+          1246,
+          184
+        ],
+        [
+          1233,
+          296
+        ],
+        [
+          1041,
+          300
+        ],
+        [
+          879,
+          294
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        1028,
+        186
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "established"
+    },
+    {
+      "id": "northwest-road-ward",
+      "name": "Northwest Road Ward",
+      "description": "The road toward the uplands skirts the citadel rock. Inn yards rent stalls for animals that will take the gentler roads around the ridges.",
+      "polygon": [
+        [
+          201,
+          220
+        ],
+        [
+          338,
+          135
+        ],
+        [
+          433,
+          105
+        ],
+        [
+          533,
+          75
+        ],
+        [
+          522,
+          166
+        ],
+        [
+          492,
+          253
+        ],
+        [
+          384,
+          303
+        ],
+        [
+          315,
+          286
+        ],
+        [
+          235,
+          288
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        391,
+        205
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "chapel-close",
+      "name": "Chapel Close",
+      "description": "Town craftsmen and courtiers need the same mourners' cloth and funeral lights. The quieter streets behind the chapel give families somewhere to receive guests.",
+      "polygon": [
+        [
+          250,
+          331
+        ],
+        [
+          333,
+          295
+        ],
+        [
+          442,
+          306
+        ],
+        [
+          490,
+          332
+        ],
+        [
+          458,
+          403
+        ],
+        [
+          370,
+          440
+        ],
+        [
+          261,
+          431
+        ],
+        [
+          195,
+          386
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        350,
+        371
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "petitioners-rise",
+      "name": "Petitioners' Rise",
+      "description": "The slope below the citadel is crowded with messengers, petition writers and people waiting to visit the palace. An open square breaks the climb.",
+      "polygon": [
+        [
+          488,
+          302
+        ],
+        [
+          556,
+          293
+        ],
+        [
+          617,
+          331
+        ],
+        [
+          687,
+          361
+        ],
+        [
+          679,
+          414
+        ],
+        [
+          601,
+          403
+        ],
+        [
+          545,
+          417
+        ],
+        [
+          452,
+          401
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        542,
+        358
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "lance-yards",
+      "name": "Lance Yards",
+      "description": "Long stable blocks shelter a worn exercise yard. Riders entering from the main avenue dismount before crossing the horse lanes.",
+      "polygon": [
+        [
+          553,
+          417
+        ],
+        [
+          613,
+          409
+        ],
+        [
+          690,
+          423
+        ],
+        [
+          693,
+          530
+        ],
+        [
+          645,
+          548
+        ],
+        [
+          561,
+          527
+        ],
+        [
+          545,
+          478
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        615,
+        475
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "muster-court",
+      "name": "Muster Court",
+      "description": "The barrack roofs frame a second open court east of the avenue. Veterans' families, saddlers and porters trade near its gates.",
+      "polygon": [
+        [
+          742,
+          389
+        ],
+        [
+          845,
+          381
+        ],
+        [
+          982,
+          382
+        ],
+        [
+          1014,
+          431
+        ],
+        [
+          1020,
+          507
+        ],
+        [
+          968,
+          546
+        ],
+        [
+          820,
+          538
+        ],
+        [
+          743,
+          535
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        848,
+        460
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "court-stitchers",
+      "name": "Court Stitchers",
+      "description": "Small courtyards south of the noble gardens shelter crafts that depend on formal visits: cloth repairs, silver settings, footmen's coats and table linen.",
+      "polygon": [
+        [
+          876,
+          310
+        ],
+        [
+          1025,
+          305
+        ],
+        [
+          1187,
+          307
+        ],
+        [
+          1261,
+          332
+        ],
+        [
+          1230,
+          392
+        ],
+        [
+          1121,
+          395
+        ],
+        [
+          1005,
+          370
+        ],
+        [
+          876,
+          374
+        ],
+        [
+          856,
+          342
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1126,
+        352
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastwatch",
+      "name": "Eastwatch",
+      "description": "The eastern gate stands on the fortified road. Supply carts and patrol horses rub shoulders with families crossing on foot to visit farms beyond the wall.",
+      "polygon": [
+        [
+          1121,
+          402
+        ],
+        [
+          1240,
+          395
+        ],
+        [
+          1335,
+          354
+        ],
+        [
+          1358,
+          399
+        ],
+        [
+          1370,
+          441
+        ],
+        [
+          1433,
+          453
+        ],
+        [
+          1439,
+          506
+        ],
+        [
+          1336,
+          508
+        ],
+        [
+          1244,
+          482
+        ],
+        [
+          1160,
+          481
+        ],
+        [
+          1080,
+          476
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1302,
+        435
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "bankfoot",
+      "name": "Bankfoot",
+      "description": "Rigging yards occupy the narrow strip inside the west wall. Their work ranges from river tackle to hoists used on stone buildings.",
+      "polygon": [
+        [
+          100,
+          352
+        ],
+        [
+          157,
+          340
+        ],
+        [
+          206,
+          407
+        ],
+        [
+          261,
+          444
+        ],
+        [
+          241,
+          508
+        ],
+        [
+          163,
+          528
+        ],
+        [
+          101,
+          517
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        169,
+        456
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "lantern-streets",
+      "name": "Lantern Streets",
+      "description": "House fronts bend around the old working lanes. Lamplighters, couriers and clock repairers can finish an entire round between here and the muster road.",
+      "polygon": [
+        [
+          264,
+          445
+        ],
+        [
+          356,
+          442
+        ],
+        [
+          447,
+          418
+        ],
+        [
+          538,
+          433
+        ],
+        [
+          531,
+          531
+        ],
+        [
+          522,
+          555
+        ],
+        [
+          410,
+          551
+        ],
+        [
+          346,
+          526
+        ],
+        [
+          263,
+          530
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        459,
+        490
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "commercial-exchange",
+      "name": "Commercial exchange",
+      "description": "Wagons turn in the open square. Covered stalls sell food and cloth beside cutlers who maintain kitchen tools as readily as a courtier's blade.",
+      "polygon": [
+        [
+          553,
+          561
+        ],
+        [
+          685,
+          562
+        ],
+        [
+          740,
+          567
+        ],
+        [
+          831,
+          562
+        ],
+        [
+          854,
+          597
+        ],
+        [
+          814,
+          654
+        ],
+        [
+          742,
+          667
+        ],
+        [
+          621,
+          664
+        ],
+        [
+          554,
+          640
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        725,
+        617
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "established"
+    },
+    {
+      "id": "stableward",
+      "name": "Stableward",
+      "description": "Little inner yards open onto the road within reach of both the livestock market and the southern gate. Coachmakers work under high shelter roofs.",
+      "polygon": [
+        [
+          753,
+          677
+        ],
+        [
+          869,
+          647
+        ],
+        [
+          978,
+          631
+        ],
+        [
+          1018,
+          651
+        ],
+        [
+          995,
+          724
+        ],
+        [
+          914,
+          739
+        ],
+        [
+          837,
+          760
+        ],
+        [
+          753,
+          746
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        867,
+        699
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "beast-fair",
+      "name": "Beast Fair",
+      "description": "Pens fill the foot of the eastern wall. Grain dealers and butcher families rent different parts of the market, and animals have room to turn off the road.",
+      "polygon": [
+        [
+          1083,
+          695
+        ],
+        [
+          1186,
+          662
+        ],
+        [
+          1283,
+          643
+        ],
+        [
+          1332,
+          621
+        ],
+        [
+          1316,
+          705
+        ],
+        [
+          1260,
+          759
+        ],
+        [
+          1152,
+          776
+        ],
+        [
+          1072,
+          758
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1221,
+        710
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "bellows-row",
+      "name": "Bellows Row",
+      "description": "Founders, blade fitters and tinkers share roof space near the southern wall. Forges vent above the tightly packed street.",
+      "polygon": [
+        [
+          753,
+          772
+        ],
+        [
+          829,
+          767
+        ],
+        [
+          937,
+          757
+        ],
+        [
+          1071,
+          737
+        ],
+        [
+          1115,
+          776
+        ],
+        [
+          1152,
+          827
+        ],
+        [
+          955,
+          863
+        ],
+        [
+          753,
+          863
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        943,
+        809
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "southgate-steps",
+      "name": "Southgate Steps",
+      "description": "Stepped terraces feed foot traffic around the main road. Porters favor the quieter stair streets while wagons crowd the open gate approach.",
+      "polygon": [
+        [
+          387,
+          686
+        ],
+        [
+          492,
+          681
+        ],
+        [
+          621,
+          693
+        ],
+        [
+          693,
+          681
+        ],
+        [
+          697,
+          805
+        ],
+        [
+          664,
+          845
+        ],
+        [
+          541,
+          868
+        ],
+        [
+          444,
+          850
+        ],
+        [
+          399,
+          790
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        505,
+        770
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "caereth-palace",
+      "name": "Caereth palace",
+      "district": "crown-rock",
+      "xy": [
+        700,
+        121
+      ],
+      "category": "Royal palace",
+      "description": "The Crownsunder dynasty holds court on the enclosed heights above the city.",
+      "status": "established",
+      "zone": "crown-rock",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Caereth palace",
+      "regional_note": "The palace has a private council chamber. Elara’s household arranged the party’s Day 315 appointment with Crown officials there. Admission to that audience extended to the accompanying witnesses."
+    },
+    {
+      "id": "outer-royal-receiving-courtyard",
+      "name": "Outer Royal Receiving Courtyard",
+      "district": "crown-rock",
+      "xy": [
+        713,
+        259
+      ],
+      "category": "Palace courtyard",
+      "description": "Visitors gather in the guarded outer court. Reception staff arrange onward access.",
+      "status": "established",
+      "zone": "crown-rock",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "crown-arrival-chamber",
+      "name": "Crown Arrival Chamber",
+      "district": "crown-rock",
+      "xy": [
+        774,
+        244
+      ],
+      "category": "Palace chamber",
+      "description": "The supervised arrival chamber opens off the receiving courtyard. Planned arrivals are coordinated with palace security.",
+      "status": "established",
+      "zone": "crown-rock",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "rethwyn-city-house",
+      "name": "Rethwyn city house",
+      "district": "court-district",
+      "xy": [
+        966,
+        193
+      ],
+      "category": "Residence",
+      "description": "Lady Elara Rethwyn maintains a city household here. Her rural manor stands a separate journey southwest of Caereth.",
+      "status": "established",
+      "zone": "court-district",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Rethwyn city house",
+      "regional_note": "Lady Elara Rethwyn’s townhouse in Caereth’s court district, separate from her rural estate."
+    },
+    {
+      "id": "rennic-halewood-s-residence",
+      "name": "Rennic Halewood’s Residence",
+      "district": "court-district",
+      "xy": [
+        1144,
+        185
+      ],
+      "category": "Residence",
+      "description": "Halewood receives visitors by arrangement. The Rethwyn city house lies within walking distance.",
+      "status": "established",
+      "zone": "court-district",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upland-carters-inn",
+      "name": "Upland Carters' Inn",
+      "district": "northwest-road-ward",
+      "xy": [
+        339,
+        230
+      ],
+      "category": "Lodging",
+      "description": "Packers heading northwest can swap a wagon team for riding or pack animals before leaving the walls.",
+      "status": "design",
+      "zone": "northwest-road-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "long-vigil-chapel",
+      "name": "Long Vigil Chapel",
+      "district": "chapel-close",
+      "xy": [
+        358,
+        394
+      ],
+      "category": "Chapel",
+      "description": "Families bring woven bands here when keeping a vigil. Household custom determines who is invited to stand with them.",
+      "status": "design",
+      "zone": "chapel-close",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "mercy-steps-hospice",
+      "name": "Mercy Steps Hospice",
+      "district": "chapel-close",
+      "xy": [
+        267,
+        364
+      ],
+      "category": "Hospice",
+      "description": "The hospice provides patient care and nursing supplies to residents across Caereth.",
+      "status": "established",
+      "zone": "chapel-close",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Mercy Steps Hospice",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "petition-hall",
+      "name": "Petition Hall",
+      "district": "petitioners-rise",
+      "xy": [
+        513,
+        341
+      ],
+      "category": "Government",
+      "description": "Clerks receive signed petitions and relay the names of returning visitors to the court.",
+      "status": "design",
+      "zone": "petitioners-rise",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "courtlock-repairs",
+      "name": "Courtlock Repairs",
+      "district": "petitioners-rise",
+      "xy": [
+        551,
+        396
+      ],
+      "category": "Workshop",
+      "description": "Locksmiths maintain locks and strongboxes for the court and other customers.",
+      "status": "established",
+      "zone": "petitioners-rise",
+      "origin": "existing",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Courtlock Repairs",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "cavalry-exercise-yard",
+      "name": "Cavalry Exercise Yard",
+      "district": "lance-yards",
+      "xy": [
+        641,
+        471
+      ],
+      "category": "Training yard",
+      "description": "Riders work on maintaining formation at a walk before giving horses room for faster drills.",
+      "status": "design",
+      "zone": "lance-yards",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "old-muster-hall",
+      "name": "Old Muster Hall",
+      "district": "muster-court",
+      "xy": [
+        917,
+        416
+      ],
+      "category": "Military hall",
+      "description": "Lists of equipment and deliveries come through here before supplies can be distributed among the companies.",
+      "status": "design",
+      "zone": "muster-court",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "nightglass-optics",
+      "name": "Nightglass Optics",
+      "district": "muster-court",
+      "xy": [
+        791,
+        498
+      ],
+      "category": "Workshop",
+      "description": "A precision shop repairs watch lanterns and night glasses for ordinary customers.",
+      "status": "established",
+      "zone": "muster-court",
+      "origin": "existing",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Nightglass Optics",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "weaver-s-court",
+      "name": "Weaver’s Court",
+      "district": "court-stitchers",
+      "xy": [
+        1018,
+        346
+      ],
+      "category": "Artisans’ court",
+      "description": "A small enclosed craft court within walking distance of the Rethwyn city house.",
+      "status": "established",
+      "zone": "court-stitchers",
+      "origin": "existing",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Weaver’s Court",
+      "regional_note": "The party walked here from the Rethwyn city house on Day 227."
+    },
+    {
+      "id": "copper-thimble",
+      "name": "Copper Thimble",
+      "district": "court-stitchers",
+      "xy": [
+        1008,
+        356
+      ],
+      "category": "Sewing shop",
+      "description": "The sewing shop fronts Weaver’s Court.",
+      "status": "established",
+      "zone": "court-stitchers",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gilt-thread-repairs",
+      "name": "Gilt Thread Repairs",
+      "district": "court-stitchers",
+      "xy": [
+        1123,
+        350
+      ],
+      "category": "Jeweler",
+      "description": "The jeweler replaces worn clasps and repairs silver that has stayed in a household for generations.",
+      "status": "established",
+      "zone": "court-stitchers",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Gilt Thread Repairs",
+      "regional_note": "A jeweler working on clasps and family silver. The party learned of this business in Caereth on Day 314. Its address is unrecorded."
+    },
+    {
+      "id": "eastern-watch-gate",
+      "name": "Eastern Watch Gate",
+      "district": "eastwatch",
+      "xy": [
+        1405,
+        473
+      ],
+      "category": "City gate",
+      "description": "The fortified gate opens onto Crownsunder's eastern road. Local drivers ask on-duty officers about interruptions before setting out.",
+      "status": "design",
+      "zone": "eastwatch",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "westbank-rigging",
+      "name": "Westbank Rigging",
+      "district": "bankfoot",
+      "xy": [
+        164,
+        485
+      ],
+      "category": "Workshop",
+      "description": "Its crews supply tow ropes, lifting tackle and replacement fittings.",
+      "status": "established",
+      "zone": "bankfoot",
+      "origin": "existing",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Westbank Rigging",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "highspan-scaffold-yard",
+      "name": "Highspan Scaffold Yard",
+      "district": "bankfoot",
+      "xy": [
+        220,
+        466
+      ],
+      "category": "Builders' yard",
+      "description": "Masons rent braces and rigging here, and arrange for work crews to collect long pieces from the yard.",
+      "status": "established",
+      "zone": "bankfoot",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Highspan Scaffold Yard",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "copper-dial-watchmaker",
+      "name": "Copper Dial Watchmaker",
+      "district": "lantern-streets",
+      "xy": [
+        427,
+        475
+      ],
+      "category": "Workshop",
+      "description": "The watchmaker repairs small clockwork and lamps set to burn for a measured interval.",
+      "status": "established",
+      "zone": "lantern-streets",
+      "origin": "existing",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Copper Dial Watchmaker",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "lantern-lens",
+      "name": "Lantern & Lens",
+      "district": "lantern-streets",
+      "xy": [
+        359,
+        489
+      ],
+      "category": "Lamplighter",
+      "description": "The shop replaces broken glass for public and household lanterns.",
+      "status": "established",
+      "zone": "lantern-streets",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Lantern & Lens",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "thistlepoint-cutlery",
+      "name": "Thistlepoint Cutlery",
+      "district": "commercial-exchange",
+      "xy": [
+        743,
+        628
+      ],
+      "category": "Cutler",
+      "description": "Kitchen knives share bench space with fencing blades brought in for maintenance.",
+      "status": "established",
+      "zone": "commercial-exchange",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "commercial-courier-desk",
+      "name": "Commercial courier desk",
+      "district": "commercial-exchange",
+      "xy": [
+        714,
+        593
+      ],
+      "category": "Courier",
+      "description": "Dispatch clerks arrange city and onward deliveries.",
+      "status": "established",
+      "zone": "commercial-exchange",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Commercial courier desk",
+      "regional_note": "Day 228 dispatch went by Orsaven-homed pigeon. Onward routes were via Tarnford and local runner to Blackthorn, and from Orsaven by ordinary courier to Miregate. Delivery was unconfirmed on Day 229 morning."
+    },
+    {
+      "id": "chartered-guildhall-and-courtyard",
+      "name": "Chartered guildhall and courtyard",
+      "district": "commercial-exchange",
+      "xy": [
+        774,
+        606
+      ],
+      "category": "Guildhall",
+      "description": "The guild holds public meetings in a hall beside its courtyard and records room.",
+      "status": "established",
+      "zone": "commercial-exchange",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Chartered guildhall and courtyard",
+      "regional_note": "The chartered guild holds public meetings here. The records room adjoins the guild courtyard. On Day 315 the organizer arranged for the party to consult the quartermaster there. Access to records and the armory is controlled by the guild."
+    },
+    {
+      "id": "cloth-scales",
+      "name": "Cloth Scales",
+      "district": "commercial-exchange",
+      "xy": [
+        665,
+        616
+      ],
+      "category": "Market",
+      "description": "Merchants use the common set of weights when selling folded bolts too long to lay out in the stalls.",
+      "status": "design",
+      "zone": "commercial-exchange",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "king-s-road-carters",
+      "name": "King's Road Carters",
+      "district": "stableward",
+      "xy": [
+        848,
+        714
+      ],
+      "category": "Coach yard",
+      "description": "Drivers bring coaches here for repairs and arrange pack transport or space for baggage.",
+      "status": "established",
+      "zone": "stableward",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "King's Road Carters",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "lower-cattle-pens",
+      "name": "Lower Cattle Pens",
+      "district": "beast-fair",
+      "xy": [
+        1201,
+        716
+      ],
+      "category": "Livestock market",
+      "description": "Sellers move stock between pens while buyers compare feed costs with the condition of the animals.",
+      "status": "design",
+      "zone": "beast-fair",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "public-shoe-forge",
+      "name": "Public Shoe Forge",
+      "district": "bellows-row",
+      "xy": [
+        975,
+        820
+      ],
+      "category": "Smithy",
+      "description": "Carters queue for shoeing and rim work on their way between the fair and the southern gate.",
+      "status": "design",
+      "zone": "bellows-row",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stairwright-s-last",
+      "name": "Stairwright's Last",
+      "district": "southgate-steps",
+      "xy": [
+        536,
+        797
+      ],
+      "category": "Boot shop",
+      "description": "The cobbler fits and repairs hard-wearing boots for stair porters and messengers.",
+      "status": "established",
+      "zone": "southgate-steps",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "quiet-heel-bootworks",
+      "name": "Quiet Heel Bootworks",
+      "district": "southgate-steps",
+      "xy": [
+        617,
+        740
+      ],
+      "category": "Boot shop",
+      "description": "Couriers bring their everyday shoes here for repairs and softer soles.",
+      "status": "established",
+      "zone": "southgate-steps",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Quiet Heel Bootworks",
+      "regional_note": "Independent Caereth business identified in the Day 228 city inquiry. Its street address is unplaced."
+    },
+    {
+      "id": "world-court-district",
+      "name": "Court district",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "court-district",
+      "xy": null,
+      "description": "The district containing Elara’s city residence.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Court district",
+      "regional_note": "The district containing Elara’s city residence."
+    },
+    {
+      "id": "world-caereth-manor-farm-road",
+      "name": "Caereth–manor farm road",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "Coach route southwest from the city, narrowing to an estate track at the rural end. The party made the return northeast by coach from dawn Day 226 to late afternoon Day 227, with one roadside overnight. On the southwest return, the coach left Caereth at midday on Day 229, camped twice and reached the rural manor late on the morning of Day 231. On Days 313–314 the party again took the coach northeast and reached Elara’s Caereth residence late on the second afternoon. The northeast coach journey on Days 384–385 ended at the Rethwyn city house late on the second afternoon.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Caereth–manor farm road",
+      "regional_note": "Coach route southwest from the city, narrowing to an estate track at the rural end. The party made the return northeast by coach from dawn Day 226 to late afternoon Day 227, with one roadside overnight. On the southwest return, the coach left Caereth at midday on Day 229, camped twice and reached the rural manor late on the morning of Day 231. On Days 313–314 the party again took the coach northeast and reached Elara’s Caereth residence late on the second afternoon. The northeast coach journey on Days 384–385 ended at the Rethwyn city house late on the second afternoon."
+    },
+    {
+      "id": "world-commercial-exchange",
+      "name": "Commercial exchange",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "commercial-exchange",
+      "xy": null,
+      "description": "Caereth’s market and exchange district. The party met river freight factor Mila Sarn here on Day 229 morning.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Commercial exchange",
+      "regional_note": "Caereth’s market and exchange district. The party met river freight factor Mila Sarn here on Day 229 morning."
+    },
+    {
+      "id": "world-greywall-masonry-consortium",
+      "name": "Greywall Masonry Consortium",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Greywall Masonry Consortium",
+      "regional_note": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open."
+    },
+    {
+      "id": "world-crownstep-restoration-atelier",
+      "name": "Crownstep Restoration Atelier",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Crownstep Restoration Atelier",
+      "regional_note": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open."
+    },
+    {
+      "id": "world-westgate-wheelwrights",
+      "name": "Westgate Wheelwrights",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Westgate Wheelwrights",
+      "regional_note": "Caereth trade contact confirmed on Day 228. Precise premises and any future deliveries remain open."
+    }
+  ]
+}

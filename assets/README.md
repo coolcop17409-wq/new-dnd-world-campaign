@@ -2,7 +2,7 @@
 
 The owner chose to keep maps, portraits, and other large image assets in Drive/ChatGPT Library. This repository stores campaign text and tracker records; use the existing authoritative asset links below and do not create duplicate image copies here.
 
-- [Open the official campaign atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/). Select **Explore Orsaven** in the world toolbar.
+- [Open the official campaign atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/). Use **Explore a city** in the world toolbar or open a mapped city from its world-register entry.
 - Editable atlas master: https://chatgpt.com/library?file_id=libfile_70639e30a8e88191893e8c0afca5ed4b&account_id=personal
 - Current official map image supplied to the project: `Offial New World Map.png` (remains in project sources).
 - Companion portraits and scene artwork: use the existing Drive galleries and the current visual routes in `campaign/continuity/reference-visual-routes.md`.
@@ -11,9 +11,17 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
-**Official edition v70 · Orsaven city atlas · December 9, 2026.** The published city map has 24 district zones, 96 named locations and 87 interactive pins. All 329 regional register entries and the original world artwork were retained. City records distinguish established places from newly assigned locations and boundaries. Regional geographic coverage remains through Day 454.
+**Edition 71 · Major city maps · December 9, 2026.** The atlas includes 34 settlements, 401 districts, 595 location records and 568 landmark pins. It covers the 32 settlements in the city brief plus Dunwall and Caer Veylan, the occupied lower Dornal port and the western Veyran regional city. The original Orsaven plate retains all 24 districts, 96 locations and 87 pins. The regional register retains all 329 entries and its Day 454 review coverage.
 
-The existing editable master was promoted in place to version 70 and read back byte-for-byte, SHA-256 `ad8c08468935d5ca94a09ff85678e4658118e6099bd933697dbd0292d9173257`. The private [browser atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) serves this edition. [Machine-readable release and Site identity](../content/atlas-index.json) · [Atlas publishing job](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas). Keep the world artwork and large map files with their existing asset owners.
+Open a city from the world register or the city picker. The city view supports independent artwork, boundaries, district names, pins, location names and public institution markers. The city register distinguishes established names from new cartographic designs. Each plan has an illustrative street layout and an unsurveyed scale. An entry without a known street-level position can still be found in the gazetteer.
+
+[Download all city maps and transparent overlays](https://chatgpt.com/library?file_id=libfile_0a4501de30dc81919ffecee24643c03e&account_id=personal) · [City register and release metadata](../content/atlas-index.json) · [City-specific JSON records](../content/city-maps/) · [Publication procedure](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas)
+
+The verified standalone master has SHA-256 `b22728ebc007767337e2d8bd5d63649e672b53a76ebc031e466f065f9e43c253`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
+
+### Earlier Orsaven edition
+
+The [v70 release](https://github.com/coolcop17409-wq/new-dnd-world-campaign/commit/548b419af78b274fab51601670e39cbaee46d7b6) established the Orsaven plate and the permanent Site address.
 
 ### Previous regional review and derivative recovery
 

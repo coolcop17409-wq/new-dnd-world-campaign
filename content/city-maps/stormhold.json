@@ -1,0 +1,943 @@
+{
+  "schema_version": 2,
+  "city_id": "stormhold",
+  "city_name": "Stormhold",
+  "state": "Stormhold",
+  "region": "Orath",
+  "parent_world_name": "Stormhold",
+  "summary": "Slate roofs climb from the sheltered island harbor to treaty courts on the cliff. The people who unload the ships, keep the agreements and supply the guards each have a different stake in the city.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "13882905d2b4988f686c1d075f663e75236b6f76751742d7eb713a4ebc52c7b6",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "outer-rock",
+      "name": "Outer Rock",
+      "description": "A roofed stronghold occupies a separate western crag. Civilians reach the public boundary by a single bridge.",
+      "polygon": [
+        [
+          108,
+          165
+        ],
+        [
+          183,
+          142
+        ],
+        [
+          261,
+          169
+        ],
+        [
+          316,
+          225
+        ],
+        [
+          304,
+          289
+        ],
+        [
+          280,
+          310
+        ],
+        [
+          183,
+          346
+        ],
+        [
+          120,
+          339
+        ],
+        [
+          97,
+          300
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        191,
+        239
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "witness-hill",
+      "name": "Witness Hill",
+      "description": "Sheltered galleries give petitioners a place to wait while copies and testimony are compared.",
+      "polygon": [
+        [
+          622,
+          154
+        ],
+        [
+          687,
+          100
+        ],
+        [
+          799,
+          103
+        ],
+        [
+          892,
+          100
+        ],
+        [
+          969,
+          80
+        ],
+        [
+          969,
+          215
+        ],
+        [
+          923,
+          244
+        ],
+        [
+          783,
+          256
+        ],
+        [
+          670,
+          224
+        ],
+        [
+          617,
+          225
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Tazhir",
+      "anchor": [
+        801,
+        181
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "envoys-terrace",
+      "name": "Envoys’ Terrace",
+      "description": "Garden walls shelter visiting delegations from the salt wind.",
+      "polygon": [
+        [
+          972,
+          87
+        ],
+        [
+          1100,
+          68
+        ],
+        [
+          1184,
+          84
+        ],
+        [
+          1213,
+          122
+        ],
+        [
+          1192,
+          214
+        ],
+        [
+          1107,
+          244
+        ],
+        [
+          977,
+          216
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Varesh",
+      "anchor": [
+        1098,
+        152
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "house-gardens",
+      "name": "House Gardens",
+      "description": "Large households maintain sheltered gardens on the upper cliff and kitchens against the outer wall.",
+      "polygon": [
+        [
+          1201,
+          83
+        ],
+        [
+          1330,
+          83
+        ],
+        [
+          1370,
+          150
+        ],
+        [
+          1341,
+          263
+        ],
+        [
+          1292,
+          310
+        ],
+        [
+          1233,
+          291
+        ],
+        [
+          1183,
+          266
+        ],
+        [
+          1118,
+          255
+        ],
+        [
+          1201,
+          217
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1286,
+        169
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "blue-gables",
+      "name": "Blue Gables",
+      "description": "Narrow halls and rambling tenements sit shoulder to shoulder below the upper terraces.",
+      "polygon": [
+        [
+          346,
+          319
+        ],
+        [
+          436,
+          242
+        ],
+        [
+          519,
+          220
+        ],
+        [
+          617,
+          228
+        ],
+        [
+          696,
+          266
+        ],
+        [
+          822,
+          282
+        ],
+        [
+          753,
+          330
+        ],
+        [
+          641,
+          359
+        ],
+        [
+          530,
+          374
+        ],
+        [
+          416,
+          397
+        ],
+        [
+          330,
+          403
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        517,
+        298
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "mastmarket",
+      "name": "Mastmarket",
+      "description": "Traders rent frontages around the broad market square between the upper streets and the waterfront.",
+      "polygon": [
+        [
+          518,
+          406
+        ],
+        [
+          660,
+          347
+        ],
+        [
+          774,
+          327
+        ],
+        [
+          846,
+          353
+        ],
+        [
+          935,
+          358
+        ],
+        [
+          903,
+          404
+        ],
+        [
+          857,
+          438
+        ],
+        [
+          820,
+          484
+        ],
+        [
+          740,
+          528
+        ],
+        [
+          650,
+          519
+        ],
+        [
+          616,
+          486
+        ],
+        [
+          545,
+          471
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        717,
+        432
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "shoreward-lanes",
+      "name": "Shoreward Lanes",
+      "description": "Worn stone alleys wind between the hill houses and the southern gate.",
+      "polygon": [
+        [
+          934,
+          372
+        ],
+        [
+          1017,
+          335
+        ],
+        [
+          1111,
+          360
+        ],
+        [
+          1167,
+          414
+        ],
+        [
+          1126,
+          522
+        ],
+        [
+          1055,
+          625
+        ],
+        [
+          1003,
+          703
+        ],
+        [
+          966,
+          670
+        ],
+        [
+          943,
+          580
+        ],
+        [
+          871,
+          536
+        ],
+        [
+          826,
+          514
+        ],
+        [
+          880,
+          437
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1005,
+        475
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "leeward-ward",
+      "name": "Leeward Ward",
+      "description": "Back gardens give a patch of shelter to homes packed tightly behind the sea wall.",
+      "polygon": [
+        [
+          217,
+          469
+        ],
+        [
+          326,
+          412
+        ],
+        [
+          442,
+          387
+        ],
+        [
+          511,
+          398
+        ],
+        [
+          525,
+          478
+        ],
+        [
+          628,
+          508
+        ],
+        [
+          579,
+          544
+        ],
+        [
+          439,
+          572
+        ],
+        [
+          359,
+          615
+        ],
+        [
+          293,
+          708
+        ],
+        [
+          207,
+          729
+        ],
+        [
+          144,
+          671
+        ],
+        [
+          172,
+          573
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        305,
+        534
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "inner-quays",
+      "name": "Inner Quays",
+      "description": "Landing stairs and short piers serve the working waterfront below the market.",
+      "polygon": [
+        [
+          386,
+          633
+        ],
+        [
+          447,
+          571
+        ],
+        [
+          599,
+          530
+        ],
+        [
+          722,
+          535
+        ],
+        [
+          848,
+          526
+        ],
+        [
+          926,
+          571
+        ],
+        [
+          972,
+          653
+        ],
+        [
+          958,
+          721
+        ],
+        [
+          869,
+          765
+        ],
+        [
+          840,
+          698
+        ],
+        [
+          848,
+          618
+        ],
+        [
+          779,
+          585
+        ],
+        [
+          682,
+          577
+        ],
+        [
+          541,
+          595
+        ],
+        [
+          438,
+          669
+        ],
+        [
+          395,
+          720
+        ],
+        [
+          347,
+          709
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        912,
+        663
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "wrights-basin",
+      "name": "Wrights’ Basin",
+      "description": "Shipwrights work around a protected tidal basin under the southern walls.",
+      "polygon": [
+        [
+          318,
+          735
+        ],
+        [
+          415,
+          738
+        ],
+        [
+          501,
+          762
+        ],
+        [
+          475,
+          836
+        ],
+        [
+          459,
+          893
+        ],
+        [
+          379,
+          920
+        ],
+        [
+          316,
+          891
+        ],
+        [
+          247,
+          877
+        ],
+        [
+          246,
+          823
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        380,
+        823
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "landfall-yard",
+      "name": "Landfall Yard",
+      "description": "The island approach meets a walled enclosure full of sheds, cart standings and forage.",
+      "polygon": [
+        [
+          1081,
+          616
+        ],
+        [
+          1169,
+          640
+        ],
+        [
+          1235,
+          671
+        ],
+        [
+          1246,
+          721
+        ],
+        [
+          1210,
+          765
+        ],
+        [
+          1160,
+          791
+        ],
+        [
+          1063,
+          786
+        ],
+        [
+          1023,
+          744
+        ],
+        [
+          1038,
+          678
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Orvek",
+      "anchor": [
+        1119,
+        708
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "rockhead-gate",
+      "name": "Rockhead Gate",
+      "district": "outer-rock",
+      "xy": [
+        160,
+        236
+      ],
+      "category": "Gate",
+      "description": "The landward gate marks the public limit on the rock approach.",
+      "status": "design",
+      "zone": "outer-rock",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hall-of-copies",
+      "name": "Hall of Copies",
+      "district": "witness-hill",
+      "xy": [
+        851,
+        193
+      ],
+      "category": "Archive",
+      "description": "Public testimony can be deposited in the court below the row of slate-roofed galleries.",
+      "status": "design",
+      "zone": "witness-hill",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "windward-guest-court",
+      "name": "Windward Guest Court",
+      "district": "envoys-terrace",
+      "xy": [
+        1068,
+        133
+      ],
+      "category": "Diplomacy",
+      "description": "Separate lodgings share this enclosed court above the harbor.",
+      "status": "design",
+      "zone": "envoys-terrace",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "rain-garden",
+      "name": "Rain Garden",
+      "district": "house-gardens",
+      "xy": [
+        1252,
+        168
+      ],
+      "category": "Garden",
+      "description": "Paths circle a stone basin that takes the runoff from the roofs.",
+      "status": "design",
+      "zone": "house-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "blue-stair",
+      "name": "Blue Stair",
+      "district": "blue-gables",
+      "xy": [
+        536,
+        298
+      ],
+      "category": "Neighborhood",
+      "description": "A turn on this long stair gives residents their first view of the sails coming in.",
+      "status": "design",
+      "zone": "blue-gables",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "saltmarket-cross",
+      "name": "Saltmarket Cross",
+      "district": "mastmarket",
+      "xy": [
+        754,
+        461
+      ],
+      "category": "Market",
+      "description": "Fish, canvas and foreign wares change hands around the broad stepped square.",
+      "status": "design",
+      "zone": "mastmarket",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "blue-roof-hall",
+      "name": "Blue-Roof Hall",
+      "district": "shoreward-lanes",
+      "xy": [
+        1051,
+        484
+      ],
+      "category": "Public hall",
+      "description": "Porters and chandlers rent the hall’s side rooms by the day.",
+      "status": "design",
+      "zone": "shoreward-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "cliffside-close",
+      "name": "Cliffside Close",
+      "district": "leeward-ward",
+      "xy": [
+        253,
+        641
+      ],
+      "category": "Courtyard",
+      "description": "Households share a planted courtyard tucked behind the west wall.",
+      "status": "design",
+      "zone": "leeward-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "harbor-scales",
+      "name": "Harbor Scales",
+      "district": "inner-quays",
+      "xy": [
+        633,
+        565
+      ],
+      "category": "Commerce",
+      "description": "Carriers weigh landed cargo before splitting loads for the climb.",
+      "status": "design",
+      "zone": "inner-quays",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "careening-steps",
+      "name": "Careening Steps",
+      "district": "wrights-basin",
+      "xy": [
+        412,
+        869
+      ],
+      "category": "Shipyard",
+      "description": "Boats lie alongside the stone steps for repairs at low water.",
+      "status": "design",
+      "zone": "wrights-basin",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "causeway-stores",
+      "name": "Causeway Stores",
+      "district": "landfall-yard",
+      "xy": [
+        1149,
+        741
+      ],
+      "category": "Warehouse",
+      "description": "Large supply sheds face an open yard within easy reach of the bridge gate.",
+      "status": "design",
+      "zone": "landfall-yard",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-fountain-court",
+      "name": "The Fountain Court",
+      "district": "witness-hill",
+      "xy": [
+        856,
+        208
+      ],
+      "category": "Courtyard",
+      "description": "Scribes and petitioners can wait within earshot of the nearby witness galleries.",
+      "status": "design",
+      "zone": "witness-hill",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-long-walk",
+      "name": "The Long Walk",
+      "district": "envoys-terrace",
+      "xy": [
+        1140,
+        162
+      ],
+      "category": "Garden",
+      "description": "A straight garden alley connects the terrace houses above the civic streets.",
+      "status": "design",
+      "zone": "envoys-terrace",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-cart-stance",
+      "name": "The Cart Stance",
+      "district": "mastmarket",
+      "xy": [
+        760,
+        480
+      ],
+      "category": "Transport",
+      "description": "Carriers can turn their shortest carts at the lower end of the market.",
+      "status": "design",
+      "zone": "mastmarket",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-inner-bridge-gate",
+      "name": "The Inner Bridge Gate",
+      "district": "landfall-yard",
+      "xy": [
+        1098,
+        739
+      ],
+      "category": "Gate",
+      "description": "Toll clerks and carters share the gateward side of the walled yard.",
+      "status": "design",
+      "zone": "landfall-yard",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

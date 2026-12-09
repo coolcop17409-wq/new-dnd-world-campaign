@@ -1,0 +1,765 @@
+{
+  "schema_version": 2,
+  "city_id": "hearthmeet",
+  "city_name": "Hearthmeet",
+  "state": "Oathmark",
+  "region": "Arden",
+  "parent_world_name": "Hearthmeet",
+  "summary": "Headwater roads bring upland households and coastward traffic to Oathmark’s assembly town. Market yards, water crossings and public meeting places shape its center.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ae20b8d5bc52621f639c99571c14134ba8ddba943283e1cd9be1a14b83febd8f",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "the-household-green",
+      "name": "The Household Green",
+      "description": "Assembly buildings share a green with ordinary households. Representatives are drawn from recognized households, and their neighbors meet them on the same streets.",
+      "polygon": [
+        [
+          279,
+          105
+        ],
+        [
+          430,
+          82
+        ],
+        [
+          512,
+          115
+        ],
+        [
+          548,
+          233
+        ],
+        [
+          435,
+          289
+        ],
+        [
+          356,
+          340
+        ],
+        [
+          274,
+          287
+        ],
+        [
+          202,
+          269
+        ],
+        [
+          174,
+          197
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        352,
+        205
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-hall-close",
+      "name": "The Hall Close",
+      "description": "Community halls and kitchens overlook a broad, irregular public space. Provisions arrive by the upland road and can be shared on feast days.",
+      "polygon": [
+        [
+          520,
+          228
+        ],
+        [
+          627,
+          212
+        ],
+        [
+          709,
+          238
+        ],
+        [
+          768,
+          269
+        ],
+        [
+          763,
+          366
+        ],
+        [
+          712,
+          440
+        ],
+        [
+          617,
+          435
+        ],
+        [
+          550,
+          397
+        ],
+        [
+          463,
+          394
+        ],
+        [
+          428,
+          323
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        655,
+        331
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "ridge-gate",
+      "name": "Ridge Gate",
+      "description": "Stone plots beneath the northern wall house carters, messengers and families with upland connections. The gate road skirts the working court.",
+      "polygon": [
+        [
+          573,
+          123
+        ],
+        [
+          750,
+          108
+        ],
+        [
+          773,
+          174
+        ],
+        [
+          758,
+          248
+        ],
+        [
+          673,
+          218
+        ],
+        [
+          581,
+          218
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        706,
+        168
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-upper-beck",
+      "name": "The Upper Beck",
+      "description": "A narrow stream separates the northern homes from the east road. Crossing points cluster around small workshops.",
+      "polygon": [
+        [
+          819,
+          131
+        ],
+        [
+          929,
+          120
+        ],
+        [
+          1009,
+          164
+        ],
+        [
+          993,
+          233
+        ],
+        [
+          886,
+          297
+        ],
+        [
+          842,
+          389
+        ],
+        [
+          791,
+          407
+        ],
+        [
+          786,
+          333
+        ],
+        [
+          809,
+          264
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        892,
+        202
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "fieldsward",
+      "name": "Fieldsward",
+      "description": "Granaries, stables and working plots stand close to the road out to the productive eastern farms.",
+      "polygon": [
+        [
+          1042,
+          197
+        ],
+        [
+          1149,
+          253
+        ],
+        [
+          1303,
+          274
+        ],
+        [
+          1336,
+          338
+        ],
+        [
+          1318,
+          399
+        ],
+        [
+          1219,
+          428
+        ],
+        [
+          1096,
+          404
+        ],
+        [
+          1029,
+          420
+        ],
+        [
+          998,
+          379
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1191,
+        340
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "three-roads-market",
+      "name": "Three Roads Market",
+      "description": "Inland pack trains and southbound freighters meet at a wide open crossing. Separate patches of beaten ground serve livestock, provisions and tools.",
+      "polygon": [
+        [
+          596,
+          448
+        ],
+        [
+          678,
+          463
+        ],
+        [
+          732,
+          443
+        ],
+        [
+          783,
+          461
+        ],
+        [
+          771,
+          512
+        ],
+        [
+          717,
+          550
+        ],
+        [
+          699,
+          609
+        ],
+        [
+          617,
+          589
+        ],
+        [
+          581,
+          543
+        ],
+        [
+          527,
+          520
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        649,
+        522
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-beckside",
+      "name": "West Beckside",
+      "description": "Dwellings occupy the space between an older stream and the market road. Approaches to the bridge are kept clear for animals coming down to water.",
+      "polygon": [
+        [
+          128,
+          307
+        ],
+        [
+          212,
+          294
+        ],
+        [
+          271,
+          307
+        ],
+        [
+          358,
+          361
+        ],
+        [
+          387,
+          430
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          540,
+          489
+        ],
+        [
+          458,
+          502
+        ],
+        [
+          335,
+          476
+        ],
+        [
+          223,
+          448
+        ],
+        [
+          131,
+          453
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        206,
+        373
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "drovers-fold",
+      "name": "Drovers’ Fold",
+      "description": "Freight yards and stables spread across the southwest. Fences and small gates separate livestock from the wagons headed for the coast.",
+      "polygon": [
+        [
+          141,
+          499
+        ],
+        [
+          284,
+          502
+        ],
+        [
+          379,
+          532
+        ],
+        [
+          417,
+          599
+        ],
+        [
+          456,
+          614
+        ],
+        [
+          471,
+          712
+        ],
+        [
+          443,
+          763
+        ],
+        [
+          325,
+          765
+        ],
+        [
+          192,
+          732
+        ],
+        [
+          120,
+          660
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        270,
+        626
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "headwater-row",
+      "name": "Headwater Row",
+      "description": "Household workshops and tightly packed homes line the southward road. The stream bank provides a common place to inspect the water after rain.",
+      "polygon": [
+        [
+          788,
+          548
+        ],
+        [
+          878,
+          520
+        ],
+        [
+          986,
+          486
+        ],
+        [
+          1039,
+          494
+        ],
+        [
+          1039,
+          548
+        ],
+        [
+          980,
+          614
+        ],
+        [
+          1011,
+          660
+        ],
+        [
+          970,
+          727
+        ],
+        [
+          847,
+          776
+        ],
+        [
+          786,
+          842
+        ],
+        [
+          727,
+          860
+        ],
+        [
+          722,
+          783
+        ],
+        [
+          771,
+          689
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        888,
+        646
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "coast-road-yards",
+      "name": "Coast Road Yards",
+      "description": "The eastern market quarter handles bulk loads and wagon repairs. Supplies for the southern harbors are gathered behind long sheds.",
+      "polygon": [
+        [
+          1088,
+          486
+        ],
+        [
+          1219,
+          461
+        ],
+        [
+          1339,
+          461
+        ],
+        [
+          1347,
+          545
+        ],
+        [
+          1288,
+          643
+        ],
+        [
+          1196,
+          714
+        ],
+        [
+          1050,
+          724
+        ],
+        [
+          1021,
+          681
+        ],
+        [
+          1060,
+          612
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1176,
+        586
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "witness-green",
+      "name": "Witness Green",
+      "district": "the-household-green",
+      "xy": [
+        356,
+        164
+      ],
+      "category": "Civic",
+      "description": "Delegates hear testimony on the green before carrying a matter into an assembly hall.",
+      "status": "design",
+      "zone": "the-household-green",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-common-hall",
+      "name": "The Common Hall",
+      "district": "the-hall-close",
+      "xy": [
+        561,
+        284
+      ],
+      "category": "Government",
+      "description": "Household delegates gather beneath the long roof with benches for relatives, petitioners and observers.",
+      "status": "design",
+      "zone": "the-hall-close",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "work-feast-yard",
+      "name": "Work Feast Yard",
+      "district": "the-hall-close",
+      "xy": [
+        625,
+        392
+      ],
+      "category": "Public kitchen",
+      "description": "A common yard takes ovens, trestles and barrels when the contributing households gather after collective labor.",
+      "status": "design",
+      "zone": "the-hall-close",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-muster-court",
+      "name": "The Muster Court",
+      "district": "ridge-gate",
+      "xy": [
+        673,
+        187
+      ],
+      "category": "Militia",
+      "description": "Households can bring wagons, tack and stores for inspection in the yard.",
+      "status": "design",
+      "zone": "ridge-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-pegmakers-yard",
+      "name": "The Pegmakers’ Yard",
+      "district": "the-upper-beck",
+      "xy": [
+        899,
+        210
+      ],
+      "category": "Workshop",
+      "description": "The yard supplies wheelwrights with seasoned pegs and leaves road hardware ready by its gate.",
+      "status": "design",
+      "zone": "the-upper-beck",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-stone-granary",
+      "name": "The Stone Granary",
+      "district": "fieldsward",
+      "xy": [
+        1196,
+        340
+      ],
+      "category": "Warehouse",
+      "description": "Grain can be unloaded from the field side and resold from the town side of this raised storehouse.",
+      "status": "design",
+      "zone": "fieldsward",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-market-stone",
+      "name": "The Market Stone",
+      "district": "three-roads-market",
+      "xy": [
+        671,
+        535
+      ],
+      "category": "Market",
+      "description": "Carriers arrange shared wagons around a stone marker visible above the market benches.",
+      "status": "design",
+      "zone": "three-roads-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "flood-hosts-kitchen",
+      "name": "Flood Hosts’ Kitchen",
+      "district": "west-beckside",
+      "xy": [
+        259,
+        384
+      ],
+      "category": "Public kitchen",
+      "description": "Common kettles and high dry shelves serve work parties and families sheltering above flooded ground.",
+      "status": "design",
+      "zone": "west-beckside",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-long-paddock",
+      "name": "The Long Paddock",
+      "district": "drovers-fold",
+      "xy": [
+        274,
+        681
+      ],
+      "category": "Caravanserai",
+      "description": "Drovers can rest an entire herd in fenced sections while the teams are shod in the adjoining lane.",
+      "status": "design",
+      "zone": "drovers-fold",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "first-water-steps",
+      "name": "First-Water Steps",
+      "district": "headwater-row",
+      "xy": [
+        896,
+        650
+      ],
+      "category": "Public works",
+      "description": "At the annual reckoning, a marked jar can be filled from the steps and carried downstream as a pledge of cooperation.",
+      "status": "design",
+      "zone": "headwater-row",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-southbound-wagon-court",
+      "name": "The Southbound Wagon Court",
+      "district": "coast-road-yards",
+      "xy": [
+        1211,
+        571
+      ],
+      "category": "Caravanserai",
+      "description": "Long yards give carriers room to redistribute loads before taking the route toward Southwatch.",
+      "status": "design",
+      "zone": "coast-road-yards",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "schema_version": 2,
+  "city_id": "stillglade",
+  "city_name": "Stillglade",
+  "state": "Wandering Wood",
+  "region": "Namarra",
+  "parent_world_name": "Stillglade",
+  "summary": "Stillglade is a delegates’ gathering place in the Mossmere Uplands. Its clearings are small enough to miss from a ridge. Guests learn the paths between inhabited places from a host, and each community keeps charge of its own affairs.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d263e0b659a419b456195109996d25889af84099485755aaabcecbf9305b205f",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "hazel-court",
+      "name": "Hazel Court",
+      "description": "An open strip of grass and several low buildings give visiting delegates somewhere to meet without imposing on a single household.",
+      "polygon": [
+        [
+          338,
+          369
+        ],
+        [
+          445,
+          369
+        ],
+        [
+          553,
+          399
+        ],
+        [
+          614,
+          430
+        ],
+        [
+          630,
+          492
+        ],
+        [
+          599,
+          553
+        ],
+        [
+          507,
+          594
+        ],
+        [
+          430,
+          584
+        ],
+        [
+          384,
+          563
+        ],
+        [
+          369,
+          512
+        ],
+        [
+          353,
+          451
+        ],
+        [
+          307,
+          420
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        476,
+        487
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-orchard",
+      "name": "Upper Orchard",
+      "description": "A few households share sunny beds and fruit trees on higher land. Gardeners can put up guests when the small meeting houses fill.",
+      "polygon": [
+        [
+          169,
+          143
+        ],
+        [
+          230,
+          92
+        ],
+        [
+          353,
+          82
+        ],
+        [
+          415,
+          123
+        ],
+        [
+          430,
+          184
+        ],
+        [
+          384,
+          225
+        ],
+        [
+          292,
+          236
+        ],
+        [
+          215,
+          215
+        ],
+        [
+          154,
+          195
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        299,
+        163
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "guest-clearing",
+      "name": "Guest Clearing",
+      "description": "Broad, low roofs stand around a patch of open ground. Visitors meet their hosts here before going to the delegates’ green.",
+      "polygon": [
+        [
+          1091,
+          154
+        ],
+        [
+          1167,
+          123
+        ],
+        [
+          1306,
+          133
+        ],
+        [
+          1352,
+          174
+        ],
+        [
+          1352,
+          225
+        ],
+        [
+          1306,
+          266
+        ],
+        [
+          1198,
+          276
+        ],
+        [
+          1106,
+          236
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1215,
+        203
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "wattle-end",
+      "name": "Wattle End",
+      "description": "Woven fences, cottage gardens and a cluster of working roofs sit at the edge of close-grown trees. Coppice workers sort young poles beside their homes.",
+      "polygon": [
+        [
+          983,
+          451
+        ],
+        [
+          1044,
+          410
+        ],
+        [
+          1137,
+          399
+        ],
+        [
+          1244,
+          430
+        ],
+        [
+          1275,
+          481
+        ],
+        [
+          1260,
+          532
+        ],
+        [
+          1183,
+          563
+        ],
+        [
+          1106,
+          573
+        ],
+        [
+          1044,
+          522
+        ],
+        [
+          983,
+          512
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1122,
+        482
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-beds",
+      "name": "West Beds",
+      "description": "Small garden strips slope toward a stream. A narrow working path lets someone carry reeds or a repaired tool between houses without crossing the beds.",
+      "polygon": [
+        [
+          184,
+          778
+        ],
+        [
+          246,
+          737
+        ],
+        [
+          353,
+          748
+        ],
+        [
+          415,
+          778
+        ],
+        [
+          430,
+          840
+        ],
+        [
+          369,
+          891
+        ],
+        [
+          261,
+          901
+        ],
+        [
+          184,
+          870
+        ],
+        [
+          154,
+          829
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        272,
+        823
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-gardens",
+      "name": "Lower Gardens",
+      "description": "A few gardens occupy a pocket of light below the rest of the settlement. Nearby households clear the open beds together and leave the surrounding canopy standing.",
+      "polygon": [
+        [
+          1091,
+          748
+        ],
+        [
+          1152,
+          707
+        ],
+        [
+          1244,
+          717
+        ],
+        [
+          1290,
+          758
+        ],
+        [
+          1321,
+          819
+        ],
+        [
+          1260,
+          860
+        ],
+        [
+          1198,
+          881
+        ],
+        [
+          1106,
+          860
+        ],
+        [
+          1060,
+          819
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1172,
+        790
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "delegates-green",
+      "name": "Delegates’ Green",
+      "district": "hazel-court",
+      "xy": [
+        492,
+        522
+      ],
+      "category": "Assembly",
+      "description": "People sit on the ground or under the eaves when the weather turns. Each visiting community speaks for itself.",
+      "status": "established",
+      "zone": "hazel-court",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "rain-hall",
+      "name": "Rain Hall",
+      "district": "hazel-court",
+      "xy": [
+        476,
+        420
+      ],
+      "category": "Shelter",
+      "description": "The long roof above the green gives a wet-weather gathering enough room to stay together.",
+      "status": "design",
+      "zone": "hazel-court",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "seed-house",
+      "name": "Seed House",
+      "district": "upper-orchard",
+      "xy": [
+        353,
+        102
+      ],
+      "category": "Agriculture",
+      "description": "Once seed is dry, neighbors bring it here to sort and exchange across the uplands.",
+      "status": "design",
+      "zone": "upper-orchard",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "guests-table",
+      "name": "Guests’ Table",
+      "district": "guest-clearing",
+      "xy": [
+        1260,
+        215
+      ],
+      "category": "Hospitality",
+      "description": "One long building gives travelers a place to share a meal and wait for a guide.",
+      "status": "design",
+      "zone": "guest-clearing",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "wattle-yard",
+      "name": "Wattle Yard",
+      "district": "wattle-end",
+      "xy": [
+        1167,
+        532
+      ],
+      "category": "Workshop",
+      "description": "Gardeners and hurdle makers work close together and reuse the cuttings from one another’s work.",
+      "status": "design",
+      "zone": "wattle-end",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hurdlemakers-shed",
+      "name": "Hurdlemakers’ Shed",
+      "district": "west-beds",
+      "xy": [
+        261,
+        768
+      ],
+      "category": "Workshop",
+      "description": "This roof shelters cut rods while households work their way through orders for baskets and hurdles.",
+      "status": "design",
+      "zone": "west-beds",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "kitchen-beds",
+      "name": "Kitchen Beds",
+      "district": "lower-gardens",
+      "xy": [
+        1160,
+        788
+      ],
+      "category": "Garden",
+      "description": "Several families tend the enclosed strip nearest the cottages and share tools at its upper end.",
+      "status": "design",
+      "zone": "lower-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

@@ -1,0 +1,911 @@
+{
+  "schema_version": 2,
+  "city_id": "thornveil",
+  "city_name": "Thornveil",
+  "state": "Thornveil",
+  "region": "Namarra",
+  "parent_world_name": "Thornveil",
+  "summary": "Thornveil occupies a watered pocket between wooded ridges and the southwest coast. Sea cargo comes up through the old market, while correspondence and visiting delegations move between enclosed hillside courts.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d4834ff51f692591fac92be6b3026794e93a79cb7d55a3a41a7647c67f11f565",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "upper-catchments",
+      "name": "Upper Catchments",
+      "description": "Terraced masonry slows water descending from the wooded heights; maintenance paths follow the falls.",
+      "polygon": [
+        [
+          588,
+          58
+        ],
+        [
+          691,
+          45
+        ],
+        [
+          754,
+          100
+        ],
+        [
+          782,
+          207
+        ],
+        [
+          819,
+          262
+        ],
+        [
+          783,
+          284
+        ],
+        [
+          717,
+          271
+        ],
+        [
+          700,
+          225
+        ],
+        [
+          647,
+          168
+        ],
+        [
+          614,
+          143
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        676,
+        113
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "petition-court",
+      "name": "Petition Court",
+      "description": "A broad paved forecourt brings formal visitors together beneath the hillside audience halls.",
+      "polygon": [
+        [
+          617,
+          297
+        ],
+        [
+          699,
+          276
+        ],
+        [
+          813,
+          291
+        ],
+        [
+          879,
+          322
+        ],
+        [
+          894,
+          384
+        ],
+        [
+          854,
+          454
+        ],
+        [
+          777,
+          482
+        ],
+        [
+          665,
+          492
+        ],
+        [
+          607,
+          467
+        ],
+        [
+          588,
+          381
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Sareth",
+      "anchor": [
+        705,
+        379
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "scholars-close",
+      "name": "Scholars’ Close",
+      "description": "Walled courts give copyists, visiting scholars and envoys sheltered space to meet.",
+      "polygon": [
+        [
+          955,
+          380
+        ],
+        [
+          1078,
+          343
+        ],
+        [
+          1149,
+          356
+        ],
+        [
+          1193,
+          438
+        ],
+        [
+          1215,
+          497
+        ],
+        [
+          1170,
+          549
+        ],
+        [
+          1086,
+          580
+        ],
+        [
+          985,
+          537
+        ],
+        [
+          942,
+          462
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Namaris",
+      "anchor": [
+        1072,
+        456
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-enclosed-gardens",
+      "name": "The Enclosed Gardens",
+      "description": "Several family compounds share an outer road beneath the eastern ramparts.",
+      "polygon": [
+        [
+          1218,
+          331
+        ],
+        [
+          1281,
+          366
+        ],
+        [
+          1385,
+          369
+        ],
+        [
+          1418,
+          425
+        ],
+        [
+          1425,
+          578
+        ],
+        [
+          1382,
+          640
+        ],
+        [
+          1303,
+          659
+        ],
+        [
+          1244,
+          638
+        ],
+        [
+          1204,
+          564
+        ],
+        [
+          1235,
+          502
+        ],
+        [
+          1204,
+          419
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1320,
+        550
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-rooks",
+      "name": "Upper Rooks",
+      "description": "Hill streets wind between established houses and trees preserved in small courts.",
+      "polygon": [
+        [
+          235,
+          180
+        ],
+        [
+          364,
+          121
+        ],
+        [
+          493,
+          105
+        ],
+        [
+          588,
+          148
+        ],
+        [
+          617,
+          233
+        ],
+        [
+          596,
+          285
+        ],
+        [
+          530,
+          318
+        ],
+        [
+          449,
+          346
+        ],
+        [
+          364,
+          342
+        ],
+        [
+          321,
+          294
+        ],
+        [
+          241,
+          250
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        417,
+        231
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "willow-stairs",
+      "name": "Willow Stairs",
+      "description": "Closely packed homes fill the western slope below the old north approach.",
+      "polygon": [
+        [
+          134,
+          333
+        ],
+        [
+          209,
+          248
+        ],
+        [
+          284,
+          276
+        ],
+        [
+          361,
+          353
+        ],
+        [
+          441,
+          359
+        ],
+        [
+          475,
+          420
+        ],
+        [
+          427,
+          486
+        ],
+        [
+          370,
+          537
+        ],
+        [
+          229,
+          542
+        ],
+        [
+          144,
+          486
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        264,
+        416
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-bowl",
+      "name": "The Bowl",
+      "description": "Water sellers and small craftsmen occupy the lanes around a sunken public basin.",
+      "polygon": [
+        [
+          476,
+          462
+        ],
+        [
+          567,
+          428
+        ],
+        [
+          594,
+          480
+        ],
+        [
+          682,
+          507
+        ],
+        [
+          697,
+          559
+        ],
+        [
+          650,
+          596
+        ],
+        [
+          541,
+          586
+        ],
+        [
+          470,
+          565
+        ],
+        [
+          439,
+          515
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        537,
+        516
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "landed-market",
+      "name": "Landed Market",
+      "description": "Stalls and permanent shop fronts line an open place a short haul from the docks.",
+      "polygon": [
+        [
+          316,
+          568
+        ],
+        [
+          415,
+          531
+        ],
+        [
+          475,
+          581
+        ],
+        [
+          588,
+          613
+        ],
+        [
+          651,
+          622
+        ],
+        [
+          619,
+          701
+        ],
+        [
+          528,
+          719
+        ],
+        [
+          421,
+          716
+        ],
+        [
+          329,
+          649
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        412,
+        621
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "tidegate",
+      "name": "Tidegate",
+      "description": "A modest import harbor supplies the foothill city. Narrow slips and storehouses follow the sheltered shoreline.",
+      "polygon": [
+        [
+          151,
+          623
+        ],
+        [
+          230,
+          608
+        ],
+        [
+          290,
+          638
+        ],
+        [
+          364,
+          683
+        ],
+        [
+          427,
+          714
+        ],
+        [
+          406,
+          755
+        ],
+        [
+          355,
+          779
+        ],
+        [
+          293,
+          762
+        ],
+        [
+          238,
+          732
+        ],
+        [
+          174,
+          712
+        ],
+        [
+          127,
+          682
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        256,
+        681
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-lower-gate",
+      "name": "The Lower Gate",
+      "description": "Inns, stables and family dwellings crowd the approach from the southern terraces.",
+      "polygon": [
+        [
+          541,
+          742
+        ],
+        [
+          630,
+          701
+        ],
+        [
+          713,
+          664
+        ],
+        [
+          817,
+          671
+        ],
+        [
+          842,
+          736
+        ],
+        [
+          839,
+          829
+        ],
+        [
+          868,
+          881
+        ],
+        [
+          793,
+          916
+        ],
+        [
+          688,
+          927
+        ],
+        [
+          604,
+          905
+        ],
+        [
+          522,
+          861
+        ],
+        [
+          496,
+          812
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        709,
+        802
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "ridge-enclosure",
+      "name": "Ridge Enclosure",
+      "description": "A masonry compound overlooks a wooded approach outside the crowded town. Only the exterior is mapped.",
+      "polygon": [
+        [
+          1342,
+          44
+        ],
+        [
+          1395,
+          23
+        ],
+        [
+          1484,
+          42
+        ],
+        [
+          1507,
+          76
+        ],
+        [
+          1475,
+          132
+        ],
+        [
+          1413,
+          142
+        ],
+        [
+          1353,
+          114
+        ],
+        [
+          1324,
+          79
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Velkhar",
+      "anchor": [
+        1420,
+        85
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "cascade-steps",
+      "name": "Cascade Steps",
+      "district": "upper-catchments",
+      "xy": [
+        720,
+        188
+      ],
+      "category": "Waterworks",
+      "description": "A succession of stone weirs pours into quiet basins above the city.",
+      "status": "design",
+      "zone": "upper-catchments",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-audience-steps",
+      "name": "The Audience Steps",
+      "district": "petition-court",
+      "xy": [
+        727,
+        366
+      ],
+      "category": "Civic hall",
+      "description": "Couriers, foreign speakers and waiting petitioners share the shaded approaches to the hall.",
+      "status": "design",
+      "zone": "petition-court",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "cloister-library",
+      "name": "Cloister Library",
+      "district": "scholars-close",
+      "xy": [
+        1071,
+        437
+      ],
+      "category": "Scholarship",
+      "description": "A domed reading hall opens into the enclosed garden.",
+      "status": "design",
+      "zone": "scholars-close",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pear-court",
+      "name": "Pear Court",
+      "district": "the-enclosed-gardens",
+      "xy": [
+        1355,
+        555
+      ],
+      "category": "Garden",
+      "description": "A small fountain marks the turn from the garden alleys into a tiled courtyard.",
+      "status": "design",
+      "zone": "the-enclosed-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "old-orchard-lane",
+      "name": "Old Orchard Lane",
+      "district": "upper-rooks",
+      "xy": [
+        433,
+        261
+      ],
+      "category": "Neighborhood",
+      "description": "A pitched lane links the uphill roofs and runs around a surviving orchard.",
+      "status": "design",
+      "zone": "upper-rooks",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-willow-landing",
+      "name": "The Willow Landing",
+      "district": "willow-stairs",
+      "xy": [
+        264,
+        414
+      ],
+      "category": "Courtyard",
+      "description": "Traders pause at the bend in the climb to settle packs and baskets.",
+      "status": "design",
+      "zone": "willow-stairs",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-round-cistern",
+      "name": "The Round Cistern",
+      "district": "the-bowl",
+      "xy": [
+        627,
+        528
+      ],
+      "category": "Waterworks",
+      "description": "Stepped stone edges give access to the basin below street level.",
+      "status": "design",
+      "zone": "the-bowl",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-market-well",
+      "name": "The Market Well",
+      "district": "landed-market",
+      "xy": [
+        553,
+        675
+      ],
+      "category": "Market",
+      "description": "A round well marks the square where landed cargo is broken into shop-sized lots.",
+      "status": "design",
+      "zone": "landed-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "harbor-weighhouse",
+      "name": "Harbor Weighhouse",
+      "district": "tidegate",
+      "xy": [
+        238,
+        682
+      ],
+      "category": "Commerce",
+      "description": "Covered landing sheds keep baskets and bolts of cloth dry while they are weighed.",
+      "status": "design",
+      "zone": "tidegate",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "landward-gate",
+      "name": "Landward Gate",
+      "district": "the-lower-gate",
+      "xy": [
+        779,
+        884
+      ],
+      "category": "Gate",
+      "description": "Porters gather inside the double gate before the first carts arrive.",
+      "status": "design",
+      "zone": "the-lower-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "ridge-gate",
+      "name": "Ridge Gate",
+      "district": "ridge-enclosure",
+      "xy": [
+        1433,
+        73
+      ],
+      "category": "Gate",
+      "description": "A closed outer portal and a turn in the approach mark the boundary of public access.",
+      "status": "design",
+      "zone": "ridge-enclosure",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "headwater-arcade",
+      "name": "Headwater Arcade",
+      "district": "upper-catchments",
+      "xy": [
+        684,
+        123
+      ],
+      "category": "Waterworks",
+      "description": "Small basins settle gravel before the hill water descends to the town.",
+      "status": "design",
+      "zone": "upper-catchments",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "readers-garden",
+      "name": "Readers’ Garden",
+      "district": "scholars-close",
+      "xy": [
+        1130,
+        503
+      ],
+      "category": "Garden",
+      "description": "A walled court adjoins the cloister, with walks arranged around a planted center.",
+      "status": "design",
+      "zone": "scholars-close",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "petitioners-square",
+      "name": "Petitioners’ Square",
+      "district": "petition-court",
+      "xy": [
+        750,
+        442
+      ],
+      "category": "Square",
+      "description": "The paved space at the foot of the stairs gives visitors a place to gather before an audience.",
+      "status": "design",
+      "zone": "petition-court",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-upper-landing",
+      "name": "The Upper Landing",
+      "district": "tidegate",
+      "xy": [
+        187,
+        658
+      ],
+      "category": "Harbor",
+      "description": "Small craft can unload close to the uphill lanes at this end of the waterfront.",
+      "status": "design",
+      "zone": "tidegate",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

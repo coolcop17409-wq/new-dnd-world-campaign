@@ -1,0 +1,849 @@
+{
+  "schema_version": 2,
+  "city_id": "bellhaven",
+  "city_name": "Bellhaven",
+  "state": "Bellwether Coast",
+  "region": "Namarra",
+  "parent_world_name": "Bellhaven",
+  "summary": "On a foggy morning the headland bell carries across the Avel Sea before a pilot can make out the harbor mouth. Below it, working crews and shipowners share crowded water and bargain over every good berth.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "70ed19b1b8912d0b5aee18d8904f91312fccc8aba71807fe1871037a7cea2bf2",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "bell-head",
+      "name": "Bell Head",
+      "description": "The exposed shoulder of rock carries the bell and its approach. Watch keepers can hear returning crews long before they can see them.",
+      "polygon": [
+        [
+          108,
+          236
+        ],
+        [
+          138,
+          154
+        ],
+        [
+          230,
+          82
+        ],
+        [
+          353,
+          31
+        ],
+        [
+          461,
+          72
+        ],
+        [
+          492,
+          154
+        ],
+        [
+          538,
+          195
+        ],
+        [
+          492,
+          236
+        ],
+        [
+          384,
+          236
+        ],
+        [
+          292,
+          266
+        ],
+        [
+          169,
+          266
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        313,
+        154
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "pilots-steps",
+      "name": "Pilots’ Steps",
+      "description": "Pilots come and go from landings at the foot of the bell hill. Apprentices waiting for work learn which craft draw too much water for a falling tide.",
+      "polygon": [
+        [
+          399,
+          266
+        ],
+        [
+          522,
+          225
+        ],
+        [
+          599,
+          174
+        ],
+        [
+          691,
+          154
+        ],
+        [
+          737,
+          143
+        ],
+        [
+          768,
+          164
+        ],
+        [
+          737,
+          205
+        ],
+        [
+          645,
+          225
+        ],
+        [
+          584,
+          256
+        ],
+        [
+          553,
+          317
+        ],
+        [
+          568,
+          358
+        ],
+        [
+          630,
+          369
+        ],
+        [
+          614,
+          410
+        ],
+        [
+          507,
+          389
+        ],
+        [
+          445,
+          348
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        487,
+        308
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-cliff-lanes",
+      "name": "West Cliff Lanes",
+      "description": "Steep lanes carry stores and fresh water up from the quay. Rooms along the switchbacks suit crews who need to hear a recall from the bell.",
+      "polygon": [
+        [
+          123,
+          276
+        ],
+        [
+          261,
+          266
+        ],
+        [
+          399,
+          256
+        ],
+        [
+          445,
+          328
+        ],
+        [
+          522,
+          389
+        ],
+        [
+          522,
+          430
+        ],
+        [
+          399,
+          461
+        ],
+        [
+          276,
+          461
+        ],
+        [
+          184,
+          430
+        ],
+        [
+          108,
+          410
+        ],
+        [
+          92,
+          338
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        297,
+        363
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "quayside",
+      "name": "Quayside",
+      "description": "Narrow slips feed the main warehouse road. Half the dockside negotiations concern which load can be shifted before another vessel ties up.",
+      "polygon": [
+        [
+          538,
+          410
+        ],
+        [
+          645,
+          399
+        ],
+        [
+          707,
+          399
+        ],
+        [
+          768,
+          410
+        ],
+        [
+          860,
+          399
+        ],
+        [
+          906,
+          410
+        ],
+        [
+          968,
+          399
+        ],
+        [
+          1029,
+          410
+        ],
+        [
+          1091,
+          420
+        ],
+        [
+          1075,
+          461
+        ],
+        [
+          891,
+          481
+        ],
+        [
+          768,
+          481
+        ],
+        [
+          660,
+          451
+        ],
+        [
+          568,
+          451
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        854,
+        442
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "slipway-ward",
+      "name": "Slipway Ward",
+      "description": "Work crews move planks, cordage and boat fittings between workshops and open slipways cut into the harbor edge.",
+      "polygon": [
+        [
+          1106,
+          389
+        ],
+        [
+          1152,
+          348
+        ],
+        [
+          1198,
+          317
+        ],
+        [
+          1275,
+          317
+        ],
+        [
+          1352,
+          348
+        ],
+        [
+          1398,
+          389
+        ],
+        [
+          1352,
+          420
+        ],
+        [
+          1244,
+          430
+        ],
+        [
+          1137,
+          440
+        ],
+        [
+          1091,
+          430
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1223,
+        376
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-mole",
+      "name": "East Mole",
+      "description": "The eastern headland keeps its own watch over the entrance. A protected working quay lets relief crews land without crossing the main freight piers.",
+      "polygon": [
+        [
+          1183,
+          205
+        ],
+        [
+          1290,
+          184
+        ],
+        [
+          1398,
+          195
+        ],
+        [
+          1444,
+          225
+        ],
+        [
+          1459,
+          297
+        ],
+        [
+          1413,
+          328
+        ],
+        [
+          1321,
+          307
+        ],
+        [
+          1229,
+          287
+        ],
+        [
+          1183,
+          256
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1367,
+        253
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "fishwives-rise",
+      "name": "Fishwives’ Rise",
+      "description": "Homes and small businesses climb above the salt air. Fish dealers keep their heavier stock below and carry baskets into the steep back lanes.",
+      "polygon": [
+        [
+          123,
+          451
+        ],
+        [
+          323,
+          471
+        ],
+        [
+          430,
+          461
+        ],
+        [
+          538,
+          440
+        ],
+        [
+          614,
+          481
+        ],
+        [
+          599,
+          522
+        ],
+        [
+          507,
+          563
+        ],
+        [
+          430,
+          614
+        ],
+        [
+          276,
+          666
+        ],
+        [
+          184,
+          614
+        ],
+        [
+          138,
+          553
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        287,
+        558
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "guild-stair",
+      "name": "Guild Stair",
+      "description": "A paved climb links the working shore to its civic halls. Pilot apprentices share the benches with petitioners and people trying to settle a bill between voyages.",
+      "polygon": [
+        [
+          645,
+          471
+        ],
+        [
+          768,
+          492
+        ],
+        [
+          906,
+          492
+        ],
+        [
+          937,
+          532
+        ],
+        [
+          922,
+          604
+        ],
+        [
+          845,
+          635
+        ],
+        [
+          753,
+          645
+        ],
+        [
+          676,
+          604
+        ],
+        [
+          630,
+          553
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        776,
+        570
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "gate-market",
+      "name": "Gate Market",
+      "description": "The inland road meets the sailors’ market inside the south gate. Rope, boots and provisions trade alongside fruit from the higher ground.",
+      "polygon": [
+        [
+          399,
+          625
+        ],
+        [
+          507,
+          573
+        ],
+        [
+          630,
+          563
+        ],
+        [
+          707,
+          625
+        ],
+        [
+          768,
+          676
+        ],
+        [
+          783,
+          758
+        ],
+        [
+          753,
+          850
+        ],
+        [
+          630,
+          870
+        ],
+        [
+          507,
+          850
+        ],
+        [
+          353,
+          799
+        ],
+        [
+          276,
+          737
+        ],
+        [
+          276,
+          676
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        566,
+        709
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "terrace-gardens",
+      "name": "Terrace Gardens",
+      "description": "Enclosed courtyards and larger homes overlook the harbor. Pilots, merchants and masters come here to persuade investors to take a share in the next voyage.",
+      "polygon": [
+        [
+          937,
+          553
+        ],
+        [
+          1060,
+          481
+        ],
+        [
+          1198,
+          461
+        ],
+        [
+          1352,
+          430
+        ],
+        [
+          1413,
+          430
+        ],
+        [
+          1398,
+          553
+        ],
+        [
+          1367,
+          655
+        ],
+        [
+          1290,
+          717
+        ],
+        [
+          1183,
+          788
+        ],
+        [
+          1044,
+          829
+        ],
+        [
+          906,
+          850
+        ],
+        [
+          814,
+          850
+        ],
+        [
+          799,
+          748
+        ],
+        [
+          814,
+          655
+        ],
+        [
+          922,
+          614
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1091,
+        650
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "headland-bell",
+      "name": "Headland Bell",
+      "district": "bell-head",
+      "xy": [
+        373,
+        83
+      ],
+      "category": "Navigation",
+      "description": "The historic bell gives vessels a bearing through the fog and gives the Bellwether Coast its name.",
+      "status": "established",
+      "zone": "bell-head",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bell-walk",
+      "name": "Bell Walk",
+      "district": "bell-head",
+      "xy": [
+        292,
+        133
+      ],
+      "category": "Lookout",
+      "description": "The path climbs in turns, with places to stand aside when a watch relief comes up from the water.",
+      "status": "design",
+      "zone": "bell-head",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pilot-landing",
+      "name": "Pilot Landing",
+      "district": "pilots-steps",
+      "xy": [
+        645,
+        205
+      ],
+      "category": "Harbor",
+      "description": "A low quay gives pilot boats a clear pull for the harbor mouth. Companies post watches close to their boats.",
+      "status": "design",
+      "zone": "pilots-steps",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "switchback-inn",
+      "name": "Switchback Inn",
+      "district": "west-cliff-lanes",
+      "xy": [
+        261,
+        338
+      ],
+      "category": "Inn",
+      "description": "An inn at the turn of the hill keeps a table for returning crews and offers cheap bunks to apprentices.",
+      "status": "design",
+      "zone": "west-cliff-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "main-wharf",
+      "name": "Main Wharf",
+      "district": "quayside",
+      "xy": [
+        814,
+        430
+      ],
+      "category": "Trade",
+      "description": "Cargo goes from short piers into long shore sheds and straight onto the warehouse road.",
+      "status": "design",
+      "zone": "quayside",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hull-cradle",
+      "name": "Hull Cradle",
+      "district": "slipway-ward",
+      "xy": [
+        1213,
+        358
+      ],
+      "category": "Shipyard",
+      "description": "A boat under construction is visible above the tide. Crews can reach the keel from the timber frames on either side.",
+      "status": "design",
+      "zone": "slipway-ward",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "mole-house",
+      "name": "Mole House",
+      "district": "east-mole",
+      "xy": [
+        1352,
+        256
+      ],
+      "category": "Navigation",
+      "description": "Watch crews and supplies wait at the base of the mole before going out to its beacon.",
+      "status": "design",
+      "zone": "east-mole",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "basket-court",
+      "name": "Basket Court",
+      "district": "fishwives-rise",
+      "xy": [
+        338,
+        532
+      ],
+      "category": "Market",
+      "description": "Traders meet where several lanes fork and can sell a small catch before it reaches the dock toll scales.",
+      "status": "design",
+      "zone": "fishwives-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "harbor-council-hall",
+      "name": "Harbor Council Hall",
+      "district": "guild-stair",
+      "xy": [
+        829,
+        563
+      ],
+      "category": "Government",
+      "description": "The coastal government meets close enough to hear the bell, with room outside for people arriving from the quays.",
+      "status": "design",
+      "zone": "guild-stair",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-gate-market",
+      "name": "South Gate Market",
+      "district": "gate-market",
+      "xy": [
+        645,
+        768
+      ],
+      "category": "Market",
+      "description": "Market stalls fill the road fork above the gate, within easy reach of pack trains coming off the coast road.",
+      "status": "design",
+      "zone": "gate-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "fountain-terraces",
+      "name": "Fountain Terraces",
+      "district": "terrace-gardens",
+      "xy": [
+        1106,
+        727
+      ],
+      "category": "Garden",
+      "description": "Stone paths and a fountain offer a quiet place to talk above the working quays.",
+      "status": "design",
+      "zone": "terrace-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

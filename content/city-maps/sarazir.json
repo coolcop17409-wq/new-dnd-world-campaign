@@ -1,0 +1,926 @@
+{
+  "schema_version": 2,
+  "city_id": "sarazir",
+  "city_name": "Sarazir",
+  "state": "Zafira",
+  "region": "Arden",
+  "parent_world_name": "Sarazir",
+  "summary": "On the Serevan above Deepgate Gorge, Sarazir draws grain, revenue and traffic from an irrigated river valley. A royal terrace overlooks the quays and the spill of water through the gorge.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3b6a263fa8cf76e3d2e2f9c205fa2e760b45c917ab7507c86c46beda27eabb52",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-terrace",
+      "name": "Crown Terrace",
+      "description": "Royal reception halls look down over the Serevan. The shaded upper courts open onto a long stepped approach from the city.",
+      "polygon": [
+        [
+          625,
+          72
+        ],
+        [
+          729,
+          39
+        ],
+        [
+          848,
+          39
+        ],
+        [
+          942,
+          72
+        ],
+        [
+          969,
+          127
+        ],
+        [
+          920,
+          164
+        ],
+        [
+          817,
+          160
+        ],
+        [
+          735,
+          176
+        ],
+        [
+          643,
+          139
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        740,
+        104
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-hanging-gardens",
+      "name": "The Hanging Gardens",
+      "description": "Sheltered terraces bring the royal hill's springs down in stages. Gardeners maintain the steps and watercourses between walled orchards.",
+      "polygon": [
+        [
+          625,
+          147
+        ],
+        [
+          717,
+          186
+        ],
+        [
+          825,
+          166
+        ],
+        [
+          924,
+          172
+        ],
+        [
+          961,
+          225
+        ],
+        [
+          905,
+          256
+        ],
+        [
+          856,
+          279
+        ],
+        [
+          766,
+          268
+        ],
+        [
+          674,
+          231
+        ],
+        [
+          614,
+          203
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        845,
+        222
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "canalhead",
+      "name": "Canalhead",
+      "description": "Irrigators and orchard owners share short streets by the headworks. Water measurements here settle arguments far down the valley.",
+      "polygon": [
+        [
+          231,
+          211
+        ],
+        [
+          309,
+          152
+        ],
+        [
+          379,
+          111
+        ],
+        [
+          477,
+          88
+        ],
+        [
+          569,
+          68
+        ],
+        [
+          537,
+          147
+        ],
+        [
+          502,
+          217
+        ],
+        [
+          401,
+          207
+        ],
+        [
+          328,
+          244
+        ],
+        [
+          264,
+          260
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        472,
+        150
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "saffron-lanes",
+      "name": "Saffron Lanes",
+      "description": "A maze of shaded workshops serves the grain boats and rural estates. Spice sellers and dyers rent narrow premises off the busier slopes.",
+      "polygon": [
+        [
+          205,
+          276
+        ],
+        [
+          307,
+          260
+        ],
+        [
+          397,
+          225
+        ],
+        [
+          496,
+          229
+        ],
+        [
+          569,
+          274
+        ],
+        [
+          537,
+          322
+        ],
+        [
+          455,
+          354
+        ],
+        [
+          385,
+          379
+        ],
+        [
+          272,
+          391
+        ],
+        [
+          160,
+          379
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        413,
+        296
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "wheat-landing",
+      "name": "Wheat Landing",
+      "description": "Barges berth below rows of stalls. Millers, bread sellers and grain measurers share a strip barely wider than a handful of streets.",
+      "polygon": [
+        [
+          344,
+          410
+        ],
+        [
+          434,
+          367
+        ],
+        [
+          567,
+          354
+        ],
+        [
+          674,
+          393
+        ],
+        [
+          670,
+          510
+        ],
+        [
+          547,
+          500
+        ],
+        [
+          438,
+          467
+        ],
+        [
+          352,
+          449
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        564,
+        428
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "crown-granaries",
+      "name": "Crown Granaries",
+      "description": "Parallel storage halls flank the main crossing. Their raised floors keep the reserve above the ordinary flood line.",
+      "polygon": [
+        [
+          709,
+          424
+        ],
+        [
+          823,
+          424
+        ],
+        [
+          895,
+          436
+        ],
+        [
+          920,
+          506
+        ],
+        [
+          856,
+          522
+        ],
+        [
+          713,
+          522
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        759,
+        471
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "house-of-waters",
+      "name": "House of Waters",
+      "description": "Officials responsible for irrigation and provincial contributions work on linked terraces below the palace.",
+      "polygon": [
+        [
+          893,
+          274
+        ],
+        [
+          971,
+          240
+        ],
+        [
+          1032,
+          193
+        ],
+        [
+          1100,
+          211
+        ],
+        [
+          1067,
+          262
+        ],
+        [
+          999,
+          317
+        ],
+        [
+          905,
+          360
+        ],
+        [
+          862,
+          354
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        964,
+        288
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "gorgeward",
+      "name": "Gorgeward",
+      "description": "Tight lanes and sloping courtyards descend from the eastern wall to the last city berths before the gorge.",
+      "polygon": [
+        [
+          1087,
+          260
+        ],
+        [
+          1184,
+          223
+        ],
+        [
+          1280,
+          236
+        ],
+        [
+          1333,
+          332
+        ],
+        [
+          1364,
+          420
+        ],
+        [
+          1327,
+          489
+        ],
+        [
+          1208,
+          502
+        ],
+        [
+          1092,
+          481
+        ],
+        [
+          1018,
+          397
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1199,
+        369
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "boatmen-s-bank",
+      "name": "Boatmen's Bank",
+      "description": "Ferry hands, sailmakers and river families crowd the southern waterfront. Boats can nose into the narrow landings between houses.",
+      "polygon": [
+        [
+          100,
+          520
+        ],
+        [
+          221,
+          541
+        ],
+        [
+          330,
+          567
+        ],
+        [
+          420,
+          598
+        ],
+        [
+          399,
+          653
+        ],
+        [
+          332,
+          696
+        ],
+        [
+          209,
+          690
+        ],
+        [
+          125,
+          659
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        207,
+        612
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridge-market",
+      "name": "Bridge Market",
+      "description": "The southern bridge approach opens into market lanes before branching through the lower city.",
+      "polygon": [
+        [
+          522,
+          618
+        ],
+        [
+          639,
+          625
+        ],
+        [
+          666,
+          633
+        ],
+        [
+          739,
+          631
+        ],
+        [
+          807,
+          647
+        ],
+        [
+          774,
+          707
+        ],
+        [
+          694,
+          733
+        ],
+        [
+          592,
+          721
+        ],
+        [
+          522,
+          700
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        603,
+        673
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "coppercut",
+      "name": "Coppercut",
+      "description": "Small houses and close-set yards fill the lower river bend. Metal repairers and potters sell to both town households and estate buyers.",
+      "polygon": [
+        [
+          147,
+          717
+        ],
+        [
+          279,
+          719
+        ],
+        [
+          393,
+          682
+        ],
+        [
+          481,
+          664
+        ],
+        [
+          498,
+          756
+        ],
+        [
+          477,
+          887
+        ],
+        [
+          365,
+          864
+        ],
+        [
+          258,
+          825
+        ],
+        [
+          186,
+          782
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        398,
+        781
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-planted-courts",
+      "name": "The Planted Courts",
+      "description": "Landowners keep walled houses, fruit courts and channels behind the south waterfront. Service alleys give farm carts room to reach their kitchens.",
+      "polygon": [
+        [
+          778,
+          725
+        ],
+        [
+          891,
+          692
+        ],
+        [
+          1022,
+          666
+        ],
+        [
+          1126,
+          647
+        ],
+        [
+          1157,
+          702
+        ],
+        [
+          1102,
+          758
+        ],
+        [
+          961,
+          793
+        ],
+        [
+          836,
+          815
+        ],
+        [
+          752,
+          823
+        ],
+        [
+          731,
+          780
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        934,
+        739
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "carter-s-rise",
+      "name": "Carter's Rise",
+      "description": "Wagon yards and low granaries ring the southern road. Loads for inland estates change hands before the steep climb toward the palace.",
+      "polygon": [
+        [
+          823,
+          827
+        ],
+        [
+          967,
+          803
+        ],
+        [
+          1090,
+          770
+        ],
+        [
+          1237,
+          725
+        ],
+        [
+          1307,
+          711
+        ],
+        [
+          1300,
+          797
+        ],
+        [
+          1223,
+          862
+        ],
+        [
+          1090,
+          899
+        ],
+        [
+          950,
+          918
+        ],
+        [
+          842,
+          930
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1192,
+        805
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "royal-audience-court",
+      "name": "Royal Audience Court",
+      "district": "crown-terrace",
+      "xy": [
+        799,
+        100
+      ],
+      "category": "Government",
+      "description": "Petitioners gather in the outer court while river officials carry the day's figures up the stair.",
+      "status": "design",
+      "zone": "crown-terrace",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "spring-stair",
+      "name": "Spring Stair",
+      "district": "the-hanging-gardens",
+      "xy": [
+        829,
+        211
+      ],
+      "category": "Garden",
+      "description": "The stepped central walk follows the water from the upper garden to a turning basin.",
+      "status": "design",
+      "zone": "the-hanging-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "canal-factors-court",
+      "name": "Canal Factors' Court",
+      "district": "canalhead",
+      "xy": [
+        344,
+        170
+      ],
+      "category": "Trade",
+      "description": "Growers and channel keepers meet in the court within walking distance of the main intake.",
+      "status": "design",
+      "zone": "canalhead",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-long-shade",
+      "name": "The Long Shade",
+      "district": "saffron-lanes",
+      "xy": [
+        426,
+        299
+      ],
+      "category": "Market",
+      "description": "A ribbon of shop courts offers cool storage for spices, dyes and oils in transit.",
+      "status": "design",
+      "zone": "saffron-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "north-weigh-court",
+      "name": "North Weigh Court",
+      "district": "wheat-landing",
+      "xy": [
+        453,
+        424
+      ],
+      "category": "Commerce",
+      "description": "A public measure stands in a paved court where buyers inspect grain before it enters a warehouse.",
+      "status": "design",
+      "zone": "wheat-landing",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "river-storehouses",
+      "name": "River Storehouses",
+      "district": "crown-granaries",
+      "xy": [
+        842,
+        485
+      ],
+      "category": "Warehouse",
+      "description": "Granary doors open toward both quay and market, letting carts circulate without crossing the unloading crews.",
+      "status": "design",
+      "zone": "crown-granaries",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "water-court",
+      "name": "Water Court",
+      "district": "house-of-waters",
+      "xy": [
+        977,
+        266
+      ],
+      "category": "Civic",
+      "description": "Channel keepers bring their measurements to a shaded hearing court on the royal approach.",
+      "status": "design",
+      "zone": "house-of-waters",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pilots-steps",
+      "name": "Pilots' Steps",
+      "district": "gorgeward",
+      "xy": [
+        1249,
+        449
+      ],
+      "category": "Navigation",
+      "description": "River pilots take passengers down a stair to small boats moored above the constricted channel.",
+      "status": "design",
+      "zone": "gorgeward",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "reedboat-wharf",
+      "name": "Reedboat Wharf",
+      "district": "boatmen-s-bank",
+      "xy": [
+        324,
+        569
+      ],
+      "category": "Landing",
+      "description": "Light boats use this protected stretch while larger hulls tie off at the opposite bank.",
+      "status": "design",
+      "zone": "boatmen-s-bank",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-bridge-square",
+      "name": "South Bridge Square",
+      "district": "bridge-market",
+      "xy": [
+        686,
+        674
+      ],
+      "category": "Market",
+      "description": "Fruit growers, boat crews and smallholders trade in a broad square at the crossing.",
+      "status": "design",
+      "zone": "bridge-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "potters-alley",
+      "name": "Potters' Alley",
+      "district": "coppercut",
+      "xy": [
+        354,
+        782
+      ],
+      "category": "Craft",
+      "description": "Shared yards give clay workers space to stack river jars and drinking vessels between firings.",
+      "status": "design",
+      "zone": "coppercut",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "court-of-figs",
+      "name": "Court of Figs",
+      "district": "the-planted-courts",
+      "xy": [
+        1006,
+        725
+      ],
+      "category": "Estate",
+      "description": "An orchard court is used for produce auctions and meetings with tenant growers.",
+      "status": "design",
+      "zone": "the-planted-courts",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-cart-exchange",
+      "name": "South Cart Exchange",
+      "district": "carter-s-rise",
+      "xy": [
+        1151,
+        829
+      ],
+      "category": "Caravan yard",
+      "description": "Wide loading courts let mule teams turn while weighers divide mixed loads for nearby estates.",
+      "status": "design",
+      "zone": "carter-s-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

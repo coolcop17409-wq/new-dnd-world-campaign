@@ -1,0 +1,861 @@
+{
+  "schema_version": 2,
+  "city_id": "prismhollow",
+  "city_name": "Prismhollow",
+  "state": "Glass Warrens",
+  "region": "Namarra",
+  "parent_world_name": "Prismhollow",
+  "summary": "Federal halls and glassworkers’ shops share the same hillside in the Lethren Hills. A visitor can walk from the public court into an instrument maker’s shop, then follow the steps down through gardens to the market.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1adc1a42620cfb2f02c8448b2d2837f00f66a2cbc755e2053c40bb1b2a6ca43c",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "glass-courts",
+      "name": "Glass Courts",
+      "description": "Translucent roofs span the meeting halls, letting residents see how late an argument runs by the lamps overhead. Federation delegates share the courts with people demonstrating a new repair or tool.",
+      "polygon": [
+        [
+          630,
+          297
+        ],
+        [
+          691,
+          266
+        ],
+        [
+          737,
+          246
+        ],
+        [
+          814,
+          256
+        ],
+        [
+          845,
+          297
+        ],
+        [
+          891,
+          307
+        ],
+        [
+          906,
+          358
+        ],
+        [
+          860,
+          389
+        ],
+        [
+          799,
+          410
+        ],
+        [
+          707,
+          399
+        ],
+        [
+          645,
+          369
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        748,
+        324
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "north-galleries",
+      "name": "North Galleries",
+      "description": "Rectangular rooms occupy a shelf of good stone. Halls branch from short connecting passages and lend themselves to quiet work even when the market is crowded.",
+      "polygon": [
+        [
+          553,
+          113
+        ],
+        [
+          614,
+          51
+        ],
+        [
+          707,
+          41
+        ],
+        [
+          753,
+          61
+        ],
+        [
+          783,
+          102
+        ],
+        [
+          829,
+          102
+        ],
+        [
+          845,
+          143
+        ],
+        [
+          814,
+          174
+        ],
+        [
+          737,
+          164
+        ],
+        [
+          722,
+          205
+        ],
+        [
+          660,
+          236
+        ],
+        [
+          614,
+          205
+        ],
+        [
+          614,
+          164
+        ],
+        [
+          553,
+          154
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        678,
+        125
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "skyward-rise",
+      "name": "Skyward Rise",
+      "description": "An upper gallery reaches the observatory on the open ridge. Instrument makers carry lenses uphill to compare their work against sightings from the dome.",
+      "polygon": [
+        [
+          799,
+          195
+        ],
+        [
+          860,
+          143
+        ],
+        [
+          952,
+          123
+        ],
+        [
+          968,
+          72
+        ],
+        [
+          1014,
+          41
+        ],
+        [
+          1075,
+          31
+        ],
+        [
+          1121,
+          61
+        ],
+        [
+          1121,
+          102
+        ],
+        [
+          1075,
+          143
+        ],
+        [
+          998,
+          164
+        ],
+        [
+          968,
+          205
+        ],
+        [
+          891,
+          225
+        ],
+        [
+          814,
+          236
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1029,
+        99
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "kiln-galleries",
+      "name": "Kiln Galleries",
+      "description": "Vented chambers keep bulky hot work apart from the instrument benches. The noisier workshops near the furnace mouths handle fittings and repairs.",
+      "polygon": [
+        [
+          922,
+          236
+        ],
+        [
+          998,
+          205
+        ],
+        [
+          1060,
+          195
+        ],
+        [
+          1075,
+          164
+        ],
+        [
+          1152,
+          164
+        ],
+        [
+          1183,
+          215
+        ],
+        [
+          1229,
+          225
+        ],
+        [
+          1229,
+          276
+        ],
+        [
+          1152,
+          297
+        ],
+        [
+          1060,
+          287
+        ],
+        [
+          1029,
+          317
+        ],
+        [
+          952,
+          328
+        ],
+        [
+          922,
+          297
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1112,
+        226
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-gardens",
+      "name": "Upper Gardens",
+      "description": "Enclosed gardens and high stone houses follow the upper contour. An inherited collection of tools can be worth more to a household here than the land under its walls.",
+      "polygon": [
+        [
+          154,
+          174
+        ],
+        [
+          200,
+          113
+        ],
+        [
+          307,
+          61
+        ],
+        [
+          399,
+          51
+        ],
+        [
+          461,
+          72
+        ],
+        [
+          445,
+          143
+        ],
+        [
+          384,
+          205
+        ],
+        [
+          292,
+          246
+        ],
+        [
+          215,
+          256
+        ],
+        [
+          138,
+          236
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        292,
+        158
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "measure-row",
+      "name": "Measure Row",
+      "description": "The uphill workshops specialize in instruments that must be level, balanced or true. A repair can change hands three times between a case maker, a glass cutter and a setter.",
+      "polygon": [
+        [
+          200,
+          297
+        ],
+        [
+          353,
+          236
+        ],
+        [
+          461,
+          184
+        ],
+        [
+          553,
+          174
+        ],
+        [
+          599,
+          215
+        ],
+        [
+          645,
+          256
+        ],
+        [
+          614,
+          328
+        ],
+        [
+          630,
+          389
+        ],
+        [
+          522,
+          410
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          292,
+          369
+        ],
+        [
+          200,
+          410
+        ],
+        [
+          154,
+          379
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        505,
+        298
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "fountain-market",
+      "name": "Fountain Market",
+      "description": "The forecourt below the glass halls serves the whole town. Traders make elaborate arguments over the cost of a tool and then demonstrate it for whoever has gathered.",
+      "polygon": [
+        [
+          645,
+          410
+        ],
+        [
+          783,
+          410
+        ],
+        [
+          876,
+          399
+        ],
+        [
+          952,
+          410
+        ],
+        [
+          952,
+          461
+        ],
+        [
+          891,
+          502
+        ],
+        [
+          753,
+          522
+        ],
+        [
+          660,
+          502
+        ],
+        [
+          599,
+          481
+        ],
+        [
+          599,
+          440
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        784,
+        463
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "cutter-s-bank",
+      "name": "Cutter’s Bank",
+      "description": "Stonecutters work open benches at the upper edge of town. Their cart track takes the outside of the ridge, keeping powdered stone clear of the workshops below.",
+      "polygon": [
+        [
+          1260,
+          164
+        ],
+        [
+          1290,
+          123
+        ],
+        [
+          1382,
+          92
+        ],
+        [
+          1459,
+          102
+        ],
+        [
+          1505,
+          143
+        ],
+        [
+          1490,
+          205
+        ],
+        [
+          1444,
+          246
+        ],
+        [
+          1321,
+          236
+        ],
+        [
+          1260,
+          205
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1388,
+        165
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "south-steps",
+      "name": "South Steps",
+      "description": "Homes, small public ovens and planted yards fill the warmer slope below the glass courts. A stair crooked at each landing carries people from gate to market.",
+      "polygon": [
+        [
+          415,
+          532
+        ],
+        [
+          584,
+          512
+        ],
+        [
+          691,
+          532
+        ],
+        [
+          753,
+          543
+        ],
+        [
+          707,
+          604
+        ],
+        [
+          722,
+          655
+        ],
+        [
+          783,
+          717
+        ],
+        [
+          814,
+          799
+        ],
+        [
+          753,
+          850
+        ],
+        [
+          614,
+          840
+        ],
+        [
+          492,
+          809
+        ],
+        [
+          399,
+          737
+        ],
+        [
+          384,
+          655
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        568,
+        673
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-spinney",
+      "name": "Lower Spinney",
+      "description": "Dense rows of hillside housing turn back on themselves to keep a tolerable grade. Workshops at the upper corners face the stream, and private gardens occupy the deeper courts.",
+      "polygon": [
+        [
+          906,
+          532
+        ],
+        [
+          1014,
+          492
+        ],
+        [
+          1137,
+          440
+        ],
+        [
+          1260,
+          440
+        ],
+        [
+          1306,
+          492
+        ],
+        [
+          1306,
+          594
+        ],
+        [
+          1290,
+          666
+        ],
+        [
+          1244,
+          737
+        ],
+        [
+          1106,
+          809
+        ],
+        [
+          937,
+          840
+        ],
+        [
+          845,
+          840
+        ],
+        [
+          783,
+          737
+        ],
+        [
+          737,
+          655
+        ],
+        [
+          768,
+          604
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1062,
+        650
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "federal-court",
+      "name": "Federal Court",
+      "district": "glass-courts",
+      "xy": [
+        783,
+        338
+      ],
+      "category": "Government",
+      "description": "The principal federal institutions occupy the glass-roofed complex opening into the hillside.",
+      "status": "established",
+      "zone": "glass-courts",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "west-demonstration-hall",
+      "name": "West Demonstration Hall",
+      "district": "glass-courts",
+      "xy": [
+        691,
+        328
+      ],
+      "category": "Public hall",
+      "description": "Craftspeople bring a working piece here so their peers can test the claim being made for it.",
+      "status": "design",
+      "zone": "glass-courts",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pattern-library",
+      "name": "Pattern Library",
+      "district": "north-galleries",
+      "xy": [
+        676,
+        189
+      ],
+      "category": "Library",
+      "description": "Makers and apprentices compare working drawings and the notes earlier hands have left in the margins.",
+      "status": "design",
+      "zone": "north-galleries",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "ridge-observatory",
+      "name": "Ridge Observatory",
+      "district": "skyward-rise",
+      "xy": [
+        1060,
+        82
+      ],
+      "category": "Observatory",
+      "description": "The little dome on the crest gives observers a clear horizon over the hillside town.",
+      "status": "design",
+      "zone": "skyward-rise",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-glass-furnaces",
+      "name": "Upper Glass Furnaces",
+      "district": "kiln-galleries",
+      "xy": [
+        1121,
+        225
+      ],
+      "category": "Workshop",
+      "description": "Vented brick furnaces occupy the long chamber with a clear route to the smaller benches.",
+      "status": "design",
+      "zone": "kiln-galleries",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "terrace-garden",
+      "name": "Terrace Garden",
+      "district": "upper-gardens",
+      "xy": [
+        323,
+        154
+      ],
+      "category": "Garden",
+      "description": "Walled walks converge at a basin overlooked by several houses on the hill.",
+      "status": "design",
+      "zone": "upper-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "repair-exchange",
+      "name": "Repair Exchange",
+      "district": "measure-row",
+      "xy": [
+        507,
+        297
+      ],
+      "category": "Workshop",
+      "description": "Working households exchange damaged instruments, spare fittings and time at a specialist’s bench.",
+      "status": "design",
+      "zone": "measure-row",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "fountain-exchange",
+      "name": "Fountain Exchange",
+      "district": "fountain-market",
+      "xy": [
+        783,
+        481
+      ],
+      "category": "Market",
+      "description": "The paved square takes small stalls around its fountain, leaving room for a public demonstration.",
+      "status": "design",
+      "zone": "fountain-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-quarry",
+      "name": "East Quarry",
+      "district": "cutter-s-bank",
+      "xy": [
+        1398,
+        174
+      ],
+      "category": "Quarry",
+      "description": "Terraced workings expose different stone beds above the cart road.",
+      "status": "design",
+      "zone": "cutter-s-bank",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "landing-at-the-turn",
+      "name": "Landing at the Turn",
+      "district": "south-steps",
+      "xy": [
+        707,
+        635
+      ],
+      "category": "Public stairs",
+      "description": "The steep road breaks into steps beside a small landing wide enough to set down a handcart.",
+      "status": "design",
+      "zone": "south-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "fittings-yard",
+      "name": "Fittings Yard",
+      "district": "lower-spinney",
+      "xy": [
+        1075,
+        614
+      ],
+      "category": "Workshop",
+      "description": "Workers who supply metal and timber fittings use the shared yard for deliveries that will not pass the tighter lanes.",
+      "status": "design",
+      "zone": "lower-spinney",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

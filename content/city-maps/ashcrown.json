@@ -1,0 +1,1236 @@
+{
+  "schema_version": 2,
+  "city_id": "ashcrown",
+  "city_name": "Ashcrown",
+  "state": "Ashcrown",
+  "region": "Arden",
+  "parent_world_name": "Ashcrown",
+  "summary": "Valley farms support a walled capital beneath the old stronghold on Arden’s southern peninsula. Its public courts commemorate liberation, while engineers, supply houses and outlying households keep the city working.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dffde1b91c8d30c4201d701722881111e19afe157aac2c9323f193af7b5eed04",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-wall",
+      "name": "Crown Wall",
+      "description": "The towering outer masonry at the northern edge belongs to the old fortified seat. Only the public-facing extent is drawn.",
+      "polygon": [
+        [
+          332,
+          87
+        ],
+        [
+          464,
+          70
+        ],
+        [
+          482,
+          22
+        ],
+        [
+          565,
+          31
+        ],
+        [
+          641,
+          17
+        ],
+        [
+          710,
+          25
+        ],
+        [
+          722,
+          7
+        ],
+        [
+          928,
+          4
+        ],
+        [
+          983,
+          34
+        ],
+        [
+          1084,
+          28
+        ],
+        [
+          1095,
+          77
+        ],
+        [
+          1207,
+          83
+        ],
+        [
+          1289,
+          55
+        ],
+        [
+          1322,
+          75
+        ],
+        [
+          1336,
+          114
+        ],
+        [
+          1138,
+          101
+        ],
+        [
+          1034,
+          108
+        ],
+        [
+          866,
+          109
+        ],
+        [
+          737,
+          101
+        ],
+        [
+          576,
+          106
+        ],
+        [
+          441,
+          106
+        ],
+        [
+          330,
+          122
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        905,
+        55
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-liberation-courts",
+      "name": "The Liberation Courts",
+      "description": "Garden courts and ceremonial halls flank the monument where the public observances take place.",
+      "polygon": [
+        [
+          467,
+          163
+        ],
+        [
+          490,
+          132
+        ],
+        [
+          565,
+          124
+        ],
+        [
+          665,
+          116
+        ],
+        [
+          754,
+          123
+        ],
+        [
+          791,
+          126
+        ],
+        [
+          817,
+          112
+        ],
+        [
+          892,
+          121
+        ],
+        [
+          986,
+          122
+        ],
+        [
+          1074,
+          138
+        ],
+        [
+          1075,
+          265
+        ],
+        [
+          1060,
+          292
+        ],
+        [
+          937,
+          302
+        ],
+        [
+          848,
+          296
+        ],
+        [
+          823,
+          319
+        ],
+        [
+          777,
+          315
+        ],
+        [
+          750,
+          294
+        ],
+        [
+          647,
+          296
+        ],
+        [
+          553,
+          273
+        ],
+        [
+          470,
+          269
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Rhazek",
+      "anchor": [
+        930,
+        211
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "engineers-rise",
+      "name": "Engineers’ Rise",
+      "description": "Lifting frames, workshops and stacks of building stone fill a walled work court.",
+      "polygon": [
+        [
+          95,
+          227
+        ],
+        [
+          138,
+          170
+        ],
+        [
+          237,
+          145
+        ],
+        [
+          375,
+          135
+        ],
+        [
+          459,
+          155
+        ],
+        [
+          441,
+          209
+        ],
+        [
+          442,
+          260
+        ],
+        [
+          366,
+          289
+        ],
+        [
+          249,
+          306
+        ],
+        [
+          135,
+          305
+        ],
+        [
+          95,
+          282
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Drazhun",
+      "anchor": [
+        251,
+        225
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-copper-yard",
+      "name": "The Copper Yard",
+      "description": "Long, red-roofed ranges enclose mustering space below the eastern ridge.",
+      "polygon": [
+        [
+          1091,
+          161
+        ],
+        [
+          1177,
+          133
+        ],
+        [
+          1283,
+          132
+        ],
+        [
+          1372,
+          154
+        ],
+        [
+          1405,
+          229
+        ],
+        [
+          1396,
+          272
+        ],
+        [
+          1266,
+          283
+        ],
+        [
+          1193,
+          284
+        ],
+        [
+          1117,
+          260
+        ],
+        [
+          1078,
+          242
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1265,
+        204
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-red-ward",
+      "name": "Old Red Ward",
+      "description": "Small houses cling to the west side of the older settlement. The tree-shaded square doubles as a meeting place.",
+      "polygon": [
+        [
+          190,
+          331
+        ],
+        [
+          333,
+          298
+        ],
+        [
+          442,
+          287
+        ],
+        [
+          488,
+          302
+        ],
+        [
+          482,
+          361
+        ],
+        [
+          429,
+          400
+        ],
+        [
+          393,
+          430
+        ],
+        [
+          284,
+          422
+        ],
+        [
+          189,
+          389
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        360,
+        362
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "crownway",
+      "name": "Crownway",
+      "description": "Packed shop lanes bend around the central approach from the market to the ceremonial precinct.",
+      "polygon": [
+        [
+          495,
+          309
+        ],
+        [
+          582,
+          295
+        ],
+        [
+          687,
+          312
+        ],
+        [
+          782,
+          321
+        ],
+        [
+          859,
+          321
+        ],
+        [
+          975,
+          309
+        ],
+        [
+          971,
+          360
+        ],
+        [
+          914,
+          390
+        ],
+        [
+          842,
+          401
+        ],
+        [
+          780,
+          419
+        ],
+        [
+          723,
+          441
+        ],
+        [
+          608,
+          460
+        ],
+        [
+          511,
+          450
+        ],
+        [
+          455,
+          424
+        ],
+        [
+          485,
+          374
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        604,
+        381
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-bench",
+      "name": "East Bench",
+      "description": "Close-set households climb toward terraced gardens along the eastern wall.",
+      "polygon": [
+        [
+          994,
+          305
+        ],
+        [
+          1089,
+          289
+        ],
+        [
+          1201,
+          300
+        ],
+        [
+          1307,
+          309
+        ],
+        [
+          1301,
+          368
+        ],
+        [
+          1250,
+          398
+        ],
+        [
+          1270,
+          440
+        ],
+        [
+          1193,
+          477
+        ],
+        [
+          1091,
+          475
+        ],
+        [
+          1038,
+          428
+        ],
+        [
+          969,
+          400
+        ],
+        [
+          954,
+          361
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1156,
+        387
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "bronze-market",
+      "name": "Bronze Market",
+      "description": "Housefronts, stands and permanently roofed stalls form a crooked ring around a central water basin.",
+      "polygon": [
+        [
+          551,
+          467
+        ],
+        [
+          648,
+          450
+        ],
+        [
+          733,
+          444
+        ],
+        [
+          797,
+          417
+        ],
+        [
+          831,
+          417
+        ],
+        [
+          856,
+          464
+        ],
+        [
+          908,
+          465
+        ],
+        [
+          897,
+          522
+        ],
+        [
+          822,
+          556
+        ],
+        [
+          750,
+          573
+        ],
+        [
+          647,
+          562
+        ],
+        [
+          567,
+          542
+        ],
+        [
+          499,
+          493
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        791,
+        491
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "petitioners-ward",
+      "name": "Petitioners’ Ward",
+      "description": "Families from the valley find lodging and speaking space on the western side of the market.",
+      "polygon": [
+        [
+          155,
+          403
+        ],
+        [
+          257,
+          433
+        ],
+        [
+          355,
+          444
+        ],
+        [
+          413,
+          433
+        ],
+        [
+          485,
+          460
+        ],
+        [
+          518,
+          504
+        ],
+        [
+          505,
+          565
+        ],
+        [
+          438,
+          589
+        ],
+        [
+          350,
+          589
+        ],
+        [
+          261,
+          571
+        ],
+        [
+          180,
+          589
+        ],
+        [
+          147,
+          561
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Kethran",
+      "anchor": [
+        412,
+        509
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "kiln-hollow",
+      "name": "Kiln Hollow",
+      "description": "Workshops share a strip of crowded housing with merchants who distribute their wares.",
+      "polygon": [
+        [
+          937,
+          489
+        ],
+        [
+          1003,
+          461
+        ],
+        [
+          1044,
+          454
+        ],
+        [
+          1086,
+          494
+        ],
+        [
+          1180,
+          489
+        ],
+        [
+          1177,
+          538
+        ],
+        [
+          1147,
+          579
+        ],
+        [
+          1072,
+          588
+        ],
+        [
+          965,
+          590
+        ],
+        [
+          909,
+          579
+        ],
+        [
+          912,
+          542
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1025,
+        525
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-valley-stores",
+      "name": "The Valley Stores",
+      "description": "Valley produce passes through sheds and a granary yard inside the outer wall.",
+      "polygon": [
+        [
+          780,
+          633
+        ],
+        [
+          958,
+          612
+        ],
+        [
+          1026,
+          613
+        ],
+        [
+          1097,
+          601
+        ],
+        [
+          1184,
+          585
+        ],
+        [
+          1186,
+          640
+        ],
+        [
+          1138,
+          694
+        ],
+        [
+          1072,
+          715
+        ],
+        [
+          935,
+          737
+        ],
+        [
+          836,
+          754
+        ],
+        [
+          759,
+          744
+        ],
+        [
+          748,
+          695
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Sarveth",
+      "anchor": [
+        831,
+        690
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridgegate",
+      "name": "Bridgegate",
+      "description": "Gate crews and carters share bed, board and stabling here. The south gate opens directly onto the river bridge.",
+      "polygon": [
+        [
+          564,
+          598
+        ],
+        [
+          639,
+          590
+        ],
+        [
+          714,
+          592
+        ],
+        [
+          753,
+          607
+        ],
+        [
+          756,
+          658
+        ],
+        [
+          734,
+          702
+        ],
+        [
+          754,
+          734
+        ],
+        [
+          739,
+          780
+        ],
+        [
+          687,
+          784
+        ],
+        [
+          637,
+          770
+        ],
+        [
+          630,
+          716
+        ],
+        [
+          559,
+          707
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        672,
+        664
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "rosebank-terraces",
+      "name": "Rosebank Terraces",
+      "description": "Fields and walled farm compounds line the valley road beyond the city.",
+      "polygon": [
+        [
+          1094,
+          851
+        ],
+        [
+          1204,
+          827
+        ],
+        [
+          1309,
+          776
+        ],
+        [
+          1409,
+          726
+        ],
+        [
+          1510,
+          689
+        ],
+        [
+          1511,
+          843
+        ],
+        [
+          1459,
+          904
+        ],
+        [
+          1364,
+          940
+        ],
+        [
+          1247,
+          937
+        ],
+        [
+          1167,
+          913
+        ],
+        [
+          1075,
+          894
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1366,
+        844
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-closed-portal",
+      "name": "The Closed Portal",
+      "district": "crown-wall",
+      "xy": [
+        848,
+        63
+      ],
+      "category": "Gate",
+      "description": "Processions see the great portal from the paved approach below.",
+      "status": "design",
+      "zone": "crown-wall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "liberation-pillar",
+      "name": "Liberation Pillar",
+      "district": "the-liberation-courts",
+      "xy": [
+        843,
+        228
+      ],
+      "category": "Monument",
+      "description": "The stone pillar stands at the head of a long stair looking down over Ashcrown.",
+      "status": "design",
+      "zone": "the-liberation-courts",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-stone-derrick",
+      "name": "The Stone Derrick",
+      "district": "engineers-rise",
+      "xy": [
+        249,
+        262
+      ],
+      "category": "Workshop",
+      "description": "Masons lift replacement blocks on the timber frame in the western works yard.",
+      "status": "design",
+      "zone": "engineers-rise",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "copper-muster-court",
+      "name": "Copper Muster Court",
+      "district": "the-copper-yard",
+      "xy": [
+        1247,
+        218
+      ],
+      "category": "Military",
+      "description": "The public frontage of the barracks looks onto the main military yard.",
+      "status": "design",
+      "zone": "the-copper-yard",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "fig-court",
+      "name": "Fig Court",
+      "district": "old-red-ward",
+      "xy": [
+        378,
+        364
+      ],
+      "category": "Neighborhood",
+      "description": "A small paved square provides some shade between the crowded rooflines.",
+      "status": "design",
+      "zone": "old-red-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "observance-gate",
+      "name": "Observance Gate",
+      "district": "crownway",
+      "xy": [
+        836,
+        338
+      ],
+      "category": "Gate",
+      "description": "The tall gate marks the rise from the old town to the public monument.",
+      "status": "design",
+      "zone": "crownway",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bench-fountain",
+      "name": "Bench Fountain",
+      "district": "east-bench",
+      "xy": [
+        1095,
+        398
+      ],
+      "category": "Waterworks",
+      "description": "A small open court around the fountain gives water carriers room to turn.",
+      "status": "design",
+      "zone": "east-bench",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-market-basin",
+      "name": "The Market Basin",
+      "district": "bronze-market",
+      "xy": [
+        742,
+        494
+      ],
+      "category": "Market",
+      "description": "Shopkeepers and travelling sellers set up around the stepped basin.",
+      "status": "design",
+      "zone": "bronze-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-small-moot",
+      "name": "The Small Moot",
+      "district": "petitioners-ward",
+      "xy": [
+        384,
+        515
+      ],
+      "category": "Public hall",
+      "description": "A paved and planted meeting place sits inside a turn of the lane.",
+      "status": "design",
+      "zone": "petitioners-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "potters-well",
+      "name": "Potters’ Well",
+      "district": "kiln-hollow",
+      "xy": [
+        1044,
+        551
+      ],
+      "category": "Waterworks",
+      "description": "The square well and walled garden sit a short walk from the workshop doors.",
+      "status": "design",
+      "zone": "kiln-hollow",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-round-granaries",
+      "name": "The Round Granaries",
+      "district": "the-valley-stores",
+      "xy": [
+        1008,
+        647
+      ],
+      "category": "Warehouse",
+      "description": "A cluster of round grain towers overlooks the yard where carriers unload.",
+      "status": "design",
+      "zone": "the-valley-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bridgegate-arch",
+      "name": "Bridgegate Arch",
+      "district": "bridgegate",
+      "xy": [
+        711,
+        741
+      ],
+      "category": "Gate",
+      "description": "The paired gate towers frame the road that crosses the water to the farms.",
+      "status": "design",
+      "zone": "bridgegate",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "rosebank-grange",
+      "name": "Rosebank Grange",
+      "district": "rosebank-terraces",
+      "xy": [
+        1336,
+        842
+      ],
+      "category": "Farmland",
+      "description": "A large farmstead gathers in produce from the strip fields around it.",
+      "status": "design",
+      "zone": "rosebank-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "red-court-gardens",
+      "name": "Red Court Gardens",
+      "district": "the-liberation-courts",
+      "xy": [
+        627,
+        222
+      ],
+      "category": "Garden",
+      "description": "Visitors can linger beneath the planted walk beside the ceremonial square.",
+      "status": "design",
+      "zone": "the-liberation-courts",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hall-of-patterns",
+      "name": "Hall of Patterns",
+      "district": "engineers-rise",
+      "xy": [
+        350,
+        211
+      ],
+      "category": "Guildhall",
+      "description": "Inspectors and builders compare full-size joinery patterns in the long hall.",
+      "status": "design",
+      "zone": "engineers-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-range",
+      "name": "East Range",
+      "district": "the-copper-yard",
+      "xy": [
+        1330,
+        215
+      ],
+      "category": "Military",
+      "description": "A row of covered bays gives the garrison a dry place for drill and instruction.",
+      "status": "design",
+      "zone": "the-copper-yard",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "valley-cart-shed",
+      "name": "Valley Cart Shed",
+      "district": "the-valley-stores",
+      "xy": [
+        865,
+        669
+      ],
+      "category": "Transport",
+      "description": "Drovers settle their loads under the long roofs just east of the gate approach.",
+      "status": "design",
+      "zone": "the-valley-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "terrace-steps",
+      "name": "Terrace Steps",
+      "district": "rosebank-terraces",
+      "xy": [
+        1439,
+        812
+      ],
+      "category": "Road",
+      "description": "A short change of grade separates working fields from the walled farm gardens.",
+      "status": "design",
+      "zone": "rosebank-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

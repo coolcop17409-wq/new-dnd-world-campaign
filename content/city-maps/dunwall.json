@@ -1,0 +1,1065 @@
+{
+  "schema_version": 2,
+  "city_id": "dunwall",
+  "city_name": "Dunwall",
+  "state": "Dunwall · Veyran occupation",
+  "region": "Orath",
+  "parent_world_name": "Dunwall Crossing",
+  "summary": "The fortified crossing and river port on the lower Dornal still carry grain and passengers. The former free city’s charter hall stands above the market while a Veyran military administration governs from the crossing.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a260ddd6e9284284626ca9c82c6d3153506b73e15aac010352f16f79bbba0888",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "north-wall",
+      "name": "Northwall Lanes",
+      "description": "Tall houses crowd the landward curtain. Neighbours share back ovens in yards too narrow for a wagon.",
+      "polygon": [
+        [
+          95,
+          217
+        ],
+        [
+          193,
+          110
+        ],
+        [
+          341,
+          106
+        ],
+        [
+          407,
+          161
+        ],
+        [
+          420,
+          199
+        ],
+        [
+          306,
+          203
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          193,
+          277
+        ],
+        [
+          136,
+          291
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        219,
+        168
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "charter-close",
+      "name": "Charter Close",
+      "description": "An enclosed civic garden and the steep roofs of the old charter hall stand above the market. Petitioners still come here even though council authority is suspended.",
+      "polygon": [
+        [
+          221,
+          243
+        ],
+        [
+          308,
+          214
+        ],
+        [
+          420,
+          215
+        ],
+        [
+          464,
+          249
+        ],
+        [
+          468,
+          325
+        ],
+        [
+          433,
+          371
+        ],
+        [
+          368,
+          381
+        ],
+        [
+          273,
+          365
+        ],
+        [
+          247,
+          323
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        327,
+        294
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "wall-market",
+      "name": "Westwall Shops",
+      "description": "Tradespeople work the short frontage between the west gate and the open market. A cart that stops here backs up the entire lane.",
+      "polygon": [
+        [
+          62,
+          293
+        ],
+        [
+          135,
+          300
+        ],
+        [
+          202,
+          276
+        ],
+        [
+          237,
+          329
+        ],
+        [
+          253,
+          372
+        ],
+        [
+          219,
+          399
+        ],
+        [
+          205,
+          471
+        ],
+        [
+          108,
+          494
+        ],
+        [
+          64,
+          483
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        144,
+        380
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "oval-market",
+      "name": "The Oval Market",
+      "description": "Canvas stalls face inward around the old market stone. Travellers crossing town can cut through the oval on foot while wagons must go round.",
+      "polygon": [
+        [
+          222,
+          441
+        ],
+        [
+          299,
+          410
+        ],
+        [
+          365,
+          392
+        ],
+        [
+          436,
+          401
+        ],
+        [
+          477,
+          439
+        ],
+        [
+          471,
+          496
+        ],
+        [
+          443,
+          533
+        ],
+        [
+          354,
+          543
+        ],
+        [
+          283,
+          516
+        ],
+        [
+          216,
+          496
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        365,
+        471
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridge-rise",
+      "name": "Bridge Rise",
+      "description": "Steep cross streets join the charter quarter to the gate. House fronts step downhill while their rear yards open at different levels.",
+      "polygon": [
+        [
+          433,
+          195
+        ],
+        [
+          533,
+          223
+        ],
+        [
+          599,
+          286
+        ],
+        [
+          682,
+          326
+        ],
+        [
+          713,
+          365
+        ],
+        [
+          642,
+          398
+        ],
+        [
+          601,
+          425
+        ],
+        [
+          492,
+          440
+        ],
+        [
+          464,
+          388
+        ],
+        [
+          507,
+          342
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        580,
+        358
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "western-bridgehead",
+      "name": "West Bridgehead",
+      "description": "A fortified court commands the approach to the Dornal crossing. Soldiers and civilian carriers use the same narrow strip of paving.",
+      "polygon": [
+        [
+          630,
+          421
+        ],
+        [
+          665,
+          396
+        ],
+        [
+          733,
+          387
+        ],
+        [
+          743,
+          364
+        ],
+        [
+          776,
+          380
+        ],
+        [
+          787,
+          421
+        ],
+        [
+          784,
+          501
+        ],
+        [
+          766,
+          538
+        ],
+        [
+          655,
+          540
+        ],
+        [
+          634,
+          512
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        712,
+        465
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-bridgehead",
+      "name": "East Bridgehead",
+      "description": "The bridge lands on a fortified patch of higher ground. The road turns through cottages and field walls beyond the gate.",
+      "polygon": [
+        [
+          753,
+          399
+        ],
+        [
+          1045,
+          348
+        ],
+        [
+          1055,
+          267
+        ],
+        [
+          1106,
+          263
+        ],
+        [
+          1186,
+          275
+        ],
+        [
+          1215,
+          360
+        ],
+        [
+          1201,
+          416
+        ],
+        [
+          1152,
+          429
+        ],
+        [
+          1074,
+          411
+        ],
+        [
+          1050,
+          396
+        ],
+        [
+          776,
+          444
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1127,
+        341
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "garden-wall",
+      "name": "Gardenwall",
+      "description": "Small kitchen gardens fill the wedge between the southern curtain and the crowded streets above. The stream beyond the wall runs among strips of grain.",
+      "polygon": [
+        [
+          102,
+          538
+        ],
+        [
+          196,
+          513
+        ],
+        [
+          263,
+          534
+        ],
+        [
+          313,
+          572
+        ],
+        [
+          304,
+          653
+        ],
+        [
+          319,
+          704
+        ],
+        [
+          267,
+          783
+        ],
+        [
+          147,
+          761
+        ],
+        [
+          111,
+          709
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        205,
+        629
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "south-gate",
+      "name": "Southgate Streets",
+      "description": "Farm wagons enter along a single lane. Homes, small inns and farriers fill the irregular blocks between it and the market.",
+      "polygon": [
+        [
+          321,
+          546
+        ],
+        [
+          437,
+          547
+        ],
+        [
+          479,
+          592
+        ],
+        [
+          462,
+          701
+        ],
+        [
+          500,
+          761
+        ],
+        [
+          453,
+          849
+        ],
+        [
+          288,
+          802
+        ],
+        [
+          322,
+          727
+        ],
+        [
+          340,
+          667
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        399,
+        748
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "ropewalk",
+      "name": "Ropemakers’ Rise",
+      "description": "Behind the wharves, ropemakers and barrel coopers share a slope of crooked courts. Straight timbers are brought up lengthwise before the street fills.",
+      "polygon": [
+        [
+          493,
+          473
+        ],
+        [
+          610,
+          437
+        ],
+        [
+          621,
+          527
+        ],
+        [
+          690,
+          556
+        ],
+        [
+          731,
+          611
+        ],
+        [
+          703,
+          656
+        ],
+        [
+          623,
+          684
+        ],
+        [
+          530,
+          664
+        ],
+        [
+          483,
+          620
+        ],
+        [
+          457,
+          547
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        548,
+        566
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-quays",
+      "name": "Lower Dornal Quays",
+      "description": "Long roofs and short landing stages follow the southern bank downstream from the bridge. Crews work their loads directly from deck to warehouse.",
+      "polygon": [
+        [
+          783,
+          524
+        ],
+        [
+          859,
+          576
+        ],
+        [
+          955,
+          627
+        ],
+        [
+          1040,
+          672
+        ],
+        [
+          1135,
+          717
+        ],
+        [
+          1243,
+          761
+        ],
+        [
+          1260,
+          799
+        ],
+        [
+          1196,
+          812
+        ],
+        [
+          1110,
+          789
+        ],
+        [
+          1025,
+          764
+        ],
+        [
+          909,
+          714
+        ],
+        [
+          817,
+          660
+        ],
+        [
+          751,
+          616
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        969,
+        689
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "river-wall",
+      "name": "Riverwall Houses",
+      "description": "Dockers and sail-menders live on the narrow streets behind the warehouses. Their long back plots take what light the high roofs leave.",
+      "polygon": [
+        [
+          480,
+          694
+        ],
+        [
+          551,
+          678
+        ],
+        [
+          639,
+          692
+        ],
+        [
+          718,
+          667
+        ],
+        [
+          764,
+          640
+        ],
+        [
+          850,
+          710
+        ],
+        [
+          979,
+          767
+        ],
+        [
+          1093,
+          823
+        ],
+        [
+          929,
+          855
+        ],
+        [
+          817,
+          893
+        ],
+        [
+          720,
+          916
+        ],
+        [
+          634,
+          878
+        ],
+        [
+          521,
+          857
+        ],
+        [
+          488,
+          825
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        743,
+        785
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "oven-yard",
+      "name": "Three Ovens Yard",
+      "district": "north-wall",
+      "xy": [
+        192,
+        197
+      ],
+      "category": "Industry",
+      "description": "Bakers rent their last evening heat to households carrying covered pots.",
+      "status": "design",
+      "zone": "north-wall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "wall-walk",
+      "name": "Northwall Stair",
+      "district": "north-wall",
+      "xy": [
+        284,
+        138
+      ],
+      "category": "Defense",
+      "description": "A narrow stair rises from the lane to the river-facing parapet.",
+      "status": "design",
+      "zone": "north-wall",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "charter-hall",
+      "name": "Old Charter Hall",
+      "district": "charter-close",
+      "xy": [
+        348,
+        300
+      ],
+      "category": "Government",
+      "description": "The west steps open onto the civic garden. This is the atlas designation for the old council building.",
+      "status": "design",
+      "zone": "charter-close",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "petition-green",
+      "name": "Petition Green",
+      "district": "charter-close",
+      "xy": [
+        350,
+        355
+      ],
+      "category": "Square",
+      "description": "Clerks and messengers have worn a path straight across the lawn between the steps and the market street.",
+      "status": "design",
+      "zone": "charter-close",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gate-scale",
+      "name": "Westgate Scales",
+      "district": "wall-market",
+      "xy": [
+        132,
+        469
+      ],
+      "category": "Commerce",
+      "description": "A beam balance under a tiled awning weighs cartloads coming in from the valley road.",
+      "status": "design",
+      "zone": "wall-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "market-stone",
+      "name": "Market Stone",
+      "district": "oval-market",
+      "xy": [
+        398,
+        473
+      ],
+      "category": "Square",
+      "description": "A tall stone in the open oval serves as the usual meeting point on market days.",
+      "status": "design",
+      "zone": "oval-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "awning-row",
+      "name": "Awning Row",
+      "district": "oval-market",
+      "xy": [
+        329,
+        457
+      ],
+      "category": "Commerce",
+      "description": "The covered inside curve shelters butter, eggs and flour on wet mornings.",
+      "status": "design",
+      "zone": "oval-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "turners-bend",
+      "name": "Turners’ Bend",
+      "district": "bridge-rise",
+      "xy": [
+        565,
+        366
+      ],
+      "category": "Industry",
+      "description": "Turners carry wheel hubs and tool handles out through the double doors on the bend.",
+      "status": "design",
+      "zone": "bridge-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gate-court",
+      "name": "Bridge Gate Court",
+      "district": "western-bridgehead",
+      "xy": [
+        697,
+        469
+      ],
+      "category": "Government",
+      "description": "The old gate court gives the military administration a public place to receive manifests and dispatches.",
+      "status": "design",
+      "zone": "western-bridgehead",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bridge-stair",
+      "name": "Water Stair",
+      "district": "western-bridgehead",
+      "xy": [
+        759,
+        496
+      ],
+      "category": "Transport",
+      "description": "Porters use the short stair along the bridgehead wall to reach waiting boats.",
+      "status": "design",
+      "zone": "western-bridgehead",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "dunwall-crossing",
+      "name": "Dunwall Crossing",
+      "district": "east-bridgehead",
+      "xy": [
+        921,
+        398
+      ],
+      "category": "Transport",
+      "description": "The fortified bridge spans the lower Dornal. River traffic passes under its arches while carts make for the gates on either bank.",
+      "status": "established",
+      "zone": "east-bridgehead",
+      "origin": "existing",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "ferry-meadow",
+      "name": "Bridgehead Yard",
+      "district": "east-bridgehead",
+      "xy": [
+        1128,
+        335
+      ],
+      "category": "Transport",
+      "description": "Drovers pull off the road at this yard to water their teams before entering town.",
+      "status": "design",
+      "zone": "east-bridgehead",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "garden-well",
+      "name": "Gardeners’ Well",
+      "district": "garden-wall",
+      "xy": [
+        226,
+        702
+      ],
+      "category": "Infrastructure",
+      "description": "The walled allotments share a well beside the narrow north–south lane.",
+      "status": "design",
+      "zone": "garden-wall",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-gate",
+      "name": "South Gate Approach",
+      "district": "south-gate",
+      "xy": [
+        458,
+        833
+      ],
+      "category": "Street",
+      "description": "The southern approach carries flour wagons and bundles of cut reeds from the fields.",
+      "status": "design",
+      "zone": "south-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hinge-yard",
+      "name": "Hinge Yard",
+      "district": "south-gate",
+      "xy": [
+        389,
+        674
+      ],
+      "category": "Industry",
+      "description": "Smiths fit hinges and bands here. Wheels can be rolled into the work yard from two lanes.",
+      "status": "design",
+      "zone": "south-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hoop-court",
+      "name": "Hoop Court",
+      "district": "ropewalk",
+      "xy": [
+        614,
+        603
+      ],
+      "category": "Industry",
+      "description": "Coopers set barrel hoops outside a sheltered work shed above the moorings.",
+      "status": "design",
+      "zone": "ropewalk",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lower-dornal-port",
+      "name": "Dunwall River Port",
+      "district": "lower-quays",
+      "xy": [
+        922,
+        648
+      ],
+      "category": "Transport",
+      "description": "The lower Dornal port serves civilian freight and the occupation’s supply traffic.",
+      "status": "established",
+      "zone": "lower-quays",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "quay-granary",
+      "name": "Quay Granary",
+      "district": "lower-quays",
+      "xy": [
+        1015,
+        751
+      ],
+      "category": "Commerce",
+      "description": "A deep, slate-roofed store receives sacks from the riverside sheds.",
+      "status": "design",
+      "zone": "lower-quays",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "shuttle-yard",
+      "name": "Shuttle Yard",
+      "district": "river-wall",
+      "xy": [
+        701,
+        754
+      ],
+      "category": "Industry",
+      "description": "Sail-menders spread canvas across the yard and lash its corners to iron hooks in the wall.",
+      "status": "design",
+      "zone": "river-wall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lamp-steps",
+      "name": "Lamp Steps",
+      "district": "river-wall",
+      "xy": [
+        862,
+        795
+      ],
+      "category": "Street",
+      "description": "A set of worn steps gives the wall streets their shortest walk to the quays.",
+      "status": "design",
+      "zone": "river-wall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

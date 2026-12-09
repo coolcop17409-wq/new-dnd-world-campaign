@@ -1,0 +1,883 @@
+{
+  "schema_version": 2,
+  "city_id": "veyport",
+  "city_name": "Veyport",
+  "state": "Charter Coast",
+  "region": "Arden",
+  "parent_world_name": "Veyport",
+  "summary": "The Assembly of Harbors meets in Veyport. Merchant households and guilds bid for ship space along its quays while the elected admiral negotiates for vessels and crews.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "084e25805612c75982867b0ee1b230781d6c150ac0d3bdf0d57e1f442bb6f12d",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "founders-gardens",
+      "name": "Founders’ Gardens",
+      "description": "Old commercial houses keep narrow gardens inside the western wall. Their servants reach the market by the same bridges as the shipyard hands.",
+      "polygon": [
+        [
+          72,
+          187
+        ],
+        [
+          189,
+          123
+        ],
+        [
+          305,
+          90
+        ],
+        [
+          325,
+          187
+        ],
+        [
+          246,
+          233
+        ],
+        [
+          207,
+          335
+        ],
+        [
+          143,
+          402
+        ],
+        [
+          54,
+          438
+        ],
+        [
+          36,
+          381
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        146,
+        256
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "bellwater-bend",
+      "name": "Bellwater Bend",
+      "description": "Shops turn their doors toward the crossings of the crooked western canal. Tenants haul baskets to the main thoroughfare in handcarts.",
+      "polygon": [
+        [
+          212,
+          340
+        ],
+        [
+          251,
+          243
+        ],
+        [
+          333,
+          205
+        ],
+        [
+          438,
+          210
+        ],
+        [
+          522,
+          246
+        ],
+        [
+          502,
+          384
+        ],
+        [
+          438,
+          445
+        ],
+        [
+          289,
+          471
+        ],
+        [
+          246,
+          415
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        360,
+        332
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-north-ledger",
+      "name": "The North Ledger",
+      "description": "Countinghouses crowd the land between the northern wall and the canal. Pack trains enter at first light with high-value goods.",
+      "polygon": [
+        [
+          320,
+          90
+        ],
+        [
+          522,
+          59
+        ],
+        [
+          579,
+          128
+        ],
+        [
+          545,
+          212
+        ],
+        [
+          445,
+          202
+        ],
+        [
+          335,
+          192
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        493,
+        132
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "saltmakers-bank",
+      "name": "Saltmakers’ Bank",
+      "description": "Dense courtyard houses share the strips beside the western canal. Drying lofts hang above doors barely wide enough for a barrel.",
+      "polygon": [
+        [
+          49,
+          448
+        ],
+        [
+          136,
+          417
+        ],
+        [
+          210,
+          374
+        ],
+        [
+          241,
+          415
+        ],
+        [
+          215,
+          499
+        ],
+        [
+          271,
+          591
+        ],
+        [
+          177,
+          622
+        ],
+        [
+          44,
+          589
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        130,
+        516
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-hull-yards",
+      "name": "Old Hull Yards",
+      "description": "Short building slips force hulls out stern first. The curving lanes behind the sheds are full of blocks, caulking irons and coils of hemp.",
+      "polygon": [
+        [
+          44,
+          599
+        ],
+        [
+          197,
+          627
+        ],
+        [
+          287,
+          599
+        ],
+        [
+          358,
+          714
+        ],
+        [
+          458,
+          727
+        ],
+        [
+          527,
+          845
+        ],
+        [
+          448,
+          896
+        ],
+        [
+          205,
+          955
+        ],
+        [
+          44,
+          837
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        228,
+        785
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "crosswater",
+      "name": "Crosswater",
+      "description": "Stevedores take the short bridges between rented rooms, riverside workshops and the outer yards. Every crossing is a place to hire a hand.",
+      "polygon": [
+        [
+          256,
+          494
+        ],
+        [
+          312,
+          474
+        ],
+        [
+          438,
+          456
+        ],
+        [
+          499,
+          410
+        ],
+        [
+          532,
+          443
+        ],
+        [
+          522,
+          525
+        ],
+        [
+          425,
+          548
+        ],
+        [
+          371,
+          681
+        ],
+        [
+          325,
+          694
+        ],
+        [
+          276,
+          591
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        348,
+        545
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-long-ledger",
+      "name": "The Long Ledger",
+      "description": "The narrow center spine between river and canal houses merchants’ archives, ink sellers and independent brokers.",
+      "polygon": [
+        [
+          648,
+          92
+        ],
+        [
+          763,
+          77
+        ],
+        [
+          916,
+          69
+        ],
+        [
+          919,
+          200
+        ],
+        [
+          860,
+          297
+        ],
+        [
+          740,
+          317
+        ],
+        [
+          676,
+          266
+        ],
+        [
+          612,
+          220
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        787,
+        187
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "admiral-s-reach",
+      "name": "Admiral’s Reach",
+      "description": "The elected admiral’s agents seek contributions among ship owners close to the assembly. Crews gather along the roads to compare offers.",
+      "polygon": [
+        [
+          934,
+          79
+        ],
+        [
+          1055,
+          102
+        ],
+        [
+          1137,
+          159
+        ],
+        [
+          1039,
+          233
+        ],
+        [
+          1021,
+          302
+        ],
+        [
+          899,
+          317
+        ],
+        [
+          865,
+          287
+        ],
+        [
+          922,
+          192
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        995,
+        170
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "assembly-bank",
+      "name": "Assembly Bank",
+      "description": "Public stairs, arcades and commercial halls cluster around the Assembly of Harbors. Delegates can walk down to the water between sittings.",
+      "polygon": [
+        [
+          612,
+          251
+        ],
+        [
+          666,
+          289
+        ],
+        [
+          745,
+          343
+        ],
+        [
+          883,
+          333
+        ],
+        [
+          1011,
+          307
+        ],
+        [
+          1085,
+          417
+        ],
+        [
+          1114,
+          463
+        ],
+        [
+          975,
+          489
+        ],
+        [
+          881,
+          530
+        ],
+        [
+          719,
+          525
+        ],
+        [
+          614,
+          525
+        ],
+        [
+          558,
+          443
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        690,
+        424
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "exchange-quays",
+      "name": "Exchange Quays",
+      "description": "Long-roofed auction halls turn directly onto deep-water wharves. A cargo can be weighed, auctioned and shifted into storage along one street.",
+      "polygon": [
+        [
+          612,
+          538
+        ],
+        [
+          783,
+          520
+        ],
+        [
+          876,
+          535
+        ],
+        [
+          963,
+          504
+        ],
+        [
+          1116,
+          476
+        ],
+        [
+          1142,
+          558
+        ],
+        [
+          1088,
+          599
+        ],
+        [
+          896,
+          637
+        ],
+        [
+          709,
+          696
+        ],
+        [
+          614,
+          742
+        ],
+        [
+          545,
+          681
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        687,
+        615
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-canal",
+      "name": "East Canal",
+      "description": "Dynasty houses with private landings back onto a busy belt of taverns and tenements. Streets run with the canal until a bridge forces them to turn.",
+      "polygon": [
+        [
+          1147,
+          161
+        ],
+        [
+          1293,
+          197
+        ],
+        [
+          1352,
+          251
+        ],
+        [
+          1242,
+          330
+        ],
+        [
+          1221,
+          399
+        ],
+        [
+          1149,
+          438
+        ],
+        [
+          1103,
+          356
+        ],
+        [
+          1050,
+          284
+        ],
+        [
+          1060,
+          225
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1165,
+        267
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-outer-exchange",
+      "name": "The Outer Exchange",
+      "description": "The newer eastern harbor handles mixed cargo and overflow from the main exchange. Its residents supply food, berths and repairs to visiting crews.",
+      "polygon": [
+        [
+          1359,
+          253
+        ],
+        [
+          1413,
+          246
+        ],
+        [
+          1487,
+          364
+        ],
+        [
+          1508,
+          556
+        ],
+        [
+          1480,
+          635
+        ],
+        [
+          1324,
+          627
+        ],
+        [
+          1188,
+          563
+        ],
+        [
+          1152,
+          458
+        ],
+        [
+          1229,
+          412
+        ],
+        [
+          1254,
+          335
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1355,
+        487
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-pear-court",
+      "name": "The Pear Court",
+      "district": "founders-gardens",
+      "xy": [
+        174,
+        259
+      ],
+      "category": "Estate",
+      "description": "A walled garden court gives ship owners a quiet place to bargain within earshot of the western bells.",
+      "status": "design",
+      "zone": "founders-gardens",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "seven-shutters-hall",
+      "name": "Seven Shutters Hall",
+      "district": "bellwater-bend",
+      "xy": [
+        353,
+        292
+      ],
+      "category": "Guildhall",
+      "description": "A long row of small shutters opens onto the counters where chandlers take orders from ships’ pursers.",
+      "status": "design",
+      "zone": "bellwater-bend",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gate-weighhouse",
+      "name": "Gate Weighhouse",
+      "district": "the-north-ledger",
+      "xy": [
+        428,
+        138
+      ],
+      "category": "Commerce",
+      "description": "A covered scale lets the public witness the weighing of bales before they pass into private storage.",
+      "status": "design",
+      "zone": "the-north-ledger",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "twin-pump-court",
+      "name": "Twin Pump Court",
+      "district": "saltmakers-bank",
+      "xy": [
+        138,
+        509
+      ],
+      "category": "Public works",
+      "description": "Two independent pumps serve a yard where crews fill water barrels and trade news of expected sailings.",
+      "status": "design",
+      "zone": "saltmakers-bank",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "broad-keel-slip",
+      "name": "Broad Keel Slip",
+      "district": "old-hull-yards",
+      "xy": [
+        256,
+        842
+      ],
+      "category": "Shipyard",
+      "description": "A wide working slip beside parallel sheds gives repair gangs space to turn a hull on its blocks.",
+      "status": "design",
+      "zone": "old-hull-yards",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bridgefoot-kitchen",
+      "name": "Bridgefoot Kitchen",
+      "district": "crosswater",
+      "xy": [
+        402,
+        573
+      ],
+      "category": "Social",
+      "description": "A public oven and a covered bench serve dock gangs coming on shift in the rain.",
+      "status": "design",
+      "zone": "crosswater",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "tally-court",
+      "name": "Tally Court",
+      "district": "the-long-ledger",
+      "xy": [
+        758,
+        174
+      ],
+      "category": "Commerce",
+      "description": "Factors chalk the day’s freight offers beside the arcade and settle their final accounts indoors.",
+      "status": "design",
+      "zone": "the-long-ledger",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "muster-leases-court",
+      "name": "Muster Leases Court",
+      "district": "admiral-s-reach",
+      "xy": [
+        952,
+        184
+      ],
+      "category": "Naval",
+      "description": "Owners and crews negotiate how long a ship can be spared for common service.",
+      "status": "design",
+      "zone": "admiral-s-reach",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "assembly-of-harbors",
+      "name": "Assembly of Harbors",
+      "district": "assembly-bank",
+      "xy": [
+        870,
+        451
+      ],
+      "category": "Government",
+      "description": "Delegates of the member ports meet here over tariffs, diplomacy, ships and treaty obligations. Each port retains its own local government.",
+      "status": "established",
+      "zone": "assembly-bank",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-petition-arcade",
+      "name": "The Petition Arcade",
+      "district": "assembly-bank",
+      "xy": [
+        694,
+        451
+      ],
+      "category": "Civic",
+      "description": "Crews and guilds make their case to delegates beneath a shaded run of shops.",
+      "status": "design",
+      "zone": "assembly-bank",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-long-auction-hall",
+      "name": "The Long Auction Hall",
+      "district": "exchange-quays",
+      "xy": [
+        765,
+        548
+      ],
+      "category": "Commerce",
+      "description": "The covered floor gives brokers room to spread sample lots clear of the wagons coming up from the quays.",
+      "status": "design",
+      "zone": "exchange-quays",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "canal-pilots-stair",
+      "name": "Canal Pilots’ Stair",
+      "district": "east-canal",
+      "xy": [
+        1178,
+        284
+      ],
+      "category": "Navigation",
+      "description": "A public stair connects the bank road with the narrow boats that carry pilots, dispatches and passengers.",
+      "status": "design",
+      "zone": "east-canal",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stranded-berth-house",
+      "name": "Stranded Berth House",
+      "district": "the-outer-exchange",
+      "xy": [
+        1362,
+        438
+      ],
+      "category": "Hospitality",
+      "description": "Temporary bunks and a shared meal give sailors a place to sleep while a damaged vessel is assessed.",
+      "status": "design",
+      "zone": "the-outer-exchange",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

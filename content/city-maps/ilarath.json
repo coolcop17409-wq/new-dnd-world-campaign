@@ -1,0 +1,1156 @@
+{
+  "schema_version": 2,
+  "city_id": "ilarath",
+  "city_name": "Ilarath",
+  "state": "Ilvaran",
+  "region": "Orath",
+  "parent_world_name": "Ilarath",
+  "summary": "A stream descends through this basin in the Silareth Ridges. Noble garden enclosures, teaching courts and tightly packed lanes occupy different terraces. The main approach reaches a busy foreign market before climbing to the inner city.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ebac0f89ff057d903e221f22610d1f1427d87a179169017a9dcb441a42c45644",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-terrace",
+      "name": "Crown Terrace",
+      "description": "A long pale roof stands above the meeting of roads from the high terraces. The courtiers who live here compete for reputation through learning, patronage and stewardship.",
+      "polygon": [
+        [
+          842,
+          132
+        ],
+        [
+          900,
+          103
+        ],
+        [
+          995,
+          103
+        ],
+        [
+          1051,
+          128
+        ],
+        [
+          1029,
+          173
+        ],
+        [
+          968,
+          189
+        ],
+        [
+          866,
+          212
+        ],
+        [
+          816,
+          178
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        906,
+        155
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "older-houses",
+      "name": "Older Houses",
+      "description": "Short loops of road connect garden walls, gateways and ancestral residences. Generations of kin can live here while pursuing very different trades in the lower city.",
+      "polygon": [
+        [
+          252,
+          129
+        ],
+        [
+          379,
+          99
+        ],
+        [
+          419,
+          47
+        ],
+        [
+          505,
+          60
+        ],
+        [
+          558,
+          102
+        ],
+        [
+          665,
+          74
+        ],
+        [
+          677,
+          140
+        ],
+        [
+          637,
+          177
+        ],
+        [
+          515,
+          165
+        ],
+        [
+          438,
+          177
+        ],
+        [
+          339,
+          166
+        ],
+        [
+          250,
+          197
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        453,
+        111
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "mist-courts",
+      "name": "Mist Courts",
+      "description": "The old water road curves through secluded courtyards high above the market. Residents hear the upper cascades before they see the stream below.",
+      "polygon": [
+        [
+          378,
+          193
+        ],
+        [
+          481,
+          169
+        ],
+        [
+          582,
+          175
+        ],
+        [
+          665,
+          178
+        ],
+        [
+          714,
+          203
+        ],
+        [
+          710,
+          248
+        ],
+        [
+          625,
+          268
+        ],
+        [
+          558,
+          254
+        ],
+        [
+          456,
+          249
+        ],
+        [
+          372,
+          245
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        616,
+        221
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "winter-teaching-court",
+      "name": "Winter Teaching Court",
+      "description": "Cloisters enclose teaching gardens, lecture rooms and workshop doors. Students can move between teachers as their interests or patrons allow.",
+      "polygon": [
+        [
+          332,
+          289
+        ],
+        [
+          419,
+          258
+        ],
+        [
+          515,
+          265
+        ],
+        [
+          571,
+          312
+        ],
+        [
+          553,
+          380
+        ],
+        [
+          522,
+          434
+        ],
+        [
+          415,
+          452
+        ],
+        [
+          341,
+          426
+        ],
+        [
+          313,
+          375
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        436,
+        350
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "archival-gardens",
+      "name": "Archival Gardens",
+      "description": "Geometric beds surround the reading pavilion. Gardeners and keepers preserve specimens and manuscripts, and record the changing relationships between the two.",
+      "polygon": [
+        [
+          983,
+          258
+        ],
+        [
+          1060,
+          250
+        ],
+        [
+          1163,
+          247
+        ],
+        [
+          1198,
+          269
+        ],
+        [
+          1204,
+          359
+        ],
+        [
+          1170,
+          398
+        ],
+        [
+          1057,
+          413
+        ],
+        [
+          982,
+          385
+        ],
+        [
+          957,
+          328
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1122,
+        326
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "sunward-houses",
+      "name": "Sunward Houses",
+      "description": "Guarded approaches curl around a handful of quiet residential courts. Small workshops near the gates maintain inlaid doors, worn paving and old roof ornaments.",
+      "polygon": [
+        [
+          1189,
+          115
+        ],
+        [
+          1247,
+          100
+        ],
+        [
+          1319,
+          129
+        ],
+        [
+          1375,
+          167
+        ],
+        [
+          1392,
+          244
+        ],
+        [
+          1347,
+          244
+        ],
+        [
+          1293,
+          215
+        ],
+        [
+          1217,
+          239
+        ],
+        [
+          1170,
+          204
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1244,
+        169
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "gate-of-streams",
+      "name": "Gate of Streams",
+      "description": "A narrow shelf runs from the eastern valley road to the upper terraces. Water descending beside the gate powers small polishing wheels farther downhill.",
+      "polygon": [
+        [
+          1244,
+          258
+        ],
+        [
+          1318,
+          237
+        ],
+        [
+          1364,
+          250
+        ],
+        [
+          1381,
+          278
+        ],
+        [
+          1421,
+          301
+        ],
+        [
+          1456,
+          290
+        ],
+        [
+          1487,
+          327
+        ],
+        [
+          1452,
+          361
+        ],
+        [
+          1385,
+          334
+        ],
+        [
+          1306,
+          347
+        ],
+        [
+          1240,
+          331
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1322,
+        290
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "answering-court",
+      "name": "Answering Court",
+      "description": "A round paved court, its covered arcade and houses along the approach are built for listening. A new performance can answer a work first heard here generations ago.",
+      "polygon": [
+        [
+          946,
+          449
+        ],
+        [
+          1009,
+          428
+        ],
+        [
+          1080,
+          421
+        ],
+        [
+          1154,
+          435
+        ],
+        [
+          1187,
+          467
+        ],
+        [
+          1178,
+          511
+        ],
+        [
+          1117,
+          543
+        ],
+        [
+          1035,
+          551
+        ],
+        [
+          955,
+          524
+        ],
+        [
+          932,
+          492
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1078,
+        483
+      ],
+      "kind": "Culture",
+      "color": "#9c6177",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-approach",
+      "name": "West Approach",
+      "description": "The western pass narrows before the gateway. Local carpenters, guides and porters occupy the short streets below the gates.",
+      "polygon": [
+        [
+          117,
+          239
+        ],
+        [
+          172,
+          217
+        ],
+        [
+          243,
+          208
+        ],
+        [
+          304,
+          228
+        ],
+        [
+          358,
+          239
+        ],
+        [
+          338,
+          284
+        ],
+        [
+          276,
+          323
+        ],
+        [
+          203,
+          328
+        ],
+        [
+          157,
+          298
+        ],
+        [
+          121,
+          279
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        220,
+        271
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "glasscutters-fall",
+      "name": "Glasscutters' Fall",
+      "description": "Workshop roofs step downhill through small pockets of trees. The gentler lanes carry boxed lenses and fragile tableware toward the markets.",
+      "polygon": [
+        [
+          124,
+          421
+        ],
+        [
+          184,
+          365
+        ],
+        [
+          267,
+          348
+        ],
+        [
+          310,
+          381
+        ],
+        [
+          312,
+          429
+        ],
+        [
+          386,
+          470
+        ],
+        [
+          392,
+          503
+        ],
+        [
+          306,
+          510
+        ],
+        [
+          203,
+          474
+        ],
+        [
+          115,
+          476
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        247,
+        417
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridge-gardens",
+      "name": "Bridge Gardens",
+      "description": "Paths on the stepped western bank join two stream crossings. Residents maintain pockets of woodland between garden pavilions and homes.",
+      "polygon": [
+        [
+          573,
+          367
+        ],
+        [
+          636,
+          339
+        ],
+        [
+          702,
+          345
+        ],
+        [
+          720,
+          386
+        ],
+        [
+          703,
+          415
+        ],
+        [
+          730,
+          443
+        ],
+        [
+          684,
+          468
+        ],
+        [
+          590,
+          452
+        ],
+        [
+          565,
+          413
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        644,
+        400
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "southward-artisans",
+      "name": "Southward Artisans",
+      "description": "Rows of low houses and workshops climb from the middle road. Specialist makers teach pupils over years, giving these crowded lanes influence far beyond the basin.",
+      "polygon": [
+        [
+          224,
+          526
+        ],
+        [
+          366,
+          516
+        ],
+        [
+          495,
+          509
+        ],
+        [
+          539,
+          538
+        ],
+        [
+          525,
+          588
+        ],
+        [
+          462,
+          617
+        ],
+        [
+          347,
+          609
+        ],
+        [
+          253,
+          628
+        ],
+        [
+          186,
+          589
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        455,
+        566
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-water-steps",
+      "name": "Lower Water Steps",
+      "description": "The stream crosses the inner road more than once in this lower reach. Houses and garden plots share a sequence of catch basins and public steps.",
+      "polygon": [
+        [
+          556,
+          574
+        ],
+        [
+          630,
+          561
+        ],
+        [
+          703,
+          578
+        ],
+        [
+          691,
+          611
+        ],
+        [
+          677,
+          653
+        ],
+        [
+          723,
+          675
+        ],
+        [
+          687,
+          702
+        ],
+        [
+          593,
+          689
+        ],
+        [
+          528,
+          656
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        612,
+        628
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastwork-lanes",
+      "name": "Eastwork Lanes",
+      "description": "Old rental houses overlook the lanes between the eastern gardens and the main approach. Fine cloth, everyday shoes and tools leave through the same busy doorways.",
+      "polygon": [
+        [
+          998,
+          556
+        ],
+        [
+          1111,
+          561
+        ],
+        [
+          1200,
+          525
+        ],
+        [
+          1366,
+          524
+        ],
+        [
+          1393,
+          557
+        ],
+        [
+          1352,
+          616
+        ],
+        [
+          1241,
+          660
+        ],
+        [
+          1114,
+          665
+        ],
+        [
+          1012,
+          630
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1224,
+        591
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "south-gate-market",
+      "name": "South Gate Market",
+      "description": "An outer neighborhood fills the strip between the two main gateways. Foreign merchants can find lodgings, trade contacts and carriers here on arriving in the basin.",
+      "polygon": [
+        [
+          393,
+          834
+        ],
+        [
+          504,
+          816
+        ],
+        [
+          656,
+          827
+        ],
+        [
+          753,
+          808
+        ],
+        [
+          819,
+          815
+        ],
+        [
+          949,
+          819
+        ],
+        [
+          1060,
+          812
+        ],
+        [
+          1106,
+          843
+        ],
+        [
+          1052,
+          892
+        ],
+        [
+          892,
+          898
+        ],
+        [
+          765,
+          910
+        ],
+        [
+          616,
+          913
+        ],
+        [
+          452,
+          890
+        ],
+        [
+          358,
+          873
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        750,
+        858
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "basin-audience-hall",
+      "name": "Basin Audience Hall",
+      "district": "crown-terrace",
+      "xy": [
+        915,
+        158
+      ],
+      "category": "Royal hall",
+      "description": "Courtiers receive visiting delegations on the terrace and arrange audiences according to the business they bring.",
+      "status": "design",
+      "zone": "crown-terrace",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pearl-arch-court",
+      "name": "Pearl Arch Court",
+      "district": "older-houses",
+      "xy": [
+        450,
+        130
+      ],
+      "category": "Residence court",
+      "description": "Two generations' additions meet at these arches. A steward receives callers whose invitations name a particular household.",
+      "status": "design",
+      "zone": "older-houses",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "cascade-galleries",
+      "name": "Cascade Galleries",
+      "district": "mist-courts",
+      "xy": [
+        547,
+        224
+      ],
+      "category": "Garden gallery",
+      "description": "Sheltered arches offer a place to study the changing light on scattered water. Teachers book them for small classes.",
+      "status": "design",
+      "zone": "mist-courts",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "college-quadrangle",
+      "name": "College Quadrangle",
+      "district": "winter-teaching-court",
+      "xy": [
+        442,
+        368
+      ],
+      "category": "College",
+      "description": "Covered walks run along the teaching rooms. Public demonstrations use the open court when weather permits.",
+      "status": "design",
+      "zone": "winter-teaching-court",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stone-model-hall",
+      "name": "Stone Model Hall",
+      "district": "winter-teaching-court",
+      "xy": [
+        519,
+        395
+      ],
+      "category": "Workshop",
+      "description": "Apprentices test small-scale arches and water channels here before their tutors trust them with a terrace commission.",
+      "status": "design",
+      "zone": "winter-teaching-court",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "garden-reading-pavilion",
+      "name": "Garden Reading Pavilion",
+      "district": "archival-gardens",
+      "xy": [
+        1095,
+        331
+      ],
+      "category": "Library",
+      "description": "Naturalists consult the collection here and carry descriptions into the surrounding beds to compare them with living plants.",
+      "status": "design",
+      "zone": "archival-gardens",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gnomon-walk",
+      "name": "Gnomon Walk",
+      "district": "sunward-houses",
+      "xy": [
+        1264,
+        171
+      ],
+      "category": "Garden",
+      "description": "Slender stone markers cast their shadows over a shared paved court maintained by the adjoining households.",
+      "status": "design",
+      "zone": "sunward-houses",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "eastern-valley-gate",
+      "name": "Eastern Valley Gate",
+      "district": "gate-of-streams",
+      "xy": [
+        1462,
+        323
+      ],
+      "category": "City gate",
+      "description": "Carriers entering by the wooded valley are met at the outer gateway before using the terrace roads.",
+      "status": "design",
+      "zone": "gate-of-streams",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "circle-of-replies",
+      "name": "Circle of Replies",
+      "district": "answering-court",
+      "xy": [
+        1049,
+        495
+      ],
+      "category": "Performance court",
+      "description": "Listeners sit around the circular paving. Performers take turns responding to the pattern or melody of an earlier piece.",
+      "status": "design",
+      "zone": "answering-court",
+      "origin": "design",
+      "color": "#9c6177",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "western-valley-gate",
+      "name": "Western Valley Gate",
+      "district": "west-approach",
+      "xy": [
+        135,
+        261
+      ],
+      "category": "City gate",
+      "description": "The road from the west enters through the arch below the sloping residential lanes.",
+      "status": "design",
+      "zone": "west-approach",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "polishers-bench-court",
+      "name": "Polishers' Bench Court",
+      "district": "glasscutters-fall",
+      "xy": [
+        249,
+        436
+      ],
+      "category": "Workshop",
+      "description": "Craftspeople polish glass and fine metal at benches facing the light. Buyers wait in the little court to inspect the finish.",
+      "status": "design",
+      "zone": "glasscutters-fall",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "water-listeners-lodge",
+      "name": "Water-Listeners' Lodge",
+      "district": "bridge-gardens",
+      "xy": [
+        657,
+        409
+      ],
+      "category": "Garden hall",
+      "description": "A small garden hall opens to the stream. People meet here to sketch, teach or remember someone whose work they still maintain.",
+      "status": "design",
+      "zone": "bridge-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "inlayers-common-hall",
+      "name": "Inlayers' Common Hall",
+      "district": "southward-artisans",
+      "xy": [
+        364,
+        570
+      ],
+      "category": "Craft hall",
+      "description": "Visitors bring samples of cracked furniture, door panels or instrument cases to match the grain before a repair is priced.",
+      "status": "design",
+      "zone": "southward-artisans",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "basin-water-hall",
+      "name": "Basin Water Hall",
+      "district": "lower-water-steps",
+      "xy": [
+        634,
+        612
+      ],
+      "category": "Public water",
+      "description": "Caretakers store lifting gear here and keep spare channels to divert water while a basin is cleaned.",
+      "status": "design",
+      "zone": "lower-water-steps",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pale-tile-walk",
+      "name": "Pale Tile Walk",
+      "district": "eastwork-lanes",
+      "xy": [
+        1204,
+        594
+      ],
+      "category": "Craft market",
+      "description": "The sheltered shopfronts provide enough light to compare finished cloth, glazes and dyed thread.",
+      "status": "design",
+      "zone": "eastwork-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "valley-carriers-court",
+      "name": "Valley Carriers' Court",
+      "district": "south-gate-market",
+      "xy": [
+        668,
+        868
+      ],
+      "category": "Transport",
+      "description": "Packers unload before sending a carrier up to the specialist houses. Prices are posted for porterage to each major terrace.",
+      "status": "design",
+      "zone": "south-gate-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lower-gate",
+      "name": "Lower Gate",
+      "district": "south-gate-market",
+      "xy": [
+        794,
+        896
+      ],
+      "category": "City gate",
+      "description": "Market carts and arriving visitors pass beneath an outer gate before reaching the main city wall.",
+      "status": "design",
+      "zone": "south-gate-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

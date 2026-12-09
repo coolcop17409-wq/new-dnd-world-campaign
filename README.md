@@ -1,6 +1,6 @@
 # New Unnamed World — GitHub campaign authority
 
-[Open the official interactive world and Orsaven atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) · [Atlas releases](assets/README.md#atlas-review)
+[Open the official interactive world and city atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) · [Atlas releases](assets/README.md#atlas-review)
 
 **Single operational fast-play contract:** [runtime/LIVE_DM_FAST_PATH.md](runtime/LIVE_DM_FAST_PATH.md). Read this after the mandatory repository startup chain. This supersedes contradictory older *procedural* advice; no accepted gameplay, RPG ruling, NPC relationship, DM secret, or owned record is overwritten by a fast-play routing guide.
 

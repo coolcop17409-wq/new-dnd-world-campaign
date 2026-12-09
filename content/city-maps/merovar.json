@@ -1,0 +1,885 @@
+{
+  "schema_version": 2,
+  "city_id": "merovar",
+  "city_name": "Merovar",
+  "state": "Talassar",
+  "region": "Namarra",
+  "parent_world_name": "Merovar",
+  "summary": "Merovar faces Lastlight across the sea. Its merchant houses outfit ships, finance cargoes and seek a greater voice at Talassar’s court across the water.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d8e9ee8356f88658dd151af261739d0cd85b9a63e551cc937e5885cd9483a988",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "saltwind-steps",
+      "name": "Saltwind Steps",
+      "description": "Older houses climb the western wall in close rows. Shipwrights and sailmakers take the steep lanes down to their work.",
+      "polygon": [
+        [
+          138,
+          164
+        ],
+        [
+          261,
+          146
+        ],
+        [
+          292,
+          259
+        ],
+        [
+          292,
+          340
+        ],
+        [
+          220,
+          402
+        ],
+        [
+          115,
+          417
+        ],
+        [
+          100,
+          361
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        201,
+        301
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-enclosed-court",
+      "name": "The Enclosed Court",
+      "description": "A prosperous trading household occupies a walled court above the western basin. Its neighbors rent storage rooms to visiting factors.",
+      "polygon": [
+        [
+          271,
+          143
+        ],
+        [
+          425,
+          110
+        ],
+        [
+          461,
+          197
+        ],
+        [
+          433,
+          261
+        ],
+        [
+          302,
+          266
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        380,
+        192
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-high-road",
+      "name": "The High Road",
+      "description": "Shops and lodging houses line the approach from the main northern gate. Cart traffic splits here between the two basins.",
+      "polygon": [
+        [
+          448,
+          115
+        ],
+        [
+          663,
+          77
+        ],
+        [
+          742,
+          82
+        ],
+        [
+          732,
+          187
+        ],
+        [
+          650,
+          261
+        ],
+        [
+          486,
+          264
+        ],
+        [
+          458,
+          215
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        616,
+        175
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "crown-terrace",
+      "name": "Crown Terrace",
+      "description": "The crown maintains an administrative presence among the port’s wealthiest merchants. Terraced gardens frame the climb to a formal public entrance.",
+      "polygon": [
+        [
+          788,
+          92
+        ],
+        [
+          998,
+          74
+        ],
+        [
+          1039,
+          151
+        ],
+        [
+          1011,
+          236
+        ],
+        [
+          937,
+          287
+        ],
+        [
+          845,
+          276
+        ],
+        [
+          781,
+          225
+        ],
+        [
+          758,
+          172
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        905,
+        186
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-garden-houses",
+      "name": "East Garden Houses",
+      "description": "Elevated compounds overlook the harbor. Merchant families entertain captains here or retreat from the work of the countinghouses below.",
+      "polygon": [
+        [
+          1055,
+          95
+        ],
+        [
+          1254,
+          90
+        ],
+        [
+          1380,
+          123
+        ],
+        [
+          1441,
+          218
+        ],
+        [
+          1449,
+          259
+        ],
+        [
+          1352,
+          315
+        ],
+        [
+          1206,
+          317
+        ],
+        [
+          1062,
+          276
+        ],
+        [
+          1037,
+          210
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1233,
+        209
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-scale-streets",
+      "name": "The Scale Streets",
+      "description": "Short commercial blocks between the road and the quays house brokers, weighers and public notaries. Doors open immediately onto the crowded streets.",
+      "polygon": [
+        [
+          471,
+          276
+        ],
+        [
+          650,
+          269
+        ],
+        [
+          732,
+          210
+        ],
+        [
+          817,
+          276
+        ],
+        [
+          835,
+          366
+        ],
+        [
+          763,
+          399
+        ],
+        [
+          673,
+          376
+        ],
+        [
+          530,
+          402
+        ],
+        [
+          420,
+          374
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        736,
+        311
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-lastlight-quays",
+      "name": "The Lastlight Quays",
+      "description": "The western basin serves deep-loaded trading vessels. Carriers keep the approaches to the quays clear for runs bound across the water to Lastlight.",
+      "polygon": [
+        [
+          351,
+          417
+        ],
+        [
+          451,
+          392
+        ],
+        [
+          532,
+          402
+        ],
+        [
+          684,
+          392
+        ],
+        [
+          768,
+          412
+        ],
+        [
+          806,
+          466
+        ],
+        [
+          786,
+          499
+        ],
+        [
+          696,
+          486
+        ],
+        [
+          612,
+          476
+        ],
+        [
+          492,
+          497
+        ],
+        [
+          402,
+          543
+        ],
+        [
+          353,
+          561
+        ],
+        [
+          287,
+          558
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        411,
+        464
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "chandlers-rise",
+      "name": "Chandlers’ Rise",
+      "description": "Small shops between the western wall and water sell rope, sailcloth, baskets and hot food. Rooms above hold crews between voyages.",
+      "polygon": [
+        [
+          67,
+          440
+        ],
+        [
+          202,
+          412
+        ],
+        [
+          333,
+          371
+        ],
+        [
+          389,
+          394
+        ],
+        [
+          323,
+          476
+        ],
+        [
+          271,
+          553
+        ],
+        [
+          264,
+          653
+        ],
+        [
+          225,
+          704
+        ],
+        [
+          136,
+          712
+        ],
+        [
+          59,
+          637
+        ],
+        [
+          36,
+          553
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        154,
+        550
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-breakwater-ward",
+      "name": "West Breakwater Ward",
+      "description": "A long inhabited spur shelters the western basin. Warehouses crowd the quay while the outer wall meets the swell.",
+      "polygon": [
+        [
+          138,
+          714
+        ],
+        [
+          248,
+          704
+        ],
+        [
+          271,
+          637
+        ],
+        [
+          287,
+          563
+        ],
+        [
+          335,
+          561
+        ],
+        [
+          353,
+          686
+        ],
+        [
+          394,
+          812
+        ],
+        [
+          479,
+          832
+        ],
+        [
+          484,
+          868
+        ],
+        [
+          346,
+          893
+        ],
+        [
+          236,
+          858
+        ],
+        [
+          154,
+          809
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        286,
+        782
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "two-harbor-point",
+      "name": "Two-Harbor Point",
+      "description": "The central headland separates commercial water from the eastern working basin. Signals and pilots move swiftly between the two sides.",
+      "polygon": [
+        [
+          822,
+          410
+        ],
+        [
+          891,
+          399
+        ],
+        [
+          975,
+          422
+        ],
+        [
+          957,
+          492
+        ],
+        [
+          965,
+          571
+        ],
+        [
+          1006,
+          663
+        ],
+        [
+          980,
+          732
+        ],
+        [
+          891,
+          791
+        ],
+        [
+          817,
+          763
+        ],
+        [
+          829,
+          668
+        ],
+        [
+          796,
+          612
+        ],
+        [
+          812,
+          535
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        886,
+        604
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "cliffship-yards",
+      "name": "Cliffship Yards",
+      "description": "Stone-backed building yards and boat sheds step down the eastern cliff. Timber comes in by water and is seasoned high above the spray.",
+      "polygon": [
+        [
+          1260,
+          428
+        ],
+        [
+          1364,
+          364
+        ],
+        [
+          1464,
+          379
+        ],
+        [
+          1505,
+          520
+        ],
+        [
+          1472,
+          640
+        ],
+        [
+          1380,
+          704
+        ],
+        [
+          1267,
+          740
+        ],
+        [
+          1242,
+          681
+        ],
+        [
+          1303,
+          635
+        ],
+        [
+          1331,
+          584
+        ],
+        [
+          1270,
+          563
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1380,
+        489
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "pierward",
+      "name": "Pierward",
+      "description": "The small harbor streets supply crews in the eastern basin. Bakers, coopers and traders share the last level ground below the gardens.",
+      "polygon": [
+        [
+          1006,
+          292
+        ],
+        [
+          1101,
+          305
+        ],
+        [
+          1201,
+          328
+        ],
+        [
+          1336,
+          325
+        ],
+        [
+          1331,
+          371
+        ],
+        [
+          1242,
+          412
+        ],
+        [
+          1183,
+          484
+        ],
+        [
+          1052,
+          527
+        ],
+        [
+          988,
+          568
+        ],
+        [
+          960,
+          502
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1085,
+        410
+      ],
+      "kind": "Culture",
+      "color": "#9c6177",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-saltwind-ovens",
+      "name": "The Saltwind Ovens",
+      "district": "saltwind-steps",
+      "xy": [
+        195,
+        282
+      ],
+      "category": "Public kitchen",
+      "description": "Three joined bakeries send biscuit and fresh loaves downhill in slatted handcarts.",
+      "status": "design",
+      "zone": "saltwind-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-cypress-countinghouse",
+      "name": "The Cypress Countinghouse",
+      "district": "the-enclosed-court",
+      "xy": [
+        364,
+        187
+      ],
+      "category": "Commerce",
+      "description": "Brokers meet in the shade while porters move sealed samples from the street into the counting room.",
+      "status": "design",
+      "zone": "the-enclosed-court",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "inland-factors-rooms",
+      "name": "Inland Factors’ Rooms",
+      "district": "the-high-road",
+      "xy": [
+        596,
+        166
+      ],
+      "category": "Hospitality",
+      "description": "Carriers can book a bed, rent a locked stall and arrange a delivery without entering either dock district.",
+      "status": "design",
+      "zone": "the-high-road",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-crown-receiver-s-terrace",
+      "name": "The Crown Receiver’s Terrace",
+      "district": "crown-terrace",
+      "xy": [
+        904,
+        164
+      ],
+      "category": "Government",
+      "description": "Appointed officers receive carriers and merchants in a shaded outer court; royal packets leave by sea.",
+      "status": "design",
+      "zone": "crown-terrace",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "windward-hospitality-court",
+      "name": "Windward Hospitality Court",
+      "district": "east-garden-houses",
+      "xy": [
+        1270,
+        220
+      ],
+      "category": "Estate",
+      "description": "Overseas guests are met in a garden court with shaded rooms for families awaiting passage.",
+      "status": "design",
+      "zone": "east-garden-houses",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-stamped-weights",
+      "name": "The Stamped Weights",
+      "district": "the-scale-streets",
+      "xy": [
+        645,
+        330
+      ],
+      "category": "Commerce",
+      "description": "A covered yard keeps public test weights beside the traders’ own scales.",
+      "status": "design",
+      "zone": "the-scale-streets",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "convoy-berth-exchange",
+      "name": "Convoy Berth Exchange",
+      "district": "the-lastlight-quays",
+      "xy": [
+        451,
+        461
+      ],
+      "category": "Navigation",
+      "description": "Pilots and factors compare proposed crossings before committing passengers, provisions and paid cargo.",
+      "status": "design",
+      "zone": "the-lastlight-quays",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-spliced-eye",
+      "name": "The Spliced Eye",
+      "district": "chandlers-rise",
+      "xy": [
+        174,
+        538
+      ],
+      "category": "Workshop",
+      "description": "Riggers lay out rope beneath an open-sided loft tall enough to dry wet lines.",
+      "status": "design",
+      "zone": "chandlers-rise",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "whitecap-stores",
+      "name": "Whitecap Stores",
+      "district": "west-breakwater-ward",
+      "xy": [
+        323,
+        748
+      ],
+      "category": "Warehouse",
+      "description": "Raised thresholds keep sacks of grain and coils of hemp clear of water thrown over the outer wall.",
+      "status": "design",
+      "zone": "west-breakwater-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-two-harbor-signal-house",
+      "name": "The Two-Harbor Signal House",
+      "district": "two-harbor-point",
+      "xy": [
+        893,
+        655
+      ],
+      "category": "Navigation",
+      "description": "Lookouts carry word to boats on either side of the stone point without waiting for a circuit of the city.",
+      "status": "design",
+      "zone": "two-harbor-point",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-great-mould-loft",
+      "name": "The Great Mould Loft",
+      "district": "cliffship-yards",
+      "xy": [
+        1408,
+        550
+      ],
+      "category": "Shipyard",
+      "description": "Shipwrights lay out full-size hull curves in a long building above the tide. Planks can be lowered directly to the slips.",
+      "status": "design",
+      "zone": "cliffship-yards",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-open-mess",
+      "name": "The Open Mess",
+      "district": "pierward",
+      "xy": [
+        1114,
+        407
+      ],
+      "category": "Social",
+      "description": "An inn yard serves stew at long tables where shipwrights and mariners of several ports exchange news.",
+      "status": "design",
+      "zone": "pierward",
+      "origin": "design",
+      "color": "#9c6177",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "schema_version": 2,
+  "city_id": "hearthwick",
+  "city_name": "Hearthwick",
+  "state": "Honeymeads",
+  "region": "Namarra",
+  "parent_world_name": "Hearthwick",
+  "summary": "Delegates come down the orchard lanes to sit at Hearthwick’s commonwealth assembly. The town earns its keep between meetings by weighing grain, pressing fruit and storing enough food to see the surrounding villages through winter.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "858d989f3ecb7f223670fa0d051024298cbc9f5e654446ec86aa0adedce53fce",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "assembly-close",
+      "name": "Assembly Close",
+      "description": "Paths from the orchard villages converge on a timber hall and a pair of flanking houses. A grower with a boundary dispute can hear several neighbors give different accounts of the same hedge.",
+      "polygon": [
+        [
+          522,
+          133
+        ],
+        [
+          614,
+          113
+        ],
+        [
+          707,
+          113
+        ],
+        [
+          783,
+          123
+        ],
+        [
+          845,
+          184
+        ],
+        [
+          876,
+          246
+        ],
+        [
+          845,
+          328
+        ],
+        [
+          783,
+          348
+        ],
+        [
+          768,
+          307
+        ],
+        [
+          614,
+          307
+        ],
+        [
+          553,
+          328
+        ],
+        [
+          492,
+          276
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        602,
+        214
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "apple-press-end",
+      "name": "Apple Press End",
+      "description": "Sloped gardens and rows of fruit trees supply the yards beneath them. In picking season cart teams queue for the presses and the air smells of wet pomace.",
+      "polygon": [
+        [
+          922,
+          143
+        ],
+        [
+          1029,
+          92
+        ],
+        [
+          1229,
+          82
+        ],
+        [
+          1352,
+          143
+        ],
+        [
+          1382,
+          236
+        ],
+        [
+          1336,
+          328
+        ],
+        [
+          1229,
+          369
+        ],
+        [
+          1121,
+          328
+        ],
+        [
+          998,
+          307
+        ],
+        [
+          937,
+          246
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1207,
+        219
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "grainhalls",
+      "name": "Grainhalls",
+      "description": "Long storehouses face a cart court. The heavy end of town trades in sacks, seed and promises to release stored food before the next crop comes in.",
+      "polygon": [
+        [
+          937,
+          358
+        ],
+        [
+          1044,
+          328
+        ],
+        [
+          1183,
+          348
+        ],
+        [
+          1229,
+          410
+        ],
+        [
+          1229,
+          492
+        ],
+        [
+          1167,
+          563
+        ],
+        [
+          1060,
+          584
+        ],
+        [
+          922,
+          532
+        ],
+        [
+          891,
+          471
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1052,
+        450
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "market-ring",
+      "name": "Market Ring",
+      "description": "Short lanes deliver produce straight into the market. The ring is lively enough for performers to draw a crowd while householders compare prices stall by stall.",
+      "polygon": [
+        [
+          568,
+          328
+        ],
+        [
+          737,
+          317
+        ],
+        [
+          799,
+          348
+        ],
+        [
+          783,
+          430
+        ],
+        [
+          737,
+          481
+        ],
+        [
+          630,
+          481
+        ],
+        [
+          553,
+          440
+        ],
+        [
+          538,
+          379
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        650,
+        403
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-oven-lanes",
+      "name": "West Oven Lanes",
+      "description": "Small trades share warm rear yards and alleys running down to the stream. Bread comes out in batches timed for the market and the returning carters.",
+      "polygon": [
+        [
+          200,
+          215
+        ],
+        [
+          338,
+          164
+        ],
+        [
+          461,
+          143
+        ],
+        [
+          522,
+          195
+        ],
+        [
+          492,
+          276
+        ],
+        [
+          553,
+          328
+        ],
+        [
+          538,
+          420
+        ],
+        [
+          568,
+          471
+        ],
+        [
+          522,
+          512
+        ],
+        [
+          353,
+          502
+        ],
+        [
+          261,
+          471
+        ],
+        [
+          169,
+          451
+        ],
+        [
+          154,
+          369
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        351,
+        336
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "brookside",
+      "name": "Brookside",
+      "description": "Homes and garden plots tuck against the stream crossings. Washing, cart traffic and kitchen deliveries all depend on keeping the banks and little bridges clear.",
+      "polygon": [
+        [
+          77,
+          543
+        ],
+        [
+          184,
+          512
+        ],
+        [
+          338,
+          512
+        ],
+        [
+          415,
+          532
+        ],
+        [
+          384,
+          625
+        ],
+        [
+          323,
+          696
+        ],
+        [
+          261,
+          737
+        ],
+        [
+          215,
+          717
+        ],
+        [
+          169,
+          676
+        ],
+        [
+          108,
+          696
+        ],
+        [
+          61,
+          676
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        246,
+        608
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "south-crofts",
+      "name": "South Crofts",
+      "description": "Families share long strips of kitchen ground behind tightly packed street fronts. The planted round common makes an easy place for visitors and hosts to find each other.",
+      "polygon": [
+        [
+          384,
+          625
+        ],
+        [
+          553,
+          543
+        ],
+        [
+          660,
+          522
+        ],
+        [
+          753,
+          512
+        ],
+        [
+          845,
+          522
+        ],
+        [
+          876,
+          553
+        ],
+        [
+          952,
+          563
+        ],
+        [
+          1044,
+          594
+        ],
+        [
+          1060,
+          676
+        ],
+        [
+          1137,
+          758
+        ],
+        [
+          998,
+          819
+        ],
+        [
+          814,
+          870
+        ],
+        [
+          660,
+          870
+        ],
+        [
+          492,
+          860
+        ],
+        [
+          369,
+          799
+        ],
+        [
+          307,
+          727
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        702,
+        700
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "beehedge",
+      "name": "Beehedge",
+      "description": "Managed hives and kitchen gardens sit inside the last row of houses. Commons keepers work along the hedges with the households that owe them access.",
+      "polygon": [
+        [
+          1106,
+          635
+        ],
+        [
+          1229,
+          594
+        ],
+        [
+          1321,
+          573
+        ],
+        [
+          1336,
+          645
+        ],
+        [
+          1290,
+          717
+        ],
+        [
+          1198,
+          758
+        ],
+        [
+          1137,
+          737
+        ],
+        [
+          1091,
+          696
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1196,
+        679
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "commonwealth-assembly",
+      "name": "Commonwealth Assembly",
+      "district": "assembly-close",
+      "xy": [
+        691,
+        195
+      ],
+      "category": "Government",
+      "description": "Villages send representatives to the hall above the market. Growers and carters can wait in the forecourt while the assembly sits.",
+      "status": "established",
+      "zone": "assembly-close",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "petition-porch",
+      "name": "Petition Porch",
+      "district": "assembly-close",
+      "xy": [
+        814,
+        256
+      ],
+      "category": "Public meeting place",
+      "description": "A long roof shelters people rehearsing a case or looking for another village’s representative.",
+      "status": "design",
+      "zone": "assembly-close",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-press-yard",
+      "name": "Upper Press Yard",
+      "district": "apple-press-end",
+      "xy": [
+        1167,
+        246
+      ],
+      "category": "Workshop",
+      "description": "A pair of round vats and a long shed give growers room to press, settle and barrel a harvest.",
+      "status": "design",
+      "zone": "apple-press-end",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "public-grain-court",
+      "name": "Public Grain Court",
+      "district": "grainhalls",
+      "xy": [
+        1075,
+        451
+      ],
+      "category": "Granary",
+      "description": "Wagons can turn beneath the long shed. Clerks and household buyers compare measures at its edge.",
+      "status": "design",
+      "zone": "grainhalls",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "winter-pantry",
+      "name": "Winter Pantry",
+      "district": "grainhalls",
+      "xy": [
+        1121,
+        532
+      ],
+      "category": "Storehouse",
+      "description": "Bays at the foot of the court hold dried produce pledged to households short of winter stores.",
+      "status": "design",
+      "zone": "grainhalls",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hearthwick-produce-market",
+      "name": "Hearthwick Produce Market",
+      "district": "market-ring",
+      "xy": [
+        676,
+        399
+      ],
+      "category": "Market",
+      "description": "Canvas-covered stalls form a circuit that can be worked from either side with a basket or handcart.",
+      "status": "design",
+      "zone": "market-ring",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "cross-ovens-court",
+      "name": "Cross-Ovens Court",
+      "district": "west-oven-lanes",
+      "xy": [
+        445,
+        389
+      ],
+      "category": "Bakery",
+      "description": "Bakers share firing space around the little court. Neighbors bring pies in their own dishes after the bread is out.",
+      "status": "design",
+      "zone": "west-oven-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lower-footbridge",
+      "name": "Lower Footbridge",
+      "district": "brookside",
+      "xy": [
+        207,
+        655
+      ],
+      "category": "Crossing",
+      "description": "A low crossing carries baskets and foot traffic clear of the upstream cart bridge.",
+      "status": "design",
+      "zone": "brookside",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "blossom-common",
+      "name": "Blossom Common",
+      "district": "south-crofts",
+      "xy": [
+        737,
+        604
+      ],
+      "category": "Garden",
+      "description": "A circular path surrounds the flowering trees. Walking parties assemble here before going out to inspect the bounds.",
+      "status": "design",
+      "zone": "south-crofts",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "common-bee-yard",
+      "name": "Common Bee Yard",
+      "district": "beehedge",
+      "xy": [
+        1198,
+        696
+      ],
+      "category": "Agriculture",
+      "description": "Rows of skeps catch the sun below a sheltered hedge. Beekeepers can point visitors toward the household responsible for each row.",
+      "status": "design",
+      "zone": "beehedge",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

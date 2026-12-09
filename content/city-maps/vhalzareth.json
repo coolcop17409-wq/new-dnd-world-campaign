@@ -1,0 +1,1068 @@
+{
+  "schema_version": 2,
+  "city_id": "vhalzareth",
+  "city_name": "Vhalzareth",
+  "state": "Vhalzareth",
+  "region": "Underdark",
+  "parent_world_name": "Vhalzareth",
+  "summary": "Seven inhabited ledges divide the drow capital beneath southeastern Namarra. The public crossings join noble terraces, temple schools and merchant courts to the homes and working galleries that sustain them.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bb9d51d7c23da0b90c3b7a95efaaec60ced5bc03c150070c3cfad79c05634112",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "high-web",
+      "name": "High Web",
+      "description": "Noble compounds stand above the lower city. Each bridge ends at a defensible threshold where the household receiving a visitor can see who accompanies them.",
+      "polygon": [
+        [
+          30,
+          132
+        ],
+        [
+          76,
+          82
+        ],
+        [
+          208,
+          42
+        ],
+        [
+          362,
+          46
+        ],
+        [
+          436,
+          30
+        ],
+        [
+          536,
+          56
+        ],
+        [
+          616,
+          72
+        ],
+        [
+          640,
+          106
+        ],
+        [
+          594,
+          146
+        ],
+        [
+          534,
+          150
+        ],
+        [
+          476,
+          184
+        ],
+        [
+          392,
+          212
+        ],
+        [
+          340,
+          238
+        ],
+        [
+          238,
+          222
+        ],
+        [
+          138,
+          218
+        ],
+        [
+          64,
+          188
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        320,
+        139
+      ],
+      "kind": "Nobility",
+      "color": "#956a9d",
+      "map_origin": "established"
+    },
+    {
+      "id": "veiled-sanctum",
+      "name": "Veiled Sanctum",
+      "description": "Public temples, religious schools and priests’ residences occupy the eastern heights. Courtyards provide several distinct places to wait, petition or watch a procession.",
+      "polygon": [
+        [
+          940,
+          128
+        ],
+        [
+          994,
+          66
+        ],
+        [
+          1092,
+          42
+        ],
+        [
+          1220,
+          22
+        ],
+        [
+          1340,
+          48
+        ],
+        [
+          1426,
+          74
+        ],
+        [
+          1480,
+          90
+        ],
+        [
+          1512,
+          154
+        ],
+        [
+          1496,
+          206
+        ],
+        [
+          1422,
+          232
+        ],
+        [
+          1366,
+          262
+        ],
+        [
+          1290,
+          268
+        ],
+        [
+          1202,
+          268
+        ],
+        [
+          1134,
+          240
+        ],
+        [
+          1022,
+          232
+        ],
+        [
+          958,
+          204
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        1240,
+        151
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "established"
+    },
+    {
+      "id": "many-steps",
+      "name": "Many Steps",
+      "description": "Common households rent rooms above workshops and narrow lanes. Shared kitchens make scarce fuel stretch further, and deliveries pass hand to hand up the steeper stairs.",
+      "polygon": [
+        [
+          20,
+          310
+        ],
+        [
+          84,
+          274
+        ],
+        [
+          190,
+          244
+        ],
+        [
+          308,
+          254
+        ],
+        [
+          410,
+          236
+        ],
+        [
+          508,
+          262
+        ],
+        [
+          578,
+          280
+        ],
+        [
+          618,
+          312
+        ],
+        [
+          614,
+          362
+        ],
+        [
+          590,
+          408
+        ],
+        [
+          576,
+          452
+        ],
+        [
+          562,
+          508
+        ],
+        [
+          532,
+          544
+        ],
+        [
+          412,
+          554
+        ],
+        [
+          326,
+          538
+        ],
+        [
+          238,
+          532
+        ],
+        [
+          176,
+          512
+        ],
+        [
+          70,
+          508
+        ],
+        [
+          20,
+          462
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        419,
+        403
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "established"
+    },
+    {
+      "id": "lantern-exchange",
+      "name": "Lantern Exchange",
+      "description": "Trading halls, auctions and protected guest quarters fill this broad ledge. A foreign trader’s safe-conduct states who issued it and which purposes and routes it covers.",
+      "polygon": [
+        [
+          646,
+          456
+        ],
+        [
+          694,
+          402
+        ],
+        [
+          722,
+          354
+        ],
+        [
+          738,
+          306
+        ],
+        [
+          818,
+          274
+        ],
+        [
+          934,
+          264
+        ],
+        [
+          1018,
+          238
+        ],
+        [
+          1136,
+          258
+        ],
+        [
+          1192,
+          302
+        ],
+        [
+          1296,
+          288
+        ],
+        [
+          1398,
+          310
+        ],
+        [
+          1488,
+          352
+        ],
+        [
+          1508,
+          418
+        ],
+        [
+          1496,
+          478
+        ],
+        [
+          1424,
+          510
+        ],
+        [
+          1322,
+          532
+        ],
+        [
+          1254,
+          560
+        ],
+        [
+          1192,
+          594
+        ],
+        [
+          1078,
+          608
+        ],
+        [
+          1010,
+          628
+        ],
+        [
+          910,
+          602
+        ],
+        [
+          860,
+          580
+        ],
+        [
+          786,
+          552
+        ],
+        [
+          740,
+          522
+        ],
+        [
+          666,
+          494
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        1056,
+        424
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "established"
+    },
+    {
+      "id": "cisterns",
+      "name": "Cisterns",
+      "description": "Masonry dams hold water on stepped levels. Enslaved workers and other crews keep the channels running, while those assigning deliveries depend on their knowledge.",
+      "polygon": [
+        [
+          32,
+          562
+        ],
+        [
+          90,
+          538
+        ],
+        [
+          202,
+          540
+        ],
+        [
+          302,
+          556
+        ],
+        [
+          386,
+          556
+        ],
+        [
+          448,
+          576
+        ],
+        [
+          504,
+          604
+        ],
+        [
+          484,
+          646
+        ],
+        [
+          422,
+          686
+        ],
+        [
+          384,
+          740
+        ],
+        [
+          362,
+          794
+        ],
+        [
+          348,
+          848
+        ],
+        [
+          332,
+          916
+        ],
+        [
+          310,
+          942
+        ],
+        [
+          228,
+          892
+        ],
+        [
+          158,
+          880
+        ],
+        [
+          86,
+          836
+        ],
+        [
+          38,
+          800
+        ],
+        [
+          20,
+          726
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        204,
+        711
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "established"
+    },
+    {
+      "id": "low-gardens",
+      "name": "Low Gardens",
+      "description": "Beds, growing sheds and livestock pens occupy the ledge below the exchange. Produce moves uphill through narrow crossings, while bulk stores sit close to the cultivation terraces.",
+      "polygon": [
+        [
+          348,
+          924
+        ],
+        [
+          362,
+          878
+        ],
+        [
+          376,
+          832
+        ],
+        [
+          408,
+          776
+        ],
+        [
+          438,
+          736
+        ],
+        [
+          500,
+          694
+        ],
+        [
+          558,
+          660
+        ],
+        [
+          632,
+          640
+        ],
+        [
+          706,
+          636
+        ],
+        [
+          738,
+          612
+        ],
+        [
+          810,
+          632
+        ],
+        [
+          860,
+          662
+        ],
+        [
+          922,
+          676
+        ],
+        [
+          988,
+          698
+        ],
+        [
+          1022,
+          746
+        ],
+        [
+          1056,
+          796
+        ],
+        [
+          1098,
+          814
+        ],
+        [
+          1116,
+          852
+        ],
+        [
+          1072,
+          910
+        ],
+        [
+          1022,
+          946
+        ],
+        [
+          918,
+          970
+        ],
+        [
+          812,
+          974
+        ],
+        [
+          730,
+          994
+        ],
+        [
+          642,
+          1008
+        ],
+        [
+          528,
+          1012
+        ],
+        [
+          442,
+          980
+        ],
+        [
+          378,
+          962
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        677,
+        822
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "established"
+    },
+    {
+      "id": "unclaimed",
+      "name": "Unclaimed",
+      "description": "Families live and work in galleries left beyond dependable official protection. Worn stairs connect occupied rooms, abandoned workings and small patches of usable ground.",
+      "polygon": [
+        [
+          1042,
+          668
+        ],
+        [
+          1108,
+          638
+        ],
+        [
+          1180,
+          608
+        ],
+        [
+          1234,
+          584
+        ],
+        [
+          1298,
+          558
+        ],
+        [
+          1366,
+          554
+        ],
+        [
+          1444,
+          532
+        ],
+        [
+          1508,
+          514
+        ],
+        [
+          1516,
+          600
+        ],
+        [
+          1498,
+          652
+        ],
+        [
+          1520,
+          700
+        ],
+        [
+          1496,
+          774
+        ],
+        [
+          1466,
+          842
+        ],
+        [
+          1450,
+          904
+        ],
+        [
+          1398,
+          954
+        ],
+        [
+          1326,
+          994
+        ],
+        [
+          1240,
+          976
+        ],
+        [
+          1152,
+          1000
+        ],
+        [
+          1100,
+          978
+        ],
+        [
+          1120,
+          924
+        ],
+        [
+          1138,
+          872
+        ],
+        [
+          1118,
+          808
+        ],
+        [
+          1082,
+          768
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        1292,
+        769
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "established"
+    }
+  ],
+  "locations": [
+    {
+      "id": "garden-gate",
+      "name": "Garden Gate",
+      "category": "Gate",
+      "district": "high-web",
+      "xy": [
+        358,
+        180
+      ],
+      "description": "A narrow forecourt overlooks the bridge approach. Waiting here leaves the arriving party visible to the households above.",
+      "status": "design",
+      "zone": "high-web",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-terraces",
+      "name": "Upper Terraces",
+      "category": "Estate",
+      "district": "high-web",
+      "xy": [
+        308,
+        136
+      ],
+      "description": "A chain of planted courts separates the public approach from the great houses’ private doors.",
+      "status": "design",
+      "zone": "high-web",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "violet-forecourt",
+      "name": "Violet Forecourt",
+      "category": "Temple",
+      "district": "veiled-sanctum",
+      "xy": [
+        1326,
+        178
+      ],
+      "description": "The entrance court is laid out to hold a crowd in sight of the public temple doors.",
+      "status": "design",
+      "zone": "veiled-sanctum",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "school-terrace",
+      "name": "School Terrace",
+      "category": "School",
+      "district": "veiled-sanctum",
+      "xy": [
+        1102,
+        192
+      ],
+      "description": "Low ranges enclose an open court used for instruction and formal recitation.",
+      "status": "design",
+      "zone": "veiled-sanctum",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stepside-kitchens",
+      "name": "Stepside Kitchens",
+      "category": "Public kitchen",
+      "district": "many-steps",
+      "xy": [
+        324,
+        406
+      ],
+      "description": "Ovens share one sheltered landing. Delivery baskets crowd the steps before the cooks open their shutters.",
+      "status": "design",
+      "zone": "many-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "rim-stair",
+      "name": "Rim Stair",
+      "category": "Stairway",
+      "district": "many-steps",
+      "xy": [
+        522,
+        500
+      ],
+      "description": "Carriers pause on an elbow of the stairs before taking loads across the next bridge.",
+      "status": "design",
+      "zone": "many-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "safe-conduct-registry",
+      "name": "Safe-Conduct Registry",
+      "category": "Registry",
+      "district": "lantern-exchange",
+      "xy": [
+        1026,
+        506
+      ],
+      "description": "House-issued safe-conducts are registered in the Exchange. Entries distinguish the holder, purpose and permitted routes.",
+      "status": "design",
+      "zone": "lantern-exchange",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "awning-cross",
+      "name": "Awning Cross",
+      "category": "Market",
+      "district": "lantern-exchange",
+      "xy": [
+        998,
+        392
+      ],
+      "description": "Striped awnings pinch the main trading walk into several narrow channels where porters, bidders and escorts converge.",
+      "status": "design",
+      "zone": "lantern-exchange",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-distribution-pool",
+      "name": "Upper Distribution Pool",
+      "category": "Waterworks",
+      "district": "cisterns",
+      "xy": [
+        196,
+        614
+      ],
+      "description": "The large basin feeds outlets along its lower arcade. Queues of water carriers can see when the level changes.",
+      "status": "design",
+      "zone": "cisterns",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lower-measuring-walk",
+      "name": "Lower Measuring Walk",
+      "category": "Waterworks",
+      "district": "cisterns",
+      "xy": [
+        184,
+        808
+      ],
+      "description": "A narrow walk between basins gives crews access to the lower outlets.",
+      "status": "design",
+      "zone": "cisterns",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "mushroom-terraces",
+      "name": "Mushroom Terraces",
+      "category": "Cultivation",
+      "district": "low-gardens",
+      "xy": [
+        644,
+        784
+      ],
+      "description": "Workers carry cutting baskets along narrow beds. The paths widen just enough for sorting at the ends of the rows.",
+      "status": "design",
+      "zone": "low-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "drovers-fold",
+      "name": "Drovers’ Fold",
+      "category": "Livestock",
+      "district": "low-gardens",
+      "xy": [
+        1010,
+        860
+      ],
+      "description": "Enclosures beside the growing terraces keep livestock within reach of feed and processing sheds.",
+      "status": "design",
+      "zone": "low-gardens",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gallery-common",
+      "name": "Gallery Common",
+      "category": "Gathering place",
+      "district": "unclaimed",
+      "xy": [
+        1318,
+        714
+      ],
+      "description": "Several occupied galleries share this open landing where neighbors meet and work in sight of one another.",
+      "status": "design",
+      "zone": "unclaimed",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "old-barrow-yard",
+      "name": "Old Barrow Yard",
+      "category": "Workshop",
+      "district": "unclaimed",
+      "xy": [
+        1270,
+        928
+      ],
+      "description": "Reclaimed platforms hold the benches and handcarts that would obstruct the narrower galleries.",
+      "status": "design",
+      "zone": "unclaimed",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "world-high-web",
+      "name": "High Web",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "high-web",
+      "xy": null,
+      "description": "Elevated fortified noble compounds and guarded bridges.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "High Web",
+      "regional_note": "Elevated fortified noble compounds and guarded bridges."
+    },
+    {
+      "id": "world-veiled-sanctum",
+      "name": "Veiled Sanctum",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "veiled-sanctum",
+      "xy": null,
+      "description": "Public temples, schools and priestly residences.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Veiled Sanctum",
+      "regional_note": "Public temples, schools and priestly residences."
+    },
+    {
+      "id": "world-many-steps",
+      "name": "Many Steps",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "many-steps",
+      "xy": null,
+      "description": "Common households, workshops, shrines and kitchens.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Many Steps",
+      "regional_note": "Common households, workshops, shrines and kitchens."
+    },
+    {
+      "id": "world-lantern-exchange",
+      "name": "Lantern Exchange",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "lantern-exchange",
+      "xy": null,
+      "description": "Market, warehouses, inns and trading halls.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Lantern Exchange",
+      "regional_note": "Market, warehouses, inns and trading halls."
+    },
+    {
+      "id": "world-cisterns",
+      "name": "Cisterns",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "cisterns",
+      "xy": null,
+      "description": "Water storage, maintenance and distribution.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Cisterns",
+      "regional_note": "Water storage, maintenance and distribution."
+    },
+    {
+      "id": "world-low-gardens",
+      "name": "Low Gardens",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "low-gardens",
+      "xy": null,
+      "description": "Cultivation, processing and livestock estates.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Low Gardens",
+      "regional_note": "Cultivation, processing and livestock estates."
+    },
+    {
+      "id": "world-unclaimed",
+      "name": "Unclaimed",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "unclaimed",
+      "xy": null,
+      "description": "Communities in neglected galleries and workings.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Unclaimed",
+      "regional_note": "Communities in neglected galleries and workings."
+    }
+  ]
+}

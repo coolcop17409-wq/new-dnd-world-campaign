@@ -1,0 +1,1221 @@
+{
+  "schema_version": 2,
+  "city_id": "vathrune",
+  "city_name": "Vathrune",
+  "state": "Vathrune",
+  "region": "Namarra",
+  "parent_world_name": "Vathrune",
+  "summary": "Pilgrimage roads meet the northern Namarra coast at Tiamat’s burial city. Tomb custodians, the resident civic council and the Compact Assembly exercise distinct kinds of authority here.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f65f3134745ea5790a6ca465562bb32ee4588cd5f797c4898f384f86fe1ab31c",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "burial-precinct",
+      "name": "Burial Precinct",
+      "description": "Sworn custodians keep the burial grounds and regulate entry. Pilgrims assemble outside the precinct gate; the map records the enclosure and its public threshold.",
+      "polygon": [
+        [
+          500,
+          340
+        ],
+        [
+          512,
+          292
+        ],
+        [
+          550,
+          236
+        ],
+        [
+          602,
+          204
+        ],
+        [
+          676,
+          184
+        ],
+        [
+          748,
+          198
+        ],
+        [
+          810,
+          240
+        ],
+        [
+          856,
+          296
+        ],
+        [
+          878,
+          354
+        ],
+        [
+          868,
+          418
+        ],
+        [
+          836,
+          462
+        ],
+        [
+          780,
+          508
+        ],
+        [
+          578,
+          506
+        ],
+        [
+          530,
+          466
+        ],
+        [
+          496,
+          412
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        696,
+        354
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "established"
+    },
+    {
+      "id": "pilgrims-crescent",
+      "name": "Pilgrims’ Crescent",
+      "description": "Colonnades hold waiting crowds while keeping a clear path between the south avenue and the tomb gate. Offerings, memorials and food for a long vigil are sold beneath the arches.",
+      "polygon": [
+        [
+          458,
+          540
+        ],
+        [
+          536,
+          512
+        ],
+        [
+          614,
+          528
+        ],
+        [
+          676,
+          520
+        ],
+        [
+          756,
+          524
+        ],
+        [
+          824,
+          506
+        ],
+        [
+          900,
+          536
+        ],
+        [
+          892,
+          586
+        ],
+        [
+          854,
+          620
+        ],
+        [
+          798,
+          654
+        ],
+        [
+          730,
+          690
+        ],
+        [
+          644,
+          688
+        ],
+        [
+          562,
+          674
+        ],
+        [
+          496,
+          644
+        ],
+        [
+          456,
+          602
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        689,
+        602
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "compact-close",
+      "name": "Compact Close",
+      "description": "The Assembly hears delegated common business in this walled precinct. Chartered communities and custodial city-states send representatives to its courts.",
+      "polygon": [
+        [
+          930,
+          292
+        ],
+        [
+          966,
+          268
+        ],
+        [
+          1008,
+          270
+        ],
+        [
+          1048,
+          264
+        ],
+        [
+          1116,
+          264
+        ],
+        [
+          1164,
+          276
+        ],
+        [
+          1208,
+          294
+        ],
+        [
+          1222,
+          338
+        ],
+        [
+          1214,
+          412
+        ],
+        [
+          1188,
+          448
+        ],
+        [
+          1138,
+          474
+        ],
+        [
+          1068,
+          478
+        ],
+        [
+          1020,
+          470
+        ],
+        [
+          976,
+          446
+        ],
+        [
+          938,
+          418
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        1069,
+        366
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "established"
+    },
+    {
+      "id": "council-gardens",
+      "name": "Council Gardens",
+      "description": "Resident offices face a set of planted courts on the western side of the city. Here a harbor lease, a broken drain and a local market dispute all belong to the same civic government.",
+      "polygon": [
+        [
+          62,
+          500
+        ],
+        [
+          116,
+          492
+        ],
+        [
+          218,
+          494
+        ],
+        [
+          260,
+          508
+        ],
+        [
+          290,
+          552
+        ],
+        [
+          318,
+          598
+        ],
+        [
+          358,
+          622
+        ],
+        [
+          350,
+          672
+        ],
+        [
+          306,
+          710
+        ],
+        [
+          222,
+          736
+        ],
+        [
+          154,
+          698
+        ],
+        [
+          106,
+          684
+        ],
+        [
+          64,
+          634
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        175,
+        597
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "established"
+    },
+    {
+      "id": "harbor-basin",
+      "name": "Harbor Basin",
+      "description": "Moles shield the landing stages from the open sea. Resident port officers direct traffic to separate loading berths and passenger landings.",
+      "polygon": [
+        [
+          1012,
+          114
+        ],
+        [
+          1060,
+          96
+        ],
+        [
+          1106,
+          74
+        ],
+        [
+          1202,
+          38
+        ],
+        [
+          1254,
+          62
+        ],
+        [
+          1126,
+          98
+        ],
+        [
+          1092,
+          134
+        ],
+        [
+          1110,
+          164
+        ],
+        [
+          1166,
+          194
+        ],
+        [
+          1208,
+          216
+        ],
+        [
+          1254,
+          218
+        ],
+        [
+          1270,
+          168
+        ],
+        [
+          1302,
+          166
+        ],
+        [
+          1306,
+          224
+        ],
+        [
+          1366,
+          242
+        ],
+        [
+          1380,
+          150
+        ],
+        [
+          1404,
+          106
+        ],
+        [
+          1424,
+          86
+        ],
+        [
+          1448,
+          124
+        ],
+        [
+          1472,
+          208
+        ],
+        [
+          1474,
+          252
+        ],
+        [
+          1436,
+          282
+        ],
+        [
+          1342,
+          272
+        ],
+        [
+          1272,
+          270
+        ],
+        [
+          1230,
+          246
+        ],
+        [
+          1156,
+          234
+        ],
+        [
+          1092,
+          198
+        ],
+        [
+          1042,
+          172
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1430,
+        224
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "coopers-strand",
+      "name": "Coopers’ Strand",
+      "description": "Deep storage buildings line the working waterfront. Drays turn in small yards where a fresh barrel or a replacement rope can reach a ship on the same tide.",
+      "polygon": [
+        [
+          1240,
+          294
+        ],
+        [
+          1292,
+          276
+        ],
+        [
+          1334,
+          290
+        ],
+        [
+          1388,
+          282
+        ],
+        [
+          1446,
+          290
+        ],
+        [
+          1478,
+          322
+        ],
+        [
+          1440,
+          358
+        ],
+        [
+          1394,
+          376
+        ],
+        [
+          1358,
+          406
+        ],
+        [
+          1312,
+          426
+        ],
+        [
+          1278,
+          396
+        ],
+        [
+          1256,
+          350
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1319,
+        347
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "kilnward",
+      "name": "Kilnward",
+      "description": "Soot-dark roofs and working yards stand downwind of the eastern harbor approach. The streets lead from workshops to the larger storage yards near the water.",
+      "polygon": [
+        [
+          1298,
+          430
+        ],
+        [
+          1334,
+          410
+        ],
+        [
+          1374,
+          402
+        ],
+        [
+          1424,
+          382
+        ],
+        [
+          1464,
+          370
+        ],
+        [
+          1486,
+          428
+        ],
+        [
+          1466,
+          482
+        ],
+        [
+          1450,
+          536
+        ],
+        [
+          1414,
+          598
+        ],
+        [
+          1376,
+          616
+        ],
+        [
+          1314,
+          582
+        ],
+        [
+          1268,
+          538
+        ],
+        [
+          1262,
+          492
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1369,
+        499
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "southgate",
+      "name": "Southgate",
+      "description": "The main pilgrimage road enters between towers and crosses several blocks of inns and hostels. Balconies and upper rooms overlook the processional way.",
+      "polygon": [
+        [
+          430,
+          680
+        ],
+        [
+          476,
+          632
+        ],
+        [
+          534,
+          670
+        ],
+        [
+          620,
+          692
+        ],
+        [
+          650,
+          710
+        ],
+        [
+          702,
+          688
+        ],
+        [
+          740,
+          706
+        ],
+        [
+          786,
+          730
+        ],
+        [
+          800,
+          806
+        ],
+        [
+          736,
+          804
+        ],
+        [
+          698,
+          828
+        ],
+        [
+          656,
+          818
+        ],
+        [
+          578,
+          802
+        ],
+        [
+          482,
+          800
+        ],
+        [
+          448,
+          790
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        518,
+        735
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "shaded-bazaars",
+      "name": "Shaded Bazaars",
+      "description": "Several market streets join the south avenue and eastern workshops. Arcades give caravan sellers room to unpack out of the procession route.",
+      "polygon": [
+        [
+          792,
+          694
+        ],
+        [
+          840,
+          644
+        ],
+        [
+          892,
+          604
+        ],
+        [
+          944,
+          582
+        ],
+        [
+          1018,
+          574
+        ],
+        [
+          1068,
+          596
+        ],
+        [
+          1086,
+          644
+        ],
+        [
+          1056,
+          690
+        ],
+        [
+          986,
+          718
+        ],
+        [
+          926,
+          758
+        ],
+        [
+          836,
+          798
+        ],
+        [
+          810,
+          790
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        946,
+        659
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "lampmakers-hill",
+      "name": "Lampmakers’ Hill",
+      "description": "Artisans and their households live in close-set northern lanes. Shops make and mend the five-wick household lamps used for remembrance across the city.",
+      "polygon": [
+        [
+          292,
+          88
+        ],
+        [
+          394,
+          70
+        ],
+        [
+          476,
+          48
+        ],
+        [
+          548,
+          40
+        ],
+        [
+          622,
+          58
+        ],
+        [
+          652,
+          98
+        ],
+        [
+          626,
+          150
+        ],
+        [
+          574,
+          176
+        ],
+        [
+          500,
+          232
+        ],
+        [
+          468,
+          296
+        ],
+        [
+          432,
+          320
+        ],
+        [
+          356,
+          292
+        ],
+        [
+          298,
+          250
+        ],
+        [
+          250,
+          192
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        403,
+        187
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "hostel-lanes",
+      "name": "Hostel Lanes",
+      "description": "Long-established houses and small lodging courts accommodate visitors outside the main ceremonial grounds. Kitchens, stables and household shrines fill spaces behind the street fronts.",
+      "polygon": [
+        [
+          226,
+          250
+        ],
+        [
+          310,
+          274
+        ],
+        [
+          364,
+          306
+        ],
+        [
+          422,
+          328
+        ],
+        [
+          466,
+          290
+        ],
+        [
+          484,
+          324
+        ],
+        [
+          476,
+          392
+        ],
+        [
+          492,
+          440
+        ],
+        [
+          464,
+          496
+        ],
+        [
+          404,
+          538
+        ],
+        [
+          336,
+          552
+        ],
+        [
+          278,
+          484
+        ],
+        [
+          226,
+          476
+        ],
+        [
+          262,
+          436
+        ],
+        [
+          256,
+          384
+        ],
+        [
+          192,
+          358
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        378,
+        423
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastern-rooftops",
+      "name": "Eastern Rooftops",
+      "description": "Narrow lanes and attached dwellings fill the southeastern corner inside the wall. Terrace landings look toward the commercial quays across the workshops.",
+      "polygon": [
+        [
+          1104,
+          640
+        ],
+        [
+          1150,
+          614
+        ],
+        [
+          1214,
+          596
+        ],
+        [
+          1258,
+          568
+        ],
+        [
+          1314,
+          610
+        ],
+        [
+          1362,
+          630
+        ],
+        [
+          1396,
+          650
+        ],
+        [
+          1366,
+          710
+        ],
+        [
+          1324,
+          748
+        ],
+        [
+          1246,
+          788
+        ],
+        [
+          1158,
+          792
+        ],
+        [
+          1108,
+          766
+        ],
+        [
+          1068,
+          724
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1209,
+        696
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "tomb-foregate",
+      "name": "Tomb Foregate",
+      "category": "Ceremonial gate",
+      "district": "burial-precinct",
+      "xy": [
+        684,
+        478
+      ],
+      "description": "People approach the burial grounds through this public threshold. Sworn custodians oversee access beyond it.",
+      "status": "design",
+      "zone": "burial-precinct",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "tiamat-s-burial-precinct",
+      "name": "Tiamat’s Burial Precinct",
+      "category": "Sacred site",
+      "district": "burial-precinct",
+      "xy": [
+        684,
+        338
+      ],
+      "description": "Tiamat is buried within this enclosure. Residents and pilgrims honor the site for different reasons.",
+      "status": "established",
+      "zone": "burial-precinct",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "five-petal-court",
+      "name": "Five-Petal Court",
+      "category": "Ceremonial square",
+      "district": "pilgrims-crescent",
+      "xy": [
+        682,
+        596
+      ],
+      "description": "Five inlaid stone loops spread around a common center. Groups can meet at the edges without blocking the onward procession.",
+      "status": "design",
+      "zone": "pilgrims-crescent",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "compact-assembly",
+      "name": "Compact Assembly",
+      "category": "Assembly",
+      "district": "compact-close",
+      "xy": [
+        1088,
+        300
+      ],
+      "description": "The Assembly settles common obligations and delegated affairs. Domestic public works and ordinary law belong to the resident civic government.",
+      "status": "established",
+      "zone": "compact-close",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "envoys-garden",
+      "name": "Envoys’ Garden",
+      "category": "Diplomatic court",
+      "district": "compact-close",
+      "xy": [
+        1094,
+        366
+      ],
+      "description": "Shaded walks ring a geometric meeting garden, with several doors back into the surrounding halls.",
+      "status": "design",
+      "zone": "compact-close",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "resident-civic-council",
+      "name": "Resident Civic Council",
+      "category": "Civic hall",
+      "district": "council-gardens",
+      "xy": [
+        144,
+        550
+      ],
+      "description": "The resident council governs markets, harbors, public works and ordinary law in Vathrune.",
+      "status": "established",
+      "zone": "council-gardens",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "petition-garden",
+      "name": "Petition Garden",
+      "category": "Civic court",
+      "district": "council-gardens",
+      "xy": [
+        222,
+        652
+      ],
+      "description": "Covered arcades give petitioners shelter while they wait for the council offices to open.",
+      "status": "design",
+      "zone": "council-gardens",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "inner-harbor-landing",
+      "name": "Inner Harbor Landing",
+      "category": "Passenger wharf",
+      "district": "harbor-basin",
+      "xy": [
+        1260,
+        240
+      ],
+      "description": "Baggage changes hands on the landward end of this quay before travelers enter the crowded city streets.",
+      "status": "design",
+      "zone": "harbor-basin",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "waterside-stores",
+      "name": "Waterside Stores",
+      "category": "Warehouse",
+      "district": "coopers-strand",
+      "xy": [
+        1354,
+        338
+      ],
+      "description": "Long roofs shelter goods waiting for tide or inspection. Porters keep the yard clear enough for a wagon to turn.",
+      "status": "design",
+      "zone": "coopers-strand",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "potters-yard",
+      "name": "Potters’ Yard",
+      "category": "Workshop",
+      "district": "kilnward",
+      "xy": [
+        1376,
+        522
+      ],
+      "description": "Clay vessels cool in the open space between the working sheds before delivery to taverns, ships and households.",
+      "status": "design",
+      "zone": "kilnward",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-pilgrim-gate",
+      "name": "South Pilgrim Gate",
+      "category": "City gate",
+      "district": "southgate",
+      "xy": [
+        684,
+        802
+      ],
+      "description": "Caravans meet their city guides at the paired towers. The avenue north leads directly to the ceremonial courts.",
+      "status": "design",
+      "zone": "southgate",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "awning-square",
+      "name": "Awning Square",
+      "category": "Market",
+      "district": "shaded-bazaars",
+      "xy": [
+        952,
+        696
+      ],
+      "description": "Cloth canopies gather around a small tree-lined square where merchants display goods at street level.",
+      "status": "design",
+      "zone": "shaded-bazaars",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "wick-sellers-rise",
+      "name": "Wick Sellers’ Rise",
+      "category": "Craft market",
+      "district": "lampmakers-hill",
+      "xy": [
+        470,
+        148
+      ],
+      "description": "Lampwrights, bronze repairers and wick sellers share intersecting lanes above the burial precinct.",
+      "status": "design",
+      "zone": "lampmakers-hill",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "travellers-well",
+      "name": "Travellers’ Well",
+      "category": "Water supply",
+      "district": "hostel-lanes",
+      "xy": [
+        352,
+        402
+      ],
+      "description": "A small round meeting place makes a practical rendezvous for groups lodging in different households.",
+      "status": "design",
+      "zone": "hostel-lanes",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "netters-steps",
+      "name": "Netters’ Steps",
+      "category": "Residential lane",
+      "district": "eastern-rooftops",
+      "xy": [
+        1232,
+        712
+      ],
+      "description": "Menders stretch their nets between doorways along this rising lane, clearing a way when a handbarrow comes through.",
+      "status": "design",
+      "zone": "eastern-rooftops",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "world-tiamat-s-tomb",
+      "name": "Tiamat’s tomb",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "Pilgrimage site with custodial and ceremonial precincts.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Tiamat’s tomb",
+      "regional_note": "Pilgrimage site with custodial and ceremonial precincts."
+    }
+  ]
+}

@@ -1,0 +1,951 @@
+{
+  "schema_version": 2,
+  "city_id": "gorvath",
+  "city_name": "Gorvath",
+  "state": "Iron Dominion",
+  "region": "Arden",
+  "parent_world_name": "Gorvath",
+  "summary": "An inland river feeds the heart of the Iron Dominion. The palace, sacred courts and military storeyards draw on a working city of farmers, carriers, craftspeople, conquered households and founding clans.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a01462503bc5467fd378d280c1a971e1b210393675678ab936b2d934145e5095",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-enclosure",
+      "name": "Crown Enclosure",
+      "description": "The imperial household occupies the walled enclosure at the head of the south avenue. Processions and deliveries use different gates.",
+      "polygon": [
+        [
+          625,
+          215
+        ],
+        [
+          705,
+          195
+        ],
+        [
+          795,
+          195
+        ],
+        [
+          846,
+          229
+        ],
+        [
+          885,
+          315
+        ],
+        [
+          850,
+          373
+        ],
+        [
+          795,
+          420
+        ],
+        [
+          711,
+          420
+        ],
+        [
+          657,
+          385
+        ],
+        [
+          616,
+          350
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        731,
+        302
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "ash-court",
+      "name": "Ash Court",
+      "description": "A ceremonial enclosure serves Gruumsh's priesthood and the founding clans. Public rites draw mourners as well as soldiers.",
+      "polygon": [
+        [
+          606,
+          436
+        ],
+        [
+          694,
+          426
+        ],
+        [
+          731,
+          432
+        ],
+        [
+          729,
+          592
+        ],
+        [
+          612,
+          590
+        ],
+        [
+          584,
+          551
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        661,
+        521
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "command-steps",
+      "name": "Command Steps",
+      "description": "Broad steps join the processional avenue to military courts. Messengers and supply officers cross the yards long after a parade has dispersed.",
+      "polygon": [
+        [
+          760,
+          428
+        ],
+        [
+          825,
+          420
+        ],
+        [
+          887,
+          408
+        ],
+        [
+          915,
+          440
+        ],
+        [
+          883,
+          528
+        ],
+        [
+          868,
+          590
+        ],
+        [
+          764,
+          594
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        826,
+        488
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "first-hearths",
+      "name": "First Hearths",
+      "description": "The founding clans keep old compounds and memorial gardens behind green walls. Each household maintains a different list of honored dead.",
+      "polygon": [
+        [
+          227,
+          164
+        ],
+        [
+          313,
+          119
+        ],
+        [
+          403,
+          104
+        ],
+        [
+          506,
+          78
+        ],
+        [
+          588,
+          76
+        ],
+        [
+          584,
+          172
+        ],
+        [
+          528,
+          219
+        ],
+        [
+          434,
+          260
+        ],
+        [
+          344,
+          250
+        ],
+        [
+          223,
+          258
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        414,
+        181
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "north-causeway",
+      "name": "North Causeway",
+      "description": "A gate road serving imperial traffic runs between older houses, carters' lodgings and smiths' yards.",
+      "polygon": [
+        [
+          627,
+          82
+        ],
+        [
+          727,
+          66
+        ],
+        [
+          825,
+          70
+        ],
+        [
+          909,
+          63
+        ],
+        [
+          922,
+          166
+        ],
+        [
+          862,
+          203
+        ],
+        [
+          825,
+          190
+        ],
+        [
+          807,
+          166
+        ],
+        [
+          700,
+          193
+        ],
+        [
+          631,
+          197
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        711,
+        130
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "braziers-close",
+      "name": "Braziers' Close",
+      "description": "Military workshops rise around furnace yards on the seam between the imperial courts and supply districts.",
+      "polygon": [
+        [
+          872,
+          209
+        ],
+        [
+          932,
+          180
+        ],
+        [
+          1008,
+          193
+        ],
+        [
+          1036,
+          236
+        ],
+        [
+          1016,
+          307
+        ],
+        [
+          961,
+          360
+        ],
+        [
+          897,
+          365
+        ],
+        [
+          915,
+          309
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        966,
+        250
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "stores-of-the-eye",
+      "name": "Stores of the Eye",
+      "description": "Walled grain reserves stand close to the quay. Gate guards count the cartloads leaving as carefully as those entering.",
+      "polygon": [
+        [
+          1036,
+          412
+        ],
+        [
+          1135,
+          412
+        ],
+        [
+          1212,
+          416
+        ],
+        [
+          1214,
+          520
+        ],
+        [
+          1176,
+          547
+        ],
+        [
+          1036,
+          532
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1121,
+        476
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "red-quays",
+      "name": "Red Quays",
+      "description": "The waterfront turns south around the curve of the city. Cargo crews, tally clerks and barge families find work along the stepped landings.",
+      "polygon": [
+        [
+          1122,
+          588
+        ],
+        [
+          1214,
+          541
+        ],
+        [
+          1307,
+          522
+        ],
+        [
+          1346,
+          487
+        ],
+        [
+          1331,
+          547
+        ],
+        [
+          1270,
+          586
+        ],
+        [
+          1204,
+          639
+        ],
+        [
+          1167,
+          676
+        ],
+        [
+          1122,
+          692
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1165,
+        614
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastward-barracks",
+      "name": "Eastward Barracks",
+      "description": "Parade yards and narrow barrack blocks take up much of the eastern approach. Nearby streets supply harness, food and repairs.",
+      "polygon": [
+        [
+          1044,
+          246
+        ],
+        [
+          1137,
+          217
+        ],
+        [
+          1231,
+          248
+        ],
+        [
+          1307,
+          322
+        ],
+        [
+          1323,
+          399
+        ],
+        [
+          1217,
+          399
+        ],
+        [
+          1051,
+          397
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1150,
+        312
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "seven-ovens",
+      "name": "Seven Ovens",
+      "description": "Old neighborhoods bend around shared ovens and small clan courts. Orc, hobgoblin and goblin households keep distinct histories here.",
+      "polygon": [
+        [
+          162,
+          307
+        ],
+        [
+          262,
+          266
+        ],
+        [
+          406,
+          270
+        ],
+        [
+          500,
+          266
+        ],
+        [
+          494,
+          379
+        ],
+        [
+          440,
+          418
+        ],
+        [
+          311,
+          397
+        ],
+        [
+          170,
+          397
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        420,
+        338
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-potmarket",
+      "name": "The Potmarket",
+      "description": "Potters, small traders and former soldiers crowd the streets west of the avenue. Local wares share shopfronts with goods brought upriver.",
+      "polygon": [
+        [
+          170,
+          416
+        ],
+        [
+          303,
+          414
+        ],
+        [
+          428,
+          426
+        ],
+        [
+          530,
+          471
+        ],
+        [
+          508,
+          559
+        ],
+        [
+          434,
+          606
+        ],
+        [
+          324,
+          594
+        ],
+        [
+          215,
+          578
+        ],
+        [
+          135,
+          565
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        323,
+        505
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "bond-yards",
+      "name": "Bond Yards",
+      "description": "Walled labor yards occupy the southwest quarter. Their gates separate the living quarters of enslaved workers from the adjoining streets.",
+      "polygon": [
+        [
+          137,
+          616
+        ],
+        [
+          297,
+          621
+        ],
+        [
+          399,
+          614
+        ],
+        [
+          432,
+          670
+        ],
+        [
+          319,
+          707
+        ],
+        [
+          301,
+          766
+        ],
+        [
+          229,
+          801
+        ],
+        [
+          150,
+          770
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        235,
+        703
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "low-kilns",
+      "name": "Low Kilns",
+      "description": "Narrow lanes below the storeyards house dock laborers and industrial workers. Their passageways carry little of the breeze that reaches the noble gardens.",
+      "polygon": [
+        [
+          776,
+          725
+        ],
+        [
+          868,
+          678
+        ],
+        [
+          954,
+          635
+        ],
+        [
+          1047,
+          637
+        ],
+        [
+          1087,
+          670
+        ],
+        [
+          1067,
+          788
+        ],
+        [
+          975,
+          860
+        ],
+        [
+          862,
+          864
+        ],
+        [
+          774,
+          852
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        938,
+        755
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "avenue-market",
+      "name": "Avenue Market",
+      "description": "A line of open stalls breaks the ceremonial avenue just above the southern wards. Estate produce and soldiers' provisions change hands side by side.",
+      "polygon": [
+        [
+          694,
+          610
+        ],
+        [
+          754,
+          608
+        ],
+        [
+          836,
+          618
+        ],
+        [
+          856,
+          672
+        ],
+        [
+          797,
+          707
+        ],
+        [
+          748,
+          715
+        ],
+        [
+          694,
+          707
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        748,
+        659
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "palace-of-the-iron-court",
+      "name": "Palace of the Iron Court",
+      "district": "crown-enclosure",
+      "xy": [
+        741,
+        297
+      ],
+      "category": "Government",
+      "description": "A succession of guarded courts separates the public audience hall from the imperial household.",
+      "status": "design",
+      "zone": "crown-enclosure",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "court-of-witnessed-oaths",
+      "name": "Court of Witnessed Oaths",
+      "district": "ash-court",
+      "xy": [
+        655,
+        524
+      ],
+      "category": "Temple",
+      "description": "Witnesses assemble in the long forecourt to hear oaths to clan and priesthood.",
+      "status": "design",
+      "zone": "ash-court",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-muster-court",
+      "name": "The Muster Court",
+      "district": "command-steps",
+      "xy": [
+        809,
+        520
+      ],
+      "category": "Military",
+      "description": "Officers receive unit rolls in a paved enclosure off the central avenue.",
+      "status": "design",
+      "zone": "command-steps",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hearthkeepers-garden",
+      "name": "Hearthkeepers' Garden",
+      "district": "first-hearths",
+      "xy": [
+        334,
+        227
+      ],
+      "category": "Memorial",
+      "description": "Visitors bring names to be spoken at the household hearths bordering this garden.",
+      "status": "design",
+      "zone": "first-hearths",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "north-road-stables",
+      "name": "North Road Stables",
+      "district": "north-causeway",
+      "xy": [
+        756,
+        137
+      ],
+      "category": "Travel",
+      "description": "Riders can change mounts in the lodging yards between the north gate and the palace.",
+      "status": "design",
+      "zone": "north-causeway",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bronze-casting-hall",
+      "name": "Bronze Casting Hall",
+      "district": "braziers-close",
+      "xy": [
+        961,
+        248
+      ],
+      "category": "Workshop",
+      "description": "Workers cast heavy fittings and replacement pieces for the army's wagons.",
+      "status": "design",
+      "zone": "braziers-close",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "eastern-grain-rounds",
+      "name": "Eastern Grain Rounds",
+      "district": "stores-of-the-eye",
+      "xy": [
+        1114,
+        446
+      ],
+      "category": "Warehouse",
+      "description": "Rows of enclosed bins hold grain from the surrounding estates for the capital and its armies.",
+      "status": "design",
+      "zone": "stores-of-the-eye",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "barge-factors-court",
+      "name": "Barge Factors' Court",
+      "district": "red-quays",
+      "xy": [
+        1217,
+        582
+      ],
+      "category": "Harbor",
+      "description": "Carriers bargain for crews and berths where two quays meet beneath the storeyards.",
+      "status": "design",
+      "zone": "red-quays",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-drill-square",
+      "name": "East Drill Square",
+      "district": "eastward-barracks",
+      "xy": [
+        1137,
+        334
+      ],
+      "category": "Military",
+      "description": "The long raised square serves units preparing to leave Gorvath by boat or road.",
+      "status": "design",
+      "zone": "eastward-barracks",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-bakers-green",
+      "name": "The Bakers' Green",
+      "district": "seven-ovens",
+      "xy": [
+        393,
+        328
+      ],
+      "category": "Market",
+      "description": "Bakers sell flat loaves under a stand of trees beside the busiest cross street.",
+      "status": "design",
+      "zone": "seven-ovens",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "west-pot-square",
+      "name": "West Pot Square",
+      "district": "the-potmarket",
+      "xy": [
+        231,
+        514
+      ],
+      "category": "Market",
+      "description": "Kiln owners and river traders rent stalls in and around the old green.",
+      "status": "design",
+      "zone": "the-potmarket",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "southwest-work-court",
+      "name": "Southwest Work Court",
+      "district": "bond-yards",
+      "xy": [
+        266,
+        651
+      ],
+      "category": "Labor yard",
+      "description": "A guarded yard receives work assignments and consignments of raw materials.",
+      "status": "design",
+      "zone": "bond-yards",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "coppers-lane",
+      "name": "Coppers' Lane",
+      "district": "low-kilns",
+      "xy": [
+        932,
+        768
+      ],
+      "category": "Craft",
+      "description": "Small-scale metalworkers share fuel and furnace time along a close-packed row of workshops.",
+      "status": "design",
+      "zone": "low-kilns",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-victualing-market",
+      "name": "South Victualing Market",
+      "district": "avenue-market",
+      "xy": [
+        733,
+        668
+      ],
+      "category": "Market",
+      "description": "Canvas stalls are packed into the spaces between the road and the permanent booths.",
+      "status": "design",
+      "zone": "avenue-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

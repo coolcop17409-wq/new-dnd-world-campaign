@@ -1,0 +1,1176 @@
+{
+  "schema_version": 2,
+  "city_id": "caer-veylan",
+  "city_name": "Caer Veylan",
+  "state": "Veyran Commonwealth",
+  "region": "Orath",
+  "parent_world_name": "Caer Veylan",
+  "summary": "The commercial road from Crownsunder approaches this regional city of western Veyr through cultivated land. Inside the western gate, travelers find coaching inns, freight brokers and the merchant quarter. The inland road continues east toward Eastwatch.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f6255c6a4c3673164279eae047f1808843b20873c2199f634aa1992bc08a5bdc",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "caer-veylan-merchant-quarter",
+      "name": "Caer Veylan merchant quarter",
+      "description": "The Tarnford road enters through the western gate. Travelers can feed a team, arrange coach stabling and have damaged kit repaired before taking the inland road toward Eastwatch.",
+      "status": "Established name · mapped boundary",
+      "polygon": [
+        [
+          162,
+          434
+        ],
+        [
+          207,
+          430
+        ],
+        [
+          223,
+          352
+        ],
+        [
+          301,
+          338
+        ],
+        [
+          387,
+          324
+        ],
+        [
+          440,
+          338
+        ],
+        [
+          475,
+          373
+        ],
+        [
+          506,
+          422
+        ],
+        [
+          508,
+          492
+        ],
+        [
+          475,
+          547
+        ],
+        [
+          399,
+          567
+        ],
+        [
+          326,
+          557
+        ],
+        [
+          301,
+          514
+        ],
+        [
+          207,
+          512
+        ],
+        [
+          160,
+          516
+        ]
+      ],
+      "anchor": [
+        392,
+        451
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "established"
+    },
+    {
+      "id": "freight-courts",
+      "name": "Freight Courts",
+      "description": "Freight carriers keep their own dispatch yards and stables off the gate road. Exchange notices and individual convoy arrangements are separate parts of the trade.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          186,
+          522
+        ],
+        [
+          299,
+          522
+        ],
+        [
+          317,
+          569
+        ],
+        [
+          391,
+          575
+        ],
+        [
+          455,
+          567
+        ],
+        [
+          461,
+          629
+        ],
+        [
+          418,
+          662
+        ],
+        [
+          338,
+          678
+        ],
+        [
+          287,
+          705
+        ],
+        [
+          236,
+          668
+        ],
+        [
+          197,
+          618
+        ]
+      ],
+      "anchor": [
+        291,
+        627
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "civic-square",
+      "name": "Civic Square",
+      "description": "At the road crossing, a paved square gives the city government a public face. Administrative courts open directly onto the square, within reach of the merchants and the garrison.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          633,
+          399
+        ],
+        [
+          707,
+          393
+        ],
+        [
+          745,
+          375
+        ],
+        [
+          823,
+          379
+        ],
+        [
+          866,
+          395
+        ],
+        [
+          922,
+          393
+        ],
+        [
+          940,
+          434
+        ],
+        [
+          922,
+          483
+        ],
+        [
+          891,
+          508
+        ],
+        [
+          860,
+          514
+        ],
+        [
+          829,
+          565
+        ],
+        [
+          756,
+          573
+        ],
+        [
+          739,
+          514
+        ],
+        [
+          688,
+          502
+        ],
+        [
+          641,
+          502
+        ]
+      ],
+      "anchor": [
+        794,
+        460
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "arcade-streets",
+      "name": "Arcade Streets",
+      "description": "Short streets of stalls, ovens and small workshops make an easy walk between the square and the northern houses. Shop counters open onto covered courts.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          633,
+          324
+        ],
+        [
+          686,
+          305
+        ],
+        [
+          754,
+          303
+        ],
+        [
+          786,
+          272
+        ],
+        [
+          856,
+          260
+        ],
+        [
+          915,
+          279
+        ],
+        [
+          940,
+          315
+        ],
+        [
+          920,
+          375
+        ],
+        [
+          854,
+          367
+        ],
+        [
+          797,
+          367
+        ],
+        [
+          745,
+          371
+        ],
+        [
+          690,
+          385
+        ],
+        [
+          641,
+          381
+        ]
+      ],
+      "anchor": [
+        852,
+        314
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "garrison-ward",
+      "name": "Garrison Ward",
+      "description": "The regional garrison occupies a compact enclosure by the southeastern wall. Nearby lanes provide stabling and everyday services for soldiers and visitors.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          1040,
+          618
+        ],
+        [
+          1137,
+          586
+        ],
+        [
+          1235,
+          584
+        ],
+        [
+          1284,
+          612
+        ],
+        [
+          1292,
+          690
+        ],
+        [
+          1255,
+          743
+        ],
+        [
+          1221,
+          772
+        ],
+        [
+          1145,
+          784
+        ],
+        [
+          1065,
+          766
+        ],
+        [
+          1034,
+          729
+        ]
+      ],
+      "anchor": [
+        1181,
+        679
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "orchard-close",
+      "name": "Orchard Close",
+      "description": "Households in the higher northeast tend orchard courts between detached buildings. Narrow lanes connect them to the public offices.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          952,
+          133
+        ],
+        [
+          1006,
+          88
+        ],
+        [
+          1106,
+          59
+        ],
+        [
+          1176,
+          61
+        ],
+        [
+          1264,
+          100
+        ],
+        [
+          1307,
+          170
+        ],
+        [
+          1311,
+          231
+        ],
+        [
+          1251,
+          236
+        ],
+        [
+          1190,
+          276
+        ],
+        [
+          1145,
+          293
+        ],
+        [
+          1087,
+          287
+        ],
+        [
+          1047,
+          244
+        ],
+        [
+          989,
+          231
+        ],
+        [
+          950,
+          201
+        ]
+      ],
+      "anchor": [
+        1139,
+        170
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-tilers",
+      "name": "Old Tilers",
+      "description": "Older streets crowd the slope inside the northern wall. Even neighboring rows have different rooflines where one terrace was rebuilt before the next.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          317,
+          188
+        ],
+        [
+          397,
+          156
+        ],
+        [
+          473,
+          127
+        ],
+        [
+          578,
+          109
+        ],
+        [
+          664,
+          80
+        ],
+        [
+          731,
+          68
+        ],
+        [
+          772,
+          78
+        ],
+        [
+          762,
+          147
+        ],
+        [
+          725,
+          180
+        ],
+        [
+          686,
+          238
+        ],
+        [
+          645,
+          276
+        ],
+        [
+          592,
+          299
+        ],
+        [
+          518,
+          297
+        ],
+        [
+          459,
+          276
+        ],
+        [
+          387,
+          291
+        ],
+        [
+          307,
+          289
+        ]
+      ],
+      "anchor": [
+        595,
+        200
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "carter-s-rows",
+      "name": "Carter’s Rows",
+      "description": "Wheelwrights and teamsters live close to the western freight yards. Several houses share each working court and well.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          291,
+          709
+        ],
+        [
+          348,
+          690
+        ],
+        [
+          414,
+          672
+        ],
+        [
+          453,
+          678
+        ],
+        [
+          512,
+          705
+        ],
+        [
+          526,
+          760
+        ],
+        [
+          494,
+          809
+        ],
+        [
+          434,
+          852
+        ],
+        [
+          377,
+          852
+        ],
+        [
+          307,
+          817
+        ],
+        [
+          285,
+          778
+        ]
+      ],
+      "anchor": [
+        400,
+        766
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-long-lofts",
+      "name": "The Long Lofts",
+      "description": "South-wall lanes mix small workshops, loft homes and lodging rooms for hired hands. Long paths between the houses lead to the kitchen plots.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          551,
+          696
+        ],
+        [
+          629,
+          670
+        ],
+        [
+          723,
+          674
+        ],
+        [
+          795,
+          702
+        ],
+        [
+          817,
+          760
+        ],
+        [
+          786,
+          821
+        ],
+        [
+          770,
+          893
+        ],
+        [
+          717,
+          932
+        ],
+        [
+          633,
+          911
+        ],
+        [
+          565,
+          891
+        ],
+        [
+          522,
+          848
+        ],
+        [
+          535,
+          786
+        ]
+      ],
+      "anchor": [
+        662,
+        795
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "inland-road",
+      "name": "Inland Road",
+      "description": "The east end of the main road serves the inland coach traffic. A compact set of stores and hostels fills the ground between the city offices and gate.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          948,
+          410
+        ],
+        [
+          1018,
+          381
+        ],
+        [
+          1079,
+          381
+        ],
+        [
+          1133,
+          360
+        ],
+        [
+          1180,
+          352
+        ],
+        [
+          1235,
+          367
+        ],
+        [
+          1286,
+          389
+        ],
+        [
+          1300,
+          440
+        ],
+        [
+          1315,
+          467
+        ],
+        [
+          1305,
+          504
+        ],
+        [
+          1255,
+          518
+        ],
+        [
+          1194,
+          506
+        ],
+        [
+          1135,
+          489
+        ],
+        [
+          1083,
+          504
+        ],
+        [
+          1034,
+          489
+        ],
+        [
+          977,
+          471
+        ]
+      ],
+      "anchor": [
+        1193,
+        431
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "bakehouse-bank",
+      "name": "Bakehouse Bank",
+      "description": "Small ovens and grain stores cluster behind the lower civic courts. The kitchens serve residents and people waiting on loads at the exchange.",
+      "status": "New map designation",
+      "polygon": [
+        [
+          481,
+          561
+        ],
+        [
+          543,
+          530
+        ],
+        [
+          598,
+          528
+        ],
+        [
+          633,
+          512
+        ],
+        [
+          682,
+          512
+        ],
+        [
+          725,
+          530
+        ],
+        [
+          737,
+          571
+        ],
+        [
+          770,
+          600
+        ],
+        [
+          756,
+          633
+        ],
+        [
+          707,
+          659
+        ],
+        [
+          633,
+          659
+        ],
+        [
+          582,
+          678
+        ],
+        [
+          528,
+          672
+        ],
+        [
+          475,
+          641
+        ]
+      ],
+      "anchor": [
+        658,
+        583
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "western-gate",
+      "name": "Western Gate",
+      "description": "The road from Crownsunder passes cultivated ground before entering Caer Veylan at this landward gate. The gate is within the city, east of the international border.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        172,
+        477
+      ],
+      "category": "Gate",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-copper-hearth",
+      "name": "The Copper Hearth",
+      "description": "Hessa’s inn offers meals, rooms, horse stabling and a yard where a coach can stand.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        274,
+        389
+      ],
+      "category": "Coaching inn",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "road-fold-luggage",
+      "name": "Road Fold Luggage",
+      "description": "The shop repairs packs and baggage for road travelers.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        250,
+        446
+      ],
+      "category": "Outfitter",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "long-pocket-leatherwork",
+      "name": "Long Pocket Leatherwork",
+      "description": "Quivers, travel cases and leather fittings are the everyday business here.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        346,
+        414
+      ],
+      "category": "Leatherworker",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stage-veil-cosmetics",
+      "name": "Stage Veil Cosmetics",
+      "description": "Performers and stage hands buy ordinary makeup and pigments here.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        438,
+        485
+      ],
+      "category": "Pigment shop",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "leaping-hart-jeweler",
+      "name": "Leaping Hart Jeweler",
+      "description": "The workbench takes repairs to rings, clasps and pendant settings.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        395,
+        526
+      ],
+      "category": "Jeweler",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bright-measure-assayer",
+      "name": "Bright Measure Assayer",
+      "description": "Weights, purity tests and servicing survey instruments provide work for the merchant-quarter counter.",
+      "district": "caer-veylan-merchant-quarter",
+      "xy": [
+        467,
+        442
+      ],
+      "category": "Assayer",
+      "status": "established",
+      "zone": "caer-veylan-merchant-quarter",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "harrow-pike",
+      "name": "Harrow & Pike",
+      "description": "At the dispatch yard travelers can ask after a consignment and its drivers. The people running a convoy decide whether to take company.",
+      "district": "freight-courts",
+      "xy": [
+        276,
+        621
+      ],
+      "category": "Freight brokerage",
+      "status": "established",
+      "zone": "freight-courts",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Harrow & Pike",
+      "regional_note": "Freight brokerage and dispatch yard in Caer Veylan. On Day 277 its clerk directed V to the drivers of an eastbound consignment. Their wagonmaster agreed to let the coach accompany this departure at freight pace. Travelers arrange passage with the people running each convoy."
+    },
+    {
+      "id": "freight-exchange",
+      "name": "Freight Exchange",
+      "description": "The public exchange carries eastbound freight notices and roadbooks for the inland road to Eastwatch.",
+      "district": "freight-courts",
+      "xy": [
+        379,
+        598
+      ],
+      "category": "Commerce",
+      "status": "established",
+      "zone": "freight-courts",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Freight Exchange",
+      "regional_note": "Travelers can consult eastbound freight notices and roadbooks for the inland road to Eastwatch. Cirren obtained a road note here on Day 277. Harrow & Pike is a separate freight brokerage."
+    },
+    {
+      "id": "civic-survey-stones",
+      "name": "Civic survey stones",
+      "description": "Old boundary inscriptions from several administrations can be read at this public display reached through the civic square.",
+      "district": "civic-square",
+      "xy": [
+        801,
+        473
+      ],
+      "category": "Public monument",
+      "status": "established",
+      "zone": "civic-square",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Civic survey stones",
+      "regional_note": "A public display reached through the civic square preserves old boundary inscriptions. Mara copied examples from several administrations on Day 277."
+    },
+    {
+      "id": "petition-hall",
+      "name": "Petition Hall",
+      "description": "Carters and householders use its public benches while waiting to speak to the clerks.",
+      "district": "civic-square",
+      "xy": [
+        874,
+        446
+      ],
+      "category": "Public office",
+      "status": "design",
+      "zone": "civic-square",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "artisan-and-performance-arcade",
+      "name": "Artisan and performance arcade",
+      "description": "Craftspeople, performers and food sellers share this public arcade.",
+      "district": "arcade-streets",
+      "xy": [
+        834,
+        336
+      ],
+      "category": "Arcade",
+      "status": "established",
+      "zone": "arcade-streets",
+      "origin": "existing",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Artisan and performance arcade",
+      "regional_note": "Craftspeople, performers and food stalls share this public arcade in Caer Veylan."
+    },
+    {
+      "id": "garrison-parade-ground",
+      "name": "Garrison parade ground",
+      "description": "Spectators can watch the local Veyran garrison drill from the public side of the ground.",
+      "district": "garrison-ward",
+      "xy": [
+        1169,
+        690
+      ],
+      "category": "Parade ground",
+      "status": "established",
+      "zone": "garrison-ward",
+      "origin": "existing",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Garrison parade ground",
+      "regional_note": "The public can watch Veyran garrison drills here. Fenar watched the exercises during the Day 277 visit."
+    },
+    {
+      "id": "keld-household",
+      "name": "Keld household",
+      "description": "The party met the keeper of the identity register at the Keld household. This is a private home.",
+      "district": "orchard-close",
+      "xy": [
+        1069,
+        180
+      ],
+      "category": "Household",
+      "status": "established",
+      "zone": "orchard-close",
+      "origin": "existing",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Keld household",
+      "regional_note": "In Caer Veylan, where the party met the keeper of the identity register."
+    },
+    {
+      "id": "tilemakers-steps",
+      "name": "Tilemakers’ Steps",
+      "description": "Roof tiles dry under shallow street awnings before being carried to the kilns.",
+      "district": "old-tilers",
+      "xy": [
+        604,
+        199
+      ],
+      "category": "Workshop",
+      "status": "design",
+      "zone": "old-tilers",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "three-axles-yard",
+      "name": "Three Axles Yard",
+      "description": "A teamster can leave a cracked axle at the open work court while arranging feed at the gate.",
+      "district": "carter-s-rows",
+      "xy": [
+        379,
+        752
+      ],
+      "category": "Wheelwright",
+      "status": "design",
+      "zone": "carter-s-rows",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-cloth-loft",
+      "name": "The Cloth Loft",
+      "description": "Local weavers share covered drying space above a small cloth market.",
+      "district": "the-long-lofts",
+      "xy": [
+        641,
+        780
+      ],
+      "category": "Textile hall",
+      "status": "design",
+      "zone": "the-long-lofts",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "inland-gate",
+      "name": "Inland Gate",
+      "description": "A maintained carriage road continues east from Caer Veylan toward Eastwatch. The gate’s street position is a map designation.",
+      "district": "inland-road",
+      "xy": [
+        1292,
+        475
+      ],
+      "category": "Gate",
+      "status": "design",
+      "zone": "inland-road",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "oatcake-court",
+      "name": "Oatcake Court",
+      "description": "Kitchen doors open directly onto a sheltered yard where teamsters buy provisions for the road.",
+      "district": "bakehouse-bank",
+      "xy": [
+        600,
+        621
+      ],
+      "category": "Food market",
+      "status": "design",
+      "zone": "bakehouse-bank",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "world-caer-veylan-merchant-quarter",
+      "name": "Caer Veylan merchant quarter",
+      "origin": "existing",
+      "status": "established",
+      "category": "District",
+      "zone": "caer-veylan-merchant-quarter",
+      "xy": null,
+      "description": "The commercial quarter supplies road travelers with food and horse feed. The Copper Hearth and the five workshops and shops listed here were identified during the Day 276 visit.",
+      "placement": "District boundary is illustrative.",
+      "public_institution": false,
+      "world_name": "Caer Veylan merchant quarter",
+      "regional_note": "The commercial quarter supplies road travelers with food and horse feed. The Copper Hearth and the five workshops and shops listed here were identified during the Day 276 visit."
+    },
+    {
+      "id": "world-long-cast-rodmaker",
+      "name": "Long Cast Rodmaker",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "Walking poles and fishing rods. The party learned of this business in Caer Veylan on Day 294. Its address is unrecorded.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Long Cast Rodmaker",
+      "regional_note": "Walking poles and fishing rods. The party learned of this business in Caer Veylan on Day 294. Its address is unrecorded."
+    },
+    {
+      "id": "world-quickstep-goldsmith",
+      "name": "Quickstep Goldsmith",
+      "origin": "existing",
+      "status": "established",
+      "category": "Local",
+      "zone": null,
+      "xy": null,
+      "description": "A goldsmith who repairs fine rings and chains. The party learned of this business in Caer Veylan on Day 294. Its address is unrecorded.",
+      "placement": "Regional atlas entry. No street-level position has been assigned.",
+      "public_institution": false,
+      "world_name": "Quickstep Goldsmith",
+      "regional_note": "A goldsmith who repairs fine rings and chains. The party learned of this business in Caer Veylan on Day 294. Its address is unrecorded."
+    }
+  ]
+}
