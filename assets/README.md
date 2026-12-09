@@ -2,7 +2,7 @@
 
 The owner chose to keep maps, portraits, and other large image assets in Drive/ChatGPT Library. This repository stores campaign text and tracker records; use the existing authoritative asset links below and do not create duplicate image copies here.
 
-- [Open the official campaign atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/). Use **Explore a city** in the world toolbar or open a mapped city from its world-register entry.
+- [Open the official campaign atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/). Use the world map, city directory, political directory or journeys from the atlas navigation. The header search covers all four sections and city-level places.
 - Editable atlas master: https://chatgpt.com/library?file_id=libfile_70639e30a8e88191893e8c0afca5ed4b&account_id=personal
 - Current official map image supplied to the project: `Offial New World Map.png` (remains in project sources).
 - Companion portraits and scene artwork: use the existing Drive galleries and the current visual routes in `campaign/continuity/reference-visual-routes.md`.
@@ -11,15 +11,17 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
-**Edition 72 · Great Wyrm prisons · December 9, 2026.** The atlas includes 34 settlements, 402 districts and outlying precincts, 600 location records and 573 landmark pins. Each custodial city has a **Wyrm prison** layer and a **Locate prison** button. Ashcrown, Stormhold, Thornveil and Blackweir show the prison compounds on their city plans. Frostbound shows Iskora’s remote prison in a separate mountain inset. The same seals and outlines appear in the downloadable overlays. The five captive identities follow the [custodial states reference](../world/politics/dragonborn-vathrune.md).
+**Edition 73 · Atlas navigation · December 9, 2026.** The [city directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=cities) groups 34 illustrated plans by region. Within each city, the gazetteer groups entries by district. The [political directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=polities) organizes 29 major states and 150 minor polities by region and political status. The [journey directory](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=journeys) links 13 journey notes and 14 world-register routes to their mapped places. City and prison bookmarks also work from earlier editions.
+
+**Great Wyrm prisons.** The atlas includes 34 settlements, 402 districts and outlying precincts, 600 location records and 573 landmark pins. Each custodial city has a **Wyrm prison** layer and a **Locate prison** button. Ashcrown, Stormhold, Thornveil and Blackweir show the prison compounds on their city plans. Frostbound shows Iskora’s remote prison in a separate mountain inset. The same seals and outlines appear in the downloadable overlays. The five captive identities follow the [custodial states reference](../world/politics/dragonborn-vathrune.md).
 
 The major city collection was introduced in edition 71. It covers the 32 settlements in the city brief plus Dunwall and Caer Veylan, the occupied lower Dornal port and the western Veyran regional city. The original Orsaven plate retains all 24 districts, 96 locations and 87 pins. The regional register retains all 329 entries and its Day 454 review coverage.
 
-Open a city from the world register or the city picker. The city view supports independent artwork, boundaries, district names, pins, location names and public institution markers. The city register distinguishes established names from new cartographic designs. Each plan has an illustrative street layout and an unsurveyed scale. An entry without a known street-level position can still be found in the gazetteer.
+Open a city from its directory card, the world gazetteer or an atlas search result. The city view supports independent artwork, boundaries, district names, pins, location names and public institution markers. The city register distinguishes established names from new cartographic designs. Each plan has an illustrative street layout and an unsurveyed scale. An entry without a known street-level position can still be found in the gazetteer.
 
 [Download all city maps and transparent overlays](https://chatgpt.com/library?file_id=libfile_0a4501de30dc81919ffecee24643c03e&account_id=personal) · [City register and release metadata](../content/atlas-index.json) · [City-specific JSON records](../content/city-maps/) · [Publication procedure](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas)
 
-The verified standalone master has SHA-256 `9b2b943c2d2def095886d08b10c6981a0af9701361d37c878d0aac3f43d02dcd`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
+The verified standalone master has SHA-256 `18b0507038559e72682abf8895caa3663d6b4106561351581a209eb9492e3db9`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
 
 ### Earlier Orsaven edition
 
