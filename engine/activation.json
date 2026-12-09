@@ -26,5 +26,14 @@
   "latest_verified_legacy_tests": 205,
   "latest_verified_code_commit": "04c9a560247432a9bda6862ef4492e7972fe3629",
   "read_only_live_helpers_allowed": true,
-  "rollback_scope": "Isolated synthetic copy of all 65 actual baseline domain shards; no real campaign rollback."
+  "rollback_scope": "Isolated synthetic copy of all 65 actual baseline domain shards; no real campaign rollback.",
+  "production_candidate": {
+    "entrypoint": "campaigns/valenthia/live/current.json",
+    "history": "campaigns/valenthia/live/history-index.json",
+    "compiler_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
+    "workflow_run": 48193303533,
+    "sha256": "2090e7a4c7838f81aca8a2c975c0481f5e0ae708ef6f9e1331c0bdf3d9dc375e",
+    "history_sha256": "5a7bfe75f2200f90524aa8577cbdd2d001929a6d823b774352fc599a7f3dddb1",
+    "status": "source_verified_not_activated"
+  }
 }

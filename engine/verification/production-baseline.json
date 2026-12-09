@@ -1,0 +1,20 @@
+{
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "source_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
+  "originals": 681,
+  "events_reserved": 996,
+  "requests_reserved": 680,
+  "rng_batches_reserved": 448,
+  "head_sha256": "2090e7a4c7838f81aca8a2c975c0481f5e0ae708ef6f9e1331c0bdf3d9dc375e",
+  "history_sha256": "5a7bfe75f2200f90524aa8577cbdd2d001929a6d823b774352fc599a7f3dddb1",
+  "no_gameplay": true,
+  "status": "PASS",
+  "workflow_run": 48193303533,
+  "job_id": 147926442463,
+  "production_unit_tests": 22,
+  "compatibility_tests": 5,
+  "legacy_transport_tests": 104,
+  "actual_prior_transports": 27,
+  "superseded_transport_count": 1,
+  "live_gameplay": false
+}
