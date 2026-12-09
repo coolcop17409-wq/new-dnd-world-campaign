@@ -39,9 +39,10 @@
       }
     }
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
-    const originalBlob=await transport.createBlob(prepared.raw);
+    const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
-    const tree=await transport.createTree(b.tree.sha,plan.tree_elements);
+    const elements=plan.tree_elements.map(x=>x.path===path?{path,mode:"100644",type:"blob",content:prepared.raw}:x);
+    const tree=await transport.createTree(b.tree.sha,elements);
     const commit=await transport.createCommit(b.ref,tree,(h.mode==="fixture"?"SYNTHETIC ONLY: ":"Accepted play: ")+entry.request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Ref rejected: inspect exact prior outcome before any retry");
     const published=await transport.readTree(commit);
