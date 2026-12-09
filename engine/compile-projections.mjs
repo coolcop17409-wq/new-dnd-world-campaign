@@ -5,7 +5,7 @@ const root=new URL("../",import.meta.url);
 const read=p=>readFileSync(new URL(p,root),"utf8");
 const load=p=>new Function("return "+read("engine/"+p))();
 const K=load("ruleset-loader.js")(),selection=K.collect("campaigns/valenthia/ruleset.json",read),rules=selection.rules;
-const R=load("runtime.js")(),A=load("legacy-adapter.js")(),M=load("mechanics.js")()(rules),D=load("domains.js")(R,A,M);
+const R=load("runtime.js")(),A=load("legacy-adapter.js")(),M=load("mechanics.js")(rules),D=load("domains.js")(R,A,M);
 const git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
 const head=git("rev-parse","HEAD").trim();
 const tree=Object.fromEntries(git("ls-tree","-r","-z",head).split("\0").filter(Boolean).map(line=>{const i=line.indexOf("\t");return [line.slice(i+1),line.slice(0,i).split(" ")[2]]}));
