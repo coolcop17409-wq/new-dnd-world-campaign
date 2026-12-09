@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "domain": "characters",
+  "status": "PASS",
+  "validated_commit": "b422c2c359863b2035ec5337a81197efbad6c1c3",
+  "covered_request": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+  "source_pins": {
+    "automation/build_dashboard.py": "33e665875a7f03cc945434e5b4398ec29a8c6844",
+    "automation/domain_watermarks.py": "a1e02ad46ec533b20d62522ea433113f49f3706d",
+    "automation/jobs/domain-validation.json": "a8f5ac2f9bc2ce335d8fba64b61b247207288818",
+    "automation/sync_validate.py": "87686a80b529284ccf4d59331286996d70541893",
+    "automation/tracker_validate.py": "b6a04b3332da327bc91654850b54242a51f034b1",
+    "campaign/continuity/inventory.md": "543558ead90b69154ac460a6c7270604aff9781d",
+    "campaign/continuity/rules-combat-recovery.md": "e65d6e87947034a448c7370678fe3c29261da495",
+    "campaign/continuity/rules-dm-procedures.md": "3542d0c2c43a067ec21f2778c08ba4b425a2cff1",
+    "campaign/continuity/rules-estate-economy.md": "b519a6ef32ae55a1937006fc63de9be27ec3bdaf",
+    "campaign/continuity/rules-quest-design.md": "4d7f4266e9042e9b76971be35f59b52ed53954e7",
+    "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
+    "campaign/continuity/rules.md": "1219963d0702ba3a80d0084e1fba2497e54c83f1",
+    "campaigns/valenthia/profile.json": "bc8b69dfce12d9dadb52129915349a998f0234fd",
+    "data/characters/README.md": "03810d82cd0c64fbc666d2c0fea07d9cc9ae2af5",
+    "data/characters/d325-d462-posting-sources.json": "fbc98ac78d04e9ff022e0fcbce1c52aa4d8f2c0a",
+    "data/characters/events.csv": "111a2e7628026545205ce4db38334b824c8467f0",
+    "engine/project-characters.py": "079586c1dc50eeca40f946dbf2eb1295f2b214d6",
+    "trackers/csv/cirren/cirren-character.csv": "b88b9d6f1758f640adebedc31bcab971e23e17cb",
+    "trackers/csv/cirren/cirren-inventory.csv": "a9a3503692691fbdb3da4e1594ea17576320eb2b",
+    "trackers/csv/cirren/cirren-skills.csv": "23fca4a51c19d2d2c21e42a14e1dc60034f672ab",
+    "trackers/csv/cirren/cirren-spells.csv": "90062b5534656110c5b7a7a4ee4b9f3881eccf70",
+    "trackers/csv/cirren/start-here.csv": "241968c2ffd84fd83ed65ef01283b7e1135bb187",
+    "trackers/csv/fenar/fenar-character.csv": "da67d047b4e8594bb179e520285d93d1adce474a",
+    "trackers/csv/fenar/fenar-features.csv": "2c9cc0deb279a7d821fa87ac30dcb88972401ee3",
+    "trackers/csv/fenar/fenar-inventory.csv": "497e12fe5c46e536631cb050915b003b3ab0910f",
+    "trackers/csv/fenar/fenar-roleplay.csv": "33872beb5b62f1e8332a91457d732b70d3f41a83",
+    "trackers/csv/fenar/fenar-skills.csv": "0ee99e837e5933b18f5aeaa45ff16c4837a24676",
+    "trackers/csv/fenar/fenar-visuals.csv": "227a454e5d62060721a000b9f21bd1133d109fad",
+    "trackers/csv/fenar/start-here.csv": "d52973c8a4798a5bdfeff6b8598966f34f6981d0",
+    "trackers/csv/v/start-here.csv": "86c8286216c3272328b2e15b6f34403b741e4d25",
+    "trackers/csv/v/v-character.csv": "39030858bd125967c1fadec7bf9ca152e5bec976",
+    "trackers/csv/v/v-inventory.csv": "70500b9220aca39848e18cb92d0df218208f74b8",
+    "trackers/csv/v/v-martial.csv": "a3952b4c69452c7eeb059f7b459bc20c0e63bcc1",
+    "trackers/csv/v/v-skills.csv": "5258aa64493182b6bc6d42c6bb7b1646884c0437"
+  },
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "automation.sync_validate",
+        "--scope",
+        "characters",
+        "--phase",
+        "owners"
+      ],
+      "exit_code": 0,
+      "output_sha256": "d54a28830b8a9225d052a4cc2cfc509f03d2d8dd388776d156233f95f8e4bcab"
+    }
+  ],
+  "scope": "automated checks only; no gameplay advancement or full semantic audit"
+}

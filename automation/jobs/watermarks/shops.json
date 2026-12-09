@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "domain": "shops",
+  "status": "PASS",
+  "validated_commit": "b422c2c359863b2035ec5337a81197efbad6c1c3",
+  "covered_request": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+  "source_pins": {
+    "automation/domain_watermarks.py": "a1e02ad46ec533b20d62522ea433113f49f3706d",
+    "automation/jobs/domain-validation.json": "a8f5ac2f9bc2ce335d8fba64b61b247207288818",
+    "automation/magic_shop_review_queue.py": "65298ba131f38127defd0a99453a752799057637",
+    "automation/sync_validate.py": "87686a80b529284ccf4d59331286996d70541893",
+    "campaign/continuity/rules-combat-recovery.md": "e65d6e87947034a448c7370678fe3c29261da495",
+    "campaign/continuity/rules-dm-procedures.md": "3542d0c2c43a067ec21f2778c08ba4b425a2cff1",
+    "campaign/continuity/rules-estate-economy.md": "b519a6ef32ae55a1937006fc63de9be27ec3bdaf",
+    "campaign/continuity/rules-quest-design.md": "4d7f4266e9042e9b76971be35f59b52ed53954e7",
+    "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
+    "campaign/continuity/rules.md": "1219963d0702ba3a80d0084e1fba2497e54c83f1",
+    "campaigns/valenthia/profile.json": "bc8b69dfce12d9dadb52129915349a998f0234fd",
+    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "trackers/csv/magic-shops/events.csv": "da8fba939bda20a38803f8722a1460139f897b51",
+    "trackers/csv/magic-shops/restock-candidates.csv": "b8addb036484432a00af18cf78a2ab69d04af3ec",
+    "trackers/csv/magic-shops/rules.csv": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
+    "trackers/csv/magic-shops/v-design-references.csv": "1a25be6b55321d2546e1a44da8a753bc689f20e0"
+  },
+  "checks": [
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "automation.sync_validate",
+        "--scope",
+        "shops",
+        "--phase",
+        "final"
+      ],
+      "exit_code": 0,
+      "output_sha256": "132349703b41f46167dd9c14c8656ce7909b05f9a2d8f5184021362a40883eb0"
+    }
+  ],
+  "scope": "automated checks only; no gameplay advancement or full semantic audit"
+}
