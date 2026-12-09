@@ -5,7 +5,7 @@ import json
 import unittest
 import urllib.parse
 import urllib.error
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from automation import campaign_jobs as jobs
 
@@ -48,10 +48,11 @@ class FakeAPI:
                 raise http_error(422)
             self.refs[branch] = data["sha"]
             return {}
-        if method == "GET" and path.startswith("compare/main..."):
-            branch = urllib.parse.unquote(path.split("...", 1)[1])
-            base = self.commits[self.head("main")]
-            target = self.commits[self.head(branch)]
+        if method == "GET" and path.startswith("compare/"):
+            left, right = path.removeprefix("compare/").split("...", 1)
+            branch = urllib.parse.unquote(right)
+            base = self.commits[self.refs.get(left, left)]
+            target = self.commits[self.refs.get(branch, branch)]
             return {"files": [{"filename": p} for p in sorted(target) if target[p] != base.get(p)]}
         if method == "GET" and path.startswith("pulls?"):
             q = urllib.parse.parse_qs(path.split("?", 1)[1])
@@ -64,8 +65,14 @@ class FakeAPI:
             return copy.deepcopy(rows)
         if method == "POST" and path == "pulls":
             pr = {"number": len(self.prs) + 1, "title": data["title"], "state": "open", "draft": True,
-                  "head": {"ref": data["head"]}, "base": {"ref": data["base"]}, "html_url": "https://github.com/test/pr"}
+                  "head": {"ref": data["head"], "sha": self.head(data["head"]), "repo": {"full_name": self.repo}},
+                  "base": {"ref": data["base"], "repo": {"full_name": self.repo}},
+                  "created_at": "2026-12-08T15:07:00Z", "html_url": "https://github.com/test/pr"}
             self.prs.append(pr)
+            return copy.deepcopy(pr)
+        if method == "PATCH" and path.startswith("pulls/"):
+            pr = self.prs[int(path.split("/")[1]) - 1]
+            pr.update(data)
             return copy.deepcopy(pr)
         raise AssertionError((method, path))
 
@@ -143,6 +150,75 @@ class JobsTest(unittest.TestCase):
         jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=self.now)
         self.api.prs[-1]["state"]="closed"
         self.assertEqual(jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=self.now)["status"],"blocked_closed_without_result")
+        self.assertEqual(len(self.api.prs),2)
+
+    def test_delivery_timeout_fences_and_retries_once(self):
+        self.smoke()
+        rid = "JOB-MANUAL-QUESTS-MISSED"
+        jobs.queue(self.api, self.cfg, "quests", rid, "manual", now=self.now)
+        self.assertIsNone(jobs.delivery_watchdog(self.api, self.cfg, self.now + timedelta(minutes=119)))
+        later = self.now + timedelta(hours=2)
+        outcome = jobs.delivery_watchdog(self.api, self.cfg, later)
+        self.assertEqual(outcome["status"], "dispatched_not_completed")
+        retry = outcome["request_id"]
+        original, _ = jobs.load(self.api, jobs.result_path(rid))
+        self.assertEqual(original["status"], "blocked")
+        self.assertFalse(original["verified"])
+        self.assertEqual(original["retry_request_id"], retry)
+        self.assertEqual(self.api.prs[1]["state"], "closed")
+        req, _ = jobs.load(self.api, jobs.request_path(retry))
+        self.assertEqual(req["retry_of"], rid)
+        self.assertEqual(jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=later)["status"],"terminal")
+        self.api.prs[-1]["created_at"] = later.isoformat()
+        self.assertIsNone(jobs.delivery_watchdog(self.api, self.cfg, later + timedelta(minutes=119)))
+        exhausted = jobs.delivery_watchdog(self.api,self.cfg,later + timedelta(hours=2))
+        self.assertEqual(exhausted["status"], "blocked_delivery_timeout")
+        self.assertIsNone(exhausted["retry_request_id"])
+        self.assertEqual(len(self.api.prs),3)
+        self.assertEqual(jobs.queue(self.api,self.cfg,"shops","JOB-MANUAL-NEXT","manual",now=later)["status"],"dispatched_not_completed")
+
+    def test_claimed_or_concurrent_work_is_never_retried(self):
+        self.smoke()
+        rid = "JOB-MANUAL-QUESTS-CLAIMED"
+        jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=self.now)
+        receipt = {"status":"running","claim_expires_at":(self.now + timedelta(minutes=30)).isoformat()}
+        self.api.write("main",self.api.head("main"),{jobs.result_path(rid):jobs.dumps(receipt)},"claim")
+        outcome = jobs.delivery_watchdog(self.api,self.cfg,self.now + timedelta(hours=3))
+        self.assertEqual(outcome["status"],"blocked_expired_claim")
+        self.assertEqual(jobs.load(self.api,jobs.result_path(rid))[0],receipt)
+        self.assertEqual(len(self.api.prs),2)
+
+    def test_concurrent_claim_fails_fence(self):
+        self.smoke()
+        rid = "JOB-MANUAL-QUESTS-RACE"
+        jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=self.now)
+        write = self.api.write
+        def racing_write(branch, expected, files, message):
+            if message.startswith("Fence unclaimed"):
+                write("main",self.api.head("main"),{jobs.result_path(rid):jobs.dumps({"status":"running"})},"claim wins")
+            return write(branch,expected,files,message)
+        self.api.write = racing_write
+        with self.assertRaises(RuntimeError):
+            jobs.delivery_watchdog(self.api,self.cfg,self.now + timedelta(hours=3))
+        self.assertEqual(jobs.load(self.api,jobs.result_path(rid))[0]["status"],"running")
+        self.assertEqual(len(self.api.prs),2)
+
+    def test_delivery_changed_pins_do_not_auto_retry(self):
+        self.smoke()
+        rid = "JOB-MANUAL-QUESTS-STALE"
+        jobs.queue(self.api,self.cfg,"quests",rid,"manual",now=self.now)
+        self.api.write("main",self.api.head("main"),{jobs.definition("quests"):"new instructions"},"changed")
+        # Fake compare models a two-dot diff; real GitHub three-dot compare
+        # ignores unrelated changes on main after the original branch point.
+        call = self.api.call
+        def compare(method,path,data=None):
+            if method == "GET" and path.startswith("compare/"):
+                return {"files":[{"filename":f"{jobs.ROOT}/transport/{rid}.json"}]}
+            return call(method,path,data)
+        self.api.call = compare
+        outcome = jobs.delivery_watchdog(self.api,self.cfg,self.now + timedelta(hours=3))
+        self.assertEqual(outcome["status"],"blocked_delivery_timeout")
+        self.assertIsNone(outcome["retry_request_id"])
         self.assertEqual(len(self.api.prs),2)
 
 if __name__ == "__main__":

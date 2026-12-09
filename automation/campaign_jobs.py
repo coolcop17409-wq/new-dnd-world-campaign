@@ -1,13 +1,14 @@
 """Trusted-main scheduler and PR transport. No AI execution or campaign owner writes."""
 from __future__ import annotations
 import base64
+import hashlib
 import importlib.util
 import json
 import os
 import re
 import urllib.error
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from automation.instance_jobs import route as instance_route
@@ -19,6 +20,7 @@ TERMINAL = {"complete", "no_change", "blocked", "partial"}
 ID = re.compile(r"JOB-(?:SCHEDULED|MANUAL|SMOKE)-[A-Z0-9-]{1,96}\Z")
 PREFIX = "[CAMPAIGN-REPAIR] JOB "
 REPORT = Path("reports/campaign-job-dispatch.json")
+DELIVERY_TIMEOUT = timedelta(hours=2)
 spec = importlib.util.spec_from_file_location("campaign_job_api", Path(__file__).parent / "handoffs/sync-repair/collect.py")
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
@@ -257,6 +259,121 @@ def pending_commands(api):
         value, _ = load(api, f"{ROOT}/commands/{name}")
         yield rid, value
 
+def delivery_watchdog(api, cfg, now):
+    """Fence a demonstrably unclaimed transport before one bounded re-delivery.
+    Never retry a claimed, uncertain, completed, or partial specialist effect.
+    The immutable request plus result absence are checked at the same main head.
+    """
+    for pr in all_open_jobs(api):
+        title = pr.get("title", "")
+        if not title.startswith(PREFIX):
+            raise ValueError("unexpected job namespace PR")
+        rid = title[len(PREFIX):]
+        path = request_path(rid)
+        receipt, _ = load(api, result_path(rid))
+        if receipt:
+            if receipt.get("status") in TERMINAL:
+                continue
+            if receipt.get("status") == "running":
+                expiry = receipt.get("claim_expires_at")
+                if expiry and datetime.fromisoformat(expiry.replace("Z", "+00:00")) <= now:
+                    return {"status": "blocked_expired_claim", "request_id": rid,
+                            "pr_number": pr["number"], "reason": "prior effects require independent reconciliation; never auto-retry"}
+            continue
+        opened = pr.get("created_at")
+        if not opened:
+            raise ValueError("transport lacks creation timestamp")
+        if now - datetime.fromisoformat(opened.replace("Z", "+00:00")) < DELIVERY_TIMEOUT:
+            continue
+        branch = "campaign-job/" + rid.lower()
+        head = pr.get("head", {})
+        base_ref = pr.get("base", {})
+        if (pr.get("state") != "open" or pr.get("draft") is not True
+                or head.get("ref") != branch or base_ref.get("ref") != "main"
+                or (head.get("repo") or {}).get("full_name") != api.repo
+                or (base_ref.get("repo") or {}).get("full_name") != api.repo):
+            raise ValueError("untrusted stale job transport; inspect manually")
+        if find_transport(api, rid)["number"] != pr["number"]:
+            raise ValueError("ambiguous stale job transport")
+        snapshot = api.head("main")
+        req, req_sha = load(api, path, snapshot)
+        receipt, _ = load(api, result_path(rid), snapshot)
+        if receipt is not None:
+            # A worker won the claim race. Leave the request untouched.
+            continue
+        if (not req or req.get("schema_version") != 1 or req.get("request_id") != rid
+                or req.get("advances_gameplay") is not False
+                or req.get("mode") not in {"scheduled", "manual", "smoke"}):
+            raise ValueError("invalid stale request")
+        lane = req.get("lane")
+        if lane == "smoke":
+            return {"status": "blocked_smoke_delivery", "request_id": rid, "pr_number": pr["number"]}
+        if lane not in LANES or req.get("mode") == "smoke" or req.get("definition_path") != definition(lane):
+            raise ValueError("invalid stale job lane or definition")
+        marker_path = f"{ROOT}/transport/{rid}.json"
+        marker, _ = load(api, marker_path, head["sha"])
+        if marker != {"schema_version": 1, "request_id": rid, "request_sha": req_sha, "request_path": path}:
+            raise ValueError("stale transport marker mismatch")
+        comparison = api.call("GET", "compare/" + snapshot + "..." + head["sha"])
+        if [f["filename"] for f in comparison.get("files", [])] != [marker_path]:
+            raise ValueError("unexpected stale transport changes")
+        pinned_cfg, _ = load(api, f"{ROOT}/config.json", snapshot)
+        if pinned_cfg != cfg:
+            raise ValueError("configuration changed during delivery recovery")
+        pins_ok = api.get_file(definition(lane), snapshot)["sha"] == req.get("definition_sha")
+        if cfg.get("instance_registry"):
+            registry, registry_pin = load(api, cfg["instance_registry"], snapshot)
+            route = instance_route(registry, cfg["campaign_id"], lane, lambda p: load(api, p, snapshot))
+            route["registry_blob"] = registry_pin
+            pins_ok = pins_ok and req.get("instance_route") == route
+        retry = ("JOB-MANUAL-DELIVERY-RETRY-" + hashlib.sha256(rid.encode()).hexdigest()[:24].upper()
+                 if req.get("retry_of") is None and pins_ok and cfg["jobs"][lane]["enabled"]
+                 and activated(api, cfg) else None)
+        # Terminal fence is not a worker completion receipt. The only automatic
+        # retry is a fresh transport for a request that never acquired a claim.
+        result = {"schema_version": 1, "request_id": rid, "lane": lane, "mode": req["mode"],
+                  "pr_number": pr["number"], "request_sha": req_sha, "status": "blocked",
+                  "verified": False, "advances_gameplay": False, "completed_at": now.isoformat(),
+                  "delivery_status": "unclaimed_timeout", "source_commit": snapshot,
+                  "summary": "Delivery timed out without a durable worker claim; no specialist execution certified.",
+                  "blocker": "No central claim or result after two hours. Underlying delivery cause unknown.",
+                  "next_trigger": retry or "Inspect delivery or changed pins; explicit resume only.",
+                  "retry_request_id": retry, "phase_commits": {}, "commands": [],
+                  "owner_refs": [], "changed_owner_paths": []}
+        files = {result_path(rid): dumps(result)}
+        if retry:
+            cmd_path = f"{ROOT}/commands/{retry}.json"
+            command_doc = {"schema_version": 1, "id": retry, "lane": lane,
+                           "retry_of": rid, "advances_gameplay": False}
+            old_cmd, _ = load(api, cmd_path, snapshot)
+            if old_cmd is not None and old_cmd != command_doc:
+                raise ValueError("delivery retry command collision")
+            files[cmd_path] = dumps(command_doc)
+        # Expected main head, non-forced update: a concurrent claim or config
+        # change wins or fails this write. Never overwrite it from stale reads.
+        commit = api.write("main", snapshot, files, f"Fence unclaimed campaign delivery {rid}")
+        actual, _ = load(api, result_path(rid), commit)
+        if actual != result:
+            raise ValueError("delivery fence readback mismatch")
+        if retry and load(api, cmd_path, commit)[0] != command_doc:
+            raise ValueError("delivery retry command readback mismatch")
+        close_error = None
+        try:
+            api.call("PATCH", f"pulls/{pr['number']}", {"state": "closed",
+                     "body": "Unclaimed delivery timed out; fenced on main. Never merge or reopen. "
+                             + f"Result: {result_path(rid)}. Retry: {retry or 'explicit review required'}."})
+        except Exception as exc:
+            # Terminal fence remains valid; the original PR cannot block again.
+            close_error = f"HTTP {exc.code}" if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
+        recovery = {"request_id": rid, "pr_number": pr["number"], "fence_commit": commit,
+                    "retry_request_id": retry, "transport_close_error": close_error}
+        if retry:
+            outcome = queue(api, cfg, lane, retry, "manual", rid, now)
+            outcome["delivery_recovery"] = recovery
+            return outcome
+        return {"status": "blocked_delivery_timeout", **recovery}
+    return None
+
 def dispatch(api, event_name, event, now):
     cfg, _ = config(api)
     if event_name == "workflow_dispatch":
@@ -269,7 +386,11 @@ def dispatch(api, event_name, event, now):
         lane, retry = command(value, rid, cfg)
         # Persist a manual command so transient busy/gated dispatch can resume on the scheduler.
         stable_create(api, f"{ROOT}/commands/{rid}.json", value, f"Register manual campaign job {rid}")
-        return queue(api, cfg, lane, rid, "smoke" if lane == "smoke" else "manual", retry, now)
+        recovery = delivery_watchdog(api, cfg, now)
+        return recovery or queue(api, cfg, lane, rid, "smoke" if lane == "smoke" else "manual", retry, now)
+    recovery = delivery_watchdog(api, cfg, now)
+    if recovery:
+        return recovery
     # Process a pending manual/smoke command before daily work. A durable command remains until a terminal result.
     for rid, value in pending_commands(api):
         lane, retry = command(value, rid, cfg)
