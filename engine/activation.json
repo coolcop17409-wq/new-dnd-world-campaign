@@ -1,39 +1,9 @@
 {
-  "schema_version": 1,
-  "mode": "shadow",
-  "authority": "legacy_github_owners_and_immutable_chunks",
+  "schema_version": 2,
+  "mode": "fixture",
+  "entrypoint": "campaigns/valenthia/live/current.json",
   "baseline_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
-  "baseline_source_commit": "dd63de1c391cd9db220fd6f72ba3b192ead99eb0",
-  "entrypoint": "campaigns/valenthia/live/head.json",
+  "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "new_event_writes_on_main": false,
-  "activation_gates": {
-    "baseline_verified": true,
-    "synthetic_unit_tests_passed": true,
-    "isolated_atomic_transaction_verified": true,
-    "source_index_valid": true,
-    "actual_main_turn_adapter_verified": false,
-    "complete_typed_domain_state": false,
-    "rule_parity": false,
-    "full_legacy_event_migration_or_verified_cutoff_and_downstream_consumer_parity": false,
-    "job_and_writer_cutover": false,
-    "rollback_drill_on_full_state": true,
-    "isolated_connector_adapter_verified": true
-  },
-  "note": "Live helpers are optional, source-checked arithmetic/context only. Legacy owner/chunk writer remains sole authority. No main v2 event write or synthetic play. Full rule parity, typed state coverage, real accepted main transaction and all five writer/consumer integrations remain unverified.",
-  "latest_verified_runtime_tests": 145,
-  "latest_verified_workflow_run": 48190643067,
-  "latest_verified_owner_bridge_tests": 8,
-  "latest_verified_legacy_tests": 205,
-  "latest_verified_code_commit": "04c9a560247432a9bda6862ef4492e7972fe3629",
-  "read_only_live_helpers_allowed": true,
-  "rollback_scope": "Isolated synthetic copy of all 65 actual baseline domain shards; no real campaign rollback.",
-  "production_candidate": {
-    "entrypoint": "campaigns/valenthia/live/current.json",
-    "history": "campaigns/valenthia/live/history-index.json",
-    "compiler_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
-    "workflow_run": 48193303533,
-    "sha256": "2090e7a4c7838f81aca8a2c975c0481f5e0ae708ef6f9e1331c0bdf3d9dc375e",
-    "history_sha256": "5a7bfe75f2200f90524aa8577cbdd2d001929a6d823b774352fc599a7f3dddb1",
-    "status": "source_verified_not_activated"
-  }
+  "note": "SYNTHETIC TEST BRANCH ONLY; never merge."
 }
