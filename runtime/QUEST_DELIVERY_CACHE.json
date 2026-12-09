@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "d41e6e0ef0bb44670fcb73da439f19ba6e0cb402",
+    "source_commit": "68e24fac58bf84a2f50ccd2b380d0d3dca46803d",
     "pins": {
       "automation/quest_delivery.py": "f1982ad63c767d1bad91a2f80643b25fba676bf7",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
-      "prep/dm-only/quest-delivery/README.md": "cd11ea8b72902c4fd60f662ed247e8289f96d24a",
+      "prep/dm-only/quest-delivery/README.md": "ab798d81caf8b754ac9c1ebe66941fa4f1e83e4f",
       "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
       "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
       "prep/dm-only/quest-delivery/connections.csv": "aaee76c41da519280b62de4c5a14ee308e150aa3",
@@ -333,5 +333,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "733c2efe4b58ebf4153b560503cf72e5ed6ea2a9ecad9613e9bcdb48ec96ab50"
+  "digest": "1e32062244b882986a9a4d79d196c61e5dc419df8732e390f56b9826f8f8f838"
 }
