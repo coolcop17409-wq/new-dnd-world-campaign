@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=CITY-ATLAS-SEED-CHECK-20261209 | released_UTC=2026-12-09T21:47:19.560Z | recovery=engine/test-portability.mjs
+CAMPAIGN_WRITER | state=ACTIVE | token=CITY-ROUTING-CACHE-CHECK-20261209 | acquired_UTC=2026-12-09T21:48:36.752Z | expires_UTC=2026-12-09T22:00:36.752Z | scope=verify previously published regional cache at its reviewed revision | recovery=engine/verify-deployment.mjs
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
