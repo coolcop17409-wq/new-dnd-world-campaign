@@ -1,0 +1,12 @@
+{
+  "advances_gameplay": false,
+  "created_at": "2026-12-09T03:10:03.349056+00:00",
+  "definition_path": "automation/jobs/definitions/estates.md",
+  "definition_sha": "839be88d20ad5f2412e92fd4e9111d8fa97e0a9f",
+  "lane": "estates",
+  "mode": "manual",
+  "request_id": "JOB-MANUAL-V3-VERIFY-ESTATES-20261208-01",
+  "retry_of": null,
+  "schema_version": 1,
+  "source_commit": "c3098174866354d78f5c9850a8742b3ddc1b3423"
+}
