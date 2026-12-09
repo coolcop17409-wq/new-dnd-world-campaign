@@ -11,13 +11,15 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
-**Edition 71 · Major city maps · December 9, 2026.** The atlas includes 34 settlements, 401 districts, 595 location records and 568 landmark pins. It covers the 32 settlements in the city brief plus Dunwall and Caer Veylan, the occupied lower Dornal port and the western Veyran regional city. The original Orsaven plate retains all 24 districts, 96 locations and 87 pins. The regional register retains all 329 entries and its Day 454 review coverage.
+**Edition 72 · Great Wyrm prisons · December 9, 2026.** The atlas includes 34 settlements, 402 districts and outlying precincts, 600 location records and 573 landmark pins. Each custodial city has a **Wyrm prison** layer and a **Locate prison** button. Ashcrown, Stormhold, Thornveil and Blackweir show the prison compounds on their city plans. Frostbound shows Iskora’s remote prison in a separate mountain inset. The same seals and outlines appear in the downloadable overlays. The five captive identities follow the [custodial states reference](../world/politics/dragonborn-vathrune.md).
+
+The major city collection was introduced in edition 71. It covers the 32 settlements in the city brief plus Dunwall and Caer Veylan, the occupied lower Dornal port and the western Veyran regional city. The original Orsaven plate retains all 24 districts, 96 locations and 87 pins. The regional register retains all 329 entries and its Day 454 review coverage.
 
 Open a city from the world register or the city picker. The city view supports independent artwork, boundaries, district names, pins, location names and public institution markers. The city register distinguishes established names from new cartographic designs. Each plan has an illustrative street layout and an unsurveyed scale. An entry without a known street-level position can still be found in the gazetteer.
 
 [Download all city maps and transparent overlays](https://chatgpt.com/library?file_id=libfile_0a4501de30dc81919ffecee24643c03e&account_id=personal) · [City register and release metadata](../content/atlas-index.json) · [City-specific JSON records](../content/city-maps/) · [Publication procedure](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas)
 
-The verified standalone master has SHA-256 `b22728ebc007767337e2d8bd5d63649e672b53a76ebc031e466f065f9e43c253`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
+The verified standalone master has SHA-256 `9b2b943c2d2def095886d08b10c6981a0af9701361d37c878d0aac3f43d02dcd`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
 
 ### Earlier Orsaven edition
 

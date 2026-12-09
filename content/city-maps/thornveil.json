@@ -6,7 +6,7 @@
   "region": "Namarra",
   "parent_world_name": "Thornveil",
   "summary": "Thornveil occupies a watered pocket between wooded ridges and the southwest coast. Sea cargo comes up through the old market, while correspondence and visiting delegations move between enclosed hillside courts.",
-  "edition": "CITY-PLATES-20261209-001",
+  "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
     "height": 1024,
@@ -24,7 +24,8 @@
   "provenance": {
     "geography_source": "world/politics/geography-seats.md",
     "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
-    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
   },
   "districts": [
     {
@@ -590,7 +591,7 @@
     {
       "id": "ridge-enclosure",
       "name": "Ridge Enclosure",
-      "description": "A masonry compound overlooks a wooded approach outside the crowded town. Only the exterior is mapped.",
+      "description": "A masonry compound overlooks a wooded approach outside the crowded town. Only the exterior is mapped. This precinct holds Sythrava, the Whispering Queen.",
       "polygon": [
         [
           1342,
@@ -631,8 +632,8 @@
         1420,
         85
       ],
-      "kind": "Residential",
-      "color": "#69814f",
+      "kind": "Prison precinct",
+      "color": "#285737",
       "map_origin": "design"
     }
   ],
@@ -906,6 +907,81 @@
       "public_institution": false,
       "placement": "Illustrative position on this plan.",
       "world_name": null
+    },
+    {
+      "id": "sythrava-prison",
+      "name": "Sythrava’s Prison",
+      "district": "ridge-enclosure",
+      "zone": "ridge-enclosure",
+      "xy": [
+        1397,
+        91
+      ],
+      "category": "Great Wyrm prison",
+      "description": "The walled compound above the northeastern treeline holds Sythrava. The ridge road ends at Ridge Gate. Within those walls the custodians maintain the confinement of the wyrm who once sought shelter under terms it expected to dictate.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Sythrava, The Whispering Queen",
+        "the green wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#285737",
+      "public_institution": false,
+      "placement": "The seal marks the prison compound. The hatched outline follows its mapped exterior.",
+      "world_name": null
     }
-  ]
+  ],
+  "wyrm_prison": {
+    "location": "sythrava-prison",
+    "zone": "ridge-enclosure",
+    "captive": "Sythrava",
+    "epithet": "The Whispering Queen",
+    "chromatic": "Green",
+    "display": "city-precinct",
+    "ward_label": "Ridge Enclosure",
+    "exterior": [
+      [
+        1342,
+        44
+      ],
+      [
+        1395,
+        23
+      ],
+      [
+        1484,
+        42
+      ],
+      [
+        1507,
+        76
+      ],
+      [
+        1475,
+        132
+      ],
+      [
+        1413,
+        142
+      ],
+      [
+        1353,
+        114
+      ],
+      [
+        1324,
+        79
+      ]
+    ],
+    "card": [
+      965,
+      16,
+      387,
+      99
+    ],
+    "ink": "#285737",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
 }

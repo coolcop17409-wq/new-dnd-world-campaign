@@ -3,19 +3,19 @@
   "mode": "source_locator_index",
   "master": {
     "library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
-    "sha256": "b22728ebc007767337e2d8bd5d63649e672b53a76ebc031e466f065f9e43c253",
+    "sha256": "9b2b943c2d2def095886d08b10c6981a0af9701361d37c878d0aac3f43d02dcd",
     "review": "ATLAS-D454-GREYREACH-THORNMERE-ILVARAN-001",
     "coverage_day": 454,
     "exact_names_sha256": "1911169204bd5467d12d1a020b8af665eaa9ea2b299dbc4eb502632977d9bf72",
     "exact_names_fnv32": "7aefe821",
     "source": "assets/README.md",
-    "edition": 71,
+    "edition": 72,
     "site": {
       "project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
       "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
-      "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_77c5119e4b08819197a9c8e7d2169363",
-      "source_commit": "5ed6329bc25787676e4b1ec935bdf39426fa22a7",
-      "deployment_id": "appgdep_6b19a79a28648191a7319a8b21caafb2"
+      "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_19719b8953dc8191ae1ee758002b559c",
+      "source_commit": "6f2c290ff0e2b78f9a0e7ce6ccef185e4e8ee8f8",
+      "deployment_id": "appgdep_6b19ab13e35081919d8773ecb1196d43"
     },
     "city_maps": {
       "orsaven": {
@@ -42,14 +42,20 @@
       },
       "ashcrown": {
         "source": "city-plates",
-        "edition": "CITY-PLATES-20261209-001",
+        "edition": "WYRM-PRISONS-20261209-001",
         "districts": 13,
-        "locations": 18,
-        "pins": 18,
+        "locations": 19,
+        "pins": 19,
         "world_entry": "Ashcrown",
         "data_path": "content/city-maps/ashcrown.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=ashcrown",
-        "base_image_sha256": "dffde1b91c8d30c4201d701722881111e19afe157aac2c9323f193af7b5eed04"
+        "base_image_sha256": "dffde1b91c8d30c4201d701722881111e19afe157aac2c9323f193af7b5eed04",
+        "wyrm_prison": {
+          "captive": "Varkhaz",
+          "location": "varkhaz-prison",
+          "zone": "crown-wall",
+          "display": "city-precinct"
+        }
       },
       "bellhaven": {
         "source": "city-plates",
@@ -64,14 +70,20 @@
       },
       "blackweir": {
         "source": "city-plates",
-        "edition": "CITY-PLATES-20261209-001",
+        "edition": "WYRM-PRISONS-20261209-001",
         "districts": 13,
-        "locations": 18,
-        "pins": 17,
+        "locations": 19,
+        "pins": 18,
         "world_entry": "Blackweir",
         "data_path": "content/city-maps/blackweir.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=blackweir",
-        "base_image_sha256": "444448ee5f4db56ca6b2b4d4ac56181074980047eeff5ecc018b1015f37252d1"
+        "base_image_sha256": "444448ee5f4db56ca6b2b4d4ac56181074980047eeff5ecc018b1015f37252d1",
+        "wyrm_prison": {
+          "captive": "Mordrath",
+          "location": "mordrath-prison",
+          "zone": "outer-works",
+          "display": "city-precinct"
+        }
       },
       "caer-veylan": {
         "source": "city-plates",
@@ -141,14 +153,20 @@
       },
       "frostbound": {
         "source": "city-plates",
-        "edition": "CITY-PLATES-20261209-001",
-        "districts": 11,
-        "locations": 15,
-        "pins": 15,
+        "edition": "WYRM-PRISONS-20261209-001",
+        "districts": 12,
+        "locations": 16,
+        "pins": 16,
         "world_entry": "Frostbound",
         "data_path": "content/city-maps/frostbound.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=frostbound",
-        "base_image_sha256": "3dc7c6d5cf5471dc6a076e9cece634b92e6d064c81762f203c36bbd9120b07a1"
+        "base_image_sha256": "3dc7c6d5cf5471dc6a076e9cece634b92e6d064c81762f203c36bbd9120b07a1",
+        "wyrm_prison": {
+          "captive": "Iskora",
+          "location": "iskora-prison",
+          "zone": "outlying-mountains",
+          "display": "regional-inset"
+        }
       },
       "gorvath": {
         "source": "city-plates",
@@ -295,14 +313,20 @@
       },
       "stormhold": {
         "source": "city-plates",
-        "edition": "CITY-PLATES-20261209-001",
+        "edition": "WYRM-PRISONS-20261209-001",
         "districts": 11,
-        "locations": 15,
-        "pins": 15,
+        "locations": 16,
+        "pins": 16,
         "world_entry": "Stormhold",
         "data_path": "content/city-maps/stormhold.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=stormhold",
-        "base_image_sha256": "13882905d2b4988f686c1d075f663e75236b6f76751742d7eb713a4ebc52c7b6"
+        "base_image_sha256": "13882905d2b4988f686c1d075f663e75236b6f76751742d7eb713a4ebc52c7b6",
+        "wyrm_prison": {
+          "captive": "Azrakan",
+          "location": "azrakan-prison",
+          "zone": "outer-rock",
+          "display": "city-precinct"
+        }
       },
       "talaris": {
         "source": "city-plates",
@@ -328,14 +352,20 @@
       },
       "thornveil": {
         "source": "city-plates",
-        "edition": "CITY-PLATES-20261209-001",
+        "edition": "WYRM-PRISONS-20261209-001",
         "districts": 11,
-        "locations": 15,
-        "pins": 15,
+        "locations": 16,
+        "pins": 16,
         "world_entry": "Thornveil",
         "data_path": "content/city-maps/thornveil.json",
         "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?city=thornveil",
-        "base_image_sha256": "d4834ff51f692591fac92be6b3026794e93a79cb7d55a3a41a7647c67f11f565"
+        "base_image_sha256": "d4834ff51f692591fac92be6b3026794e93a79cb7d55a3a41a7647c67f11f565",
+        "wyrm_prison": {
+          "captive": "Sythrava",
+          "location": "sythrava-prison",
+          "zone": "ridge-enclosure",
+          "display": "city-precinct"
+        }
       },
       "vathrune": {
         "source": "city-plates",
@@ -396,7 +426,7 @@
     "city_edition": "CITY-PLATES-20261209-001",
     "city_asset_pack": {
       "library_id": "libfile_0a4501de30dc81919ffecee24643c03e",
-      "sha256": "e7c9ce86d5a232f59e9163783311f105eedc7071bf7b24057f6eef4e622a0222"
+      "sha256": "cda680663019c464f892972d792631274200eaf1384b27d31c7abbc4c3f0d150"
     }
   },
   "entries": {

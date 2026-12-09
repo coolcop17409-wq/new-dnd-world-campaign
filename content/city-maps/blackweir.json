@@ -6,7 +6,7 @@
   "region": "Broken Isles",
   "parent_world_name": "Blackweir",
   "summary": "Stone, timber and shipping meet in the lee of a jagged island. From the quarry benches to the covered slipways, Blackweir’s trades depend on careful grading, good pilots and roads that survive the salt.",
-  "edition": "CITY-PLATES-20261209-001",
+  "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
     "height": 1024,
@@ -24,7 +24,8 @@
   "provenance": {
     "geography_source": "world/politics/geography-seats.md",
     "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
-    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
   },
   "districts": [
     {
@@ -887,7 +888,7 @@
     {
       "id": "outer-works",
       "name": "Outer Works",
-      "description": "A single roofed enclosure stands on an outer reef. Public cartography shows its walls and approach.",
+      "description": "A single roofed enclosure stands on an outer reef. Public cartography shows its walls and approach. This precinct holds Mordrath, the Hollow Maw.",
       "polygon": [
         [
           1224,
@@ -939,8 +940,8 @@
         1316,
         792
       ],
-      "kind": "Residential",
-      "color": "#69814f",
+      "kind": "Prison precinct",
+      "color": "#43384e",
       "map_origin": "design"
     }
   ],
@@ -1264,6 +1265,93 @@
       "public_institution": false,
       "world_name": "Blackweir reefs",
       "regional_note": "A serious shipwreck hazard where the relevant southward Greyreach current bears toward Blackweir. No exact reef extent, safe channel or regional coordinate is established."
+    },
+    {
+      "id": "mordrath-prison",
+      "name": "Mordrath’s Prison",
+      "district": "outer-works",
+      "zone": "outer-works",
+      "xy": [
+        1318,
+        795
+      ],
+      "category": "Great Wyrm prison",
+      "description": "The roofed stone enclosure on the southeastern reef holds Mordrath. The Outer Portal faces back toward the harbor. The reef and the costly containment works have kept the Hollow Maw apart from the settlements it once devastated.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Mordrath, The Hollow Maw",
+        "the black wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#43384e",
+      "public_institution": false,
+      "placement": "The seal marks the prison compound. The hatched outline follows its mapped exterior.",
+      "world_name": null
     }
-  ]
+  ],
+  "wyrm_prison": {
+    "location": "mordrath-prison",
+    "zone": "outer-works",
+    "captive": "Mordrath",
+    "epithet": "The Hollow Maw",
+    "chromatic": "Black",
+    "display": "city-precinct",
+    "ward_label": "Outer Works",
+    "exterior": [
+      [
+        1224,
+        731
+      ],
+      [
+        1269,
+        706
+      ],
+      [
+        1339,
+        702
+      ],
+      [
+        1387,
+        722
+      ],
+      [
+        1428,
+        763
+      ],
+      [
+        1432,
+        825
+      ],
+      [
+        1390,
+        871
+      ],
+      [
+        1312,
+        891
+      ],
+      [
+        1226,
+        864
+      ],
+      [
+        1190,
+        816
+      ],
+      [
+        1189,
+        770
+      ]
+    ],
+    "card": [
+      1138,
+      896,
+      340,
+      99
+    ],
+    "ink": "#43384e",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
 }

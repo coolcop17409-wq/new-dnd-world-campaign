@@ -6,7 +6,7 @@
   "region": "Arden",
   "parent_world_name": "Ashcrown",
   "summary": "Valley farms support a walled capital beneath the old stronghold on Arden’s southern peninsula. Its public courts commemorate liberation, while engineers, supply houses and outlying households keep the city working.",
-  "edition": "CITY-PLATES-20261209-001",
+  "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
     "height": 1024,
@@ -24,13 +24,14 @@
   "provenance": {
     "geography_source": "world/politics/geography-seats.md",
     "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
-    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
   },
   "districts": [
     {
       "id": "crown-wall",
       "name": "Crown Wall",
-      "description": "The towering outer masonry at the northern edge belongs to the old fortified seat. Only the public-facing extent is drawn.",
+      "description": "The towering outer masonry at the northern edge belongs to the old fortified seat. Only the public-facing extent is drawn. This precinct holds Varkhaz, the Crownfire.",
       "polygon": [
         [
           332,
@@ -126,8 +127,8 @@
         905,
         55
       ],
-      "kind": "Residential",
-      "color": "#69814f",
+      "kind": "Prison precinct",
+      "color": "#762f26",
       "map_origin": "design"
     },
     {
@@ -1231,6 +1232,137 @@
       "public_institution": false,
       "placement": "Illustrative position on this plan.",
       "world_name": null
+    },
+    {
+      "id": "varkhaz-prison",
+      "name": "Varkhaz’s Prison",
+      "district": "crown-wall",
+      "zone": "crown-wall",
+      "xy": [
+        790,
+        52
+      ],
+      "category": "Great Wyrm prison",
+      "description": "The northern Crown Wall encloses the fortified seat from which Varkhaz once ruled. After the wyrm helped slay Tiamat, the rebels took the stronghold and imprisoned their wounded sovereign there. The Closed Portal faces the city.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Varkhaz, The Crownfire",
+        "the red wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#762f26",
+      "public_institution": false,
+      "placement": "The seal marks the prison compound. The hatched outline follows its mapped exterior.",
+      "world_name": null
     }
-  ]
+  ],
+  "wyrm_prison": {
+    "location": "varkhaz-prison",
+    "zone": "crown-wall",
+    "captive": "Varkhaz",
+    "epithet": "The Crownfire",
+    "chromatic": "Red",
+    "display": "city-precinct",
+    "ward_label": "Crown Wall",
+    "exterior": [
+      [
+        332,
+        87
+      ],
+      [
+        464,
+        70
+      ],
+      [
+        482,
+        22
+      ],
+      [
+        565,
+        31
+      ],
+      [
+        641,
+        17
+      ],
+      [
+        710,
+        25
+      ],
+      [
+        722,
+        7
+      ],
+      [
+        928,
+        4
+      ],
+      [
+        983,
+        34
+      ],
+      [
+        1084,
+        28
+      ],
+      [
+        1095,
+        77
+      ],
+      [
+        1207,
+        83
+      ],
+      [
+        1289,
+        55
+      ],
+      [
+        1322,
+        75
+      ],
+      [
+        1336,
+        114
+      ],
+      [
+        1138,
+        101
+      ],
+      [
+        1034,
+        108
+      ],
+      [
+        866,
+        109
+      ],
+      [
+        737,
+        101
+      ],
+      [
+        576,
+        106
+      ],
+      [
+        441,
+        106
+      ],
+      [
+        330,
+        122
+      ]
+    ],
+    "card": [
+      413,
+      13,
+      306,
+      99
+    ],
+    "ink": "#762f26",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
 }

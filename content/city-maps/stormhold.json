@@ -6,7 +6,7 @@
   "region": "Orath",
   "parent_world_name": "Stormhold",
   "summary": "Slate roofs climb from the sheltered island harbor to treaty courts on the cliff. The people who unload the ships, keep the agreements and supply the guards each have a different stake in the city.",
-  "edition": "CITY-PLATES-20261209-001",
+  "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
     "height": 1024,
@@ -24,13 +24,14 @@
   "provenance": {
     "geography_source": "world/politics/geography-seats.md",
     "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
-    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
   },
   "districts": [
     {
       "id": "outer-rock",
       "name": "Outer Rock",
-      "description": "A roofed stronghold occupies a separate western crag. Civilians reach the public boundary by a single bridge.",
+      "description": "A roofed stronghold occupies a separate western crag. Civilians reach the public boundary by a single bridge. This precinct holds Azrakan, the Thunder King.",
       "polygon": [
         [
           108,
@@ -74,8 +75,8 @@
         191,
         239
       ],
-      "kind": "Infrastructure",
-      "color": "#607d91",
+      "kind": "Prison precinct",
+      "color": "#204c71",
       "map_origin": "design"
     },
     {
@@ -938,6 +939,85 @@
       "public_institution": false,
       "placement": "Illustrative position on this plan.",
       "world_name": null
+    },
+    {
+      "id": "azrakan-prison",
+      "name": "Azrakan’s Prison",
+      "district": "outer-rock",
+      "zone": "outer-rock",
+      "xy": [
+        206,
+        221
+      ],
+      "category": "Great Wyrm prison",
+      "description": "Azrakan is held on Outer Rock, the fortified crag west of the city. From the bridge, visitors can see Rockhead Gate and the roofs of the stronghold. The custodians still negotiate limited concessions with the captive.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Azrakan, The Thunder King",
+        "the blue wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#204c71",
+      "public_institution": false,
+      "placement": "The seal marks the prison compound. The hatched outline follows its mapped exterior.",
+      "world_name": null
     }
-  ]
+  ],
+  "wyrm_prison": {
+    "location": "azrakan-prison",
+    "zone": "outer-rock",
+    "captive": "Azrakan",
+    "epithet": "The Thunder King",
+    "chromatic": "Blue",
+    "display": "city-precinct",
+    "ward_label": "Outer Rock",
+    "exterior": [
+      [
+        108,
+        165
+      ],
+      [
+        183,
+        142
+      ],
+      [
+        261,
+        169
+      ],
+      [
+        316,
+        225
+      ],
+      [
+        304,
+        289
+      ],
+      [
+        280,
+        310
+      ],
+      [
+        183,
+        346
+      ],
+      [
+        120,
+        339
+      ],
+      [
+        97,
+        300
+      ]
+    ],
+    "card": [
+      22,
+      18,
+      338,
+      99
+    ],
+    "ink": "#204c71",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
 }

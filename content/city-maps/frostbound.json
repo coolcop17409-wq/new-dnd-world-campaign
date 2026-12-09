@@ -6,7 +6,7 @@
   "region": "Arden",
   "parent_world_name": "Frostbound",
   "summary": "A steep-sided valley on northwestern Arden shelters Frostbound. Closely packed houses climb away from a lower gate where grain, timber and fodder can still move when the high tracks disappear under snow.",
-  "edition": "CITY-PLATES-20261209-001",
+  "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
     "height": 1024,
@@ -24,7 +24,8 @@
   "provenance": {
     "geography_source": "world/politics/geography-seats.md",
     "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
-    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
   },
   "districts": [
     {
@@ -698,6 +699,17 @@
       "kind": "Residential",
       "color": "#69814f",
       "map_origin": "design"
+    },
+    {
+      "id": "outlying-mountains",
+      "name": "Outlying Mountains",
+      "description": "A regional locator represents the remote terrain that confines Iskora beyond the city. No route or distance has been surveyed.",
+      "kind": "Outlying precinct",
+      "polygon": null,
+      "anchor": null,
+      "map_origin": "design",
+      "status": "Regional inset",
+      "color": "#3f6167"
     }
   ],
   "locations": [
@@ -970,6 +982,97 @@
       "public_institution": false,
       "placement": "Illustrative position on this plan.",
       "world_name": null
+    },
+    {
+      "id": "iskora-prison",
+      "name": "Iskora’s Prison",
+      "district": "outlying-mountains",
+      "zone": "outlying-mountains",
+      "xy": [
+        86,
+        92
+      ],
+      "category": "Great Wyrm prison",
+      "description": "Several Frostbound houses tracked and captured Iskora after Tiamat fell. The Winter Fang is held in the remote mountains, where the terrain itself sustains confinement. Hunt Hall and the keepers’ muster hall lie in the city. The separate locator shows the outlying prison at its own scale.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Iskora, The Winter Fang",
+        "the white wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#3f6167",
+      "public_institution": false,
+      "placement": "Regional locator inset. The prison is off the city plan. Its bearing and distance from the city are unspecified.",
+      "world_name": null
     }
-  ]
+  ],
+  "wyrm_prison": {
+    "location": "iskora-prison",
+    "zone": "outlying-mountains",
+    "captive": "Iskora",
+    "epithet": "The Winter Fang",
+    "chromatic": "White",
+    "display": "regional-inset",
+    "ward_label": "Mountain prison · inset",
+    "exterior": [
+      [
+        48,
+        89
+      ],
+      [
+        60,
+        73
+      ],
+      [
+        67,
+        53
+      ],
+      [
+        83,
+        61
+      ],
+      [
+        96,
+        46
+      ],
+      [
+        116,
+        70
+      ],
+      [
+        126,
+        84
+      ],
+      [
+        122,
+        104
+      ],
+      [
+        98,
+        114
+      ],
+      [
+        75,
+        111
+      ],
+      [
+        55,
+        115
+      ],
+      [
+        44,
+        104
+      ]
+    ],
+    "card": [
+      18,
+      17,
+      470,
+      123
+    ],
+    "ink": "#3f6167",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
 }
