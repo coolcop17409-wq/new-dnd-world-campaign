@@ -6,6 +6,7 @@ import {fileURLToPath} from "node:url";
 const root=fileURLToPath(new URL("../",import.meta.url)),read=p=>readFileSync(resolve(root,p),"utf8"),git=(...a)=>execFileSync("git",a,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024}),ref=git("rev-parse","HEAD").trim(),tree=Object.fromEntries(git("ls-tree","-r","-z",ref).split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]})),hashBlob=s=>createHash("sha1").update("blob "+Buffer.byteLength(s)+"\0").update(s).digest("hex"),load=p=>new Function("return "+read("engine/"+p))();
 const [campaignId,output]=process.argv.slice(2);
 if(!campaignId||!output||existsSync(output))throw Error("Usage: node application/export-player-view.mjs <registered-campaign-id> <new-output.json>");
+if(git("status","--porcelain","--","engine","campaigns","rulesets","world","content","application").trim())throw Error("Use a clean exact trusted source checkout");
 const registry=JSON.parse(read("campaigns/instance-registry.json")),route=registry.instances[campaignId];
 if(!route||route.production_enabled!==true)throw Error("Unregistered active campaign");
 const profile=JSON.parse(read(route.profile_path)),activation=JSON.parse(read(route.activation_path));

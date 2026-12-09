@@ -39,8 +39,8 @@
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
   },
-  "connector_bundle_ref": "9c2e7de86c2c42820eb1b3cd3a1af0c7ce667403",
-  "connector_bundle_blob": "346b0b30de457397e4f099419c17f44eb8cb1f7f",
+  "connector_bundle_ref": "86ccbffc06152f447dbb16504aa1935ab13a113d",
+  "connector_bundle_blob": "380d38506fcab776ef7f4c6bf816029de20f29d9",
   "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "deployment_scope": "source_backed_operational_runtime",
   "deployment_gates": {

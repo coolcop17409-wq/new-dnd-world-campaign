@@ -33,6 +33,11 @@ jobs:
         run: |
           node engine/test-portability.mjs
           python3 -m unittest automation.test_instance_jobs -v
+          tmp=$(mktemp -d)
+          node engine/init-campaign.mjs campaigns/examples/fixture-seed.example.json "$tmp/initialized"
+          node application/export-player-view.mjs valenthia "$tmp/player-view.json"
+          python3 -c 'import json,sys; v=json.load(open(sys.argv[1])); assert v["revision"]==0 and len(v["party"])==4 and len(v["atlas"])==329 and "checkpoint" not in v' "$tmp/player-view.json"
+          rm -rf "$tmp"
       - name: Verify partition storage, independent synthetic campaign, information routes and content
         run: node engine/test-roadmap.mjs
       - name: Test original and projection against actual prior transport history

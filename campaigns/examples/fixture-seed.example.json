@@ -1,0 +1,64 @@
+{
+  "campaign_id": "fixture-example",
+  "mode": "fixture",
+  "approval_basis": "SYNTHETIC EXAMPLE ONLY; no real gameplay or production activation",
+  "setting_baseline": "new-unnamed-world-v1",
+  "modules": [],
+  "clock": {
+    "day": 1,
+    "minute": 540
+  },
+  "player": {
+    "id": "hero",
+    "actor": {
+      "name": "Synthetic Example",
+      "controller": "player",
+      "hp": {
+        "current": 9,
+        "max": 9
+      },
+      "purse_cp": 100,
+      "ac": 12,
+      "resources": {}
+    }
+  },
+  "character_basis": "Synthetic explicit values, not a generated character sheet",
+  "character_overrides": null,
+  "scene": {
+    "id": "fixture-start",
+    "location": "Synthetic starting location",
+    "description": "Synthetic only",
+    "phase": "exploration",
+    "pending": "No actual play",
+    "present": [
+      "hero"
+    ]
+  },
+  "scene_basis": "Fixture initialization only",
+  "position": {
+    "x": 0,
+    "y": 0
+  },
+  "supplies": {
+    "ration_days": 3,
+    "feed_days": 0
+  },
+  "starting_discoveries": [],
+  "starting_npcs": [],
+  "starting_factions": [],
+  "starting_adventures": [],
+  "preferences": {
+    "combat": "substantial_and_contextual",
+    "tactics": "detailed",
+    "politics": "deep",
+    "exploration": "open",
+    "economy": "detailed_when_relevant",
+    "companions": "deep",
+    "consequences": "persistent",
+    "pacing": "decision_point",
+    "narration": "immersive_concise",
+    "visuals": "existing_approved_at_transitions",
+    "dice": "existing_exact_delegation",
+    "romance": "consent_and_independent_npcs"
+  }
+}
