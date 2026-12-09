@@ -122,5 +122,26 @@
     req(int(personal_dc)&&personal_dc>=10&&personal_dc%2===0&&die(face,20),"Invalid revival receipt");
     return {success:face>=personal_dc,next_dc:face>=personal_dc?personal_dc+2:personal_dc,wish_required:face<personal_dc};
   }
-  return {d20,check,attack,damageRoll,adjustDamage,validateCreature,hurt,heal,deathSave,stabilize,condition,startConcentration,expireConditions,initiative,turnBudget,spendBudget,actionSurge,castSpell,nextTurn,restUnits,shortRestEligible,revival};
+  function resourceDelta(pool,delta){req(pool&&nn(pool.current)&&nn(pool.max)&&pool.current<=pool.max&&int(delta),"Exact resource pool/delta required");const current=pool.current+delta;req(nn(current)&&current<=pool.max,"Resource debit or recovery outside verified bounds");return {...clone(pool),current}}
+  function restorePools(pools,authorizedKeys){req(pools&&Array.isArray(authorizedKeys)&&new Set(authorizedKeys).size===authorizedKeys.length,"Explicit qualifying recovery keys required");const next=clone(pools);for(const k of authorizedKeys){req(Object.hasOwn(next,k),"Unknown recovery pool");next[k]=resourceDelta(next[k],next[k].max-next[k].current)}return next}
+  function movementCost({feet,difficult=false,crawl=false,extra_per_foot=0}){req(nn(feet)&&typeof difficult==="boolean"&&typeof crawl==="boolean"&&nn(extra_per_foot),"Explicit movement conditions required");return feet*(1+(difficult?1:0)+(crawl?1:0)+extra_per_foot)}
+  function tempHP(actor,offered,accept){const a=clone(validateCreature(actor));req(nn(offered)&&typeof accept==="boolean"&&a.life!=="dead","Invalid temporary HP decision");if(accept)a.temp_hp=offered;return validateCreature(a)}
+  function travelOccurrence({risk,phase,leg_days,days_with_occurrence,streak,day_occurred=false,secured=false,day_face=null,face=null}){
+    const rates={patrolled:[7,3],trade:[15,7],frontier:[30,20],remote:[40,30],monster:[50,40]};
+    req(Object.hasOwn(rates,risk)&&["day","night"].includes(phase)&&positive(leg_days)&&nn(days_with_occurrence)&&nn(streak)&&typeof day_occurred==="boolean"&&typeof secured==="boolean","Explicit actual travel context required");
+    if(phase==="night")req(day_occurred===true||secured===true||streak>=2||days_with_occurrence>=Math.floor(.7*leg_days)||die(day_face,100)&&day_face>rates[risk][0],"Night check requires actual eligible no-occurrence day");
+    const cap=Math.floor(.7*leg_days),reason=streak>=2?"quiet_after_two":days_with_occurrence>=cap?"leg_cap":phase==="night"&&(secured||day_occurred)?"night_ineligible":null;
+    if(reason){req(face===null,"No roll on an ineligible occurrence check");return {eligible:false,reason,cap,occurred:false}}
+    const threshold=rates[risk][phase==="day"?0:1];
+    if(face===null)return {eligible:true,threshold,cap,occurred:null};
+    req(die(face,100),"Use actual d100 face only");return {eligible:true,threshold,cap,occurred:face<=threshold};
+  }
+  function dailySupplies(supplies,{ration_days,feed_days}){req(nn(ration_days)&&nn(feed_days)&&nn(supplies.ration_days)&&nn(supplies.feed_days),"Actual consumed quantities required");req(ration_days<=supplies.ration_days&&feed_days<=supplies.feed_days,"Insufficient known supplies; adjudicate actual shortfall");return {...clone(supplies),ration_days:supplies.ration_days-ration_days,feed_days:supplies.feed_days-feed_days}}
+  function resolveAttack({attack_input,damage_input=null,target=null,adjustments=null,hurt_input={}}){
+    const result=attack(attack_input);if(!result.hit){req(damage_input===null&&adjustments===null,"Do not pre-roll damage for a missed attack");return {attack:result,damage:null,actor:target?clone(validateCreature(target)):null}}
+    req(damage_input&&adjustments,"Actual hit requires supplied damage and typed defenses");
+    const rolled=damageRoll({...damage_input,critical:result.critical}),amount=adjustDamage({...adjustments,amount:rolled});
+    return {attack:result,rolled,damage:amount,...(target?hurt(target,{...hurt_input,amount,critical:result.critical}):{})};
+  }
+  return {d20,check,attack,damageRoll,adjustDamage,validateCreature,hurt,heal,deathSave,stabilize,condition,startConcentration,expireConditions,initiative,turnBudget,spendBudget,actionSurge,castSpell,nextTurn,restUnits,shortRestEligible,revival,resourceDelta,restorePools,movementCost,tempHP,travelOccurrence,dailySupplies,resolveAttack};
 })

@@ -52,5 +52,13 @@
   "news_catalog": "prep/dm-only/quest-delivery/arcs.csv",
   "news_channels": "prep/dm-only/quest-delivery/news-channels.csv",
   "boundary_index": "automation/recovery/boundary-index.json",
-  "history_page_size": 64
+  "history_page_size": 64,
+  "recovery_partition_root": "automation/recovery/partitions",
+  "information_network": "prep/dm-only/world-development/information-channels.csv",
+  "world_event_catalog": "prep/dm-only/world-development/event-opportunities.csv",
+  "faction_catalog": "prep/dm-only/world-development/faction-plans.csv",
+  "portfolio_catalog": "prep/dm-only/world-development/portfolios.csv",
+  "shared_world_root": "world",
+  "shared_content_root": "content",
+  "timeline_root": "campaigns/valenthia"
 }
