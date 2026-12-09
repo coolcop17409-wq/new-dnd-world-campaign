@@ -2,7 +2,7 @@ import {readFileSync,writeFileSync,existsSync,mkdirSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {createHash} from "node:crypto";
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
-const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),P=load("production.js")(R,S,A,W),L=load("live-writer.js")(P,R);
+const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json")),L=load("live-writer.js")(P,R,A,W);
 const res=load("test-production.js")(R,S,A,W,P);
 if(res.failed){console.log(JSON.stringify(res));throw Error("Production unit regression")}
 console.log("PRODUCTION_UNIT_TOTAL "+JSON.stringify({passed:res.passed,failed:res.failed}));

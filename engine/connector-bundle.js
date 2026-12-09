@@ -1,6 +1,7 @@
-(function createCampaignConnector(tools,repo){
+(function createCampaignConnector(tools,repo,profile){
   "use strict";
-  if(repo!=="coolcop17409-wq/new-dnd-world-campaign")throw Error("Wrong campaign repository");
+  profile=profile||{"schema_version":1,"repository":"coolcop17409-wq/new-dnd-world-campaign","campaign_id":"valenthia","live_root":"campaigns/valenthia/live","activation_path":"engine/activation.json","player_id":"v","required_actor_ids":["v","cirren","fenar","mara"],"rest_progress_limit":6,"character_names":{"v":"Valenthia","cirren":"Cirren","fenar":"Fenar"},"supplies":{"ration_days":{"actor_id":"v","item":"Rations (1 day)"},"feed_days":{"actor_id":"v","item":"Feed (1 day)"}},"owner_checkpoint":"campaign/continuity/campaign-state.md","context_paths":["campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md"],"scheme_paths":["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"],"owner_prefixes":["campaign/continuity/","data/characters/","data/estate/","data/npcs/","trackers/csv/","world/politics/","prep/dm-only/"],"recovery_root":"automation/recovery/chunks","active_recovery":"automation/recovery/active.json","boundary_root":"automation/recovery/boundaries"};
+  if(repo!==profile.repository)throw Error("Wrong campaign repository");
   const R=(function createRuntime(){
   "use strict";
   const fail=m=>{throw Error(m)};
@@ -262,14 +263,32 @@
     }
     return result;
   };
-  function due(schemes,through,signals=[]){
+  function isDue(row,through,signals=[]){
     const cutoff=moment(through);
-    return Object.values(schemes).flatMap(row=>{
-      if(row.next_check==="closed")return [];
-      const date=row.next_check==="signal"?null:moment(row.next_check),timed=date!==null&&date<=cutoff,changed=row.wake_on.split(/\s+/).some(x=>signals.includes(x));
-      return timed||changed?[{id:row.scheme_id,effective_at:timed?date:cutoff,actor:row.actor_id,source:row.owner_path,previous:row.last_review,next_check:row.next_check}]:[];
+    return row.next_check!=="closed"&&(row.next_check!=="signal"&&moment(row.next_check)<=cutoff||row.wake_on.split(/\s+/).some(x=>signals.includes(x)));
+  }
+  function buildDueIndex(schemes){
+    const timed=[],bySignal=Object.create(null);
+    for(const row of Object.values(schemes)){
+      if(row.next_check==="closed")continue;
+      if(row.next_check!=="signal")timed.push({id:row.scheme_id,at:moment(row.next_check)});
+      for(const tag of new Set(row.wake_on.split(/\s+/).filter(Boolean)))(bySignal[tag]??=[]).push(row.scheme_id);
+    }
+    timed.sort((a,b)=>a.at-b.at||(a.id<b.id?-1:a.id>b.id?1:0));
+    return {timed,bySignal};
+  }
+  function selectDue(schemes,index,through,signals=[]){
+    const cutoff=moment(through),ids=new Set();
+    let lo=0,hi=index.timed.length;
+    while(lo<hi){const mid=(lo+hi)>>>1;if(index.timed[mid].at<=cutoff)lo=mid+1;else hi=mid}
+    for(let i=0;i<lo;i++)ids.add(index.timed[i].id);
+    for(const signal of new Set(signals))for(const id of index.bySignal[signal]||[])ids.add(id);
+    return [...ids].map(id=>{
+      const row=schemes[id],date=row.next_check==="signal"?null:moment(row.next_check);
+      return {id,effective_at:date!==null&&date<=cutoff?date:cutoff,actor:row.actor_id,source:row.owner_path,previous:row.last_review,next_check:row.next_check};
     }).sort((a,b)=>a.effective_at-b.effective_at||(a.id<b.id?-1:a.id>b.id?1:0));
   }
+  function due(schemes,through,signals=[]){return selectDue(schemes,buildDueIndex(schemes),through,signals)}
   function buildIndex(tree,sources,source_commit){
     const entities=Object.create(null),missing=[];
     const known=(p)=>own(tree,p);
@@ -311,7 +330,7 @@
     assert(Object.keys(result).length===3,"Incomplete party");
     return result;
   }
-  return {csv,moment,parseSchemes,due,buildIndex,party};
+  return {csv,moment,parseSchemes,due,isDue,buildDueIndex,selectDue,buildIndex,party};
 })(), W=(function createWorldClock(R,A){
   const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0,clone=R.clone;
   const stamp=t=>"D"+t.day+"T"+String(Math.floor(t.minute/60)).padStart(2,"0")+":"+String(t.minute%60).padStart(2,"0");
@@ -333,7 +352,7 @@
       if(!["closed","signal"].includes(c.next_check))req(A.moment(c.next_check)>at,"Next timed review not after actual attempt");
       if(["acted","ended"].includes(c.outcome))req(accepted.has(c.event_id),"Actual scheme result needs accepted event");
       if(c.outcome==="reused")throw Error("Reused historical outcome requires exact external owner-evidence verifier; use legacy path");
-      const currentDue=A.due(schemes,c.at,r.signals).some(x=>x.id===c.scheme);
+      const currentDue=A.isDue(row,c.at,r.signals);
       req(currentDue,"Scheme not eligible at actual review time");
       const receipt=(event.legacy_entry?.request_id||event.event_id)+"/"+(i+1);
       req(!ids.has(receipt),"Duplicate review receipt");ids.add(receipt);
@@ -346,17 +365,20 @@
     return {domain:d,checks:clone(r.checks)};
   }
   return {stamp,resolve};
-})(R,A), P=(function createProduction(R,S,A,W){
+})(R,A), P=(function createProduction(R,S,A,W,profile){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
   const id=x=>typeof x==="string"&&/^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$/.test(x)&&!["__proto__","prototype","constructor"].includes(x);
   const key=x=>typeof x==="string"&&x.length>0&&x.length<=300&&!["__proto__","prototype","constructor"].includes(x);
-  const root="campaigns/valenthia/live",headPath=root+"/current.json",historyPath=root+"/history-index.json",activationPath="engine/activation.json";
-  const schemePaths=["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"];
-  const prefixes=["campaign/continuity/","data/characters/","data/estate/","data/npcs/","trackers/csv/","world/politics/","prep/dm-only/"];
+  req(obj(profile)&&profile.schema_version===1&&id(profile.campaign_id)&&id(profile.player_id)&&Array.isArray(profile.required_actor_ids)&&profile.required_actor_ids.includes(profile.player_id)&&new Set(profile.required_actor_ids).size===profile.required_actor_ids.length&&profile.required_actor_ids.every(id)&&nn(profile.rest_progress_limit)&&profile.rest_progress_limit>0,"Invalid campaign profile");
+  profile=clone(profile);
+  const pathOK=p=>typeof p==="string"&&p.length>0&&!p.startsWith("/")&&!p.includes("\\")&&!p.split("/").some(x=>x==="."||x==="..");
+  req([profile.live_root,profile.activation_path,profile.owner_checkpoint,profile.recovery_root,profile.active_recovery,profile.boundary_root,...profile.scheme_paths,...profile.context_paths,...profile.owner_prefixes].every(pathOK),"Invalid campaign source routing");
+  const root=profile.live_root,headPath=root+"/current.json",historyPath=root+"/history-index.json",activationPath=profile.activation_path;
+  const schemePaths=profile.scheme_paths,prefixes=profile.owner_prefixes;
   const ownerPath=p=>typeof p==="string"&&prefixes.some(x=>p.startsWith(x))&&!p.includes("\\")&&!p.split("/").some(x=>x===".."||x==="."||!x);
-  const chunkPath=e=>{const m=/^PLAY-REC-D(\d{3,4})-V2-[A-Z0-9-]{1,140}$/.exec(e.request_id);req(m,"New runtime requires unique V2 recovery ID");return "automation/recovery/chunks/D"+m[1]+"/"+e.request_id+".json"};
+  const chunkPath=e=>{const m=/^PLAY-REC-D(\d{3,4})-V2-[A-Z0-9-]{1,140}$/.exec(e.request_id);req(m,"New runtime requires unique V2 recovery ID");return profile.recovery_root+"/D"+m[1]+"/"+e.request_id+".json"};
   const stamp=t=>{req(obj(t)&&nn(t.day)&&nn(t.minute)&&t.minute<1440,"Invalid fictional clock");return t.day*1440+t.minute};
   const checkTime=(cp,t)=>{const m=/^D(\d{1,5})-([01]\d|2[0-3])([0-5]\d)-[A-Z0-9-]+$/.exec(cp);req(m&&Number(m[1])===t.day&&Number(m[2])*60+Number(m[3])===t.minute,"Checkpoint clock mismatch")};
   function exactJson(x){
@@ -366,9 +388,9 @@
     req(obj(x),"Invalid JSON value");
     for(const [k,v] of Object.entries(x)){req(key(k)&&!/[^\u0000-\uFFFF]/u.test(k),"Unsafe JSON key");exactJson(v)}
   }
-  function fingerprint(tree){const chunks=Object.fromEntries(Object.entries(tree).filter(([p])=>/^automation\/recovery\/chunks\/.*\.json$/.test(p)));return {count:Object.keys(chunks).length,sha256:hash(chunks)}}
+  function fingerprint(tree){const chunks=Object.fromEntries(Object.entries(tree).filter(([p])=>p.startsWith(profile.recovery_root+"/")&&p.endsWith(".json")));return {count:Object.keys(chunks).length,sha256:hash(chunks)}}
   function validateActor(a,k){
-    req(obj(a)&&txt(a.name)&&["player","dm"].includes(a.controller)&&((k==="v")===(a.controller==="player")),"Actor identity/controller mismatch");
+    req(obj(a)&&txt(a.name)&&["player","dm"].includes(a.controller)&&((k===profile.player_id)===(a.controller==="player")),"Actor identity/controller mismatch");
     req(a.hp===null||obj(a.hp)&&nn(a.hp.current)&&nn(a.hp.max)&&a.hp.max>0&&a.hp.current<=a.hp.max,"Invalid HP");
     req(a.purse_cp===null||nn(a.purse_cp),"Invalid purse");
     if(a.ac!==undefined&&a.ac!==null)req(Number.isSafeInteger(a.ac)&&a.ac>=0,"Invalid AC");
@@ -381,11 +403,11 @@
     req(obj(s)&&obj(s.actors)&&obj(s.scene)&&obj(s.positions)&&obj(s.supplies)&&obj(s.rest)&&obj(s.item_state)&&obj(s.travel)&&obj(s.context)&&obj(s.domain_facts)&&obj(s.schemes),"Incomplete live state");
     stamp(s.clock);
     for(const [k,a] of Object.entries(s.actors)){req(id(k),"Invalid actor ID");validateActor(a,k)}
-    for(const k of ["v","cirren","fenar","mara"])req(own(s.actors,k),"Missing tracked companion record "+k);
+    for(const k of profile.required_actor_ids)req(own(s.actors,k),"Missing tracked companion record "+k);
     req(txt(s.scene.id)&&txt(s.scene.location)&&txt(s.scene.phase)&&txt(s.scene.description)&&txt(s.scene.pending)&&Array.isArray(s.scene.present)&&new Set(s.scene.present).size===s.scene.present.length&&s.scene.present.every(k=>own(s.actors,k)),"Incomplete actual scene");
     for(const [k,p] of Object.entries(s.positions))req(own(s.actors,k)&&obj(p)&&Number.isSafeInteger(p.x)&&Number.isSafeInteger(p.y)&&(!own(p,"z")||Number.isSafeInteger(p.z)),"Invalid position "+k);
     for(const [k,v] of Object.entries(s.supplies))req(id(k)&&nn(v),"Invalid supply balance");
-    for(const [k,r] of Object.entries(s.rest))req(own(s.actors,k)&&obj(r)&&nn(r.progress)&&r.progress<6&&nn(r.last_full_day)&&r.last_full_day<=s.clock.day,"Invalid rest counter");
+    for(const [k,r] of Object.entries(s.rest))req(own(s.actors,k)&&obj(r)&&nn(r.progress)&&r.progress<profile.rest_progress_limit&&nn(r.last_full_day)&&r.last_full_day<=s.clock.day,"Invalid rest counter");
     for(const [k,r] of Object.entries(s.item_state))req(key(k)&&obj(r)&&txt(r.custody)&&txt(r.source)&&(!own(r,"current")||nn(r.current)&&nn(r.max)&&r.current<=r.max),"Invalid item/charge state");
     for(const [k,r] of Object.entries(s.schemes))req(id(k)&&r.scheme_id===k&&txt(r.actor_id)&&ownerPath(r.owner_path)&&txt(r.last_review)&&txt(r.wake_on)&&(["closed","signal"].includes(r.next_check)||Number.isSafeInteger(A.moment(r.next_check))),"Invalid scheme cursor");
     if(s.combat!==null){
@@ -397,7 +419,7 @@
     exactJson(s);return s;
   }
   function validateHead(h){
-    req(obj(h)&&h.schema_version===2&&["active","fixture"].includes(h.mode)&&h.campaign_id==="valenthia"&&nn(h.revision)&&id(h.checkpoint)&&id(h.last_event_id)&&hex(h.baseline_commit)&&txt(h.baseline_checkpoint),"Invalid production head");
+    req(obj(h)&&h.schema_version===2&&["active","fixture"].includes(h.mode)&&h.campaign_id===profile.campaign_id&&nn(h.revision)&&id(h.checkpoint)&&id(h.last_event_id)&&hex(h.baseline_commit)&&txt(h.baseline_checkpoint),"Invalid production head");
     validateState(h.state);checkTime(h.checkpoint,h.state.clock);
     req(obj(h.scheme_pins)&&schemePaths.every(p=>hex(h.scheme_pins[p])),"Missing scheme owner pins");
     req(obj(h.baseline_sources)&&Object.values(h.baseline_sources).every(hex),"Missing pinned historical source locators");
@@ -465,10 +487,10 @@
     if(own(tree,op.owner_path))req(hex(op.source_pin)&&tree[op.owner_path]===op.source_pin,"Missing or stale owner pin for operation");else req(op.source_pin===null,"New owner path must explicitly be absent");
     authorization(op,entry);
     const [p,k]=pathParent(state,op.path),exists=own(p,k);
-    if(op.path[0]==="actors"&&op.path[1]==="v"||op.path[0]==="positions"&&op.path[1]==="v"){
+    if(op.path[0]==="actors"&&op.path[1]===profile.player_id||op.path[0]==="positions"&&op.path[1]===profile.player_id){
       const last=op.path.at(-1),resource=op.path[0]==="actors"&&op.path.includes("resources"),spend=resource&&typeof op.before==="number"&&typeof op.after==="number"&&op.after<op.before;
-      if(spend||last==="purse_cp"&&typeof op.after==="number"&&op.after<op.before||op.path[0]==="positions"&&op.authorization.kind!=="rules_consequence"||resource&&op.path.length<5)req(["player","standing_delegation","explicit_correction"].includes(op.authorization.kind),"V expenditure/movement needs actual authority");
-      req(!(op.path[0]==="actors"&&op.path.length===2),"Do not replace/delete V actor record");
+      if(spend||last==="purse_cp"&&typeof op.after==="number"&&op.after<op.before||op.path[0]==="positions"&&op.authorization.kind!=="rules_consequence"||resource&&op.path.length<5)req(["player","standing_delegation","explicit_correction"].includes(op.authorization.kind),"Player expenditure/movement needs actual authority");
+      req(!(op.path[0]==="actors"&&op.path.length===2),"Do not replace/delete player actor record");
     }
     if(op.path[0]==="actors"&&op.path.length===2&&exists&&op.op==="set")throw Error("Update existing actor fields, not whole actor");
     if(op.path[0]==="actors"&&op.path.length>2){
@@ -513,7 +535,7 @@
       req(own(state.schemes,c.scheme)&&row.next_check!=="closed"&&row.last_review===c.previous&&txt(c.basis),"Unknown, closed or forked scheme");
       req(at>=last&&at<=stamp(to),"World review out of actual causal order");
       if(at<stamp(from)){
-        req(typeof c.earlier_source==="string"&&/^automation\/recovery\/chunks\/D\d+\/PLAY-REC-[A-Z0-9-]+\.json$/.test(c.earlier_source),"Earlier check requires original interval");
+        req(typeof c.earlier_source==="string"&&c.earlier_source.startsWith(profile.recovery_root+"/")&&/^D\d+\/PLAY-REC-[A-Z0-9-]+\.json$/.test(c.earlier_source.slice(profile.recovery_root.length+1)),"Earlier check requires original interval");
         const source=JSON.parse(evidenceFile(c.earlier_source,tree,context));
         req(source.mode==="accepted_play"&&history.accepted_interval_paths.includes(c.earlier_source)||source.mode==="accepted_play"&&head.turns.some(t=>t.path===c.earlier_source),"Earlier source is not verified accepted interval");
         req(checkpointMinute(source.source_checkpoint)<=at&&at<=checkpointMinute(source.destination_checkpoint),"Earlier check outside original elapsed interval");
@@ -526,14 +548,14 @@
       if(!["closed","signal"].includes(c.next_check))req(A.moment(c.next_check)>at,"Next check must follow actual attempt");
       if(["acted","ended"].includes(c.outcome))req(events.has(c.event_id),"Scheme outcome needs original accepted event");
       if(c.outcome==="reused"){
-        const parts=String(c.source||"").split("#");req(parts.length===2&&txt(parts[1])&&(ownerPath(parts[0])||/^automation\/recovery\/chunks\//.test(parts[0])),"Invalid reuse source");
+        const parts=String(c.source||"").split("#");req(parts.length===2&&txt(parts[1])&&(ownerPath(parts[0])||parts[0].startsWith(profile.recovery_root+"/")),"Invalid reuse source");
         const raw=evidenceFile(parts[0],tree,context);let found=false;
         if(parts[0].endsWith(".csv"))found=A.csv(raw).some(r=>["event_id","record_id","operation_id","request_id","effect_id","Event ID"].some(k=>r[k]===parts[1]));
         else if(parts[0].endsWith(".json")){const d=JSON.parse(raw);found=Array.isArray(d.events)&&d.events.some(e=>e.event_id===parts[1]&&e.accepted===true)}
         else {const escaped=parts[1].replace(/[.*+?^${}()|[\]\\]/g,"\\$&");found=new RegExp("(^|[^A-Za-z0-9_-])"+escaped+"($|[^A-Za-z0-9_-])").test(raw)}
         req(found,"Reused outcome is absent from exact source");
       }
-      req(A.due(state.schemes,c.at,review.signals).some(x=>x.id===c.scheme),"Scheme not eligible at actual review");
+      req(A.isDue(row,c.at,review.signals),"Scheme not eligible at actual review");
       if(c.wake_on!==undefined){req(Array.isArray(c.wake_on)&&c.wake_on.length&&c.wake_on.every(x=>typeof x==="string"&&/^[a-z0-9-]+$/.test(x)),"Invalid replacement wake signal");row.wake_on=c.wake_on.join(" ")}
       row.last_review=entry.request_id+"/"+(i+1);row.next_check=c.next_check;
       if(["acted","ended"].includes(c.outcome))row.last_verified_milestone=c.basis;
@@ -586,8 +608,8 @@
     validateHead(head);req(eq(fingerprint(tree),head.recovery),"Unindexed or altered recovery; do not resume from stale head");
     return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original};
   }
-  return {root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
-})(R,S,A,W), L=(function createLiveWriter(P,R){
+  return {profile,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
+})(R,S,A,W,profile), L=(function createLiveWriter(P,R,A,W){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -599,16 +621,37 @@
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
     req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
+    if(activation.profile_path){
+      req(activation.profile_blob===tree.files[activation.profile_path],"Campaign profile pin changed");
+      req(eq(JSON.parse((await read(activation.profile_path)).content),P.profile),"Campaign profile differs from trusted connector");
+    }
     const history=includeHistory?JSON.parse((await read(P.historyPath)).content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     return {ref,tree,read,activation,head:h,history};
   }
   async function open(transport,branch,requested=[]){
-    const b=await base(transport,branch,false),owner=(await b.read("campaign/continuity/campaign-state.md")).content;
+    const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
-    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),"campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md",...requested])];
+    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
     return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
+  }
+  function hotState(state){const {schemes,...hot}=state;return hot}
+  function hotPacket(packet){
+    const {schemes,...state}=packet.state;
+    return {...packet,state,scheme_count:Object.keys(schemes).length,world_review_required:"Elapsed fictional time or changed signals require reviewDue and the original review receipt"};
+  }
+  async function openHot(transport,branch,requested=[]){return hotPacket(await open(transport,branch,requested))}
+  async function reviewDue(transport,branch,through,signals=[],expectedRevision,expectedCheckpoint){
+    const b=await base(transport,branch,false),h=b.head;
+    req(Number.isSafeInteger(expectedRevision)&&expectedRevision===h.revision&&expectedCheckpoint===h.checkpoint,"Stale scene: reopen hot packet before world review");
+    req(Array.isArray(signals)&&signals.every(s=>typeof s==="string"&&/^[a-z0-9-]+$/.test(s)),"Invalid changed signals");
+    req(A.moment(through)>=A.moment(W.stamp(h.state.clock)),"Cannot review a proposed earlier clock without exact recovery evidence");
+    const context={scheme_tables:{}};
+    if(P.profile.scheme_paths.some(p=>b.tree.files[p]!==h.scheme_pins[p]))for(const p of P.profile.scheme_paths)context.scheme_tables[p]=await b.read(p);
+    const snapshot=P.schemeSnapshot(h,b.tree.files,context),index=A.buildDueIndex(snapshot.schemes);
+    const due=A.selectDue(snapshot.schemes,index,through,signals);
+    return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
   async function commitTurn(transport,branch,entry){
     req(branch==="main"||fixtureBranch(branch),"Unapproved branch");
@@ -622,7 +665,7 @@
     req(entry.base_commit===b.ref,"Base changed; preserve accepted rolls, recheck relevant pins and rebind before publishing");
     const context={scheme_tables:{},evidence_files:{}};
     if(entry.npc_review){
-      const tables=["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"];
+      const tables=P.profile.scheme_paths;
       if(tables.some(p=>b.tree.files[p]!==h.scheme_pins[p]))for(const p of tables)context.scheme_tables[p]=await b.read(p);
       for(const c of entry.npc_review.checks){
         if(c.earlier_source&&!context.evidence_files[c.earlier_source])context.evidence_files[c.earlier_source]=await b.read(c.earlier_source);
@@ -644,14 +687,14 @@
     return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob};
   }
   async function queueBoundary(transport,branch,request_id,reason){
-    const b=await base(transport,branch,false),active=JSON.parse((await b.read("automation/recovery/active.json")).content);
+    const b=await base(transport,branch,false),active=JSON.parse((await b.read(P.profile.active_recovery)).content);
     req(active.entries.length===0,"Earlier projection is in progress; retain current playable state");
-    const raw=(await b.read("campaign/continuity/campaign-state.md")).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
     const pending=P.pending(b.head,m[1]);if(!pending.length)return {status:"already_projected"};
-    const boundary=P.boundary(b.head,m[1],request_id,reason),path="automation/recovery/boundaries/"+request_id+".json";
+    const boundary=P.boundary(b.head,m[1],request_id,reason),path=(P.profile.boundary_root+"/")+request_id+".json";
     if(Object.hasOwn(b.tree.files,path)){const f=await b.read(path);req(eq(JSON.parse(f.content),boundary),"Conflicting immutable boundary");return {status:"durable",path,commit:b.ref}}
     // An existing boundary with any of this pending prefix prevents duplicate submission.
-    for(const p of Object.keys(b.tree.files).filter(p=>p.startsWith("automation/recovery/boundaries/")&&p.endsWith(".json"))){
+    for(const p of Object.keys(b.tree.files).filter(p=>p.startsWith((P.profile.boundary_root+"/"))&&p.endsWith(".json"))){
       const f=JSON.parse((await b.read(p)).content);
       if(f.source_checkpoint===boundary.source_checkpoint&&f.records.some(r=>pending.some(t=>t.path===r.path)))return {status:"earlier_boundary_exists",path:p};
     }
@@ -660,8 +703,12 @@
     const f=await transport.readFile(path,commit);req(f.content===content,"Boundary readback mismatch");
     return {status:"durable",path,commit};
   }
-  return {open,commitTurn,queueBoundary};
-})(P,R), T=(function createGitTransport(tools,repo){
+  async function commitTurnHot(transport,branch,entry){
+    const {head,...receipt}=await commitTurn(transport,branch,entry);
+    return {...receipt,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length};
+  }
+  return {open,openHot,reviewDue,commitTurn,commitTurnHot,queueBoundary};
+})(P,R,A,W), T=(function createGitTransport(tools,repo){
   "use strict";
   const api="https://api.github.com/repos/"+repo;
   const get=async url=>JSON.parse((await tools.mcp__GitHub__fetch({url})).result.content);
@@ -682,5 +729,5 @@
     updateRef:async (b,base,sha)=>(await tools.mcp__GitHub__update_ref({repository_full_name:repo,branch_name:b,sha,expected_sha:base,force:false})).result.success
   }
 })(tools,repo);
-  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
+  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
 })

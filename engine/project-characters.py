@@ -9,7 +9,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from automation import build_dashboard as dash, sync_validate
 CHAR="data/characters/events.csv"
-NAMES={"v":"Valenthia","cirren":"Cirren","fenar":"Fenar"}
+PROFILE=json.loads((ROOT/"campaigns/valenthia/profile.json").read_text(encoding="utf-8"))
+NAMES=PROFILE["character_names"]
 spec=importlib.util.spec_from_file_location("owner_bridge",ROOT/"engine/owner-bridge.py")
 bridge=importlib.util.module_from_spec(spec);spec.loader.exec_module(bridge)
 def req(x,m):
@@ -22,8 +23,9 @@ def target(op):
         if p[2:]==["hp","current"]:return owner,"stat","HP"
         if p[2:]==["hp","max"]:return owner,"stat","MAX HP"
         if len(p)==5 and p[2]=="resources" and p[4]=="current":return owner,"resource",p[3]
-    if p==["supplies","ration_days"]:return "Valenthia","inventory","Rations (1 day)"
-    if p==["supplies","feed_days"]:return "Valenthia","inventory","Feed (1 day)"
+    if len(p)==2 and p[0]=="supplies" and p[1] in PROFILE["supplies"]:
+        supply=PROFILE["supplies"][p[1]]
+        return NAMES[supply["actor_id"]],"inventory",supply["item"]
     if len(p)==2 and p[0]=="domain_facts" and op["after"].get("kind")=="character_inventory":
         value=op["after"]["value"]
         if value.get("sheet_owner") in NAMES:

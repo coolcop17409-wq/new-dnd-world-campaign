@@ -2,7 +2,7 @@ import {readFileSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {createHash} from "node:crypto";
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
-const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),P=load("production.js")(R,S,A,W);
+const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"));
 const req=(x,m)=>{if(!x)throw Error(m)},git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
 const treeAt=ref=>Object.fromEntries(git("ls-tree","-r","-z",ref).split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]}));
 const act=j(P.activationPath),head=j(P.headPath),history=j(P.historyPath),tree=treeAt("HEAD");
@@ -10,6 +10,7 @@ if(act.mode==="fixture"){console.log("DEPLOYMENT_FIXTURE_ISOLATED");process.exit
 req(["shadow","active"].includes(act.mode),"Unexpected deployment mode");
 const cfg=act.mode==="active"?act:act.production_candidate;
 req(cfg.entrypoint===P.headPath&&cfg.history_blob===tree[P.historyPath],"Deployment/history identity mismatch");
+if(cfg.profile_path)req(tree[cfg.profile_path]===cfg.profile_blob&&R.equal(j(cfg.profile_path),P.profile),"Campaign profile pin mismatch");
 const bundle=git("show",cfg.connector_bundle_ref+":engine/connector-bundle.js");
 const blob=createHash("sha1").update("blob "+Buffer.byteLength(bundle)+"\0").update(bundle).digest("hex");
 req(blob===cfg.connector_bundle_blob&&tree["engine/connector-bundle.js"]===blob,"Trusted connector blob differs from deployed code");
@@ -27,7 +28,9 @@ for(const t of head.turns){
 }
 if(head.revision===0){
  req(owner[1]===head.checkpoint&&owner[2]===head.last_event_id&&route.pending_count===0,"Migration changed accepted pause");
- req(R.checkPins(head.baseline_sources,tree).ok&&R.checkPins(head.scheme_pins,tree).ok,"Migration sources changed");
+ req(R.checkPins(head.baseline_sources,baselineTree).ok&&R.checkPins(head.scheme_pins,tree).ok,"Migration baseline pins or current scheme sources changed");
+ req(Object.entries(head.baseline_sources).every(([p,sha])=>p==="runtime/PLAY_NOW.md"||tree[p]===sha),"Current baseline sources changed beyond authorized generated routing text");
+ if(tree["runtime/PLAY_NOW.md"]!==head.baseline_sources["runtime/PLAY_NOW.md"]){const prior=git("show",head.baseline_commit+":runtime/PLAY_NOW.md"),current=read("runtime/PLAY_NOW.md");const clean=x=>x.split("## Fast-play guardrails")[0];req(clean(prior)===clean(current),"Owner coverage content changed in routing cleanup");}
  const dashboard=j("dashboard/dashboard.json");
  const ids={Valenthia:"v",Cirren:"cirren",Fenar:"fenar"};for(const row of dashboard.party){const a=head.state.actors[ids[row.name]];req(a.hp.current===Number(row.hp)&&a.hp.max===Number(row.max_hp)&&a.ac===Number(row.ac)&&a.purse_cp===row.purse_cp,"Party projection mismatch")}
  req(head.state.supplies.ration_days===12&&head.state.supplies.feed_days===16&&head.state.combat===null&&head.state.clock.day===462&&head.state.clock.minute===660,"Baseline tactical/time counters changed");
