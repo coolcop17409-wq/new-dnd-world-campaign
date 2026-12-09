@@ -28,3 +28,6 @@ Original full root routing preserved at `archive/continuity/root-readme-before-l
 
 ### Current live interface
 Use activation-pinned openHot / composeTurn / commitTurnHot in engine/LIVE_RUNTIME.md. OOC-WORLD-NEWS-20261208-001 integrates major plot developments at real quest completion and natural delivery without forcing player decisions. Maintenance discovers durable pending projection and seals only fully verified covered history pages.
+
+### Current v3 interface
+The active bundle also exposes source-pinned world-development catalogues, explicit mechanics helpers, ordinary causal news, recovery partition integrity and guarded history compaction. See engine/LIVE_RUNTIME.md; older migration/fixture instructions are historical only. The current profile and timeline manifest separate shared setting references from instance-specific state. No second live campaign or physical main compaction is implied.

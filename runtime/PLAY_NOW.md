@@ -6,7 +6,7 @@ Dashboard SHA256: `83cd8df943d53da6e45c9dd1e94c99cca515bf6c91eb09e2ab019b71ecda3
 Confirmed campaign day: **462**.
 Newest played event: `D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001`.
 
-## Exact playable checkpoint (verbatim from owner)
+## Verified owner-coverage checkpoint (verbatim; not active live state)
 
 CAMPAIGN_STATE — DAY 462 ~11:00 — SILARETH RIDGES, FINAL HOMEWARD APPROACH
 
@@ -23,7 +23,7 @@ Peaceful draconian foragers left behind. Fenar led the accepted safe D459 rockfa
 
 Source: PLAY-D325-462-ACCEPTED-RECONCILIATION-001; exact immutable original `automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json`. Full causal history and explicit corrections are indexed in `archive/continuity/accepted-d325-d462/index.json`. No new event or roll was created by synchronization.
 
-## Current character counters (CSV baselines + posted event overlay)
+## Owner-coverage character counters (CSV baselines + posted event overlay)
 
 Snapshot values support lookups; rule interpretations, contextual conditions, custody and exceptions remain in the owning records.
 

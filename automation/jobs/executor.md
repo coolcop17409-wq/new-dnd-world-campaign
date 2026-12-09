@@ -22,3 +22,6 @@ Write/update the same central result on main through guarded changes; retain the
 
 ## Existing job priorities
 Maintenance discovers exact pending accepted suffix via pinned active runtime and handles real projection/repair before ordinary validation; use guarded queue pickup and history sealing only as authorized. Quests owns conditional closure-news channel development and played-quality review. Real-time jobs may prepare options, validate, or publish accepted evidence; none may generate actual fictional occurrence, report receipt or new player action. All five lanes use source-pinned incremental validation where relevant.
+
+### v3 deterministic work and live boundaries
+Use the existing job routes and exact definition pins. Deterministic validation, replay and scoped watermark evidence belong to executable tools; AI work is for source-grounded repair, creative development and contextual decisions. Treat the new catalogues and information network as conditional design, never a source of real fictional outcomes. All lanes consume exact accepted runtime state via the pinned connector and preserve original/current authority. No new scheduler, automatic real-time game advancement, or synthetic live receipt.

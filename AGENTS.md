@@ -36,3 +36,6 @@ Active `campaigns/valenthia/live/current.json` exact playable checkpoint; `campa
 
 ## Prospective closure news
 Apply OOC-WORLD-NEWS-20261208-001 from rules-dm-procedures.md and engine/LIVE_RUNTIME.md. Completed quests queue credible new major-arc news at next natural reachable source; carry unavailable opportunities without inventing developments, forcing a sequel or overriding closure. Use actual event/communication and QDF evidence, no retroactive play.
+
+## Current v3 world-development routing
+Use engine/LIVE_RUNTIME.md for the active pinned executable interface and runtime/LIVE_DM_FAST_PATH.md for creative/agency procedure. Apply OOC-WORLD-DEVELOPMENT-20261208-002 at genuine transitions, not each unchanged exchange. Use scoped catalogue candidates and real independent scheme/news evidence, preserve player decisions and fixed scenes. The partition/compaction helpers and separate synthetic instance are administrative only; no synthetic event is accepted gameplay.
