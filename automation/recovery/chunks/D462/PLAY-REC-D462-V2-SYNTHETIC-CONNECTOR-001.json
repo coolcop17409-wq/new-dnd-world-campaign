@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "mode": "accepted_play",
+  "request_id": "PLAY-REC-D462-V2-SYNTHETIC-CONNECTOR-001",
+  "base_commit": "3fabea9d58000bed0937291d769c9b7f56da2d2c",
+  "source_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "destination_checkpoint": "D462-1100-V2-SYNTHETIC-CONNECTOR-001",
+  "source_evidence": "SYNTHETIC ONLY: isolated connector fixture, never merge or treat as campaign play.",
+  "pending_action": "Site fixed: D462~11:00, forested ravine on familiar final approach to Raukhar's Rest, roughly half-day of direct trail remains if clear. Party mounted and stopped on firm path at x0 heading +x, Fenar at(5,0), V(0,0), Cirren(-5,5), Mara(-10,-5), horses healthy; path ~10ft wide between wooded uphill slope on north and shallow wooded drop on south. Dense visible silk across path x55–75, nest with egg sac in a sheltered tree fork at(70,15) height10; three spiders visible at(50,10) height0, (65,-10) height0, (75,15) height10; nearest ~50ft, no contact with web and no automatic attack/detection roll. All stay near webs defending nest, respond to intrusion into nest/web territory, not pursuing party already on firm approach or outside territory. No other enemies, magical/faction connection or imminent civilian threat, no forced combat; visible signs before approach. Fenar knows a potential longer lower-track bypass; from current position she can see descent but cannot yet confirm whole route is clear, estimates an hour or two to go around with horses; may scout/lead around or choose clearing direct route. No automatic choice of dangerous detour, no invented V movement, attack, feature, spending, or initiative. D462 daily consumption/rest pending; occurrence day8/14 streak1, skip D462 night check once resolved. No household arrival/contact, Hedra invitation not delivered, no family event.",
+  "depends_on": [
+    "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001"
+  ],
+  "rng_evidence": {
+    "status": "no_rolls",
+    "reason": "Synthetic arithmetic only"
+  },
+  "quest_delivery": {
+    "ordinary": "Synthetic no actual quest or scene change",
+    "scenes": []
+  },
+  "events": [
+    {
+      "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+      "accepted": true,
+      "before": "Synthetic purse 353901cp and 12 ration-days",
+      "after": "Synthetic purse 353801cp and 11 ration-days",
+      "evidence": "Synthetic only, no real gameplay",
+      "owner_paths": [
+        "data/characters/events.csv",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md",
+        "campaign/continuity/inventory.md"
+      ]
+    }
+  ],
+  "runtime_v2": {
+    "schema_version": 1,
+    "fixture": true,
+    "expected_revision": 0,
+    "predecessor": "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001",
+    "clock": {
+      "day": 462,
+      "minute": 660
+    },
+    "player_decision": {
+      "kind": "explicit",
+      "evidence": "Synthetic fixture authorization only"
+    },
+    "operations": [
+      {
+        "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+        "owner_path": "data/characters/events.csv",
+        "source_pin": "111a2e7628026545205ce4db38334b824c8467f0",
+        "path": [
+          "actors",
+          "v",
+          "purse_cp"
+        ],
+        "op": "set",
+        "before": 353901,
+        "after": 353801,
+        "delta": -100,
+        "basis": "Synthetic arithmetic",
+        "rule_source": "Fixture",
+        "authorization": {
+          "kind": "player",
+          "evidence": "SYNTHETIC ONLY: explicit test authorization"
+        },
+        "player_choice": true
+      },
+      {
+        "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+        "owner_path": "data/characters/events.csv",
+        "source_pin": "111a2e7628026545205ce4db38334b824c8467f0",
+        "path": [
+          "supplies",
+          "ration_days"
+        ],
+        "op": "set",
+        "before": 12,
+        "after": 11,
+        "delta": -1,
+        "basis": "Synthetic arithmetic",
+        "rule_source": "Fixture",
+        "authorization": {
+          "kind": "player",
+          "evidence": "SYNTHETIC ONLY: explicit test authorization"
+        },
+        "player_choice": true
+      },
+      {
+        "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+        "owner_path": "campaign/continuity/inventory.md",
+        "source_pin": "543558ead90b69154ac460a6c7270604aff9781d",
+        "path": [
+          "domain_facts",
+          "fixture-rations"
+        ],
+        "op": "add",
+        "before": null,
+        "after": {
+          "kind": "character_inventory",
+          "owner_path": "campaign/continuity/inventory.md",
+          "record_id": "fixture-rations",
+          "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+          "visibility": "mixed",
+          "basis": "Synthetic only",
+          "before": {
+            "quantity": 12
+          },
+          "value": {
+            "item": "Rations (1 day)",
+            "holder": "V",
+            "quantity": 11,
+            "title": "V"
+          }
+        },
+        "basis": "Synthetic inventory mirror",
+        "rule_source": "Fixture",
+        "authorization": {
+          "kind": "player",
+          "evidence": "SYNTHETIC ONLY: explicit test authorization"
+        },
+        "player_choice": true
+      }
+    ],
+    "dispositions": [],
+    "roll_uses": [],
+    "owner_dispositions": [
+      {
+        "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+        "owner_path": "campaign/continuity/campaign-state.md",
+        "kind": "projection_from_head",
+        "reason": "Synthetic only"
+      },
+      {
+        "event_id": "D462-V2-SYNTHETIC-CONNECTOR-001",
+        "owner_path": "campaign/continuity/session-log.md",
+        "kind": "narrative",
+        "reason": "Synthetic only"
+      }
+    ]
+  }
+}
