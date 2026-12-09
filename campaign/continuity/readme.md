@@ -4,7 +4,7 @@ The owner's 2026-11-20 GitHub cutover remains active. This file is a **short ind
 
 ## Mandatory scoped startup
 
-Read README.md → AGENTS.md → campaign/continuity/readme.md; read engine/activation.json. When active, use the pinned bundle and primary live packet in engine/LIVE_RUNTIME.md. The bundle checks the legacy owner checkpoint, exact current state and immutable recovery fingerprint in one scoped opening. It returns the actual pending action and current counters. Read runtime/LIVE_DM_FAST_PATH.md for creative/agency and scoped rule guidance; obtain only genuinely relevant missing or changed owner facts, never bulk-read histories. The legacy CAMPAIGN_STATE is owner coverage, not the current pause if it trails accepted play. Do not use old generated PLAY_NOW, SCENE_CACHE or dashboard to overwrite current values. When the runtime is disabled after a verified rollback, the older chunked recovery route remains available: read CAMPAIGN_STATE, recover exact later immutable originals using automation/recovery/CHUNKS.md, cross-check generated packet and actual owners, and continue the precise accepted pause.
+Read README.md → AGENTS.md → campaign/continuity/readme.md; read engine/activation.json. When active, use the pinned bundle and `openHot` primary live packet in engine/LIVE_RUNTIME.md. The bundle checks the legacy owner checkpoint, exact current state and immutable recovery fingerprint in one scoped opening. It returns the actual pending action and current counters. Read runtime/LIVE_DM_FAST_PATH.md for creative/agency and scoped rule guidance; obtain only genuinely relevant missing or changed owner facts, never bulk-read histories. The legacy CAMPAIGN_STATE is owner coverage, not the current pause if it trails accepted play. Do not use old generated PLAY_NOW, SCENE_CACHE or dashboard to overwrite current values. When the runtime is disabled after a verified rollback, the older chunked recovery route remains available: read CAMPAIGN_STATE, recover exact later immutable originals using automation/recovery/CHUNKS.md, cross-check generated packet and actual owners, and continue the precise accepted pause.
 
 ## Fast live play and record durability
 
@@ -28,6 +28,6 @@ Published master through Day 454; derivative publication is blocked on missing L
 
 ## Cooperative writer
 
-Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; gameplay recovery uses its separate single-file fast path.
+Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
 CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-P0-PR53-20261208 | released_UTC=2026-12-08T22:22:47Z | recovery=automation/jobs/results/JOB-MANUAL-INTEGRATED-P0-D462-20261208-01.json

@@ -1,8 +1,8 @@
 name: Production runtime migration validation
 on:
   push:
-    branches: [main, 'runtime-v2/production-fixture-*']
-    paths: ['engine/**','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
+    branches: [main, 'runtime-v2/production-fixture-*', 'architecture/refinement-*']
+    paths: ['engine/**','campaigns/valenthia/profile.json','automation/domain_watermarks.py','automation/test_domain_watermarks.py','automation/jobs/domain-validation.json','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -38,6 +38,10 @@ jobs:
         run: node engine/verify-deployment.mjs
       - name: Verify existing legacy transport regressions
         run: python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q
+      - name: Exercise incremental watermark regressions and current planning
+        run: |
+          python3 -m unittest automation.test_domain_watermarks -v
+          python3 -m automation.domain_watermarks > reports/runtime-v2/production/domain-plan.json
       - name: Preserve exact baseline and fixture reports
         uses: actions/upload-artifact@v4
         with:

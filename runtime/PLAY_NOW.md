@@ -37,6 +37,6 @@ Snapshot values support lookups; rule interpretations, contextual conditions, cu
 ## Fast-play guardrails
 
 Use the exact player-pending choice above. V controls nondelegated speech and actions. Independent NPCs roll genuinely; do not invent dice or outcomes.
-Keep tactics and unsynced event deltas in conversation until a natural synchronization boundary. No per-round GitHub refresh or comprehensive estate audit.
-For missing/changed facts read scoped RULES, DM prep, journal or owning trackers. For a stale/contradictory packet, inspect authoritative CAMPAIGN_STATE and dashboard before action.
+In active mode, save every changed accepted reply atomically using engine/LIVE_RUNTIME.md. Batch downstream owner projection at a natural boundary; never wait for it to resume durable play.
+This is owner-coverage only. Check engine/activation.json; in active mode use the pinned connector openHot, not this snapshot or dashboard, for the exact current pause. In disabled mode use verified legacy recovery. Scope missing facts to their owners.
 Scheduled workflows, real-world time and generated views never advance game time or create an event.

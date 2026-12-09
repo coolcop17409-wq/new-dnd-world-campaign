@@ -31,3 +31,7 @@ P3: this map consolidates responsibilities without renaming authorities or rebui
 
 ## Production ownership distinction
 Active live state owns the actual current pause and immediately changed game state. Existing source-backed domain records retain detailed facts, rules and history. The old checkpoint is owner coverage, not a second live state. Exact accepted events and operations are atomically durable; delayed owner projections never require reconstructing the next playable turn. Source-grounded manual adjudication remains available for unimplemented mechanics without inventing missing data. See engine/LIVE_RUNTIME.md.
+
+
+## Incremental architecture refinement
+The live DM defaults to the hot connector interface (immediate scene, party, rules context and pending facts); independent schemes are selected by exact fictional cutoff and changed signal index only when relevant. The full persisted transaction remains atomic. Campaign identity, player and companion IDs, source routes and character mappings are explicit profile configuration rather than production reducer constants. Historical migration fixtures and existing specialized campaign engines remain source-specific. Maintenance uses per-domain validation watermarks for changed source pins and relevant accepted coverage. These are administrative evidence, never canon or a new scheduling lane. The first real post-cutover accepted turn and downstream projection remain unverified until actual play.
