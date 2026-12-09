@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "68e24fac58bf84a2f50ccd2b380d0d3dca46803d",
+    "source_commit": "5aac00c7719ee9d6d15cf50d12f6ae4101e1f2ee",
     "pins": {
       "automation/quest_delivery.py": "f1982ad63c767d1bad91a2f80643b25fba676bf7",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
-      "prep/dm-only/quest-delivery/README.md": "ab798d81caf8b754ac9c1ebe66941fa4f1e83e4f",
-      "prep/dm-only/quest-delivery/arcs.csv": "794ecebf56f7558823fa33bc679f867387da25e5",
+      "prep/dm-only/quest-delivery/README.md": "8bccb2d36d0805529e1e3ff3020bab4fb9c43f7b",
+      "prep/dm-only/quest-delivery/arcs.csv": "918d292fa8d984a0ce2bc5e7e3a64862649af330",
       "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
-      "prep/dm-only/quest-delivery/connections.csv": "aaee76c41da519280b62de4c5a14ee308e150aa3",
-      "prep/dm-only/quest-delivery/hooks.csv": "fd6430cf5c1c20d119e1ecd4e83f3fdcbf11d7dc",
-      "prep/dm-only/quest-delivery/news-channels.csv": "b4e73704ff09332ef8af646ab9de6f56e71269f1",
+      "prep/dm-only/quest-delivery/connections.csv": "8f0986dacce78c3b004606f4d9cd8091cd21ad8a",
+      "prep/dm-only/quest-delivery/hooks.csv": "d1563add2102fe8263682736b3d81b65a473f123",
+      "prep/dm-only/quest-delivery/news-channels.csv": "4ad36c0143ab800de2ba6108a2887b94ba22159a",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json": "dff3da2d028f28c6b2eea4e2449631a42985d82c",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json": "438c94f506149b961ac5a336a9d37f0a84f16dc5",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json": "25de5fea5ee45dcde7584bc8b69ab81029f2e238",
@@ -249,6 +249,380 @@
         "days": 0,
         "hold": null,
         "last_event": null
+      },
+      "city-allhaven": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ashcrown": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-bellhaven": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-blackweir": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-caer-veylan": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-caereth": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-dawnrest": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-dunrath": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-dunwall": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-embercrown": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-frostbound": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-gorvath": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-harrowdelve": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-hearthmeet": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-hearthwick": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-kithring": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-merovar": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-orsaven": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-prismhollow": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-sarazir": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-selwick": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-sevenarches": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-southwatch": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-stillglade": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-stormhold": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-talaris": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thalanor": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thornveil": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-vathrune": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-veyport": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-veyrhold": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-vhalzareth": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-waymeet": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
       }
     },
     "area": {
@@ -333,5 +707,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "1e32062244b882986a9a4d79d196c61e5dc419df8732e390f56b9826f8f8f838"
+  "digest": "8a6445bc66b9445118ee6c141d6299a1d879e0fe790902be7ae3501a21264a0f"
 }
