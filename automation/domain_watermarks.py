@@ -23,6 +23,35 @@ def pinned_file(root, ref, path):
 def tree_at(root, ref):
     return {p: meta.split()[2] for record in git(root, "ls-tree", "-r", "-z", ref).split("\0") if record for meta,p in [record.split("\t", 1)]}
 
+def read_head(root, ref, profile, tree):
+    head=json.loads(pinned_file(root,ref,profile["live_root"]+"/current.json"))
+    m=head.pop("history_storage",None)
+    if m is None:
+        return head
+    if m["schema_version"]!=1 or m["campaign_id"]!=profile["campaign_id"]:
+        raise ValueError("Compact history identity mismatch")
+    turns=[]; events=[]; rng=[]; last=0
+    for d in m["segments"]:
+        if d["first_revision"]!=last+1 or d["last_revision"]<d["first_revision"] or not d["path"].startswith(profile["live_root"]+"/compact-history/") or tree.get(d["path"])!=d["sha"]:
+            raise ValueError("Compact history pin/order mismatch")
+        raw=pinned_file(root,ref,d["path"])
+        data=raw.encode()
+        if hashlib.sha1(b"blob "+str(len(data)).encode()+b"\0"+data).hexdigest()!=d["sha"]:
+            raise ValueError("Compact history blob mismatch")
+        p=json.loads(raw)
+        if p["campaign_id"]!=profile["campaign_id"] or p["first_revision"]!=d["first_revision"] or p["last_revision"]!=d["last_revision"] or len(p["turns"])!=d["last_revision"]-d["first_revision"]+1 or p["event_ids"]!=[e for t in p["turns"] for e in t["event_ids"]] or any(tree.get(t["path"])!=t["blob"] for t in p["turns"]):
+            raise ValueError("Compact history segment mismatch")
+        turns.extend(p["turns"]);events.extend(p["event_ids"]);rng.extend(p["rng_batch_ids"]);last=d["last_revision"]
+    if (last,len(events),len(rng))!=(m["prefix_revision"],m["prefix_event_count"],m["prefix_rng_count"]):
+        raise ValueError("Compact history prefix counts mismatch")
+    head["turns"]=turns+head["turns"]
+    head["new_event_ids"]=events+head["new_event_ids"]
+    head["new_rng_batch_ids"]=rng+head["new_rng_batch_ids"]
+    digest=hashlib.sha256(json.dumps({k:head[k] for k in ["turns","new_event_ids","new_rng_batch_ids"]},sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()).hexdigest()
+    if digest!=m["full_digest"] or len(head["turns"])!=head["revision"]:
+        raise ValueError("Compact history hydration mismatch")
+    return head
+
 def match(path, patterns):
     return any(fnmatch.fnmatchcase(path, p) for p in patterns)
 
@@ -88,7 +117,7 @@ def previous_receipts(root, ref, tree, config):
             if tested not in tested_snapshots:
                 oldtree=tree_at(root,tested)
                 profile=json.loads(pinned_file(root,tested,PROFILE))
-                oldhead=json.loads(pinned_file(root,tested,profile["live_root"]+"/current.json"))
+                oldhead=read_head(root,tested,profile,oldtree)
                 oldowner=pinned_file(root,tested,profile["owner_checkpoint"])
                 oldcheckpoint=re.search(r"CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)",oldowner)[1]
                 tested_snapshots[tested]=(oldtree,plan(oldhead,oldcheckpoint,oldtree,config,{}))
@@ -110,7 +139,7 @@ def main():
     tree=tree_at(ROOT,ref)
     config=json.loads(pinned_file(ROOT,ref,CONFIG))
     profile=json.loads(pinned_file(ROOT,ref,PROFILE))
-    head=json.loads(pinned_file(ROOT,ref,profile["live_root"]+"/current.json"))
+    head=read_head(ROOT,ref,profile,tree)
     owner=pinned_file(ROOT,ref,profile["owner_checkpoint"])
     checkpoint=re.search(r"CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)",owner)[1]
     previous=previous_receipts(ROOT,ref,tree,config)

@@ -39,8 +39,8 @@
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
   },
-  "connector_bundle_ref": "c397612d900b2cc2627a9731c8e5348c541a3af0",
-  "connector_bundle_blob": "f35c7589318e638922819ae65d0f3f7bac51a963",
+  "connector_bundle_ref": "83acc81e254bfb92fce16d68c0220b9395dcf4e7",
+  "connector_bundle_blob": "9aa4e810ffde5ded347dd1938d5fc112a3ce6556",
   "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "deployment_scope": "source_backed_operational_runtime",
   "deployment_gates": {
@@ -58,7 +58,10 @@
   "legacy_exhaustive_gates_note": "Historical exhaustive-automation goals are preserved separately; false values are not claimed verified. Active source-backed deployment uses existing authoritative domain records and source-grounded DM adjudication rather than requiring exhaustive historical normalization or a calculator for every rule. No real accepted main turn has been played or tested.",
   "first_actual_main_turn": "not_played; no synthetic main event",
   "profile_path": "campaigns/valenthia/profile.json",
-  "profile_blob": "a82e65549bf50e8738d3878b318f0876c1867225",
-  "runtime_interface": "hot_v2_news",
-  "refinement_note": "Source-backed hot state, causal closure news, explicit effect composition, bounded history and exact projection pickup. Current state unchanged; real accepted main turn and downstream projection remain unobserved."
+  "profile_blob": "12bf7e47d3ef5678ec1bf3889d5f82364d5261c8",
+  "runtime_interface": "hot_v3_world",
+  "refinement_note": "Partitioned recovery index, incremental quest watchdog, conditional world interfaces and explicit mechanics. Main current state remains unchanged. Real live turn and downstream projection gates remain open.",
+  "recovery_partition_index": true,
+  "history_compaction_enabled": false,
+  "history_compaction_gate": "Exact synthetic compact/hydrate and continuation tests plus first actual downstream owner projection and consumer parity review before enabling physical compaction on main; no eligible real pages at current revision."
 }

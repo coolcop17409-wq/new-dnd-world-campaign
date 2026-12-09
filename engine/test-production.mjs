@@ -2,16 +2,17 @@ import {readFileSync,writeFileSync,existsSync,mkdirSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {createHash} from "node:crypto";
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
-const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),N=load("world-news.js")(R,A,W),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N),L=load("live-writer.js")(P,R,A,W,I,C);
+const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F),H=load("storage-layout.js")(R,S),X=load("interfaces.js")(A,F),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N),L=load("live-writer.js")(P,R,A,W,I,C,H,X);
 const res=load("test-production.js")(R,S,A,W,P);
 if(res.failed){console.log(JSON.stringify(res));throw Error("Production unit regression")}
 console.log("PRODUCTION_UNIT_TOTAL "+JSON.stringify({passed:res.passed,failed:res.failed}));
 const dir=existsSync(new URL(P.headPath,root))?P.root:"reports/runtime-v2/production";
-const base=j(dir+"/current.json"),history=j(dir+"/history-index.json");
-P.validateHead(base);P.validateHistory(history,base);
+const rawBase=j(dir+"/current.json"),history=j(dir+"/history-index.json");
 const git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
 const sha=git("rev-parse","HEAD").trim();
 const tree=Object.fromEntries(git("ls-tree","-r","-z",sha).split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]}));
+const base=rawBase.history_storage?await H.hydrate(rawBase,p=>({sha:tree[p],content:read(p)}),tree,P.profile,x=>createHash("sha1").update("blob "+Buffer.byteLength(x)+"\0").update(x).digest("hex")):rawBase;
+P.validateHead(base);P.validateHistory(history,base);
 if(!R.equal(P.fingerprint(tree),base.recovery))throw Error("Live head does not represent recovery stream");
 if(base.revision!==0){console.log("PRODUCTION_CURRENT "+JSON.stringify({revision:base.revision,checkpoint:base.checkpoint}));process.exit(0)}
 const h=R.clone(base);h.mode="fixture";
