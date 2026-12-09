@@ -35,7 +35,21 @@ if(head.revision===0){
  req(owner[1]===head.checkpoint&&owner[2]===head.last_event_id&&route.pending_count===0,"Migration changed accepted pause");
  req(R.checkPins(head.baseline_sources,baselineTree).ok&&R.checkPins(head.scheme_pins,tree).ok,"Migration baseline pins or current scheme sources changed");
  const authorizedRuleUpdates={"campaign/continuity/rules-dm-procedures.md":"OOC-WORLD-NEWS-20261208-001","campaign/continuity/rules-quest-design.md":"OOC-WORLD-NEWS-20261208-001","campaign/continuity/rules.md":"OOC-DM-INDEPENDENCE-20261208-001","campaign/continuity/rules-combat-recovery.md":"OOC-RULESET-ISOLATION-20261208-001"};
- req(Object.entries(head.baseline_sources).every(([p,sha])=>p==="runtime/PLAY_NOW.md"||tree[p]===sha||Object.hasOwn(authorizedRuleUpdates,p)&&read(p).startsWith(git("show",head.baseline_commit+":"+p).trimEnd()+"\n\n")&&read(p).includes(authorizedRuleUpdates[p])),"Current baseline source changed without approved append-only OOC rules");
+ // The regional preparation review refreshed two derived caches at the same accepted pause.
+ // Pin just those reviewed bytes. Gameplay owners and later unreviewed cache edits remain guarded.
+ const cacheReviewCommit = "3b5c5c568bef3a3fd3cec5d95e898dfd725427b8";
+ const reviewedCaches = new Set(["runtime/SCENE_CACHE.md", "runtime/REGION_PREP.md"]);
+ for (const [path, baselineBlob] of Object.entries(head.baseline_sources)) {
+   if (path === "runtime/PLAY_NOW.md" || tree[path] === baselineBlob) continue;
+   if (reviewedCaches.has(path)) {
+     const reviewedBlob = git("rev-parse", cacheReviewCommit + ":" + path).trim();
+     req(tree[path] === reviewedBlob, "Unreviewed derived cache change: " + path);
+     continue;
+   }
+   req(Object.hasOwn(authorizedRuleUpdates, path)
+     && read(path).startsWith(git("show", head.baseline_commit + ":" + path).trimEnd() + "\n\n")
+     && read(path).includes(authorizedRuleUpdates[path]), "Unapproved baseline source change: " + path);
+ }
  if(tree["runtime/PLAY_NOW.md"]!==head.baseline_sources["runtime/PLAY_NOW.md"]){const prior=git("show",head.baseline_commit+":runtime/PLAY_NOW.md"),current=read("runtime/PLAY_NOW.md");const clean=x=>x.split("## Fast-play guardrails")[0].replace("## Verified owner-coverage checkpoint (verbatim; not active live state)","## Exact playable checkpoint (verbatim from owner)").replace("## Owner-coverage character counters (CSV baselines + posted event overlay)","## Current character counters (CSV baselines + posted event overlay)");req(clean(prior)===clean(current),"Owner coverage content changed in routing cleanup");}
  const dashboard=j("dashboard/dashboard.json");
  const ids={Valenthia:"v",Cirren:"cirren",Fenar:"fenar"};for(const row of dashboard.party){const a=head.state.actors[ids[row.name]];req(a.hp.current===Number(row.hp)&&a.hp.max===Number(row.max_hp)&&a.ac===Number(row.ac)&&a.purse_cp===row.purse_cp,"Party projection mismatch")}
