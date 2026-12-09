@@ -2,22 +2,24 @@
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
-  async function base(transport,branch){
+  async function base(transport,branch,includeHistory=true){
     const ref=await transport.readRef(branch),tree=await transport.readTree(ref);
     req(hex(ref)&&tree&&hex(tree.sha)&&tree.files,"Exact branch tree required");
     async function read(path){const f=await transport.readFile(path,ref);req(f&&f.sha===tree.files[path]&&typeof f.content==="string","Pinned file mismatch "+path);return f}
     const activation=JSON.parse((await read(P.activationPath)).content),h=JSON.parse((await read(P.headPath)).content);
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
-    const historyFile=await read(P.historyPath),history=JSON.parse(historyFile.content);
-    req(activation.history_blob===historyFile.sha,"Historical guard changed");
-    P.validateHead(h);P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
+    req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
+    const history=includeHistory?JSON.parse((await read(P.historyPath)).content):null;
+    P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     return {ref,tree,read,activation,head:h,history};
   }
-  async function open(transport,branch){
-    const b=await base(transport,branch),owner=(await b.read("campaign/continuity/campaign-state.md")).content;
+  async function open(transport,branch,requested=[]){
+    const b=await base(transport,branch,false),owner=(await b.read("campaign/continuity/campaign-state.md")).content;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
-    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,scheme_pins:b.head.scheme_pins};
+    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),"campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md",...requested])];
+    const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
+    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
   }
   async function commitTurn(transport,branch,entry){
     req(branch==="main"||fixtureBranch(branch),"Unapproved branch");
@@ -53,7 +55,7 @@
     return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob};
   }
   async function queueBoundary(transport,branch,request_id,reason){
-    const b=await base(transport,branch),active=JSON.parse((await b.read("automation/recovery/active.json")).content);
+    const b=await base(transport,branch,false),active=JSON.parse((await b.read("automation/recovery/active.json")).content);
     req(active.entries.length===0,"Earlier projection is in progress; retain current playable state");
     const raw=(await b.read("campaign/continuity/campaign-state.md")).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
     const pending=P.pending(b.head,m[1]);if(!pending.length)return {status:"already_projected"};
