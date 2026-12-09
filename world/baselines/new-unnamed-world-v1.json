@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "id": "new-unnamed-world-v1",
+  "scope": "curated_reusable_seed",
+  "source_commit": "56518952328d0df40b3d5963e49cbbd5bdf51783",
+  "facts": [
+    {
+      "id": "hemisphere",
+      "text": "The known hemisphere includes Arden, Orath, Namarra and the Meeting Seas; other societies and outer regions remain open.",
+      "source": {
+        "path": "world/politics/geography-seats.md",
+        "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
+        "anchor": "Known hemisphere and geographic scale"
+      }
+    },
+    {
+      "id": "convergence",
+      "text": "Approximately twelve centuries before the setting present, territories, populations, gods and ecosystems from other worlds were joined to the original world.",
+      "source": {
+        "path": "world/politics/foundations-divinity.md",
+        "blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+        "anchor": "World foundations"
+      }
+    },
+    {
+      "id": "divinity",
+      "text": "Gods are physical, vulnerable and killable; ordinary clerics of dead gods lose divine spellcasting.",
+      "source": {
+        "path": "world/politics/foundations-divinity.md",
+        "blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+        "anchor": "World foundations"
+      }
+    },
+    {
+      "id": "species",
+      "text": "Ordinary mortal species cannot reproduce across species boundaries. Kinship, adoption and intercultural relationships remain possible. Specific lineage exceptions do not confer abilities on new protagonists.",
+      "source": {
+        "path": "world/politics/foundations-divinity.md",
+        "blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+        "anchor": "World foundations"
+      }
+    },
+    {
+      "id": "separate-expansion",
+      "text": "The Iron Dominion on Arden and Veyr on Orath pursue independent expansion; ordinary journeys between their heartlands take months.",
+      "source": {
+        "path": "world/politics/veyr-regional-security.md",
+        "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+        "anchor": "Separate continental theaters of expansion"
+      }
+    },
+    {
+      "id": "dwarven-states",
+      "text": "Aundar, Kheldorn and Talveren are separate dwarven states with longstanding trade, religious and clan ties, not a single polity.",
+      "source": {
+        "path": "world/politics/dwarves-accord.md",
+        "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+        "anchor": "The dwarven states"
+      }
+    },
+    {
+      "id": "mortal-godslaying",
+      "text": "Veyr traces its founding mythology and institutions to the revolt that killed Bane roughly 950 years ago.",
+      "source": {
+        "path": "world/politics/veyr-regional-security.md",
+        "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+        "anchor": "The Veyran Commonwealth"
+      }
+    },
+    {
+      "id": "dominion",
+      "text": "The Iron Dominion is governed by a mortal emperor under Gruumsh; delegated responsibilities create rivalries, not separate sovereignty.",
+      "source": {
+        "path": "world/politics/iron-dominion.md",
+        "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
+        "anchor": "Iron Dominion"
+      }
+    },
+    {
+      "id": "river-trade",
+      "text": "Orsaven is the capital of Ossent and a center of functioning navigable river trade; patrol and commercial administration are established.",
+      "source": {
+        "path": "world/politics/geography-seats.md",
+        "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
+        "anchor": "Orsaven"
+      }
+    },
+    {
+      "id": "circle-wards",
+      "text": "Functioning permanent teleportation circles ward strategic arrivals in a one-mile radius by default; extensions require real commissioned work.",
+      "source": {
+        "path": "world/politics/languages-magic-trade.md",
+        "blob": "8d7040b204ed52986fa456b8606767a34b2b78d8",
+        "anchor": "Magic everyday society and trade"
+      }
+    },
+    {
+      "id": "no-healing-potions",
+      "text": "Ordinary healing potions do not exist; mundane and magical care have real limits.",
+      "source": {
+        "path": "world/politics/languages-magic-trade.md",
+        "blob": "8d7040b204ed52986fa456b8606767a34b2b78d8",
+        "anchor": "Magic everyday society and trade"
+      }
+    }
+  ],
+  "geography": [
+    {
+      "id": "atlas.harrowdelve.b70772af",
+      "name": "Harrowdelve",
+      "region": "Arden",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Harrowdelve"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.kithring.2e36717e",
+      "name": "Kithring",
+      "region": "Arden",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Kithring"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.embercrown.0e441ee6",
+      "name": "Embercrown",
+      "region": "Arden",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Embercrown"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.gorvath.47743971",
+      "name": "Gorvath",
+      "region": "Arden",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Gorvath"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.hearthmeet.2657e6e3",
+      "name": "Hearthmeet",
+      "region": "Arden",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Hearthmeet"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.orsaven.2b74c018",
+      "name": "Orsaven",
+      "region": "Orath",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Orsaven"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.caereth.f3c195d4",
+      "name": "Caereth",
+      "region": "Orath",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Caereth"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    },
+    {
+      "id": "atlas.tarnford.6080fee0",
+      "name": "Tarnford",
+      "region": "Orath",
+      "source": {
+        "path": "content/atlas-index.json",
+        "blob": "f9a113c8aca4c8006e12f6265014a2cc8d3a973f",
+        "anchor": "Tarnford"
+      },
+      "coordinates": null,
+      "scope": "shared geography; no discovery status or visited fact"
+    }
+  ],
+  "actors": [
+    {
+      "id": "ilyra-vask",
+      "name": "First Marshal Ilyra Vask",
+      "faction": "veyr",
+      "definition": "Military ruler; service, incorporation and productive conquest.",
+      "source": {
+        "path": "world/politics/veyr-regional-security.md",
+        "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+        "anchor": "First Marshal Ilyra Vask"
+      },
+      "visibility": "dm"
+    },
+    {
+      "id": "deren-korr",
+      "name": "Marshal Deren Korr",
+      "faction": "veyr",
+      "definition": "Field command; favors reinforcing troops, securing gains and supplies.",
+      "source": {
+        "path": "world/politics/veyr-regional-security.md",
+        "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+        "anchor": "Marshal Deren Korr"
+      },
+      "visibility": "dm"
+    },
+    {
+      "id": "sera-veyt",
+      "name": "Director Sera Veyt",
+      "faction": "veyr",
+      "definition": "Commonwealth Service Directorate; political reliability and institutional scrutiny.",
+      "source": {
+        "path": "world/politics/veyr-regional-security.md",
+        "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+        "anchor": "Director Sera Veyt"
+      },
+      "visibility": "dm"
+    },
+    {
+      "id": "dominion-emperor",
+      "name": "Mortal emperor",
+      "faction": "iron-dominion",
+      "definition": "Delegated imperial government and conquest; seeks indispensable standing under Gruumsh.",
+      "source": {
+        "path": "world/politics/iron-dominion.md",
+        "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
+        "anchor": "Mortal emperor"
+      },
+      "visibility": "dm"
+    },
+    {
+      "id": "gruumsh",
+      "name": "Gruumsh",
+      "faction": "iron-dominion",
+      "definition": "Living sovereign; delegated authority and claims to captured divine spoils.",
+      "source": {
+        "path": "world/politics/iron-dominion.md",
+        "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
+        "anchor": "Iron Dominion"
+      },
+      "visibility": "dm"
+    },
+    {
+      "id": "moradin",
+      "name": "Moradin",
+      "faction": "kheldorn",
+      "definition": "Living deity with established defensive commitment to Kheldorn, not sovereign of all dwarven states.",
+      "source": {
+        "path": "world/politics/dwarves-accord.md",
+        "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+        "anchor": "The dwarven states"
+      },
+      "visibility": "dm"
+    }
+  ],
+  "factions": [
+    {
+      "id": "veyr",
+      "name": "Veyran Commonwealth",
+      "definition": "Military state asserting security, service and mortal sovereignty; competing institutional interests.",
+      "source": {
+        "path": "world/politics/veyr-regional-security.md",
+        "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+        "anchor": "The Veyran Commonwealth"
+      }
+    },
+    {
+      "id": "iron-dominion",
+      "name": "Iron Dominion",
+      "definition": "Multiethnic empire under Gruumsh with a mortal emperor and delegated competing institutions.",
+      "source": {
+        "path": "world/politics/iron-dominion.md",
+        "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
+        "anchor": "Iron Dominion"
+      }
+    },
+    {
+      "id": "kheldorn",
+      "name": "Kheldorn",
+      "definition": "Independent shield-dwarf kingdom of fortified clan holds.",
+      "source": {
+        "path": "world/politics/dwarves-accord.md",
+        "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+        "anchor": "The dwarven states"
+      }
+    },
+    {
+      "id": "aundar",
+      "name": "Aundar",
+      "definition": "Independent gold-dwarf kingdom of hereditary crown and prestigious clans.",
+      "source": {
+        "path": "world/politics/dwarves-accord.md",
+        "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+        "anchor": "The dwarven states"
+      }
+    },
+    {
+      "id": "talveren",
+      "name": "Seven Holds of Talveren",
+      "definition": "Independent founded polity of clan council and elected high ruler.",
+      "source": {
+        "path": "world/politics/dwarves-accord.md",
+        "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+        "anchor": "The dwarven states"
+      }
+    }
+  ],
+  "limits": "Only explicitly curated stable definition fields are shared. Existing mixed world/politics, atlas master and campaign-specific histories are not automatically copied or treated as a clean starting timeline. No current officeholder survival, ownership, relationship, scheme progress, discovery, exact geometry or news is inferred for an independently initialized era. Starting mutable conditions need explicit seed evidence."
+}

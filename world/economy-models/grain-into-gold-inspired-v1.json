@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "grain-into-gold-inspired-v1",
+  "currency": {
+    "cp_per_sp": 10,
+    "cp_per_gp": 100
+  },
+  "calendar_source": "world/setting-rules/new-unnamed-world.json",
+  "accounting": {
+    "actual_receipts_only": true,
+    "profit_is_not_cash": true,
+    "separate_receivables": true,
+    "separate_payroll_tax_and_inventory": true,
+    "require_explicit_contract_and_payer": true,
+    "negative_outcomes_allowed": true
+  },
+  "sources": [
+    {
+      "path": "campaign/continuity/rules-estate-economy.md",
+      "blob": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+      "anchor": "Grain Into Gold"
+    },
+    {
+      "path": "campaign/continuity/rules-quest-design.md",
+      "blob": "5e5ba2d58a6fa6b5089d77d65737e214423ecd85",
+      "anchor": "Quest rewards grounded in the economy"
+    }
+  ],
+  "limits": "Reusable accounting conventions, not copied wages, prices, rates, taxation, property titles, funds, Carrow obligations or existing settlements. Actual accounts and local approved parameters are campaign-instance owners. No assumed new-player wealth."
+}

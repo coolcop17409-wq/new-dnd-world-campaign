@@ -20,7 +20,8 @@
     "trackers/csv/",
     "prep/dm-only/",
     "campaigns/valenthia/ruleset.json",
-    "campaigns/valenthia/character-overrides.json"
+    "campaigns/valenthia/character-overrides.json",
+    "campaigns/valenthia/experience.json"
   ],
   "instance_preparation": [
     "prep/dm-only/world-development/",
@@ -28,5 +29,10 @@
   ],
   "source_policy": "Source-backed compatibility paths remain unchanged. A separate campaign must supply disjoint live, original and mutable owner routes and its own exact baseline/profile.",
   "no_gameplay": true,
-  "ruleset_policy": "Explicit ruleset selection and separate per-instance overrides. Never copy Valenthia's authority, mutable resource pools, personal history or owner policy to another timeline."
+  "ruleset_policy": "Explicit ruleset selection and separate per-instance overrides. Never copy Valenthia's authority, mutable resource pools, personal history or owner policy to another timeline.",
+  "shared_seed": "world/baselines/new-unnamed-world-v1.json",
+  "adventure_templates": "content/adventure-templates/index.json",
+  "economy_model": "world/economy-models/grain-into-gold-inspired-v1.json",
+  "experience": "campaigns/valenthia/experience.json",
+  "discovery_owner": "existing accepted atlas/quest/NPC knowledge evidence; no global player_known inheritance"
 }

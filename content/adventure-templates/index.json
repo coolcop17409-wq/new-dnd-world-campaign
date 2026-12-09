@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "generic-adventure-templates-v1",
+  "templates": [
+    {
+      "id": "regional-pressure",
+      "title": "Regional authority and its limits",
+      "entry": "An actual institution pursues an independently grounded objective; opposing interests make a consequential choice possible.",
+      "requirements": "Independent evidence, finite means, two viable approaches, actual outcome and separate information route.",
+      "source": {
+        "path": "content/adventure-patterns.md",
+        "blob": "420a5c371c9d34560d7eead1b80a82456556452b",
+        "anchor": "Reusable adventure patterns"
+      },
+      "status": "template_only"
+    },
+    {
+      "id": "site-discovery",
+      "title": "Environmental discovery",
+      "entry": "A physical trace or accessible landmark suggests an optional investigation.",
+      "requirements": "Real terrain, verified dangers, clues that change understanding, meaningful safe withdrawal and closure.",
+      "source": {
+        "path": "content/adventure-patterns.md",
+        "blob": "420a5c371c9d34560d7eead1b80a82456556452b",
+        "anchor": "Reusable adventure patterns"
+      },
+      "status": "template_only"
+    },
+    {
+      "id": "local-rescue",
+      "title": "Local rescue",
+      "entry": "An actual person or creature faces a bounded local danger.",
+      "requirements": "Position, time, available assistance, concrete alternatives and consequences; no manufactured victim.",
+      "source": {
+        "path": "content/adventure-patterns.md",
+        "blob": "420a5c371c9d34560d7eead1b80a82456556452b",
+        "anchor": "Reusable adventure patterns"
+      },
+      "status": "template_only"
+    },
+    {
+      "id": "community-life",
+      "title": "Settlement life",
+      "entry": "An inhabited place offers ordinary work, customs and people with their own interests.",
+      "requirements": "Voluntary contacts, relevant culture, credible offers, no automatic assignment or inventory grant.",
+      "source": {
+        "path": "content/adventure-patterns.md",
+        "blob": "420a5c371c9d34560d7eead1b80a82456556452b",
+        "anchor": "Reusable adventure patterns"
+      },
+      "status": "template_only"
+    },
+    {
+      "id": "independent-ambition",
+      "title": "Companion or rival ambition",
+      "entry": "A person acts on their own established knowledge and resources.",
+      "requirements": "Distinct motives, consent, meaningful interaction, actual consequences and an independent ending.",
+      "source": {
+        "path": "content/adventure-patterns.md",
+        "blob": "420a5c371c9d34560d7eead1b80a82456556452b",
+        "anchor": "Reusable adventure patterns"
+      },
+      "status": "template_only"
+    },
+    {
+      "id": "news-consequence",
+      "title": "World consequence",
+      "entry": "An actual event reaches the party through an informed credible source.",
+      "requirements": "Real chronology and witness route; allow ignore, follow or verify without compulsory sequel.",
+      "source": {
+        "path": "content/adventure-patterns.md",
+        "blob": "420a5c371c9d34560d7eead1b80a82456556452b",
+        "anchor": "Reusable adventure patterns"
+      },
+      "status": "template_only"
+    }
+  ],
+  "limits": "Reusable design patterns only. No automatically introduced/accepted quests, rewards, named targets, dates, location or opposition. Existing Valenthia arcs and outcomes stay in their owners."
+}

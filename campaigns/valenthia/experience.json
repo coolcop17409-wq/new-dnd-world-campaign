@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "campaign_id": "valenthia",
+  "preferences": {
+    "combat": "substantial_and_contextual",
+    "tactics": "detailed",
+    "politics": "deep",
+    "exploration": "open",
+    "economy": "detailed_when_relevant",
+    "companions": "deep",
+    "consequences": "persistent",
+    "pacing": "decision_point",
+    "narration": "immersive_concise",
+    "visuals": "existing_approved_at_transitions",
+    "dice": "existing_exact_delegation",
+    "romance": "consent_and_independent_npcs"
+  },
+  "immutable_constraints": {
+    "fair_adjudication": true,
+    "player_agency": true,
+    "genuine_rolls": true,
+    "accepted_history": true,
+    "knowledge_boundary": true
+  },
+  "source": "campaign/continuity/rules-dm-procedures.md; campaign/continuity/rules-adjudication-integrity.md; runtime/LIVE_DM_FAST_PATH.md",
+  "status": "derived_from_existing_approved_direction",
+  "notes": "Preferences shape creative delivery, not difficulty adjustment, encounter quotas, automatic permissions or retroactive rule changes."
+}
