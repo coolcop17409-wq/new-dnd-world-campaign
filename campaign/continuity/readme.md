@@ -27,7 +27,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 ## Atlas review
 
-Published master through Day 454; derivative publication is blocked on missing Library records. [Current atlas edition and partial recovery](../../assets/README.md#atlas-review).
+[Official interactive atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) · [Edition, coverage and derivative status](../../assets/README.md#atlas-review).
 
 ## Cooperative writer
 

@@ -2,7 +2,8 @@
 
 The owner chose to keep maps, portraits, and other large image assets in Drive/ChatGPT Library. This repository stores campaign text and tracker records; use the existing authoritative asset links below and do not create duplicate image copies here.
 
-- Campaign atlas master: https://chatgpt.com/library?file_id=libfile_70639e30a8e88191893e8c0afca5ed4b&account_id=personal
+- [Open the official campaign atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/). Select **Explore Orsaven** in the world toolbar.
+- Editable atlas master: https://chatgpt.com/library?file_id=libfile_70639e30a8e88191893e8c0afca5ed4b&account_id=personal
 - Current official map image supplied to the project: `Offial New World Map.png` (remains in project sources).
 - Companion portraits and scene artwork: use the existing Drive galleries and the current visual routes in `campaign/continuity/reference-visual-routes.md`.
 
@@ -10,13 +11,19 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
-**Orath routes and Greyreach passage through Day 454 · `ATLAS-D454-GREYREACH-THORNMERE-ILVARAN-001` — partial derivative recovery.** The verified interactive atlas master now carries 329 unique entries and the adopted Day 431–454 relationships: the Greyreach southward-current and Blackweir-reef hazard; the played Orsaven–Thornmere western road; Thornmere’s separate commercial survey collection; the partly played homeward route toward Raukhar’s Rest; the northern Ossent natural stone arch; and Ilvaran’s public outer-valley entry.
+**Official edition v70 · Orsaven city atlas · December 9, 2026.** The published city map has 24 district zones, 96 named locations and 87 interactive pins. All 329 regional register entries and the original world artwork were retained. City records distinguish established places from newly assigned locations and boundaries. Regional geographic coverage remains through Day 454.
+
+The existing editable master was promoted in place to version 70 and read back byte-for-byte, SHA-256 `ad8c08468935d5ca94a09ff85678e4658118e6099bd933697dbd0292d9173257`. The private [browser atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) serves this edition. [Machine-readable release and Site identity](../content/atlas-index.json) · [Atlas publishing job](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas). Keep the world artwork and large map files with their existing asset owners.
+
+### Previous regional review and derivative recovery
+
+**Orath routes and Greyreach passage through Day 454 · `ATLAS-D454-GREYREACH-THORNMERE-ILVARAN-001` — partial derivative recovery.** That edition carried 329 unique entries and the adopted Day 431–454 relationships: the Greyreach southward-current and Blackweir-reef hazard; the played Orsaven–Thornmere western road; Thornmere’s separate commercial survey collection; the partly played homeward route toward Raukhar’s Rest; the northern Ossent natural stone arch; and Ilvaran’s public outer-valley entry.
 
 Existing Thornmere and Raukhar’s Rest regional anchors are retained. The survey collection, reef hazard, stone arch and outer-valley entry are official searchable atlas locations but remain unpinned. Accepted play establishes route sequence and planning time, not exact road alignment, mileage, reef extent, sailing course or crossing coordinate. The party had entered Ilvaran’s outer valley by Day 454 but had not yet reached Raukhar’s Rest.
 
 The embedded Official world map remains byte-identical at 1774 × 887, SHA-256 `5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767`. Search, aliases, nesting, parent cycles, route order, source targets, SVG register content and candidate preview captions were independently validated.
 
-[Interactive atlas v69](https://chatgpt.com/library?file_id=libfile_70639e30a8e88191893e8c0afca5ed4b&account_id=personal) is saved and read back exactly, SHA-256 `a2b654652c5dec074deea92a6100bd98690529496f8d4788b298f0c5afecb490`.
+The v69 master was saved and read back exactly, SHA-256 `a2b654652c5dec074deea92a6100bd98690529496f8d4788b298f0c5afecb490`.
 
 **Derivative blocker:** the specified SVG `libfile_9b506d61a5208191aaa86f32100ecfe0`, transparent PNG `libfile_cb3bd386e910819187a767f1b4b6ee7a`, and preview `libfile_58d6beffe2c481918bffb5c188806a48` records now return `not_found`. Their prior immutable bytes remain recoverable and were verified: SVG v23 `022d04dc45e67502e91b101c1012ad73b2c20aecfcc1128a0f51377d712aad13`, PNG v9 `eff9cf0996966d3937c24c89b0bdd48074037fe7accc9bad6537e5c8a6868395`, preview v21 `1a8b866a49e74c077f50dd8cb185237a821e6ec0656018a2ce6cfb7949cbdc0b`. A metadata-only SVG candidate (unchanged painted geometry) and revised preview candidate passed local validation at `c004be9d12c113532a2e2848dcb9e6abafe576ab2c9032ee4e9ce10069585aaf` and `33d10ead909d199e5111d1c941db3a03ec24b5a2f08c0d5c4a72bba665ea07a0`, but were not published. Exact version restore of SVG v23 also returned `not_found`; no substitute Library identities were created. Resume derivative publication only if the original records return or the owner explicitly authorizes replacement identities.
 

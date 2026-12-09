@@ -3,12 +3,29 @@
   "mode": "source_locator_index",
   "master": {
     "library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
-    "sha256": "a2b654652c5dec074deea92a6100bd98690529496f8d4788b298f0c5afecb490",
+    "sha256": "ad8c08468935d5ca94a09ff85678e4658118e6099bd933697dbd0292d9173257",
     "review": "ATLAS-D454-GREYREACH-THORNMERE-ILVARAN-001",
     "coverage_day": 454,
     "exact_names_sha256": "1911169204bd5467d12d1a020b8af665eaa9ea2b299dbc4eb502632977d9bf72",
     "exact_names_fnv32": "7aefe821",
-    "source": "assets/README.md"
+    "source": "assets/README.md",
+    "edition": 70,
+    "site": {
+      "project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+      "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+      "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_65abdadf84ec8191881ca7f226dc6aba",
+      "source_commit": "835d04d4443e6804be41686cd47b1a45ef7b32dd",
+      "deployment_id": "appgdep_6b199a741aa481918a5352b32204031b"
+    },
+    "city_maps": {
+      "orsaven": {
+        "source": "city-atlas-data",
+        "edition": "ORSAVEN-CITY-MAP-20261209-001",
+        "districts": 24,
+        "locations": 96,
+        "pins": 87
+      }
+    }
   },
   "entries": {
     "atlas.harrowdelve.b70772af": {
