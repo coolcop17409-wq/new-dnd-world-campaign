@@ -29,6 +29,11 @@ jobs:
           if test -f reports/runtime-v2/production/fixture-entry.json; then
             python3 engine/test-production-compat.py
           fi
+      - name: Compare deterministic character projections with actual legacy replay
+        run: |
+          if test -f reports/runtime-v2/production/fixture-entry.json; then
+            python3 engine/test-project-characters.py
+          fi
       - name: Verify existing legacy transport regressions
         run: python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q
       - name: Preserve exact baseline and fixture reports
