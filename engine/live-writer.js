@@ -43,6 +43,10 @@
     const due=A.selectDue(snapshot.schemes,index,through,signals);
     return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
+  function turnPins(head,entry,tree){
+    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...entry.events.flatMap(e=>e.owner_paths||[])])];
+    return Object.fromEntries(paths.map(p=>[p,tree[p]||null]));
+  }
   async function commitTurn(transport,branch,entry){
     req(branch==="main"||fixtureBranch(branch),"Unapproved branch");
     const b=await base(transport,branch),h=b.head,path=P.chunkPath(entry);
@@ -50,7 +54,7 @@
     if(Object.hasOwn(b.tree.files,path)){
       const old=await b.read(path),record=h.turns.find(t=>t.path===path);
       req(record&&record.blob===old.sha&&record.digest===P.hash(JSON.parse(old.content))&&eq(JSON.parse(old.content),entry),"Conflicting retry; preserve exact original");
-      return {status:"idempotent",commit:b.ref,head:h,original_path:path,original_blob:old.sha};
+      return {status:"idempotent",commit:b.ref,head:h,head_blob:b.tree.files[P.headPath],original_path:path,original_blob:old.sha,source_pins:turnPins(h,entry,b.tree.files)};
     }
     req(entry.base_commit===b.ref,"Base changed; preserve accepted rolls, recheck relevant pins and rebind before publishing");
     const context={scheme_tables:{},evidence_files:{}};
@@ -79,7 +83,7 @@
     req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),plan.head),"Atomic transaction readback mismatch");
     req(eq(P.fingerprint(published.files),plan.head.recovery),"Published recovery index mismatch");
     // Later unrelated maintenance commits do not invalidate the already verified durable turn.
-    return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob};
+    return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob,source_pins:turnPins(plan.head,entry,published.files)};
   }
   async function queueBoundary(transport,branch,request_id,reason){
     const b=await base(transport,branch,false),active=JSON.parse((await b.read(P.profile.active_recovery)).content);
@@ -91,14 +95,14 @@
     // Reuse only an exact boundary-inventory index; rebuild from immutable originals on drift.
     let index=null;
     if(Object.hasOwn(b.tree.files,P.profile.boundary_index)){index=JSON.parse((await b.read(P.profile.boundary_index)).content)}
-    if(!I.valid(index,b.tree.files,P.profile)){
+    if(!I.valid(index,b.tree.files,P.profile,transport.hashBlob)){
       const paths=Object.keys(I.pins(b.tree.files,P.profile)),files={};
-      for(const p of paths)files[p]=await b.read(p);
+      for(let i=0;i<paths.length;i+=8){const batch=paths.slice(i,i+8),rows=await Promise.all(batch.map(p=>b.read(p)));batch.forEach((p,j)=>files[p]=rows[j])}
       index=I.build(files,b.tree.files,P.profile);
     }
     const prior=I.overlap(index,boundary,pending);
     if(prior)return {status:"earlier_boundary_exists",path:prior.path};
-    const content=P.json(boundary),indexContent=P.json(I.append(index,path,boundary,transport.hashBlob(content)));
+    const content=P.json(boundary),indexContent=P.json(I.append(index,path,boundary,transport.hashBlob(content),content));
     const tree=await transport.createTree(b.tree.sha,[{path,mode:"100644",type:"blob",content},{path:P.profile.boundary_index,mode:"100644",type:"blob",content:indexContent}]),commit=await transport.createCommit(b.ref,tree,"Queue existing accepted projection "+request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Boundary ref rejected");
     const [f,idx]=await Promise.all([transport.readFile(path,commit),transport.readFile(P.profile.boundary_index,commit)]);req(f.content===content&&idx.content===indexContent,"Boundary/index readback mismatch");
@@ -115,6 +119,16 @@
     const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
     return I.segmentPlan(b.head,m[1],P.profile.history_page_size);
   }
+  async function sealHistorySegments(transport,branch){
+    const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const plan=I.sealPlan(b.head,m[1],b.tree.files,P.profile,transport.hashBlob,P.json);
+    if(!plan.elements.length)return {status:"no_change",covered_revision:plan.covered_revision,segments:plan.manifest.segments.length};
+    const tree=await transport.createTree(b.tree.sha,plan.elements),commit=await transport.createCommit(b.ref,tree,"Seal derived verified history segments");
+    req(await transport.updateRef(branch,b.ref,commit)===true,"History segment ref rejected");
+    const published=await transport.readTree(commit);
+    req(plan.elements.every(e=>published.files[e.path]===transport.hashBlob(e.content))&&published.files[P.headPath]===b.tree.files[P.headPath],"History segment readback mismatch");
+    return {status:"verified",commit,covered_revision:plan.covered_revision,segments:plan.manifest.segments.length};
+  }
   async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
@@ -126,7 +140,7 @@
   }
   async function commitTurnHot(transport,branch,entry){
     const {head,...receipt}=await commitTurn(transport,branch,entry);
-    return {...receipt,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
+    return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,composeTurn:C.compose};
+  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,composeTurn:C.compose};
 })

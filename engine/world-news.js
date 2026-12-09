@@ -31,15 +31,19 @@
     if(report.certainty==="rumor"){
       req(report.source_event===report.heard_event&&!own(report,"occurred_at"),"A rumor is actual testimony, not a confirmed world event");return;
     }
-    req(text(report.occurred_at)&&text(report.source_event),"A factual development needs an actual occurrence and event");
+    req(text(report.occurred_at)&&text(report.source_event)&&report.source_event!==report.heard_event,"A factual development needs a distinct actual occurrence and event");
     const occurrence=A.moment(report.occurred_at),heard=A.moment(report.heard_at);
-    req(occurrence<=heard,"News cannot precede its cause");
+    req(text(report.departed_at)&&text(report.arrived_at)&&text(report.channel),"Factual news needs an actual communication route and timestamps");
+    const depart=A.moment(report.departed_at),arrive=A.moment(report.arrived_at);
+    req(occurrence<=depart&&depart<=arrive&&arrive<=heard,"News cannot precede its cause or reach V before the transmission");
+    req(report.origin===report.destination||arrive>depart||report.channel==="established-instant-magical-channel","Distant news requires elapsed transit or established instant magical communication");
     if(events.has(report.source_event)){
       req(occurrence>=stamp(head.state.clock)&&occurrence<=stamp(entry.runtime_v2.clock),"New occurrence outside actual turn");return;
     }
     req(history.events.includes(report.source_event)||head.new_event_ids.includes(report.source_event),"News source is not accepted history");
     const p=report.source_path,f=context.evidence_files?.[p];
     req(text(p)&&p.startsWith(profile.recovery_root+"/")&&p.endsWith(".json")&&f&&f.sha===tree[p]&&f.sha===report.source_pin,"News requires the exact accepted original and pin");
+    req(history.accepted_interval_paths.includes(p)||head.turns.some(t=>t.path===p&&t.event_ids.includes(report.source_event)),"Reserved or voided historical evidence cannot establish a news event");
     const raw=JSON.parse(f.content);
     req(raw.mode==="accepted_play"&&raw.events.some(e=>e.event_id===report.source_event&&e.accepted===true),"Actual news cause missing from source");
     req(occurrence>=cpTime(raw.source_checkpoint)&&occurrence<=cpTime(raw.destination_checkpoint),"News occurrence outside verified source interval");
@@ -62,7 +66,7 @@
       }
       const n=r.report;
       req(n&&text(n.arc)&&text(n.news_id)&&text(n.heard_event)&&text(n.speaker)&&text(n.origin)&&text(n.destination)&&text(n.route_basis)&&text(n.statement)&&text(n.heard_at),"Incomplete delivered news evidence");
-      req(scene.focus==="open"&&Array.isArray(scene.actors)&&scene.actors.includes(n.speaker)&&events.has(n.heard_event),"Report must actually reach party through an accessible scene source");
+      req(scene.focus==="open"&&Array.isArray(scene.actors)&&scene.actors.includes(n.speaker)&&Array.isArray(scene.access)&&scene.access.includes(n.speaker)&&events.has(n.heard_event),"Report must actually reach party through an accessible scene source");
       const delivery=events.get(n.heard_event);
       req(delivery.owner_paths.some(p=>p.startsWith("campaign/continuity/")),"Private-only event cannot establish heard news");
       req(n.heard_event===scene.event||(scene.checks||[]).some(c=>(c.event||scene.event)===n.heard_event)||(scene.untracked||[]).includes(n.heard_event),"Report must be linked to the actual scene");
@@ -71,9 +75,10 @@
       req(A.csv(catalog.content).some(a=>a.id===n.arc&&a.scale==="major"),"Closure news must develop a major registered arc");
       req(n.news_id===n.arc+":"+n.source_event&&!state.delivered.some(x=>x.news_id===n.news_id||x.source_event===n.source_event),"Repeated news is not a new development");
       source(n,entry,head,history,events,tree,context,profile);
-      req(state.pending.every(c=>c.arc!==n.arc),"Closure news must concern another major arc or separately registered sequel");
-      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:state.pending.map(c=>c.closure)});
-      state.pending=[];
+      const resolved=state.pending.filter(c=>c.arc!==n.arc);
+      req(resolved.length>0,"Closure news must concern another major arc or separately registered sequel");
+      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:resolved.map(c=>c.closure)});
+      const done=new Set(resolved.map(c=>c.closure));state.pending=state.pending.filter(c=>!done.has(c.closure));
     }
     req(used.size===rows.size,"News review outside actual eligible scene");
     validate(state);return R.equal(state,prior)?head.world_news:state;

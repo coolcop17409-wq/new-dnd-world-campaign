@@ -215,7 +215,7 @@
     if(stamp(v.clock)!==stamp(head.state.clock)||entry.npc_review){const source=schemeSnapshot(head,tree,context);next.state.schemes=source.schemes;next.scheme_pins=source.pins}
     reviewWorld(next.state,entry,evidence.events,tree,context,history,head);
     for(const op of v.operations)applyOperation(next.state,op,entry,evidence.events,tree);
-    if(N){const news=N.apply(head,entry,evidence.events,history,tree,context,profile);if(news!==undefined)next.world_news=news}
+    req(N,"Production news gate unavailable");const news=N.apply(head,entry,evidence.events,history,tree,context,profile);if(news!==undefined)next.world_news=news;
     if(v.sync_reason!==undefined)req(["combat_end","significant_exploration","qualifying_rest","major_transaction","quest_milestone","npc_milestone","substantive_exchanges","explicit_sync","pause","chat_handoff"].includes(v.sync_reason),"Unknown genuine sync reason");
     next.state.clock=clone(v.clock);req(next.state.scene.pending===entry.pending_action,"Current packet must preserve exact pending action");
     if(head.state.scene.id!==next.state.scene.id)req(v.operations.some(o=>o.path.length===1&&o.path[0]==="scene"),"New scene requires complete source-grounded scene packet");
