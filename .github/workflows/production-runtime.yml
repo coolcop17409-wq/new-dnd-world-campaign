@@ -44,7 +44,7 @@ jobs:
         run: python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q
       - name: Exercise incremental watermark regressions and current planning
         run: |
-          python3 -m unittest automation.test_domain_watermarks automation.test_quest_cache automation.test_campaign_jobs -v
+          python3 -m unittest automation.test_domain_watermarks automation.test_quest_cache automation.test_campaign_jobs automation.test_live_dm_fastpath -v
           python3 -m automation.domain_watermarks > reports/runtime-v2/production/domain-plan.json
       - name: Seed actual scoped validator candidates on the isolated architecture branch
         if: startsWith(github.ref, 'refs/heads/architecture/refinement-') || startsWith(github.ref, 'refs/heads/architecture/complete-roadmap-')

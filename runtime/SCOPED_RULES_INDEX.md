@@ -4,6 +4,7 @@ All detailed RULES remain authoritative in their existing owning files. The head
 
 | Decision or question | First reference |
 | --- | --- |
+| Material ruling dispute, reward challenge, NPC/economic concession, proposed design override | `campaign/continuity/rules-adjudication-integrity.md` — OOC-DM-INDEPENDENCE-20261208-001; then the applicable owning rule and exact accepted evidence |
 | Authority, source restrictions, general play rulings | `campaign/continuity/rules.md` then applicable domain RULES |
 | Combat tactics, genuine dice, independent NPCs, Help/position, conditional checks | `campaign/continuity/rules-dm-procedures.md` → `## Play, agency and dice`, `## Active encounter fast path` |
 | V attacks, Soulknife, martial points, superiority, psionics | `campaign/continuity/rules-combat-recovery.md` → `## V: attacks, psionics and martial homebrew`, plus `## Standing combat priorities` and latest Day281 corrections |

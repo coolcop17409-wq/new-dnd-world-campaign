@@ -2,6 +2,9 @@
 
 The owner's 2026-11-20 GitHub cutover remains active. This file is a **short index**, not a gameplay journal. Historical Drive Docs/workbooks are read-only references; maps/large images remain in Drive/Library. Public DM-only material still has in-game revelation restrictions. Superseded routing text is preserved verbatim in `archive/continuity/continuity-routing-before-auto-sync-20261121.md`.
 
+## Adjudication integrity
+Apply [DM independence and adjudication integrity](rules-adjudication-integrity.md) (OOC-DM-INDEPENDENCE-20261208-001). Distinguish play, review of a disputed ruling, and explicitly approved game development; uphold supported outcomes in either direction and correct evidenced errors. Do not convert dissatisfaction into authorization, or interfere with the owner's express scoped design decisions. No gameplay change from this procedure alone.
+
 ## Mandatory scoped startup
 
 Read README.md → AGENTS.md → campaign/continuity/readme.md; read engine/activation.json. When active, use the pinned bundle and `openHot` primary live packet in engine/LIVE_RUNTIME.md. The bundle checks the legacy owner checkpoint, exact current state and immutable recovery fingerprint in one scoped opening. It returns the actual pending action and current counters. Read runtime/LIVE_DM_FAST_PATH.md for creative/agency and scoped rule guidance; obtain only genuinely relevant missing or changed owner facts, never bulk-read histories. The legacy CAMPAIGN_STATE is owner coverage, not the current pause if it trails accepted play. Do not use old generated PLAY_NOW, SCENE_CACHE or dashboard to overwrite current values. When the runtime is disabled after a verified rollback, the older chunked recovery route remains available: read CAMPAIGN_STATE, recover exact later immutable originals using automation/recovery/CHUNKS.md, cross-check generated packet and actual owners, and continue the precise accepted pause.

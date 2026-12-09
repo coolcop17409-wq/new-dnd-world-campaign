@@ -248,3 +248,6 @@ Hessa's available Silverward and seat funds fully interchangeable under standing
 Exact user 'She can mix it, all her coin can be used for both Silverward and the ancestorial seat' overrides ringfencing for these two properties. Actual expenses/revenues separately attributed; no double-counting or authority over other funds.
 
 [Original accepted evidence](../../archive/continuity/accepted-d325-d462/events-0351-0400.json).
+
+## Independent economic adjudication — OOC-DM-INDEPENDENCE-20261208-001
+Apply [DM independence and adjudication integrity](rules-adjudication-integrity.md). Keep adopted economy and legitimate authorized management active, but distinguish V's objectives, requested forecasts and proposed policies from actual earned income, contracts, cash, costs and demand. Do not guarantee profit, waive costs, invent buyers, adjust a valid draw, or transfer assets/benefits merely because a result is challenged. Use exact economic evidence, genuine uncertainty, real bargaining and competent independent staff; correct documented errors symmetrically. Preserve all established explicit economic rulings, standing authority, prior accepted settlements and actual owner values. No new reserve floor, tax, price, expense, income or fictional time arises from this standard.

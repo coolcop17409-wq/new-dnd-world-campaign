@@ -42,3 +42,23 @@ class LiveDMContractTests(unittest.TestCase):
         self.assertIn("explicit_user_or_local_tool_trace_only",code)
         self.assertIn("source_evidence",code)
         self.assertNotIn("requests.get(",code)
+
+def test_adjudication_integrity_is_routed_through_existing_systems(self):
+        policy_id="OOC-DM-INDEPENDENCE-20261208-001"
+        policy="campaign/continuity/rules-adjudication-integrity.md"
+        for p in ("README.md","AGENTS.md","campaign/continuity/readme.md",
+                  "campaign/continuity/rules.md","campaign/continuity/rules-dm-procedures.md",
+                  "campaign/continuity/rules-quest-design.md","campaign/continuity/rules-estate-economy.md",
+                  "runtime/LIVE_DM_FAST_PATH.md","runtime/SCOPED_RULES_INDEX.md",
+                  "engine/LIVE_RUNTIME.md","automation/jobs/definitions/quests.md",
+                  "automation/jobs/definitions/maintenance.md","prep/dm-only/quest-delivery/README.md"):
+            with self.subTest(path=p):
+                self.assertIn(policy_id,read(p))
+                self.assertIn("rules-adjudication-integrity.md",read(p))
+        text=read(policy)
+        for phrase in ("Disagreement alone is not a correction","normally prospective",
+                       "No outcome-shopping or retroactive balancing","No compensatory rewards or punishment",
+                       "correct a demonstrated error even when correcting it disadvantages V",
+                       "Respect final explicit owner decisions","not played events",
+                       "not a ninth numerical rating","no gameplay write"):
+            self.assertIn(phrase,text)

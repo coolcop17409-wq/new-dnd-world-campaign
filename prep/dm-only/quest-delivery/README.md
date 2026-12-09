@@ -46,3 +46,6 @@ A validator can test a missing receipt, status contradiction and recorded eligib
 
 ## Prospective closure-to-news
 See OOC-WORLD-NEWS-20261208-001 and news-channels.csv. Channel rows are conditional prep only, not events, public reports or introductions. Source occurrence and actual communication must be separately established in play; no reset or retroactive closure. Existing quest_delivery scene/event evidence anchors news review, persisting pending obligations in active runtime.
+
+## Editorial integrity gate — OOC-DM-INDEPENDENCE-20261208-001
+Apply the existing QDF-1 qualitative adjudication-integrity gate and campaign/continuity/rules-adjudication-integrity.md in the normal played-experience pass. Check actual challenge/concession evidence, applicable authority, fixed facts and consequences. Flag unsupported accommodation and unjustified resistance, not legitimate corrections or owner-approved scoped design changes. Use the existing private ledger, avoid retroactive punishment and mark unavailable transcript evidence unassessable. No new schema, score, worker or synthetic gameplay.
