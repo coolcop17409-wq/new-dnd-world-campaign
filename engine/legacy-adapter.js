@@ -32,14 +32,32 @@
     }
     return result;
   };
-  function due(schemes,through,signals=[]){
+  function isDue(row,through,signals=[]){
     const cutoff=moment(through);
-    return Object.values(schemes).flatMap(row=>{
-      if(row.next_check==="closed")return [];
-      const date=row.next_check==="signal"?null:moment(row.next_check),timed=date!==null&&date<=cutoff,changed=row.wake_on.split(/\s+/).some(x=>signals.includes(x));
-      return timed||changed?[{id:row.scheme_id,effective_at:timed?date:cutoff,actor:row.actor_id,source:row.owner_path,previous:row.last_review,next_check:row.next_check}]:[];
+    return row.next_check!=="closed"&&(row.next_check!=="signal"&&moment(row.next_check)<=cutoff||row.wake_on.split(/\s+/).some(x=>signals.includes(x)));
+  }
+  function buildDueIndex(schemes){
+    const timed=[],bySignal=Object.create(null);
+    for(const row of Object.values(schemes)){
+      if(row.next_check==="closed")continue;
+      if(row.next_check!=="signal")timed.push({id:row.scheme_id,at:moment(row.next_check)});
+      for(const tag of new Set(row.wake_on.split(/\s+/).filter(Boolean)))(bySignal[tag]??=[]).push(row.scheme_id);
+    }
+    timed.sort((a,b)=>a.at-b.at||(a.id<b.id?-1:a.id>b.id?1:0));
+    return {timed,bySignal};
+  }
+  function selectDue(schemes,index,through,signals=[]){
+    const cutoff=moment(through),ids=new Set();
+    let lo=0,hi=index.timed.length;
+    while(lo<hi){const mid=(lo+hi)>>>1;if(index.timed[mid].at<=cutoff)lo=mid+1;else hi=mid}
+    for(let i=0;i<lo;i++)ids.add(index.timed[i].id);
+    for(const signal of new Set(signals))for(const id of index.bySignal[signal]||[])ids.add(id);
+    return [...ids].map(id=>{
+      const row=schemes[id],date=row.next_check==="signal"?null:moment(row.next_check);
+      return {id,effective_at:date!==null&&date<=cutoff?date:cutoff,actor:row.actor_id,source:row.owner_path,previous:row.last_review,next_check:row.next_check};
     }).sort((a,b)=>a.effective_at-b.effective_at||(a.id<b.id?-1:a.id>b.id?1:0));
   }
+  function due(schemes,through,signals=[]){return selectDue(schemes,buildDueIndex(schemes),through,signals)}
   function buildIndex(tree,sources,source_commit){
     const entities=Object.create(null),missing=[];
     const known=(p)=>own(tree,p);
@@ -81,5 +99,5 @@
     assert(Object.keys(result).length===3,"Incomplete party");
     return result;
   }
-  return {csv,moment,parseSchemes,due,buildIndex,party};
+  return {csv,moment,parseSchemes,due,isDue,buildDueIndex,selectDue,buildIndex,party};
 })

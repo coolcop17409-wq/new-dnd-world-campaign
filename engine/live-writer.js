@@ -1,4 +1,4 @@
-(function createLiveWriter(P,R){
+(function createLiveWriter(P,R,A,W){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -10,16 +10,37 @@
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
     req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
+    if(activation.profile_path){
+      req(activation.profile_blob===tree.files[activation.profile_path],"Campaign profile pin changed");
+      req(eq(JSON.parse((await read(activation.profile_path)).content),P.profile),"Campaign profile differs from trusted connector");
+    }
     const history=includeHistory?JSON.parse((await read(P.historyPath)).content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     return {ref,tree,read,activation,head:h,history};
   }
   async function open(transport,branch,requested=[]){
-    const b=await base(transport,branch,false),owner=(await b.read("campaign/continuity/campaign-state.md")).content;
+    const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
-    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),"campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md",...requested])];
+    const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
     return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
+  }
+  function hotState(state){const {schemes,...hot}=state;return hot}
+  function hotPacket(packet){
+    const {schemes,...state}=packet.state;
+    return {...packet,state,scheme_count:Object.keys(schemes).length,world_review_required:"Elapsed fictional time or changed signals require reviewDue and the original review receipt"};
+  }
+  async function openHot(transport,branch,requested=[]){return hotPacket(await open(transport,branch,requested))}
+  async function reviewDue(transport,branch,through,signals=[],expectedRevision,expectedCheckpoint){
+    const b=await base(transport,branch,false),h=b.head;
+    req(Number.isSafeInteger(expectedRevision)&&expectedRevision===h.revision&&expectedCheckpoint===h.checkpoint,"Stale scene: reopen hot packet before world review");
+    req(Array.isArray(signals)&&signals.every(s=>typeof s==="string"&&/^[a-z0-9-]+$/.test(s)),"Invalid changed signals");
+    req(A.moment(through)>=A.moment(W.stamp(h.state.clock)),"Cannot review a proposed earlier clock without exact recovery evidence");
+    const context={scheme_tables:{}};
+    if(P.profile.scheme_paths.some(p=>b.tree.files[p]!==h.scheme_pins[p]))for(const p of P.profile.scheme_paths)context.scheme_tables[p]=await b.read(p);
+    const snapshot=P.schemeSnapshot(h,b.tree.files,context),index=A.buildDueIndex(snapshot.schemes);
+    const due=A.selectDue(snapshot.schemes,index,through,signals);
+    return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
   async function commitTurn(transport,branch,entry){
     req(branch==="main"||fixtureBranch(branch),"Unapproved branch");
@@ -33,7 +54,7 @@
     req(entry.base_commit===b.ref,"Base changed; preserve accepted rolls, recheck relevant pins and rebind before publishing");
     const context={scheme_tables:{},evidence_files:{}};
     if(entry.npc_review){
-      const tables=["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"];
+      const tables=P.profile.scheme_paths;
       if(tables.some(p=>b.tree.files[p]!==h.scheme_pins[p]))for(const p of tables)context.scheme_tables[p]=await b.read(p);
       for(const c of entry.npc_review.checks){
         if(c.earlier_source&&!context.evidence_files[c.earlier_source])context.evidence_files[c.earlier_source]=await b.read(c.earlier_source);
@@ -55,14 +76,14 @@
     return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob};
   }
   async function queueBoundary(transport,branch,request_id,reason){
-    const b=await base(transport,branch,false),active=JSON.parse((await b.read("automation/recovery/active.json")).content);
+    const b=await base(transport,branch,false),active=JSON.parse((await b.read(P.profile.active_recovery)).content);
     req(active.entries.length===0,"Earlier projection is in progress; retain current playable state");
-    const raw=(await b.read("campaign/continuity/campaign-state.md")).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
     const pending=P.pending(b.head,m[1]);if(!pending.length)return {status:"already_projected"};
-    const boundary=P.boundary(b.head,m[1],request_id,reason),path="automation/recovery/boundaries/"+request_id+".json";
+    const boundary=P.boundary(b.head,m[1],request_id,reason),path=(P.profile.boundary_root+"/")+request_id+".json";
     if(Object.hasOwn(b.tree.files,path)){const f=await b.read(path);req(eq(JSON.parse(f.content),boundary),"Conflicting immutable boundary");return {status:"durable",path,commit:b.ref}}
     // An existing boundary with any of this pending prefix prevents duplicate submission.
-    for(const p of Object.keys(b.tree.files).filter(p=>p.startsWith("automation/recovery/boundaries/")&&p.endsWith(".json"))){
+    for(const p of Object.keys(b.tree.files).filter(p=>p.startsWith((P.profile.boundary_root+"/"))&&p.endsWith(".json"))){
       const f=JSON.parse((await b.read(p)).content);
       if(f.source_checkpoint===boundary.source_checkpoint&&f.records.some(r=>pending.some(t=>t.path===r.path)))return {status:"earlier_boundary_exists",path:p};
     }
@@ -71,5 +92,9 @@
     const f=await transport.readFile(path,commit);req(f.content===content,"Boundary readback mismatch");
     return {status:"durable",path,commit};
   }
-  return {open,commitTurn,queueBoundary};
+  async function commitTurnHot(transport,branch,entry){
+    const {head,...receipt}=await commitTurn(transport,branch,entry);
+    return {...receipt,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length};
+  }
+  return {open,openHot,reviewDue,commitTurn,commitTurnHot,queueBoundary};
 })

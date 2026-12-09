@@ -19,7 +19,7 @@
       if(!["closed","signal"].includes(c.next_check))req(A.moment(c.next_check)>at,"Next timed review not after actual attempt");
       if(["acted","ended"].includes(c.outcome))req(accepted.has(c.event_id),"Actual scheme result needs accepted event");
       if(c.outcome==="reused")throw Error("Reused historical outcome requires exact external owner-evidence verifier; use legacy path");
-      const currentDue=A.due(schemes,c.at,r.signals).some(x=>x.id===c.scheme);
+      const currentDue=A.isDue(row,c.at,r.signals);
       req(currentDue,"Scheme not eligible at actual review time");
       const receipt=(event.legacy_entry?.request_id||event.event_id)+"/"+(i+1);
       req(!ids.has(receipt),"Duplicate review receipt");ids.add(receipt);

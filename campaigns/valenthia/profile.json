@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "repository": "coolcop17409-wq/new-dnd-world-campaign",
+  "campaign_id": "valenthia",
+  "live_root": "campaigns/valenthia/live",
+  "activation_path": "engine/activation.json",
+  "player_id": "v",
+  "required_actor_ids": [
+    "v",
+    "cirren",
+    "fenar",
+    "mara"
+  ],
+  "rest_progress_limit": 6,
+  "character_names": {
+    "v": "Valenthia",
+    "cirren": "Cirren",
+    "fenar": "Fenar"
+  },
+  "supplies": {
+    "ration_days": {
+      "actor_id": "v",
+      "item": "Rations (1 day)"
+    },
+    "feed_days": {
+      "actor_id": "v",
+      "item": "Feed (1 day)"
+    }
+  },
+  "owner_checkpoint": "campaign/continuity/campaign-state.md",
+  "context_paths": [
+    "campaign/continuity/session-log.md",
+    "campaign/continuity/quests.md",
+    "campaign/continuity/npcs.md"
+  ],
+  "scheme_paths": [
+    "data/npcs/schemes.csv",
+    "prep/dm-only/npcs/schemes.csv"
+  ],
+  "owner_prefixes": [
+    "campaign/continuity/",
+    "data/characters/",
+    "data/estate/",
+    "data/npcs/",
+    "trackers/csv/",
+    "world/politics/",
+    "prep/dm-only/"
+  ],
+  "recovery_root": "automation/recovery/chunks",
+  "active_recovery": "automation/recovery/active.json",
+  "boundary_root": "automation/recovery/boundaries"
+}
