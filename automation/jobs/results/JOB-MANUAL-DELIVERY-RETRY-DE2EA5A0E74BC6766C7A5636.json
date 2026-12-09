@@ -7,10 +7,93 @@
   "request_sha": "76f73b7e8be53f82a9a3a9c29a3904ff05c8bc41",
   "retry_of": "JOB-MANUAL-V3-VERIFY-QUESTS-20261208-01",
   "original_fence_blob": "a258ab6c8f2761070d5edf11887dbc59913a489c",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "started_at": "2026-12-09T17:26:24Z",
-  "claim_expires_at": "2026-12-09T17:55:00Z",
+  "claim_expires_at": "2026-12-09T17:31:04Z",
   "claim_owner": "pr61-474f9074-f3f5-11f1-9073-f9d2ab126726",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-09T17:31:04Z",
+  "tested_sha": "3b5c5c568bef3a3fd3cec5d95e898dfd725427b8",
+  "summary": "Completed bounded quest-development pass: corrected stale coverage references, archived and refreshed both nonauthoritative briefings, and developed one existing unplayed regional scenario and its independent actor's meaningful alternatives. All seven saved files independently matched readback; no live gameplay changes.",
+  "phase_commits": {
+    "claim": "480816340d098c3a3636b0cffc8bc5c5413c47b6",
+    "lease": "2924c0d372d64aea57c21e403a140a15e9188dc0",
+    "owners": "3b5c5c568bef3a3fd3cec5d95e898dfd725427b8"
+  },
+  "source_pins": {
+    "request": "76f73b7e8be53f82a9a3a9c29a3904ff05c8bc41",
+    "definition": "5e589c4f3edbc7ca860ac70be48defc24fb20c04",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "original_timeout_fence": "a258ab6c8f2761070d5edf11887dbc59913a489c",
+    "live_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "validation": {
+    "same_repository_draft_main_marker_only": true,
+    "activation_smoke_verified": true,
+    "original_timeout_fence_preserved": true,
+    "claim_absence_at_expected_main_checked": true,
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_projection": 0,
+    "owner_readbacks": 7,
+    "quest_handoffs": "One matching terminal receipt; no pending queue request",
+    "gameplay_owners_changed": false,
+    "played_quality": "No new actual-play sequence since last review. Retained existing player-feedback correction; no fabricated experience score or claimed improvement in observed play.",
+    "source_change_during_run": "Executor and job collector updated concurrently; exact-event route remained valid, no owner source overlap. Refreshed current main before lease/batch."
+  },
+  "commands": [
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "result": "PASS before design; latest accepted D462 pause, zero watchdog thresholds"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "result": "PASS before and after published owner batch"
+    },
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery automation.test_npc_active automation.handoffs.test_validate -q",
+      "result": "19 tests passed on published commit"
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "result": "PASS on published commit"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests",
+      "result": "PASS on published commit; source-pinned candidate receipt published with final result"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    }
+  ],
+  "owner_refs": [
+    "archive/continuity/quest61-region_prep.md",
+    "archive/continuity/quest61-scene_cache.md",
+    "prep/dm-only/dm-only-secret-quest-outlines.md",
+    "prep/dm-only/dm-orath-regional-arcs.md",
+    "prep/dm-only/npcs/veyr-theatre-patron.md",
+    "runtime/REGION_PREP.md",
+    "runtime/SCENE_CACHE.md"
+  ],
+  "changed_owner_paths": [
+    "archive/continuity/quest61-region_prep.md",
+    "archive/continuity/quest61-scene_cache.md",
+    "prep/dm-only/dm-only-secret-quest-outlines.md",
+    "prep/dm-only/dm-orath-regional-arcs.md",
+    "prep/dm-only/npcs/veyr-theatre-patron.md",
+    "runtime/REGION_PREP.md",
+    "runtime/SCENE_CACHE.md"
+  ],
+  "blocker": null,
+  "next_trigger": "New actual accepted play/feedback for experience assessment, eligible local contact for unplayed scenario; existing older-chapter and actor cursors retained in private index.",
+  "limitations": [
+    "Bounded one-scenario/one-actor preparation review, not whole-campaign certification.",
+    "New venue combat remains conditional on actual geometry and source checks; no fixed opponents or rewards altered.",
+    "Missing atlas derivatives and historical external dice/migration evidence remain outside this pass; no claim they were resolved.",
+    "No actual post-activation turn or new downstream projection exists to certify."
+  ],
+  "publication_notes": "Git push authentication unavailable; identical reviewed content published via authorized GitHub connector, independently read back and retested."
 }
