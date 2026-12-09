@@ -1,0 +1,12 @@
+{
+  "advances_gameplay": false,
+  "created_at": "2026-12-09T01:25:50.064702+00:00",
+  "definition_path": "automation/jobs/definitions/atlas.md",
+  "definition_sha": "299397d128941192cbe06e6f32e2687d9aeb9a37",
+  "lane": "atlas",
+  "mode": "manual",
+  "request_id": "JOB-MANUAL-V3-VERIFY-ATLAS-20261208-01",
+  "retry_of": null,
+  "schema_version": 1,
+  "source_commit": "cd22fcca8e0760f0d1633360b7601387ea53a8a7"
+}
