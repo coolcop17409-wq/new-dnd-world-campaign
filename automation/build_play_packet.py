@@ -94,7 +94,7 @@ def make_packet(state_text: str, dashboard_text: str, log_text: str | None = Non
         "",
         "## Fast-play guardrails",
         "",
-        "Use the exact player-pending choice above. V controls nondelegated speech and actions. Independent NPCs roll genuinely; do not invent dice or outcomes.",
+        "Use the pending choice from the verified active runtime (or verified legacy recovery when disabled). V controls nondelegated speech and actions. Independent NPCs roll genuinely; do not invent dice or outcomes.",
         "In active mode, save every changed accepted reply atomically using engine/LIVE_RUNTIME.md. Batch downstream owner projection at a natural boundary; never wait for it to resume durable play.",
         "This is owner-coverage only. Check engine/activation.json; in active mode use the pinned connector openHot, not this snapshot or dashboard, for the exact current pause. In disabled mode use verified legacy recovery. Scope missing facts to their owners.",
         "Scheduled workflows, real-world time and generated views never advance game time or create an event.",

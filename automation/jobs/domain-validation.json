@@ -67,14 +67,17 @@
       ],
       "dependency_selectors": [
         "automation/build_npc_active.py",
-        "automation/npc_scheme_review.py"
+        "automation/npc_scheme_review.py",
+        "campaign/continuity/campaign-state.md",
+        "campaign/continuity/session-log.md"
       ]
     },
     "quests": {
       "selectors": [
         "campaign/continuity/quests.md",
         "prep/dm-only/**",
-        "runtime/QUEST_DELIVERY.md"
+        "runtime/QUEST_DELIVERY.md",
+        "campaign/continuity/campaign-state.md"
       ],
       "validators": [
         [
@@ -85,7 +88,10 @@
       ],
       "dependency_selectors": [
         "automation/quest_delivery.py",
-        "automation/recovery_format.py"
+        "automation/recovery_format.py",
+        "runtime/SCENE_CACHE.md",
+        "automation/recovery/active.json",
+        "data/npcs/**"
       ]
     },
     "estates": {

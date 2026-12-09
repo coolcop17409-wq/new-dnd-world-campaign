@@ -69,6 +69,7 @@ def receipt(domain, row, ref, checks):
 
 def previous_receipts(root, ref, tree, config):
     prev = {}
+    tested_snapshots = {}
     for name in config["domains"]:
         p = f"{WATERMARKS}/{name}.json"
         if p not in tree:
@@ -84,9 +85,16 @@ def previous_receipts(root, ref, tree, config):
             # not against only the current files or a self-described receipt.
             spec=config["domains"][name]
             deps=spec["selectors"]+spec["dependency_selectors"]+config["global_dependencies"]
-            oldtree=tree_at(root,tested)
+            if tested not in tested_snapshots:
+                oldtree=tree_at(root,tested)
+                profile=json.loads(pinned_file(root,tested,PROFILE))
+                oldhead=json.loads(pinned_file(root,tested,profile["live_root"]+"/current.json"))
+                oldowner=pinned_file(root,tested,profile["owner_checkpoint"])
+                oldcheckpoint=re.search(r"CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)",oldowner)[1]
+                tested_snapshots[tested]=(oldtree,plan(oldhead,oldcheckpoint,oldtree,config,{}))
+            oldtree,oldplan=tested_snapshots[tested]
             expected={p:b for p,b in sorted(oldtree.items()) if match(p,deps)}
-            if expected!=value.get("source_pins"):
+            if expected!=value.get("source_pins") or oldplan[name]["pending"] or oldplan[name]["covered_request"]!=value.get("covered_request"):
                 continue
             prev[name]=value
         except (ValueError,KeyError,TypeError,subprocess.CalledProcessError):

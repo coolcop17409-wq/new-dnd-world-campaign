@@ -42,6 +42,24 @@ jobs:
         run: |
           python3 -m unittest automation.test_domain_watermarks -v
           python3 -m automation.domain_watermarks > reports/runtime-v2/production/domain-plan.json
+      - name: Seed actual scoped validator candidates on the isolated architecture branch
+        if: startsWith(github.ref, 'refs/heads/architecture/refinement-')
+        run: |
+          set +e
+          python3 -m automation.domain_watermarks --validate > reports/runtime-v2/production/domain-validation.json
+          result=$?
+          set -e
+          python3 - <<'PY'
+          import json,base64
+          p=json.load(open("reports/runtime-v2/production/domain-validation.json"))
+          print("WATERMARK_SCOPE_STATUS "+json.dumps({"verified":sorted(p["verified_receipts"]),"failures":p["failures"]},separators=(",",":")))
+          for name,value in p["verified_receipts"].items():
+              data=base64.b64encode(json.dumps(value,separators=(",",":")).encode()).decode()
+              parts=[data[i:i+4000] for i in range(0,len(data),4000)]
+              for i,part in enumerate(parts):
+                  print(f"WATERMARK_CANDIDATE {name} {i} {len(parts)} {part}")
+          PY
+          exit "$result"
       - name: Preserve exact baseline and fixture reports
         uses: actions/upload-artifact@v4
         with:
