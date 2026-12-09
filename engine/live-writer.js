@@ -90,6 +90,7 @@
     req(active.entries.length===0,"Earlier projection is in progress; retain current playable state");
     const raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
     const pending=P.pending(b.head,m[1]);if(!pending.length)return {status:"already_projected"};
+    if(request_id===null){request_id="PLAY-V2-PROJ-"+P.hash([m[1],pending[0].request_id,pending.at(-1).request_id]).slice(0,24).toUpperCase();reason=I.pendingPlan(b.head,pending).eligible_reason||"chat_handoff"}
     const boundary=P.boundary(b.head,m[1],request_id,reason),path=(P.profile.boundary_root+"/")+request_id+".json";
     if(Object.hasOwn(b.tree.files,path)){const f=await b.read(path);req(eq(JSON.parse(f.content),boundary),"Conflicting immutable boundary");return {status:"durable",path,commit:b.ref}}
     // Reuse only an exact boundary-inventory index; rebuild from immutable originals on drift.
@@ -117,7 +118,7 @@
   }
   async function planHistorySegments(transport,branch){
     const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
-    return I.segmentPlan(b.head,m[1],P.profile.history_page_size);
+    const p=I.segmentPlan(b.head,m[1],P.profile.history_page_size);return {covered_revision:p.covered_revision,segment_count:p.segments.length,uncompacted_tail:p.uncompacted_tail,compatibility_head_retained:true};
   }
   async function sealHistorySegments(transport,branch){
     const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
@@ -135,7 +136,7 @@
     req(Array.isArray(regions)&&regions.every(s=>typeof s==="string"&&s.length),"Actual regional scope required");
     const [channels,catalog]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog)]);
     const major=new Set(A.csv(catalog.content).filter(a=>a.scale==="major").map(a=>a.id));
-    const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)||x==="any-connected-settlement"));
+    const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)));
     return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
   }
   async function commitTurnHot(transport,branch,entry){

@@ -1,6 +1,6 @@
 (function createCampaignConnector(tools,repo,profile){
   "use strict";
-  profile=profile||{"schema_version":1,"repository":"coolcop17409-wq/new-dnd-world-campaign","campaign_id":"valenthia","live_root":"campaigns/valenthia/live","activation_path":"engine/activation.json","player_id":"v","required_actor_ids":["v","cirren","fenar","mara"],"rest_progress_limit":6,"character_names":{"v":"Valenthia","cirren":"Cirren","fenar":"Fenar"},"supplies":{"ration_days":{"actor_id":"v","item":"Rations (1 day)"},"feed_days":{"actor_id":"v","item":"Feed (1 day)"}},"owner_checkpoint":"campaign/continuity/campaign-state.md","context_paths":["campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md"],"scheme_paths":["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"],"owner_prefixes":["campaign/continuity/","data/characters/","data/estate/","data/npcs/","trackers/csv/","world/politics/","prep/dm-only/"],"recovery_root":"automation/recovery/chunks","active_recovery":"automation/recovery/active.json","boundary_root":"automation/recovery/boundaries"};
+  profile=profile||{"schema_version":1,"repository":"coolcop17409-wq/new-dnd-world-campaign","campaign_id":"valenthia","live_root":"campaigns/valenthia/live","activation_path":"engine/activation.json","player_id":"v","required_actor_ids":["v","cirren","fenar","mara"],"rest_progress_limit":6,"character_names":{"v":"Valenthia","cirren":"Cirren","fenar":"Fenar"},"supplies":{"ration_days":{"actor_id":"v","item":"Rations (1 day)"},"feed_days":{"actor_id":"v","item":"Feed (1 day)"}},"owner_checkpoint":"campaign/continuity/campaign-state.md","context_paths":["campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md"],"scheme_paths":["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"],"owner_prefixes":["campaign/continuity/","data/characters/","data/estate/","data/npcs/","trackers/csv/","world/politics/","prep/dm-only/"],"recovery_root":"automation/recovery/chunks","active_recovery":"automation/recovery/active.json","boundary_root":"automation/recovery/boundaries","news_catalog":"prep/dm-only/quest-delivery/arcs.csv","news_channels":"prep/dm-only/quest-delivery/news-channels.csv","boundary_index":"automation/recovery/boundary-index.json","history_page_size":64};
   if(repo!==profile.repository)throw Error("Wrong campaign repository");
   const R=(function createRuntime(){
   "use strict";
@@ -365,7 +365,190 @@
     return {domain:d,checks:clone(r.checks)};
   }
   return {stamp,resolve};
-})(R,A), P=(function createProduction(R,S,A,W,profile){
+})(R,A), N=(function createWorldNews(R,A,W){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o&&Object.hasOwn(o,k),text=x=>typeof x==="string"&&x.trim().length>0;
+  const empty=()=>({schema_version:1,pending:[],delivered:[]});
+  const stamp=t=>A.moment(W.stamp(t));
+  const cpTime=cp=>{const m=/^D(\d+)-([01]\d|2[0-3])([0-5]\d)-/.exec(cp);req(m,"News source has no exact clock");return Number(m[1])*1440+Number(m[2])*60+Number(m[3])};
+  function validate(s){
+    req(s&&s.schema_version===1&&Array.isArray(s.pending)&&Array.isArray(s.delivered),"Invalid world-news cursor");
+    const ids=new Set(),reports=new Set();
+    for(const x of s.pending){req(text(x.closure)&&text(x.arc)&&Number.isSafeInteger(x.day)&&!ids.has(x.closure)&&(!own(x,"next_trigger")||text(x.next_trigger)&&text(x.reason)&&text(x.last_review_scene)),"Invalid/duplicate pending quest closure");ids.add(x.closure)}
+    for(const x of s.delivered){req(text(x.news_id)&&text(x.source_event)&&text(x.heard_event)&&text(x.arc)&&Array.isArray(x.closures)&&x.closures.length&&!reports.has(x.news_id),"Invalid/duplicate delivered world news");reports.add(x.news_id);for(const id of x.closures){req(text(id)&&!ids.has(id),"Quest closure delivered twice");ids.add(id)}}
+    return s;
+  }
+  function closureRows(entry,events){
+    const out=new Map();
+    for(const scene of entry.quest_delivery.scenes)for(const row of scene.checks||[])if(row.outcome==="closed"){
+      const eid=row.event||scene.event;req(events.has(eid)&&text(row.arc),"Quest closure needs accepted event");out.set(eid,{closure:eid,arc:row.arc,day:scene.day,scene:scene.event});
+    }
+    // Covers local quests outside the major arc register using the existing typed quest effect.
+    for(const op of entry.runtime_v2.operations)if(op.path?.[0]==="domain_facts"&&op.after?.kind==="quest"&&op.after.value?.status==="closed"){
+      const eid=op.event_id,arc=op.after.value.arc;
+      req(events.has(eid)&&text(arc),"Local quest closure needs accepted event");
+      if(out.has(eid)){req(out.get(eid).arc===arc,"Quest closure arc mismatch");continue}
+      const scene=entry.quest_delivery.scenes.find(s=>s.event===eid||(s.untracked||[]).includes(eid)||(s.checks||[]).some(c=>(c.event||s.event)===eid));
+      req(scene,"Local quest closure needs an actual delivery scene");out.set(eid,{closure:eid,arc,day:scene.day,scene:scene.event});
+    }
+    return out;
+  }
+  function source(report,entry,head,history,events,tree,context,profile){
+    req(["confirmed","reported","rumor"].includes(report.certainty),"Report certainty must be explicit");
+    if(report.certainty==="rumor"){
+      req(report.source_event===report.heard_event&&!own(report,"occurred_at"),"A rumor is actual testimony, not a confirmed world event");return;
+    }
+    req(text(report.occurred_at)&&text(report.source_event)&&report.source_event!==report.heard_event,"A factual development needs a distinct actual occurrence and event");
+    const occurrence=A.moment(report.occurred_at),heard=A.moment(report.heard_at);
+    req(text(report.departed_at)&&text(report.arrived_at)&&text(report.channel),"Factual news needs an actual communication route and timestamps");
+    const depart=A.moment(report.departed_at),arrive=A.moment(report.arrived_at);
+    req(occurrence<=depart&&depart<=arrive&&arrive<=heard,"News cannot precede its cause or reach V before the transmission");
+    req(report.origin===report.destination||arrive>depart||report.channel==="established-instant-magical-channel","Distant news requires elapsed transit or established instant magical communication");
+    if(events.has(report.source_event)){
+      req(occurrence>=stamp(head.state.clock)&&occurrence<=stamp(entry.runtime_v2.clock),"New occurrence outside actual turn");return;
+    }
+    req(history.events.includes(report.source_event)||head.new_event_ids.includes(report.source_event),"News source is not accepted history");
+    const p=report.source_path,f=context.evidence_files?.[p];
+    req(text(p)&&p.startsWith(profile.recovery_root+"/")&&p.endsWith(".json")&&f&&f.sha===tree[p]&&f.sha===report.source_pin,"News requires the exact accepted original and pin");
+    req(history.accepted_interval_paths.includes(p)||head.turns.some(t=>t.path===p&&t.event_ids.includes(report.source_event)),"Reserved or voided historical evidence cannot establish a news event");
+    const raw=JSON.parse(f.content);
+    req(raw.mode==="accepted_play"&&raw.events.some(e=>e.event_id===report.source_event&&e.accepted===true),"Actual news cause missing from source");
+    req(occurrence>=cpTime(raw.source_checkpoint)&&occurrence<=cpTime(raw.destination_checkpoint),"News occurrence outside verified source interval");
+  }
+  function apply(head,entry,events,history,tree,context,profile){
+    const prior=head.world_news||empty();validate(prior);
+    const state=R.clone(prior),closures=closureRows(entry,events),review=entry.runtime_v2.news_review||[],used=new Set();
+    req(Array.isArray(review),"Invalid news review");
+    const rows=new Map();for(const r of review){req(r&&text(r.scene_event)&&!rows.has(r.scene_event),"Duplicate news scene review");rows.set(r.scene_event,r)}
+    for(const scene of entry.quest_delivery.scenes){
+      const additions=[...closures.values()].filter(c=>c.scene===scene.event);
+      for(const c of additions){req(!state.pending.some(p=>p.closure===c.closure)&&!state.delivered.some(p=>p.closures.includes(c.closure)),"Repeated quest closure news obligation");state.pending.push({closure:c.closure,arc:c.arc,day:c.day})}
+      const triggers=scene.triggers||[],r=rows.get(scene.event),eligible=state.pending.length&&(additions.length||triggers.some(t=>["arrival","return","planning","rest"].includes(t))&&scene.focus==="open");
+      if(!eligible&&!r)continue;
+      req(r&&state.pending.length&&events.has(scene.event),"Quest completion/next compatible scene requires news review");
+      used.add(scene.event);
+      req(["delivered","deferred","protected"].includes(r.outcome)&&text(r.reason),"News review needs actual disposition and reason");
+      if(r.outcome!=="delivered"){
+        req(text(r.next_trigger)&&!own(r,"report"),"Carry pending news with a concrete next opportunity");for(const p of state.pending){p.last_review_scene=scene.event;p.next_trigger=r.next_trigger;p.reason=r.reason}continue;
+      }
+      const n=r.report;
+      req(n&&text(n.arc)&&text(n.news_id)&&text(n.heard_event)&&text(n.speaker)&&text(n.origin)&&text(n.destination)&&text(n.route_basis)&&text(n.statement)&&text(n.heard_at),"Incomplete delivered news evidence");
+      req(scene.focus==="open"&&Array.isArray(scene.actors)&&scene.actors.includes(n.speaker)&&Array.isArray(scene.access)&&scene.access.includes(n.speaker)&&events.has(n.heard_event),"Report must actually reach party through an accessible scene source");
+      const delivery=events.get(n.heard_event);
+      req(delivery.owner_paths.some(p=>p.startsWith("campaign/continuity/")),"Private-only event cannot establish heard news");
+      req(n.heard_event===scene.event||(scene.checks||[]).some(c=>(c.event||scene.event)===n.heard_event)||(scene.untracked||[]).includes(n.heard_event),"Report must be linked to the actual scene");
+      const heard=A.moment(n.heard_at);req(heard>=stamp(head.state.clock)&&heard<=stamp(entry.runtime_v2.clock)&&Math.floor(heard/1440)===scene.day,"News heard outside played interval");
+      const catalog=context.news_catalog;req(catalog&&catalog.sha===tree[profile.news_catalog],"Missing exact major-arc register");
+      req(A.csv(catalog.content).some(a=>a.id===n.arc&&a.scale==="major"),"Closure news must develop a major registered arc");
+      req(n.news_id===n.arc+":"+n.source_event&&!state.delivered.some(x=>x.news_id===n.news_id||x.source_event===n.source_event),"Repeated news is not a new development");
+      source(n,entry,head,history,events,tree,context,profile);
+      const resolved=state.pending.filter(c=>c.arc!==n.arc);
+      req(resolved.length>0,"Closure news must concern another major arc or separately registered sequel");
+      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:resolved.map(c=>c.closure)});
+      const done=new Set(resolved.map(c=>c.closure));state.pending=state.pending.filter(c=>!done.has(c.closure));
+    }
+    req(used.size===rows.size,"News review outside actual eligible scene");
+    validate(state);return R.equal(state,prior)?head.world_news:state;
+  }
+  return {empty,validate,apply};
+})(R,A,W), I=(function createHistoryIndex(R){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},clone=R.clone,eq=R.equal;
+  const isBoundary=(p,profile)=>p.startsWith(profile.boundary_root+"/")&&p.endsWith(".json");
+  function pins(tree,profile){return Object.fromEntries(Object.entries(tree).filter(([p])=>isBoundary(p,profile)).sort((a,b)=>a[0].localeCompare(b[0])))}
+  function build(files,tree,profile){
+    const source=pins(tree,profile),bySource=Object.create(null),raw=Object.create(null);
+    req(eq(Object.keys(files).sort(),Object.keys(source).sort()),"Incomplete boundary inventory");
+    for(const [path,file] of Object.entries(files).sort((a,b)=>a[0].localeCompare(b[0]))){
+      req(file.sha===source[path],"Boundary blob changed");raw[path]=file.content;const d=JSON.parse(file.content);
+      req(d.schema_version===2&&d.ready===true&&typeof d.source_checkpoint==="string"&&Array.isArray(d.records)&&d.records.length,"Invalid immutable boundary");
+      (bySource[d.source_checkpoint]??=[]).push({path,destination:d.destination_checkpoint,records:d.records.map(r=>r.path)});
+    }
+    return {schema_version:2,pins:source,raw,by_source:bySource};
+  }
+  function valid(index,tree,profile,hashBlob){
+    try{
+      if(!index||index.schema_version!==2||!eq(index.pins,pins(tree,profile))||!index.raw||typeof hashBlob!=="function")return false;
+      const files=Object.fromEntries(Object.entries(index.raw).map(([path,content])=>[path,{sha:hashBlob(content),content}]));
+      return eq(build(files,tree,profile),index);
+    }catch(e){return false}
+  }
+  function overlap(index,boundary,pending){
+    const paths=new Set(pending.map(x=>x.path));
+    return Object.values(index.by_source).flat().find(r=>r.records.some(p=>paths.has(p)))||null;
+  }
+  function append(index,path,boundary,blob,raw){
+    req(!Object.hasOwn(index.pins,path),"Duplicate boundary index entry");
+    const i=clone(index);i.pins[path]=blob;i.raw[path]=raw;(i.by_source[boundary.source_checkpoint]??=[]).push({path,destination:boundary.destination_checkpoint,records:boundary.records.map(r=>r.path)});i.by_source[boundary.source_checkpoint].sort((a,b)=>a.path.localeCompare(b.path));return i;
+  }
+  function historyPage(head,after=0,limit=64,max=64){
+    req(Number.isSafeInteger(after)&&after>=0&&after<=head.revision&&Number.isSafeInteger(limit)&&limit>0&&limit<=max,"Invalid history page");
+    const rows=head.turns.slice(after,after+limit),next=after+rows.length;
+    return {revision:head.revision,checkpoint:head.checkpoint,after,through:next,has_more:next<head.revision,turns:clone(rows)};
+  }
+  function segmentPlan(head,coveredCheckpoint,size=64){
+    req(Number.isSafeInteger(size)&&size>0&&size<=256,"Invalid segment size");
+    const end=coveredCheckpoint===head.baseline_checkpoint?0:head.turns.findIndex(t=>t.destination_checkpoint===coveredCheckpoint)+1;
+    req(coveredCheckpoint===head.baseline_checkpoint||end>0,"Owner checkpoint outside accepted history");
+    const segments=[];
+    for(let start=0;start+size<=end;start+=size){const rows=head.turns.slice(start,start+size);segments.push({schema_version:1,campaign_id:head.campaign_id,first_revision:start+1,last_revision:start+size,source_checkpoint:rows[0].source_checkpoint,destination_checkpoint:rows.at(-1).destination_checkpoint,turns:clone(rows)})}
+    return {covered_revision:end,segments,uncompacted_tail:end%size,compatibility_head_retained:true};
+  }
+  function pendingPlan(head,pending){
+    const explicit=[...pending].reverse().find(t=>t.sync_reason)?.sync_reason;
+    return {pending_count:pending.length,first_request:pending[0]?.request_id||null,last_request:pending.at(-1)?.request_id||null,eligible_reason:explicit||(pending.length>=8?"substantive_exchanges":null),maintenance_pickup_allowed:pending.length>0};
+  }
+    function sealPlan(head,coveredCheckpoint,tree,profile,hashBlob,json){
+    const result=segmentPlan(head,coveredCheckpoint,profile.history_page_size),root=profile.live_root+"/history-segments";
+    const elements=[],sealed=[];
+    for(const segment of result.segments){
+      const path=root+"/revisions-"+String(segment.first_revision).padStart(8,"0")+"-"+String(segment.last_revision).padStart(8,"0")+".json",content=json(segment),sha=hashBlob(content);
+      if(Object.hasOwn(tree,path))req(tree[path]===sha,"Sealed history segment conflicts with accepted history");
+      else elements.push({path,mode:"100644",type:"blob",content});
+      sealed.push({path,sha,first_revision:segment.first_revision,last_revision:segment.last_revision});
+    }
+    const manifest={schema_version:1,campaign_id:head.campaign_id,covered_revision:result.covered_revision-result.uncompacted_tail,segments:sealed,derived_only:true,compatibility_head_retained:true};
+    const path=root+"/manifest.json",content=json(manifest);
+    if(tree[path]!==hashBlob(content)&&sealed.length)elements.push({path,mode:"100644",type:"blob",content});
+    return {manifest,covered_revision:result.covered_revision,elements};
+  }
+  return {pins,build,valid,overlap,append,historyPage,segmentPlan,sealPlan,pendingPlan};
+})(R), C=(function createTurnComposer(R){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o&&Object.hasOwn(o,k),text=x=>typeof x==="string"&&x.trim().length>0,clone=R.clone;
+  function compose(packet,spec){
+    req(packet&&Number.isSafeInteger(packet.revision)&&text(packet.ref)&&text(packet.checkpoint)&&text(packet.last_request_id)&&text(packet.last_event_id),"Exact hot packet required");
+    req(spec&&Array.isArray(spec.effects)&&Array.isArray(spec.events)&&spec.events.length&&text(spec.request_id)&&text(spec.destination_checkpoint)&&text(spec.pending_action)&&text(spec.source_evidence),"Explicit adjudicated turn required");
+    req(spec.player_decision&&spec.clock&&spec.rng_evidence&&spec.quest_delivery&&Array.isArray(spec.roll_uses)&&Array.isArray(spec.dispositions)&&Array.isArray(spec.owner_dispositions),"Explicit evidence and dispositions required");
+    const state=clone(packet.state),ops=[];
+    for(const x of spec.effects){
+      req(Array.isArray(x.path)&&x.path.length&&x.path.every(k=>text(k)&&!["__proto__","prototype","constructor"].includes(k))&&["add","set","remove"].includes(x.op),"Invalid effect path/operation");
+      req(text(x.event_id)&&text(x.owner_path)&&own(packet.source_pins,x.owner_path)&&text(x.basis)&&text(x.rule_source)&&x.authorization&&typeof x.player_choice==="boolean","Effect requires exact owner pin, rule, evidence and authority");
+      let parent=state;for(const k of x.path.slice(0,-1)){req(own(parent,k)&&parent[k]&&typeof parent[k]==="object"&&!Array.isArray(parent[k]),"Unknown state parent");parent=parent[k]}
+      const k=x.path.at(-1),exists=own(parent,k);req(x.op==="add"?!exists:exists,"Effect path existence mismatch");
+      const before=exists?clone(parent[k]):null;
+      if(own(x,"before"))req(R.equal(x.before,before),"Adjudicated before value differs from packet");
+      let after;
+      if(x.op==="remove"){req(!own(x,"delta")&&(!own(x,"after")||x.after===null),"Removal cannot change another value");after=null;delete parent[k]}
+      else{
+        req(own(x,"after")||own(x,"delta"),"Explicit effect result or delta required");
+        if(own(x,"delta")){req(x.op==="set"&&Number.isSafeInteger(before)&&Number.isSafeInteger(x.delta)&&Number.isSafeInteger(before+x.delta),"Invalid explicit numeric effect");after=before+x.delta;if(own(x,"after"))req(x.after===after,"Conflicting delta and result")}
+        else after=clone(x.after);
+        parent[k]=clone(after);
+      }
+      const op={event_id:x.event_id,owner_path:x.owner_path,source_pin:packet.source_pins[x.owner_path],path:x.path,op:x.op,before,after,basis:x.basis,rule_source:x.rule_source,authorization:x.authorization,player_choice:x.player_choice};
+      if(typeof before==="number"&&typeof after==="number")op.delta=after-before;
+      ops.push(op);
+    }
+    req(state.scene.pending===spec.pending_action,"Explicit pending scene must match adjudicated effect");
+    const v={schema_version:1,expected_revision:packet.revision,predecessor:packet.last_event_id,clock:spec.clock,player_decision:spec.player_decision,operations:ops,dispositions:spec.dispositions,owner_dispositions:spec.owner_dispositions,roll_uses:spec.roll_uses};
+    for(const k of ["news_review","sync_reason","fixture"])if(own(spec,k))v[k]=clone(spec[k]);
+    const entry={schema_version:1,mode:"accepted_play",request_id:spec.request_id,base_commit:packet.ref,source_checkpoint:packet.checkpoint,destination_checkpoint:spec.destination_checkpoint,source_evidence:spec.source_evidence,pending_action:spec.pending_action,depends_on:[...new Set([packet.last_request_id,...(spec.depends_on||[])])],events:spec.events,rng_evidence:spec.rng_evidence,quest_delivery:spec.quest_delivery,runtime_v2:v};
+    if(own(spec,"npc_review"))entry.npc_review=clone(spec.npc_review);
+    return clone(entry);
+  }
+  return {compose};
+})(R), P=(function createProduction(R,S,A,W,profile,N){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -374,7 +557,7 @@
   req(obj(profile)&&profile.schema_version===1&&id(profile.campaign_id)&&id(profile.player_id)&&Array.isArray(profile.required_actor_ids)&&profile.required_actor_ids.includes(profile.player_id)&&new Set(profile.required_actor_ids).size===profile.required_actor_ids.length&&profile.required_actor_ids.every(id)&&nn(profile.rest_progress_limit)&&profile.rest_progress_limit>0,"Invalid campaign profile");
   profile=clone(profile);
   const pathOK=p=>typeof p==="string"&&p.length>0&&!p.startsWith("/")&&!p.includes("\\")&&!p.split("/").some(x=>x==="."||x==="..");
-  req([profile.live_root,profile.activation_path,profile.owner_checkpoint,profile.recovery_root,profile.active_recovery,profile.boundary_root,...profile.scheme_paths,...profile.context_paths,...profile.owner_prefixes].every(pathOK),"Invalid campaign source routing");
+  req([profile.live_root,profile.activation_path,profile.owner_checkpoint,profile.recovery_root,profile.active_recovery,profile.boundary_root,profile.news_catalog,profile.news_channels,profile.boundary_index,...profile.scheme_paths,...profile.context_paths,...profile.owner_prefixes].every(pathOK),"Invalid campaign source routing");
   const root=profile.live_root,headPath=root+"/current.json",historyPath=root+"/history-index.json",activationPath=profile.activation_path;
   const schemePaths=profile.scheme_paths,prefixes=profile.owner_prefixes;
   const ownerPath=p=>typeof p==="string"&&prefixes.some(x=>p.startsWith(x))&&!p.includes("\\")&&!p.split("/").some(x=>x===".."||x==="."||!x);
@@ -430,6 +613,7 @@
     req(cp===h.checkpoint&&h.turns.length===h.revision,"Head revision/turn chain mismatch");
     req(eq(h.new_event_ids,h.turns.flatMap(t=>t.event_ids)),"Event index differs from exact turn receipts");
     if(h.revision)req(h.turns.at(-1).last_event_id===h.last_event_id,"Last event mismatch");
+    if(h.world_news!==undefined){req(N,"World-news validator missing");N.validate(h.world_news)}
     exactJson(h);return h;
   }
   function validateHistory(history,h){
@@ -581,6 +765,8 @@
     if(stamp(v.clock)!==stamp(head.state.clock)||entry.npc_review){const source=schemeSnapshot(head,tree,context);next.state.schemes=source.schemes;next.scheme_pins=source.pins}
     reviewWorld(next.state,entry,evidence.events,tree,context,history,head);
     for(const op of v.operations)applyOperation(next.state,op,entry,evidence.events,tree);
+    req(N,"Production news gate unavailable");const news=N.apply(head,entry,evidence.events,history,tree,context,profile);if(news!==undefined)next.world_news=news;
+    if(v.sync_reason!==undefined)req(["combat_end","significant_exploration","qualifying_rest","major_transaction","quest_milestone","npc_milestone","substantive_exchanges","explicit_sync","pause","chat_handoff"].includes(v.sync_reason),"Unknown genuine sync reason");
     next.state.clock=clone(v.clock);req(next.state.scene.pending===entry.pending_action,"Current packet must preserve exact pending action");
     if(head.state.scene.id!==next.state.scene.id)req(v.operations.some(o=>o.path.length===1&&o.path[0]==="scene"),"New scene requires complete source-grounded scene packet");
     next.revision++;next.checkpoint=entry.destination_checkpoint;next.last_event_id=entry.events.at(-1).event_id;next.new_event_ids.push(...evidence.events.keys());next.new_rng_batch_ids.push(...evidence.batches);
@@ -591,6 +777,7 @@
     req(hex(blob)&&!own(tree,prepared.path),"Missing/overlapping original blob");
     const h=clone(prepared.next),e=prepared.entry;
     h.turns.push({request_id:e.request_id,path:prepared.path,blob,digest:prepared.digest,source_checkpoint:e.source_checkpoint,destination_checkpoint:e.destination_checkpoint,last_event_id:h.last_event_id,event_ids:e.events.map(x=>x.event_id),npc_review:e.npc_review||null,owner_paths:[...new Set(e.events.flatMap(x=>x.owner_paths))].sort()});
+    if(e.runtime_v2.sync_reason)h.turns.at(-1).sync_reason=e.runtime_v2.sync_reason;
     h.recovery=fingerprint({...tree,[prepared.path]:blob});validateHead(h);
     return {head:h,tree_elements:[{path:prepared.path,mode:"100644",type:"blob",sha:blob},{path:headPath,mode:"100644",type:"blob",content:json(h)}]};
   }
@@ -606,10 +793,10 @@
   function pendingFacts(head,ownerCheckpoint){const ids=new Set(pending(head,ownerCheckpoint).flatMap(t=>t.event_ids));return Object.values(head.state.domain_facts).filter(f=>ids.has(f.event_id)).map(clone)}
   function route(head,tree,ownerCheckpoint){
     validateHead(head);req(eq(fingerprint(tree),head.recovery),"Unindexed or altered recovery; do not resume from stale head");
-    return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original};
+    return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
   return {profile,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
-})(R,S,A,W,profile), L=(function createLiveWriter(P,R,A,W){
+})(R,S,A,W,profile,N), L=(function createLiveWriter(P,R,A,W,I,C){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -617,7 +804,8 @@
     const ref=await transport.readRef(branch),tree=await transport.readTree(ref);
     req(hex(ref)&&tree&&hex(tree.sha)&&tree.files,"Exact branch tree required");
     async function read(path){const f=await transport.readFile(path,ref);req(f&&f.sha===tree.files[path]&&typeof f.content==="string","Pinned file mismatch "+path);return f}
-    const activation=JSON.parse((await read(P.activationPath)).content),h=JSON.parse((await read(P.headPath)).content);
+    const [actFile,headFile,historyFile]=await Promise.all([read(P.activationPath),read(P.headPath),includeHistory?read(P.historyPath):Promise.resolve(null)]);
+    const activation=JSON.parse(actFile.content),h=JSON.parse(headFile.content);
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
     req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
@@ -625,7 +813,7 @@
       req(activation.profile_blob===tree.files[activation.profile_path],"Campaign profile pin changed");
       req(eq(JSON.parse((await read(activation.profile_path)).content),P.profile),"Campaign profile differs from trusted connector");
     }
-    const history=includeHistory?JSON.parse((await read(P.historyPath)).content):null;
+    const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
     return {ref,tree,read,activation,head:h,history};
   }
@@ -653,6 +841,10 @@
     const due=A.selectDue(snapshot.schemes,index,through,signals);
     return {ref:b.ref,revision:h.revision,checkpoint:h.checkpoint,through,signals:[...new Set(signals)],scheme_pins:snapshot.pins,total_schemes:Object.keys(snapshot.schemes).length,next_timed_review:index.timed[0]?.at??null,due:due.map(d=>({...d,row:R.clone(snapshot.schemes[d.id])})),read_only:true};
   }
+  function turnPins(head,entry,tree){
+    const paths=[...new Set([...Object.keys(head.baseline_sources),...P.profile.context_paths,...entry.events.flatMap(e=>e.owner_paths||[])])];
+    return Object.fromEntries(paths.map(p=>[p,tree[p]||null]));
+  }
   async function commitTurn(transport,branch,entry){
     req(branch==="main"||fixtureBranch(branch),"Unapproved branch");
     const b=await base(transport,branch),h=b.head,path=P.chunkPath(entry);
@@ -660,7 +852,7 @@
     if(Object.hasOwn(b.tree.files,path)){
       const old=await b.read(path),record=h.turns.find(t=>t.path===path);
       req(record&&record.blob===old.sha&&record.digest===P.hash(JSON.parse(old.content))&&eq(JSON.parse(old.content),entry),"Conflicting retry; preserve exact original");
-      return {status:"idempotent",commit:b.ref,head:h,original_path:path,original_blob:old.sha};
+      return {status:"idempotent",commit:b.ref,head:h,head_blob:b.tree.files[P.headPath],original_path:path,original_blob:old.sha,source_pins:turnPins(h,entry,b.tree.files)};
     }
     req(entry.base_commit===b.ref,"Base changed; preserve accepted rolls, recheck relevant pins and rebind before publishing");
     const context={scheme_tables:{},evidence_files:{}};
@@ -672,6 +864,12 @@
         if(c.outcome==="reused"){const p=c.source.split("#")[0];if(!context.evidence_files[p])context.evidence_files[p]=await b.read(p)}
       }
     }
+    const reports=(entry.runtime_v2?.news_review||[]).filter(r=>r.outcome==="delivered").map(r=>r.report);
+    if(reports.length){
+      context.news_catalog=await b.read(P.profile.news_catalog);
+      const paths=[...new Set(reports.map(n=>n?.source_path).filter(Boolean))].filter(p=>!context.evidence_files[p]);
+      for(const p of paths)context.evidence_files[p]=await b.read(p);
+    }
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
     const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
@@ -679,36 +877,72 @@
     const tree=await transport.createTree(b.tree.sha,elements);
     const commit=await transport.createCommit(b.ref,tree,(h.mode==="fixture"?"SYNTHETIC ONLY: ":"Accepted play: ")+entry.request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Ref rejected: inspect exact prior outcome before any retry");
-    const published=await transport.readTree(commit);
-    const [original,headFile]=await Promise.all([transport.readFile(path,commit),transport.readFile(P.headPath,commit)]);
+    const [published,original,headFile]=await Promise.all([transport.readTree(commit),transport.readFile(path,commit),transport.readFile(P.headPath,commit)]);
     req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),plan.head),"Atomic transaction readback mismatch");
     req(eq(P.fingerprint(published.files),plan.head.recovery),"Published recovery index mismatch");
     // Later unrelated maintenance commits do not invalidate the already verified durable turn.
-    return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob};
+    return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob,source_pins:turnPins(plan.head,entry,published.files)};
   }
   async function queueBoundary(transport,branch,request_id,reason){
     const b=await base(transport,branch,false),active=JSON.parse((await b.read(P.profile.active_recovery)).content);
     req(active.entries.length===0,"Earlier projection is in progress; retain current playable state");
     const raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
     const pending=P.pending(b.head,m[1]);if(!pending.length)return {status:"already_projected"};
+    if(request_id===null){request_id="PLAY-V2-PROJ-"+P.hash([m[1],pending[0].request_id,pending.at(-1).request_id]).slice(0,24).toUpperCase();reason=I.pendingPlan(b.head,pending).eligible_reason||"chat_handoff"}
     const boundary=P.boundary(b.head,m[1],request_id,reason),path=(P.profile.boundary_root+"/")+request_id+".json";
     if(Object.hasOwn(b.tree.files,path)){const f=await b.read(path);req(eq(JSON.parse(f.content),boundary),"Conflicting immutable boundary");return {status:"durable",path,commit:b.ref}}
-    // An existing boundary with any of this pending prefix prevents duplicate submission.
-    for(const p of Object.keys(b.tree.files).filter(p=>p.startsWith((P.profile.boundary_root+"/"))&&p.endsWith(".json"))){
-      const f=JSON.parse((await b.read(p)).content);
-      if(f.source_checkpoint===boundary.source_checkpoint&&f.records.some(r=>pending.some(t=>t.path===r.path)))return {status:"earlier_boundary_exists",path:p};
+    // Reuse only an exact boundary-inventory index; rebuild from immutable originals on drift.
+    let index=null;
+    if(Object.hasOwn(b.tree.files,P.profile.boundary_index)){index=JSON.parse((await b.read(P.profile.boundary_index)).content)}
+    if(!I.valid(index,b.tree.files,P.profile,transport.hashBlob)){
+      const paths=Object.keys(I.pins(b.tree.files,P.profile)),files={};
+      for(let i=0;i<paths.length;i+=8){const batch=paths.slice(i,i+8),rows=await Promise.all(batch.map(p=>b.read(p)));batch.forEach((p,j)=>files[p]=rows[j])}
+      index=I.build(files,b.tree.files,P.profile);
     }
-    const content=P.json(boundary),tree=await transport.createTree(b.tree.sha,[{path,mode:"100644",type:"blob",content}]),commit=await transport.createCommit(b.ref,tree,"Queue existing accepted projection "+request_id);
+    const prior=I.overlap(index,boundary,pending);
+    if(prior)return {status:"earlier_boundary_exists",path:prior.path};
+    const content=P.json(boundary),indexContent=P.json(I.append(index,path,boundary,transport.hashBlob(content),content));
+    const tree=await transport.createTree(b.tree.sha,[{path,mode:"100644",type:"blob",content},{path:P.profile.boundary_index,mode:"100644",type:"blob",content:indexContent}]),commit=await transport.createCommit(b.ref,tree,"Queue existing accepted projection "+request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Boundary ref rejected");
-    const f=await transport.readFile(path,commit);req(f.content===content,"Boundary readback mismatch");
+    const [f,idx]=await Promise.all([transport.readFile(path,commit),transport.readFile(P.profile.boundary_index,commit)]);req(f.content===content&&idx.content===indexContent,"Boundary/index readback mismatch");
     return {status:"durable",path,commit};
+  }
+  async function projectionStatus(transport,branch){
+    const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    return {ref:b.ref,revision:b.head.revision,checkpoint:b.head.checkpoint,owner_checkpoint:m[1],...I.pendingPlan(b.head,P.pending(b.head,m[1]))};
+  }
+  async function historyPage(transport,branch,after=0,limit=P.profile.history_page_size){
+    const b=await base(transport,branch,false);return I.historyPage(b.head,after,limit,P.profile.history_page_size);
+  }
+  async function planHistorySegments(transport,branch){
+    const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const p=I.segmentPlan(b.head,m[1],P.profile.history_page_size);return {covered_revision:p.covered_revision,segment_count:p.segments.length,uncompacted_tail:p.uncompacted_tail,compatibility_head_retained:true};
+  }
+  async function sealHistorySegments(transport,branch){
+    const b=await base(transport,branch,false),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const plan=I.sealPlan(b.head,m[1],b.tree.files,P.profile,transport.hashBlob,P.json);
+    if(!plan.elements.length)return {status:"no_change",covered_revision:plan.covered_revision,segments:plan.manifest.segments.length};
+    const tree=await transport.createTree(b.tree.sha,plan.elements),commit=await transport.createCommit(b.ref,tree,"Seal derived verified history segments");
+    req(await transport.updateRef(branch,b.ref,commit)===true,"History segment ref rejected");
+    const published=await transport.readTree(commit);
+    req(plan.elements.every(e=>published.files[e.path]===transport.hashBlob(e.content))&&published.files[P.headPath]===b.tree.files[P.headPath],"History segment readback mismatch");
+    return {status:"verified",commit,covered_revision:plan.covered_revision,segments:plan.manifest.segments.length};
+  }
+  async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
+    const b=await base(transport,branch,false),h=b.head;
+    req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
+    req(Array.isArray(regions)&&regions.every(s=>typeof s==="string"&&s.length),"Actual regional scope required");
+    const [channels,catalog]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog)]);
+    const major=new Set(A.csv(catalog.content).filter(a=>a.scale==="major").map(a=>a.id));
+    const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)));
+    return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
   }
   async function commitTurnHot(transport,branch,entry){
     const {head,...receipt}=await commitTurn(transport,branch,entry);
-    return {...receipt,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length};
+    return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,commitTurn,commitTurnHot,queueBoundary};
-})(P,R,A,W), T=(function createGitTransport(tools,repo){
+  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,composeTurn:C.compose};
+})(P,R,A,W,I,C), T=(function createGitTransport(tools,repo){
   "use strict";
   const api="https://api.github.com/repos/"+repo;
   const get=async url=>JSON.parse((await tools.mcp__GitHub__fetch({url})).result.content);
@@ -729,5 +963,5 @@
     updateRef:async (b,base,sha)=>(await tools.mcp__GitHub__update_ref({repository_full_name:repo,branch_name:b,sha,expected_sha:base,force:false})).result.success
   }
 })(tools,repo);
-  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
+  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),newsChannels:({expectedRevision,expectedCheckpoint,regions=[]},branch="main")=>L.newsChannels(T,branch,expectedRevision,expectedCheckpoint,regions),composeTurn:C.compose,commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),queuePendingProjection:(branch="main")=>L.queueBoundary(T,branch,null,"chat_handoff"),projectionStatus:(branch="main")=>L.projectionStatus(T,branch),historyPage:({after=0,limit=profile.history_page_size}={},branch="main")=>L.historyPage(T,branch,after,limit),planHistorySegments:(branch="main")=>L.planHistorySegments(T,branch),sealHistorySegments:(branch="main")=>L.sealHistorySegments(T,branch),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
 })

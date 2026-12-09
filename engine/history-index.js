@@ -6,7 +6,7 @@
   function build(files,tree,profile){
     const source=pins(tree,profile),bySource=Object.create(null),raw=Object.create(null);
     req(eq(Object.keys(files).sort(),Object.keys(source).sort()),"Incomplete boundary inventory");
-    for(const [path,file] of Object.entries(files)){
+    for(const [path,file] of Object.entries(files).sort((a,b)=>a[0].localeCompare(b[0]))){
       req(file.sha===source[path],"Boundary blob changed");raw[path]=file.content;const d=JSON.parse(file.content);
       req(d.schema_version===2&&d.ready===true&&typeof d.source_checkpoint==="string"&&Array.isArray(d.records)&&d.records.length,"Invalid immutable boundary");
       (bySource[d.source_checkpoint]??=[]).push({path,destination:d.destination_checkpoint,records:d.records.map(r=>r.path)});
@@ -22,11 +22,11 @@
   }
   function overlap(index,boundary,pending){
     const paths=new Set(pending.map(x=>x.path));
-    return (index.by_source[boundary.source_checkpoint]||[]).find(r=>r.records.some(p=>paths.has(p)))||null;
+    return Object.values(index.by_source).flat().find(r=>r.records.some(p=>paths.has(p)))||null;
   }
   function append(index,path,boundary,blob,raw){
     req(!Object.hasOwn(index.pins,path),"Duplicate boundary index entry");
-    const i=clone(index);i.pins[path]=blob;i.raw[path]=raw;(i.by_source[boundary.source_checkpoint]??=[]).push({path,destination:boundary.destination_checkpoint,records:boundary.records.map(r=>r.path)});return i;
+    const i=clone(index);i.pins[path]=blob;i.raw[path]=raw;(i.by_source[boundary.source_checkpoint]??=[]).push({path,destination:boundary.destination_checkpoint,records:boundary.records.map(r=>r.path)});i.by_source[boundary.source_checkpoint].sort((a,b)=>a.path.localeCompare(b.path));return i;
   }
   function historyPage(head,after=0,limit=64,max=64){
     req(Number.isSafeInteger(after)&&after>=0&&after<=head.revision&&Number.isSafeInteger(limit)&&limit>0&&limit<=max,"Invalid history page");

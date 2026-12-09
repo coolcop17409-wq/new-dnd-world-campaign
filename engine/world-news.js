@@ -7,7 +7,7 @@
   function validate(s){
     req(s&&s.schema_version===1&&Array.isArray(s.pending)&&Array.isArray(s.delivered),"Invalid world-news cursor");
     const ids=new Set(),reports=new Set();
-    for(const x of s.pending){req(text(x.closure)&&text(x.arc)&&Number.isSafeInteger(x.day)&&!ids.has(x.closure),"Invalid/duplicate pending quest closure");ids.add(x.closure)}
+    for(const x of s.pending){req(text(x.closure)&&text(x.arc)&&Number.isSafeInteger(x.day)&&!ids.has(x.closure)&&(!own(x,"next_trigger")||text(x.next_trigger)&&text(x.reason)&&text(x.last_review_scene)),"Invalid/duplicate pending quest closure");ids.add(x.closure)}
     for(const x of s.delivered){req(text(x.news_id)&&text(x.source_event)&&text(x.heard_event)&&text(x.arc)&&Array.isArray(x.closures)&&x.closures.length&&!reports.has(x.news_id),"Invalid/duplicate delivered world news");reports.add(x.news_id);for(const id of x.closures){req(text(id)&&!ids.has(id),"Quest closure delivered twice");ids.add(id)}}
     return s;
   }
@@ -62,7 +62,7 @@
       used.add(scene.event);
       req(["delivered","deferred","protected"].includes(r.outcome)&&text(r.reason),"News review needs actual disposition and reason");
       if(r.outcome!=="delivered"){
-        req(text(r.next_trigger)&&!own(r,"report"),"Carry pending news with a concrete next opportunity");continue;
+        req(text(r.next_trigger)&&!own(r,"report"),"Carry pending news with a concrete next opportunity");for(const p of state.pending){p.last_review_scene=scene.event;p.next_trigger=r.next_trigger;p.reason=r.reason}continue;
       }
       const n=r.report;
       req(n&&text(n.arc)&&text(n.news_id)&&text(n.heard_event)&&text(n.speaker)&&text(n.origin)&&text(n.destination)&&text(n.route_basis)&&text(n.statement)&&text(n.heard_at),"Incomplete delivered news evidence");
