@@ -1,12 +1,12 @@
 {
   "request_id": "HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001",
   "lane": "maintenance",
-  "status": "partial",
+  "status": "superseded",
   "operation_id": "ADMIN-MAINT-D388-20261202-01",
   "source_commit": "c2fb817db9917ddd664c71f91fe7afc5f2320e25",
   "source_request_blob": "a98eb3478b084fdbd0a330e6ed4657e9c32fd7cd",
-  "verified_commit": "d62b0eb05e9084c32946f95c65cd20543a1950a5",
-  "summary": "Eleven pinned originals/17 event objects and exact checkpoint chain verified. Five supplied before/after additions and one unchanged RNG wrapper pass current schema/RNG checks in isolated compatibility candidates. Recorded verified progress for the existing backlog; no immutable edit, new boundary, overlapping transport, owner posting or gameplay.",
+  "verified_commit": "6eb4bc1d63acda24246763425d8d724e0c23634f",
+  "summary": "The complete D325–D462 reconciliation already covers all eleven pinned supplement originals. Independently rebuilt the actual 562-entry compatibility journal and verified 794 archived unique normalized events against exact original blobs; no reposting or gameplay changes.",
   "owner_refs": [
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/d62b0eb05e9084c32946f95c65cd20543a1950a5/automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/handoffs/requests/maintenance/HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001.json",
@@ -14,8 +14,8 @@
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-PRIORITY-CROWN-ESTATE-INSPECTIONS-001.json",
     "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/c2fb817db9917ddd664c71f91fe7afc5f2320e25/automation/recovery/chunks/D369/PLAY-REC-D369-ORSAVEN-FRONTIER-REPORT-AND-BILATERAL-COOPERATION-OFFER-001.json"
   ],
-  "blocker": "Candidate evidence verified, not applied: current immutable-boundary reader accepts only original envelopes and has no approved supplement adapter. Existing earlier29checks plus seven newer path mismatches remain, as do four original checks addressed only in these local candidates; no valid covering boundary/transport. No claim of current owner synchronization.",
-  "next_trigger": "Existing source-bound repair/compatibility procedure must retain exact original hashes and candidate evidence, then a legitimate correction-aware covering boundary and central claimed owner worker. Reuse this request and D325 backlog; no reroll or new overlapping queue.",
+  "blocker": null,
+  "next_trigger": null,
   "parent_request_id": "HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001",
   "tests": [
     {
@@ -183,5 +183,14 @@
       "automation/handoffs/sync-repair/IMPLEMENTATION_REPORT.md",
       "campaign/continuity/readme.md"
     ]
-  }
+  },
+  "prior_disposition": {
+    "status": "partial",
+    "summary": "Eleven pinned originals/17 event objects and exact checkpoint chain verified. Five supplied before/after additions and one unchanged RNG wrapper pass current schema/RNG checks in isolated compatibility candidates. Recorded verified progress for the existing backlog; no immutable edit, new boundary, overlapping transport, owner posting or gameplay.",
+    "blocker": "Candidate evidence verified, not applied: current immutable-boundary reader accepts only original envelopes and has no approved supplement adapter. Existing earlier29checks plus seven newer path mismatches remain, as do four original checks addressed only in these local candidates; no valid covering boundary/transport. No claim of current owner synchronization.",
+    "next_trigger": "Existing source-bound repair/compatibility procedure must retain exact original hashes and candidate evidence, then a legitimate correction-aware covering boundary and central claimed owner worker. Reuse this request and D325 backlog; no reroll or new overlapping queue."
+  },
+  "superseded_by": "PLAY-D325-462-ACCEPTED-RECONCILIATION-001",
+  "maintenance_verification_job": "JOB-MANUAL-V3-VERIFY-MAINTENANCE-20261208-01",
+  "historical_evidence_limit": "Eight blob-bound historical dice transcripts remain accepted imports, not newly authenticated external execution. All original evidence and prior candidate findings retained."
 }
