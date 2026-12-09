@@ -14,7 +14,32 @@ await test("single attack reuses exact supplied dice and applies budget/HP",()=>
 await test("weighted rest and supply interval retain exact rules and do not mutate input",()=>{const x=R.clone(packet),a=x.state.actors.v;a.hp.current=40;a.resources["Martial Points"].current=4;a.resources["Hit Dice"].current=4;const clock={day:463,minute:60},mins=clock.day*1440+clock.minute-(x.state.clock.day*1440+x.state.clock.minute),keys=Object.keys(a.resources).filter(k=>k!=="Hit Dice"),rest={...baseAction,kind:"rest",elapsed_minutes:mins,qualification_basis:"Synthetic complete secured overnight",participants:[{actor:"v",owner_path:source,rest_kind:"overnight",eligibility:{setting:"secure_town",completed_overnight:true},recover_keys:keys,hit_dice_restore:4}]};const p=Y.plan(x,[rest],{status:"no_rolls"},clock);assert.equal(p.results[0].complete,true);assert.equal(p.effects.find(e=>e.path.join("/")==="actors/v/hp/current").after,54);assert.equal(p.effects.find(e=>e.path.join("/")==="rest/v/progress").after,0);const trip={...baseAction,kind:"travel_interval",elapsed_minutes:60,route_basis:"Synthetic route",actual_supply_basis:"Synthetic debit",consumed:{ration_days:1,feed_days:2}};const t=Y.plan(x,[trip],{status:"no_rolls"},{day:462,minute:720});assert.equal(t.effects.find(e=>e.path[1]==="ration_days").after,x.state.supplies.ration_days-1);assert.throws(()=>Y.plan(x,[{...trip,elapsed_minutes:61}],{status:"no_rolls"},{day:462,minute:720}));assert.equal(x.state.rest.v.progress,4)});
 await test("typed quest fact and closure remains existing news gate",()=>{const a={...baseAction,kind:"quest_milestone",record_id:"synthetic-quest",arc:"synthetic-local",status:"introduced",visibility:"player_known",prior_basis:"Synthetic no prior offer",disclosure:"Synthetic known offer"},p=Y.plan(packet,[a],{status:"no_rolls"},head.state.clock);assert.equal(p.effects[0].after.value.status,"introduced");assert.throws(()=>Y.plan(packet,[{...a,disclosure:""}],{status:"no_rolls"},head.state.clock));});
 const prefs=j(profile.experience_path).preferences;
-await test("experience invariants and curated shared seed",()=>{assert.equal(U.validateExperience(j(profile.experience_path),"valenthia").campaign_id,"valenthia");const v=j(profile.experience_path);v.immutable_constraints.player_agency=false;assert.throws(()=>U.validateExperience(v,"valenthia"));const seed=j("world/baselines/new-unnamed-world-v1.json");for(const row of [...seed.facts,...seed.geography,...seed.actors,...seed.factions]){assert.ok(existsSync(new URL(row.source.path,root)));assert.equal(tree[row.source.path],row.source.blob)}});
+await test("experience invariants and curated shared seed", () => {
+  assert.equal(U.validateExperience(j(profile.experience_path), "valenthia").campaign_id, "valenthia");
+  const invalid = j(profile.experience_path);
+  invalid.immutable_constraints.player_agency = false;
+  assert.throws(() => U.validateExperience(invalid, "valenthia"));
+
+  const seedPath = "world/baselines/new-unnamed-world-v1.json";
+  const seed = j(seedPath);
+  // A later atlas edition may extend the same index. Verify the exact sources
+  // from the revision that adopted these seed bytes, then check the live IDs.
+  const adopted = git("log", "-1", "--format=%H", "--", seedPath).trim();
+  const sourcePaths = new Map();
+  for (const row of [...seed.facts, ...seed.geography, ...seed.actors, ...seed.factions]) {
+    assert.ok(existsSync(new URL(row.source.path, root)), row.source.path);
+    if (!sourcePaths.has(row.source.path)) {
+      sourcePaths.set(row.source.path, git("rev-parse", adopted + ":" + row.source.path).trim());
+    }
+    assert.equal(sourcePaths.get(row.source.path), row.source.blob, row.source.path);
+  }
+  const current = j("content/atlas-index.json").entries;
+  for (const place of seed.geography) {
+    assert.ok(current[place.id], place.id);
+    assert.equal(current[place.id].name, place.name, place.id);
+    assert.equal(current[place.id].region, place.region, place.id);
+  }
+});
 await test("player projection excludes private fields and other instance knowledge",()=>{const h=R.clone(head);h.state.scene.description="DM_SECRET_SENTINEL";h.state.scene.pending="DM_SECRET_SENTINEL";h.state.domain_facts.secret={kind:"npc_knowledge",visibility:"dm",disclosure:"DM_SECRET_SENTINEL",value:{statement:"DM_SECRET_SENTINEL"}};h.state.domain_facts.mixed={kind:"quest",visibility:"mixed",disclosure:"DM_SECRET_SENTINEL",value:{arc:"secret",status:"introduced"}};h.state.domain_facts.public={kind:"quest",visibility:"player_known",disclosure:"Actual fixture public introduction",value:{arc:"private-arc-id",status:"introduced",secret:"DM_SECRET_SENTINEL"}};const k=j(profile.discovery_path),view=V.project(h,profile,k),raw=JSON.stringify(view);assert.equal(view.party.length,4);assert.equal(view.atlas.length,329);assert.equal(view.quests.length,1);assert.ok(!raw.includes("DM_SECRET_SENTINEL")&&!raw.includes("private-arc-id")&&!raw.includes("spider-1")&&!raw.includes(head.checkpoint));assert.throws(()=>V.project(h,profile,{...k,campaign_id:"other"}))});
 function spec(cid,homebrew){
   const id="hero",actor={name:"Synthetic "+cid,controller:"player",hp:{current:9,max:9},purse_cp:100,ac:12,resources:{"Fixture charge":{current:2,max:2},...(homebrew?{"Martial Points":{current:4,max:4}}:{})}};
