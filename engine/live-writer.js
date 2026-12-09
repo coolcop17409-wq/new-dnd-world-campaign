@@ -1,4 +1,4 @@
-(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles,V){
+(function createLiveWriter(P,R,A,W,I,C,H,X,K,ruleFiles,V,U){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -24,11 +24,12 @@
     return {ref,tree,read,activation,head:h,rawHead,history,ruleReceipt};
   }
   async function open(transport,branch,requested=[]){
-    const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
+    const b=await base(transport,branch,false),[ownerFile,experienceFile]=await Promise.all([b.read(P.profile.owner_checkpoint),P.profile.experience_path?b.read(P.profile.experience_path):Promise.resolve(null)]),owner=ownerFile.content;
+    const experience=experienceFile?(req(U,"Experience validator unavailable"),U.validateExperience(JSON.parse(experienceFile.content),P.profile.campaign_id)):null;
     const m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(owner);req(m,"Missing owner checkpoint");
     const pinPaths=[...new Set([...Object.keys(b.head.baseline_sources),...P.profile.context_paths,...P.rules.source_paths,...P.profile.effective_rule_sources,...requested])];
     const currentPins=Object.fromEntries(pinPaths.map(p=>[p,b.tree.files[p]||null]));
-    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
+    return {...P.route(b.head,b.tree.files,m[1]),ref:b.ref,head_blob:b.tree.files[P.headPath],source_commit:b.head.baseline_commit,last_event_id:b.head.last_event_id,last_request_id:b.head.turns.at(-1)?.request_id||b.head.baseline_request_id,scheme_pins:b.head.scheme_pins,source_pins:currentPins,ruleset:b.ruleReceipt,experience:experience?{preferences:experience.preferences,source_pin:experienceFile.sha}:null,changed_baseline_sources:Object.keys(b.head.baseline_sources).filter(p=>b.head.baseline_sources[p]!==b.tree.files[p])};
   }
   function hotState(state){const {schemes,...hot}=state;return hot}
   function hotPacket(packet){
@@ -179,7 +180,8 @@
   }
   async function playerView(transport,branch){
     const b=await base(transport,branch,false);req(V&&P.profile.discovery_path,"Player projection is unavailable for this profile");
-    const knowledge=JSON.parse((await b.read(P.profile.discovery_path)).content);
+    const discovery=await b.read(P.profile.discovery_path);req(b.activation.discovery_seed_blob===discovery.sha,"Unapproved atlas discovery seed change");
+    const knowledge=JSON.parse(discovery.content);
     return V.project(b.head,P.profile,knowledge);
   }
   async function commitTurnHot(transport,branch,entry){

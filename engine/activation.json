@@ -80,5 +80,6 @@
     "rulesets/homebrew/travel-encounters/module.json": "3f90737ca02b1ecbd577bb997d974b95d2205f6d",
     "rulesets/homebrew/weighted-resting/module.json": "e67808b043a47637a4344695d2747db17dd5542e",
     "world/setting-rules/new-unnamed-world.json": "661324034b5e24fc31fdbc44810c6bcb268422eb"
-  }
+  },
+  "discovery_seed_blob": "1c103fb32de67d6f95dd88619d5fb3bc374100fc"
 }

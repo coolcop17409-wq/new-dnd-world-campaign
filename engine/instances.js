@@ -53,7 +53,7 @@
     const prospective={...tree,...Object.fromEntries(Object.entries(files).map(([p,s])=>[p,hashBlob(s)]))};
     for(const e of H.partitionPlan(prospective,profile,hashBlob,R.json).elements)put(e.path,e.content);
     const engine=tree["engine/connector-bundle.js"];req(/^[a-f0-9]{40}$/.test(engine||""),"Pinned shared executable required");
-    const activation={schema_version:1,mode:spec.mode==="fixture"?"fixture":"staged",new_event_writes_on_main:false,entrypoint:live+"/current.json",baseline_checkpoint:cp,history_blob:hashBlob(files[live+"/history-index.json"]),profile_path:root+"/profile.json",profile_blob:hashBlob(files[root+"/profile.json"]),connector_bundle_blob:engine,ruleset_path:ruleset,ruleset_id:rules.id,ruleset_pins:K.pins(selected.files,hashBlob),recovery_partition_index:true,history_compaction_enabled:false,initialization_only:true};
+    const activation={schema_version:1,mode:spec.mode==="fixture"?"fixture":"staged",new_event_writes_on_main:false,entrypoint:live+"/current.json",baseline_checkpoint:cp,history_blob:hashBlob(files[live+"/history-index.json"]),profile_path:root+"/profile.json",profile_blob:hashBlob(files[root+"/profile.json"]),connector_bundle_blob:engine,ruleset_path:ruleset,ruleset_id:rules.id,ruleset_pins:K.pins(selected.files,hashBlob),recovery_partition_index:true,history_compaction_enabled:false,discovery_seed_blob:hashBlob(files[discovery]),initialization_only:true};
     put(profile.activation_path,activation);
     return {files,profile,rules,ruleFiles:selected.files,head:h,history,activation,initialization_only:true};
   }
