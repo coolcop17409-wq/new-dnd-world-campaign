@@ -1,5 +1,5 @@
 {
-  "status": "ACTIVATED_CONFIGURATION_PENDING_POST_ACTIVATION_READBACK",
+  "status": "PASS_ACTIVE_OPERATIONAL_CUTOVER",
   "scope": "source_backed_operational_runtime",
   "verified_predeployment_commit": "6bcefb8b1eb88d2c7d2fb90c48a598bbcc68f76a",
   "baseline_source_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
@@ -29,5 +29,28 @@
   "gameplay_advanced": false,
   "actual_main_turn_observed": false,
   "exhaustive_typed_state_and_rules_parity_claimed": false,
-  "job_lanes": 5
+  "job_lanes": 5,
+  "activation_commit": "574d4ebc1d985fa5a65b2a051dd9477a7926374a",
+  "post_activation_workflows": [
+    48195450894,
+    48195450852
+  ],
+  "post_activation_open": {
+    "ref": "574d4ebc1d985fa5a65b2a051dd9477a7926374a",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_owner_projection_count": 0,
+    "current_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "changed_baseline_sources": [],
+    "observed_connector_open_ms": 4652,
+    "measurement_scope": "single observed connector open; excludes initial routing and bundle reads; not complete response latency"
+  },
+  "scope_limitations": [
+    "No actual accepted main gameplay turn observed: user paused play.",
+    "Future real downstream posting runs not observed. Existing source-backed projections, authorization and owner verification remain required.",
+    "Exhaustive historical typed normalization and automated 2014/homebrew parity not claimed; source-grounded DM adjudication retained.",
+    "Existing migration/TEST_REPORT.md gates remain independently tracked."
+  ],
+  "deployment_complete": true
 }
