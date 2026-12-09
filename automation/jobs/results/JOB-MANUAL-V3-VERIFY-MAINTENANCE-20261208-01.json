@@ -5,10 +5,90 @@
   "mode": "manual",
   "pr_number": 59,
   "request_sha": "88a7f6695b4007f85900f8f28c3cf14e72b43d25",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "pr59-2fb03e52-f385-11f1-974e-0937f39c885f",
   "started_at": "2026-12-09T04:02:22Z",
-  "claim_expires_at": "2026-12-09T04:30:00Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-09T04:04:40Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-09T04:04:40Z",
+  "tested_sha": "6eb4bc1d63acda24246763425d8d724e0c23634f",
+  "summary": "Verified current playable continuity and exact accepted-prefix replay. Reconciled one stale maintenance supplement receipt as superseded by already verified D462 coverage. No gameplay owners or live head changed. Remaining specialist/reference and historical evidence limits are not certified complete.",
+  "phase_commits": {
+    "claim": "e184b29b16ad00bdcdee0f76c787001778824a26",
+    "supplement_receipt": "7b3407c47177a7557ce959f8dba22e2590962136"
+  },
+  "validation": {
+    "request_pin": "88a7f6695b4007f85900f8f28c3cf14e72b43d25",
+    "definition_pin": "4acb0c14cbcc5065704bbe9e0e00e7e5a739663d",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "profile_pin": "3684026169db00997d665c5ff459a34f95464afe",
+    "marker_pin": "da67e3328204f0319cf0ad65a06e97f7aaefafaa",
+    "same_repo_draft_main_marker_only": true,
+    "production_and_smoke_gate": true,
+    "writer": "IDLE; no campaign owner batch",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_revision": 0,
+    "live_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_projection": 0,
+    "active_journal_entries": 0,
+    "history_sealing": "No complete 64-revision page; no action",
+    "watermarks": "Six automated domains UNCHANGED_VERIFIED; world_atlas and rules require source review, not automatic PASS",
+    "file_sizes": {
+      "checkpoint": 3059,
+      "readme": 6282,
+      "session_log": 5842
+    },
+    "fallback": "Open PRs enumerated; specialist transports excluded. Existing play-sync completion receipts retained. Two oldest production repair receipts PR22 complete proposal / PR23 superseded; neither reapplied or merged."
+  },
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_chunks automation.test_rng_gate automation.test_auto_sync_submit -q",
+      "result": "62 passed"
+    },
+    {
+      "command": "python3 -m unittest automation.test_historical_dice automation.test_recovery_format automation.test_recovery_journal automation.test_recovery_batch automation.test_sync_repair automation.test_fast_play automation.handoffs.test_validate -q",
+      "result": "89 passed"
+    },
+    {
+      "command": "python3 -m unittest automation.test_campaign_jobs -q",
+      "result": "6 passed"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "result": "PASS no findings"
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "result": "PASS after fetching missing shallow history"
+    },
+    {
+      "command": "python3 automation/quest_delivery.py --verify-cache",
+      "result": "PASS; no watchdog threshold crossed"
+    },
+    {
+      "command": "node engine/build-connector.mjs --check",
+      "result": "CONNECTOR_BUILD_PARITY PASS"
+    },
+    {
+      "command": "python3 automation/tracker_validate.py",
+      "result": "PASS 779 character events /188 shop lots"
+    },
+    {
+      "command": "inline Python original blob / normalized_view / archive chain assertions and compatibility_journal(actual archived boundary)",
+      "result": "PASS 562 pinned originals,794 unique exact normalized events,11 supplement originals covered. Initial raw-event equality assertion rejected approved metadata normalization; rerun correctly compared reviewed normalized views without altering originals."
+    }
+  ],
+  "owner_refs": [
+    "campaigns/valenthia/live/current.json",
+    "campaign/continuity/campaign-state.md",
+    "archive/continuity/accepted-d325-d462/verification.json",
+    "automation/handoffs/play-sync/results/PLAY-D325-462-ACCEPTED-RECONCILIATION-001.json"
+  ],
+  "changed_owner_paths": [],
+  "changed_metadata_paths": [
+    "automation/handoffs/results/maintenance/HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001.json"
+  ],
+  "blocker": "Atlas derivative Library assets remain unavailable per existing partial atlas receipt. runtime/REGION_PREP.md retains a stale D325 owner-coverage reference while its accepted-scene pointer correctly says D462; quest-owned briefing refresh remains outstanding. Historical migration/TEST_REPORT evidence and eight historical dice external-execution attestations remain unverified. No first actual post-activation live turn or downstream projection exists to verify.",
+  "next_trigger": "Existing quest/atlas ownership and new source evidence resolve scoped remaining items; an explicitly authorized resume must preserve this verified progress. Actual future accepted play is required for live-turn/projection evidence."
 }
