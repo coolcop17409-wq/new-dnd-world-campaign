@@ -162,6 +162,15 @@
     "campaigns/valenthia/ruleset.json",
     "campaigns/valenthia/character-overrides.json",
     "engine/ruleset-loader.js",
-    "engine/mechanics.js"
+    "engine/mechanics.js",
+    "engine/actions.js",
+    "engine/instances.js",
+    "engine/player-view.js",
+    "campaigns/instance-registry.json",
+    "campaigns/valenthia/experience.json",
+    "campaigns/valenthia/atlas-discovery.json",
+    "world/baselines/**",
+    "world/economy-models/**",
+    "content/adventure-templates/**"
   ]
 }

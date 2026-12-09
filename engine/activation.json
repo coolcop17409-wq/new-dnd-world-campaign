@@ -39,8 +39,8 @@
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
   },
-  "connector_bundle_ref": "7be5a1378360597cd24ade911738f98eebc9b162",
-  "connector_bundle_blob": "1087c1a8549631b67bb8301788a69e212bf4c9ae",
+  "connector_bundle_ref": "9c2e7de86c2c42820eb1b3cd3a1af0c7ce667403",
+  "connector_bundle_blob": "346b0b30de457397e4f099419c17f44eb8cb1f7f",
   "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "deployment_scope": "source_backed_operational_runtime",
   "deployment_gates": {
@@ -58,9 +58,9 @@
   "legacy_exhaustive_gates_note": "Historical exhaustive-automation goals are preserved separately; false values are not claimed verified. Active source-backed deployment uses existing authoritative domain records and source-grounded DM adjudication rather than requiring exhaustive historical normalization or a calculator for every rule. No real accepted main turn has been played or tested.",
   "first_actual_main_turn": "not_played; no synthetic main event",
   "profile_path": "campaigns/valenthia/profile.json",
-  "profile_blob": "e65caca339086c5169801457e7f4e975d8b4e85f",
-  "runtime_interface": "hot_v4_ruleset",
-  "refinement_note": "Explicit selected 2014 core, world canon, eight optional modules, per-actor overrides and canonical martial catalogue; guarded exact ruleset source selection and reproducible connector. No game time or accepted state changed; real main-turn/downstream parity still unobserved.",
+  "profile_blob": "3684026169db00997d665c5ff459a34f95464afe",
+  "runtime_interface": "hot_v5_portability",
+  "refinement_note": "Effective rule receipt, replay-validated action handlers, explicit instance and experience contract, curated reusable setting seed, read-only player view. Existing sole active timeline remains unchanged; no new actual play or cross-instance worker parity claimed.",
   "recovery_partition_index": true,
   "history_compaction_enabled": false,
   "history_compaction_gate": "Exact synthetic compact/hydrate and continuation tests plus first actual downstream owner projection and consumer parity review before enabling physical compaction on main; no eligible real pages at current revision.",

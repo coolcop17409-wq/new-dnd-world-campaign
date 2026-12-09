@@ -37,3 +37,6 @@ CAMPAIGN_WRITER | state=IDLE | previous_token=MAINT-P0-PR53-20261208 | released_
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
+
+## Instance portability — OOC-PORTABILITY-20261208-001
+Current sole active campaign remains Valenthia. The pinned v5 connector verifies the effective ruleset identity and may compose supported replay-validated action operations. Shared curated world baseline, templates and economic model are reusable definitions; existing owners remain the authority for this timeline. The read-only companion receives only the player-view projection. New instance consumers remain gated until verified.

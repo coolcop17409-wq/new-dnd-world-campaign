@@ -29,6 +29,10 @@ jobs:
           node engine/build-connector.mjs --check
           node engine/test-rulesets.mjs
           node engine/test-runtime.mjs
+      - name: Verify instance initialization, effective receipts, action replay and player projection
+        run: |
+          node engine/test-portability.mjs
+          python3 -m unittest automation.test_instance_jobs -v
       - name: Verify partition storage, independent synthetic campaign, information routes and content
         run: node engine/test-roadmap.mjs
       - name: Test original and projection against actual prior transport history

@@ -36,3 +36,6 @@ The active bundle also exposes source-pinned world-development catalogues, expli
 
 ### Explicit ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active profile selects [Valenthia's ruleset](campaigns/valenthia/ruleset.json), with a separate 2014 core, shared world canon, optional homebrew modules and this instance's character overrides. [Ruleset architecture](rulesets/README.md). Use the activation-pinned connector's ruleset()/mechanics; never infer homebrew from another campaign's profile. Existing current state and original accepted history remain untouched. Reusable rules do not confer V's lineage, current resources, tactical permissions, property or plot. No unapproved mechanical change.
+
+### Instance portability — OOC-PORTABILITY-20261208-001
+The active v5 runtime records an effective ruleset fingerprint and offers replay-validated planActions/composeActions for bounded supported actions. campaigns/INSTANCE_CONTRACT.md describes disjoint instances, curated shared baselines, experience profiles and the local read-only companion. Current production remains Valenthia only; new initializer output is staged/fixture until explicit authorization and verified consumers. Preserve existing live owners and accepted history.

@@ -16,6 +16,7 @@ const bundle=git("show",cfg.connector_bundle_ref+":engine/connector-bundle.js");
 const blob=createHash("sha1").update("blob "+Buffer.byteLength(bundle)+"\0").update(bundle).digest("hex");
 req(blob===cfg.connector_bundle_blob&&tree["engine/connector-bundle.js"]===blob,"Trusted connector blob differs from deployed code");
 K.verifyActivation(P.profile,rules,selection.files,act,tree,hashBlob);
+const effective=K.effectiveReceipt(P.profile,rules,selection.files,act,tree,hashBlob,P.hash);req(/^[a-f0-9]{64}$/.test(effective.effective_sha256),"Effective ruleset digest missing");
 P.validateHead(head);P.validateHistory(history,head);
 if(act.recovery_partition_index===true)H.verifyPartitions(tree,P.profile,hashBlob,P.json,head.recovery);
 const owner=read("campaign/continuity/campaign-state.md").match(/CURRENT EXACT PLAYED CHECKPOINT — (\S+); latest event (\S+)\./);
