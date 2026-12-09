@@ -1,4 +1,4 @@
-(function createLiveWriter(P,R,A,W,I,C){
+(function createLiveWriter(P,R,A,W,I,C,H,X){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -7,7 +7,7 @@
     req(hex(ref)&&tree&&hex(tree.sha)&&tree.files,"Exact branch tree required");
     async function read(path){const f=await transport.readFile(path,ref);req(f&&f.sha===tree.files[path]&&typeof f.content==="string","Pinned file mismatch "+path);return f}
     const [actFile,headFile,historyFile]=await Promise.all([read(P.activationPath),read(P.headPath),includeHistory?read(P.historyPath):Promise.resolve(null)]);
-    const activation=JSON.parse(actFile.content),h=JSON.parse(headFile.content);
+    const activation=JSON.parse(actFile.content),rawHead=JSON.parse(headFile.content),h=rawHead.history_storage?await H.hydrate(rawHead,read,tree.files,P.profile,transport.hashBlob):rawHead;
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
     req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
@@ -17,7 +17,8 @@
     }
     const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
-    return {ref,tree,read,activation,head:h,history};
+    if(activation.recovery_partition_index===true)H.verifyPartitions(tree.files,P.profile,transport.hashBlob,P.json,h.recovery);
+    return {ref,tree,read,activation,head:h,rawHead,history};
   }
   async function open(transport,branch,requested=[]){
     const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
@@ -75,13 +76,22 @@
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
     const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
-    const elements=plan.tree_elements.map(x=>x.path===path?{path,mode:"100644",type:"blob",content:prepared.raw}:x);
+    const storedHead=b.rawHead.history_storage?H.pack(plan.head,b.rawHead.history_storage):plan.head;
+    const elements=plan.tree_elements.map(x=>x.path===path?{path,mode:"100644",type:"blob",content:prepared.raw}:x.path===P.headPath?{path:P.headPath,mode:"100644",type:"blob",content:P.json(storedHead)}:x);
+    if(b.activation.recovery_partition_index===true){
+      const prospective={...b.tree.files,[path]:originalBlob};
+      const parts=H.partitionPlan(prospective,P.profile,transport.hashBlob,P.json);
+      req(parts.manifest.original_count===plan.head.recovery.count&&parts.manifest.inventory_digest===plan.head.recovery.sha256,"Partition plan disagrees with accepted recovery");
+      elements.push(...parts.elements);
+    }
     const tree=await transport.createTree(b.tree.sha,elements);
     const commit=await transport.createCommit(b.ref,tree,(h.mode==="fixture"?"SYNTHETIC ONLY: ":"Accepted play: ")+entry.request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Ref rejected: inspect exact prior outcome before any retry");
     const [published,original,headFile]=await Promise.all([transport.readTree(commit),transport.readFile(path,commit),transport.readFile(P.headPath,commit)]);
-    req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),plan.head),"Atomic transaction readback mismatch");
+    req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),storedHead),"Atomic transaction readback mismatch");
+    if(storedHead.history_storage)req(eq(await H.hydrate(storedHead,p=>transport.readFile(p,commit),published.files,P.profile,transport.hashBlob),plan.head),"Compacted head readback differs");
     req(eq(P.fingerprint(published.files),plan.head.recovery),"Published recovery index mismatch");
+    if(b.activation.recovery_partition_index===true)H.verifyPartitions(published.files,P.profile,transport.hashBlob,P.json,plan.head.recovery);
     // Later unrelated maintenance commits do not invalidate the already verified durable turn.
     return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob,source_pins:turnPins(plan.head,entry,published.files)};
   }
@@ -130,6 +140,29 @@
     req(plan.elements.every(e=>published.files[e.path]===transport.hashBlob(e.content))&&published.files[P.headPath]===b.tree.files[P.headPath],"History segment readback mismatch");
     return {status:"verified",commit,covered_revision:plan.covered_revision,segments:plan.manifest.segments.length};
   }
+  async function compactHistory(transport,branch){
+    const b=await base(transport,branch,true),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const active=JSON.parse((await b.read(P.profile.active_recovery)).content);
+    req(active.entries.length===0&&m[1]===b.head.checkpoint,"Physical compaction requires fully verified owner coverage and no in-flight projection");
+    if(branch==="main"&&b.activation.history_compaction_enabled!==true)return {status:"held_for_real_downstream_parity",covered_revision:b.head.revision};
+    const p=await H.compactPlan(b.head,b.rawHead,m[1],b.tree.files,P.profile,b.read,transport.hashBlob,P.json);
+    if(!p.elements.length)return {status:"no_change",covered_revision:p.covered_revision,compacted_revision:p.compacted_revision};
+    const tree=await transport.createTree(b.tree.sha,p.elements),commit=await transport.createCommit(b.ref,tree,"Lossless verified covered history compaction");
+    req(await transport.updateRef(branch,b.ref,commit)===true,"Compaction ref rejected");
+    const published=await transport.readTree(commit);
+    req(p.elements.every(e=>published.files[e.path]===transport.hashBlob(e.content)),"Compaction readback pin mismatch");
+    const headFile=await transport.readFile(P.headPath,commit),recovered=await H.hydrate(JSON.parse(headFile.content),x=>transport.readFile(x,commit),published.files,P.profile,transport.hashBlob);
+    req(eq(recovered,b.head)&&eq(P.fingerprint(published.files),b.head.recovery),"Compaction changed logical state or accepted originals");
+    return {status:"verified",commit,covered_revision:p.covered_revision,compacted_revision:p.compacted_revision};
+  }
+  async function catalogue(transport,branch,kind,scope,expectedRevision,expectedCheckpoint){
+    const b=await base(transport,branch,false),h=b.head;
+    req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale development lookup");
+    const info=X.describe(P.profile),path=info.catalogues[kind];req(typeof path==="string","Unknown catalogue");
+    const source=await b.read(path),rows=X.rows(kind,source.content,scope);
+    req(rows.every(r=>Object.hasOwn(b.tree.files,r.source)),"Catalogue owner source missing");
+    return {campaign_id:P.profile.campaign_id,revision:h.revision,checkpoint:h.checkpoint,source_pin:source.sha,kind,candidates:rows,read_only:true,conditional_only:true};
+  }
   async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
@@ -143,5 +176,5 @@
     const {head,...receipt}=await commitTurn(transport,branch,entry);
     return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,composeTurn:C.compose};
+  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
 })

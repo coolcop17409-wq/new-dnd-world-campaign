@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "campaign_id": "valenthia",
+  "partition": "D00450",
+  "count": 9,
+  "digest": "7951d6c2fe99ec61559304c0fc1c5b546da50eb069faab68529feba2b5ae3db9",
+  "pins": {
+    "automation/recovery/chunks/D450/PLAY-REC-D450-454-FENAR-RESUPPLY-TRADE-ROAD-ILVARAN-ENTRY-001.json": "7dd4326cdecb81e57951bb0783a1342860e2492f",
+    "automation/recovery/chunks/D454/PLAY-REC-D454-457-ILVARAN-VALLEYS-RIDGE-DRACONIAN-FORAGERS-001.json": "9410ab05775982dab191439b8e6f65a25dffd074",
+    "automation/recovery/chunks/D454/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json": "464c596feff5a36809d06d9c83a16829f40ef6e2",
+    "automation/recovery/chunks/D454/PLAY-REC-D454-V-REASSURES-FENAR-HOMECOMING-001.json": "7250cd14f0213c7929fd9fcabde356e4451ee0ad",
+    "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json": "5f53f74d71971cdbe6afa64948a016187ced554d",
+    "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-EXPLAINS-DIFFERENCE-FROM-DRAGONBORN-001.json": "e174d8eab5adb9f706ddd5569780f24be7fc671b",
+    "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-EXPLAIN-JOURNEY-001.json": "33812d88c3616425a6ba1da5662cf1c4728a9572",
+    "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIAN-FORAGERS-WISH-PARTY-SAFE-TRAVELS-001.json": "8f870efc97543d847c00e2b8ec879e68bd951601",
+    "automation/recovery/chunks/D457/PLAY-REC-D457-DRACONIANS-CLARIFY-THEIR-KIND-001.json": "cb83be35ac8be30ad5cc4a88f17390e19e5e8bf2"
+  }
+}

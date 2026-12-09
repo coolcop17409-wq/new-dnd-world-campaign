@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "campaign_id": "valenthia",
+  "original_count": 681,
+  "partitions": [
+    {
+      "key": "D00270",
+      "path": "automation/recovery/partitions/D00270.json",
+      "sha": "c47a289e31eb41d03af2e6fde3d9f22e84ea4e54",
+      "count": 42,
+      "digest": "e36a961633306beedce9890198210f38c78eed8beeba3ff8a93377ffc9937e11"
+    },
+    {
+      "key": "D00300",
+      "path": "automation/recovery/partitions/D00300.json",
+      "sha": "f99a590122d40cd008c513c7e179955ccb5f0b52",
+      "count": 175,
+      "digest": "179f5a3e49c35b856b3c5d31c936268eab4669335aa2ad10203ed9c2ab7ada29"
+    },
+    {
+      "key": "D00330",
+      "path": "automation/recovery/partitions/D00330.json",
+      "sha": "b6a3e2a1d2dab06aa72079878172b1205813551a",
+      "count": 193,
+      "digest": "a5d40dacf114b9219dbfaaec5fa45ee5a39d022f3a4aee8e600ee3ff1f65b9d6"
+    },
+    {
+      "key": "D00360",
+      "path": "automation/recovery/partitions/D00360.json",
+      "sha": "42702ac006a33a00ecbe8291cbf596b517ee7b24",
+      "count": 94,
+      "digest": "6e6f79585f3fd4a1e7d38ef4860bdc2de5e7c11c1d9aa5f95b0dd46b6358f8d9"
+    },
+    {
+      "key": "D00390",
+      "path": "automation/recovery/partitions/D00390.json",
+      "sha": "afe85ac599832e841d749a51da4383a6584aadad",
+      "count": 114,
+      "digest": "c1763b414efc929d6c6622895a9adab59eba26fbc77a1cb83cda5e8252809079"
+    },
+    {
+      "key": "D00420",
+      "path": "automation/recovery/partitions/D00420.json",
+      "sha": "a5aedfd835ea63dd030cac19a34c81d137980af6",
+      "count": 54,
+      "digest": "f8f28c6143c959016ba26452192c42bf98163915e043edb3a938e69bc4da56bb"
+    },
+    {
+      "key": "D00450",
+      "path": "automation/recovery/partitions/D00450.json",
+      "sha": "30d61e98d331c9c3c757bb4d4251cf65454ee1d2",
+      "count": 9,
+      "digest": "7951d6c2fe99ec61559304c0fc1c5b546da50eb069faab68529feba2b5ae3db9"
+    }
+  ],
+  "inventory_digest": "37f93bd282943f7df69dceace84d21c7d084b88e3db598b6e548bc3828e3576f"
+}

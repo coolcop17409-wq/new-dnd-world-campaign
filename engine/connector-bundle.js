@@ -1,6 +1,6 @@
 (function createCampaignConnector(tools,repo,profile){
   "use strict";
-  profile=profile||{"schema_version":1,"repository":"coolcop17409-wq/new-dnd-world-campaign","campaign_id":"valenthia","live_root":"campaigns/valenthia/live","activation_path":"engine/activation.json","player_id":"v","required_actor_ids":["v","cirren","fenar","mara"],"rest_progress_limit":6,"character_names":{"v":"Valenthia","cirren":"Cirren","fenar":"Fenar"},"supplies":{"ration_days":{"actor_id":"v","item":"Rations (1 day)"},"feed_days":{"actor_id":"v","item":"Feed (1 day)"}},"owner_checkpoint":"campaign/continuity/campaign-state.md","context_paths":["campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md"],"scheme_paths":["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"],"owner_prefixes":["campaign/continuity/","data/characters/","data/estate/","data/npcs/","trackers/csv/","world/politics/","prep/dm-only/"],"recovery_root":"automation/recovery/chunks","active_recovery":"automation/recovery/active.json","boundary_root":"automation/recovery/boundaries","news_catalog":"prep/dm-only/quest-delivery/arcs.csv","news_channels":"prep/dm-only/quest-delivery/news-channels.csv","boundary_index":"automation/recovery/boundary-index.json","history_page_size":64};
+  profile=profile||{"schema_version":1,"repository":"coolcop17409-wq/new-dnd-world-campaign","campaign_id":"valenthia","live_root":"campaigns/valenthia/live","activation_path":"engine/activation.json","player_id":"v","required_actor_ids":["v","cirren","fenar","mara"],"rest_progress_limit":6,"character_names":{"v":"Valenthia","cirren":"Cirren","fenar":"Fenar"},"supplies":{"ration_days":{"actor_id":"v","item":"Rations (1 day)"},"feed_days":{"actor_id":"v","item":"Feed (1 day)"}},"owner_checkpoint":"campaign/continuity/campaign-state.md","context_paths":["campaign/continuity/session-log.md","campaign/continuity/quests.md","campaign/continuity/npcs.md"],"scheme_paths":["data/npcs/schemes.csv","prep/dm-only/npcs/schemes.csv"],"owner_prefixes":["campaign/continuity/","data/characters/","data/estate/","data/npcs/","trackers/csv/","world/politics/","prep/dm-only/"],"recovery_root":"automation/recovery/chunks","active_recovery":"automation/recovery/active.json","boundary_root":"automation/recovery/boundaries","news_catalog":"prep/dm-only/quest-delivery/arcs.csv","news_channels":"prep/dm-only/quest-delivery/news-channels.csv","boundary_index":"automation/recovery/boundary-index.json","history_page_size":64,"recovery_partition_root":"automation/recovery/partitions","information_network":"prep/dm-only/world-development/information-channels.csv","world_event_catalog":"prep/dm-only/world-development/event-opportunities.csv","faction_catalog":"prep/dm-only/world-development/faction-plans.csv","portfolio_catalog":"prep/dm-only/world-development/portfolios.csv","shared_world_root":"world","shared_content_root":"content","timeline_root":"campaigns/valenthia"};
   if(repo!==profile.repository)throw Error("Wrong campaign repository");
   const R=(function createRuntime(){
   "use strict";
@@ -365,7 +365,39 @@
     return {domain:d,checks:clone(r.checks)};
   }
   return {stamp,resolve};
-})(R,A), N=(function createWorldNews(R,A,W){
+})(R,A), F=(function createInformationNetwork(A){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0;
+  const categories=["political","military","supernatural","economic","religious","cultural","environmental","personal"];
+  const modes=["firsthand","road","ship","official-courier","guild","temple","pigeon","magical"];
+  function validate(report){
+    const hops=report.hops;
+    req(Array.isArray(hops)&&hops.length>0&&hops.length<=24,"An actual information route requires bounded recorded hops");
+    let from=report.origin,previous=report.occurred_at?A.moment(report.occurred_at):null;
+    for(const h of hops){
+      req(h&&h.from===from&&txt(h.to)&&txt(h.sender)&&txt(h.recipient)&&txt(h.basis)&&modes.includes(h.mode),"Unknown or disconnected information hop");
+      const departure=A.moment(h.departed_at),arrival=A.moment(h.arrived_at);
+      req((previous===null||departure>=previous)&&arrival>=departure,"Information cannot precede its source or previous delivery");
+      if(h.from!==h.to&&h.mode!=="magical")req(arrival>departure,"Nonmagical travel cannot be instantaneous");
+      if(h.mode==="firsthand")req(h.from===h.to,"Firsthand observation is local, not remote transport");
+      if(h.mode==="pigeon")req(txt(h.home_loft)&&h.home_loft===h.to&&txt(h.loft_basis),"Homing bird must return to an established trained home loft");
+      if(h.mode==="magical")req(txt(h.channel_basis)&&txt(h.availability_basis),"Magical contact requires an established channel and actual availability");
+      req(["confirmed","reported","rumor"].includes(h.certainty),"Preserve the epistemic status of each message");
+      previous=arrival;from=h.to;
+    }
+    const first=hops[0],last=hops.at(-1);
+    req(from===report.destination&&first.departed_at===report.departed_at&&last.arrived_at===report.arrived_at&&previous<=A.moment(report.heard_at),"Route endpoints/timestamps do not match actual delivery");
+    req(last.recipient===report.speaker||txt(report.speaker_basis),"Show how the actual speaker learned the final report");
+    const rank={rumor:0,reported:1,confirmed:2};
+    if(report.certainty!=="rumor")req(hops.every(h=>rank[h.certainty]>=rank[report.certainty]||txt(h.corroboration_basis)),"An uncorroborated rumor/report cannot become confirmed by repetition");
+    return {hops:hops.length,arrival:previous,category:report.category||null};
+  }
+  function select(rows,{regions=[],modes:allowed=[]}={}){
+    req(Array.isArray(regions)&&Array.isArray(allowed),"Explicit local scope required");
+    return rows.filter(r=>r.regions.split(/\s+/).some(x=>regions.includes(x))&&(!allowed.length||allowed.includes(r.mode)));
+  }
+  return {categories,modes,validate,select};
+})(A), N=(function createWorldNews(R,A,W,F){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o&&Object.hasOwn(o,k),text=x=>typeof x==="string"&&x.trim().length>0;
   const empty=()=>({schema_version:1,pending:[],delivered:[]});
@@ -375,7 +407,7 @@
     req(s&&s.schema_version===1&&Array.isArray(s.pending)&&Array.isArray(s.delivered),"Invalid world-news cursor");
     const ids=new Set(),reports=new Set();
     for(const x of s.pending){req(text(x.closure)&&text(x.arc)&&Number.isSafeInteger(x.day)&&!ids.has(x.closure)&&(!own(x,"next_trigger")||text(x.next_trigger)&&text(x.reason)&&text(x.last_review_scene)),"Invalid/duplicate pending quest closure");ids.add(x.closure)}
-    for(const x of s.delivered){req(text(x.news_id)&&text(x.source_event)&&text(x.heard_event)&&text(x.arc)&&Array.isArray(x.closures)&&x.closures.length&&!reports.has(x.news_id),"Invalid/duplicate delivered world news");reports.add(x.news_id);for(const id of x.closures){req(text(id)&&!ids.has(id),"Quest closure delivered twice");ids.add(id)}}
+    for(const x of s.delivered){req(text(x.news_id)&&text(x.source_event)&&text(x.heard_event)&&text(x.arc)&&Array.isArray(x.closures)&&(x.closures.length||x.ordinary===true)&&!reports.has(x.news_id),"Invalid/duplicate delivered world news");reports.add(x.news_id);for(const id of x.closures){req(text(id)&&!ids.has(id),"Quest closure delivered twice");ids.add(id)}}
     return s;
   }
   function closureRows(entry,events){
@@ -425,7 +457,9 @@
       for(const c of additions){req(!state.pending.some(p=>p.closure===c.closure)&&!state.delivered.some(p=>p.closures.includes(c.closure)),"Repeated quest closure news obligation");state.pending.push({closure:c.closure,arc:c.arc,day:c.day})}
       const triggers=scene.triggers||[],r=rows.get(scene.event),eligible=state.pending.length&&(additions.length||triggers.some(t=>["arrival","return","planning","rest"].includes(t))&&scene.focus==="open");
       if(!eligible&&!r)continue;
-      req(r&&state.pending.length&&events.has(scene.event),"Quest completion/next compatible scene requires news review");
+      const ordinary=r?.scope==="ordinary";
+      req(r&&(state.pending.length||ordinary)&&events.has(scene.event),"Quest completion/next compatible scene requires news review");
+      if(ordinary)req(scene.focus==="open"&&triggers.some(t=>["arrival","return","planning","rest","journey","npc"].includes(t))&&r.outcome==="delivered","Ordinary news requires a compatible actual open scene and delivery");
       used.add(scene.event);
       req(["delivered","deferred","protected"].includes(r.outcome)&&text(r.reason),"News review needs actual disposition and reason");
       if(r.outcome!=="delivered"){
@@ -439,19 +473,23 @@
       req(n.heard_event===scene.event||(scene.checks||[]).some(c=>(c.event||scene.event)===n.heard_event)||(scene.untracked||[]).includes(n.heard_event),"Report must be linked to the actual scene");
       const heard=A.moment(n.heard_at);req(heard>=stamp(head.state.clock)&&heard<=stamp(entry.runtime_v2.clock)&&Math.floor(heard/1440)===scene.day,"News heard outside played interval");
       const catalog=context.news_catalog;req(catalog&&catalog.sha===tree[profile.news_catalog],"Missing exact major-arc register");
-      req(A.csv(catalog.content).some(a=>a.id===n.arc&&a.scale==="major"),"Closure news must develop a major registered arc");
+      const major=A.csv(catalog.content).some(a=>a.id===n.arc&&a.scale==="major");
+      req(major||ordinary&&n.arc==="world","Closure news must develop a major registered arc");
+      if(ordinary){req(F&&F.categories.includes(n.category),"Ordinary news needs an explicit supported world-event category");if(n.certainty!=="rumor")req(Array.isArray(n.hops)&&n.hops.length,"Ordinary factual news needs actual information hops")}
+      if(n.hops!==undefined){req(F,"Information network validator unavailable");F.validate(n)}
       req(n.news_id===n.arc+":"+n.source_event&&!state.delivered.some(x=>x.news_id===n.news_id||x.source_event===n.source_event),"Repeated news is not a new development");
       source(n,entry,head,history,events,tree,context,profile);
       const resolved=state.pending.filter(c=>c.arc!==n.arc);
-      req(resolved.length>0,"Closure news must concern another major arc or separately registered sequel");
-      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:resolved.map(c=>c.closure)});
-      const done=new Set(resolved.map(c=>c.closure));state.pending=state.pending.filter(c=>!done.has(c.closure));
+      const credited=major?resolved:[];
+      req(credited.length>0||ordinary,"Closure news must concern another major arc or separately registered sequel");
+      state.delivered.push({news_id:n.news_id,source_event:n.source_event,heard_event:n.heard_event,arc:n.arc,closures:credited.map(c=>c.closure),...(ordinary?{ordinary:true,category:n.category}:{})});
+      const done=new Set(credited.map(c=>c.closure));state.pending=state.pending.filter(c=>!done.has(c.closure));
     }
     req(used.size===rows.size,"News review outside actual eligible scene");
     validate(state);return R.equal(state,prior)?head.world_news:state;
   }
   return {empty,validate,apply};
-})(R,A,W), I=(function createHistoryIndex(R){
+})(R,A,W,F), I=(function createHistoryIndex(R){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},clone=R.clone,eq=R.equal;
   const isBoundary=(p,profile)=>p.startsWith(profile.boundary_root+"/")&&p.endsWith(".json");
@@ -548,7 +586,247 @@
     return clone(entry);
   }
   return {compose};
-})(R), P=(function createProduction(R,S,A,W,profile,N){
+})(R), H=(function createStorageLayout(R,S){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},clone=R.clone,eq=R.equal,hash=x=>S.sha256(R.canon(x));
+  function partitionInventory(tree,profile){
+    const root=profile.recovery_root+"/",groups=Object.create(null);
+    for(const [path,sha] of Object.entries(tree)){
+      if(!path.startsWith(root)||!path.endsWith(".json"))continue;
+      const m=/^D(\d+)\//.exec(path.slice(root.length));
+      const group=m?"D"+String(Math.floor(Number(m[1])/30)*30).padStart(5,"0"):"legacy";
+      (groups[group]??=Object.create(null))[path]=sha;
+    }
+    return groups;
+  }
+  function partitionPlan(tree,profile,hashBlob,json){
+    const root=profile.recovery_partition_root,groups=partitionInventory(tree,profile),parts=[],elements=[];
+    for(const key of Object.keys(groups).sort()){
+      const pins=groups[key],path=root+"/"+key+".json",doc={schema_version:1,campaign_id:profile.campaign_id,partition:key,count:Object.keys(pins).length,digest:hash(pins),pins},content=json(doc),sha=hashBlob(content);
+      parts.push({key,path,sha,count:doc.count,digest:doc.digest});
+      if(tree[path]!==sha)elements.push({path,mode:"100644",type:"blob",content});
+    }
+    const manifest={schema_version:1,campaign_id:profile.campaign_id,original_count:parts.reduce((n,p)=>n+p.count,0),partitions:parts,inventory_digest:hash(Object.assign({},...Object.values(groups)))};
+    const path=root+"/manifest.json",content=json(manifest);
+    if(tree[path]!==hashBlob(content))elements.push({path,mode:"100644",type:"blob",content});
+    return {manifest,elements};
+  }
+  function verifyPartitions(tree,profile,hashBlob,json,expected){
+    const p=partitionPlan(tree,profile,hashBlob,json);
+    req(p.manifest.original_count===expected.count&&p.manifest.inventory_digest===expected.sha256,"Partition inventory differs from accepted recovery fingerprint");
+    req(p.elements.length===0,"Partition index stale or corrupted");
+    return p.manifest;
+  }
+  function historyDigest(head){return hash({turns:head.turns,new_event_ids:head.new_event_ids,new_rng_batch_ids:head.new_rng_batch_ids})}
+  function pack(head,storage){
+    if(!storage)return clone(head);
+    const h=clone(head),m=clone(storage);
+    req(m.schema_version===1&&m.campaign_id===head.campaign_id&&m.prefix_revision<=head.revision&&m.prefix_event_count<=head.new_event_ids.length&&m.prefix_rng_count<=head.new_rng_batch_ids.length,"Invalid history storage prefix");
+    m.full_digest=historyDigest(head);h.turns=h.turns.slice(m.prefix_revision);h.new_event_ids=h.new_event_ids.slice(m.prefix_event_count);h.new_rng_batch_ids=h.new_rng_batch_ids.slice(m.prefix_rng_count);h.history_storage=m;return h;
+  }
+  async function hydrate(raw,read,tree,profile,hashBlob){
+    if(!raw.history_storage)return clone(raw);
+    const m=raw.history_storage;req(m.schema_version===1&&m.campaign_id===profile.campaign_id&&Array.isArray(m.segments)&&m.segments.length&&Number.isSafeInteger(m.prefix_revision)&&m.prefix_revision>0,"Invalid compact history manifest");
+    const turns=[],events=[],rng=[];let last=0;
+    for(const d of m.segments){
+      req(d.first_revision===last+1&&d.last_revision>=d.first_revision&&d.path.startsWith(profile.live_root+"/compact-history/")&&tree[d.path]===d.sha,"Missing or reordered compact history segment");
+      const f=await read(d.path);req(f.sha===d.sha&&hashBlob(f.content)===d.sha,"Compact history blob mismatch");
+      const p=JSON.parse(f.content);req(p.schema_version===1&&p.campaign_id===profile.campaign_id&&p.first_revision===d.first_revision&&p.last_revision===d.last_revision&&p.turns.length===d.last_revision-d.first_revision+1&&eq(p.event_ids,p.turns.flatMap(t=>t.event_ids))&&Array.isArray(p.rng_batch_ids),"Compact segment contents mismatch");
+      for(const t of p.turns)req(tree[t.path]===t.blob,"Compact original pin drift");
+      turns.push(...p.turns);events.push(...p.event_ids);rng.push(...p.rng_batch_ids);last=d.last_revision;
+    }
+    req(last===m.prefix_revision&&events.length===m.prefix_event_count&&rng.length===m.prefix_rng_count,"Compact prefix count mismatch");
+    const h=clone(raw);delete h.history_storage;h.turns=[...turns,...h.turns];h.new_event_ids=[...events,...h.new_event_ids];h.new_rng_batch_ids=[...rng,...h.new_rng_batch_ids];
+    req(h.turns.length===h.revision&&historyDigest(h)===m.full_digest,"Lossless history hydration mismatch");return h;
+  }
+  async function compactPlan(head,raw,covered,tree,profile,read,hashBlob,json){
+    const n=profile.history_page_size,cut=covered===head.baseline_checkpoint?0:head.turns.findIndex(t=>t.destination_checkpoint===covered)+1;
+    req(covered===head.baseline_checkpoint||cut>0,"Owner cutoff outside exact accepted chain");
+    const end=Math.floor(cut/n)*n,previous=raw.history_storage;
+    req(!previous||previous.prefix_revision<=end,"Owner coverage cannot roll back sealed history");
+    if(!end||previous?.prefix_revision===end)return {elements:[],raw,covered_revision:cut,compacted_revision:previous?.prefix_revision||0};
+    const segments=clone(previous?.segments||[]),elements=[],prefixEvents=head.new_event_ids.slice(0,previous?.prefix_event_count||0),prefixRng=head.new_rng_batch_ids.slice(0,previous?.prefix_rng_count||0);
+    for(let start=previous?.prefix_revision||0;start<end;start+=n){
+      const turns=head.turns.slice(start,start+n),event_ids=[],rng_batch_ids=[];
+      for(const t of turns){
+        const f=await read(t.path),e=JSON.parse(f.content);
+        req(f.sha===t.blob&&tree[t.path]===t.blob&&hashBlob(f.content)===t.blob&&hash(e)===t.digest&&e.request_id===t.request_id&&e.source_checkpoint===t.source_checkpoint&&e.destination_checkpoint===t.destination_checkpoint&&eq(e.events.map(x=>x.event_id),t.event_ids),"Compaction original does not match accepted turn");
+        event_ids.push(...t.event_ids);rng_batch_ids.push(...(e.rng_evidence?.receipts||[]).map(r=>r.batch_id));
+      }
+      const p={schema_version:1,campaign_id:head.campaign_id,first_revision:start+1,last_revision:start+n,turns,event_ids,rng_batch_ids},path=profile.live_root+"/compact-history/revisions-"+String(start+1).padStart(8,"0")+"-"+String(start+n).padStart(8,"0")+".json",content=json(p),sha=hashBlob(content);
+      req(!Object.hasOwn(tree,path)||tree[path]===sha,"Immutable compact segment conflict");
+      if(!Object.hasOwn(tree,path))elements.push({path,mode:"100644",type:"blob",content});
+      segments.push({path,sha,first_revision:p.first_revision,last_revision:p.last_revision});prefixEvents.push(...event_ids);prefixRng.push(...rng_batch_ids);
+    }
+    req(eq(prefixEvents,head.new_event_ids.slice(0,prefixEvents.length))&&eq(prefixRng,head.new_rng_batch_ids.slice(0,prefixRng.length)),"Compaction must preserve all duplicate guards");
+    const m={schema_version:1,campaign_id:head.campaign_id,prefix_revision:end,prefix_event_count:prefixEvents.length,prefix_rng_count:prefixRng.length,segments};
+    const packed=pack(head,m);elements.push({path:profile.live_root+"/current.json",mode:"100644",type:"blob",content:json(packed)});
+    const nextTree={...tree,...Object.fromEntries(elements.map(e=>[e.path,hashBlob(e.content)]))},newFiles=Object.fromEntries(elements.map(e=>[e.path,{sha:nextTree[e.path],content:e.content}]));
+    const restored=await hydrate(packed,p=>newFiles[p]||read(p),nextTree,profile,hashBlob);
+    req(eq(restored,head),"Compaction failed exact logical state round-trip");
+    return {elements,raw:packed,covered_revision:cut,compacted_revision:end};
+  }
+  return {partitionInventory,partitionPlan,verifyPartitions,historyDigest,pack,hydrate,compactPlan};
+})(R,S), X=(function createInterfaces(A,F){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0;
+  const types=["faction","event","information","portfolio"];
+  function describe(profile){return {schema_version:1,campaign_id:profile.campaign_id,shared:{world:profile.shared_world_root,content:profile.shared_content_root},timeline:{root:profile.timeline_root,live:profile.live_root,recovery:profile.recovery_root},catalogues:{faction:profile.faction_catalog,event:profile.world_event_catalog,information:profile.information_network,portfolio:profile.portfolio_catalog},semantics:"Conditional design/read-only source discovery; only accepted original plus current state may advance this timeline"}}
+  function rows(kind,source,scope={}){
+    req(types.includes(kind)&&typeof source==="string","Unknown interface or source");
+    const all=A.csv(source),ids=new Set();
+    for(const row of all){req(txt(row.id)&&!ids.has(row.id)&&txt(row.source),"Catalogue row lacks stable source or identity");ids.add(row.id)}
+    if(kind==="information")return F.select(all,scope);
+    return all.filter(r=>!scope.regions?.length||r.regions?.split(/\s+/).some(x=>scope.regions.includes(x)));
+  }
+  return {types,describe,rows};
+})(A,F), M=(function createMechanics(){
+  "use strict";
+  const fail=m=>{throw Error(m)},req=(x,m)=>{if(!x)fail(m)};
+  const int=x=>Number.isSafeInteger(x),nn=x=>int(x)&&x>=0,positive=x=>int(x)&&x>0;
+  const text=x=>typeof x==="string"&&x.trim().length>0;
+  const clone=x=>JSON.parse(JSON.stringify(x));
+  const die=(x,s)=>int(x)&&x>=1&&x<=s;
+  const keys=new Set(["blinded","charmed","deafened","exhaustion","frightened","grappled","incapacitated","invisible","paralyzed","petrified","poisoned","prone","restrained","stunned","unconscious"]);
+  const types=new Set(["acid","bludgeoning","cold","fire","force","lightning","necrotic","piercing","poison","psychic","radiant","slashing","thunder"]);
+  function d20(faces,mode="normal"){
+    req(["normal","advantage","disadvantage"].includes(mode),"Roll mode");
+    req(Array.isArray(faces)&&faces.length===(mode==="normal"?1:2)&&faces.every(f=>die(f,20)),"Invalid d20 faces");
+    return mode==="advantage"?Math.max(...faces):mode==="disadvantage"?Math.min(...faces):faces[0];
+  }
+  function check({faces,mode="normal",modifier,dc}){
+    req(int(modifier)&&int(dc),"Invalid check modifiers/DC");const face=d20(faces,mode);
+    return {face,total:face+modifier,success:face+modifier>=dc};
+  }
+  function attack({faces,mode="normal",modifier,ac,cover=0,crit=20}){
+    req(int(modifier)&&positive(ac)&&[0,2,5].includes(cover)&&[19,20].includes(crit),"Invalid attack inputs");
+    const face=d20(faces,mode),critical=face>=crit,hit=face!==1&&(critical||face+modifier>=ac+cover);
+    return {face,total:face+modifier,ac:ac+cover,hit,critical:hit&&critical};
+  }
+  function damageRoll({groups,flat=0,critical=false}){
+    req(Array.isArray(groups)&&int(flat)&&typeof critical==="boolean","Invalid damage input");
+    let total=flat;
+    for(const g of groups){req(positive(g.count)&&positive(g.sides)&&g.sides>=2&&typeof g.double_on_crit==="boolean"&&Array.isArray(g.faces)&&g.faces.length===g.count*(critical&&g.double_on_crit?2:1)&&g.faces.every(x=>die(x,g.sides)),"Damage dice count or face mismatch");total+=g.faces.reduce((a,b)=>a+b,0)}
+    return Math.max(0,total);
+  }
+  function adjustDamage({amount,type,immune=false,resistant=false,vulnerable=false,save="none",flat_reduction=0}){
+    req(nn(amount)&&types.has(type)&&[immune,resistant,vulnerable].every(x=>typeof x==="boolean")&&["none","half","negates"].includes(save)&&nn(flat_reduction),"Damage adjustment inputs");
+    let n=save==="negates"?0:save==="half"?Math.floor(amount/2):amount;
+    n=Math.max(0,n-flat_reduction);
+    if(immune)return 0;if(resistant)n=Math.floor(n/2);if(vulnerable)n*=2;return n;
+  }
+  function validateCreature(a){
+    req(a&&a.hp&&positive(a.hp.max)&&nn(a.hp.current)&&a.hp.current<=a.hp.max&&nn(a.temp_hp)&&["conscious","dying","stable","dead"].includes(a.life)&&typeof a.death_saves==="boolean","Invalid creature");
+    req(a.death&&nn(a.death.successes)&&a.death.successes<=3&&nn(a.death.failures)&&a.death.failures<=3,"Invalid death counters");
+    req(a.life==="conscious"?a.hp.current>0:a.hp.current===0,"HP/life contradiction");
+    req(Array.isArray(a.conditions)&&a.conditions.every(c=>c&&keys.has(c.kind)&&text(c.source)),"Unknown condition");
+    req(a.concentration===null||a.concentration&&text(a.concentration.spell)&&text(a.concentration.source),"Invalid concentration");
+    return a;
+  }
+  function removeCondition(a,kind,source){a.conditions=a.conditions.filter(c=>c.kind!==kind||(source&&source!==c.source))}
+  function addUnconscious(a){if(!a.conditions.some(c=>c.kind==="unconscious"&&c.source==="zero_hp"))a.conditions.push({kind:"unconscious",source:"zero_hp"})}
+  function stopConcentration(a){const prior=a.concentration;a.concentration=null;return prior}
+  function hurt(creature,{amount,critical=false,nonlethal=false,melee=false,concentration_save=null}){
+    const a=clone(validateCreature(creature));req(nn(amount)&&typeof critical==="boolean"&&typeof nonlethal==="boolean"&&typeof melee==="boolean","Invalid damage");
+    req(a.life!=="dead","Cannot adjudicate dead creature");req(!nonlethal||melee,"2014 knockout requires melee attack");
+    if(amount===0){req(concentration_save===null,"Unneeded concentration roll");return {actor:a,damage:0,concentration_dc:null,concentration_ended:null}}
+    const temp=Math.min(a.temp_hp,amount);a.temp_hp-=temp;const loss=amount-temp;
+    const before=a.hp.current;a.hp.current=Math.max(0,before-loss);let ended=null,dc=null;
+    if(a.hp.current===0){
+      const leftover=loss-before;
+      if(leftover>=a.hp.max){a.life="dead";a.death.failures=3}
+      else if(before>0&&nonlethal){a.life="stable";a.death={successes:0,failures:0}}
+      else if(!a.death_saves){a.life="dead"}
+      else if(before>0){a.life="dying";a.death={successes:0,failures:0}}
+      else if(loss>0){a.life="dying";a.death.successes=0;a.death.failures=Math.min(3,a.death.failures+(critical?2:1));if(a.death.failures===3)a.life="dead"}
+      addUnconscious(a);ended=stopConcentration(a);req(concentration_save===null,"No concentration save after incapacitation");
+    }else if(a.concentration){
+      dc=Math.max(10,Math.floor(amount/2));req(concentration_save!==null,"Concentration saving throw required");
+      const r=check({...concentration_save,dc});if(!r.success)ended=stopConcentration(a);
+    }else req(concentration_save===null,"Unexpected concentration save");
+    validateCreature(a);return {actor:a,damage:amount,temp_absorbed:temp,hp_lost:before-a.hp.current,concentration_dc:dc,concentration_ended:ended};
+  }
+  function heal(creature,amount){
+    const a=clone(validateCreature(creature));req(positive(amount)&&a.life!=="dead","Healing cannot revive a dead creature");a.hp.current=Math.min(a.hp.max,a.hp.current+amount);
+    if(a.hp.current>0){a.life="conscious";a.death={successes:0,failures:0};removeCondition(a,"unconscious","zero_hp")}
+    return validateCreature(a);
+  }
+  function deathSave(creature,{faces,mode="normal",modifier=0}){
+    const a=clone(validateCreature(creature));req(a.life==="dying"&&a.death_saves&&int(modifier),"Death save not due");
+    const face=d20(faces,mode);
+    if(face===20)return {actor:heal(a,1),face,total:face+modifier};
+    if(face===1)a.death.failures=Math.min(3,a.death.failures+2);
+    else if(face+modifier>=10)a.death.successes++;
+    else a.death.failures++;
+    if(a.death.failures>=3)a.life="dead";
+    else if(a.death.successes>=3){a.life="stable";a.death={successes:0,failures:0}}
+    return {actor:validateCreature(a),face,total:face+modifier};
+  }
+  function stabilize(creature){const a=clone(validateCreature(creature));req(a.life==="dying","Not dying");a.life="stable";a.death={successes:0,failures:0};return validateCreature(a)}
+  function condition(creature,{kind,source,remove=false,expires=null}){
+    const a=clone(validateCreature(creature));req(keys.has(kind)&&text(source)&&(expires===null||nn(expires)),"Invalid condition");
+    if(remove){req(!(kind==="unconscious"&&source==="zero_hp"&&a.hp.current===0),"Cannot remove zero-HP unconsciousness");removeCondition(a,kind,source)}
+    else {req(!a.conditions.some(c=>c.kind===kind&&c.source===source),"Duplicate condition");a.conditions.push({kind,source,expires});if(["incapacitated","paralyzed","petrified","stunned","unconscious"].includes(kind))stopConcentration(a)}
+    return validateCreature(a);
+  }
+  function startConcentration(creature,spell,source){const a=clone(validateCreature(creature));req(text(spell)&&text(source)&&a.life==="conscious"&&!a.conditions.some(c=>["incapacitated","paralyzed","petrified","stunned","unconscious"].includes(c.kind)),"Cannot concentrate");const ended=stopConcentration(a);a.concentration={spell,source};return {actor:a,ended}}
+  function expireConditions(creature,at){const a=clone(validateCreature(creature));req(nn(at),"Invalid effect time");a.conditions=a.conditions.filter(c=>c.expires===null||c.expires===undefined||c.expires>at);return validateCreature(a)}
+  function initiative(entries,explicitOrder){
+    req(Array.isArray(entries)&&entries.length&&Array.isArray(explicitOrder)&&explicitOrder.length===entries.length&&new Set(explicitOrder).size===entries.length,"Initiative requires complete tie order");
+    const map=new Map(entries.map(e=>{req(text(e.id)&&int(e.modifier),"Invalid initiative entry");return [e.id,d20(e.faces,e.mode||"normal")+e.modifier]}));
+    req(map.size===entries.length&&explicitOrder.every(id=>map.has(id)),"Duplicate/missing initiative combatant");
+    for(let i=1;i<explicitOrder.length;i++)req(map.get(explicitOrder[i-1])>=map.get(explicitOrder[i]),"Initiative order contradicts totals");
+    return {order:explicitOrder.map(id=>({id,total:map.get(id)})),round:1,index:0};
+  }
+  function turnBudget(speed){req(nn(speed),"Invalid speed");return {action:1,bonus:1,reaction:1,movement:speed,cast:[],surge_used:false}}
+  function spendBudget(b,kind,amount=1){const n=clone(b);req(["action","bonus","reaction","movement"].includes(kind)&&positive(amount)&&nn(n[kind])&&n[kind]>=amount,"Action/movement budget exhausted");n[kind]-=amount;return n}
+  function actionSurge(b,authorized){req(authorized===true&&!b.surge_used,"Action Surge must be authorized and available");const n=clone(b);n.action++;n.surge_used=true;return n}
+  function castSpell(b,{slot_level,casting_time,spell,cantrip=false}){
+    req(text(spell)&&nn(slot_level)&&slot_level<=9&&typeof cantrip==="boolean"&&(cantrip=== (slot_level===0))&&["action","bonus","reaction"].includes(casting_time),"Unsupported casting time/slot");
+    const n=clone(b),prior=n.cast||[];
+    const isBA=casting_time==="bonus",hadBA=prior.some(x=>x.casting_time==="bonus");
+    if(isBA)req(prior.every(x=>x.cantrip&&x.casting_time==="action"),"2014 bonus-action spell restriction");
+    if(hadBA)req(cantrip&&casting_time==="action","2014 bonus-action spell restriction");
+    const result=spendBudget(n,casting_time);result.cast.push({spell,slot_level,casting_time,cantrip});return result;
+  }
+  function nextTurn(combat){const c=clone(combat);req(c.order.length>0&&nn(c.index)&&c.index<c.order.length&&positive(c.round),"Invalid initiative cursor");c.index++;if(c.index===c.order.length){c.index=0;c.round++}return c}
+  function restUnits({progress,setting,completed_overnight,interrupted=false,wilderness_disruption=false}){
+    req(nn(progress)&&progress<6&&["wilderness","secure_town"].includes(setting)&&[completed_overnight,interrupted,wilderness_disruption].every(x=>typeof x==="boolean"),"Rest evidence invalid");
+    if(interrupted||setting==="wilderness"&&wilderness_disruption)return {progress:0,complete:false,earned:0};
+    if(!completed_overnight)return {progress,complete:false,earned:0};
+    const earned=setting==="secure_town"?2:1,total=progress+earned;return {progress:total>=6?0:total,complete:total>=6,earned};
+  }
+  function shortRestEligible({setting,reborn,minutes,motionless,qualifying}){
+    req(["secure_town","wilderness"].includes(setting)&&typeof reborn==="boolean"&&nn(minutes)&&typeof motionless==="boolean"&&typeof qualifying==="boolean","Short-rest inputs");
+    return qualifying&&(!reborn||motionless)&&minutes>=(setting==="secure_town"?(reborn?120:240):(reborn?240:480));
+  }
+  function revival({personal_dc,face}){
+    req(int(personal_dc)&&personal_dc>=10&&personal_dc%2===0&&die(face,20),"Invalid revival receipt");
+    return {success:face>=personal_dc,next_dc:face>=personal_dc?personal_dc+2:personal_dc,wish_required:face<personal_dc};
+  }
+  function resourceDelta(pool,delta){req(pool&&nn(pool.current)&&nn(pool.max)&&pool.current<=pool.max&&int(delta),"Exact resource pool/delta required");const current=pool.current+delta;req(nn(current)&&current<=pool.max,"Resource debit or recovery outside verified bounds");return {...clone(pool),current}}
+  function restorePools(pools,authorizedKeys){req(pools&&Array.isArray(authorizedKeys)&&new Set(authorizedKeys).size===authorizedKeys.length,"Explicit qualifying recovery keys required");const next=clone(pools);for(const k of authorizedKeys){req(Object.hasOwn(next,k),"Unknown recovery pool");next[k]=resourceDelta(next[k],next[k].max-next[k].current)}return next}
+  function movementCost({feet,difficult=false,crawl=false,extra_per_foot=0}){req(nn(feet)&&typeof difficult==="boolean"&&typeof crawl==="boolean"&&nn(extra_per_foot),"Explicit movement conditions required");return feet*(1+(difficult?1:0)+(crawl?1:0)+extra_per_foot)}
+  function tempHP(actor,offered,accept){const a=clone(validateCreature(actor));req(nn(offered)&&typeof accept==="boolean"&&a.life!=="dead","Invalid temporary HP decision");if(accept)a.temp_hp=offered;return validateCreature(a)}
+  function travelOccurrence({risk,phase,leg_days,days_with_occurrence,streak,day_occurred=false,secured=false,day_face=null,face=null}){
+    const rates={patrolled:[7,3],trade:[15,7],frontier:[30,20],remote:[40,30],monster:[50,40]};
+    req(Object.hasOwn(rates,risk)&&["day","night"].includes(phase)&&positive(leg_days)&&nn(days_with_occurrence)&&nn(streak)&&typeof day_occurred==="boolean"&&typeof secured==="boolean","Explicit actual travel context required");
+    if(phase==="night")req(day_occurred===true||secured===true||streak>=2||days_with_occurrence>=Math.floor(.7*leg_days)||die(day_face,100)&&day_face>rates[risk][0],"Night check requires actual eligible no-occurrence day");
+    const cap=Math.floor(.7*leg_days),reason=streak>=2?"quiet_after_two":days_with_occurrence>=cap?"leg_cap":phase==="night"&&(secured||day_occurred)?"night_ineligible":null;
+    if(reason){req(face===null,"No roll on an ineligible occurrence check");return {eligible:false,reason,cap,occurred:false}}
+    const threshold=rates[risk][phase==="day"?0:1];
+    if(face===null)return {eligible:true,threshold,cap,occurred:null};
+    req(die(face,100),"Use actual d100 face only");return {eligible:true,threshold,cap,occurred:face<=threshold};
+  }
+  function dailySupplies(supplies,{ration_days,feed_days}){req(nn(ration_days)&&nn(feed_days)&&nn(supplies.ration_days)&&nn(supplies.feed_days),"Actual consumed quantities required");req(ration_days<=supplies.ration_days&&feed_days<=supplies.feed_days,"Insufficient known supplies; adjudicate actual shortfall");return {...clone(supplies),ration_days:supplies.ration_days-ration_days,feed_days:supplies.feed_days-feed_days}}
+  function resolveAttack({attack_input,damage_input=null,target=null,adjustments=null,hurt_input={}}){
+    const result=attack(attack_input);if(!result.hit){req(damage_input===null&&adjustments===null,"Do not pre-roll damage for a missed attack");return {attack:result,damage:null,actor:target?clone(validateCreature(target)):null}}
+    req(damage_input&&adjustments,"Actual hit requires supplied damage and typed defenses");
+    const rolled=damageRoll({...damage_input,critical:result.critical}),amount=adjustDamage({...adjustments,amount:rolled});
+    return {attack:result,rolled,damage:amount,...(target?hurt(target,{...hurt_input,amount,critical:result.critical}):{})};
+  }
+  return {d20,check,attack,damageRoll,adjustDamage,validateCreature,hurt,heal,deathSave,stabilize,condition,startConcentration,expireConditions,initiative,turnBudget,spendBudget,actionSurge,castSpell,nextTurn,restUnits,shortRestEligible,revival,resourceDelta,restorePools,movementCost,tempHP,travelOccurrence,dailySupplies,resolveAttack};
+})(), P=(function createProduction(R,S,A,W,profile,N){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -796,7 +1074,7 @@
     return {checkpoint:head.checkpoint,revision:head.revision,state:clone(head.state),owner_checkpoint:ownerCheckpoint,pending_count:pending(head,ownerCheckpoint).length,pending_facts:pendingFacts(head,ownerCheckpoint),latest_original:head.turns.at(-1)?.path||head.baseline_original,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
   return {profile,root,headPath,historyPath,activationPath,chunkPath,fingerprint,validateHead,validateState,validateHistory,prepare,finish,pending,pendingFacts,boundary,route,schemeSnapshot,hash,json};
-})(R,S,A,W,profile,N), L=(function createLiveWriter(P,R,A,W,I,C){
+})(R,S,A,W,profile,N), L=(function createLiveWriter(P,R,A,W,I,C,H,X){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},eq=R.equal,hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x);
   const fixtureBranch=b=>/^runtime-v2\/production-fixture-[a-z0-9-]+$/.test(b);
@@ -805,7 +1083,7 @@
     req(hex(ref)&&tree&&hex(tree.sha)&&tree.files,"Exact branch tree required");
     async function read(path){const f=await transport.readFile(path,ref);req(f&&f.sha===tree.files[path]&&typeof f.content==="string","Pinned file mismatch "+path);return f}
     const [actFile,headFile,historyFile]=await Promise.all([read(P.activationPath),read(P.headPath),includeHistory?read(P.historyPath):Promise.resolve(null)]);
-    const activation=JSON.parse(actFile.content),h=JSON.parse(headFile.content);
+    const activation=JSON.parse(actFile.content),rawHead=JSON.parse(headFile.content),h=rawHead.history_storage?await H.hydrate(rawHead,read,tree.files,P.profile,transport.hashBlob):rawHead;
     req(branch==="main"&&activation.mode==="active"&&activation.new_event_writes_on_main===true&&h.mode==="active"||fixtureBranch(branch)&&h.mode==="fixture"&&activation.mode==="fixture","Writer not activated for this branch");
     req(activation.entrypoint===P.headPath&&activation.baseline_checkpoint===h.baseline_checkpoint,"Activation/head identity mismatch");
     req(activation.history_blob===tree.files[P.historyPath],"Historical guard changed");
@@ -815,7 +1093,8 @@
     }
     const history=historyFile?JSON.parse(historyFile.content):null;
     P.validateHead(h);if(history)P.validateHistory(history,h);req(eq(P.fingerprint(tree.files),h.recovery),"Recovery not indexed by atomic current state");
-    return {ref,tree,read,activation,head:h,history};
+    if(activation.recovery_partition_index===true)H.verifyPartitions(tree.files,P.profile,transport.hashBlob,P.json,h.recovery);
+    return {ref,tree,read,activation,head:h,rawHead,history};
   }
   async function open(transport,branch,requested=[]){
     const b=await base(transport,branch,false),owner=(await b.read(P.profile.owner_checkpoint)).content;
@@ -873,13 +1152,22 @@
     const prepared=P.prepare(h,b.history,entry,b.ref,b.tree.files,context);
     const originalBlob=transport.hashBlob(prepared.raw);
     const plan=P.finish(prepared,originalBlob,b.tree.files);
-    const elements=plan.tree_elements.map(x=>x.path===path?{path,mode:"100644",type:"blob",content:prepared.raw}:x);
+    const storedHead=b.rawHead.history_storage?H.pack(plan.head,b.rawHead.history_storage):plan.head;
+    const elements=plan.tree_elements.map(x=>x.path===path?{path,mode:"100644",type:"blob",content:prepared.raw}:x.path===P.headPath?{path:P.headPath,mode:"100644",type:"blob",content:P.json(storedHead)}:x);
+    if(b.activation.recovery_partition_index===true){
+      const prospective={...b.tree.files,[path]:originalBlob};
+      const parts=H.partitionPlan(prospective,P.profile,transport.hashBlob,P.json);
+      req(parts.manifest.original_count===plan.head.recovery.count&&parts.manifest.inventory_digest===plan.head.recovery.sha256,"Partition plan disagrees with accepted recovery");
+      elements.push(...parts.elements);
+    }
     const tree=await transport.createTree(b.tree.sha,elements);
     const commit=await transport.createCommit(b.ref,tree,(h.mode==="fixture"?"SYNTHETIC ONLY: ":"Accepted play: ")+entry.request_id);
     req(await transport.updateRef(branch,b.ref,commit)===true,"Ref rejected: inspect exact prior outcome before any retry");
     const [published,original,headFile]=await Promise.all([transport.readTree(commit),transport.readFile(path,commit),transport.readFile(P.headPath,commit)]);
-    req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),plan.head),"Atomic transaction readback mismatch");
+    req(original.sha===originalBlob&&published.files[path]===originalBlob&&original.content===prepared.raw&&headFile.sha===published.files[P.headPath]&&eq(JSON.parse(headFile.content),storedHead),"Atomic transaction readback mismatch");
+    if(storedHead.history_storage)req(eq(await H.hydrate(storedHead,p=>transport.readFile(p,commit),published.files,P.profile,transport.hashBlob),plan.head),"Compacted head readback differs");
     req(eq(P.fingerprint(published.files),plan.head.recovery),"Published recovery index mismatch");
+    if(b.activation.recovery_partition_index===true)H.verifyPartitions(published.files,P.profile,transport.hashBlob,P.json,plan.head.recovery);
     // Later unrelated maintenance commits do not invalidate the already verified durable turn.
     return {status:"verified",commit,head:plan.head,head_blob:headFile.sha,original_path:path,original_blob:originalBlob,source_pins:turnPins(plan.head,entry,published.files)};
   }
@@ -928,6 +1216,29 @@
     req(plan.elements.every(e=>published.files[e.path]===transport.hashBlob(e.content))&&published.files[P.headPath]===b.tree.files[P.headPath],"History segment readback mismatch");
     return {status:"verified",commit,covered_revision:plan.covered_revision,segments:plan.manifest.segments.length};
   }
+  async function compactHistory(transport,branch){
+    const b=await base(transport,branch,true),raw=(await b.read(P.profile.owner_checkpoint)).content,m=/CURRENT EXACT PLAYED CHECKPOINT\s*[—–-]\s*([A-Za-z0-9-]+)/.exec(raw);req(m,"Missing owner cutoff");
+    const active=JSON.parse((await b.read(P.profile.active_recovery)).content);
+    req(active.entries.length===0&&m[1]===b.head.checkpoint,"Physical compaction requires fully verified owner coverage and no in-flight projection");
+    if(branch==="main"&&b.activation.history_compaction_enabled!==true)return {status:"held_for_real_downstream_parity",covered_revision:b.head.revision};
+    const p=await H.compactPlan(b.head,b.rawHead,m[1],b.tree.files,P.profile,b.read,transport.hashBlob,P.json);
+    if(!p.elements.length)return {status:"no_change",covered_revision:p.covered_revision,compacted_revision:p.compacted_revision};
+    const tree=await transport.createTree(b.tree.sha,p.elements),commit=await transport.createCommit(b.ref,tree,"Lossless verified covered history compaction");
+    req(await transport.updateRef(branch,b.ref,commit)===true,"Compaction ref rejected");
+    const published=await transport.readTree(commit);
+    req(p.elements.every(e=>published.files[e.path]===transport.hashBlob(e.content)),"Compaction readback pin mismatch");
+    const headFile=await transport.readFile(P.headPath,commit),recovered=await H.hydrate(JSON.parse(headFile.content),x=>transport.readFile(x,commit),published.files,P.profile,transport.hashBlob);
+    req(eq(recovered,b.head)&&eq(P.fingerprint(published.files),b.head.recovery),"Compaction changed logical state or accepted originals");
+    return {status:"verified",commit,covered_revision:p.covered_revision,compacted_revision:p.compacted_revision};
+  }
+  async function catalogue(transport,branch,kind,scope,expectedRevision,expectedCheckpoint){
+    const b=await base(transport,branch,false),h=b.head;
+    req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale development lookup");
+    const info=X.describe(P.profile),path=info.catalogues[kind];req(typeof path==="string","Unknown catalogue");
+    const source=await b.read(path),rows=X.rows(kind,source.content,scope);
+    req(rows.every(r=>Object.hasOwn(b.tree.files,r.source)),"Catalogue owner source missing");
+    return {campaign_id:P.profile.campaign_id,revision:h.revision,checkpoint:h.checkpoint,source_pin:source.sha,kind,candidates:rows,read_only:true,conditional_only:true};
+  }
   async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
@@ -941,8 +1252,8 @@
     const {head,...receipt}=await commitTurn(transport,branch,entry);
     return {...receipt,ref:receipt.commit,revision:head.revision,checkpoint:head.checkpoint,last_event_id:head.last_event_id,last_request_id:head.turns.at(-1)?.request_id||head.baseline_request_id,state:hotState(head.state),scheme_pins:head.scheme_pins,scheme_count:Object.keys(head.state.schemes).length,world_news:head.world_news||{schema_version:1,pending:[],delivered:[]}};
   }
-  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,composeTurn:C.compose};
-})(P,R,A,W,I,C), T=(function createGitTransport(tools,repo){
+  return {open,openHot,reviewDue,newsChannels,commitTurn,commitTurnHot,queueBoundary,projectionStatus,historyPage,planHistorySegments,sealHistorySegments,compactHistory,catalogue,composeTurn:C.compose};
+})(P,R,A,W,I,C,H,X), T=(function createGitTransport(tools,repo){
   "use strict";
   const api="https://api.github.com/repos/"+repo;
   const get=async url=>JSON.parse((await tools.mcp__GitHub__fetch({url})).result.content);
@@ -963,5 +1274,5 @@
     updateRef:async (b,base,sha)=>(await tools.mcp__GitHub__update_ref({repository_full_name:repo,branch_name:b,sha,expected_sha:base,force:false})).result.success
   }
 })(tools,repo);
-  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),newsChannels:({expectedRevision,expectedCheckpoint,regions=[]},branch="main")=>L.newsChannels(T,branch,expectedRevision,expectedCheckpoint,regions),composeTurn:C.compose,commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),queuePendingProjection:(branch="main")=>L.queueBoundary(T,branch,null,"chat_handoff"),projectionStatus:(branch="main")=>L.projectionStatus(T,branch),historyPage:({after=0,limit=profile.history_page_size}={},branch="main")=>L.historyPage(T,branch,after,limit),planHistorySegments:(branch="main")=>L.planHistorySegments(T,branch),sealHistorySegments:(branch="main")=>L.sealHistorySegments(T,branch),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
+  return {open:(branch="main",requested=[])=>L.open(T,branch,requested),openHot:(branch="main",requested=[])=>L.openHot(T,branch,requested),reviewDue:({through,signals=[],expectedRevision,expectedCheckpoint},branch="main")=>L.reviewDue(T,branch,through,signals,expectedRevision,expectedCheckpoint),newsChannels:({expectedRevision,expectedCheckpoint,regions=[]},branch="main")=>L.newsChannels(T,branch,expectedRevision,expectedCheckpoint,regions),catalogue:({kind,scope={},expectedRevision,expectedCheckpoint},branch="main")=>L.catalogue(T,branch,kind,scope,expectedRevision,expectedCheckpoint),interfaces:()=>X.describe(profile),mechanics:M,information:F,composeTurn:C.compose,commitTurn:(entry,branch="main")=>L.commitTurn(T,branch,entry),commitTurnHot:(entry,branch="main")=>L.commitTurnHot(T,branch,entry),queueBoundary:(id,reason,branch="main")=>L.queueBoundary(T,branch,id,reason),queuePendingProjection:(branch="main")=>L.queueBoundary(T,branch,null,"chat_handoff"),projectionStatus:(branch="main")=>L.projectionStatus(T,branch),historyPage:({after=0,limit=profile.history_page_size}={},branch="main")=>L.historyPage(T,branch,after,limit),planHistorySegments:(branch="main")=>L.planHistorySegments(T,branch),sealHistorySegments:(branch="main")=>L.sealHistorySegments(T,branch),compactHistory:(branch="main")=>L.compactHistory(T,branch),fingerprint:P.fingerprint,validateHead:P.validateHead,prepare:P.prepare,hash:P.hash,hashBlob:T.hashBlob};
 })
