@@ -5,10 +5,76 @@
   "mode": "scheduled",
   "pr_number": 65,
   "request_sha": "6a6e28895858679be6f59cbe1d07b51da3a7f522",
-  "status": "running",
+  "status": "blocked",
   "verified": false,
   "claim_owner": "opened-pr65-2747deb6",
   "started_at": "2026-12-10T00:05:00.291Z",
-  "claim_expires_at": "2026-12-10T00:30:00.291Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-10T00:07:31.040Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T00:07:31.040Z",
+  "phase_commits": {
+    "claim": "460b3dfdb51831603d768b46a1980ac77b68a900"
+  },
+  "tested_sha": "1fcb1244482cc113299b95bfb35f6ac9b94e7993",
+  "summary": "Authenticated quest transport and acquired claim. Verified unchanged Day462 11:00 runtime with no pending owner effects, reviewed the terminal quest handoff and staged a bounded private preparation correction. Before any owner publication, fresh main showed concurrent city preparation changes and a changed pinned quest definition. Stopped under executor pin guard; no owner changes or writer lease acquired.",
+  "blocker": {
+    "kind": "definition_pin_changed_during_execution",
+    "path": "automation/jobs/definitions/quests.md",
+    "requested_blob": "e60c9b5375e862cd9e59be20ac34c746e3c8909f",
+    "current_blob": "6c202cefb0c2b1a0287c9ef9880e74bf3c1f5a9a",
+    "observed_main": "c5824e2ca59d13bcda83938448f67b77a9cb2855"
+  },
+  "next_trigger": "A newly authorized immutable request pinning the current quest definition and instance sources; revalidate fresh city/delivery changes before reusing any unpublished draft. Do not rerun this terminal request.",
+  "commands": [
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "exit_code": 0,
+      "result": "Executed before and after local draft; accepted cutoff Day462 11:00, no thresholds crossed in recorded scope."
+    },
+    {
+      "command": "python3 -m automation.build_npc_active --check",
+      "exit_code": 0,
+      "result": "Passed local draft check."
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "exit_code": 0,
+      "result": "Passed local replay/cache comparison before concurrent main changes were discovered."
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests --domain npcs",
+      "exit_code": 0,
+      "result": "Both scoped validators PASS in isolated original checked commit. No watermarks published; does not certify concurrent new main."
+    }
+  ],
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "marker_only_diff": true,
+    "request_blob": "6a6e28895858679be6f59cbe1d07b51da3a7f522",
+    "source_ancestor": true,
+    "initial_definition_pin_matched": true,
+    "instance_pins_matched": true,
+    "production_smoke_verified": true,
+    "claim_readback_verified": true,
+    "live_head_unchanged": true,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "writer_observed": "IDLE; no lease acquired",
+    "new_main_definition_pin_matches": false
+  },
+  "changed_owner_paths": [],
+  "unpublished_scope": {
+    "paths": [
+      "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "prep/dm-only/dm-orath-regional-arcs.md",
+      "prep/dm-only/npcs/foundry-claimant.md",
+      "prep/dm-only/npcs/northern-bellfounder.md"
+    ],
+    "description": "Local draft only: reconcile older opening with accepted negotiation and clarify consent, partial success, independent closure and next editorial cursor. Not committed; no readiness completion claimed."
+  },
+  "owner_refs": [
+    "prep/dm-only/dm-only-secret-quest-outlines.md",
+    "prep/dm-only/quest-delivery/README.md",
+    "campaigns/valenthia/live/current.json"
+  ]
 }
