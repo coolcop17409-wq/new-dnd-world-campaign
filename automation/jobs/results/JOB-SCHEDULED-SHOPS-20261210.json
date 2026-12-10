@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-SHOPS-20261210",
+  "lane": "shops",
+  "mode": "scheduled",
+  "pr_number": 84,
+  "request_sha": "825c8ec3316fd2caeb67dd41b1f83482711fd3ae",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr84-8e7387ec",
+  "started_at": "2026-12-10T15:46:52.633Z",
+  "claim_expires_at": "2026-12-10T16:16:52.633Z",
+  "advances_gameplay": false
+}
