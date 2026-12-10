@@ -40,6 +40,14 @@ Vossel's barge at Lower Slip carries money, evidence and any victims he still co
 
 **If the party gets ahead.** Take the warehouse before departure, then use the shipment records to retrieve the three sold victims and secure treatment. This bypasses the auction without invalidating the wider charter dispute.
 
+## The wider city adventure
+
+### The charter's missing signatures
+
+The collector's buyers paid a charter clerk to treat the missing artisans as people without recognized sureties. The clerk's duplicate agreements are kept in Courtyard of Sureties, while a former servant knows the collector's delivery route. A patron offers a bargain: recover the originals without implicating his household. The party can accept a narrow recovery commission, protect the servant and expose the bribery, or infiltrate the buyers' private viewing to recover the records and identify the next purchasers. The collector's crimes can end without a charter amendment. If the party chooses political change, the artisan families must win support at the Charter Assembly against landlords who profit from restrictive residency rules.
+
+A caravan of newcomers is due at Longroof Bonded Sheds. Magda can organize a competing market if the party helps secure independent stall leases, but another buyer has hired toughs to seize a shipment on the road. Escort the caravan, intercept the hired crew at its rendezvous, or secure a different route with Giles. The apprentices' future is a tangible issue distinct from the petrification cure.
+
 ## Running the danger
 
 The warehouse has a front loading aisle, stacked crates blocking sightlines, a keeper's gallery and a rear animal pen. In the garden, stone walls and shutters permit reconnaissance without meeting a basilisk's gaze. At the slip, the quay and deck are different elevations and the boat can depart only once loaded and afloat. Commit the finite guards, animal and remedy quantities before revelation.
@@ -70,7 +78,7 @@ At Charter Exchange, interpreters and carters hire seasonal hands; a resident ca
 
 ### The Crocodile on the Ceiling
 
-A bathhouse mosaic made with a shrine tile animates when wet; the crocodile emerges only along connected wet blue tiles. Drain a section, lure it into an empty plunge or return the stolen tile. The bathhouse owner and shrine keeper disagree about compensation, not about the need to stop attacks.
+A river trader's cargo contains a large crocodile that escaped its damaged transport cage into the bathhouse's drainage gallery. Cosimo wants the public rooms reopened; the trader wants the animal returned and refuses to pay for damage. Track it from the flooded cellar, isolate it behind the drainage grates, or fight it in the empty cistern. Inspection of the shipment reveals whether the trader's crew or a competing carrier sabotaged the cage.
 
 ### The Grey Steps Cage
 
@@ -82,7 +90,7 @@ A fairground climbing contest ends with a broken platform and two competitors ha
 
 ### The Inn at the End of the Rope
 
-A traveling conjurer saved an inn from a flood by moving its occupied rooms into a temporary extradimensional refuge. The cellar entrance is now unstable. Rescue guests through the existing door or find the conjurer in the stranded inn; recover the focus without trapping anyone on either side.
+A respected road inn is caught between a bandit company demanding protection money and a surety broker who wants to buy the inn's debt. A surviving caravan guard knows the band's winter camp. Help the innkeeper arrange protection, reconnoiter the camp and recover stolen caravan goods, or expose the broker's arrangement with the bandits. The inn's regulars become useful contacts regardless of the outcome.
 
 ### Masks at the Road Fair
 

@@ -40,6 +40,14 @@ Return the eggs through the restored nursery route if that is feasible, or destr
 
 **If the party gets ahead.** Ground the hull, recover both egg shipments via the quarry and tender records, then neutralize the adult and settle actual damage.
 
+## The wider city adventure
+
+### The contracts that endangered the harbor
+
+Zugor's quarry rival bought access to the chuul nesting ground through a falsified inspection. The illicit cargo was intended for a weapons dealer who still holds the earlier shipment. Trace the quarry lease at Works Hall, interview workers who refused the dangerous work or enter the dealer's dry cargo bay from the slipway. Recover the eggs, expose the buyer and learn which contractors profited. Capturing one predator does not settle this independent dispute over safe work and legal trade.
+
+The city's houses already disagree over the expense of holding Mordrath. A contractor proposes using the disaster to justify diverting maintenance materials to his own yard. Druzhek has records of what the prison actually needs but cannot award contracts. Help defend an essential delivery, recover a stolen iron consignment or persuade the appropriate house representatives to consider verified evidence. Do not imply that the dragon is escaping, that a ward is broken or that an unauthorized person can enter the prison.
+
 ## Running the danger
 
 The Great Slipway has a landward protected plank, exposed keel ribs over tidal water, and a chock away from the hatch. Quarry approaches change with the tide; the tender has one hold opening and a separate deck. Prepare the adult chuul, actual guards and water/mobility hazards before commitment. Keep the separate prison precinct out of the encounter unless independently authorized by canon.
@@ -78,7 +86,7 @@ Obruk hears a missing mason tapping from an air pocket in a drowned seam. Compar
 
 ### The Guest Keel
 
-A deceased crew's ghostly boat returns to the berth where its names were removed from the owners' records. The captain asks for their true names to be restored; a hostile drowned sailor attacks anyone trying to steal the chest containing the evidence. Recover the log or identify the crew through their relatives, then resolve the claim.
+A visiting vessel is found with its cargo hold reinforced as a hidden prison for kidnapped sailors. Satara recognizes unusual caulking work; porters can identify the men who supplied the shackles. Obtain access through a legitimate inspection, board from an adjacent hull or intercept the receiving crew. Rescue the captives and expose the intended sale.
 
 ### The Unlaunched Dead
 
@@ -86,7 +94,7 @@ Kanuk Onar discovers that a funeral canoe has been swapped for one containing a 
 
 ### The Quarry Bride
 
-A wedding party became trapped on an island when the causeway broke and a reef spirit blocked the rescue boats. Approach at low tide, use a quarry crane or bargain with the spirit over the feast abandoned in its shrine. The wedding families can choose whether to restore the crossing afterward.
+A quarry foreman's wedding is interrupted by a rival claiming ownership of the stone hall pledged as the couple's home. The rival has hired mercenaries to seize the hall before the ceremony. Search the quarry lease, protect the guests or defeat the mercenaries at the access road. The couple may choose a different home rather than accept either patron's terms.
 
 ## Map and encounter references
 

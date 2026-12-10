@@ -40,13 +40,21 @@ Beneath Old Muster Hall, reach the captive riders from the burial passage or the
 
 **If the party gets ahead.** Recover both spurs from the thief and buyer, stop the retreat call and follow the band records to the captured veterans.
 
+## The wider city adventure
+
+### The succession war's living beneficiaries
+
+The buyer's patron has prepared a private collection to support a disputed account of the old campaign. Some exhibits were stolen from families of both armies, and Honora knows a surviving quartermaster who can identify their provenance. Recover the catalog from Courtlock Repairs, secure the witness against a hired escort, or attend the buyer's demonstration to challenge specific lies. A truthful memorial can win allies; a victory need not alter the crown's established claim.
+
+Old Muster Hall contains a sealed military burial passage and a forgotten depot of letters, maps and equipment. A private salvage crew has opened the rear entrance and threatens to destroy the records while removing valuable arms. Reach the depot from the stands, negotiate with the salvage foreman or defeat the looters in the passage. The surviving dispatches may resolve a personal family claim rather than expose a new national conspiracy.
+
 ## Running the danger
 
 The tomb arch is twenty feet across, with side recesses behind the saddles and a narrow approach to the captain. The horn can reach only specified riders; a stolen band is a physical tether, not a compulsory player effect. Select finite 2014 animated armor/undead profiles and warning/exit before revelation.
 
 [Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use 2014 rules, verified party resources, genuine rolls and actual terrain.
 
-**If the party walks away.** Piers needs an active spur, stolen bands and the retreat signal to call riders. Cecily relocates patients and Otto's local counterpart can cancel the relevant call once warned. The buyer's trial occurs only if the relic and mount are present; no arbitrary new abductions after the binding ends.
+**If the party walks away.** Piers needs an active spur, stolen bands and the retreat signal to call riders. Cecily relocates patients and the garrison musician on duty can cancel the relevant call once warned. The buyer's trial occurs only if the relic and mount are present; no arbitrary new abductions after the binding ends.
 
 ## Afterward
 
@@ -82,11 +90,11 @@ Ursula's retired mount recognizes its former dispatch rider's saddle blanket. Th
 
 ### The Painted Queen
 
-An enchanted set of plates reproduces a historical hunt; the damaged enchantment releases hostile spectral hounds into the dining room. Separate the plates, defend the guests and recover the painter's instructions from the owner. This is a contained magical incident, not an actual royal resurrection.
+A court painter is commissioned to portray a famous battle but discovers the patron wants a living veteran's actions erased. A rival offers the original field sketch for sale at an exclusive reception. Obtain the sketch, learn the veteran's own account or protect the painter when the patron sends agents to seize it. The final painting belongs to its actual commissioner and artist under their agreement; the truth is not automatically published.
 
 ### The Mounted Lantern
 
-A ghostly cavalry light has tangled a stable boy in its reins. Use the tunnel's spare stalls to halt the mount, free the boy's foot or ride beside it to the safe yard. Quentin knows the lantern's burial place; returning it can prevent another appearance.
+A veteran's old patrol horse returns riderless with a military lantern still strapped to its saddle. The missing rider was taken by a group stripping abandoned defensive posts. Follow tracks from the stable, locate the thieves' camp through a buyer or infiltrate the abandoned outpost. Rescue the rider and recover the stolen military equipment.
 
 ## Map and encounter references
 

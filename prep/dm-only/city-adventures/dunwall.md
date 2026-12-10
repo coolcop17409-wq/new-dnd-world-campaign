@@ -40,6 +40,14 @@ Intercept the tug at Dunwall Crossing from the shoal, seize its berth at Dunwall
 
 **If the party gets ahead.** Find the holding rooms, use victim testimony and freight manifests to rescue the far-bank captives and intercept the tug.
 
+## The wider city adventure
+
+### Resistance, survival and the occupied port
+
+The traffickers' buyer uses coerced labor in a guarded riverside depot; the gang's ferry route is only one link. Escaped prisoners know the workers' shift change, Waltram can identify the depot's hired clearing crew, and shipping papers reveal the next transfer. Infiltrate the depot as a delivery crew, mount a direct rescue or arrange passage with boatmen who accept the risk. Expose specific collaborators without assuming that every occupying soldier knows about the crime.
+
+The Old Charter Hall shelters rival resistance organizers. One wants to publicize the gang's records; another wants to trade them for an evacuation corridor. A third prefers attacks on military supplies, endangering workers who depend on the port. The player can support a chosen cause, negotiate safe passage for families, seize a gang cargo used to finance the operation or leave the resistance alone. Any larger confrontation with the occupiers must follow actual alliances and capabilities.
+
 ## Running the danger
 
 The bakehouse has a narrow service opening, a cellar passage and a quay access; guards and otyugh occupy separate areas. The bridge's deeper and shallow channels limit which boats can follow the tug. Prepare finite gang members, actual occupants and 2014 monster statistics. Avoid invented automatic search powers for the occupation.
@@ -78,11 +86,11 @@ A salvaged bell carries a haunting tied to a specific false oath about a shipwre
 
 ### The Oven Wolf
 
-A charcoal burner's daughter identifies a protective ash spirit emerging from his stolen camp brazier. The thieves who sold the fuel are searching for concealed proceeds. Follow the spirit to the camp or confront the thieves at their buyer's store; find the missing father and account for the money separately.
+Ruth's night ovens supply families who have lost their regular grain allotment. A hired gang steals her flour and threatens to burn the ovens unless she accepts a private supplier's prices. Trace the grain carts, protect the bakery during a night delivery or confront the gang in its riverside warehouse. The price dispute and compensation depend on actual contracts.
 
 ### The Bride’s Last Dance
 
-A hired fiddler uses an enchanted dance to immobilize wedding guests while an accomplice kidnaps the bride's brother. Disrupt the tune, rescue him from the escape route or follow the cart to its destination. The wedding can resume if the family chooses.
+A wedding is the only occasion on which two separated families can meet across the occupied river. A ferrier has accepted payment to betray a guest's planned escape. Identify the compromised boat through Imogen's contacts, arrange another crossing or confront the paid escort. Help the guest choose whether to depart; the celebration itself need not end in violence.
 
 ## Map and encounter references
 

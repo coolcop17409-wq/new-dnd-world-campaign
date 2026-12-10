@@ -40,6 +40,14 @@ Nuzek separates the heart and mold into two slings at the Stone Derrick for a tr
 
 **If the party gets ahead.** Recover Nuzek's heart and mold before the sale, safely retrieve the caster and choose a disposition; the existing house dispute persists.
 
+## The wider city adventure
+
+### The monopoly over the city's defenses
+
+The stolen guardian is the prototype for a contract giving one house exclusive power over future workshop guardians. At Hall of Patterns, independent casters can demonstrate that several lineages made essential contributions; the original contract and a rival's counteroffer are held by different signatories. One patron plans to buy the remaining apprentices' debts before the vote at the Small Moot. Recover the pattern ledgers through a workshop alliance or a discreet entry into the creditor's archive, or openly challenge the contract with testimony and a workable alternative. The vote is neither an automatic reward nor a necessary end to the theft.
+
+Bronzar's porter crews need a route to keep their own workshops operating during a possible stoppage. The patron's agents seek to seize a batch of casting material at the Stone Derrick. Defend the delivery, arrange an independent shipment, or negotiate an actual limited license. A player may earn long-term workshop access or choose a house alliance, but the custodians' established authority over the Great Wyrm remains unchanged.
+
 ## Running the danger
 
 At the Stone Derrick, the gallery overlooks a forty-foot quarry drop; two slings meet only at mid-lift. Workers have stair and crane access, neither safe if the hoist is abruptly stopped. The guardian has a finite pursuit area and a visible bronze attraction. Fix the 2014 gargoyle profile or appropriate candidate, and the buyer's finite escort, before the first creature-specific clue.
@@ -74,7 +82,7 @@ Forge heat has cracked a vent under Rosebank Grange and magma mephits attack the
 
 ### The Fig Thief
 
-A merchant uses a projected shadow to distract guards while a partner robs the market. Two children recognized the accomplice and were locked in a store cellar. Follow the reversed projection to its source or trace the missing stock; the immediate priority is a safe rescue, followed by the merchant's accountability.
+A competing workshop has arranged thefts from fig growers who supply the casting crews, hoping to force a cheap long-term provisioning agreement. Help the growers trace the stolen carts, escort an independent sale or enter the receiver's storehouse. The evidence can expose an organized commercial scheme rather than turning a hungry thief into a major villain.
 
 ### The Stone Runner
 
@@ -82,7 +90,7 @@ A race official has enchanted a baton to become progressively heavier and fixed 
 
 ### The Unfinished Face
 
-A damaged ancestral relief contains the spirit of a deceased artisan who wants his stolen inlaid eyes returned before the annual commemoration. Investigate the relic dealer's provenance, recover the objects from his sale or arrange a new memorial with the descendants. The spirit may accept replacement eyes; no secret prison mechanism is involved.
+A sculptor refuses to finish a commission after recognizing the subject as a commander who ordered the deaths of her relatives. The patron hires men to seize the unfinished memorial and its payment deposit. Protect the workshop, learn which account of the event is supported by witnesses, and help the sculptor renegotiate or defend her refusal. The party can side with either lawful claimant or uncover the patron's violence without altering Ashcrown's history.
 
 ## Map and encounter references
 

@@ -36,9 +36,17 @@ Enter the preserved cutter through the passage: forward cabins hold the crew, th
 
 ### Two landfalls
 
-With the lighthouse off, Posy-like pilot volunteers at Pilot Steps can guide incoming vessels by boats and flags while the party closes the passage. Recover the missing crew and secure or destroy both lens fragments; then support a repair plan at Common Hall or leave the merchants and sanctuary workers to decide. The party need not risk a second ship to finish a successful rescue.
+With the lighthouse off, local pilot volunteers at Pilot Steps can guide incoming vessels by boats and flags while the party closes the passage. Recover the missing crew and secure or destroy both lens fragments; then support a repair plan at Common Hall or leave the merchants and sanctuary workers to decide. The party need not risk a second ship to finish a successful rescue.
 
 **If the party gets ahead.** Shut the lamp down, recover or stabilize the second fragment, extract the crew and permanently close the passage.
+
+## The wider city adventure
+
+### The sanctuary under commercial pressure
+
+The fire has damaged essential stores as well as the lighthouse. Grain factors are pressing Common Hall for control of the harbor light as a condition for delivering replacement supplies. Esther's patients need a workable alternative. Identify genuine stock and shipping offers, escort an incoming relief cargo through a threatened berth, or recover a stolen relief shipment from a buyer who diverted it. The sanctuary can gain secure supplies without accepting a monopoly; its leaders decide whether to adopt the bargain.
+
+The cutter's survivors carry records of an earlier failed rescue in which a merchant captain diverted provisions for profit. The keeper only wanted his son back; a factor now wants the cutter's recovered papers destroyed. Secure the survivors at First Meal Hall, trace the factor's associates at the wharf or enter the salvage store before its cargo departs. This is a human dispute over responsibility independent of the elemental, and can be resolved before or after the lens is sealed.
 
 ## Running the danger
 
@@ -78,11 +86,11 @@ At low tide a wreck stranded in crystallized salt contains a living cook. Enter 
 
 ### Night Procession
 
-A mourner's enchanted paper boat pulls the connected festival lanterns toward the sea wall. Untie the string and clear the crowd; then retrieve the boat or let her hear the deceased child's message from shore. The ordinary commemoration need not be destroyed.
+Two rival relief groups plan separate routes for Dawnrest's remembrance procession. A criminal crew uses the crowd to move stolen medical supplies through the waterfront. Work as an escort, trace the diverted crates from their recorded delivery or infiltrate the gang's storage loft. Protect the public gathering without turning remembrance into a supernatural disaster.
 
 ### The Glass Bird
 
-A glazier's animated kingfisher returns to its maker, who has fallen into a blocked flue. Follow it through the work yards or triangulate its attempts at the boarded window. The obstacle is the flue's collapsed masonry; recover her safely and secure the opening.
+A young glazier built an ingenious signal lamp for the harbor, but a rival stole its prototype and plans to sell the design to a distant buyer. Track the stolen case through the workshop market, identify the original drawings or board the buyer's vessel at a lawful berth. The apprentice wants recognition and a paid commission, not a rescued pet.
 
 ### Before the Bells
 

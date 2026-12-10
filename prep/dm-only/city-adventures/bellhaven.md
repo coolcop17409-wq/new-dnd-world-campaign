@@ -40,6 +40,14 @@ If Nan retains the bell and lookout, she prepares another wreck at the next usab
 
 **If the party gets ahead.** Separate the bells at once; then use survivor testimony and salvage receipts to recover the crews and identify the financiers.
 
+## The wider city adventure
+
+### Break the wreckers' shore network
+
+The wreckers have a shore buyer who strips identifying marks from cargo before selling it. At Switchback Inn, a survivor recognizes the buyer's agent; the buyer's manifest can also be found at a locked shed near Mole House. The agent offers to betray the wreckers in return for protection from former partners. Recover the manifest by negotiation or infiltration, interrupt a real cargo auction, or arrange an ambush on the buyer's departure. Recovering survivors remains a victory even if the buyer escapes.
+
+Posy's apprenticeship gives access to competing pilots. Some have accepted payment to overlook false signals; others are afraid of losing work. Establish a safe independent pilot roster, recover the original route markers from the wreckers' outlying station or win testimony from a compromised pilot. A night landing on the reef, a chase through the tidal passage and an eventual confrontation at the signal station are separate possible objectives.
+
 ## Running the danger
 
 The hulk's stern hatch remains dry after the bow floods. Broken beams pin the mother and child in adjacent spaces: support the hatch before lifting the beam. At the chapel, the tide changes the approach but not the fixed location of the bell. A harpy, if selected and fixed before revelation, occupies a separate compartment; do not require the party to enter its reach to learn essential clues.
@@ -74,7 +82,7 @@ Goldie hears a trapped carpenter in a sealed repair hull where a grick has neste
 
 ### Basket Fleet
 
-A retired pilot made tracking toys for his own vessels. One points to a boat being concealed in a sailmaker's workshop where a kidnapped cabin boy is hiding. Follow the model or investigate repair records; rescue him and secure evidence of his captors' ransom plan.
+A fleet of small basket boats races for a fishery's seasonal hauling contract. A wealthy entrant secretly bought the only spare boats and hired a crew to cut a competitor's moorings. Participate in the race, defend the boats overnight, or follow the saboteurs to the shore buyer. Winning the race is optional; fair competition and protecting the livelihoods at stake are independent goals.
 
 ### A Bell for Juniper
 
@@ -82,7 +90,7 @@ A bell striker has fallen into a failing arch under the holiday dancers. Juniper
 
 ### The Salt Bride
 
-A coastal spirit lost its ceremonial shell mask to a privateer. It threatens fishing boats near the stolen object, not the entire harbor. Recover it during a sale, convince the owner to return it or arrange restitution with the spirit; sailors gain a safer passage only if its demand is met.
+A drowned woman's wreck lies below a tidal cave where smugglers now hide contraband. Her family asks for her remains and a wedding token; the smugglers fear that recovering either will expose their depot. Enter at low tide, follow a delivery boat or bargain with a frightened lookout. A real sea hag or hostile undead may inhabit the outer cave if selected before play; the family's request remains meaningful without one.
 
 ### The Last Rescue Boat
 

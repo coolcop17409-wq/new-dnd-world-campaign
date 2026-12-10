@@ -40,6 +40,14 @@ At the war games, confront Urshak before the commander's entrance, fight the bul
 
 **If the party gets ahead.** Secure the feeder chamber and reserve drum early, protect the crew and use the false payment evidence to expose Urshak; do not manufacture a war-games finale.
 
+## The wider city adventure
+
+### The cost of an imperial appointment
+
+Urshak's intended victim controls a lucrative military supply appointment, and other officers want the post even if the assassination fails. The athlete knows who handled her payment; a river manifest at Barge Factors' Court traces bait and tunneling tools to a military contractor. Recover the contractor's duplicate orders, intercept a shipment or protect a witness attempting to leave the capital. Expose a knowing accomplice through evidence rather than assuming every rival is part of the plot.
+
+The levied crews face punishments even if Urshak is stopped unless a powerful officer accepts the evidence. Bolgar seeks refuge or relief for specific workers; Gromek can organize veterans to testify. A direct expedition to a contractor's guarded riverside depot can recover kidnapped witnesses, while a public challenge at Court of Witnessed Oaths risks strengthening an imperial patron. The party may decline state honors, help people escape or leave the political contest to its participants.
+
 ## Running the danger
 
 The grain store's stone shelves provide refuge from a burrower that moves through softer ground; the arena has defined civilian exits, an official gallery and the service tunnel. Fix bulette/appropriate candidate, handlers, movement limits and who is in danger before the encounter. Do not let the monster emerge anywhere arbitrarily.
@@ -70,7 +78,7 @@ War games, veterans' meals and shared ovens offer contrasting views of the city.
 
 ### Bronze Faces
 
-A champion's enchanted helmet begins fusing to his face; a dishonest smith sold it to manipulate the next bout. Research the maker's mark, stop the contest or capture the seller and recover the release tool. Do not require a second victim to remove the cursed helm.
+A celebrated champion claims a bronze ceremonial helmet originally belonged to a fallen subject-community soldier. The soldier's family has a witness and wants it back, but the arena patron will not surrender the prize. Enter the competition under agreed terms, prove the helmet's provenance, or recover it from the patron's guarded collection. The family can choose a settlement instead of public exposure.
 
 ### The Hungry Granary
 
@@ -82,7 +90,7 @@ Morgut's inherited enchanted knife points toward its matching sheath when warmed
 
 ### The Stone Wrestlers
 
-Two animated wrestling statues resume their ancient match with a child caught on one hand. Evacuate the crowd, climb the moving statue or use the arena's known command to halt both. The event reveals a damaged control seal, not a new divine intervention.
+A foreign wrestling team is threatened by an arena patron after refusing to throw its match. Its members want a fair contest and a safe route home. Join their training, discover the patron's payments or defend them at the departure gate against hired enforcers. An honest victory does not require magically rigged statues.
 
 ## Map and encounter references
 

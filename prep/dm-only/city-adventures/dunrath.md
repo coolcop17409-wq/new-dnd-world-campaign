@@ -40,6 +40,14 @@ Jack may try to flee across a hauling line with a captive or the last stolen you
 
 **If the party gets ahead.** Rescue the first captive, use the transport evidence to find Jack's blind, stop the predator and expose the competing contracts.
 
+## The wider city adventure
+
+### A confederation divided by profitable fear
+
+The false attacks benefit a toll contractor who wants neighboring valleys to accept his armed escorts. A herd's sale ledger identifies the hunter's payments, while a delegate's courier has a copy of the proposed exclusive road contract. Infiltrate the hunting camp, protect the courier across West Crag or openly bring the herders and millers together at Confederate Assembly. A party can expose the contractor without forcing the valleys into a centralized government.
+
+The hunter also traded stolen livestock through a mountain stockyard guarded by armed drovers. Some herders are prepared to retrieve the animals themselves and risk a renewed feud. Reconnoiter the pass, arrange a joint recovery expedition with willing delegates or bargain with the stockyard's buyer; an actual peryton lair offers a separate dangerous exploration site. The victims need the return of their flocks and security of their routes, not only proof of the frame-up.
+
 ## Running the danger
 
 The gorge has exposed ledges, a wind-battered hauling line and two independently accessible anchor points; the captive pen is sheltered. Fix the predator, hunters, environmental risks and their finite escape options before play. Captive rescue, negotiation and combat all have actual costs.
@@ -70,7 +78,7 @@ Guest Table House hosts the delegates' meals; Hillcloth Hall offers craft instru
 
 ### The Thing Between Two Roofs
 
-An old acrobat's enchanted ring returns a falling wearer to the start of a leap. A guest caught between inn roofs cannot stop the cycle. Catch him from the loft, move a safe landing beneath the route or remove the ring; afterward determine whether the ring was faulty or deliberately planted.
+A pair of competing innkeepers suspect one another after stolen caravan seals appear in a rooftop cache between their buildings. A gang uses the adjoining attics to enter guest rooms. Watch the roof crossing, search from either inn with permission or catch the gang during its planned theft. Clear the inns' reputations and return the goods.
 
 ### Shepherd’s Crown
 
@@ -78,7 +86,7 @@ Lachlan's ram has tangled a grave robber's stolen crown in its horns. Secure the
 
 ### The Woven Door
 
-Deirdre's tapestry opens a passage to a summer valley; damage to its hem has stranded a shepherd and allowed a hostile swarm through. Secure the room, enter the pocket landscape or repair the seam with the shepherd on the safe side. Fix the doorway's limits before play.
+A weaver's family owns an old pack trail shown on a valuable tapestry map. A merchant wants to buy the route's use and a rival has stolen the tapestry before the meeting. Follow the thief through the market, recover the textile from a guarded caravan or survey the real pass with herders. The map proves knowledge of the route, not legal ownership of the land.
 
 ### The Seven Hearths
 

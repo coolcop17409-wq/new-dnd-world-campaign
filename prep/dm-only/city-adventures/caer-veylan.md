@@ -40,6 +40,14 @@ Perform the completed finale with willing actors, confront Tippet in the old aud
 
 **If the party gets ahead.** Stop one cue, obtain the finale from the prompter or score, and rescue the captives through the backstage passage; no forced repeat performance.
 
+## The wider city adventure
+
+### The company beneath the city
+
+The buried playhouse once hosted a troupe whose members disappeared after a private performance. Modern investors know that an old service passage reaches its costume and scenery stores; one wants the theater sealed so that property records cannot surface. Find the original troupe's pay book through its descendants, examine the municipal building plans or enter the sealed balcony above the stage. Recover the victims and the archive through independent paths. The dead director's haunting can end even if no one pursues the property claim.
+
+The garrison has been demanding that performers repeat its preferred account of a past campaign, and a rival troupe seeks a monopoly over the arcade. Isadora wants an open public performance; Otto wants ordinary soldiers allowed to attend. Help prepare a competing show, expose a staged disturbance, or recover the stolen costumes from the rival's hired crew. A public performance provides political stakes and friendships without requiring another haunting.
+
 ## Running the danger
 
 A thirty-foot orchestra pit separates the stage from the prompter's passage; a safe backstage stair is discoverable from the old cues. Animated objects have finite patrols and visible movement. The ghost's effect requires both cues for abduction; no arbitrary new spell or compulsory roll to sing correctly. Select actual 2014 profiles and safety routes before play.
@@ -78,11 +86,11 @@ Leonard's enchanted prop mask retains its missing wearer's final impressions. Id
 
 ### The Mile of Ribbon
 
-A collector stole a chronomancer's experimental ribbon and uses it to drain small amounts of lifetime from unwitting fitting-room customers. Trace the material to the spindle, lure the collector into exposing the focus or dismantle the fitting booth. Establish a finite, verified magical effect and restoration method before any affected PC enters.
+A patron promises a costly ribbon as the prize for a procession competition, then refuses to pay the artisans after they finish the work. Discover where the prize money went, organize the rival teams to demand payment, or trace the patron's hired collectors to their storehouse. If the patron has broken an actual agreement, the artisans can pursue compensation without violence.
 
 ### The Tin Soldier
 
-An artisan's toy winding key also activates an old full-sized animated parade guard. A child winds it in the market. Get the key, draw the guard into the drill ground or disable the construct before it reaches crowded stalls; afterward decide whether the toy and guard should be separated or returned.
+A retired soldier recognizes his unit's insignia on toys being sold to raise money for a supposedly wounded veterans' fund. The money is being diverted into a private weapons purchase. Follow the collection wagon, inspect the maker's accounts or infiltrate the buyer's delivery. Recover the funds for their donors and expose the organizer through actual evidence.
 
 ## Map and encounter references
 

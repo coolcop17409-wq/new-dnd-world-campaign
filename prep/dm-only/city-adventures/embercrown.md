@@ -40,6 +40,14 @@ At the Royal Forge or Hall of Stewardship, the recovered collar and the crew's t
 
 **If the party gets ahead.** Halt the pour, identify and open the plinth, neutralize the adult and recover the collar through its known maker's mark.
 
+## The wider city adventure
+
+### The royal foundry's hidden supply chain
+
+The stolen binding collar passed through a dealer who has been diverting rare bronze and forged fittings from independent workshops to a private foundry. Griselda can identify a casting mark; a transporter at Pattern Court witnessed the exchange. Enter the buyer's warehouse during a legitimate delivery, track the shipment or confront its hired guards. Recover the diverted materials, then establish who actually authorized the contract before accusing a royal steward.
+
+A patron intends to claim exclusive ownership of the new casting method, despite contributions from the valley donors and furnace workers. Albrecht will hear a real counterproposal if it has skilled makers, money and a safe production process. Help recover a missing mold from an abandoned gallery guarded by an appropriate fire or earth creature, bring workshops into a voluntary alliance, or negotiate a limited commission. The salamander rescue and the eventual commercial arrangement are independent victories.
+
 ## Running the danger
 
 The lower mold beds rotate under a fixed upper gallery. Dry cold bays offer cover from the hot channel, and the plinth can be opened only where someone can reach the latch. Establish heat and molten-metal hazards with warnings; choose finite 2014 salamander/appropriate lesser creature and guards suited to the actual party.
@@ -74,11 +82,11 @@ A helmed horror guards a royal mold and refuses to let a trapped apprentice out 
 
 ### The Gilder’s Sun
 
-An enchanted gilding device rolls loose during a parade with a child clinging to it. Its exposed working face coats what it touches; shield the surface, redirect it into the sand beds or reach the child from behind. Recover the device and determine why it was unsecured.
+A ceremonial sun disk commissioned for a royal reception has been stolen from a guild's gilding room. The thief's buyer wants its gold stripped before the unveiling. Trace the sheet-metal order, infiltrate the stripping workshop or intercept the delivery cart. The guild can still present a replacement if it has the materials and time; do not make the ceremony a mandatory deadline.
 
 ### The Last Wagon
 
-A missing driver is bound to his family's enchanted wagon, which emerges from a disused tunnel on fire. Block the route, free him from the brake or use the family's known command to halt it. Rescue first; investigate the old disappearance with the family later.
+A last wagon of charcoal is missing in the valley and the forge's next scheduled firing depends on it. Surviving carters report a hobgoblin raiding band using a disused quarry road. Rescue the driver if alive, clear or bypass the raiders' roadblock and bring back the actual cargo. The carters can organize future escorts if the route remains dangerous.
 
 ### Supper of Seven Metals
 

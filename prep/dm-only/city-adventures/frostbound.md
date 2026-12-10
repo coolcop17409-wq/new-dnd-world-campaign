@@ -40,6 +40,14 @@ Before the next supply run, draw the pack toward the deserted track, fortify the
 
 **If the party gets ahead.** Secure the shelter entrances, rescue the runner and intercept the finite pack; the city can change its calls without waiting for a final attack.
 
+## The wider city adventure
+
+### The struggle for the winter roads
+
+The wolves have learned the valley calls because they raided a shelter used by abandoned supply crews. A rival merchant now sells supposedly protected passage at inflated prices and has concealed which trails remain open. Kadrum has shipment records; Ysolda's travelers know the true shelter network. Scout the ice crossing, recover the missing supplies from an occupied cave or establish a safe independent route. The merchant is an opportunist, not secretly the wolves' commander unless actual preparation establishes that.
+
+The pack wants a hunting territory, and the city's residents need winter provisions and safe sledge access. Some wolves may negotiate; a more aggressive leader has chosen to prey on travelers and will not honor a bargain. Locate the winter den and choose whether to confront that faction, relocate prey away from roads or defend a convoy. Frostbound's separate Wyrm prison remains under its established keepers; no wolf attack changes its confinement.
+
 ## Running the danger
 
 The snow bridge can support only an established load; use wind cover, high ledges, rescue ropes and the shelter's separate entrances. A winter wolf's Cold Breath and actual pack tactics are dangerous; choose a finite 2014 roster appropriate to attending PCs before the first fixed clue.
@@ -74,11 +82,11 @@ A butcher's ogre has driven a stolen herd into a buried byre under Hunt Hall. Op
 
 ### The Hide That Runs
 
-An enchanted training sled carries children down its former route when snowfall activates it. Intercept it from the practice yard, use the retired driver's known turn command or steer it into safe snow. Disable the unattended trigger before returning it.
+A fur dealer is selling winter wolf pelts taken from a pack's territory by hunters who abandoned their wounded guide. Follow the party's tracks to the hunting camp, rescue the guide and confront the animals attracted by the carcasses. The guide may demand that the hunters be held accountable; the party can help or focus on clearing the road.
 
 ### The Singing Sledge
 
-A scout is trapped beneath the ice, signaling with a bell tied to her line. Locate her by the sound from two positions, lower a rope through the sheltered opening or reach her by a secured dive. The sledge is secondary to her life.
+A returning sledge carries a courier's signal bell but no driver. A rival transport company has kidnapped him to obtain the route and terms of a winter contract. Trace runner marks, inspect the shelter where he was last seen or follow the buyer to a remote storehouse. Rescue the courier and let his employer decide how to protect its future runs.
 
 ### The White Stair Race
 
