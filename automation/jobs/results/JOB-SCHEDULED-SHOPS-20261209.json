@@ -5,10 +5,78 @@
   "mode": "scheduled",
   "pr_number": 66,
   "request_sha": "99feeb7bf7fed9dfda2e40bca00bb28fa67771c7",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr66-8c46edd6",
   "started_at": "2026-12-10T01:40:43.905Z",
-  "claim_expires_at": "2026-12-10T02:05:43.905Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-10T01:41:36.264Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T01:41:36.264Z",
+  "tested_sha": "d8aee85d68d8682f234cc6b563d7f6a1b1816def",
+  "phase_commits": {
+    "claim": "a6c301bbafcd15ffada93c40517cd4c78ae928ac"
+  },
+  "summary": "Verified a bounded shops pass through Day462 11:00. Existing market coverage matches the unchanged accepted cutoff; no pending accepted owner effects, due dealer reviews, unbound reviews or pending shops handoff. Lightweight market validation passed. Preserved original stock, offers, review dates, private preparation and unresolved live-DM delivery pointers. No owner edits or gameplay advancement.",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope shops",
+      "exit_code": 0,
+      "output": "{\n  \"schema_version\": 1,\n  \"status\": \"PASS\",\n  \"scope\": \"shops\",\n  \"phase\": \"owners\",\n  \"findings\": [],\n  \"notes\": [],\n  \"affected_files\": [],\n  \"source_hashes\": {}\n}",
+      "stderr": "",
+      "output_sha256": "10185937f7d5dfcc6335ab94dcfd2d5324587d3785f2a83a747bdb2ebee15bc8"
+    },
+    {
+      "command": "python3 automation/magic_shop_review_queue.py --campaign-day 462",
+      "exit_code": 0,
+      "output": "{\n  \"status\": \"PASS\",\n  \"campaign_day\": 462,\n  \"due_count\": 0,\n  \"due_reviews\": [],\n  \"unbound_count\": 0,\n  \"note\": \"Queue only. Apply the Magic Shops Rules once for each elapsed due review; this script does not roll, reveal, or post turnover.\"\n}",
+      "stderr": "",
+      "output_sha256": "5495924a97ea7872390f933e2bd6957a07f4a6bf84ae3cf8f98456a313bbbbed"
+    }
+  ],
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "marker_request_sha_matches": true,
+    "source_commit_ancestor": true,
+    "definition_pin_matches": true,
+    "instance_pins_match": true,
+    "production_and_smoke_verified": true,
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE at start and finish; no owner mutation lease needed",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_accepted_facts": 0,
+    "due_reviews": 0,
+    "unbound_reviews": 0,
+    "source_head_stable": true
+  },
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "request": "99feeb7bf7fed9dfda2e40bca00bb28fa67771c7",
+    "definition": "a76f77750b5645a6a188800af1996fe3b80aea7e",
+    "config": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "dealers": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "events": "da8fba939bda20a38803f8722a1460139f897b51",
+    "stock": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "rules": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "templates": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
+    "restock_candidates": "b8addb036484432a00af18cf78a2ab69d04af3ec"
+  },
+  "owner_refs": [
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261206-01",
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261207-01",
+    "trackers/csv/magic-shops/dealers.csv",
+    "trackers/csv/magic-shops/stock.csv",
+    "automation/handoffs/results/shops/HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001.json"
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Existing earliest dealer review Day463 or a newly accepted market commitment, relevant source change or handoff. Actual delivery to V remains separately evidence-gated.",
+  "limitations": "This is current-cutoff market validation, not a new whole-catalogue source audit or completion of future maintenance. Local generated queue preview was not published; unrelated estate/character checks were not run."
 }
