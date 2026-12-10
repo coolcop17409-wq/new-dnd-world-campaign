@@ -2,44 +2,44 @@
 
 DM only. Run CITY-CHAT-REVIEW-20261210-001. Owner update (2026-12-09 Pacific): continue review, rewrite, evidence-based reassessment and guarded publication until each of the 34 cities has at least 80/100 using the full twelve-dimension rubric; aim for 90 where substantive improvements remain. Quenwood is not in this batch. The 80-point development floor does **not** replace the adopted 85 general / 90 capital certification thresholds, C03/C05/C12 minimum ratings, stress tests or QDF G1/G2/G3. No older score, word count, speculative funding, conditional mechanics or prepared event proves readiness. Actual gameplay and public knowledge are unchanged.
 
-Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixes checked against the inspected run-marked records. The original carried-forward ratings are historical, not validated. The new numbers below are the city reviewers' scoped reassessments; matching files prove the saved revision, not independent certification of a city's entire setting. 22/34 paired rewrites reviewed at this snapshot; 0 evidenced at the new minimum. New revisions need new verification, not the reuse of a stale score. No in-progress city owner is edited by this register.
+Snapshot 5097d86cb196ebbed99ed3925ddf43c7f5bfa79e. Current main adventure/review blob prefixes verified for all 34 run-marked city review records. The carried ratings are historical and not validated. The numbers below are the local reviewers' latest scoped reassessments, not a new independent whole-city certification. 34/34 have a current saved review, 32/34 meet the 80 editorial floor, 0/34 meet 90. Embercrown and Ilarath remain below 80. The master publication recovered 19 branch-staged city revisions (123 exact owner/support blobs, commit 208a1ea784629402bca2530424de020aa5366578) and reconciled the relevant shared NPC, quest and world-plan CSV deltas by stable identity against current main, preserving concurrently published rows. No branch, score, payment model, or editorial review implies accepted gameplay or full readiness. Existing branch handoffs remain archival transport evidence; use main, do not blindly merge stale shared snapshots. Further development and actual G2/G3 eligibility checks remain open.
 
 | City | Historical carried score | Reassessed before | Revised scoped score | Development and readiness | Review | Adventure / review blob |
 |---|---:|---:|---:|---|---|---|
-| [Allhaven](../allhaven.md) | 90.4 | 49.2 | 71.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](allhaven.md) | f101dc7828d4 / 0ffabef5ed5a |
-| [Ashcrown](../ashcrown.md) | 90.8 | 39.6 | 80.0 | MINIMUM MET (SCOPED); HOLD | [Evidence](ashcrown.md) | 2f1ab8e1af7f / c1fbca43b14e |
-| [Bellhaven](../bellhaven.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](bellhaven.md) | c340077a9be2 / 30b7327e1d95 |
-| [Blackweir](../blackweir.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](blackweir.md) | e719b389ae09 / 17b38cbc2f6c |
-| [Caer Veylan](../caer-veylan.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](caer-veylan.md) | 9cd1fcb6d5d4 / 9e602711eba6 |
-| [Caereth](../caereth.md) | 90.4 | 41.2 | 80.0 | MINIMUM MET; CAPITAL HOLD | [Evidence](caereth.md) | 7794b7840f1b / 44531fee86e3 |
-| [Dawnrest](../dawnrest.md) | 90.8 | 44.0 | 67.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dawnrest.md) | 2830712c4359 / b35f457fbf1a |
-| [Dunrath](../dunrath.md) | 90.4 | 48.8 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunrath.md) | e91bf22119b4 / f572258de81d |
-| [Dunwall](../dunwall.md) | 90.4 | 45.6 | 75.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunwall.md) | 0256be776b9f / 6276a946ac83 |
+| [Allhaven](../allhaven.md) | 90.4 | 49.2 | 82.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](allhaven.md) | 732637da68f0 / ca160d13a83d |
+| [Ashcrown](../ashcrown.md) | 90.8 | 39.6 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](ashcrown.md) | 2f1ab8e1af7f / c1fbca43b14e |
+| [Bellhaven](../bellhaven.md) | 90.8 | 49.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](bellhaven.md) | 101cdb8181ff / f9e9380a93d7 |
+| [Blackweir](../blackweir.md) | 90.4 | 42.8 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](blackweir.md) | 0817c2ee269b / 1b46585a151f |
+| [Caer Veylan](../caer-veylan.md) | 88.8 | 40.4 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](caer-veylan.md) | 8e8490af3cf3 / 6962dd839574 |
+| [Caereth](../caereth.md) | 90.4 | 41.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](caereth.md) | 7794b7840f1b / 44531fee86e3 |
+| [Dawnrest](../dawnrest.md) | 90.8 | 44.0 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](dawnrest.md) | f564b0815cce / 005f72246201 |
+| [Dunrath](../dunrath.md) | 90.4 | 48.8 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](dunrath.md) | 47f0b438b24c / 9165c14c95f7 |
+| [Dunwall](../dunwall.md) | 90.4 | 45.6 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](dunwall.md) | 4312930c73ec / 19025bb8a226 |
 | [Embercrown](../embercrown.md) | 90.8 | 41.6 | 67.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](embercrown.md) | 1e70ba9506d7 / 12cf26a63a1f |
-| [Frostbound](../frostbound.md) | 90.4 | 46.4 | 80.0 | SECOND REVISION SAVED; MINIMUM MET; CAPITAL HOLD | [Evidence](frostbound.md) | 8395b09b73e8 / becf08aa02737 |
-| [Gorvath](../gorvath.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](gorvath.md) | 00b37538f62d / acb6b638289c |
-| [Harrowdelve](../harrowdelve.md) | 90.0 | 46.0 | 67.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](harrowdelve.md) | 1168fd9412b0 / f13e43514c74 |
-| [Hearthmeet](../hearthmeet.md) | 90.8 | 45.2 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthmeet.md) | 1f856793dce0 / cd4cd0c45fdc |
-| [Hearthwick](../hearthwick.md) | 90.8 | 47.2 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthwick.md) | 52afeb529d25 / 722764911f41 |
-| [Ilarath](../ilarath.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](ilarath.md) | 259f5d8fb7d8 / 1731b8f652a7 |
-| [Kithring](../kithring.md) | 90.4 | 47.2 | 84.0 | MINIMUM MET; CAPITAL HOLD | [Evidence](kithring.md) | b2af437dfda1 / 7bad17bc769c |
-| [Merovar](../merovar.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](merovar.md) | 4f07a55a6ece / 07d3ac99a594 |
-| [Orsaven](../orsaven.md) | 92.4 | 38.4 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](orsaven.md) | f20556be82bf / 8c04e017ac47 |
-| [Prismhollow](../prismhollow.md) | 90.8 | 42.0 | 70.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](prismhollow.md) | 65cf002befd1 / 31c89b76306c |
-| [Sarazir](../sarazir.md) | 90.8 | 42.8 | 76.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](sarazir.md) | 268b9f310ce2 / 1c5155b4301c |
-| [Selwick](../selwick.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](selwick.md) | c76d0ba8f4b3 / 4c715d15ad85 |
-| [Sevenarches](../sevenarches.md) | 90.8 | 42.4 | 77.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](sevenarches.md) | 507290bd8d83 / d1853bfb6b60 |
-| [Southwatch](../southwatch.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](southwatch.md) | 524c0d0c0add / 5ec11fb4a506 |
-| [Stillglade](../stillglade.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](stillglade.md) | cf154bb22f74 / 2a3e7f916acd |
-| [Stormhold](../stormhold.md) | 90.8 | 44.0 | 71.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](stormhold.md) | 04fc88b61cd7 / acded0ac2356 |
-| [Talaris](../talaris.md) | 90.8 | 44.0 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](talaris.md) | ca44969f4713 / b2bea760083c |
-| [Thalanor](../thalanor.md) | 90.8 | 43.2 | 68.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](thalanor.md) | c84440a35452 / c6e4c9658f39 |
-| [Thornveil](../thornveil.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](thornveil.md) | 08fab1c0668b / 48905220fe1f |
-| [Vathrune](../vathrune.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](vathrune.md) | 2ad44f1d07b3 / ac013c94ad94 |
-| [Veyport](../veyport.md) | 92.4 | 41.2 | 72.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](veyport.md) | 87d1cd58af74 / 9c29eac78b9d |
-| [Veyrhold](../veyrhold.md) | 90.8 | 47.2 | 76.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](veyrhold.md) | b7fee07b3ba2 / 0c88caca836e |
-| [Vhalzareth](../vhalzareth.md) | 90.8 | 49.2 | 72.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](vhalzareth.md) | 84dda57f1de6 / 01c8ade9fd5e |
-| [Waymeet](../waymeet.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](waymeet.md) | 716c10b6376c / 136f2f7651cb |
+| [Frostbound](../frostbound.md) | 90.4 | 46.4 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](frostbound.md) | 8395b09b73e8 / becf08aa0273 |
+| [Gorvath](../gorvath.md) | 90.8 | 49.2 | 82.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](gorvath.md) | 58710aebc9dd / e729fb2c668a |
+| [Harrowdelve](../harrowdelve.md) | 90.0 | 46.0 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](harrowdelve.md) | 33aa80a04926 / 946451ac71d3 |
+| [Hearthmeet](../hearthmeet.md) | 90.8 | 45.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](hearthmeet.md) | e528d098e9be / c5e7ced0618b |
+| [Hearthwick](../hearthwick.md) | 90.8 | 47.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](hearthwick.md) | f0d74a05e167 / 2b9e52e038e3 |
+| [Ilarath](../ilarath.md) | 90.8 | 44.8 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](ilarath.md) | acbb088d5bbb / d196d2c25734 |
+| [Kithring](../kithring.md) | 90.4 | 47.2 | 84.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](kithring.md) | b2af437dfda1 / 7bad17bc769c |
+| [Merovar](../merovar.md) | 90.4 | 47.6 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](merovar.md) | f811fce222ab / e08b1f4886d7 |
+| [Orsaven](../orsaven.md) | 92.4 | 38.4 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](orsaven.md) | 4547ce7bf30e / 18df0f38f40f |
+| [Prismhollow](../prismhollow.md) | 90.8 | 42.0 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](prismhollow.md) | 1af280293dcf / d78c5b8b5f53 |
+| [Sarazir](../sarazir.md) | 90.8 | 42.8 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](sarazir.md) | bda6c6db7299 / df803c8986aa |
+| [Selwick](../selwick.md) | 88.8 | 47.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](selwick.md) | f0bbac0570d2 / 208712a3436f |
+| [Sevenarches](../sevenarches.md) | 90.8 | 42.4 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](sevenarches.md) | 7ed43d56c3af / 9066b707b53c |
+| [Southwatch](../southwatch.md) | 88.8 | 49.2 | 85.2 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](southwatch.md) | 8c123b158fa2 / 8120a71d6dfd |
+| [Stillglade](../stillglade.md) | 90.4 | 44.0 | 85.6 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](stillglade.md) | 9bf8a13438ee / 2d02b7a5c388 |
+| [Stormhold](../stormhold.md) | 90.8 | 44.0 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](stormhold.md) | 599a4adcf35e / b6364f409a44 |
+| [Talaris](../talaris.md) | 90.8 | 44.0 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](talaris.md) | 716e3da8339c / f2ac2906a862 |
+| [Thalanor](../thalanor.md) | 90.8 | 43.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](thalanor.md) | da949fac1d9d / ebef097c3365 |
+| [Thornveil](../thornveil.md) | 90.8 | 38.0 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](thornveil.md) | 82bd06360500 / 76d9bd315d70 |
+| [Vathrune](../vathrune.md) | 90.8 | 45.6 | 82.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](vathrune.md) | 06c24d12e2ca / 504dca09def6 |
+| [Veyport](../veyport.md) | 92.4 | 41.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](veyport.md) | f5beb6e7ee3c / 4e594f4d731f |
+| [Veyrhold](../veyrhold.md) | 90.8 | 47.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](veyrhold.md) | 74738edbccfe / 9831fc893213 |
+| [Vhalzareth](../vhalzareth.md) | 90.8 | 49.2 | 80.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](vhalzareth.md) | 2377ed1be302 / 0e4e5141ae83 |
+| [Waymeet](../waymeet.md) | 90.8 | 45.2 | 82.0 | MINIMUM MET (SCOPED); CERTIFICATION HOLD | [Evidence](waymeet.md) | c351966da3c3 / a8b236ab72cc |
 
 ## Master cross-city findings
 
