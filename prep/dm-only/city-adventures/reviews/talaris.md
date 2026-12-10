@@ -1,52 +1,75 @@
-# Talaris · editorial review
+# Talaris · Grand city adventure editorial review
 
-[The Theft of the Royal Flagship](../talaris.md) · [City map](../../../../content/city-maps/talaris.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC. **Scope:** existing Talaris adventure and four independent outlines, mapped city and scoped owners; capital/metropolis target 90. DM-only unplayed review, no dice or game-time advance. [Adventure](../talaris.md) · [Atlas](../../../../content/city-maps/talaris.json) · [Rubric](../../../../campaign/continuity/city-adventure-rubric.md). Prior self-rating 90.8/100 is not evidence of actual execution; retain as historical comparison only.
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source revisions and evidence
 
-**Why here.** Royal and merchant crews normally share the work of launching a Talaris ship. Here the two expert jobs must happen at different physical scales.
+Blob pins reviewed (same source content, not branch-head guesses):
+- README.md 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS.md 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity/readme.md 9163f48bbe832e8a88919e47e1ad40008eeabfb4 at startup (writer slot changes independently).
+- Rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; system architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; migration protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e; sync-repair protocol 50a42cc0a978983c24edd1c0b6d28f820c7636f4.
+- Adventure before 7ef24ca16edbe4d1712c950c54d13966f8f31504; review before 5a3bf7c8205ab75d51749f24a64ecd70ee6bee8f; city register f2ef73577f08af68f3a2429cb93e323be0e96274.
+- Atlas b2d0502f2d486a629ea32df056433ffbf0cb2bc3: 12 districts, 14 pins, illustrative coordinates without surveyed distance; actual named institutions and proposed public map design retained. Human states c5cb200adace97ee7d8ecba99e70ff96272c628e; geography/seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; history 79c3a1e522f78c175053f73abe6680dd7f70b37; magic/trade 8d7040b204ed52986fa456b8606767a34b2b78d8. Talassar native maritime monarchy, crown depends on Arden/Namarra ports; War of Three Landings, 160-year-old Charter Coast independence/treaty; rescue before recovery, pilot's word and Unanswered Bell. No invented sovereign name, surveyed distance, national conspiracy or change to existing districts.
+- City cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e, five Talaris rows: Leopoldo Barca, Ines Foscari, Lusca Nacre (Namarra rigger, ancestry/home port open), Beatriz, Capitana Ondara. Public NPC registry faf9f4c415acf79ae5cce24270fd16a7507a9165, schemes ddf1c451d51b3adcfea254a565337a8bf6c0207b, private registry c6bbea788e642cae4acdd492ad3e2246b5fb7a83/schemes 056b967a2ee35cb1fb2f6913e9f0b4415c8352af: no exact Talaris/name matches in scoped searches; no claim exhaustive alias/archive check. Existing roles unchanged; new role detail private proposal.
+- Rules index 8d695de1c085ccfcc1376206ba9e439e23d6e0a8; combat/recovery c6706c269f072229f383be39a61cf5244322a70a; DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48. Complete four candidate MM entries independently fetched at pinned 2014 mirror revision 01b77a4f43acd1de2822250d1046f1a4d83334ec (adventure links); not certification of new artifact effects.
+- Activation ca16b9b63106b44025d193e69fac1b9e24363663; live current 93cc728a85407c96ed2e9781b33f2cde1c2d4972 rev0, checkpoint D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001; coverage checkpoint bddb93c886db96d708dceddb158ad719598b07c7 matches. Recent session-log 8ac90b706b183f8e11534511c743e763695e7bf9, quests f9b16d7e6143408552355c88eaaf9c51d75ac685, NPCs 7fdae53bef6be21709926b1f447b8f20feef6229 checked for Talaris/Talassar and cast names; no exact matches. No accepted local play identified in reviewed evidence; not proof all history/aliases searched. No current scene or live owner edits authorized or made by design. Played-experience dimensions N/E, no invented evidence.
 
-**Natural session breaks.** The tiny pilot boat; the craftsperson or the failed model trial; the watch’s action inside the bottle.
+## Baseline defects and repairs
 
-**Shortest route.** Recovering the glass is a successful heist. A safe launching site and the second captive launch remain real.
+The theft image and local pilot/royal tension are worth preserving. But the prior four chapters are one heist plus loosely specified release: "opening the wrong neck could leave it small for good" conflicts with the stated restoration effect and damaged-neck trial; "board the little pilot boat"/"take one side personally" never define physical scale access; a skylight 15 feet above cradle isn't a dungeon; a buyer questions the cutter but has no means or outcome; the original 350/200 gp pledge has no liquidity evidence. Royal concern and pilot concern lack concrete action/authority; unspecified departure and vague mimic are not executable. Side adventures are very short fragments; Laurel Walk alone cannot support prolonged life. Atlas establishes public settings, not interior room keys or real navigation distances.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Royal and merchant crews normally share the work of launching a Talaris ship. Here the two expert jobs must happen at different physical scales. |
-| C02 | 5 | **Geography and explorable locations.** Royal Dockyards · Hawser Court · Blue Slate Exchange · Royal Court of Talassar |
-| C03 | 5 | **Grand adventure.** Take back the bottled flagship and bring its night watch and the missing launch safely into harbor. |
-| C04 | 4 | **Politics and competing powers.** [The failed launch](../talaris.md#the-failed-launch) |
-| C05 | 5 | **Player agency and branching design.** Recovering the glass is a successful heist. A safe launching site and the second captive launch remain real. |
-| C06 | 4 | **NPCs and relationships.** Lusca Nacre, Ines Foscari. [A mutiny at two scales](../talaris.md#a-mutiny-at-two-scales) |
-| C07 | 4 | **Independent adventure portfolio.** The Royal Menagerie, The Widow’s Bell, Painted Sails, The Hollow Admiral. |
-| C08 | 5 | **Encounter and dungeon design.** The skylight sits 15 feet above the cradle. A rescuer on the real deck can tip the neck while a tiny sailor frees the rudder within. Only the chipped testing neck releases a vessel still small. |
-| C09 | 4 | **Living world and simulation.** When the outgoing tide opens the boom, Ondara can sail with whatever bottles she still possesses. An alert pilot can keep a deep lane open for a launch. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../talaris.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../talaris.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../talaris.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+Revision retains the unusual flagship, Lusca/Ines openings, missing launch/cutter, chipped neck, Beatriz's signal, independent side hooks, legitimate early theft victory, original conditional reward. It adds separate custody objectives, credible shore transfer, private buyer (not state conspiracy), political choice over safe launch and glass control, keyed store/cradle/harbor geometry with actual access, active opposing and friendly goals, independent discovery and retreat. The artifact contract clarifies the existing effect while flagging unapproved exact mechanics/finite reserve assumptions, not inventing a usable player ability. All added backstory/roles/sites are private and conditional. The harbor can support reconnaissance, a hostile warehouse, naval strategy/parley, distinct shipboard tactics, scale wonder, court theater and earned closure across several substantial sessions; a fast complete win stays complete. Not months of proven capital-scale depth.
 
-## Stress tests
+## C01–C12 weighted scoring
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Royal Dockyards.
+Rating × weight / 5; integer ratings, decimal contributions. Scope: material evidenced by the city adventure + mapped sources reviewed, not extrapolated whole-city certification. C03/C05/C12 require ≥4; every dimension ≥3 and total ≥90 for this capital, all applicable tests/QDF gates and no critical failure. Do not award points for volume or planned work.
 
-**T02 · Ignore the principal story.** Open [The Royal Menagerie](../talaris.md#the-royal-menagerie) on its own. When the outgoing tide opens the boom, Ondara can sail with whatever bottles she still possesses. An alert pilot can keep a deep lane open for a launch.
+| ID | Wt | Before rating → points | After rating → points | Evidence and remaining limitation |
+|---|---:|---:|---:|---|
+| C01 identity | 10 | 3 → 6 | 4 → 8 | Two working harbors in atlas; treaty history, rescue custom, class and Namarra rigger; now materially govern stakes, launch, court and ordinary life. City-specific but broader religion/population/history not exhaustive. |
+| C02 geography | 10 | 2 → 4 | 4 → 8 | 14 pins only, prior names not interiors; A/C/D/E keys, dock vs public waterfront access, ordinary opportunities at every pin. Real route measurements and larger city district coverage remain missing; local keys unplayed. |
+| C03 grand adventure | 10 | 2 → 4 | 4 → 8 | Prior one theft and vague release; A–F changes glass, cutter, buyer, route, political leverage, crew and hull. One multi-session arc, not 2–4 capital arcs. |
+| C04 politics | 10 | 2 → 4 | 3 → 6 | Crown, dockyard sponsor, pilots, privateer, speculative buyer, port families; each key role has actual means/boundaries. Named political leadership, full independent schemes across capital remain unverified. |
+| C05 agency | 10 | 3 → 6 | 4 → 8 | Prior honored shortcut; now prevention, theft recovery, cutter intercept, direct release, negotiation, independent launch, refusal, alternatives and three discovery routes. Exact magic mechanics still constrain activation, not a required route. |
+| C06 NPC/relationships | 8 | 2 → 3.2 | 4 → 6.4 | Five cast entries had quirks only; detailed motives, limits, voice, relationships, nonquest initiative and personal outcomes. Not capital 50–100-person depth; named scheme/register integration pending. |
+| C07 independent portfolio | 8 | 2 → 3.2 | 3 → 4.8 | Four previously very short premises, now distinct investigation/monster/cove/infiltration/wonder choices with sites and local closure; fourth and additional political horizon G3/design held. Too few for capital campaign. |
+| C08 encounters | 8 | 2 → 3.2 | 3 → 4.8 | Prior 15-ft skylight, stat links; now keyed warehouse, capstan, privateer, barge/loft, source candidates checked. Scale, vessel/object damage, exact party and clocks unresolved, no G3 PASS. |
+| C09 living world | 8 | 2 → 3.2 | 3 → 4.8 | Prior departing tide only; actual trigger chain, finite resources, guard/buyer/pirate responses and information routes now defined. No registered capital-wide scheme network or long-term outcomes tested in play. |
+| C10 stakes/reward | 6 | 2 → 2.4 | 3 → 3.6 | Ship, crew, contracts, pilot leverage, recovery branches; 350/200 terms preserved as conditional, not verified funding. No unsupported new asset/reward. Cash offer remains HOLD. |
+| C11 immersion | 6 | 2 → 2.4 | 4 → 4.8 | Prior one garden game; now every atlas pin has ordinary work/activity, remembered names, salt/stone/craft, warmth and voluntary relationships. Seasonal life not fully developed. |
+| C12 readiness | 6 | 2 → 2.4 | 3 → 3.6 | Compact scene packet, real clues, complete candidate profiles checked, gates/activation and custody. Unresolved artifact physics, funding, and actual encounter prep prevent rating 4. |
+| TOTAL | 100 | **44.0** | **70.8** | +26.8; classification incomplete campaign setting; improved primary narrative only. |
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../talaris.md#life-between-adventures).
+Arithmetic: before 6+4+4+4+6+3.2+3.2+3.2+3.2+2.4+2.4+2.4=44.0; after 8+8+8+6+8+6.4+4.8+4.8+4.8+3.6+4.8+3.6=70.8. No score for uninspected whole-capital systems. The baseline 90.8 is replaced for this scope by evidence-based judgment, not an assertion that all city canon is weak.
 
-**T04 · Help an unexpected party.** [The failed launch](../talaris.md#the-failed-launch) gives the party a potential ally whose interests differ from their own.
+## T01–T12 scenario stress tests (desk traces, no RNG)
 
-**T05 · Oppose someone powerful.** [A second launching](../talaris.md#a-second-launching) follows a public or personal choice with independent consequences.
+| Test | Concrete route and response | Result |
+|---|---|---|
+| T01 arrival uncommitted | Road traveler uses Four Mules team yard; compares offers at Exchange or Laurel Walk, no required theft. Ines opening only if actually reachable. | PASS scoped |
+| T02 ignore main | Attend menagerie if actual occasion, work with painter through Clothbuyers' Court or ordinary life; privateer moves only on actual prerequisites. Side G3 still required. | CONDITIONAL portfolio; not full city |
+| T03 unexpected map pin | Provisioners' Paddock: first-light drovers/later timber, ordinary access, help a team if welcome; Treasury guarded, public approach possible without free vault access. 14 pins addressed; unknown streets not surveyed. | PASS scoped |
+| T04 ally with Ondara/pilot | Negotiate berth for launch/watch, accept pilot-first rather than hull-first, commander may oppose unsafe release with actual authority; Ondara has finite assets, knowledge and exits. No forced pardon or agreement. | PASS narrative |
+| T05 oppose crown | Criticize naval service from court approach, ask authorized audience, refuse risky launch; commander can deny restricted access, not automatically arrest dissent; violent breach actual response. Court cannot grant invented treaty reform. | PASS scoped |
+| T06 relationship | Quiet folded-cloth race, Ines seamanship, Lusca recognition, Beatriz remembers husband voluntarily; can decline. No forced romance or tragedy. | PASS scoped |
+| T07 surprise strategy | Capture bottle at dock, stop patched sail, secure glass with key or support from inside, direct safe deep-water release. No artificial trial, obligatory battle or retaliation. Spell/miniature methods need source adjudication. | PASS narrative; mechanical branch HOLD |
+| T08 missed clue | Cutter moved/lost: damaged neck's bead and prior trial notes/model independently clarify fault; direct sound-neck approach if identified, harbor survey independent of pilots. Launch custody search uses real evidence, partial closure if all lost. | PASS narrative; effect HOLD |
+| T09 months absent | Actual outgoing tide and guarded boom permit/deny transit; buyer needs access, payment and boat, privateer cannot sell missing glass; credible reports only from witnesses/couriers/ships. No fictitious elapsed days. Wider schemes not registered. | CONDITIONAL |
+| T10 post-finale | Intact ship/watched families survive, no forced sequel; Royal Menagerie, Widow's Bell, Painted Sails, Hollow Admiral retain distinct causes and life at gardens/memorial. | PASS scoped; broader portfolio limited |
+| T11 ordinary-route agency | A witness identifies thief; competent party chooses seize/escort or block departure. If thief escapes, C warehouse access/cover and E boarding/custody present substantive decisions; D/F control deep lane and steering. NPCs handle ordinary support, not whole solution; direct early safe release earns full reward. Alternative: pilot testimony → exchange → recover cutter/disable buyer → steal bottles and release; if gate closed, use real allowed cart/jetty or retreat. No required repeat scene. | PASS narrative |
+| T12 canon/mechanics | Map directions/roles and history source-pinned, no cross-scale fiat, darkvision ordinary darkness, 2014 profiles fetched, actual rest and V rules cited; artifact reserve/transition/breath/object collision/ship movement and actual funding, precise encounter roster/pacing unverified. | HOLD — critical activation gate |
 
-**T06 · Pursue a relationship.** Ines offers pilot training on her own boat. Lusca rigs a line from her mast for anyone who wants to try the boarding maneuver again on a calm day.
+Repair loop: first desk trace exposed the prior permanent-small contradiction, inaccessible mini boarding, release loop, passive NPC recipe and geographical conflation; revision explicitly separates chipped release/restoration, makes cross-scale optional/HOLD, supports direct external recovery, keys access and enforces actor limits. Second trace: a clever party secures sound-neck glass and deep berth without model trial, wins; no need for cutter unless chosen. If Ondara is killed at first site no later scripted mutiny; only existing other captives remain. If test consumes last intake, model isn't repeated; no forced gamble. Remaining T12 defects cannot be cured by inventing approved magic/wealth. Reevaluate once exact effect contract and actual attending party/funding are verified. All hypothetical examples are design traces only.
 
-**T07 · Take a shortcut.** Recovering the glass is a successful heist. A safe launching site and the second captive launch remain real.
+## QDF-1 and readiness
 
-**T08 · Miss a lead.** [The vanishing mast](../talaris.md#the-vanishing-mast) supplies independent approaches; [A mutiny at two scales](../talaris.md#a-mutiny-at-two-scales) gives another physical entry.
+- G1 PASS scoped main narrative: premise, grounded history/culture, distinct sites, finite actors and local closure. No accepted play or whole city G1 certification.
+- G2 CONDITIONAL grand adventure (nonbinding public life/witness invitations usable, but fix incident onset/access, artifact contract and actual elapsed/exit conditions before committing to hazardous choice; verified funding before cash quote). Q5 three independent paths documented. Early win, lost clue, refusal, lethal opposition and independent closure respected. For side stories only scoped premise/entry assessed; Menagerie occasion, Widow cove route, Hollow Admiral mechanics, paid offers and independent political horizon held where relevant. No false ready-to-play claim.
+- G3 HOLD: actual attending party, fixed finite rosters/positions, source-backed 2014 PHB/DMG movement/object/collision details, specific bottle scaling/charges/air/action/interaction, depth and tide, ship motion and damage, safe alternatives, and actual reward custody/funding; resolve before first relevant clue/offer/encounter. MM candidate profiles checked; no arbitrary mid-play retuning. Candidate tactical illustration is not current-party XP verification. No new general homebrew adopted, no healing potion, no dice.
+- **Capital readiness HOLD**: 70.8 < 90 and C12=3; T02/T09 conditional, T12 hold; not verified whole-city scope. Exact city-level degree of coverage outside reviewed owners unverified. Even perfect desk score would not prove actual player experience.
 
-**T09 · Leave the city.** When the outgoing tide opens the boom, Ondara can sail with whatever bottles she still possesses. An alert pilot can keep a deep lane open for a launch.
+## Master Review dependencies — no shared edits
 
-**T10 · Stay after closure.** A flagship restored in deep water can sail. A hull released on land or in a narrow berth may wreck. A crew brought off first survives even if its ship does not. The Hollow Admiral can open independently.
-
-**T11 · Take an obvious approach.** A party that wins the bottle immediately has won the theft. Recovering the other launch and getting the living watch into safe water remain distinct objectives. A test with an empty model can solve the release without boarding anyone twice.
-
-**T12 · Run from owners.** [Running the danger](../talaris.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+1. Existing atlas has 12 districts/14 locations, no surveyed distances; capital target 15–30+/80–150+ (planning guidance only). Validate actual basin entrance/boom, launch lane/depth, passage from stores to berth, historical launch/cove/figurehead location; adopt public names only if appropriate, keep secrets private. Do not move pins for this review.
+2. Expand capital campaign portfolio with genuinely independent grand arcs, distinct formidable sites, meaningful politics and recurring occasions; 4 outlined sides and 5 named cast entries do not demonstrate 15–25 independent adventures or 50–100 recurring NPCs. Do not duplicate rescue plot or invent numbers to satisfy quotas. Develop standing roles and actual scheme records in existing private NPC owners after coordinated review; avoid duplicate IDs or claims of meetings. Confirm named political leaders/institutional capacity using existing lore.
+3. Integrate scoped design into private city register / master review / appropriate quest delivery and scheme catalogues through existing owners; no parallel scheduler or public quest status. No city shared file, index, atlas, actual event or party resources changed by this revision.
+4. Verify exact artifact contract with approved selected-rule sources; if novel consequential mechanic needs explicit ruling, hold affected choice, not city access. Validate exact payout from Leopoldo's productive means; no manufactured net reserve. If later evidence establishes an accepted pledge, honor it. Complete live G2/G3 only when actual party, roster, timing and source support exist. Actual play evidence then informs quality review without replaying or changing established results.
