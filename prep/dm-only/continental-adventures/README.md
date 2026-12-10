@@ -1,5 +1,11 @@
 # Grand continental and global adventures — private campaign router
 
+## Current review and development — CONTINENTAL-20261210-004
+
+**Fourth revision — average 78.7/100; 3/12 at numerical 80+, all twelve improved, none at 90+. Full acceptance still HOLD.** [Current evaluation](reviews/revision-4.md) · [Twelve fourth-pass chapter books](revision-4/) · [Execution and funding manual](reviews/execution-v4.md) · [Theater integration and stress checks](reviews/integration-v4.md) · [Proposed individual deity and five Great Wyrm custody cards](reviews/divine-custody-v4.md).
+
+Use N chapters alongside existing parent and M/L/K material. They are independently selectable prospective situations, not compulsory chapters; alternative N/M layouts and finite forces must never be duplicated. New proposed wider Orath/Arden formations, new divine identities/profiles, spark-retention and unique prison restraints remain explicitly unadopted. Existing world/actual play and selected mechanics control; QDF gate and actual source/authority/party/route/funding preflight before play. Scores and prior material below are historical to earlier revisions. No new event enrollment or automatic state change.
+
 ## Current review and development — CONTINENTAL-20261210-003
 
 **HOLD — third revision substantially developed; all twelve scores improved, none yet at 80/100 or 90+.** [Current independent score sheets and theater evaluations](reviews/revision-3.md) · [Twelve third-revision dossiers](revision-3/) · [Source-verified strategic execution](reviews/strategic-execution-v3.md) · [Connected theater operation register](reviews/operation-register-v3.md). Use the new M-centerpiece dossier together with its original track and prior development packet; new candidate allocations supersede earlier inconsistent *unplayed proposed* allocations only within that version. Do not combine duplicated force or asset counts. Proposed divine identities, powers, captivity/harvesting and Great Wyrm restraint mechanics are not adopted. Actual owner, time, geography, encounter, funding and G2/G3 gates govern before play. Prior review below is historical to pass 2.
