@@ -1,95 +1,146 @@
 # Gorvath — The Beast Under the War Games
 
-**The adventure.** Stop the attack at the war games and give the river crews a chance to expose the frame-up.
+**DM-only, unplayed preparation · CITY-CHAT-REVIEW-20261210-001.** [Review](reviews/gorvath.md) · [City map](../../../content/city-maps/gorvath.json) · [Iron Dominion](../../../world/politics/iron-dominion.md) · [Geography and seats](../../../world/politics/geography-seats.md). No fictional event, offer, roll or resource change follows from this document. Reconcile later discovered accepted evidence before delivery.
 
-Gorvath is the inland river capital from which the Iron Dominion feeds armies and governs conquered lands. [City map](../../../content/city-maps/gorvath.json) · [Regional lore](../../../world/politics/iron-dominion.md) · [Other adventures](#other-adventures)
+## Start here — city adventure routing
 
-## Arrival
+This is the primary owner for The Beast Under the War Games. For the other pieces of the same city preparation use [The Unsworn Forge](gorvath/second-arc.md), the second independent grand adventure; [The Last Muster of the Dead God](gorvath/third-arc.md), an independent religious and undead grand adventure; [eleven independent adventures](gorvath/independent.md); [city life, 14 district keys, recurring cast and eleven faction agendas](gorvath/city-life.md); and [source-checked encounter, hazard, magic and funding packets](gorvath/encounters.md). These supplements own their respective local design. The private keys and names are proposed unplayed details, not changes to the public atlas or actual campaign state. Master Review coordinates shared city register/cast/scheme routing. No sequel is mandatory, and no unrelated opportunity is secretly part of Urshak's scheme.
 
-**Gromek Ursuk.** Gromek cuts a fresh loaf. Dust jumps from the knife in three slow beats. The same three beats lift a paving slab on the Bakers’ Green a handspan off the earth.
+## The adventure
 
-**Bolgar Urdak.** Bolgar sees handlers lower a bleeding carcass through the floor of the grain rounds. On the far side of the yard a buried thing turns to follow the smell.
+Gorvath feeds an empire. Grain arrives at the river landings, passes into guarded reserves and leaves for kitchens or armies. A household may thank the army for its livelihood while the bargemen who supplied its meal cannot choose where they sail. At the war games, founding households, subject auxiliaries, levied crews, wrestlers and officers gather. A victory can earn military patronage; a charge of treason can cost a crew its freedom.
 
-## Behind the trouble
+Urshak, master of the arena drums, intends to murder a commander at the games and frame the river teams. He hopes the resulting purge will win him a patron and a profitable transport concession. Neither is guaranteed. This is a local conspiracy, not a hidden emperor plot. Gruumsh is supreme over the mortal emperor; winning a duel does not overthrow the Dominion.
 
-The Iron Dominion can compel river crews to supply its armies, then put those same crews on display at the war games. Urshak has trained a bulette to break ground where a particular arena drum pounds. He means to kill his commander in public and let the levied crews take the blame. He needs the public blame as much as he needs the kill.
+Stop the attack, expose Urshak, protect the intended scapegoats, compete, oppose a wrongful reprisal, or leave. Each is a distinct possible accomplishment. A clever early prevention deserves full closure; a monster hunt is not morally ambiguous simply because innocent people have political interests.
 
-**Urshak, master of the arena drums.** He believes Gorvath remembers only victories and intends to write his own with a rival’s blood. Even in retreat he keeps time with his heel.
+### Arrival
 
-## Chapters
+At Bakers' Green, Gromek Ursuk turns a flatbread and argues with a veteran about whether a baker or wrestler needs stronger arms. She remembers three heavy beats from a passing covered workshop wagon and a loose slab rocking beneath its wheel. She saw a bronze drum bracket, not a beast below the Green. Follow the wagon along ordinary roads to Braziers' Close. No citywide tremor.
 
-### The trial run
+At Barge Factors' Court, Bolgar Urdak carves a bird while awaiting a berth. During the relevant test preparations he has seen a bloody carcass lowered through a hatch at Eastern Grain Rounds; his crew's young drummer has not returned from an ordered delivery. He can point out the hatch and receiving yard, not concealed cargo. He may seek help because his crew cannot enter without risking punishment of their families.
 
-At the Eastern Grain Rounds a handler tests the drum on a buried carcass. Take cover on stone and get the missing drummer out, or let Bolgar carry the party underneath by barge. His crew have been ordered to wear the river colors in the games. The boy below recognizes a second rhythm beaten from the stands. Silencing the practice drum saves the grain yard but leaves another instrument in play.
+Or attend an honest bout at East Drill Square, eat at Morgut's cookfire and see Urshak arguing with a judge about the salute. Introduce danger only when actual preparations coincide. The party can simply enjoy the city.
 
-### A fighter’s price
+## Private truth and cast
 
-An athlete from a subject settlement was paid to identify a river drummer after the attack. She comes to Morgut’s cookfire to return the money. Enter her qualifying bout as a partner, guard her on the walk to the ring, or take the purse back to the payer and arrange a false accusation. She will not denounce the scheme while her teammates sit under armed guard. Winning their release changes who will stand beside the river crews.
+Urshak's finite crew caught one bulette in the plains. They condition it to expect a carcass after a heavy nearby beat in an earth-filled pen. A practice drum at the grain reserve and a second instrument being fitted for the games are the two available signals. This is not magical compulsion, citywide tremorsense or perfect targeting. The creature can refuse or attack handlers. Urshak intends to place the commander at a vulnerable ring-side seat with river colors conspicuous. He paid an athlete to identify a river drummer after the attack.
 
-The athlete asks for a partner to take a supervised fall in the sand. She shows where the drummer stands and asks the volunteer to listen with one ear to the ground. The vibration comes *before* the drummer lifts his hands. The judges can see both. The athlete will repeat the demonstration before a crowd if somebody gets her teammates out from under the gallery guard first.
+- **Urshak:** loves a precise synchronized salute, resents being treated as an entertainer, keeps time with his heel when angry. Wants patronage/concession. Has two drums, pen, reinforced wagon, limited handlers and bought guards, not command of the garrison. Fix finite roster and positions before first specific clues. Knows his plan and bribes, not whom Bolgar speaks to. May claim the equipment is ordinary, bargain, flee via existing routes, surrender or fight. No protected escape or successor.
+- **Kharzug Tamarok, quartermaster:** eats last and notices what remains. Wants reliable supply; losing crews harms his work. Can inspect stores, request local escorts and address the commander, not order every priest or household guard. Initially knows assignments, not conspiracy. Actual danger or corroborated warning prompts action. Won't promise universal liberty; acts on a saved reserve even if party leaves.
+- **Commander (existing unnamed role):** wants prestige and reliable freight, can move own troops, change seat, inspect or cancel with credible evidence and time. Doesn't know trap. Pride is a motive, not scripted incompetence. May admit a specific false accusation while defending the levy.
+- **Bolgar Urdak:** bargeman under levy, no inferred clan or allegiance. Wants his crew intact; will not trade a crewmate for freedom. Knows actual shifts, landings, drummer's errand. Can supply a boat only if available/in custody, lookout or route, not immunity or passage through earth. May seek kin or fellow crews. Carves birds, tells bad jokes; a free voyage might offer a bunk.
+- **Gromek Ursuk:** veteran baker, remembers bread orders and likes competitors who don't bully apprentices. Feeds hungry strangers, won't harbor an armed killer among children. Knows what wagon she saw, not plan. Can introduce neighbors or provide brief safe shelter; friendship develops independently.
+- **Morgut:** muster cook, blunt, proud of recipes and generous with seconds. Wants kitchen and competitors safe; knows customers, not gallery's private activities. Helps an athlete leave an argument, refuses poisoning.
+- **Athlete (existing unnamed subject-settlement role):** wants fair victory and to bring teammates home. Accepted money to identify drummer, wants to return it. Saw payer and bought guard; doesn't know animal's origin or full plot. Fears teammates detained if she speaks. May speak privately, compete, flee, confront payer or refuse. No forced fall, testimony or rescue prerequisite.
 
-### The night the sand moved
+**Powers:** imperial supply administration prizes reliability; priesthood prizes witnessed oaths and Gruumsh's prestige; founding clans compete for patronage; carriers seek berths/safety; athletes seek recognition. Each has limited authority and actual knowledge. Priests can witness a statement, not magically establish guilt or announce Gruumsh's will. Clan patrons can drop a murderer while supporting the levy. Rival carriers may protect Bolgar or covet his berth. Bought guards are not all soldiers. Species is not proof of hostility.
 
-Beneath the Bronze Casting Hall, workers rehearse the salutes. The bulette follows their vibrations along soft seams. Kharzug can move troops or clear civilian seats, but not both without warning Urshak. Take the reserve drum, bring the commander below to witness a test, or map the seam and turn the entry parade onto solid pavement. Urshak changes his public story if someone openly saves his intended victim.
+## Situation network
 
-### The bronze games
+Local dimensions are proposed tactical interiors at existing map sites, not new public pins or surveyed city distances. Surface travel and real access between mapped districts matter. No compulsory chapters or replacement challenge after success.
 
-The party can challenge Urshak before the duel, face the beast on the sand, or let the athlete lead the rival salutes while Bolgar clears the river teams. The exposed commander can call off the spectacle or insist on finishing it. Someone who simply kills the beast may be acclaimed while innocent crews face reprisals. The rescued drummer and athlete decide whether to name the handlers and take that risk.
+### A. The trial run — Eastern Grain Rounds, Stores of the Eye
 
-**If the party gets ahead.** Seizing both drums prevents the staged attack. The athlete can still ask the party to get her teammates out and confront a military establishment that has already decided which witnesses it wants.
+Dust shakes from bins; an animal strikes below. Missing drummer is trapped on a shelf after a premature feeding test.
 
-## Running the danger
+- A1: Guarded loading yard, raised bins, 40-by-30-ft service court. Ordinary deliveries, Bolgar's introduction, Kharzug's inspection or reconnaissance from public landing. Stacked sacks give actual cover, workers aren't enemies.
+- A2: Hatch/stair descends 15 ft to stone gallery/alcove; another stair from quay-side yard joins it. A boat reaches the landing, not subterranean pen. Lock/guard can be approached or bypassed by feasible means.
+- A3: 30-by-25-ft earthen pen, livestock gate, maintenance shelf 20 ft up, ladder and upper hatch. Trough and practice drum at opposite ends. Broken soil, crushed feed and torn sling telegraph danger. Drummer can climb if actually able. Saw feeding routine, heard second distinctive rehearsal; can describe handler/rhythm, not employer unless witnessed.
+- A4: Reinforced floored wagon in loading yard at relevant time. Handlers try to lure creature up ramp and secure it; can fail or be attacked. Wagon is not invulnerable. Fittings and observed loading indicate intended transfer along surface road.
 
-The drum gallery overlooks soft sand from 25 feet above. The burrower follows vibration under the sand; the stone terraces give the rescuers a clear route that the beast cannot easily follow.
+Handlers protect instrument/transport and may surrender, flee or fight; animal remains independently dangerous. Take drum, rescue drummer, secure creature/wagon, inspect, or retreat. Gate/rope uses actual reach and actions; no guaranteed checks. Stop practice to save reserve; second instrument remains unless seized. Secure animal to defeat arena attack outright. Destroying drums doesn't pacify an already loose animal.
 
-**At play.** At lower levels let the burrower be a clearly marked arena hazard while a bandit or guard holds the reachable drum. For a party ready to face a bulette, select its actual emergence point and a veteran in a separate gallery. Don't count the crowd as combatants. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+### B. A fighter's price — Morgut's cookfire, East Drill Square
 
-**If the party walks away.** At the opening salute, if Urshak still has a drummer within reach of the sand, the beast charges toward the vibration. Clearing the stand denies him his intended victims.
+An honest competition, not a second mandatory rescue. Vendors, veterans teaching footwork, competitors and judges have independent lives.
 
-## Afterward
+B1: Two adjoining temporary sand rings, benches, open alley. Public/spectator/competitor access gives different views. Bout uses consensual rules agreed before it begins, no deliberately lost fall. Athlete wants to return purse, can identify payer and point out guard. Purse alone insufficient proof.
+B2: Visible gallery stair and competitor aisle. Bought detail supervises teammates under color of security. Some want to compete, others leave. A different officer may replace detail, a judge witness conduct, party escort willing teammates, negotiate, sneak or fight actual attackers. No automatic citywide alarm.
+B3: If athlete consents, meet payer or follow actual movement toward public workshop approach; independent handler who saw payment may identify him. Payer is part of existing finite accomplice group, not hidden superior. Athlete can speak privately without public exposure.
 
-The spectators, commander, drummer and athlete may know different parts of the plot. Saving the crowd earns public gratitude. Clearing the accused requires someone who saw the setup and is willing to speak.
+Win: reputation, willing teammates safe, corroboration or a warning that actually cancels games. Losing bout or witness refusal doesn't gate A/C/E. No vibration before cue or prescribed fall.
 
-**Reward.** The commander names a 275 gp purse from his own games stake for saving the stands. Bolgar can claim the river crews’ freedom from this accusation only if someone exposes the handlers.
+### C. The night the sand moved — Bronze Casting Hall, Braziers' Close
 
-Gromek feeds the rescuers at her own oven. Bolgar will give them a bunk on his next free voyage.
+Working foundry, not a second burrow. Second drum fitted to mounts on a separate ordinary workshop delivery cart under ordinary military requisition; the reinforced animal wagon remains at A until its actual transfer. The cart is not a second animal transport or another drum. No simultaneous asset use. Honest workers don't know scheme. Animal isn't in two places at once.
 
-## People to play
+C1: Public repair counter/furnace yard; inquiry or inspection, worker who fitted bracket can identify destination. Counter access isn't private bay access. At the relevant fitting stage, a separate fitter may directly hear Urshak tell the payer to put river colors on the wrong handler and have the athlete identify the innocent drummer; the fitter knows only what was heard, may choose to speak or not, and must actually be present. This is independent evidence of intent, not a guaranteed confession or an administrative document hunt.
+C2: 50-by-35-ft floor, benches, crucibles, clear 10-ft wagon aisle, 20-by-20-ft rear bay, overhead walkway 15 ft up with stairs. Observe from walkway, inspect, disable transport, seize instrument or get authorized help. Heat and moving metal telegraph actual hazards; predeclare DC/damage before introduction, not mid-fight.
+C3: Separate furnace and delivery yard exits, ordinary road to East Drill Square. Accomplices may resist or dispatch only if present, informed and able. No third instrument.
 
-**Kharzug Tamarok, quartermaster.** Eats last and writes down what was left.
+Win: stop dispatch, seize reserve drum, learn destination, or secure bay with officer. Both instruments seized prevents staged attack, no replacement finale. A secured animal does too. Failure leaves warning/interception/E available.
 
-**Bolgar Urdak, bargeman under levy.** Carves a bird for every completed trip.
+### D. The river's choice — Barge Factors' Court / Muster Court
 
-**Gromek Ursuk, veteran baker.** Can measure a ration by the sound of dough hitting wood.
+Who supplies the army and who gets blamed? Bolgar may gather crews on credible warning. Threats to witnesses occur only if bought guards actually learn their identities and can reach them.
+
+D1: Two public quays, steep steps, moored cargo and street exit. If boat, crew, berth and current permit, an escape route. A genuinely informed pursuer can create a chase or defense; no automatic drowning or immunity. Shelter willing kin or bring witness to officer; Bolgar may stay.
+D2: Kharzug approaches responsible officer through public Muster Court. Show observed staging/intimidation, not collect permits. If wrong arrest ordered, challenge, shield, negotiate or withdraw. Determine orders and authority individually. Court of Witnessed Oaths optional if witness chooses public exposure; priests cannot magically tell truth. Clan pressure possible, no emperor audience required.
+
+Win: actual withdrawn accusation, protection of named crew, safe departure or release only by authorized decision. Change in transport appointments possible, not guaranteed. Saved lives remain victory without perfect proof.
+
+### E. The bronze games — optional decisive confrontation
+
+Temporary installation on East Drill Square. If animal secured, both instruments seized, or commander cancels, no staged attack. If game, target, animal, drum and handlers remain available, Urshak attempts opening salute. Crew must actually transfer to local contained earth lane and release; beast may refuse or attack nearer prey.
+
+E1: 60-by-40-ft sand ring next to paved lanes, two clear exits. Crowd/wagon/gate use actual movement/actions. Spectators not combatants; predeclare any crowd hazard.
+E2: 25-ft drum gallery, stone stair, competitor approach, solid back, open front. Height helps against jump but not absolute safety; no sight through stone.
+E3: Ceremonial seat and stone stands. Evacuate, move commander, take drum, intercept wagon, protect exits, lure creature to empty earth with feasible bait, kill it or withdraw. Loose animal remains threat; no extra wave.
+E4: Urshak can be confronted at bout, hall, gallery or flight only if actually there. Bargain, expose, capture or kill. Duel cannot compel consent or establish guilt by magic. Dead/captured early means no replacement; surviving accomplices follow actual commitments.
+
+Families sing names, companies carry standards and trade boasts. Even cancelled attack need not erase ordinary spectacle. The burrowing monster is fantastic danger; no unspecified divine-fragment magic assigned to the games.
+
+## Clues and routes
+
+Obvious observations/voluntary statements direct; roll only consequential uncertainty. Independent sources:
+- Deliberate handling: A direct pen/feeding; Bolgar's independent carcass/wagon observation plus follow-up; C worker's reinforced wagon account and delivery; late E witnessed release. Circumstantial clues not certainty.
+- Second instrument/games: A drummer's rehearsal testimony; C instrument/worker/destination; B athlete's gallery observations and request.
+- Frame-up: B athlete's direct payment/request; A handler who received river-colors order; C fitter who actually heard the instruction to disguise the handler and falsely identify the drummer; E witnessed knowingly false accusation (an additional late possibility, not proof by release alone). A consensual meeting with payer may corroborate. Gear proves staging, not personal guilt.
+- Prevention: A secure animal/transport, A+C both drums, B/D actual warning/cancellation or moving seat, E evacuation/intercept. No required tokens. If testimony lost, individual guilt may remain unresolved; save people regardless.
+
+## Time and closure
+
+Relative phases (not actual dates): prepare/practice, fit and qualify, transfer and opening. Need actual games calendar/site/actors. Overlap possible, late arrivals see reachable situation, never replay. Urshak needs animal, wagon, handlers, instrument, seat and game; lose animal or both drums and attack stops; cancellation denies opportunity. He may quit, flee, bargain or face arrest. Bolgar and athlete act on actual messages, available boats/kin and individual consent. Officers may inspect or cancel on credible evidence; priests/households hear only actual testimony. If V absent, resolve independently over actual elapsed time with genuine dice for uncertainty; no predetermined release, death, reprisals or outcome. News only through actual witness, carrier, announcement or letter. Months later record real effects, not automatic conspiracy revival.
+
+## Running the danger — mechanics and preflight
+
+[Complete source-checked A–E packets](gorvath/encounters.md#ae--war-games-packets) own the finite low/standard/higher candidate rosters, positions, alarm/retreat rules, hazards, relevant 2014 statblocks, magic and source pins. Exactly one bulette, two instruments, one reinforced animal wagon and a separate ordinary workshop delivery cart when actually available. Bought handlers and guards retain identity, wounds and whereabouts across scenes; the payer is selected from the existing finite roster. No garrison-scale obligatory fight, magical tremor or hidden third drum. The bulette's CR5 bite and leap are real dangers; use actual cover, movement, senses, recovery and retreat. Ordinary darkness does not blind darkvision within range. A low-level group may choose an objective outside the dangerous pen; the beast is not arbitrarily made harmless.
+
+Before first specific clue verify the actual attending party, V-level PC-built baseline, chosen roster and full source, positions, HP/resources, ability to avoid/handle threat, actual conditions, checks, authority and payout. Use 2014 and selected homebrew, genuine rolls only in play. No between-bout recovery, no healing potions, no unauthorized V resource use. A genuine clever win cannot trigger additional opposition.
+
+## Afterward and reward
+
+Record separately safety, culprit, actual evidence and targeted crews' fate. No compulsory trial, confession, cleanup or sequel. A successful early prevention earns the same agreed protection reward. If commander dies, honor actual escrow/terms, not invented posthumous payment. A commander can protect particular people or withdraw a particular accusation only within authority; no guaranteed general emancipation.
+
+[Funding cards](gorvath/encounters.md#funding-cards) supersede the earlier unsupported numeric offer: for the unintroduced commander a bounded design model proposes a personal 60 gp whole-party protection fee (20 reserve +40 attack, or full60 if both prevented directly) if actual disposable funds and independent consent exist; original 275 gp is preserved as conditional only if verified affordable or already actually accepted, never quoted from rank alone. These are unplayed proposed terms, not a paid or offered contract. No invented treasury/patron, no captive wages, no magic item or title. Check actual payer/means before any offer. Gromek may share her meal; Bolgar may offer a bunk on an actual free voyage. Victim property remains victims'. Voluntary relationships may support V's house, not an automatic ancestry tie.
 
 ## Life between adventures
 
-Gromek keeps a tray of lopsided loaves for those too proud to ask for the finest. A quiet meal with soldiers and subject laborers can end without anyone denouncing anyone.
+The [city life owner](gorvath/city-life.md) keys all 14 atlas districts at existing anchors, including public and private subareas, occupants, access, non-quest activities, 25 local actor roles/IDs (including established cast and unnamed roles), six conditional cultural gatherings and eleven independent local scheme proposals. It is not a new atlas or accepted contact log. A resident can act without V, choose ordinary hospitality, refuse, compete or leave. Check actual elapsed time before resolving schemes; do not preplay from editorial notes.
 
-**Bronze Casting Hall.** Workers cast heavy fittings and replacement pieces for the army's wagons.
+## Other adventures — independent, not one conspiracy
 
-## Other adventures
+Use the [second grand adventure: The Unsworn Forge](gorvath/second-arc.md) for the contest over skilled labor, unsafe military workshop trial and unique pattern. It has its own antagonist, clock, keyed annex, potential dangerous construct, voluntary worker choices and local closure independent of the games.
 
-### Bronze Faces
+The [third grand adventure: The Last Muster of the Dead God](gorvath/third-arc.md) makes the actual death of Maglubiyet, the empire's divided household memories, a fraudulent claim of divine authority, and a genuinely dangerous undead into a separate campaign-scale conflict. The god remains dead, ordinary divine spells remain lost, no new fragment is invented. Stop the creature or recruitment, protect willing families, or leave. No mandatory continuation from either other arc.
 
-A champion takes off his helmet and finds a second bronze face growing underneath it. Hunt down the masked smith who sold it, or enter the next bout to make the thing leap to a willing challenger.
+The [independent portfolio](gorvath/independent.md) owns the detailed situations, causes, exits, meaningful progress and outcomes. The four established titles are preserved and materially repaired; seven new optional adventures have separate causes. These are not tasks handed out in a queue or mandatory steps of a greater conspiracy.
 
-The living helmet keeps its old owner’s fighting habit. It lifts its chin just before a right-handed cut. Two bouts take place in adjoining rings with an alley between. A rescuer can reach the champion between rounds without fighting through the crowd.
+| Adventure | Distinct appeal |
+|---|---|
+| [Bronze Faces](gorvath/independent.md#i1-bronze-faces--cursed-champion-substantial-magical-investigation) | Cure a champion; investigate a masked smith and hostile spare construct. |
+| [The Hungry Granary](gorvath/independent.md#i2-the-hungry-granary--ecological-dungeon-substantial) | Hunt dangerous climbing scavengers; restore a grain reserve. |
+| [Morgut's Knife](gorvath/independent.md#i3-morguts-knife--a-cooks-murder-substantial-investigation-and-pursuit) | Bounded directional magic, murder evidence and pursuit. |
+| [The Stone Wrestlers](gorvath/independent.md#i4-the-stone-wrestlers--living-memorial-short-incident) | Interrupt a ceremonial animation; quick clever rescue welcomed. |
+| [The River's Teeth](gorvath/independent.md#i5-the-rivers-teeth--drowned-sluice-substantial-environmental-expedition) | Water weird, physical flow and a flooded repair chamber. |
+| [The Names Below](gorvath/independent.md#i6-the-names-below--ancestral-vault-and-the-dead-substantial-exploration) | Explore a household memorial vault, defeat undead, recover a family badge. |
+| [Black Hooves](gorvath/independent.md#i7-black-hooves--stolen-remounts-substantial-pursuitraid) | Track stolen remounts and infiltrate a coach shed. |
+| [Ash in the Oven](gorvath/independent.md#i8-ash-in-the-oven--elemental-containment-substantial) | Contain dangerous elementals and protect shared ovens. |
+| [Borrowed Faces](gorvath/independent.md#i9-borrowed-faces--rival-artisans-heist-substantial-infiltration) | Heist for a rival artisan's stolen tools; independent mimic threat. |
+| [First Hammer](gorvath/independent.md#i10-first-hammer--mastery-and-rivalry-medium-competition) | Honest craft competition and recognition; no compulsory danger. |
+| [The Hollow Mile](gorvath/independent.md#i11-the-hollow-mile--road-undercut-and-predator-substantial-outdoor-edge-dungeon) | Rock fissure and predator, optional traffic diversion. |
 
-### The Hungry Granary
+## Readiness
 
-Carrion crawlers have paralyzed a night crew above the grain chutes. A worker can still blink answers. Cross the beams over the crawlers, or drop spoiled meat into the empty carts to draw them below.
-
-### Morgut’s Knife
-
-Morgut inherits a knife from a murdered cook. It twists toward its matching sheath every time it warms in a pot. At a veterans’ feast it points toward an officer’s boot. Follow him to whoever sold him the sheath or ask him to draw it in front of the kitchen crew. Only the people who saw the killing know who held the knife.
-
-### The Stone Wrestlers
-
-Two ancient wrestling statues suddenly finish their match. A real boy is clinging to the loser’s thumb. Climb one statue during a throw or persuade the crowd to give the defeated wrestler the victory song it remembers.
-
-## Map and encounter references
-
-The Bakers' Green · Eastern Grain Rounds · Barge Factors' Court · Court of Witnessed Oaths
-
-2014 *Monster Manual*. [Bulette · p. 34](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L13672-L13778) · [Veteran · p. 350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081)
+G1 and G2 for the three grand adventures and independent situations desk-reviewed at their declared scope; specific paid offers without confirmed disposable funds/authority remain HOLD. G3 source-checked candidate rosters, local hazards and magic are prepared in the encounter owner; confirm actual attendance, pre-reveal roster/position, resources, current access/time/knowledge and payment/custody before consequential delivery. No actual play, no broad source completeness or capital-wide certification. See [revised review](reviews/gorvath.md) for weighted assessment and stress-test evidence.

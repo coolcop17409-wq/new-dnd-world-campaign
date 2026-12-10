@@ -1,52 +1,72 @@
-# Ilarath · editorial review
+# Ilarath · Grand Adventure Review
 
-[The Valley That Stole a Voice](../ilarath.md) · [City map](../../../../content/city-maps/ilarath.json)
+Run **CITY-CHAT-REVIEW-20261210-001** · Capital of Ilvaran · 2026-12-09 America/Los_Angeles / 2026-12-10 UTC · **DM-only unplayed editorial review**, not play or certification. [Adventure](../ilarath.md), [rubric](../../../../campaign/continuity/city-adventure-rubric.md), [atlas](../../../../content/city-maps/ilarath.json), [QDF-1](../../../../campaign/continuity/rules-quest-design.md).
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source revisions and scope
 
-**Why here.** Ilvaran’s model valley only works because people from different valleys bring their own listening practices. The missing reply belongs to those carriers.
+Before adventure blob 259f5d8fb7d87ba0dcd3a76acf0d1b6bad345939; before review 1731b8f652a7bcc5016f2b8124caddc7809e4c2d (prior 90.8 claim, not validation). Full rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9. README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity README initial 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (writer marker variable); integrated architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; ongoing protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e. Nested AGENTS at prep/, prep/dm-only/, city-adventures/ and reviews/ not found.
 
-**Natural session breaks.** One voice returned; the disputed demonstration; a descent to the actual missing listeners.
+Inspected map 63211dcc0d4d22fe8370fda6fe613f01397cca09 (15 districts, 17 public pins, not surveyed); elves-underdark f7df24583529d8fca1780d31d17aa670f1994a05; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; languages-magic-trade 8d7040b204ed52986fa456b8606767a34b2b78d8; regional arcs bc32428c6fb8a72dbdf9a4a0452bf181bcc90366 (OR-IL-IA/A/B independent); city cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e (eight exact names/roles); private registry c6bbea788e642cae4acdd492ad3e2246b5fb7a83 and schemes 056b967a2ee35cb1fb2f6913e9f0b4415c8352af; public registry faf9f4c415acf79ae5cce24270fd16a7507a9165 and schemes ddf1c451d51b3adcfea254a565337a8bf6c0207b. Scoped matching rows inspected; no comprehensive historical archive or street survey claimed.
 
-**Shortest route.** Smashing the crystal releases the voices but cannot pull a listener out of a shaft.
+Accepted evidence: session log 8ac90b706b183f8e11534511c743e763695e7bf9; quests f9b16d7e6143408552355c88eaaf9c51d75ac685; NPCs 7fdae53bef6be21709926b1f447b8f20feef6229; legacy checkpoint bddb93c886db96d708dceddb158ad719598b07c7 and live current 93cc728a85407c96ed2e9781b33f2cde1c2d4972 agree D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001. D453 public road entry into Ilvaran and Fenar homeward journey are not capital arrival, access or introduction. No city acceptance, listener event, paid offer or city relationship found in reviewed accepted records; absence of scoped evidence isn't proof against an unsearched archive. No game events, rolls, time, itinerary or live state changed.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Ilvaran’s model valley only works because people from different valleys bring their own listening practices. The missing reply belongs to those carriers. |
-| C02 | 5 | **Geography and explorable locations.** Basin Audience Hall · Water-Listeners' Lodge · Stone Model Hall · Lower Gate |
-| C03 | 5 | **Grand adventure.** Return the valley listeners’ voices and discover who was meant to answer their falling cry. |
-| C04 | 4 | **Politics and competing powers.** [Songs the court never heard](../ilarath.md#songs-the-court-never-heard) |
-| C05 | 5 | **Player agency and branching design.** Smashing the crystal releases the voices but cannot pull a listener out of a shaft. |
-| C06 | 4 | **NPCs and relationships.** Calanthe Ildew, Emrys Ilmaris. [The stone choir](../ilarath.md#the-stone-choir) |
-| C07 | 4 | **Independent adventure portfolio.** The Stone Milky Way, The Inlayer’s Blue, The Widow’s Supper, The Gate of Falling Petals. |
-| C08 | 5 | **Encounter and dungeon design.** Three stone ribs span a 35-foot shaft. A listening bowl points toward a voice when its rim vibrates. The rope below the central rib reaches the acoustician; the channels above carry sound farther than speech in the shaft. |
-| C09 | 4 | **Living world and simulation.** A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../ilarath.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../ilarath.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../ilarath.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+Mechanics: selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f; base cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d; DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; adjudication integrity a5f68ad29743c30f2e23dc9cf7912d640468a5fe; actual 2014 MM JSON mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec blob ea2a16def25116746411fa1de80c346444228759, entries Phase Spider, Giant Spider, Bandit Captain, Bandit, Spy, Thug, Gargoyle, Animated Armor read. No empirical playtest, actual party G3, specific spell-cast interaction or funding account verified.
 
-## Stress tests
+## Specific original problems / changes
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Basin Audience Hall.
+- “It repeats a voice once, then keeps it” lacked consistent capture/release conditions; “A spoken answer and a rope will catch him” implied a prescribed magic solution without practical geometry. Two missing listeners vs passenger, apprentice and acoustician indistinct. Clarified finite paired stands, one crystal, accessible direct disconnection, local optical effect and distinct people; call useful rather than obligatory. Main rack below and same linked mechanical release above, not two crystals.
+- Prior adventure's obvious route was Aurelian stops display plus one rescue; no substantial opposition besides spider. Keep his competence and legitimate quick win, add contractor who may knowingly exploit an intact rack with finite actual handlers/buyer and a conditional interception, plus meaningful competing credit and voluntary preservation. No forced new villain after device destruction.
+- Prior C02 cited only four pin names, C03 one-line goal, C08 three ribs, C09 capture/closure, C11 a shadow game. Revised local site keys and approach options, ordinary uses at all existing districts. No claimed surveyed distances or capital-wide tunnel.
+- Phase Spider doesn't have giant spider's ranged Web or Web Sense; new packet distinguishes them, fall/control and darkness. No arbitrary 2024 import, reinforcements or retuning. Actual party/candidate preflight still required.
+- Stone Milky Way and Inlayer's Blue were duplicate mosaic thief/ladder pitches; preserved titles/cast while separating public archaeological site from private commissioned inlay counter-heist. Lucero retains buyer role; Vauno age/status not inferred. Widow's Supper and Falling Petals remain smaller human/wonder/competition experiences. Existing scholarly appointment/collection conflict is distinct, not a new universal conspiracy.
+- Original 200 gp next fee unsupported by actual funding; prior bowl gift implies portable magic without defined authority. Keep prior proposal and conditional gift, not a funded quote or verified magic item. Expose funding/authority dependency; no invented rich sponsor.
 
-**T02 · Ignore the principal story.** Open [The Stone Milky Way](../ilarath.md#the-stone-milky-way) on its own. A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice.
+## Independent rubric scoring
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../ilarath.md#life-between-adventures).
+Weight × rating / 5. Scope is the inspected main adventure plus existing city owners, not a claim whole-city coverage. Prior 90.8 did not prove scores. Reassessed before 44.8, after 74.4. All numbers are editorial ratings, not measured player experience.
 
-**T04 · Help an unexpected party.** [Songs the court never heard](../ilarath.md#songs-the-court-never-heard) gives the party a potential ally whose interests differ from their own.
+| Dimension | Weight | Before /5 | Before pts | After /5 | After pts | Evidence / residual gap |
+|---|---:|---:|---:|---:|---:|---|
+| C01 Identity | 10 | 4 | 8 | 4 | 8 | Lore/atlas distinctive; local voice/water/learning, lineage/credit causally matter. Wider history/institutions not exhaustive. |
+| C02 Geography | 10 | 3 | 6 | 4 | 8 | 15 districts/17 anchors; K1–K9 local shaft, alternate service stair, loading site and distinct city anchors; meaningful visit each district. Capital interiors insufficient. |
+| C03 Grand adventure | 10 | 2 | 4 | 4 | 8 | Originally single rescue; now discovery/containment, cultural ally, vertical expedition, contingent interception, durable closure/credit. Substantial multi-session situation network if pursued, not full capital campaign. |
+| C04 Competing powers | 10 | 2 | 4 | 4 | 8 | Divergent demonstrator, workers, factor, buyer, performers, court; limited authority and independently informed responses. Wider factions and role profiles pending. |
+| C05 Agency | 10 | 3 | 6 | 4 | 8 | Early smash, main/individual release, exterior stair, rope/flight, consented recording, retreat; independent clues, no mandatory chapters. |
+| C06 Characters | 8 | 2 | 3.2 | 4 | 6.4 | Eight named roles preserved, motives/knowledge, Emrys/Calanthe/Osmeril and Eulalie social life; relationships depend on actual contact. |
+| C07 Independent portfolio | 8 | 1 | 1.6 | 3 | 4.8 | Exploration, counter-heist, personal wonder, competition; OR-IL-IA/A/B independent. Seven candidates not full capital coverage. |
+| C08 Encounters | 8 | 2 | 3.2 | 4 | 6.4 | Source-read roster options, shaft/interception geometry, light/fall/poison/retreat; full live packet, rack transport and spells pending. Not all city dungeons developed. |
+| C09 Simulation | 8 | 1 | 1.6 | 3 | 4.8 | Causal act/wait/stop conditions, informed witnesses, no preset clock; shared scheme routing and actual adjudication pending. |
+| C10 Stakes/rewards | 6 | 1 | 1.2 | 3 | 3.6 | Real safety, consent/ownership, credit, access and funding/custody card. 200 gp unsupported as payable and item effect unverified. |
+| C11 Everyday life | 6 | 3 | 3.6 | 4 | 4.8 | Distinct ordinary activities, relationships, learning, craft and quiet at mapped districts. No comprehensive calendar or played quality proof. |
+| C12 Execution | 6 | 2 | 2.4 | 3 | 3.6 | Functional scoped packet/links, actual roster/incident/custody triggers; party tuning, device effect, funding and capital-wide readiness remain. |
+| TOTAL | 100 | | 44.8 | | **74.4** | **+29.6**, incomplete campaign-setting classification. |
 
-**T05 · Oppose someone powerful.** [The answering valley](../ilarath.md#the-answering-valley) follows a public or personal choice with independent consequences.
+**HOLD.** Capital ≥90, all dimensions ≥3, C03/C05/C12 ≥4; C12 only 3, total 15.6 below threshold, T12 and applicable G2/G3 unresolved. No critical defect concealed by aggregate score. Before primarily concept, after substantially improved scoped design but incomplete capital. Not a published-module equivalence claim.
 
-**T06 · Pursue a relationship.** Calanthe gives the smaller of her matched bowls to a rescuer and teaches them to hear where a voice last rang.
+## Stress tests (hypothetical tabletop traces, no rolls or outcomes)
 
-**T07 · Take a shortcut.** Smashing the crystal releases the voices but cannot pull a listener out of a shaft.
+| Test | Prior | Revised evidence/result |
+|---|---|---|
+| T01 arrival | Partial | PASS scoped: South Gate Market lodging/porters; Lodge sketch or Quadrangle lesson independent of crisis; no sanctuary admission. |
+| T02 ignore | HOLD | PASS scoped: Seluard separate panel/client; OR-IL-IA independent scholar, conservatory; widow/competition. Aurelian acts independently on actual evidence. Whole portfolio still limited. |
+| T03 unexpected pin | HOLD | PASS scoped: Pale Tile Walk compares actual samples; Garden Pavilion written/living comparison; Basin Water Hall staff/lifting equipment. Existing atlas purpose/occupants/access plus ordinary options; no claim every unmapped building keyed. |
+| T04 unexpected ally | Partial | PASS scoped: support factor's lawful empty exhibit or voluntary copy; buyer can withdraw; Calanthe can refuse own voice, Aurelian controls only own display. No blanket faction compliance. |
+| T05 oppose power | Partial | PASS scoped: publicly challenge omitted credit or break accessible harmful device; actual property dispute and informed tutor/court responses, no automatic punishment/protection. |
+| T06 personal | Partial | PASS scoped: Emrys shadow game remembers a place; Calanthe quiet shared work; Eulalie private meal on her own terms, Osmeril independent pupil ambitions. |
+| T07 unexpected strategy | Partial | PASS scoped: exterior stair, secure rope/flight, main release instantly frees voices; Silence can prevent activation in actual area. No forced magic reply, extra boss or arbitrary ward. Unresolved spell specifics T12. |
+| T08 failed/missing clue | HOLD | PASS scoped: lose Calanthe's bowl -> tutor sketch/direct inspection; absent Emrys -> tutor/maintainer stairs; missing score -> carrier/relief; blocked floor -> ledge/rope if physically available; genuine retreat/loss allowed. |
+| T09 absence | HOLD | PASS scoped: factor must actually witness, access, carry, contact buyer; Aurelian can close, workers can rescue, predator hunts actual prey; real elapsed time and witness/courier only. Shared scheme routing pending. |
+| T10 after finale | Partial | PASS scoped: disconnected/broken crystal stays inert; later voluntary performance and independent workshops, research, competition/ordinary life; no reset. |
+| T11 ordinary route | HOLD | PASS scoped: ask Aurelian, show captive voice, stop exhibit; obvious maintained stair to rack/release. Remaining real danger is two separated niches and hanging person, 35-ft shaft/predator, actual rope and hands. If feasible shortcut resolves all, full success and no forced combat; competent NPC routine help honored. If factor already removes coupled rack, intervene or negotiate at actual location. |
+| T12 canon/mechanics | HOLD | HOLD: map has no survey, new site interiors private; 2014 statblocks directly read, no Phase Spider Web Sense/Web, darkvision and actual recovery preserved. Need actual party/level and complete tactical packet, actual injury/rope, rack weight/transport, device/spell interaction and verified funding/custody. No accepted city visit found. |
 
-**T08 · Miss a lead.** [The missing answer](../ilarath.md#the-missing-answer) supplies independent approaches; [The stone choir](../ilarath.md#the-stone-choir) gives another physical entry.
+**Repair iteration:** removed draft risk that reply unlocked release or factor battle was inevitable after successful break. Kept one clearly accessible main release and local standalone rescue; finite factor move only with informed access and actual means. Resolved inconsistent citywide water inference through bounded paired stands and one local crystal, distinct gate/college physical routes, not a secret connecting tunnel. Two alternative paths traced: direct maintainer/release + haul; Lodge/tutor then ribs/rescue individually with consensual preservation and interception only if actually relevant. Missing clue/blocked path has genuine physical fallback or partial defeat, not relocated evidence. No pre-roll or accepted action.
 
-**T09 · Leave the city.** A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice.
+## QDF and Master Review follow-up
 
-**T10 · Stay after closure.** A complete call preserves the lost music; separating the bowls returns voices to their owners. A broken crystal leaves the living listeners free to decide what they wish to sing again. The Gate of Falling Petals can open independently.
+G1 PASS scoped central narrative (U/P/Q/S): local cause, finite opposed aims, linked situations materially change knowledge/safety/possession, local closure. G2 CONDITIONAL: credible public opening/meaningful alternatives; actual contact/access/timing and resources must be verified before relevant offer. Paid terms HOLD until real 200 gp commission or supported alternative, costs/obligations/authority and date verified; honor binding offer if later found. G3 HOLD actual encounter (E1–12) and paid resolution; actual party calibration/complete profile, scene-specific spell/device interaction, rack weight/support, injury/position/cover and custody. Side concepts at honest scale G2 conditional/G3 HOLD; prior regional owners retain own gates without blanket recertification.
 
-**T11 · Take an obvious approach.** Breaking the crystal immediately stops it from taking more voices. The listeners in the galleries and the acoustician below them still need a way out. Flight or silence can solve real dangers without forcing an encore.
+**Shared follow-up only; no shared edits by this scoped review:** retain all atlas/cast IDs. 15 districts but 17 mapped landmarks far below aspirational capital depth; develop genuinely meaningful pins/interiors, not count filler. Confirm K2–K6 private placement and access before use. New unnamed factor/buyer roles and scheme prerequisites need private registry/delivery review and stable shared routing before significant recurring introduction; do not invent names or duplicate schemes here. Broaden independent capital adventures, faction/political ecology, dungeon sites and ordinary calendar. Check city register's generic four-chapter/3–5-session prose against revised network and leave shared index/cast/atlas to Master Review. Verify payer means, voluntary bowl provenance/effect and side funding. Preserve OR-IL-IA/A/B separate, no unestablished national ward, ancestry link or new political history. Next: cross-city review and actual compatible city contact, not play by editorial maintenance. No extra chat, schedule, event, resource or clock.
 
-**T12 · Run from owners.** [Running the danger](../ilarath.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+
+**Adventure receipt:** fea9ef6c8898872528304ba7dd7be53e74369cad (blob acbb088d5bbba46c1aa70ccbfd7698a96c2def57); exact adventure text read back on city-review/ilarath-20261210-001. Review commit and lease verification are external to this self-referential record.

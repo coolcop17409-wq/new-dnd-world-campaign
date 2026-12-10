@@ -1,52 +1,223 @@
+# Gorvath — final owner-extension city adventure assessment
+
+**Run CITY-CHAT-REVIEW-20261210-001 · owner extension, further iteration · 2026-12-09 Pacific / 2026-12-10 UTC · DM-only, unplayed.** Owner minimum 80, formal capital target 90. The earlier 80-point and 72.8-point reviews remain below as historical evidence, not the current version. Scope: three grand adventures, eleven independent stories, all fourteen current atlas district keys, local cast/schemes, and source-checked candidate encounter/offer packets. Not exhaustive whole-city or actual-play certification.
+
+[Primary War Games](../gorvath.md) · [The Unsworn Forge](../gorvath/second-arc.md) · [The Last Muster of the Dead God](../gorvath/third-arc.md) · [Independent portfolio](../gorvath/independent.md) · [City life](../gorvath/city-life.md) · [Encounters and funding](../gorvath/encounters.md).
+
+## Final content pins and extra evidence
+
+All six local prep owners read back on the isolated branch; publication status separately verified at write, not claimed from this file. Main adventure `58710aebc9dd21a144e96c3d8dbb49d28f3fbb7c`.
+- prep/dm-only/city-adventures/gorvath/city-life.md `494c89065db7455a6481aba078af9f39fd07d84b`
+- prep/dm-only/city-adventures/gorvath/second-arc.md `e12a4f8a4ccd93ec88845a8bae9ade564457e137`
+- prep/dm-only/city-adventures/gorvath/third-arc.md `e48e12c33fe774b89b792df2f2f5416cd8c8a389`
+- prep/dm-only/city-adventures/gorvath/independent.md `4e49dcdf147136b9e142b20a871ce985c44f5e81`
+- prep/dm-only/city-adventures/gorvath/encounters.md `4b6a2e289e904f96513ba3560806b3771d76c311`
+Rechecked political owner Iron Dominion 53b6f98da9f501f455bbefe96375e28cbb750d3a for precise Maglubiyet death, ordinary divine spell loss, divergent religious responses, limits of sanctuaries and Gruumsh's continuing supremacy. Original 14-pins atlas and cast source unchanged. Prior review records rubric/source history. Re-retrieved MM Wight p300 and Zombie p316 from pinned mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec / MM blob ea2a16def25116746411fa1de80c346444228759. These are 2014 profiles, not 2024 revisions. City-life role IDs 25, schemes 11, candidate profiles 18, portfolio I1–I11 11 entries: checked from actual text. Local internal file/heading link desk check passed. No actual spell, roll, quest, death, receipt or time invented.
+
+## Third repair: why keep developing after 80?
+
+The second repair met the minimum, but fantasy identity still rested too heavily on military supplies and a workshop. A capital ruled by the living god who killed Maglubiyet should support a substantial adventure only possible in this political/religious history. Added **The Last Muster of the Dead God**, independently of War Games and Forge, and explicitly connected historical layers to actual routes, social life and environments. It concerns a broker knowingly staging false divine speech using a real predatory undead, while genuinely different households may preserve or reject an old faith. No divine resurrection, newly named divine prize, universal goblinoid allegiance or automatic magical effect. Stop recruitment, show mundane provenance, confront/contain actual Wight, protect willing families or leave; any early win counts. Five connected situations, a five-area undercroft, separate adversary motives and capped resources, independent evidence and state changes. Added R-series mechanics and Wight/Zombie source summaries, two new local schemes, three role IDs, and individually bounded prospective funding; no initial zombies or pre-resolved victims. This is meaningful improvement toward 90, not a rating edit. C01 increases from 4 to 5 only for demonstrable integrated city identity; retain 4 elsewhere rather than claiming published-quality capital breadth.
+
+## Weighted reassessment
+
+Rating × weight / 5. Same full rubric and weights as initial review. 5 is exceptional in the evaluated dimension; all 12 separately evidenced.
+
+| Dimension | Weight | Original rating / points | First repair | Owner expansion | Final rating / points | Final evidence / limit |
+|---|---:|---:|---:|---:|---:|---|
+| C01 City identity and worldbuilding | 10 | 4 / 8.0 | 4 / 8.0 | 4 / 8.0 | 5 / 10.0 | Historical layers in city-life connect founding households, witnessed mastery, Godslaying and incorporation, divided goblinoid memories, mature grain/levy economy, guarded architecture and private trade to three actual adventure engines. Remove names: public levy games and supply blame; a captive maker's unique military fitting and witnessed mastery; a living supreme ruler slew the former god, whose ordinary clergy lost divine spells, and divided households confront an actual false muster. These cannot be moved unchanged to a generic capital. Distinctive culture, politics, religion, history, architecture, population and economy are playable in actual sites, including ordinary life. At this reviewed dimension's scope this is exceptional published-setting-quality identity, not a 5 for full city breadth or real play. |
+| C02 Geography/exploration | 10 | 2 / 4.0 | 4 / 8.0 | 4 / 8.0 | 4 / 8.0 | All 14 existing anchors have practical occupant/access and everyday activities; A–E, F1–F5, R1–R5, I-series have keyed local interiors, surface travel, exits/cover and varied discovery. R3 five-area undercroft adds distinct exploration. Not 80–150 public mapped sites. |
+| C03 Grand adventure | 10 | 2 / 4.0 | 4 / 8.0 | 4 / 8.0 | 4 / 8.0 | Three independent grand arcs with central conflicts, finite assets/antagonists, actionable progression, distinct successes and multiple credible endings. R arc adds actual historical/religious problem and dangerous dungeon, not a compulsory sequel. Depth supports sustained play, not full months-long published metropolis campaign. |
+| C04 Politics/competing powers | 10 | 3 / 6.0 | 4 / 8.0 | 4 / 8.0 | 4 / 8.0 | Eleven independent local scheme proposals: administration, crews, clan households/priests, artists, contractors, ordinary veterans and false muster broker/wight separately motivated. Authority, resources, knowledge and actual triggers bounded; no emperor or divine judgment guarantee. Shared registry integration pending. |
+| C05 Agency/branching | 10 | 3 / 6.0 | 4 / 8.0 | 4 / 8.0 | 4 / 8.0 | Three grand routes each preserve early prevention, unexpected alliances, refusal, different objectives, losses and independent clues. R3 direct witness or credible officer warning can end attack without a theology trial; false belief is not forced. I1 magic shortcut and I5 physical solution still work. No compulsory fight or replacement threat. |
+| C06 NPCs/relationships | 8 | 2 / 3.2 | 4 / 6.4 | 4 / 6.4 | 4 / 6.4 | 25 local roles, including existing five named cast, established unnamed roles, new local names and three R roles; desires, boundaries, knowledge, links and ordinary experiences. No invented player relationship; full registry/history follow-up. |
+| C07 Independent adventures | 8 | 2 / 3.2 | 3 / 4.8 | 4 / 6.4 | 4 / 6.4 | Eleven independent stories, nine substantial, one short, one medium. Preserves four original concepts, adds seven independent causes and fully keyed play; competition, heist, undead, elemental, ecological, water and road threats. No filler quota. Broader capital portfolio remains sparse. |
+| C08 Encounters/dungeons | 8 | 2 / 3.2 | 3 / 4.8 | 4 / 6.4 | 4 / 6.4 | 18 source-checked 2014-family candidate profiles (16 prior plus Wight and Zombie); actual MM/MTF/VGM comparisons and PHB/DMG/spell pins, finite roster options and environmental fixtures. R3 positions and source life-drain timer; actual party-specific G3 before clue. No fabricated live encounter. |
+| C09 Living world | 8 | 2 / 3.2 | 3 / 4.8 | 4 / 6.4 | 4 / 6.4 | Eleven local scheme designs have finite means, opportunity, actual stop/failure and news conditions; independent third arc and wight motives add real time-dependent danger without precreating undead. Six conditional gatherings and life/business. No accepted time advancement or global scheme registration. |
+| C10 Stakes/rewards | 6 | 2 / 2.4 | 3 / 3.6 | 4 / 4.8 | 4 / 4.8 | Bounded productive-income models and obligations, personal versus public money, actual consent/custody, separate earned outcomes, original 275 conditional only. Third arc adds Sarn/Ilsa independent contributions (24 and 2 free, max15+2 if real); pledge restitution remains owners'. Unknown funds hold specific paid work, not evidence of paid offer. |
+| C11 Immersion/everyday life | 6 | 3 / 3.6 | 4 / 4.8 | 4 / 4.8 | 4 / 4.8 | All districts have reasons to visit when no quest, social life in six gatherings; divided family histories, fair craft trials, bake/cook, river and stable life; ordinary belief not a crime or compulsory hook. Not exhaustive civic calendar. |
+| C12 DM execution | 6 | 2 / 2.4 | 3 / 3.6 | 4 / 4.8 | 4 / 4.8 | Main routes to six local owners incl. full candidate mechanics, actor/site keys, finite rosters, hazards, budgets, alternative routes, gates and source pins. Actual attendance/knowledge/terms still required. Cross-links checked, no full actual simulation or capital cert. |
+| Total | 100 | **49.2** | **72.8** | **80.0** | **82.0** | |
+
+**82.0/100 scoped editorial assessment; minimum achieved, capital goal 90 not achieved.** Classification developed but requires improvement (75–84.9). No certification: formal capital threshold unmet; actual G3, unknown funding/authority and shared registry/complete archive checks remain. Do not inflate any remaining dimension merely to reach 90.
+
+## T01–T12 final stress review (hypothetical; no actual play)
+
+| Test | Concrete evidence and result |
+|---|---|
+| T01 | PASS: ordinary bread, repair, travel, voluntary song or training; no automatic recruitment/danger. |
+| T02 | PASS: choose I5/I9, or either independent grand arc; S1/S2/S10/S11 have independent actual prerequisites and can fail without V. |
+| T03 | PASS scoped: Crown Enclosure public approach vs separate delivery, Potmarket leased room vs public stall; R3 undercroft separately leased local site, no distant tunnel. All 14 existing anchors keyed. |
+| T04 | PASS: support Kharzug's narrow safety inspection, Roka's contract, Uthra's voluntary witness or reciter's private remembrance; none must support broad politics. Real authority and resources. |
+| T05 | PASS design: actual wrong arrest or violent hired guard can be opposed; an officer may act competently on evidence. No automatic garrison-wide enemy, magical divine verdict or immunity. G3 before real conflict. |
+| T06 | PASS: bake, compete, learn song, join household by invitation, refuse a political demand. Genuine relationships and different family history; no forced affiliation. |
+| T07 | PASS: seize animal or both drums/cancel; remove F2 load, secure plate or avoid construct; R1 convince actual intended attendees not to go or warn competent officer, R3 open curtain/contain creature; I1 Remove Curse direct. No replacement villain, fake wave or required boss. |
+| T08 | PASS: lost athlete → A handler/C fitter, danger can be stopped without proving guilt. F3 locked → F2 support or F1 supervisor/Tovin. R2 banner lost/collector unavailable → R1 actual invitation or R3 direct view/helper; specific divine claim may remain unresolved while actual people safe. |
+| T09 | PASS hypothetical: months away, actual test/transfer/invitation/booking and information triggers only. R broker cannot gather absent listeners; Wight needs actual victim, 24h rise only after source-qualified actual death and body; no auto undead from real-time passage. News actual witness. |
+| T10 | PASS: all three arcs can end independently, no revival; eleven other stories and ordinary life remain. |
+| T11 | PASS scoped: observed hazard → competent officer may solve, no routine approval quest. F2 staff removes load if warned; only real outstanding objective remains. R1 credible security solves if informed/able; if not, party chooses direct observation/containment, protection, warning or withdrawal; no required debate or sacrifice. I5 actual drain alternative and I1 cure honored. |
+| T12 | PASS at reviewed prep/source scope: canon, actual 2014 source and local site/economy checks, 18 finite candidates, no arbitrary creature replacement. HOLD for actual party/G3, specific unpaid/unknown offers, complete archive and whole-city certification; shared registry integration pending. |
+
+R two viable traces: R1 invitation → willing guest/direct R3 sightline or credible officer prevention → actual closure; R2 mundane banner provenance → observed annex access/R3 → protect specific families if actual evidence/authority/interest. A lost witness or closed door leaves direct inspection, credible warning, alternative rear exit, or withdrawal; no invented replacement confession. Broker and creature independent; early kill of one never spawns another. Wight sunlight disadvantage only; no damage from ordinary light, no movement through walls. Life Drain DC13 Con reduces max HP until qualifying long rest, death at max0, humanoid slain by this attack alone rises after24h if no restoration/body destruction; zero initial zombies, cap12, actual evidence/time/custody. Source Zombie Undead Fortitude DC5+damage, no save if radiant/critical. R funding arithmetic Sarn 108−28−14−30−12=24, max15; Ilsa48−24−4−16−2=2, max2; 17 only if both actual available and consent. No double pledge, no assumed money.
+
+## Gating and coordination
+
+G1 and G2 scoped narrative/ordinary routes/alternatives PASS desk for reviewed arcs and portfolio; verify actual eligibility, NPC knowledge, time and funds before offer. G3 prepared candidate source/environment and mechanics, **HOLD activation until actual attending party, real resources, exact chosen roster/position, conditions and actual authority/funds pre-reveal.** Unknown payer holds specific paid offer. No completed gameplay. No 90+ city certification or claim every city site/archived event checked. Master Review should reconcile the exact local IDs and source pins with existing shared cast/index/scheme/catalogue owners and public atlas enrichment if appropriate, never reveal private keys or duplicate actual state. Current shared register may lag; no rewriting concurrent shared records. If main writer is busy, retain verified branch rather than override active lease. Additional meaningful capital development remains: more fully developed public locations, independent arcs and deeper institutional histories/actual delivery checks; not padded counts or automatic new Godslaying mechanics.
+
+---
+
+## Historical owner-expansion assessment at 80.0 (superseded by current 82.0, retained as evidence)
+
+# Gorvath — owner-directed expanded grand city adventure review
+
+**Run ID CITY-CHAT-REVIEW-20261210-001 · owner extension (80 minimum, 90 goal) · 2026-12-09 Pacific / 2026-12-10 UTC · DM-only, unplayed.** Current decision supersedes the first-pass readiness/score below; preserve that earlier assessment as history. **Tier: capital (90/100 certification threshold). Scope:** reviewed Gorvath adventure system, including two grand arcs, eleven independent stories, all 14 current atlas districts, local cast, conditional schemes, encounter and funding candidate packets; **not** every historical original, every imaginable city site, real execution/party or whole-capital certification.
+
+[The Beast Under the War Games](../gorvath.md) · [The Unsworn Forge](../gorvath/second-arc.md) · [Independent portfolio](../gorvath/independent.md) · [City life/cast/schemes](../gorvath/city-life.md) · [Encounter/funding packets](../gorvath/encounters.md).
+
+## Current source and owning-file pins
+
+Earlier source pins and scope limits retained in history below. On owner extension re-read branch draft, main existing owners, current city rubric (same blob 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3), original and current city register, atlas (888632db9aa867acf8f887730567a3edd9f8548e), cast (40d766de4249277d5d6f37c9d0e3229ad82ab44e), naming guide b24d0e977e6bb964b1fd0328cefb4fdcb42c258b and current economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48. Main adventure/review originally 00b37538f62ddae8b2ebedbc7c4f3d09c2dd6eaf / acb6b638289ccd6a89fda9d6780d25226b6399cc; prior draft branch blobs 2dac3d893aa463c491ec06a554aaebdf28658020 / dde974b3d6173889a4008f6f20c209dc235bb426. No prior confirmed accepted Gorvath play found in scoped scans; full archive completeness not established.
+
+Current proposed owner content blobs (verified readback on isolated draft branch; final publication status must be separately checked, not inferred from this text):
+- main adventure `7814810d3ee28cdb2f7caf7aa8e470604be705f1`
+- city life/cast/schemes `e0bdcbd82831c199e120c0d7d0873b7ab3f0ff57`
+- second arc `e12a4f8a4ccd93ec88845a8bae9ade564457e137`
+- independent portfolio `4e49dcdf147136b9e142b20a871ce985c44f5e81`
+- encounter/funding packet `411c0b11bf952097cd38e26f73c0ff6b5239485c`
+
+New source verification: actual full pinned bestiary MM blob ea2a16def25116746411fa1de80c346444228759, MTF acfdc49a791dda52bbc4907e66aae370406f6f94, VGM 096692c78697e6eb42fa2133565afca0a2a40baf; source commit 01b77a4f43acd1de2822250d1046f1a4d83334ec. PHB core 4652b6b159ccc19dc665d8e27137178bb23b7d3a, DMG 3677ede9c7db3f7718f954501a850f8fc30a08e4, spells PHB 7e4ab1fb6e2961ed5d52cca76866b96946cf54b7. The encounter owner records actual keyed profiles, source pages, relevant spells, comparison of rejected supplement candidates, selected weighted rest and local fixture rulings. No 2024 rules, actual dice, fictitious healing or unverified stat claims.
+
+## Iterative repair, not rating changes
+
+First pass 49.2→72.8 fixed central causality, geography, choices and knowledge. Owner extension specifically targeted C07/C08/C09/C10/C12. Rather than increase those ratings on the same material:
+1. Added a second campaign-scale arc with actual physical objectives, finite assets, opposition and political consequences. The Unsworn Forge is separate from Urshak: the master plate, living construct, loaded trial and Tovin's own wishes create different experiences. More than a rescue chain; actual safety, ownership, voluntary autonomy and contract are separable. Early cancellation/resolution remains full success.
+2. Turned four previous side concepts into keyed, mechanically grounded adventures with real endpoints; added seven separate stories, including environment, exploration, investigation, heist, elemental containment, skill rivalry and road threat. No repeated fetch/approval sequence. I4 explicitly short; I10 fair noncombat; no compelled quest. Total 11. No inflated count-only certification.
+3. Added all 14 current atlas district packets, 22 distinct local roles, nine local faction/actor schemes and six conditional gatherings. Ties and limits belong in local private preparation, not invented accepted contacts or new public pins. Real elapsed time and actual information govern world actions. Broader registry/cast/index routing is Master Review's shared dependency.
+4. Added exact candidate sets and tactical positions/alarms/exits for main A–E, F and I1–I11; 16 selected profile summaries backed by actual retrieved source keys, plus core 2014 rule checks, prepared local DCs and hazards, observable telegraphs, and real rest rules. I1 cursed attachment has two real ends (Remove Curse or accessible catches); I3 directional property fixed 30-ft limit and unobstructed line; I4 song commands a finite ceremonial routine, not blanket anti-magic. Correct source crawler poison duration/repeated saves; water weird invisible immersed and bound, not all river; Stone Defender immunity and reaction; smoke actually obscures vision. Source-specific effects are predeclared, not adjudication changes in play.
+5. Added bottom-up funding design using adopted wages for unintroduced original/local roles, and explicitly held unknown funds. Replaced unsupported numeric quote with a bounded proposed alternative while preserving 275 if actually affordable or previously promised; no money created by forecast. Six possible sponsors/beneficiaries have finite proposed liquidity and authority, milestone/cap and single-pool rules. No claimed actual paid offer.
+6. Regression found two small defects during integration: ordinary instrument delivery must use separate cart from sole animal wagon; hazard labels must not collide with handler H1/H2. Repaired both. Added independent workshop fitter route to frame-up intent so a specific absent witness doesn't lock progress. Clarified I3 knife limit, computed actor/portfolio counts, checked internal file/anchor links. No invented new faction canon or fictional result.
+
+## Weighted three-stage review
+
+Rating × weight / 5; integer quality ratings. 5 requires exceptional published-quality evidence, not merely good writing or multiple added files. All scores scoped to the reviewed adventure-support system; whole-city certification withheld.
+
+| Dimension | Weight | Original rating / points | First repair rating / points | Current rating / points | Concrete current evidence and remaining limit |
+|---|---:|---:|---:|---:|---|
+| C01 City identity/worldbuilding | 10 | 4 / 8.0 | 4 / 8.0 | 4 / 8.0 | Retains established Iron Dominion hierarchy, founding-clan strands, multiethnic households, selective divine support; city-life shows commerce vs requisition vs enslaved work; both plots embody witnessed mastery and coercive supply rather than generic villain. No new sovereign or named divine prize. 4 retained; not enough city-specific history/archaeology for 5. |
+| C02 Geography and explorable locations | 10 | 2 / 4.0 | 4 / 8.0 | 4 / 8.0 | All 14 existing atlas anchor IDs keyed with usable public and private subareas, occupants and access. Forge F1–F5 includes 100-by-60-ft annex with alternate entry, elevations and two exits; I2/I5/I6/I7/I9/I11 concrete dungeons/locations. No invented surveyed distances. 4 retained; public atlas only 14 locations, many proposed interiors; no claim 80–150 mapped pins. |
+| C03 Grand adventure | 10 | 2 / 4.0 | 4 / 8.0 | 4 / 8.0 | Second independent grand adventure The Unsworn Forge: genuine struggle over unique master pattern, worker autonomy, sabotage, industrial dungeon, actual ownership/contract consequences. A–E and F1–F5 separate assets, viable multiple routes, finite antagonists and closures; independent activities support long stay. 4 retained; two developed arcs, not equivalent to months of a full published metropolis campaign. |
+| C04 Politics and competing powers | 10 | 3 / 6.0 | 4 / 8.0 | 4 / 8.0 | City-life nine distinct scheme proposals and ${actorCount} roles, separate supply administration, clan patronage, priestly witnesses, contractor/free masters, levy/subject crews, traders and veteran interests. F resolves particular control, not general emancipation; authority limits explicit. 4 retained; no global ruling-house profile or shared scheme registry integration verified. |
+| C05 Agency and branching | 10 | 3 / 6.0 | 4 / 8.0 | 4 / 8.0 | Additional C fitter as independent direct frame-up evidence; A+B+C can converge or end early; F1/2/3/4 alternate objectives and worker choice, I1 Remove Curse or catches, I5 drain or contain, I10 voluntary fair competition. No replacement wave; all eleven local endings tested. 4 retained; high agency, no exceptional whole-city actual play evidence. |
+| C06 NPCs and relationships | 8 | 2 / 3.2 | 4 / 6.4 | 4 / 6.4 | ${actorCount} local actor IDs/profiles incl. existing five names, athlete/commander/other old roles and 13 new named preparation roles. Directional ties, wants, means, refusals, culture, continuing social activity and independent choices; local identities not automatically registered/known. 4 retained; shared recurring registry, appearance and broader actual relationship history remain master follow-up. |
+| C07 Independent adventure portfolio | 8 | 2 / 3.2 | 3 / 4.8 | 4 / 6.4 | Eleven independent adventures, nine substantial plus I10 medium fair competition and I4 short emergency; all separate causes, keyed approaches, obstacles and closure. Four prior titles repaired, seven added. Tactical, mystery, elemental containment, theft/heist, memorial, roads/sluice, and normal life; not one conspiracy. Raised 3→4: enough diverse playable situations for reviewed city campaign support, below capital 15–25 target and 5. |
+| C08 Encounter and dungeon design | 8 | 2 / 3.2 | 3 / 4.8 | 4 / 6.4 | Retrieved 16 chosen 2014-family compact stat profiles from pinned MM/MTF; considered VGM/MTF alternatives; PHB/DMG/spells verified. A–E shared asset roster, F annex, I1–I11 fixed candidates, actual terrain/senses, local DC/hazard/object rules, early success, alarms, retreat, source-specific magic and severity examples. No new combat rule outside scoped prepared fixtures. Raised 3→4; actual party/positions/full exact source at reveal mandatory, not completed encounter. |
+| C09 Living world and simulation | 8 | 2 / 3.2 | 3 / 4.8 | 4 / 6.4 | Nine distinct local schemes with finite means, eligibility, stall/stop, credible communication; two central arcs and side causes persist independently. Six conditional cultural gatherings, actual business/workdays and no automatic game time. Actual absence traced below. Raised 3→4; no fictional time advanced or global scheme registration claimed. |
+| C10 Stakes, rewards and consequences | 6 | 2 / 2.4 | 3 / 3.6 | 4 / 4.8 | Bottom-up prospective funding cards for unintroduced commander, Roka, Kessa/Orm, Miru, Hazan, champion: gross minus labor, costs, obligations, shared pools and caps/milestones. Prior 275 remains conditional; 60 alternative only if actual personal funds and consent. Freeing a person/recognition/access and return of rightful assets are distinct meaningful results; no invented accepted payments. Raised 3→4 at design scope; unknown storekeeper/other patron or actual available balance holds specific paid offers. No 5 or funded-ledger claim. |
+| C11 Immersion and everyday life | 6 | 3 / 3.6 | 4 / 4.8 | 4 / 4.8 | Fourteen districts with reasons to visit, six culturally grounded gatherings and ongoing voluntary relationships, craft rivalry, remembrance, food, travel and independent trade. None forced to become quest. 4 retained; longer civic calendar/other establishments remain sparse. |
+| C12 DM execution readiness | 6 | 2 / 2.4 | 3 / 3.6 | 4 / 4.8 | Primary owner links concise city, F and I packets; stat and hazard pins, exact candidate sets, independent evidence, clear asset identity, funding, pre-reveal actual-party checklist; no dangling internal links in scoped script check. Live gates explicit; ordinary safe social scenes executable without full city load. Raised 3→4 at scoped candidate-prepared level; no blanket live G3 PASS, actual party and payer required. |
+| Total | 100 | **49.2** | **72.8** | **80.0** | |
+
+**Current scoped result 80.0/100. Owner minimum 80 reached; capital goal 90 not reached.** Classification developed but requires improvement (75–84.9). No 5s awarded: no published-book-equivalent breadth, survey or performance evidence. C03/C05/C12=4; every dimension >=3. 90 remains the formal capital threshold; no readiness certification. This is a real quality change, not an attempt to manipulate weights. A city of 14 public pins, 22 local actor roles and nine private scheme designs, two grand arcs and eleven independent stories is substantially more useful than initial outline but not exhaustive capital-scale coverage.
+
+## Re-run T01–T12: concrete traces, not actual gameplay
+
+| Test | Trace after second repair | Status |
+|---|---|---|
+| T01 arrive without job | Buy flatbread at Seven Ovens, train at Drill Square, arrange stable or trade/repair; no danger automatically injected. At First Hearths attend invited remembrance or decline. | PASS scoped |
+| T02 ignore main | Start I5 from Kessa's genuine berth problem or I9 Miru's lost moulds; causes separate. Urshak needs actual assets/clock; Vargan seeks his own pattern independently. | PASS design |
+| T03 unexpected atlas choice | Choose Crown Enclosure: public queue and separate delivery vestibule with actual access; Bond Yards: public gate vs transfer shed, no universal permission. Potmarket: market/leased loft, private access; no secret through-city tunnels. All 14 anchors keyed. | PASS scoped; actual unpublished interiors not public coordinates |
+| T04 unexpected alliance | Support Kharzug and clan witness for specific crew instead of resisting state; Roka may seek patronage while Tovin refuses dangerous escape; Vargan may bargain to return plate. Officers' authority bounded. | PASS design |
+| T05 oppose powerful faction | Challenge a false arrest by actual officers, or protect transfer against Vargan's hired detail; only informed authorized guards act, no automatic balanced fight with empire. Seek actual alternative officer or leave. | PASS design; live G3 before combat |
+| T06 personal life | Gromek and Morgut cook rivalry; Sarn mentors if wanted; Naza hears family memories, Ilsa can disagree; Miru/Daren cooperate or compete. Six conditional gatherings, no forced romance or help. | PASS design |
+| T07 unexpected method | Use Silence: suppress audible cue but not automatically solid ground vibrations; directly take animal or cancel, both drums destroyed still no staged attack. I1 Remove Curse ends attachment without smith quest; F2 remove load and cancel, F3 plate bypass rather than immune boss. I5 drain from dry side only if outlet actually clears. | PASS design; genuine mechanics and conditions respected |
+| T08 missing clue | Athlete refuses, drummer missing: C fitter's actual heard intent plus pen/fit evidence, warn E without trial. F3 blocked: F2 actual altered support, Sarn or F1 supervisor/Tovin. I6 dealer absent: independent witness or niche evidence, stop undead without badge. | PASS design; unresolved specific guilt valid |
+| T09 absence | Three months can allow S1 test/transfer only with actual games, S2 trial/order only with actual resources; S3 independent bid, S4 voyage only paid booking, S5 remembrance only invite, others own prerequisites; completion/failure/withdrawal possible. News via actual carrier, official, craftworker, relative, not schedule. | PASS hypothetical; no simulated time, no shared scheme record updated |
+| T10 after closure | Stop games early; Forge may happen or not by independent trigger. If both closed, I1–I11 and normal jobs, skills and relationships remain; no revived antagonist or forced sequel. | PASS design |
+| T11 ordinary route | A report observed hazard, officer can inspect/cancel; if solved, complete, don't invent escalation. If not, choose actual pen, workshop or evacuation. F2 credible warning staff removes load, may suspend contract; only actual outstanding plate/worker objective remains, optional; no approval loop. I5 real jam + bound predator/flow uncertainty; if physical safe solution works, end. I1 direct magic works. I10 intentionally short noncombat skill contest. | PASS scoped; competent shortcuts honored |
+| T12 canon/mechanics | Read original lore, map, cast and prior play scans; checked MM/MTF/VGM, PHB/DMG, spell and economy source; fixed finite candidate rosters/fixtures, source and hazard arithmetic, rest/homebrew; no moved goalposts. Actual party/roster/clock/funds, full archive history and shared cast/scheme routing still unverified. Mounted combat in I7 only if actual mount profile verified; walking route complete. | PASS scoped design source check; actual G3/unknown paid offers and whole-city T12 HOLD |
+
+### Additional practical regression checks
+
+- **Central two routes plus failure.** A secure animal/wagon → no staged attack; C reserve instrument only if needed, B/D evidence/crew optional. B athlete or C fitter → credible warning → actual cancellation if officer agrees; party may choose protect crews without combat. Failed boat/closed hatch → inspection, B/C or retreat. Killing Urshak early ends his plan, surviving existing threat not magically pacified; no new villain.
+- **Forge two routes plus failure.** F2 warn and remove load, stop saboteur and preserve safe demonstration; if seizure still active, choose F3/F4 or F1, not obligatory. F1 voluntary Tovin choice, real destination or F3 pattern, F4 optional pursuit, F2 warning. Lost witness/locked access: actual physical support or officer inspection, failure costs time, not mandatory third scene. If Vargan dead, fixed construct guarding plate remains only if actually present; no revenge spawn. Tovin refuses: no rescue forced, other objectives valid.
+- **Source interactions.** Crawler paralysis one minute, repeated Con saves, no indefinite incapacitation; ending relevant poison ends linked paralysis. Smoke obscuration not ordinary darkness. Stone Defender Intercept Attack for another within 5 ft, not itself, nonmagical weapon immunity telegraphed; actual magic or alternate path. A 25-ft gallery isn't an invulnerability zone; no burrowing through stone; use actual jump/movement. Defined fixture hazards applied to all in zone. Verified profile set and prepared candidate roster, not a roll or claim of balanced actual party.
+- **Funding regression.** Commander model 576−360−90−36=90, design 60 <=90; Roka 192−48−28.8−22−36−12=45.2, 30 <=45.2; Kessa 108−48−18−18=24, 18<=24; Miru 72−20−6−24−6=16, 12<=16; Hazan 80−26−12−24−6=12, shared maximum10; champion 24−18=6. No double pledging, no unverified imperial account. Any actual terms or source evidence override models; no accepted 275 reduced. These are unplayed design budgets not recovered cash.
+- **Regression on content owners.** Four original names retained exactly, one main beast/two drums, one Forge guard assembly/one unique plate, all alternate foes finite, no duplicate body or scene replays. Actual named cast and public atlas IDs unchanged; proposed local actor IDs retained for shared routing. Branch readback and source pins used, local links checked. No tests of actual campaign combat, no invented events.
+
+## Current gates / Master Review coordination
+
+G1 scoped main/second/portfolio narrative and progression PASS desk. G2 natural entry, two real routes/failed path, obvious-route agency, bounded funding designs and closure PASS scoped; paid work HOLD wherever actual funds, authorization or exact terms unknown, and actual eligibility/time/access must be verified. G3 candidate-source and environment packets substantially complete at design scope, **HOLD actual consequential activation** until actual attending party and pre-reveal roster/positions/resource/knowledge/authority/payer verified. Do not certify a city simply because the score reached 80. The 90 goal remains unmet.
+
+Master Review: integrate only the verified Gorvath files and current score/pins into shared city index, city cast and eligible private scheme/catalogue after reconciling actual IDs/owner evidence; the 22 local IDs are private proposals, not known contacts, do not duplicate existing cast or create an alternative state owner. Public atlas and political files unchanged; route genuinely needed public site depth and additional original arcs through their owners, no spoiler publication. More capital-scale history, many more meaningful public places and recurring social/political actors, developed institution-specific arc horizons and validated actual party/offer/continuity would be needed for 90+. No new jobs, no actual accepted world event, no change to campaign pause. Guarded main writes only under idle cooperative lease; if occupied retain exact verified branch and report publication blocker rather than overwrite concurrent work.
+
+---
+
+## Historical first-pass review (superseded where changed by owner extension)
+
 # Gorvath · editorial review
 
-[The Beast Under the War Games](../gorvath.md) · [City map](../../../../content/city-maps/gorvath.json)
+**Run ID:** CITY-CHAT-REVIEW-20261210-001. Review 2026-12-09 Pacific / 2026-12-10 UTC. DM-only, unplayed. [Adventure](../gorvath.md) · [Map](../../../../content/city-maps/gorvath.json). Scope: existing adventure, four alternatives and related city owners, not full capital. Capital threshold 90. Prior worksheet claimed 90.8; no self-certification carried forward.
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Sources / revisions
 
-**Why here.** The Dominion can make levied crews perform at the same games where it plans to scapegoat them. A crowd that cheers a rescue might also cheer the wrong arrest.
+- README.md 3119692103b9c88557e82b32344efbb16d8890f2 → AGENTS.md 4272faf801f42cb50e9aa60d861e6f10a2b16f81 → continuity/readme.md 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (initial, writer refreshed); migration/ONGOING_UPDATE_PROTOCOL.md ad28a10d83c8c075e583d6a63c55cfbbb3628a5e; activation ca16b9b63106b44025d193e69fac1b9e24363663.
+- Full city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9 applicable principles, substantial/ordinary route, story/encounter, funding, gates and city provisions; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; city register f2ef73577f08af68f3a2429cb93e323be0e96274, party procedure and design sources.
+- Original adventure 00b37538f62ddae8b2ebedbc7c4f3d09c2dd6eaf; original review acb6b638289ccd6a89fda9d6780d25226b6399cc. Iron Dominion 53b6f98da9f501f455bbefe96375e28cbb750d3a; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d. Gruumsh supreme, unnamed mortal emperor, clans/levy/multiethnic population and grain. No emperor name, divine prize or universal authority invented.
+- City map 888632db9aa867acf8f887730567a3edd9f8548e, all 14 districts/14 locations; atlas index 03da488bf18e29b392ab2922abe02ed13bb21082; assets/README a997fd2ec4fc9eacee342005f56830c1c29ee39d. No surveyed scale; interior dimensions private proposed dressing.
+- City cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e: Kharzug Tamarok, Bolgar Urdak (levied bargeman, no clan inference), Gromek Ursuk, Morgut, Urshak. Scoped text scans in NPC registry faf9f4c415acf79ae5cce24270fd16a7507a9165, NPC register 7fdae53bef6be21709926b1f447b8f20feef6229, schemes ddf1c451d51b3adcfea254a565337a8bf6c0207b, quests f9b16d7e6143408552355c88eaaf9c51d75ac685, session log 8ac90b706b183f8e11534511c743e763695e7bf9 and live current.json 93cc728a85407c96ed2e9781b33f2cde1c2d4972 found no pertinent Gorvath/cast/war-games accepted play. Connector search returned no results even for known file, not exhaustive archives. Register explicitly calls material unplayed. Recheck if earlier accepted evidence surfaces.
+- DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335, combat/recovery c6706c269f072229f383be39a61cf5244322a70a, selected 2014 base cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d, weighted resting e67808b043a47637a4344695f5e3c190d5bb0a0962. Actually retrieved MM Bulette p34 and Veteran p350 at mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, blob ea2a16def25116746411fa1de80c346444228759. No full source verification other monsters/magic, exact party or economic funds; G3 HOLD. Grain Into Gold method as adopted QDF-1, no invented accounts.
 
-**Natural session breaks.** The test beneath the grain yard; the athlete’s qualifying bout; a counter-salute or public challenge.
+## Specific gaps repaired
 
-**Shortest route.** Destroying the drums prevents the attack. A living witness decides whether to speak.
+1. “The same three beats lift a paving slab ... on the Bakers’ Green” implies impossible remote physical linkage from separated reserve. Visible wagon/bracket replaces remote tremor; one creature in one site. Foundry is fitting site.
+2. “Let Bolgar carry the party underneath by barge” lacks actual water route. Landing and local stairs now physically connected, no tunnel through rock.
+3. “The vibration comes before the drummer lifts his hands” contradicts cue, prescribed fall and teammate release gate unexplained. Honest optional bout, private witness and independent sources; teammates choose.
+4. Both drums had no transport/handling constraints. Single beast, two instruments, pen, actual wagon, finite accomplices, timing and stops. Seize both or animal, credible cancellation, interception; no new wave. Loose animal still danger.
+5. Prestige alone doesn't explain assassination payoff. Prospective transport concession/patronage and scapegoats; actual bounded military, clan, priest and crew authority, no compulsory legal chase or duel.
+6. Unsupported 275 gp from games stake preserved as conditional proposed amount, funding card before offering. Separate lives, culpability, evidence and actual reprisals. No reduced earned pay for shortcut.
+7. Four independent concepts now have separate causes, keyed sites, intermediate wins and finite endpoints. Private new explanations and motives are unplayed editorial proposals, not accepted facts. Side mechanical gaps explicit. Clear readable cause/choice language, no compulsory bureaucratic scenes.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** The Dominion can make levied crews perform at the same games where it plans to scapegoat them. A crowd that cheers a rescue might also cheer the wrong arrest. |
-| C02 | 5 | **Geography and explorable locations.** The Bakers' Green · Eastern Grain Rounds · Barge Factors' Court · Court of Witnessed Oaths |
-| C03 | 4 | **Grand adventure.** Stop the attack at the war games and give the river crews a chance to expose the frame-up. |
-| C04 | 5 | **Politics and competing powers.** [A fighter’s price](../gorvath.md#a-fighters-price) |
-| C05 | 5 | **Player agency and branching design.** Destroying the drums prevents the attack. A living witness decides whether to speak. |
-| C06 | 4 | **NPCs and relationships.** Gromek Ursuk, Bolgar Urdak. [The night the sand moved](../gorvath.md#the-night-the-sand-moved) |
-| C07 | 4 | **Independent adventure portfolio.** Bronze Faces, The Hungry Granary, Morgut’s Knife, The Stone Wrestlers. |
-| C08 | 5 | **Encounter and dungeon design.** The drum gallery overlooks soft sand from 25 feet above. The burrower follows vibration under the sand; the stone terraces give the rescuers a clear route that the beast cannot easily follow. |
-| C09 | 4 | **Living world and simulation.** At the opening salute, if Urshak still has a drummer within reach of the sand, the beast charges toward the vibration. Clearing the stand denies him his intended victims. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../gorvath.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../gorvath.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../gorvath.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Weighted assessment
 
-## Stress tests
+Rating × weight / 5. Integer rubric ratings; no 5 without published-quality evidence. Same public lore/atlas both sides; scoped adventure-support scores not verified full city.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at The Bakers' Green.
+| Dimension | Weight | Before rating / pts | After rating / pts | Before evidence | After evidence / limits |
+|---|---:|---:|---:|---|---|
+| C01 Identity | 10 | 4 / 8.0 | 4 / 8.0 | Distinct levy/games, thin patronage motive | Supply/clan witness/coercion cause plot |
+| C02 Exploration | 10 | 2 / 4.0 | 4 / 8.0 | Named pins, no routes; remote tremor/boat through earth | Five keyed local situations and real access; 14 public pins only |
+| C03 Grand adventure | 10 | 2 / 4.0 | 4 / 8.0 | One attack across four scenes | Pen prevention, competition, foundry seizure, crew defense, optional arena |
+| C04 Powers | 10 | 3 / 6.0 | 4 / 8.0 | Single villain/commander, unclear authority | Administration, clan, priest, crews, athletes with motives/limits |
+| C05 Agency | 10 | 3 / 6.0 | 4 / 8.0 | Two drums shortcut but prescribed fall/witness gate | Independent evidence, cancellation, physical seizure, retreat and early closure |
+| C06 NPCs | 8 | 2 / 3.2 | 4 / 6.4 | Good mannerisms, scant knowledge/means | Five cast names preserved, unnamed roles, individual boundaries/social options |
+| C07 Portfolio | 8 | 2 / 3.2 | 3 / 4.8 | Four one-gimmick blurbs | Four independent causes, routes and endpoints; side HOLDs and limited capital breadth |
+| C08 Encounters | 8 | 2 / 3.2 | 3 / 4.8 | Two monster links, one gallery, no physical transfer | Keyed terrain/positions/objectives, actual candidate stats; finite roster/hazard still HOLD |
+| C09 Simulation | 8 | 2 / 3.2 | 3 / 4.8 | One opening trigger | Causal prerequisites, stop conditions, independent actions/news; no whole-city scheme validation |
+| C10 Stakes/reward | 6 | 2 / 2.4 | 3 / 3.6 | Unfunded 275 gp and automatic clearing | Separate consequences, conditional funding card, no promised cash |
+| C11 Everyday life | 6 | 3 / 3.6 | 4 / 4.8 | One meal and workshop plus atlas | Meals, practice, poetry, mourning, markets and repairs; ordinary choice |
+| C12 Execution | 6 | 2 / 2.4 | 3 / 3.6 | Generic balance note, no execution packet | Usable network/roles/clock/source pins; G3 and offer still HOLD |
+| Total | 100 | **49.2** | **72.8** | | |
 
-**T02 · Ignore the principal story.** Open [Bronze Faces](../gorvath.md#bronze-faces) on its own. At the opening salute, if Urshak still has a drummer within reach of the sand, the beast charges toward the vibration. Clearing the stand denies him his intended victims.
+Below 60 before, revised 72.8/100 incomplete city setting; 90 capital threshold unmet, C12=3 not 4, C03/C05=4 at scoped design level, all after >=3. No certification. Capital planning targets 80–150 meaningful atlas sites, 50–100 recurring NPCs, 2–4 grand adventures, 15–25 substantial alternatives, 10–20 tactical sites are not quotas; 14 pins, five named cast rows, one main and four alternatives do not demonstrate full depth.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../gorvath.md#life-between-adventures).
+## T01–T12 desk tests (no actual events)
 
-**T04 · Help an unexpected party.** [A fighter’s price](../gorvath.md#a-fighters-price) gives the party a potential ally whose interests differ from their own.
+| Test | Example | Status |
+|---|---|---|
+| T01 Arrival | Buy bread, talk to Gromek, attend remembrance; wagon only if there. | PASS scoped |
+| T02 Ignore main | Independent helmet/crawlers; Urshak proceeds only if actual prerequisites. | PASS narrative; alternative G3 HOLD |
+| T03 Unexpected place | Coppers' Lane repair, North Road Stables departure, Work Court actual guard authority. | PASS sampled, not all interiors |
+| T04 Unexpected alliance | Kharzug inspection despite crew fear, clan/priest witness; neither can emancipate whole populace. | PASS scoped |
+| T05 Powerful enemy | Shield crew from actual wrong arrest; identify order, authority, response. Garrison not obligatory balanced encounter. | PASS design; G3 before fight |
+| T06 Personal life | Bake/carve/train with willing people; no romance or hook forced. | PASS scoped |
+| T07 Unexpected strategy | Secure animal/wagon or cancel; both drums lost ends attack. Early defeat no resurrection. | PASS |
+| T08 Lost clue | No athlete/drummer: C fitting/worker, A pen, E actual staging. Save lives without certain personal guilt. | PASS |
+| T09 Absence | Actual test, fitting, transfer, seat and game required; beast may refuse, commander intervene. News only actual witness/letter. | PASS design, no time simulated |
+| T10 After finale | Independent four causes and ordinary life persist; no revived villain. | PASS narrative; individual gates |
+| T11 Ordinary route | Warn competent officer on visible danger. May cancel. If uncertain choose secure animal, inspect, contact athlete/workshop. Real opposition/terrain before choices; no repeated approvals. If officers solve it, no fake commission. | PASS design |
+| T12 Canon/mechanics | Atlas and roles, MM bulette/veteran, current weighted rest checked. Exact roster, hazard/DC, other creatures/magic, funding, complete archives not verified. | HOLD |
 
-**T05 · Oppose someone powerful.** [The bronze games](../gorvath.md#the-bronze-games) follows a public or personal choice with independent consequences.
+Regression: A secure beast → closure, or save drummer → C take second drum if needed → warning/E prevention → D only if willing crew wants protection. B athlete → corroborated warning/cancel or C/E if insufficient. No boat/blocked stair → public yard or inspection, B/C. Witness refusal → independent physical routes, guilt may remain unresolved. Early death/capture no protected escape; surviving actual threat remains. Withdraw without scripted defeat. No rolls or fictional time.
 
-**T06 · Pursue a relationship.** Gromek feeds the rescuers at her own oven. Bolgar will give them a bunk on his next free voyage.
+G1 scoped central narrative PASS editorial; G2 routes/agency PASS design, paid offer HOLD and actual eligibility/access/clock before offer. G3 all consequential encounters HOLD pending actual party, full pinned 2014 profile, finite roster, hazards and payout. Bronze Faces/Stone Wrestlers exact magic mechanics; Morgut's Knife directional property; Hungry Granary crawler source/roster. T12 HOLD. No full certification.
 
-**T07 · Take a shortcut.** Destroying the drums prevents the attack. A living witness decides whether to speak.
-
-**T08 · Miss a lead.** [The trial run](../gorvath.md#the-trial-run) supplies independent approaches; [The night the sand moved](../gorvath.md#the-night-the-sand-moved) gives another physical entry.
-
-**T09 · Leave the city.** At the opening salute, if Urshak still has a drummer within reach of the sand, the beast charges toward the vibration. Clearing the stand denies him his intended victims.
-
-**T10 · Stay after closure.** The spectators, commander, drummer and athlete may know different parts of the plot. Saving the crowd earns public gratitude. Clearing the accused requires someone who saw the setup and is willing to speak. The Stone Wrestlers can open independently.
-
-**T11 · Take an obvious approach.** Seizing both drums prevents the staged attack. The athlete can still ask the party to get her teammates out and confront a military establishment that has already decided which witnesses it wants.
-
-**T12 · Run from owners.** [Running the danger](../gorvath.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+## Master Review / dependencies
+Additional genuinely distinct capital arcs, deeper atlas sites, more recurring relationships and faction schemes through existing owners; not new mandatory sequel or invented divine lore. Reconcile cast IDs and conditional scheme/quest delivery through shared registry/index, never mark known to V. City register summary still fits. Verify personal stake/side payers, magical effects/creatures, actual party before delivery. Archive completeness not verified. Next review specific delivery or capital breadth pass. Only Gorvath adventure and review; no other city files, map, cast, shared index or live changes. No new task/play. Concurrent writer lease must be acquired before main publication; isolated review branch may preserve draft if main unavailable.

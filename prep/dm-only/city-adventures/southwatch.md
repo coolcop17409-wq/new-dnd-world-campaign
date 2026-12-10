@@ -1,95 +1,135 @@
 # Southwatch — The Song Thief of Lastlight Landing
 
-**The adventure.** Bring the children back from the harpy’s call and free the drowned voices sold to their households.
+**DM ONLY.** CITY-CHAT-REVIEW-20261210-001. Unplayed preparation, not a delivered quest, accepted event, new public pin or advance of game time. Existing names, premise, one harpy, shipboard masters, political geography and early victories preserved. New interior layouts and operational roles are prospective private design. [City map](../../../content/city-maps/southwatch.json) · [Oathmark/Lastlight](../../../world/politics/human-states.md#zafira-and-oathmark) · [Geography](../../../world/politics/geography-seats.md) · [Review](reviews/southwatch.md) · [Local playbook, funding, encounter packets and eight independent adventures](southwatch-support.md).
 
-Southwatch is Oathmark’s seaport on the Serean Sea. [City map](../../../content/city-maps/southwatch.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
+**Promise:** Bring the children back from the harpy's call and free the drowned voices sold to their households. A seemingly consoling performance has become a predatory business. Discover what the port owes its living and dead. Immediate safety, releasing the voices, ending the sale and possible restitution are separate attainable accomplishments. No required scene order; a clever early victory stands.
 
-## Arrival
+## A port worth coming home to
 
-**Dinah Pember.** Dinah starts the welcome song at supper. Before the children can answer, her dead sister sings the next line from the harbor. Three children leave the table to look for the caller.
+Southwatch is Oathmark's sheltered Serean Sea port: headwater freight comes by wagon, moves through stores and skiffs, and can sail directly to Lastlight without relying on Zafira. Oathmark split from Zafira about 220 years ago after taxation and inadequate frontier protection. Its assemblies represent recognized households, including female-headed ones; tenants, apprentices and transient sailors do not automatically have independent seats. Merchant interests favor harbor spending; inland households need roads and frontier protection. Returning Banks celebrates receding floodwaters, reopening paths, remembrance and refuge. A local return supper welcomes Lastlight crews, whose own homeland values practical renewal and truthful remembrance. Lathander died before Lastlight was founded about 300 years ago; his clergy's former divine magic is not restored by this story.
 
-**Cosmas Vico.** Cosmas hears his buried crewmate sing from beneath the pleasure ship’s stage. He knows it is her voice because she gets the same line wrong. From above the ship, something with wings repeats it perfectly.
+Water from High Well travels downhill by cart, while sea letters climb Garden Steps. Let the party experience ordinary cargo, meals, companionship and wonder without a quest. Cosmas can teach an absurd shipboard verse; Dinah feeds two from one bowl to make a point; Nasrin works beside her whether V appears or not. A willing Ridgeward household could offer paid lodging, not guaranteed free accommodation or property. Companions may pursue shipcraft, friendship or charitable work according to actual interests, not assigned commitments.
 
-## Behind the trouble
+Atlas distances are unsurveyed artwork pixels; do not infer citywide sound range, mileage or water depth. The following private interior distances apply only at their keyed encounter sites. All existing names and IDs unchanged.
 
-Southwatch’s Returning Banks Kitchen hosts families whose sailors come and go from Lastlight Landing. At each return supper, a host sings a sailor’s name and the crew supplies the answering verse. Cantor Undertow sold the families whistles containing the last breaths of drowned sailors. He taught a harpy their *answers*, then put on shows to sell fresh recordings to anyone grieving the first losses. She calls to people she can hear singing on shore.
+| District / atlas place ID | Ordinary use, access and choices |
+|---|---|
+| Caravan Ward / the-harness-court | Public cart court, stabling by agreement; repair collars, compare Hearthmeet road news, find onward company or identify a real shipment. |
+| Headland Commons / the-high-well | Shared well above tide; water carts, gardens and dry refuge; accompany a carrier or meet a household. Not assumed within song radius. |
+| Household Close / the-hill-meeting-hall | Public paths outside assembly; actual delegates and meeting capacity govern entry. Listen to pier vs inland road priorities, seek a household voice, or leave. |
+| Twin Inlets / the-watermarket | Skiffs under bridges, landward carts; hire a real boat if available or watch small freight change hands. |
+| Garden Steps / the-inland-letter-house | Sea packets and inland couriers; public counter, private letters by consent. Arrange correspondence or ask a firsthand witness. |
+| Haulers' Market / coast-carriers-market | Carriage contracts by chest or cart; Octavia may work here. Negotiate freight; hear real costs of unsafe passage. |
+| West Basin Stores / split-beam-warehouse | Separate dry/damp goods entrances and working yard; private cargo by consent or deliberate covert approach. |
+| Fishhook Cove / the-basket-auction | Shallow fishing beach, smokehouses and public fish auction; observe provenance of a basket or join an unrelated chase. |
+| Serean Quays / lastlight-landing | Passenger/lighter freight landing; pilots and deep berths nearby. Watch return crews, locate a vessel, arrange passage. |
+| Frame Yards / the-open-frame-hall | Open slips, working rafters, carpenters; safe public view and working access by permission. Watch a hull rise or inspect the independent salvage site. |
+| Ridgeward / the-returning-banks-kitchen | Hot food for night workers and flood refuge on higher ground; eat, volunteer or meet a family. Kitchen is NOT physically at the landing. |
 
-**Cantor Undertow, singer who sells the voices of the drowned.** He remembers each customer’s favorite verse and none of the dead by name. He carries one whistle he has never played.
+## Fixed truth and bounded design
 
-## Chapters
+Cantor Undertow sold whistles containing last breaths of drowned sailors to grieving households, taught one coastal harpy their answering verses, and markets the recordings. His pleasure ship holds the original master shells beneath the stern stage. Returning copies does not free originals. He remembers favorite verses but not the dead by name; he keeps one whistle he has never played (no surprise weapon or hidden superior).
 
-### An empty place at supper
+Prospective elaboration: one independent buyer wants exclusive performances elsewhere and plans a single consignment, initially of copies, potentially of the master rack if purchased. Undertow uses a leased damp-goods bay at Split Beam for wrapping, empty whistles and dispatch; the masters stay aboard. Hired escorts know cargo, not magical technique. He feeds the harpy scraps at a timber shore perch. It is a hungry intelligent predator, capable of Common and its normal MM song, not magically bound to him; it hunts or withdraws for its own reasons. It can lure and eat people. Undertow knowingly exploits the lure to sell more recordings, but can demonstrate voices without the bird. No omniscient link or hidden faction.
 
-When Dinah hears an answer in her own dead sister’s voice, her soup ladle lands on the floor. Get the children away from the answering music, follow the harpy overhead, or row alongside a returning crew to break up the sound at the source. The bird stops singing while it feeds. Cosmas recognizes which chorister supplied the verses because his crewmate always got one line wrong.
+At the opening, Dinah hosts the supper at temporary tables at Lastlight Landing, bringing food from the uphill kitchen. Fix the actual tables, prey and bird's position within audible 300 feet before encounter revelation. The three children leaving the table are the immediate threatened people; no repeated compulsory kidnappings. Dinah hears her dead sister's answering verse; Cosmas hears his buried crewmate get her line wrong under the ship's stage and sees the winged caller. Neither is proof the dead person has returned.
 
-### The families who paid
+**Existing scenario magic, specified in [local playbook §3](southwatch-support.md#3-main-story-quick-scene-packet-mechanics-and-clues).** Opening design fixes six masters (M1–M6), twelve filled copies (C1–C12), six blanks/resin portions and finite locations. Copy playback, master voice, physical collar removal and release, destruction, object AC/HP/resistances, Identify/Detect Magic, Dispel Magic, Silence and antimagic behavior are explicit. The shell holds a magical expressive remnant, not a creature stat block, new soul-targeting spell or transferable player item. No charm except actual harpy. Physical release or object destruction ends master binding; copy destruction silences it. No compulsory password, household meeting or special ancestry. The voice may choose a farewell, not reveal unknown current events. This local encounter magic is authorized prospective design, not an adopted global item/spell rule or actual captured voice event.
 
-At the Inland Letter House relatives wait with whistles and half-remembered verses. A widow will give up hers after the party brings the dead sailor’s sister to a private supper. Another wants the price back and knows how to get aboard the singer’s advertised matinee. Open a single whistle, then let the family hear the breath leave for the water. Breaking it also silences it, but they will know what that costs.
+## People and powers (existing cast names)
 
-### Steal the chorus
+| Person/power | Motive, knowledge, independent capability and limit |
+|---|---|
+| Octavia Boyce, carrier factor | Taps a spoon when cargo and passage are confused. Wants safe trade and reputation without neglecting inland suppliers. Knows her own manifests, clients, berths; can redirect her own freight and seek voluntary rescue contributions, ask pilots for help. Cannot close the harbor, spend others' money, seize innocent cargo or command assembly. Opposes unsupported accusations. |
+| Dinah Pember, kitchen host | Wants children safe and sister remembered without a fee. Knows her own supper, families and verses, not master layout. Can shelter with neighbors if warned; cannot storm ship. Welcomes success even if no further help follows. Loves a song even when her voice cracks. |
+| Cosmas Vico, Lastlight sailor | Pauses like listening for a fog bell. Wants honest remembrance of crewmate and a safe next crossing. Knows wrong verse, crew and berth practices, not buyer/technique until informed. Can watch publicly, help under sail, offer berth on an actual consenting skipper's crossing. Birthplace remains open. |
+| Nasrin, hostess | Wants a refuge rather than a market for grief. Organizes actual food, beds and neighbors; may disagree with Dinah over resuming supper. No arrest authority. Independent Stone Passenger kindness. |
+| Cantor Undertow | Wants fees, repeat sales and departure with stock. One show operation, bird he feeds, masters/copies, potential buyer and finite escorts, no magical invulnerability or political command. Knows his scheme; responds only to actual warning. Can perform publicly, bargain, attempt to pack, fight or flee. His defeat ends his own operation. |
+| Chorus deckhand / crew | Promised royalties; most want ordinary wages. Deckhand recognizes the repaired chipped shell lip and supplies correct word to the dead sailor. Can open an ordinary hatch or rally willing crew if present and convinced. Others stay neutral, quit or knowingly defend Undertow. No universal loyalty. |
+| Buyer / hired shore escorts | Exclusive profitable recordings elsewhere; know dispatch terms but not release. Limited payment and transport, no ability to generate more masters. Escorts want pay/survival. Can withdraw when assets lost. Those who knowingly attack to retain stolen voices or threaten children are legitimate opponents. |
+| Household delegates and pilot interests | Harbor vs inland expense. Pilots refuse their own dangerous work; carriers redirect own cargo. Household representatives can hear evidence and advocate real expenditure, not automatically dictate city policy. Sailors without a seat need a willing household voice. |
 
-Go aboard the pleasure ship as ticket holders or climb through the stage hatch on the outgoing tide. Under the dancing floor are the masters, a voice in each shell. Each master stays there even if every whistle sold ashore is returned. Free one at a time, take the rack to the landing, or give a dead crewmate the chance to speak through the stage trumpet. The deckhands heard a promise of royalties. Hearing the dead can turn them against the singer.
+The [local cast and institutional network](southwatch-support.md#2-local-cast-and-institutional-network) names and keys the prospective buyer Brann Sedge, deckhand Tarin Fell, pilot Lysbet Lorn, cart principal Jory Hask, warehouse keeper Merrit Vane, delegate Bessa Firth, yard principal Rennick Dale and other independent actors. Existing five names and roles unchanged. Shared index/ID merge coordination is recorded in review; resolve before introducing consequential new actors. No institution gets an extra omniscient roll.
 
-During the matinee a trapped sailor uses the stage trumpet to sing the verse the cantor always gets wrong. A deckhand in the front row quietly supplies the right word. Give the players time to let the two finish. The deckhand will then lead a chorus loud enough to cover a rescue under the floor. If the party makes the theft in silence she can still identify the right shell by the chipped lip she once mended.
+## Six situations, several substantial sessions if pursued
 
-### The homecoming
+### S1 — An empty place at supper (Lastlight Landing)
+When Dinah hears her sister, her ladle falls. Three children step toward the caller. The party can prevent exposure if warned, save children, attack/incapacitate the bird, follow its flight or call on unaffected people. A party at the ship might see the same event from there. No pre-resolved drownings. Private 60 x 25 ft landing: table end shoreward; 10-ft walkway alongside baskets; 5-ft drop to water subject to tide; shore ramp and a skiff at the tip. Harpy only at actual ship yardarm OR its shore perch; fix starting positions with route and sound range. No placement that gives children an unavoidable immediate fall. Use real saves and movement. A harpy that dies, becomes incapacitated or ends its song ends its effects, not the master trade. If it flees, track same creature and wounds. Dinah moves guests uphill where feasible. **Gain:** lives safe, danger recognized; genuine early closure of rescue.
 
-The harpy answers only the voices it was taught. Mix the households’ new verses, fight the bird with the children safe uphill, or send the master shells to sea with their owners. The singer can be caught on stage or pursued as he rows away with the takings. Whether the next supper has music is for the living families to decide.
+### S2 — The families who paid (Inland Letter House / kitchen)
+A widow wants a private supper with her dead sailor's sister; another seeks refund and knows the matinee. Voluntary meal, direct listening with permission, ordinary ticket purchase, negotiation over return of her own copy or bypass. No mandatory fetch quest. A widow may release her recording above water; family can testify or refuse. Cosmas gives his firsthand evidence when asked, without a persuasion roll. Witnesses know what they actually heard; copying does not prove a dead body is alive. Refund only from actual lawful proceeds, not crew wages. **Gain:** families control copies, witnesses willing or unwilling to speak, real access information. Direct boarding skips this.
 
-**If the party gets ahead.** Killing the harpy immediately stops the calls ashore. The dead are still being sold from the ship. A heist or a public performance can free those voices with no second harpy appearing.
+### S3 — The consignment in the damp bay (Split Beam Warehouse)
+Stop the buyer removing the singer's profitable copies, identify the sailing route, or scout the operation without seizing property. A distinct criminal interdiction site, not another rescue or master gate. Private 60 x 40 building: north dry cart entrance, south damp spur entrance, central partition with 10-ft handling passage and ordinary lockable gate; southeast leased damp bay 20 x 25; 10-ft loading platform; rear staff exit to yard. Stacks can obstruct sight/provide cover. Empty whistles, packing marked for the pleasure ship, and actual dispatch terms in the bay. Custodian not necessarily complicit. One buyer and up to two armed shore escort candidates (MM bandit/thug) if present when first fixed; defeated escorts cannot reappear. Observe from street/follow cart, enlist willing custodian, enter from either appropriate door, use tools for ordinary lock, intercept transit or confront actual violence. A runner must really escape and reach Undertow to warn him. Written departure intention is not actual position. **Gain:** deny stock/advance, learn destination, acquire testimony, or leave. Warehouse is optional; all masters remain aboard.
 
-## Running the danger
+### S4 — The hunter's perch (Serean Quays)
+Track a flight, question a worker who saw it, or watch the bird from landing. Private outer-pier underside and timber maintenance ledge, not a newly mapped island: 25-ft ledge, 10-ft ladder to upper decking, 15-ft beam, broken railing, tidal water. Show feathers, bones, scraps and actual flight before descent. Dry upper pier retreat and a skiff approach at suitable tide. One harpy hunts here if actually present; can sing normally even without the taught repertoire, strike/feed or fly to its ship if it can reach it. Ranged attacks/flight/alternative approaches are valid. If already killed, explore evidence of feeding only; no replacement, no mandatory ladder. **Gain:** end/displace the lure, discover physical handler relationship and protect working landing. Lethal victory over the predatory attacker is legitimate.
 
-A shell frame hangs beneath the boards at the pleasure ship’s stern. Ladders climb 30 feet to the yardarm. The families’ whistles and the master shells can be recovered separately.
+### S5 — Steal the chorus (pleasure ship)
+Recognizable advertised vessel at an assigned Serean Quays berth. Direct from opening: 15-ft gangplank while docked, normal public matinee admission if available, willing crew invitation, stern access from skiff at outgoing tide, or genuine movement magic. A ticket holder need not pass a gratuitous boarding check. No teleporting ship if it departs.
 
-**At play.** For a small party use one harpy with the children sheltered beyond its song and offer a clear shore route. For a stronger boarding party add appropriate deck opposition only if still loyal. Consider the whole party’s ability to counter charm before placing a victim beside an open drop. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+Private plan: 90 x 25 ft deck, x=0 stern. Aft stage x0–25 raised 5 ft; audience x25–65; bow x65–90. Port gangplank x45, service hatch x10 at suitable outgoing tide, stair down from stage wing x25, lower access x65, yardarm 30 ft above deck via ladder x55. Lower aft 25 x 20 strapped master rack, central 30 x 20 crew/work space, forward cabin and cargo partition. Ordinary doors/straps, no one-way magic. Rails/crates cover only when obstructing; use actual water and tide. At a real matinee the trapped sailor sings her wrong verse; a deckhand supplies the right word. Give space to listen, not an invulnerable cutscene. The deckhand recognizes the chipped lip even if no show or Undertow is dead. Follow trumpet to master, enter via stairs/hatch, remove collar/release from rack, carry shells individually or in rack sections to sea, public exposure, stop trumpet or smash individual objects at actual cost. No collection of copies or assembly verdict required.
 
-**If the party walks away.** The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned.
+Confrontation: Undertow onstage or packing aft if actually there. Combative candidate MM bandit captain (no spellcasting just for singing); otherwise select appropriate verified humanoid before clue. Finite candidate roles one paid bodyguard (thug; stronger profile only if verified before reveal), up to two armed deckhands only if actually loyal, harpy only if alive/present, surviving buyer/escort only if actual travel/knowledge brought them. Calibrate numbers before introduction, not after a successful player action; no reserve army. Audience seeks real exits. Undertow can hold stair, bargain using own actual takings, surrender, or reach rowboat tied astern, unfasten/launch and row. Interceptable, no guaranteed escape. Departure requires actual available crew, lines, tide/berth and movement; cut rigging or refusal of pilots can prevent sailing. No arbitrary round timer. Crew may withdraw when shown evidence; others need not agree. Combat against knowingly violent opponents is legitimate; no mandated capture. **Gain:** finite masters freed, sale denied, operator defeated or exposed, relevant evidence/restitution recovered. A decisive early boarding can do all of this without S2–S4. No extra gate.
 
-## Afterward
+### S6 — The homecoming
+Families choose a last word or private release. Freed masters stay free; remaining copy holders can open/break their copies, with no renewed lure. Harpy killed first? exploitation remains separate; masters freed first? any actual surviving predator remains separately dangerous. If buyer actually departed with rack, pursuit requires real sailing, means and evidence; partial local safety is valid, sequel optional. No forced politics.
 
-Free voices go back to the sea, with a last word for a listener they choose. Families need never buy another performance. A singer who gets away still has the takings.
+A recognized household delegate can hear direct testimony at Hill Meeting Hall and advocate a real bounded measure: move welcomes away from unsafe berths, represent crew through a willing household, or voluntary landing escorts. Inland vs harbor groups can dispute expense; no fabricated votes, law or authority. V can testify, protect an innocent ally, decline involvement or simply eat supper. No new emergency negates closure.
 
-**Reward.** Octavia offers 175 gp of the carriers’ own harbor rescue money to bring the children home. The dead have no debts to the singer.
+## Independent discovery paths
+| Information | Independent routes and fallback |
+|---|---|
+| Physical bird/route | S1 direct sight or following flight; S4 roost evidence; Cosmas's independent ship-side sighting. No witness needed to track feathers/flight. |
+| Commercial seller and masters | Family's paid copy identifies seller and points to advertised vessel; S3 packing/dispatch identifies vessel and seller; S5 firsthand crew or visible connected trumpet/rack establishes original source. Family evidence alone not proof of rack position. |
+| Rack access | Deckhand's repair account; trace trumpet down stern stage; inspect lower deck from stair/hatch and find strapped rack. No hostile key holder or critical single roll. |
+| Release | Observe consenting owner opening copy (principle only); visible collar and open seaward mouth on master; installing deckhand or captive voice can describe physical removal. Destroyed recording/witness still leaves fittings. |
+| Optional buyer departure | Dispatch terms, actual pilots/crew knowledge, or watch preparations/follow cargo. None necessary for stopping ship directly. |
 
-Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossing to someone the crew has come to trust.
+Provide plain answers for obvious evidence; checks only for genuine uncertainty. Lost clue/failed stealth may cost time or alert an actual witness, not lock the quest. Enemy death never erases all sources. The [provenance and strategy grid](southwatch-support.md#provenance-discovery-and-a-meaningful-branch) adds optional salvage provenance, explicit direct/social/covert/commercial/magic/withdrawal routes and state outcomes. No further plot gate or mandatory murder accusation.
 
-## People to play
+## Mechanics and attending-party preflight
 
-**Octavia Boyce, carrier factor.** Taps a spoon when someone confuses cargo and passage.
+[2014 MM pinned source 01b77a4f43acd1de2822250d1046f1a4d83334ec](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json) blob ea2a16def25116746411fa1de80c346444228759; exact [Harpy p181](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181), [Gargoyle p140](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544). Bandit p343, Bandit Captain p344, Thug p350, Ghost p147, Merrow p219 candidates inspected. Use complete records including reactions/saves/actions before activation; no XMM.
 
-**Dinah Pember, kitchen host.** Feeds two people from one bowl to demonstrate a point.
+Harpy CR1 (200 base XP), AC11 HP38 average, walk20/fly40, Common. Luring Song is an action: audible humanoids/giants within 300 ft DC11 Wisdom, charm/incapacitated, on turn move directly toward harpy if beyond 5 ft. Repeat save before damaging terrain, on damage from source other than harpy, at end of turn. Successful save ends effect and gives 24h immunity to this harpy. Bonus action on subsequent turns to maintain; stops any time or when incapacitated. Not restricted to people singing its taught verse. It cannot take song action and multiattack on same turn without separate legal ability, but maintaining song later does not forbid its action. Hearing prevention (actual deafened condition/Silence) blocks new exposure; do not assume improvised wax/loud singing gives immunity or cutting sound automatically ends an established charm. No required child injury. Verify actual spell/physical blocking/grapple/movement rules. Bandit captain AC15 HP65 CR2, bandit AC12 HP11 CR1/8, thug AC11 HP32 CR1/2 with Pack Tactics from eligible nonincapacitated nearby ally. No undocumented magical attack.
 
-**Cosmas Vico, Lastlight sailor.** Pauses as if listening for a fog bell.
+Use 2014 climbing/swimming, fall, breath/suffocation, underwater attacks, actual visibility and cover. Not automatic damage merely for falling into seawater; actual terrain/current/depth matter. Ordinary darkness is not blanket blindness (gargoyle/ghost/merrow darkvision). Solid cover is not automatic soundproofing. No healing potions; actual homebrew recovery/selected ruleset. [Source-verified detailed packets](southwatch-support.md#3-main-story-quick-scene-packet-mechanics-and-clues) include exact starting defaults, source pins, local DCs and object handling, sample adjusted-XP calculations, child rescue/grapple, boat rules and release action economy. Current selected rest module uses 6 weighted overnight units; no stale rest rule.
 
-## Life between adventures
+[Attending party procedure](README.md#preparing-an-encounter-for-the-attending-party), [selected ruleset](../../../campaigns/valenthia/ruleset.json), [DM procedure](../../../campaign/continuity/rules-dm-procedures.md): before first encounter-specific clue for EVERY main/side site, confirm actual attendance, V-level design baseline for attending PC-built participants, HP, saves/resources, movement and recovery. Compute actual adjusted XP thresholds/modifiers, turns/damage/control, exposure, safe exits, actual positions/tide, full 2014 source and finite roster. Harpy song is hazardous even when low CR; stronger party may simply kill one harpy quickly. Do not inflate it for narrative length. Freeze roster and actual physical facts on introduction, retain wounds, gear, actions, saves, immunity, alarm and positions across attempts. No future rolls in prep. G3 actual-scene HOLD until attendance, precise starting circumstances and source-backed packet are fixed; intrinsic story magic and object interactions now specified in local playbook. No unverified new global rules.
 
-Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear. Dinah has a song for exactly that occasion.
+## Living progression and consequences
+No date is scheduled by real-world review. Fix performance and departure window only from plausible game-time prerequisites before first clue.
+| Actor | Act when eligible; stall, stop and news |
+|---|---|
+| Undertow | Has crew, venue and copies: advertise/sell; if warned, pack and seek boat. Departure only when buyer payment, cargo/crew/transport ready. Loss of harpy reduces lure, loss of masters ends new production, defeat ends his own operation. Finite remaining copies. Actual ad, eyewitness or sailor can report. |
+| Harpy | Hungry, at actual quay or perch, prey accessible: hunt by normal means. Feeding/wounds/opposition may stop song or cause withdrawal. No second bird. |
+| Dinah/Nasrin | On credible warning move actual guests to dry refuge subject to food/space/labor; ask neighbors for help; ordinary supper may continue elsewhere. Families report actual experience. |
+| Buyer/carriers/pilots | Ready consignment, real funds and transport permit purchase; buyer can decline. Pilots can refuse their work; Octavia can seek voluntary rescue support and redirect own cargo, not order universal shutdown. Actual costs affect port/inland debate. |
 
-**The Watermarket.** Skiffs deliver baskets by water while yards on either side admit carts and pack animals.
+If V leaves for months, resolve feasible attempts only on actual elapsed-time review and known signals, including local intervention or failure. Don't guarantee another victim, departure or policy change. News travels with actual correspondence/crew. No reset or replay of missed event. Record only actual events through existing scheme and domain owners.
+
+**Reward and ownership:** [local funding card §4](southwatch-support.md#4-funding-and-value--bounded-prospective-accounts) preserves intended 175 gp whole-party rescue fee with five individually identified prospective principals, bottom-up gross/expense/available-share model, partial terms, and mutually exclusive residual funding for other independent work. These are explicitly unplayed opening-state budget assumptions permitted by QDF, not recovered balances, paid wages, consent or cash already collected. Confirm actual means and authority before a paid offer; pay the agreed rescue result even if the party prevents lure or wins early. No obligatory master release for rescue payment, no invented extra sponsor, no V funds. Recovered takings/property not automatically loot. Safe hospitality/passage requires willing hosts and actual capacity. Paid offer conditional, not certified cash.
+
+The ending can leave rescued lives, freed voices, ended predation, changed relationships, restored property or actual local safety measures; results are separate. A trusted carrier may be relevant to V's future house or trade, not an ancestry conspiracy. No mandatory sequel.
 
 ## Other adventures
 
-### The Stone Passenger
+[Eight fully routed independent situations](southwatch-support.md#5-independent-adventure-portfolio--eight-distinct-settings-and-endings) with local keys, source profiles, physical routes, multiple decisions, alternative success/withdrawal, actual ownership and conditional funding. No connection to Undertow required.
 
-Nasrin puts a warm coat over a motionless stranger on the quay. At sundown the gargoyle wakes. It wants asylum from the sculptor who broke its mate. A collector has followed it over the water with a stone cage.
+| Adventure | Experience, source and endpoint |
+|---|---|
+| [The Stone Passenger](southwatch-support.md#a1--the-stone-passenger-asylum-theft-choice-of-sanctuary) | Nasrin, gargoyle, collector and mate fragment; asylum, skiff interception, flight or chosen refuge. |
+| [The Basket Auction](southwatch-support.md#a2--the-basket-auction-investigation-and-cargo-interception) | Child witness, pearl consignment, market and smokehouse chase, owner recovery or partial safety. |
+| [The Folded Roof](southwatch-support.md#a3--the-folded-roof-magical-discovery-and-a-contested-family-craft) | Paired viewing sail and actual cottage; bounded magical mechanics, protect family device without a fabricated pocket dimension. |
+| [Captain's Shore Day](southwatch-support.md#a4--captains-shore-day-relationship-and-supernatural-encounter) | Chosen ghost farewell and actual tide, daughter's consent, possible source-backed ghost encounter. |
+| [The Teeth Under the Slip](southwatch-support.md#a5--the-teeth-under-the-slip-salvage-and-monster-expedition) | Merrow, underwater cradle, recover loose fittings or safely clear/redirect work. |
+| [The Water That Would Not Leave](southwatch-support.md#a6--the-water-that-would-not-leave-public-works-elemental-hunt-environmental-puzzle) | Bound Water Weird, dry maintenance routes and visible drainage, repair or isolate public service. |
+| [The Last Run of the Reed Skiff](southwatch-support.md#a7--the-last-run-of-the-reed-skiff-competition-companionship-local-livelihood) | Optional working-water competition, actual boats and finite prize, friendship without a crisis. |
+| [The Unclaimed Keel](southwatch-support.md#a8--the-unclaimed-keel-wreck-exploration-historical-evidence-ownership) | Shallow wreck survey, cargo history, giant crabs and multiple entry/exit routes, recover actual property. |
 
-One gargoyle shelters beneath a low awning. The sculptor’s collector waits at the tidal stair with two armed rowers. Nasrin can move the stranger into the crowded kitchen or help it reach high ground before the tide floats the cage.
+[Ordinary calendar and relationships](southwatch-support.md#1-southwatchs-two-ways-of-belonging) support a life in Southwatch without any quest. These are actual-trigger opportunities, not a preplayed calendar.
 
-### The Basket Auction
+## Live handoff
 
-A child fleeing a pearl-smuggling crew hides inside a basket on auction day. The buyer hears her sneeze. Two crew members are following the basket, convinced she has their best pearls. Get her back to her family, send the empty basket on or ask her what she actually saw in the sorting room.
-
-### The Folded Roof
-
-A folded sail opens into a seaside cottage complete with a fire and a sleeping stranger. Unfold the last corner to wake her, but listen first. Someone outside her little window is sawing through the shutters.
-
-### Captain’s Shore Day
-
-An old captain wants a day ashore before the ghost tide calls him back. He has forgotten which scar his daughter would recognize. Share the day with him or race his dead crew to her kitchen door when the tide turns early.
-
-## Map and encounter references
-
-Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall
-
-2014 *Monster Manual*. [Gargoyle · p. 140](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544) · [Harpy · p. 181](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181)
+G1 central substantial design scoped PASS; G2 narrative openings conditional actual eligibility, access and knowledge, paid offer conditional actual verified available funds and individual consent. All eight side designs now have concrete routes/outcomes and bounded source mechanics; G3 still must be instantiated against actual attendees and initial scene facts before reveal. No future encounter, cast introduction, actor action, payment or roll happened in this review. Shared private cast/scheme and catalogue merge coordination in [review](reviews/southwatch.md); no public map pins changed. Retain exact live checkpoint and V's decision authority. For quiet arrival read only relevant ordinary place and actor; for consequential scene use [compact checklist](southwatch-support.md#6-source-and-execution-checklist-one-compact-packet-per-actual-introduction). Never load or narrate the entire prep.
