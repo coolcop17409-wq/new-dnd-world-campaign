@@ -1,0 +1,45 @@
+# Dunrath · private cast and scheme context
+
+Unplayed revision 2, run CITY-CHAT-REVIEW-20261210-001. [City adventure](../city-adventures/dunrath.md) and [site/funding packet](../city-adventures/dunrath-encounters.md) own scene specifics. These are scoped characterization/role designs, not recovered historical facts, actual ages/likeness, meeting, allegiance or action. Existing Bridget/Alvin hook IDs reused. Unknown age/appearance unless established at first play; no V relationship assumed. Each actor has independent voice, ambition, means, limits, and next feasible action; actual knowledge only on witnessing or delivered report.
+
+## dunrath-muckle-jack — Muckle Jack (A)
+
+Weathered quiet hunter, gentle with animals and dismissive of prisoners. Wants indispensable tracking status and profitable young; fears shared searches. One finite crew, hounds, cart, blind and reachable buyer. Knows his operation, not delegates' deliberations. Deceive, resist, bargain or withdraw; no immunity. Check actual market assets; permanent end capture/death or dismantled operation.
+
+## dunrath-bridget-cooney — Bridget Cooney (B)
+
+Jokes until sheep/neighbor mentioned. Wants flock and households safe, fair reciprocal routes. Knows own dog/herders not culprit until evidence. Can ask willing people and host guests, never command all. Impatient with Alvin's caution, respects his practical protection. Refuses baseless accusations and putting child at risk. Next seek voluntary shared signals if actual opportunity.
+
+## dunrath-alvin-roscoe — Alvin Roscoe (B)
+
+Flour coat, speaks in measurements. Wants workers/grain safe and practical load training. Knows what he actually sees at green, not every hunter. Can ask willing mill workers for tackle, not pledge their lives or other funds. Respects Bridget's commitment, insists on proof. Refuses unsafe rush; next discuss safe lifting with actual workers.
+
+## dunrath-fergus-kinloch — Fergus Kinloch (B)
+
+Makes room before arguing. Wants safe passage without imposed levy/occupation. Can coordinate willing guides and actual collected escrow with consent; no sovereign authority. Knows reports/subscriptions only when received. Respects both delegates. Refuses unsupported accusations; next seek a limited funded search or warning when actually feasible.
+
+## dunrath-lead-buyer — Dunrath lead buyer (B)
+
+Asks precise questions about living specimens and dislikes loose cages. Wants profit and clean exit, one finite pack train and selected help. Knows sale terms and signal, not full extortion scheme. Jack is a commercial partner, not trusted friend; abandon if assets fail, bargain or defend actual cargo. No assembly authority.
+
+## dunrath-west-crag-steward — West Crag household steward (B)
+
+Precise hospitality and orderly stable. Controls own house/gate only. Wants guest safety and reputation, initially unaware of Jack's blind. Refuses mob, may consent on credible evidence or secure own gate. Does not know V or every valley. Next respond only when actual report arrives.
+
+## dunrath-morag-greeran — Morag Greeran (B)
+
+Amused quick speech, remembers performers. Wants artists and guests safe, keep inn welcoming. Has ordinary loft/stair access and actual guests' knowledge, not magical expertise by default. Return property on owner's terms, no forced dangerous leap. Ordinary shows/invitations when actual suitable time.
+
+## dunrath-lachlan — Lachlan (B)
+
+Blunt proud breeder, likes comparing animals and teaching handling. Knows own pens not grave title. Wants ram and livelihood safe, no claim to crown. Cooperates with Padraig on real stock welfare. May secure flock or report actual robbers; no command of guardian.
+
+## dunrath-deirdre — Deirdre (B)
+
+Precise patterns, laughs at shortcuts that save no time. Wants family cloth intact, apprentices and lawful shared workspace. Knows cloth not automatic spell/title knowledge. Rival buyer may prefer store; can negotiate own affordable contribution or teach elsewhere. Refuses forged claim/unsafe apprentices. Next seek actual custodian and room.
+
+## dunrath-padraig — Padraig (B)
+
+Steady voice, checks latch before orders. Wants safe stock and people, better transfer practice. Knows yard and willing drovers, not guaranteed giant goat control. Works with Lachlan. Refuses sacrifice of bystanders; next actual flock arrival arrange ordinary transfer or separate real danger.
+
+Unnamed boy, cook, collector, thief, caretaker, mill proprietor and cloth buyer remain incident roles, promote when stakes justify, preserve identity before introduction. The First Speaker remains established unnamed office, not a newly named ruler. Private directed relationships and scheme entries refer to these sections; no V contact/history row. D463/464 dates are earliest future review after D462, not actual market/show/attack dates. At actual elapsed intervals assess means/opportunity/access/knowledge and genuine opposition before acting; if blocked set changed signal/concrete next check, no repeated fictitious activity. No duplicate catalogue roll. Jack's operation may end permanently; other actors' ordinary work persists.

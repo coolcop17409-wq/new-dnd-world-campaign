@@ -1,3 +1,54 @@
+# Dunrath — Grand Adventure Review iteration 2
+
+Run CITY-CHAT-REVIEW-20261210-001 · owner minimum 80/goal90. Scope: central and independent Dunrath preparation and supporting NPC/schemes/route rows, not actual play or entire-city certification. Canon: confederate meeting town, not royal metropolis. Adopted general85/capital90 certification still binding. Prior 90.4 self-score not accepted; prior review below preserved.
+
+Starting head 67992866b64a8afa6893169fb8bbd15d7e8c18ca; prior local adventure e91bf22119b46cf27b5da89160f88eee7bdb8f6e, review f572258de81d451427b1ff39b2dd17a9c1020800. Master batch accc20301c27ba0a00890f262ce7c62aa3552318 observed; preserve its corrected Alvin hook and all other cities' records. Actual campaign checkpoint bddb93c886db96d708dceddb158ad719598b07c7 unchanged. Rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3, QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9, economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48, DM procedure db690c3cfa61b3222a5e879b8c8a60f223ccc335. Prior canon sources retained below; source-backed 2014 MM/PHB/DMG/spells at 01b77a4f43acd1de2822250d1046f1a4d83334ec inspected, pinned in packet. Current shared source blobs: prep/dm-only/npcs/registry.csv cf31c5272be4688f14dc07e13343c5c2a82d24fb; prep/dm-only/npcs/schemes.csv 056b967a2ee35cb1fb2f6913e9f0b4415c8352af; prep/dm-only/npcs/relationships.csv 2f64756da64375a432f34aab2bd9a8854802bcb5; prep/dm-only/world-development/faction-plans.csv 8bf4513abba27517a267d852a36d544c4bbc9b31; prep/dm-only/quest-delivery/news-channels.csv 677373ff6eaca0c5fff9ef64372d88dcb55d0e9c; prep/dm-only/quest-delivery/arcs.csv 2b1ffde45d6bf322122d2a7199caa2901c253989; prep/dm-only/quest-delivery/hooks.csv e23d7073a6ffffb98e19522f961b6ff6d0679837.
+
+## Repair and reevaluation
+
+[Revised adventure](../dunrath.md), [execution/funding](../dunrath-encounters.md), [cast](../../npcs/dunrath-cast.md). Replaced unsupported actual time loop/portal/stone creature/magic sprite with legal 2014 effects while preserving names and themes; added genuinely different industrial dungeon, expanded independent sites and practical daily-life activity. Exact gorge support/brakes/loads/fall, main/side layout, finite opposition and routes; new source-pinned candidate mechanics. Economic model per QDF unplayed design, not cash in hand. Seven private schemes, ten profiles, six relationship characterizations; reused established Bridget/Alvin hook IDs. Updated Dunrath faction, arc and news rows; master hook already corrected, unchanged. No public atlas or real time change.
+
+| ID | Dimension | Weight | Original | Revision 1 | Revision 2 | Evidence |
+|---|---|---:|---:|---:|---:|---|
+| C01 | Identity | 10 | 4→8.0 | 4→8.0 | 4→8.0 | Retain4: confederate identity and stock routes shape plot; not full local history. |
+| C02 | Geography | 10 | 3→6.0 | 4→8.0 | 4→8.0 | Retain4: new concrete local routes and keyed interiors, public atlas IDs unchanged; private scale not survey. |
+| C03 | Grand adventure | 10 | 2→4.0 | 4→8.0 | 4→8.0 | Retain4: A–E substantive objectives and improved actual rig/funding; not exceptional campaign-book depth. |
+| C04 | Politics | 10 | 2→4.0 | 4→8.0 | 4→8.0 | Retain4: independent valley rights, buyers/household/assembly and voluntary consent, new scheme support. |
+| C05 | Agency | 10 | 2→4.0 | 4→8.0 | 4→8.0 | Retain4: early arrest, capture, diversion, physical approaches, alternatives, no compulsory end. |
+| C06 | NPCs | 8 | 2→3.2 | 4→6.4 | 4→6.4 | Retain4: 10 private stable profiles, 6 directed characterizations, no V ties or played outcomes. |
+| C07 | Independent portfolio | 8 | 3→4.8 | 3→4.8 | 4→6.4 | 3→4: distinct heist/illusion, expanded tomb, real ruin, short social elemental incident, giant-goat defense/hunt, new industrial dungeon, separate regional adventures; actionable site, opposition, choices and endings. |
+| C08 | Encounters | 8 | 2→3.2 | 4→6.4 | 4→6.4 | Retain4: 15 verified candidate baselines, exact object/skill/hazard and tactical packets, actual roster activation still required. |
+| C09 | Simulation | 8 | 2→3.2 | 3→4.8 | 4→6.4 | 3→4: 7 enrolled prospective schemes with real opportunity/timed review, finite means, conditions and independent outcomes; catalogue and news aligned, no offscreen pre-resolution. |
+| C10 | Rewards | 6 | 2→2.4 | 3→3.6 | 4→4.8 | 3→4: QDF modeled 260gp surplus/eight distinct voluntary contributors,160 offer design, authority/consent and milestones, four separately funded side cases, no duplicated money or item grant. |
+| C11 | Immersion | 6 | 3→3.6 | 4→4.8 | 4→4.8 | Retain4: ten districts, quiet relationship activities, actual optional contest and craft/inn life. |
+| C12 | Execution readiness | 6 | 2→2.4 | 3→3.6 | 4→4.8 | 3→4: bounded routing and candidate packets, pinned source blocks/rules/spells, defined rig/locations/DCs/funding, indexed cast and delivery, actual party preflight remains mandatory; not whole-city G3. |
+| Total | |100| **48.8** | **74.4** | **80.0** | 80 editorial floor reached; 85/90 certification/goal not reached. |
+
+No exceptional 5s: ten districts and one main plus separate regional stories do not demonstrate published-campaign-book excellence. More meaningful independent material and actual mechanical integration completed, not ratings-only change. Toward 90, further whole-city expansion must show varied substantial secondary conflicts/institutions, verified interior coverage and depth beyond already revised six side cases; real play evidence unavailable. No duplicate plots or artificial capital-scale bloat.
+
+## T01–T12 repeat
+
+| Test | Hypothetical trace and result |
+|---|---|
+| T01 | Ordinary Guest Table House meal/Turnwheel Yard without incident; PASS scoped. |
+| T02 | Ignore Jack, R1 theft, R3 magical ruin, R6 industrial hunt remain independently available; Jack and buyer act only on actual prerequisites; PASS design. |
+| T03 | Seven Hearths ordinary smith work or R4 if actual creature present, kitchen garden hospitality; PASS tested locations, other interiors not certified. |
+| T04 | Bargain with buyer for actual route info or cloth buyer for workspace; separate means and boundaries, no compelled consent; PASS. |
+| T05 | Accuse steward, refusal/own gate only, physical outside route and real evidence; Speaker cannot command every house; PASS. |
+| T06 | Alvin training, Deirdre weaving, Morag performances or meals with no forced intimacy; private cast goals persist; PASS. |
+| T07 | Arrest Jack at B, remove actual transport, rescue D without E; short-range movement to far brake; haul line cut stops but support cut drops; no replacement boss; PASS. |
+| T08 | Lost boy/dog: independent shepherd path, cart observation or far view; touch/dispel R3 image leaves actual door; loss of all evidence can fail; PASS. |
+| T09 | At real elapsed D463+ opportunity check Jack assets, buyer independent refusal, Fergus real consent, Deirdre craft. Return news only through informed witness. No pre-resolved time; PASS design/row checks, actual execution unobserved. |
+| T10 | Closure respects eliminated foes; independent Crown, Mill, regional coercion or ordinary life continues; PASS. |
+| T11 | A→B/D secure real witness, choose chase/intercept/route, deal with guards and cover, free captives, warn stock road; or B-first trail to D and bypass A if accounted. E optional. R1 touch then stairs, R3 two physical entries and real darkmantle, R6 stop machinery then choose fight/isolation. Workers don't prescribe entire solution; PASS. |
+| T12 | MM and spell sources inspected, objects and fall, magic/ordinary darkness, rest, cash design and actual authority. Source-backed design passes scoped consistency; exact actual party, selected roster, access, consent and live resolution remain HOLD. |
+
+G1 PASS at scoped designs. G2 design PASS, actual paid offer requires collected consent/authority/cash and actual access. G3 actual encounter activation HOLD until party/selected ruleset and roster/positions/conditions bound before first clue. No unapproved magic; no whole-city/actual-play score. Certification HOLD below85 and 90, despite floor80. Structural checks on CSV widths/IDs, no unrelated rows changed and local references; no claim of running whole-repo CI or actual schemes. Master Review: consume exact reviewed record and update master index based on its latest verified blob; preserve unrelated changes. Regional partial typo was routed before; master touched regional owner, do not independently override. Survey private access on arrival, check any contrary archived play before introduction; broader city-depth/execution evidence remains. No state write or actual NPC action.
+
+---
+
+# Iteration 1 — historical review, superseded by iteration 2
+
 # Dunrath · Grand Adventure Review
 
 **Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC  
@@ -71,3 +122,4 @@ G1 PASS at revised grand outline scope (U1–U7, P1–P8, Q1–Q10, distinct loc
 Master Review follow-ups (do not concurrently edit these owners): reconcile/reuse registry IDs and private schemes for Jack, Fergus, Bridget, Alvin, boy, buyer, steward and existing local side cast; register only consequential actors and independently executable objectives. Check any older accepted play or correction before first introduction. Resolve pass escort fund through QDF bottom-up model with existing economic authority or a credible private design (not regional OR-DR-DU's funds); fix regional OR-DR-DU-A partial payment typo without altering terms. Validate the crag paths/atlas relation on the existing city plate before committing survey travel; no atlas secrets or new public pins. Index/delivery hooks through existing quest lane, not a new scheduler. Develop other independent city adventures and scoped tactical/mechanical packets, especially magical sites, before increasing C07/C12. Re-evaluate only once evidence exists. No current-state, historical events, public atlas, other city files or shared cast modified by this review (temporary cooperative lease only). No actual dice, time, purchases, messages or commitments.
 
 **Readiness: HOLD (scoped editorial improvement, no certification).** 
+
