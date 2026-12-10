@@ -162,3 +162,6 @@ city-waymeet,dwarves-accord,institution,Local authority and limits follow the na
 "city-frostbound-winter-levy","winter-furrows","place","Independent grower witness and ordinary terrace approach.","content/city-maps/frostbound.json"
 "city-frostbound-winter-levy","city-frostbound","adventure","Same city, independent threat, cause and closure; neither prerequisite.","prep/dm-only/city-adventures/frostbound-winter-levy.md"
 "city-frostbound-winter-levy","dragonborn-vathrune","institution","House authority and remote restricted custody remain the political owner's limits.","world/politics/dragonborn-vathrune.md"
+city-hearthmeet-reckoning,hearthmeet,place,Local headwater diversion conflict independent of flood.,content/city-maps/hearthmeet.json
+city-hearthmeet-reckoning,first-water-steps,place,Actual gauge evidence independent approach.,content/city-maps/hearthmeet.json
+city-hearthmeet-reckoning,human-states,institution,Household authority and downstream relations.,world/politics/human-states.md

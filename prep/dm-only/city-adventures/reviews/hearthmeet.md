@@ -74,3 +74,53 @@ Master Review follow-up (no shared files changed in this editorial batch):
 6. Capital-wide scope: more substantial independent adventures and keyed dungeons, distinct recurring registered relationships, Oathmark-specific political/social/cultural and faction schemes, funding evidence, then repeat T09/T12, C12 and rubric review. Use this improved chapter as a basis rather than treating it as a campaign-book certificate.
 
 No actual time, V action, roll, injury, custody, payment, state, public history or NPC knowledge changed. Source/commit verification is a separate publishing operation; this worksheet is a record of desk assessment only.
+
+---
+
+# Pass 2 — owner-authorized city expansion
+
+**Run CITY-CHAT-REVIEW-20261210-001 / pass 2 · 2026-12-09 Pacific / 2026-12-10 UTC.** Owner asked review→rewrite→reevaluate to ≥80 with 90 goal and explicitly authorized relevant unplayed support. Scope: expanded Hearthmeet city-adventure package, two major stories, nine independents, local life/actors/mechanics and funding. Not entire capital campaign certification. First pass retained above as historical evidence, only repaired holds superseded. No actual play/time/roll/payment/knowledge.
+
+Sources: prior primary 1f856793dce0716e539df2dcf5c60a8ed88cb628, review cd4cd0c45fdc39cfbab545ddd618ac34d8d45cc6; rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; map 1afc7c01f2af1295d7c6558443e930b9d1e82cee; political c5cb200adace97ee7d8ecba99e70ff96272c628e, geography 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48; setting 661324034b5e24fc31fdbc44810c6bcb268422eb; selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f, overrides c15753399e7c5dbc82a82a7fffa5304b69ef32b6, travel 235bfeece3111e79105a94f5e93c44f04650fd36, combat c6706c269f072229f383be39a61cf5244322a70a; NPC validator 42e0ba1e31d532ec0506537a98cc4e3cbf0b26a0. Exact mirror MM/PHB/item pins and official 2014 mechanics in execution owner. Live 93cc728a85407c96ed2e9781b33f2cde1c2d4972, checkpoint bddb93c886db96d708dceddb158ad719598b07c7; prior scoped accepted history/arc unintroduced check retained, no exhaustive national/archive audit. New people, sites, financial starting assumptions, ghost selection, cuff/door bounds and tattoo explanation explicit prospective design, no player-relied-on fact changed.
+
+[Primary](../hearthmeet.md) · [City](../hearthmeet-city.md) · [Reckoning](../hearthmeet-reckoning.md) · [Execution](../hearthmeet-encounters.md). 16 individual private NPC profile files, scoped registry/contact/relationship and conditional faction/delivery rows. Shared atlas/other city owners untouched. Guarded publishing and readback are separate from desk score.
+
+| Criterion | Weight | Pass1 rating | Points | Pass2 rating | Points | Evidence |
+|---|---:|---:|---:|---:|---:|---|
+| C01 | 10 | 4 | 8.0 | 4 | 8.0 | Both local plots reflect household recognition, headwaters, Southwatch, Zafira, flood customs; no unsupported national lore. Maintain 4. |
+| C02 | 10 | 4 | 8.0 | 4 | 8.0 | 39 nested district keys, 11 public anchors and M0–M9 geometry; not public pins or full atlas. Maintain 4. |
+| C03 | 10 | 4 | 8.0 | 4 | 8.0 | Original story + independent major R1–R4 with finite works, opposition, intermediate gains and durable closure. Maintain 4, not exceptional months-long depth. |
+| C04 | 10 | 3 | 6.0 | 4 | 8.0 | Distinct hosts/delegates/tenants/marshal/trade/downstream observer/mill factor; limited actual powers, resources, conflicts. 3→4. |
+| C05 | 10 | 4 | 8.0 | 4 | 8.0 | Direct bowl/log removal, actual spells/tools/alternatives, independent truths, no forced combat/reunion/vote, retreat and earned full success. Maintain 4. |
+| C06 | 8 | 4 | 6.4 | 4 | 6.4 | 16 stable profiled local actors, private directed dispositions, independent ambitions/limits and real contact gates. Maintain 4. |
+| C07 | 8 | 3 | 4.8 | 4 | 6.4 | Five originals plus four new substantial independent arcs (nest, bridge, sport, ridge) and second major; not all rescues. 3→4. |
+| C08 | 8 | 3 | 4.8 | 4 | 6.4 | M0–M9 fixed hazards/objects/geometry, verified 2014 sources, bounded magic, source-backed single-use tattoo and ordinary Door exit, actual party G3 gates. 3→4. |
+| C09 | 8 | 3 | 4.8 | 4 | 6.4 | Eight conditional plans with real triggers/means/opposition/stop/news, absence case and no simulated events. 3→4. |
+| C10 | 6 | 3 | 3.6 | 4 | 4.8 | Named prospective wage/draw-cost-cash design and bounded shares/partial terms, 34 and52 gp, no invented paid event. 3→4 at prepared scope, confirm actual means/consent. |
+| C11 | 6 | 4 | 4.8 | 4 | 4.8 | Ordinary site activities, work/kin/Returning Banks customs, friendships, voluntary sport, quiet days. Maintain 4. |
+| C12 | 6 | 3 | 3.6 | 4 | 4.8 | Linked scoped owners, source profiles, actual 2014 mechanics, stable cast, delivery channels/faction plan rows, quick handoff and conditional gates. 3→4 at package scope only. |
+| **Total** | **100** | | **70.8** | | **80.0** | Developed, owner numeric minimum met; capital target 90 not met. |
+
+Original 45.2→70.8→80.0, +9.2 in six improved dimensions (10+8+8+8+6+6)/5. No rating5: exceptional published-campaign-book quality not demonstrated; every dimension4 at scoped package level, C03/C05/C12=4. Prior inherited90.8 remains rejected. 80 is not the adopted capital readiness threshold. Do not extrapolate to all capital geography or actual G3.
+
+## Repeated T01–T12 desk walkthroughs
+
+| Test | Concrete result |
+|---|---|
+| T01 | PASS scoped: H20 ride, H24 meal, H13 craft; leave without quest. |
+| T02 | PASS: Grain/Bridge or peaceful Banner independently; Reckoning own shortage. |
+| T03 | PASS 39 keys: H17 actual granary trade, H10 messenger not presumed birds, H38 repair; public atlas still sparse. |
+| T04 | PASS: Talla evidence, Dalia bounded advocacy or refusal, Iona alternate trade, Neris may accept lawful arrangement. |
+| T05 | PASS: challenge Hugo cordon with real safe route; Neris lease not sovereign power, restore flow without confiscating lawful assets. |
+| T06 | PASS: Rehema stories, Quincy craft, Fara sport, Rufus own ambitions, real refusal and quiet days. |
+| T07 | PASS design: remove bowl directly, legal breathing/local teleport/underwater Psychic Blades; unpin log via bypass. No arbitrary immunity or extra boss. |
+| T08 | PASS: grandfather missing, daughter/physical bowl/Steps; failed jam no worsening, brace/strap/bypass; actual burrow retreat/containment. |
+| T09 | PASS scoped design: eight independent trigger/cost/stop/news rows; actual shortage+gate+crew may allow Neris, actual opposition can stop; no simulated elapsed results. Wider capital not verified. |
+| T10 | PASS: house closed stays closed, local optional threshold; distinct second arc only real shortage, ordinary feast/independents. |
+| T11 | PASS: remove bowl then choose sill/basin, safe closure; actual physical access/optional opposition; full early win. Reckoning direct gate release vs worker/bypass path, no compulsory hearing. Grain can lure out and avoid nest if solved. |
+| T12 | CONDITIONAL activation: map/authority, 2014 source records, object/hazard DCs, V underwater override, M0 bounded spell effects, cuff transfer, TCE one-use tattoo and ordinary Door ramp checked. Actual party/roster, provenance/route/starting state and funds before clue/offer. No blanket G3/capital PASS. |
+
+Repair iteration: actual door actions/air not arbitrary countdown; discharge fixed three rounds/strip; Ghost vulnerable and farewell optional; unsupported legendary-cloak implication replaced by verified finite consumable in lining; Door has physical return; Neris's real timed work/pressure/finite crew; exact senses/underwater exception; capped contributor shares. All hypothetical, not played or rolled. Initial draft static schema check corrected to actual 11 relationship columns; a subsequent lease attempt conflicted with another writer, no main change; use draft branch and fresh lease, not overwrite. Official validators/CI not claimed passed without evidence.
+
+## Readiness and Master Review
+G1 main/second desk PASS, G2 prepared subject to actual local witness/initial conditions/paid terms and roster, G3 actual attending resources/positions/source/route and provenance before first clue. No global new mechanic or unearned cash. Further toward90 requires exceptional quality, not rating inflation: capital-scale public atlas and more distinct major/independent arcs/tactical sites, larger recurring political/ordinary cast, historical and regional ties, owner validation and actual experience evidence. Master Review coordinate public map/derivative, historic shared score index and wider coverage. Scoped shared rows only, preserve other city edits. No play or state mutation.
