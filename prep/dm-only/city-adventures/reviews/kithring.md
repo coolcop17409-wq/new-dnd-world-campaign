@@ -1,52 +1,77 @@
-# Kithring · editorial review
+# Kithring — The Eighth Knock · independent editorial review
 
-[The Eighth Knock](../kithring.md) · [City map](../../../../content/city-maps/kithring.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 (America/Los_Angeles; Dec 10 UTC) · **Capital**, threshold 90. Scope: original primary adventure, its five independent adventures, existing city/map/political/cast sources. DM-only, all unplayed. No new roll, transaction, decision, fictional time or live-state change. [Adventure](../kithring.md) · [City map](../../../../content/city-maps/kithring.json).
 
-Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source revisions and coverage
 
-**Why here.** All seven holds use piers built by workers whose families cross hold boundaries. The unofficial eighth table has living heirs with somewhere to lose.
+Source blob SHAs checked (not invented branch heads):
+- Prior adventure 32c7deab08693059bbe8dc781b1299c9bc3e86fd; prior review f655baac944332bf55f4270aada7b3a2a3f4c3da; city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3 (all 645 lines); QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9 (all 297 lines).
+- README 3119692103b9c88557e82b32344efbb16d8890f2, AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81, continuity routing 9163f48bbe832e8a88919e47e1ad40008eeabfb4 at baseline, architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3, update protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e. Scoped AGENTS probes under prep/dm-only/city-adventures (including parents/reviews) returned 404.
+- Politics dwarves-accord 5c76f89d9a1b2c93e76b49709b3901da297f548e; city JSON 948b39700ef31cf6fa8aae7268ec05d1335ad339 (8 districts, 16 locations, illustrative positions); atlas index 03da488bf18e29b392ab2922abe02ed13bb21082; assets README a997fd2ec4fc9eacee342005f56830c1c29ee39d; city adventure register f2ef73577f08af68f3a2429cb93e323be0e96274.
+- Additional atlas review 41114b140c0e251b72330211db42f840c64109b2 (all 25 entries reviewed; prior atlas ratings are not adventure ratings); geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d confirms upland/lake transport and Talveren corridor, lake drainage and alternate routes; no exclusive monopoly implied.
+- City cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e; private registry c6bbea788e642cae4acdd492ad3e2246b5fb7a83, contact 9c2f173fc814034c7e6356fffb672748304d95f6, schemes 056b967a2ee35cb1fb2f6913e9f0b4415c8352af; public registry faf9f4c415acf79ae5cce24270fd16a7507a9165. Seven existing city cast roles preserved (Frida, Knut, Hannelore, Madoc, Gudrun, Skeldin, Wilma); no matching registry/scheme rows surfaced by scoped Kithring/Talveren/name filter. No founding family assigned.
+- Accepted evidence scope: session-log 8ac90b706b183f8e11534511c743e763695e7bf9, quests f9b16d7e6143408552355c88eaaf9c51d75ac685 and npcs 7fdae53bef6be21709926b1f447b8f20feef6229 searched for city/state/principal names: no matches. Code search returned zero results even for known city terms, so it cannot establish exhaustive absence. Owner-coverage checkpoint bddb93c886db96d708dceddb158ad719598b07c7, D462 Silareth approach; active activation ca16b9b63106b44025d193e69fac1b9e24363663 is active atomic writer; no current.json edit. Historical archive/immutable originals not exhaustively searched, actual current live scene not needed for editorial work. Before first reveal verify no later accepted/fixed facts conflict.
+- Rules 8d695de1c085ccfcc1376206ba9e439e23d6e0a8, DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335, adjudication integrity a5f68ad29743c30f2e23dc9cf7912d640468a5fe, selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f, weighted rest e67808b043a47637a4344695d2747db17dd5542e. Pinned 2014 MM mirror 01b77a4f43acd1de2822250d1046f1a4d83334ec, file blob ea2a16def25116746411fa1de80c346444228759; checked relevant full entries, not a broad bestiary audit. Other source gaps explicit below.
 
-**Natural session breaks.** The first span cleared; supper at the Caravan Hearth; the iron seam reached from land or lake.
+## Before assessment
 
-**Shortest route.** Sealing the chamber without checking the back door protects bridges but can strand a household.
+Prior self-review 90.4/100 is not evidence of excellence: it gave C02 5 for four named pins, C08 5 for one scaffold, C09 5 for one conditional pulse, C11 5 for one soup joke/market and T03 a generic stop. This is a coherent small emergency, not yet a capital campaign.
+- Arrival and seam are vivid, original and tied to the seven-hold compact; retain both hooks, table, hammer, mineral effect and lake bypass. But “the eighth knock” alternates with “echo of the seventh hammer” without explaining timing, reach, material or what silence does. Nails at Hearth, iron from all bridges, and the hammer drawn to opposite sides of the same face lack geometry and consistent resolution.
+- “use the prospector's pinned belt as a guide from the lake” confuses an inaccessible casualty with a navigational route. Families supposedly inhabit a buried back chamber but the original doesn't map dry space, outside latch, shore or independent escape. Child's bread model alone isn't reliable essential access; closing early shouldn't automatically strand residents if lake exit remains.
+- One unnamed prospector accidentally exposes a seam; one rust-monster encounter and conversation about shelter are not multiple substantial session objectives or a memorable antagonist. Seven holds could silence hammers, but no explicit ordinary-route trace or effect on the wedge hazard. Rest/retreat, structural failure, object rules, darkness and equipment effects incomplete.
+- Side portfolio has five variations of a trapped person: divers, child, prisoner, piper/child, cousins. Brief source and lake mechanisms do not make them independent substantial campaigns. Four actors lack profiles; regional power centers and cross-hold interests underused.
+- Knut's 240 gp from his bridge fund is an unplayed design figure; no authoritative liquidity or authority beyond one hold. No magical items verified. Prior tests mostly assert links rather than actual examples.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** All seven holds use piers built by workers whose families cross hold boundaries. The unofficial eighth table has living heirs with somewhere to lose. |
-| C02 | 5 | **Geography and explorable locations.** Compact Square · Caravan Hearth · Piermakers' Yard · Meeting Cavern |
-| C03 | 4 | **Grand adventure.** Recover the people inside the eighth hall and stop the common piers shedding their iron. |
-| C04 | 4 | **Politics and competing powers.** [A supper for the eighth table](../kithring.md#a-supper-for-the-eighth-table) |
-| C05 | 5 | **Player agency and branching design.** Sealing the chamber without checking the back door protects bridges but can strand a household. |
-| C06 | 4 | **NPCs and relationships.** Frida Koppel, Hannelore Kesselbach. [The hammer at Loadstone Court](../kithring.md#the-hammer-at-loadstone-court) |
-| C07 | 4 | **Independent adventure portfolio.** The Lake That Breathed, The Lantern Orchard, The Tanner’s Promise, The Eighth Tune, The Hall on the Lakebed. |
-| C08 | 5 | **Encounter and dungeon design.** A wooden scaffold spans the 20-foot hollow. Loose iron drags toward the far wall on the echo of the seventh hammer. Wood and the lakeward passage remain reliable once the party identifies that rhythm. |
-| C09 | 5 | **Living world and simulation.** When the seven hammers sound together, the unwedged seam draws loose iron across the cavern. Frida can close a damaged span while the party finds the wedge. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../kithring.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../kithring.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../kithring.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Reassessment (rating × weight / 5)
 
-## Stress tests
+Scoped desk assessment, not actual play or whole-city score. All twelve dimensions evaluated against available adventure and city evidence, not all future city owners. Whole-city coverage remains UNVERIFIED. No 5 awarded: exceptional published comparability not demonstrated. 
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Compact Square.
+| ID / dimension | Weight | Before rating | Before pts | After rating | After pts | Evidence / remaining limitation |
+|---|---:|---:|---:|---:|---:|---|
+| C01 identity | 10 | 4 | 8 | 4 | 8 | Seven founding holds, mixed settlers and common works are irreducible identity; added cross-hold tensions from atlas/politics. Religious/cultural breadth still limited. |
+| C02 geography | 10 | 2 | 4 | 4 | 8 | Named pins alone -> district roles, land and lake routes, six keyed local sites, cover, elevations and exits. Illustrative pins not surveyed connections; verify proposed interior approach before first use. |
+| C03 grand adventure | 10 | 2 | 4 | 4 | 8 | Single rescue/plug -> emergency, dungeon, archaeological discovery, independent freight threat, settlement and optional finale; material progress and alternate endings. Still one principal arc; capital depth not fully demonstrated. |
+| C04 politics | 10 | 2 | 4 | 4 | 8 | Knut no longer stands in for council; seven distinct material interests, guild and families vs violent private crew, actual authority limits. Other delegates and ruler unnamed; institutional scheme owner follow-up. |
+| C05 agency | 10 | 3 | 6 | 4 | 8 | Original early victory retained; discovery matrix and ordinary/alternate/failed routes, silence and direct closure honored. No forced F/C. Actual player testing absent. |
+| C06 relationships | 8 | 2 | 3.2 | 4 | 6.4 | Seven cast profiles, boundaries, interactions, reciprocal continuity, new antagonist role not indexed. No actual relationship evidence. |
+| C07 independent portfolio | 8 | 2 | 3.2 | 3 | 4.8 | Five original titles retained, distinct hunt, exploration, infiltration, competition and archaeology. Funding/precise risk/rosters pending; not fifteen capital-scale adventures. |
+| C08 encounter design | 8 | 2 | 3.2 | 4 | 6.4 | Keyed routes, combat terrain, source-checked 2014 candidates, pulse, senses, breath, hazards, physical objectives and retreat. G3 pending party/scene details; no playtest. |
+| C09 simulation | 8 | 2 | 3.2 | 4 | 6.4 | Conditional cause/access/time and finite gang/family/hold responses, silence and aftermath; actual NPC scheme/catalogue not changed. |
+| C10 stakes/rewards | 6 | 2 | 2.4 | 3 | 3.6 | Lives, bridges, livelihood and historical recognition; 240 gp retained as provisional, explicit authority and conditional funding hold. Not verified paid offer. |
+| C11 everyday life | 6 | 3 | 3.6 | 4 | 4.8 | Soup, craft, garden meals, markets, competition and voluntary relationships remain ordinary. Capital-scale culture depth unverified. |
+| C12 readiness | 6 | 2 | 2.4 | 3 | 3.6 | Actual layout, clue and roster guidance, handoff, sources. Missing live geometry lock, funds, profiles, citywide coverage; not immediately full G2/G3. |
+| Total | 100 | | **47.2** | | **76.0** | Developed; still requires improvement. |
 
-**T02 · Ignore the principal story.** Open [The Lake That Breathed](../kithring.md#the-lake-that-breathed) on its own. When the seven hammers sound together, the unwedged seam draws loose iron across the cavern. Frida can close a damaged span while the party finds the wedge.
+Calculation: weighted totals 47.2 → 76.0 (delta +28.8). All dimension ratings supported at this scoped level; citywide coverage not scored or certified. 
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../kithring.md#life-between-adventures).
+## Stress tests (hypothetical desk traces, no dice)
 
-**T04 · Help an unexpected party.** [A supper for the eighth table](../kithring.md#a-supper-for-the-eighth-table) gives the party a potential ally whose interests differ from their own.
+| Test | Actual trace / response | Scoped status |
+|---|---|---|
+| T01 arrive without job | Upland Gate -> Trees' Exchange provisions -> Caravan Hearth soup joke or Casting Bench inspection. No incident without actual trigger. Hannelore can be friendly without quest. | PASS scoped |
+| T02 ignore main | Skeldin's independent performance or Gudrun's spring hunt; Frida handles traffic and silencing, crew acts only on actual detour/access. No obligation to accept. | PASS scoped; actual side G3 conditional |
+| T03 unexpected atlas site | Select Casting Bench, inspect a cooled fitting; a master can show workmanship and qualification, Skeldin can invite a contest, no forced plot. Select Upper Bridge Gardens for public walk; hidden gallery only on verified approach, not automatic discovery. Other unexpected city interiors not keyed. | CONDITIONAL citywide |
+| T04 unexpected alliance | Aid Wilma rather than Knut, take lake route; households can offer actual guidance, decline unsafe housing or choose refuge. Knut cannot pledge their homes; if alliance with carriers bypasses gang, no compulsory conflict. | PASS scoped |
+| T05 powerful opposition | Demand an eighth vote: Knut can disagree, high ruler/council actually decide, no instant guards or automatic success. If private crew attacked, no whole-hold blame. Authority limit explicit. | PASS scoped |
+| T06 personal life | Help Frida with actual craft joint, share dinner with Madoc/Hannelore, Gudrun and Wilma pursue their own interests. Friendship follows actual interaction, not payment or automatic romance. | PASS scoped |
+| T07 unexpected strategy | Silence all seven hammers, then retrieve wedge via long-reach tool/Mage Hand if actual range/weight/effect permits. Field stops during silence; if wedge seated, permanent stop. No extra battle. If spell cannot reach, shore or cross timber; actual ability decides. | PASS design; live spell/geometry lock conditional |
+| T08 failed or missing clue | Prospector dead/inaccessible -> B diagram or E socket & scrape. Lost cellar -> Lakeward Stores boat approach to latch; blocked shore -> B. Unsuccessful jump with tether/fall consequence not reroll; rescue/withdrawal or partial result valid. | PASS scoped |
+| T09 months absent | Actual detour may let gang secure one depot; carriers/guards may stop it; Frida can silence and repair, competent crew might solve seam before V returns. News only via actual traveler. No pre-resolved scheme. | CONDITIONAL shared independent scheme registration and elapsed-time adjudication |
+| T10 stay after finale | If all solved, eighth table only voluntarily, no repeated seam. Lantern Orchard exploration, Tanner infiltration or Eighth Tune independently available. | PASS scoped |
+| T11 obvious route | Ask where hammer is -> prospector's physical evidence or B -> choose cellar vs bridge vs lake; solve real reach, loose-metal hazard and finite predators using rope/wood/silence; if safe direct route works, seat wedge and earn result; do not require votes or gang. NPCs cannot simultaneously brace span and reach chamber; if crews solve it, respect their success. Lake route also viable through D; no arbitrary gate. | PASS desk trace; exact actual encounter not activated |
+| T12 canon/mechanics/funding | Talveren council and elected ruler, named city cast, eight districts/sixteen locations preserved. 2014 MM source records checked, rust monster affects nonmagical metal as specified, normal darkness not blindness with darkvision, breath/rest rules retained, hazard defined as local unplayed refinement. No actual funding or live encounter packet; access, cast index and prior accepted history not exhaustive. | HOLD for full certification |
 
-**T05 · Oppose someone powerful.** [The last knock](../kithring.md#the-last-knock) follows a public or personal choice with independent consequences.
+## Repair pass and gates
 
-**T06 · Pursue a relationship.** Frida makes a pair of bridge gauges for the rescuers. Hannelore keeps their packs dry at the hearth whenever they pass through.
+Initial revision trace exposed two substantive issues: (1) a closed seam must not seal the independent lake access automatically, repaired D/E and early-win language; (2) an obvious competent party could ask the holds to stop hammering then approach with a rope, so make that a real reduction, never invent a persistent pulse or force more chapters. Land/lake approaches both still have actual geography, predator and/or water risks; no compulsory fight. Changed the five side outlines from one rescue each to distinct primary objectives, while preserving any already fixed original casualty facts as conditional and never spawning them twice. Clarified that rust monsters may eat reachable ties only, not magically corrode the city, and gang has no relationship to the seam or compulsory role. Economic quote placed on HOLD rather than inventing a wealthy hold. Considered capital-scale depth; no honest way to score city 90+ from 8 districts, 16 pins, one revised grand adventure and seven cast rows alone.
 
-**T07 · Take a shortcut.** Sealing the chamber without checking the back door protects bridges but can strand a household.
+QDF-1 G1 **PASS at scoped unplayed narrative** (sections 1–6: local conflict, causal truth, two routes, specific endpoints, no universal conspiracy). G2 **CONDITIONAL/HOLD**: unpaid exploratory/ordinary opening can be prepared when actual location/trigger and actor availability reconciled; paid offer HOLD until funding; exact first clue and site activation not approved merely by this review. G3 **HOLD individual main and side encounters**: pin roster/positions/HP/means, complete stats/dependencies and specific hazard clocks before revelation, apply selected ruleset and actual party design, assess water, falling, structural loads, darkness, control, rest and gear loss. Any proposed seam refinement is site-specific prep subject to rule/accepted evidence check, not new systemic rule. No played experience rating or actual tests of player enjoyment. No unresolved contradiction should be silently passed; T12 and C12 block readiness, score also below 90.
 
-**T08 · Miss a lead.** [A bridge held with wood](../kithring.md#a-bridge-held-with-wood) supplies independent approaches; [The hammer at Loadstone Court](../kithring.md#the-hammer-at-loadstone-court) gives another physical entry.
+**Final verdict: HOLD capital/whole-city certification.** Meaningful improved primary and independent prep; not certified playable without scope-specific G2/G3 checks. No automatic failure introduced by early wins, player agency, or fixed source conflicts identified in checked scope, but funding and full T12 unresolved. No claim of full city adequacy.
 
-**T09 · Leave the city.** When the seven hammers sound together, the unwedged seam draws loose iron across the cavern. Frida can close a damaged span while the party finds the wedge.
-
-**T10 · Stay after closure.** A closed seam saves the common piers. A timber-braced opening gives the residents time and choice. Sacrificing a pier diverts some journeys to the lake. The Hall on the Lakebed can open independently.
-
-**T11 · Take an obvious approach.** Retrieving and replacing the hammer early ends the iron pull. The party knows from the first answering knock that people may be on the far side. Water access and the families’ choice of home remain real under any outcome.
-
-**T12 · Run from owners.** [Running the danger](../kithring.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+## Shared dependencies for Master Review (do not change from this chat)
+- Reconcile city-cast/registry and any accepted history not found in current scoped records; register new local extortion-crew role KITH-EK-CHAIN and its conditional independent objective only if compatible with existing regional factions; link actors and actual motives in shared scheme owner, no new NPC IDs in shared registry here. Existing seven names and roles unchanged.
+- Atlas: check proposed interior links beneath Loadstone Court and Lakeward Stores, Ochre cellar approach, and independent garden/dive approach against official imagery and existing city geography before play; player-safe locations remain unchanged. No invented coordinate precision. Verify full capital coverage, district life and more independent campaigns using actual canon, not quota padding.
+- Economy: obtain actual authorized Knut bridge fund and contributing payer means/obligations, dates and milestone agreements before quoting 240 gp or side compensation. No money spent or escrow created. Confirm title/custody for discovered property; no unsupported magic rewards.
+- Delivery/index architecture: retain current register link; verify shared world-development/quest delivery route, registry/scheme references and any regional prep owner conflicts, update shared owners only in Master Review. Do not turn a potential incident into offered/accepted quest. No play changes.
+- Next trigger: Master Review cross-city comparison and actual first compatible arrival/offer, then party-specific preflight for each unintroduced encounter. If prior fixed source or accepted correction discovered, defer/reconcile rather than overwrite. Current owner coverage and active gameplay state unchanged by this editorial pass.
