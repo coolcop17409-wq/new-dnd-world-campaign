@@ -1,52 +1,58 @@
 # Southwatch · editorial review
 
-[The Song Thief of Lastlight Landing](../southwatch.md) · [City map](../../../../content/city-maps/southwatch.json)
+**Run ID CITY-CHAT-REVIEW-20261210-001** | 2026-12-09 Pacific / December 10 UTC | DM-only, unplayed. [Adventure](../southwatch.md) · [Atlas](../../../../content/city-maps/southwatch.json). Regional major port, not capital, target 85. Scoped dossier reassessment, not independent playtest/exhaustive city certification.
 
-Previous edition’s weighted desk score **88.8/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
+## Source revisions (blob SHA)
+- Original adventure 524c0d0c0addf3302e1f6192dd22a1a59847c817 and review 5ec11fb4a506b1385f03230234cc0bd77cd670e7; city register f2ef73577f08af68f3a2429cb93e323be0e96274; prior worksheet index 24507820ea0fd387d7aff1fd51df94d481b6d8aa.
+- README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity readme 9163f48bbe832e8a88919e47e1ad40008eeabfb4 at initial read (lease line changes). No scoped AGENTS found in prep, dm-only, city-adventures, reviews. Full city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3, QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9, architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3, update protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e.
+- Southwatch overlay 853f2eb0d49fb199328e94aac7d5a6cc6adaf68c (CITY-PLATES-20261209-001, 11 districts and locations, no surveyed scale); atlas editorial README 9303aaf1a5a87f92f329e0c52576a66c21892c5a; assets README a997fd2ec4fc9eacee342005f56830c1c29ee39d; human-states c5cb200adace97ee7d8ecba99e70ff96272c628e; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d. Oathmark separation ~220 years, southern trade and household representation, Returning Banks and Lastlight history preserved. Public pins unchanged.
+- City cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e: Octavia Boyce, Dinah Pember, Cosmas Vico (birthplace open), Nasrin, Cantor Undertow. Scoped searches of public/private NPC registry/schemes, quests f9b16d7e6143408555c88eaaf9c51d75ac685, NPCs 7fdae53bef6be21709926b1f447b8f20ef6229, recent session-log 8ac90b706b183f8e11534511c743e763695e7bf9 and D325–462 archive index c68a82d2ecb84aed7c1499417107c798489b04de returned no relevant name/place matches. Not proof of no older contact. Current live blob 93cc728a85407c96ed2e9781b33f2cde1c2d4972 and owner checkpoint bddb93c886db96d708dceddb158ad719598b07c7 at D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001; activation ca16b9b63106b44025d193e69fac1b9e24363663. Unrelated; no live write.
+- 2014 MM mirror ref 01b77a4f43acd1de2822250d1046f1a4d83334ec, bestiary blob ea2a16def25116746411fa1de80c346444228759 exact Harpy/Gargoyle and additional Bandit, Bandit Captain, Thug, Ghost, Merrow candidate records inspected. QDF and estate-economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48 support wage categories, not local balance. No compiler, full party calibration, validator or actual game rolls performed.
 
-**Why here.** The welcome sung to returning Lastlight crews identifies a wrong verse that only Cosmas’s dead crewmate sang. Families control the original answers.
+## Before — honest defects
+Previous 88.8 was carried forward. C02/C08 were rated 5 for four map names, one rack and a ladder; that is not publication-quality adventure space. Four chapters mostly one rescue/heist, no intermediate physical operation or substantial competing agenda. "Harpy answers only the voices it was taught" was ambiguous mechanically; no range or ongoing action, eligible targets, immunity. Kitchen is uphill, not a pier, so original arrival lacked physical sound geometry. Copies/masters distinct but release and spell interaction underspecified. No finite buyer/dispatch means, independent opposition, evidence path or clock; "another chance" is no simulation. 175gp offer unsupported by actual balances or authority. Four independent concepts attractive but thin. Preserve original successful immediate harpy kill, true dead voices, separate master rack and recognizable wrong verse; no hidden replacement foe.
 
-**Natural session breaks.** The supper call; a family’s last private conversation; the heist aboard the pleasure ship.
+## C01–C12 weighted desk assessment
+Formula weight × rating / 5. Same source scope for both, not a whole-city score. No credit for volume or promise of future work.
+| ID | Weight | Before /5 | Before points | After /5 | After points | Evidence and limits |
+|---|---:|---:|---:|---:|---:|---|
+| C01 identity |10|4|8.0|4|8.0| Oathmark harbor/roads, Lastlight welcome, flood refuge, opposite water/letter journeys; broader history/social depth missing. |
+| C02 geography |10|3|6.0|4|8.0|11 mapped stops; S1 quay, S3 dual warehouse doors, S4 perch, S5 ship keyed routes/exits; unsurveyed public distance, wider interiors held. |
+| C03 grand adventure |10|2|4.0|4|8.0|Separate safety, copy/witness, cargo interdiction, hunt, ship release/confrontation, optional closure; multiple sessions, no required gates. |
+| C04 competing powers |10|2|4.0|4|8.0|Actual household authority, carrier/pilot interests, crews, buyer, refuge; finite actions and conflicts, deeper registry missing. |
+| C05 agency |10|3|6.0|4|8.0|Immediate kill, direct boarding, social/covert/combat alternatives, no compulsory verdict or household stop; missing clue and early win tested. |
+| C06 NPCs |8|2|3.2|4|6.4|Five existing named people, own wishes, knowledge, limits, voice, relationship scenes and refusals; new operational roles unindexed. |
+| C07 independent portfolio |8|2|3.2|3|4.8|Five separate causes with tactics, escape and payoff; Folded Roof and Captain's supernatural scene held. |
+| C08 encounters |8|2|3.2|4|6.4|Four distinct main site plans, finite opposition, verified 2014 candidates, real exits/control; actual G3 and magic/object interaction outstanding. |
+| C09 living world |8|2|3.2|4|6.4|Actual-trigger/means/stall/stop/report matrix for actors, absence and partial outcomes; scheme rows not adopted. |
+| C10 stakes/reward |6|2|2.4|3|3.6|Separate lives, voices, sale, restitution; existing intended 175gp retained, hypothetical bottom-up shares explicitly not funded. |
+| C11 everyday life |6|3|3.6|4|4.8|Ordinary mapped jobs, supper, humor, refuge, passage and lodging by consent; no automatic emergency. |
+| C12 DM readiness |6|2|2.4|3|3.6|Compact owner/route/roster/mechanics and delivery; actual magic, funding, role indexing and encounter preflight outstanding. |
+| **Total** |100| |**49.2**| |**76.0**|+26.8, developed but requires improvement. |
 
-**Shortest route.** The harpy’s defeat ends the lure. The dead still have a claim on their own voices, and the families who paid for the whistles can help release them.
+All scoped dimensions >=3; C03/C05 >=4; C12=3 fails required minimum; 76 <85; no certification. No claim of actual engagement or complete regional campaign scale. Tier planning targets not quotas; additional developed independent adventures and broader settlement/NPC coverage needed.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 4 | **City identity and worldbuilding.** The welcome sung to returning Lastlight crews identifies a wrong verse that only Cosmas’s dead crewmate sang. Families control the original answers. |
-| C02 | 5 | **Geography and explorable locations.** Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall |
-| C03 | 5 | **Grand adventure.** Bring the children back from the harpy’s call and free the drowned voices sold to their households. |
-| C04 | 4 | **Politics and competing powers.** [The families who paid](../southwatch.md#the-families-who-paid) |
-| C05 | 5 | **Player agency and branching design.** The harpy’s defeat ends the lure. The dead still have a claim on their own voices, and the families who paid for the whistles can help release them. |
-| C06 | 4 | **NPCs and relationships.** Dinah Pember, Cosmas Vico. [Steal the chorus](../southwatch.md#steal-the-chorus) |
-| C07 | 4 | **Independent adventure portfolio.** The Stone Passenger, The Basket Auction, The Folded Roof, Captain’s Shore Day. |
-| C08 | 5 | **Encounter and dungeon design.** A shell frame hangs beneath the boards at the pleasure ship’s stern. Ladders climb 30 feet to the yardarm. The families’ whistles and the master shells can be recovered separately. |
-| C09 | 4 | **Living world and simulation.** The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../southwatch.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../southwatch.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../southwatch.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## T01–T12 stress tests — conditional traces, no fictional outcomes
+| Test | Trace and evidence | Status |
+|---|---|---|
+| T01 arrive without job | Harness Court road company, High Well cart or kitchen meal; actual return performance only if eligible. | PASS scoped |
+| T02 ignore main | Fishhook independent cargo chase or Frame Hall merrow hunt; Dinah can move supper, buyer may attempt sale. No conspiracy. | PASS scoped; G3 held |
+| T03 unexpected atlas | High Well public cart, occupants and ordinary access; Split Beam dual doors with consent/observation/covert alternatives. Other unkeyed interiors unverified. | PASS scoped |
+| T04 unexpected alliance | Offer buyer payment for rack: he wants exclusivity, can refuse release, sell or walk if means. No automatic allegiance. | PASS |
+| T05 antagonize powerful interests | Accuse Octavia without evidence: controls her contracts, not courts or whole port; witnesses/delegates respond within authority. No automatic ban. | PASS scoped |
+| T06 personal life | Supper, Cosmas's song, voluntary help for Nasrin; actors keep jobs, can disagree/decline and no forced relationship. | PASS |
+| T07 creative strategy | Incapacitate/kill bird first, normal song ends; protect children, ordinary direct ship access or stealth hatch, free masters early. No substitute bird/secret superior. Verify actual hearing magic, don't invent immunity. | PASS design |
+| T08 failed clue | Lost warehouse terms or witness: public vessel, crew, visible trumpet route and stairs/hatch. Alert only on actual witness; departure only actual movement. Partial safety survives. | PASS |
+| T09 absent | Buyer needs real payment/transport, otherwise stalls; refuge and pilot choices independent; later crew/letter reports only via actual travel. | PASS design, not simulation |
+| T10 post-finale | Free voices remain free; family chooses music; auctions, shipyard, letters, meals remain. | PASS scoped |
+| T11 ordinary route | Ask witness, prevent exposure/rescue, kill or evade actual harpy, board advertised ship if open, follow trumpet, confront/bypass real opposition, release physical rack. Allies can help but cannot perform entire specialist rescue/ship intervention. Player chooses priorities/tactics. S2–S4 optional; a quick genuine win earns reward. | PASS |
+| T12 canon/mechanics | Map kitchen uphill vs landing; Oathmark household authority and direct crossing intact. MM harpy audible 300ft humanoids/giants DC11 and repeat/immunity, Gargoyle no sunlight curse/Terran/fly, Ghost control/aging, Merrow contest verified in source. Actual party, magic objects, side magical clocks/identities, funds and shared IDs not verified. | HOLD |
 
-## Stress tests
+Regression repair: temporary tables correct geography without moving public pin; taught verses behavior not rules exception; one bird and early closure preserved; warehouse contains copies not masters; physical release and physical departure no arbitrary gate/escape; independent gargoyle has flight and Terran, not compulsory sunlight/cage effect; folded sail and ghost tide explicitly held rather than inventing mechanics. New buyer, damp-bay private activity and merrow candidate ecology are prospective design not canon history or actual events.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Lastlight Landing.
+## QDF-1 gates / remaining work
+G1 central PASS scoped narrative: distinct Q4/Q6 objectives, independent Q5 discovery and Q9 closure, U/P/S causal boundaries, real combat and wonder. Shortest ordinary route and two routes through main objectives (direct ship; family/warehouse/roost then ship) plus lost witness/early victory tested. V's house interests may benefit from earned contacts, no forced ancestry connection. G2 narrative conditional actual eligibility/access/knowledge; 175gp paid rescue HOLD pending actual available money, voluntary distinct contributors and Octavia authorization. Funding example five hypothetical 35gp shares,20 paid days each (not recovered accounts/rates). G3 every main/side encounter HOLD actual party/selected rules/full roster, XP, conditions/terrain, precise object/spell interactions, positions and retreat. E8 unresolved; no arbitrary retuning or dice. Side G1 Stone Passenger/Basket Auction/Teeth Under Slip functional concepts, others conditional/HOLD on supernatural effect/identity; G2 no unsupported offers, G3 preflight. No whole-city certification; T12 HOLD.
 
-**T02 · Ignore the principal story.** Open [The Stone Passenger](../southwatch.md#the-stone-passenger) on its own. The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned.
+**Master Review dependencies:** shared city worksheet index still says 88.8; route correction there, not concurrent edit. Private NPC registry/cast/scheme IDs for consequential buyer/crew/escort/delegate roles before introduction, no newly named actors in shared files. Audit actual local rescue contributions and spending authority. Resolve bounded story magic, exact shell objects, folded sail and ghost tide under selected rules before first material clue, complete actual encounter packet; more independent developed sites and full city-level scope. Route compatible delivery catalogue only when eligible. No new public map pin or coordinates; if discovered, coordinate with atlas owner. Current V checkpoint unrelated, no played event. Next review Master Review for shared blockers and before any actual introduction; actual-play feedback after play. No unsupported score or pre-resolved world event.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../southwatch.md#life-between-adventures).
-
-**T04 · Help an unexpected party.** [The families who paid](../southwatch.md#the-families-who-paid) gives the party a potential ally whose interests differ from their own.
-
-**T05 · Oppose someone powerful.** [The homecoming](../southwatch.md#the-homecoming) follows a public or personal choice with independent consequences.
-
-**T06 · Pursue a relationship.** Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossing to someone the crew has come to trust.
-
-**T07 · Take a shortcut.** The harpy’s defeat ends the lure. The dead still have a claim on their own voices, and the families who paid for the whistles can help release them.
-
-**T08 · Miss a lead.** [An empty place at supper](../southwatch.md#an-empty-place-at-supper) supplies independent approaches; [Steal the chorus](../southwatch.md#steal-the-chorus) gives another physical entry.
-
-**T09 · Leave the city.** The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned.
-
-**T10 · Stay after closure.** Free voices go back to the sea, with a last word for a listener they choose. Families need never buy another performance. A singer who gets away still has the takings. Captain’s Shore Day can open independently.
-
-**T11 · Take an obvious approach.** Killing the harpy immediately stops the calls ashore. The dead are still being sold from the ship. A heist or a public performance can free those voices with no second harpy appearing.
-
-**T12 · Run from owners.** [Running the danger](../southwatch.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Verdict: 76.0/100 scoped, HOLD for full city certification, paid quote, and encounter execution.**
