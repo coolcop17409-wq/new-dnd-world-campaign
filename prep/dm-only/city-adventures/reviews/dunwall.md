@@ -1,5 +1,7 @@
 # Dunwall · Grand City Adventure review
 
+**Current assessment: revision 2 — 80.0/100 scoped; certification HOLD.** See revision 2 below; preceding 75.6 table retained as revision history.
+
 **Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC
 **Tier:** Regional city / occupied former free city (not a sovereign capital; 85 threshold). **Scope:** scoped editorial reassessment of [The People Under Three Ovens Yard](../dunwall.md), with local atlas, politics, regional and actor owners; not whole-city certification or actual playtest. All revised material unplayed and DM-only. No rolls, time, current state or political changes.
 
@@ -88,3 +90,55 @@ Editorial choices: 80 gp conditional cap replaces unsupported unoffered 140; cla
 5. Broader Dunwall campaign depth: 12 districts/20 stops, five named city-cast entries, limited general garrison/persistent schemes and several short incidents. Develop more genuinely distinct substantial independent adventures, recurrent social cast and faction capabilities; verify T05/T09/T12 and C12. Check all relevant accepted history and live readiness before use. No blanket readiness from this city's score.
 
 Next review trigger: Master Review for shared routing/coverage and blockers; actual eligible Dunwall approach before first encounter-specific clue. No new task, play, asset or shared owner edit requested.
+
+
+---
+
+## Revision 2 — owner-directed 80-point improvement
+
+**Current scoped editorial score: 80.0/100 (45.6 initial → 75.6 revision 1 → 80.0 revision 2).** Minimum 80 reached; aspirational 90 not claimed. Regional whole-city certification threshold remains 85 and all readiness gates still apply. This is a local adventure/readiness-of-preparation score, not certification of the entire city, a live encounter, or an actual playtest. The first assessment above is preserved as revision history; the following current scores and gates supersede it.
+
+**Implemented:** [revised story](../dunwall.md) and [Dunwall playable supplement](../support/dunwall.md). New city-local owner fixes A–D starting geometry, finite candidate opposition, obstacles and exits; provides 2014 vehicle/current/object rules, source-pinned full compact creature profiles, side situations E–K, funding constraints, five complete local actor/scheme cards and a scoped delivery card. Existing 12 districts/20 public stops, regional political ownership, cast identities, OR-DW-C and other regional side arcs remain unchanged. No accepted event or NPC action occurred. No new runtime authority.
+
+### Full weighted reassessment
+
+| Dimension | Weight | Rev 1 rating | Rev 1 points | Rev 2 rating | Rev 2 points | Actual change/evidence and residual limitation |
+|---|---:|---:|---:|---:|---:|---|
+| C01 Identity | 10 | 4 | 8 | 4 | 8 | Civilian crossing, old charter, occupied economy remain distinctive; memorial and river race deepen identity; entire city's cultural depth not demonstrated. |
+| C02 Geography | 10 | 4 | 8 | 4 | 8 | A–D geometry and I/J/K keys subordinate to real atlas anchors, explicit access/depth and alternate exits; no new public surveyed locations or all-district keys. |
+| C03 Grand adventure | 10 | 4 | 8 | 4 | 8 | Finite gang, four differentiated situations, and actual restoration of ferry work as intermediate payoff; not a proven full published-length campaign. |
+| C04 Politics | 10 | 4 | 8 | 4 | 8 | Distinct limited patrol, Parish Ring, charter associates and separately owned OR-DW-C; no invented occupation authority or blanket rebellion; general garrison unresolved. |
+| C05 Agency | 10 | 4 | 8 | 4 | 8 | Independent approaches, early victory, alternate restoration, optional race/expedition and no forced capture/mercy; no scripted player response. |
+| C06 NPCs | 8 | 4 | 6.4 | 4 | 6.4 | Five recurring profiles now have concrete independent aims, interpersonal boundaries, actual report paths, voluntary ordinary life; shared registration pending and broader social cast not exceptional. |
+| C07 Independent portfolio | 8 | 3 | 4.8 | 4 | 6.4 | Seven developed E–K situations: four varied shorter jobs plus three substantial experiences (I guardian expedition and memorial; J elemental hunt/engineering and orchard choice; K practice/race/rival and social outcome). Separate existing regional/relief adventures still available. Different origins, risks and payoffs; actual encounters and funding conditional. |
+| C08 Encounters | 8 | 4 | 6.4 | 4 | 6.4 | Full compact source profiles, A–D keys, I/J layouts, water/object rules, finite rosters, discovery and retreat. Improvement does not justify 5 absent actual party validation or a broader published-caliber dungeon portfolio. |
+| C09 Living world | 8 | 3 | 4.8 | 4 | 6.4 | Local executable actor/scheme cards identify finite resources, obstacles, eligible attempts, failure/end, distinct knowledge and real delivery for Mudlark, Imogen, Ruth, Waltram and Audrey; two traced offscreen branches. City-local evidence supports design rating 4 even before automated global integration. Shared selector ingestion explicitly pending; no simulated action/result claimed. |
+| C10 Stakes/reward | 6 | 4 | 4.8 | 4 | 4.8 | Tangible freedom and ferry viability; independent memorial, mill restoration, competition, property recovery and conditional bottom-up funding; actual cash and commission not guaranteed. |
+| C11 Immersion | 6 | 4 | 4.8 | 4 | 4.8 | Voluntary ferry craft, oven, quiet memorial, food, practice and rivalry, optional competition; no forced emergency or romance. More cultures and districts could be developed. |
+| C12 Execution | 6 | 3 | 3.6 | 4 | 4.8 | Main outline links concise fast scene card, A–D tactical keys, candidate statblocks with exact 2014 sources, water movement and object procedure, E–K layouts/starts, NPC cards, funding gates, actual outcome recording and no-duplication routing. Preparation now supports scoped immediate scene retrieval; actual party/roster/consent and global ingestion still need verification before use. |
+| **Total** | **100** | | **75.6** | | **80.0** | **+4.4**; no 5s awarded; 90 remains unsupported. |
+
+Formula rating × weight / 5. Scope of scores is the inspected local preparation. No whole-city exceptional quality, no validator run, no gameplay or live combat readiness inferred. C07/C09/C12 are raised because new owning content exists, not because target was requested. City-level threshold and other gates remain HOLD.
+
+### Revision 2 stress-test delta (all desk traces, no dice or gameplay)
+
+| Test | Current scoped result and boundary |
+|---|---|
+| T01 | PASS: ordinary oven, market, ferry skill or quiet conversation without any mission. |
+| T02 | PASS: independent I memorial, J millrace, K race plus E–H and separate regional stories even if gang ignored. |
+| T03 | PASS within mapped stops: choose actual garden/hoop/market or another ordinary public stop; no new pins or universal access. Unkeyed private areas not certified. |
+| T04 | PASS within scoped allies: voluntary ferry workers, local limited patrol or charter sympathizers can act according to their knowledge and means; no commands over garrison. |
+| T05 | CONDITIONAL: finite local officer + two guards is a candidate only; general occupied-city command/roster, authority and escalation require regional owner/actual witnesses. |
+| T06 | PASS: Imogen may teach or refuse, Ruth and Waltram may disagree, Audrey may value remembrance over salvage; companionship and competition voluntary. |
+| T07 | PASS: seize tug before rendezvous or release captives by real routes, then restore traffic without forced climax; no infinite replacement or artificial reinforcements. |
+| T08 | PASS: lost ring, silent witness or blocked door leaves independent information/alternate route/retreat; side-site layout includes exits. |
+| T09 | Scoped design PASS: after a real absence check actual prerequisites and independent local scheme branches; buyer absence does not imply sale, restored ferry gear does not imply operation. **Global integration conditional/HOLD** pending registry/selector ingestion and actual accepted elapsed-time adjudication. |
+| T10 | PASS: permanently ended gang stays ended; ordinary crossing, other stories and race remain independent. |
+| T11 | PASS: from Ruth's access clue, choose exterior or descent; from Imogen, observe and choose road/boat. Fixed gaps, actual cover, crew and capacity constrain strategies; early legitimate victory honored. I/J/K have separate objectives and optional approaches. |
+| T12 | CONDITIONAL/HOLD for live certification: source-pinned profiles and PHB/DMG procedures now supplied, prior impossible against-current salvage premise replaced with eddy/air-pocket entanglement. Actual party, exact current water/crew/roster, funding, unforeseen tactic and prior evidence reconcile before first clue. No validator or live encounter test. |
+
+**QDF:** G1 scoped prepared PASS; G2 conditional on actual source contact/entry, eligible elapsed status and contributor consent/cash; G3 candidate packets now materially supported but actual activation HOLD until attending party/ruleset/resources, fixed roster/positions/conditions, any relevant unresolved special tactic, and promised terms are verified. Existing player-known facts and accepted outcomes outrank candidate prep. No pre-roll, no gameplay advance. 2014 rules sourced from MM/PHB/DMG pinned mirror 01b77a4f43acd1de2822250d1046f1a4d83334ec; compact source references and rest module pin in supplement. Mechanical decision: use the DMG keelboat/rowboat profiles with explicitly designed local geometry/current, not 2024 ships, supernatural hull motion or invented forced suffocation. Preserve any older actually accepted contrary condition. Funding remains conditional, not paid or offered.
+
+### Current Master Review coordination
+
+At review the continuity README cooperative writer was ACTIVE under `CITY-CHAT-REVIEW-20261210-001-MASTER-80` (shared city register, private support, catalogue reconciliation). Registry, contact and scheme tables had no new Dunwall IDs; do not assert installation. Unique city-owned supplement has five complete local profiles and scheme cards plus exact handoff instructions. Master must re-read latest shared owners and integrate same IDs, preserve existing Dena/OR-DW-C and any accepted evidence, verify selector/receipt routing and then update central city/review index to **80.0 scoped, certification HOLD**. Do not double-resolve local and ingested schemes. No shared records edited here. Further improvement toward 85/90 requires broader city-wide independent cast/political and cultural breadth, exact occupation/general response ownership, global catalogue integration/validation and defensible live-ready mechanical/economic evidence; no award of unearned ratings. Historical 90.4 index is not current score.
