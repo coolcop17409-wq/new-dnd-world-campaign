@@ -1,6 +1,6 @@
 # Cosimo Lugani
 
-**Focus.** Allhaven; bathhouse host. Unplayed conditional profile, no present location, actual meeting, accepted promise or resolved scheme asserted. Stable ID allhaven-cosimo; tier B.
+**Focus.** Allhaven; bathhouse host. Unplayed conditional profile, no present location, actual meeting, accepted promise or resolved scheme asserted. Stable ID allhaven-cosimo-lugani; tier B.
 
 **Identity and voice.** Remembers guest's water preference, invites game before business. Prior contact not verified. Age, ancestry and approved likeness unestablished unless owning earlier evidence supplies them. Preserve existing names and any actual relationship.
 

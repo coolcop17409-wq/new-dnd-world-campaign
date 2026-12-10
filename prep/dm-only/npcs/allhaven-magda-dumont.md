@@ -1,6 +1,6 @@
 # Magda Dumont
 
-**Focus.** Allhaven; displaced founder / artisan. Unplayed conditional profile, no present location, actual meeting, accepted promise or resolved scheme asserted. Stable ID allhaven-magda; tier B.
+**Focus.** Allhaven; displaced founder / artisan. Unplayed conditional profile, no present location, actual meeting, accepted promise or resolved scheme asserted. Stable ID allhaven-magda-dumont; tier B.
 
 **Identity and voice.** Draws a flower by signature, speaks in examples of physical craft. No actual contact established in reviewed evidence. Age, ancestry and approved likeness unestablished unless owning earlier evidence supplies them. Preserve existing names and any actual relationship.
 
