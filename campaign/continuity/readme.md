@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=CITY-CHAT-REVIEW-20261210-001-SARAZIR | released_UTC=2026-12-10T02:52:34.750Z | owner_commit=b76c1cd96c901f20b9b3e91fc19eb4a8a08aca69 | recovery=prep/dm-only/city-adventures/reviews/sarazir.md
+CAMPAIGN_WRITER | state=ACTIVE | token=CITY-CHAT-REVIEW-20261210-001-THALANOR | worker=thalanor-city-chat | operations=CITY-CHAT-REVIEW-20261210-001 | acquired_UTC=2026-12-10T02:52:44.110Z | heartbeat_UTC=2026-12-10T02:52:44.110Z | expires_UTC=2026-12-10T02:57:44.110Z | recovery=prep/dm-only/city-adventures/reviews/thalanor.md
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
