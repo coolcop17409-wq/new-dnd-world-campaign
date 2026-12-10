@@ -1,52 +1,64 @@
-# Dawnrest · editorial review
+# Dawnrest — grand adventure editorial review
 
-[The Lighthouse That Ate the Dawn](../dawnrest.md) · [City map](../../../../content/city-maps/dawnrest.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · **Date:** 2026-12-09 Pacific / 2026-12-10 UTC · **Tier:** Lastlight's principal seat; capital/metropolis target 90. **Scope:** adventure owner, reviewed atlas/city sources and independent opportunities; NOT full city or actual-play certification. DM-only, unplayed. [Adventure](../dawnrest.md) · [Atlas](../../../../content/city-maps/dawnrest.json).
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source revisions and scope
 
-**Why here.** One light serves two communities: people sitting at dawn with Lastlight’s sick and crews making a dangerous landfall. Darkening it helps one and endangers the other.
+- Root README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity readme initially 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (lease changes); full city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; full QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; city register f2ef73577f08af68f3a2429cb93e323be0e96274; DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; update protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e.
+- Original adventure ee04ed37cce43063e5e65bebf32f10439c2d591c; prior review 5a6f3c493237507464a268439febd3371ecb3a02 (prior self-reported 90.8, not independent baseline).
+- Canon: human-states c5cb200adace97ee7d8ecba99e70ff96272c628e; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; foundations-divinity 1aa4cdb60e1e29be22820ab1ec494c01658e4385; history 79c3a1e522f78c175053f73abe6680dd7f70b137; languages-magic-trade 8d7040b204ed52986fa456b8606767a34b2b78d8; city map c654f797622cee6a4490c9a6da7e38ca75c17bb0 (13 districts, 18 public locations, illustrative positions/no surveyed scale). Cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e: Esther Bellamy, Abelard Minot, Antonia Laurell, Hyacinth, Gideon, Constance. No name/ID/pin changed. No ordinary spells from dead Lathander, exact enemy/compact offices remain open. No V ancestry or Program tie. Public/private NPC registry, scheme and contact scoped reads found no matching active entries beyond city cast; not exhaustive history.
+- Accepted-play scope: relevant terms checked in current.json 93cc728a85407c96ed2e9781b33f2cde1c2d4972, campaign-state bddb93c886db96d708dceddb158ad719598b07c7, recent session-log 8ac90b706b183f8e11534511c743e763695e7bf9, quests f9b16d7e6143408552355c88eaaf9c51d75ac685, NPCs 7fdae53bef6be21709926b1f447b8f20feef6229, contact register 851e87cef7f55eaca5bd7cb5379beb88bb201453. No matching Dawnrest adventure accepted event located; code search returned no hits. Not proof of exhaustive original/archive review. Preserve any earlier player-relied-on fact if found before play. No state edit.
+- Selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f, 2014 base cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d, economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48. MM 2014 blob ea2a16def25116746411fa1de80c346444228759 at 01b77a4f43acd1de2822250d1046f1a4d83334ec: verified bandit/captain/thug, veteran/gladiator, fire elemental, specter, giant octopus/crab profile excerpts; relevant 2014 D&D Beyond Basic Rules combat/adventuring/object guidance inspected. No 2024 or unapproved general rule introduced. New local supernatural effects are proposed site constraints, G3 held pending pinning and actual party.
 
-**Natural session breaks.** The patient sees the cutter; the second shard opens a route on board; the choice between two ships coming home.
+## Specific deficiencies and repair
 
-**Shortest route.** Shading the tower pauses the exchange. The crew does not escape from the glass on its own.
+The original image belongs here: Dawnrest's promise of shelter depends on a safe harbor. But the old story was essentially one rescue incident with a few gates; nearly every side story repeated rescue, little competing opposition, no meaningful city-scale contest, and minimal terrain. The hospice/Garden is inland while the lamp points seaward: explain burns via the existing portable testing glass, not teleporting a district. The old elemental “feeding light”/shade/lens statements confused behavior with source abilities. Shade or a one-inch crack cannot protect from Fire Form; an actual closed inter-world boundary can. The specter moves through walls; opening a door to sunlight imposes disadvantage, not certain defeat. Gideon cannot keep seeing waves after his bell is stolen. Corrected these, retained the original keeper/son motive, matching bell, elemental, early cover, both-shard shortcut, return-to-water solution, damaged lamp, six cast names and five side titles.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** One light serves two communities: people sitting at dawn with Lastlight’s sick and crews making a dangerous landfall. Darkening it helps one and endangers the other. |
-| C02 | 5 | **Geography and explorable locations.** Garden of First Light · First Meal Hall · Glaziers’ Yards · Harbor Light |
-| C03 | 5 | **Grand adventure.** Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore. |
-| C04 | 4 | **Politics and competing powers.** [Find the piece of the wreck](../dawnrest.md#find-the-piece-of-the-wreck) |
-| C05 | 5 | **Player agency and branching design.** Shading the tower pauses the exchange. The crew does not escape from the glass on its own. |
-| C06 | 4 | **NPCs and relationships.** Esther Bellamy, Abelard Minot. [Aboard the lost morning](../dawnrest.md#aboard-the-lost-morning) |
-| C07 | 4 | **Independent adventure portfolio.** The Lightkeeper’s Breakfast, The Ship Full of Salt, Night Procession, The Glass Bird, Before the Bells. |
-| C08 | 5 | **Encounter and dungeon design.** On the cutter, 40 feet of deck separate the bow rope from the stern lantern. The mast shades a narrow strip. The hospice shutter controls the incoming beam; it cannot turn the cutter’s helm. |
-| C09 | 4 | **Living world and simulation.** At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../dawnrest.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../dawnrest.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../dawnrest.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+New local design: finite salvage antagonist seeking use of the pocket as a cache, not responsible for wreck or god's death; separate cargo/tackle operation, tidal shelf, contested tower, extraordinary cutter, independent direct discharge; actual crew/hull risk. The main crisis is not a wrecking ring reskin or a paperwork chain. New local role details, dimensions, proposed hazard parameters, independent grain defense and competition are unplayed, not recovered historical facts. Preserve actual prior evidence if discovered. New relic effects are bounded; the keeper and pilots do not hand the party an infallible solution. Separate destructive shutdown from seawater release: displaced strips return, but a shattered A may strand the cutter. Make the distinction legible before use. Source-grounded higher-tier professional foes are alternatives before reveal only; no extra hire solely to force difficulty. No forced combat or mandatory storm/extra artifact after success. Prior 250 gp repair chest is unsupported as a paid promise: funding card explicitly holds quote without inventing wealth. Salt exploration now has source-inspected aquatic candidates rather than unsourced creature guesses.
 
-## Stress tests
+## C01–C12 weighted ratings
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Garden of First Light.
+Rating × weight / 5. Evidence-based desk judgments for reviewed scope; unavailable wider-city evidence remains UNVERIFIED, not scored by guess. No rating 5 for prose volume or prior self-certification.
 
-**T02 · Ignore the principal story.** Open [The Lightkeeper’s Breakfast](../dawnrest.md#the-lightkeepers-breakfast) on its own. At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam.
+| ID | Dimension | Weight | Before /5 | Before points | After /5 | After points | Evidence / limitation |
+|---|---|---:|---:|---:|---:|---:|---|
+| C01 | City identity | 10 | 4 | 8.0 | 4 | 8.0 | Lastlight's dead-god refuge, trade and maritime culture are distinct; now connect welcome to the safe harbor. Further architecture/population depth needed. |
+| C02 | Geography/exploration | 10 | 2 | 4.0 | 3 | 6.0 | Old list/deck not a city dungeon. DR-01–06 connect actual pins, correct inland beam and key interiors/return paths; only 18 pins/no survey. |
+| C03 | Grand adventure | 10 | 2 | 4.0 | 4 | 8.0 | Old rescue/landfall one incident. Now criminal operation, bell, contested tower, strange cutter, direct release, distinct accomplishments and endings. Not a complete capital campaign book. |
+| C04 | Competing powers | 10 | 1 | 2.0 | 3 | 6.0 | Old keeper nearly alone. Defenders, communities, custodians, merchants/pilots and criminal crew now have different stakes/means. Exact compact offices and broader schemes unverified. |
+| C05 | Agency | 10 | 3 | 6.0 | 4 | 8.0 | Old cover/early shard shortcut retained; direct discharge, criminal-first, paired passage, failure, withdrawal and partial closure supported. No compulsory fight. |
+| C06 | NPCs/relationships | 8 | 2 | 3.2 | 3 | 4.8 | Old three mannerisms. Six cast names retained, differentiated motives, limits and ordinary ties; crew/keeper personal choices. Shared profiles and wider cast unverified. |
+| C07 | Independent portfolio | 8 | 2 | 3.2 | 3 | 4.8 | Five mostly rescues become differently scoped incidents, salt exploration, craft heist, sea pursuit, independent grain defense and optional competition. Some branches remain held; capital needs depth. |
+| C08 | Encounters/dungeons | 8 | 2 | 3.2 | 4 | 6.4 | Cargo bay, shelf, tower, cutter, salt wreck have geometry, actual opposition, routes/retreat. Nine source candidates inspected, hazards proposed; actual party G3 remains held. |
+| C09 | Living simulation | 8 | 2 | 3.2 | 3 | 4.8 | Prior single sunrise response. Now independent actor/tide/finite assets, rerouting and feasible news; no pre-resolved events. Broader schemes not verified. |
+| C10 | Stakes/reward | 6 | 2 | 2.4 | 2 | 2.4 | Meaningful separate outcomes/custody; prior 250 gp unverified. Funding card/conditional terms preserve it without inventing cash; paid offer remains HOLD. |
+| C11 | Everyday life | 6 | 2 | 2.4 | 4 | 4.8 | Prior brief garden. Actual public kitchen, bakehouse, orchard, craft, crossing and adopted customs support nonquest life and competition. No playtest. |
+| C12 | Execution readiness | 6 | 2 | 2.4 | 3 | 3.6 | Replaces terse outline with sites, source-pinned candidates, discovery/causal network and holds; actual encounter, funding, wider cast/routing not complete. |
+| **Total** | | **100** | | **44.0** | | **67.6** | |
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../dawnrest.md#life-between-adventures).
+Reassessment 44.0 → 67.6/100 (+23.6). Historical 90.8 unsupported. **Capital HOLD:** below 90; C10 below 3 and C12 below 4. C03 and C05 reach 4 for this adventure network, C08 4 for candidate encounter design, not actual G3. 13 districts, 18 pins and six cast rows do not prove months of prepared politics, independent adventures or relationships. Capital scale is a depth target, not quota.
 
-**T04 · Help an unexpected party.** [Find the piece of the wreck](../dawnrest.md#find-the-piece-of-the-wreck) gives the party a potential ally whose interests differ from their own.
+## T01–T12 desk stress tests
 
-**T05 · Oppose someone powerful.** [Two landfalls](../dawnrest.md#two-landfalls) follows a public or personal choice with independent consequences.
+| Test | Concrete trace | Verdict |
+|---|---|---|
+| T01 arrive without quest | Pilot Steps → Meeting Fountain → sanctuary or First Meal; Constance can offer food and conversation; Esther has optional incident if it occurred. | PASS scoped |
+| T02 ignore main | Craft heist, salt exploration, competition or quiet day; Esther protects patients, defenders/Abelard may cover A, pilots reroute. Criminal plan has actual prerequisites. | PASS network; separate G3/funding holds |
+| T03 unexpected pin | Red Roof Crossing links neighborhoods above tidal reach; bakehouse gives ordinary conversation; Glaziers' Yards offers craft/optional theft. | PASS examples; broader city UNVERIFIED |
+| T04 unexpected alliance | Cooperate with frightened keeper on controlled rescue, or bargain with illicit leader over B/retreat; their goals differ, neither can guarantee pardon or safety. | PASS scoped |
+| T05 oppose power | Bypass actual closure by reachable physical approach; defenders respond according to witnessed danger and real authority, not magical prohibition. Exact compact offices/capabilities remain open. | CONDITIONAL |
+| T06 relationship | Return for breakfast, learn lens work or talk with Antonia after memorial; Esther can refuse hazardous help and remain friendly. No forced intimacy. | PASS examples |
+| T07 ingenious strategy | Cover A, prepare tow/boats, release into real seawater; cutter returns with real damaged hull. Save crew without B, gang or deck fight; no replacement obstacle. Actual hull/boat timing before use. | PASS agency; G3 conditional |
+| T08 missed clue/route | Keeper refuses, B stolen or witness absent: use tower access/observable beam, Hyacinth, shelf or actual carrier; direct A discharge remains. If all access lost, stop burns/withdraw. | PASS scoped |
+| T09 absence | Cover stops exchange; exposed clear sunrise advances next bounded strip. Gang can only reach B with real boat/tackle; traders reroute within capacity. News via actual traveling crews. | PASS scenario; broader schemes unverified |
+| T10 stay after closure | Closed exchange stays closed; breakfast, craft heist, salt wreck, grain defense or Mending Day continue independently. | PASS scoped |
+| T11 ordinary approach | Tower/cover → release A with actual hull risk or recover B via tide/gear → choose physical rescue or elemental deck/hatch → end effect. Separate criminal-first route yields actual asset/knowledge changes. Success can be early. | PASS desk agency |
+| T12 canon/mechanics | Atlas/politics/names preserved; elemental, specter, octopus, crab and human profile excerpts verified; 2014 underwater/suffocation/object rules checked. Actual crew condition/chronology, tide/footprint, artifact, vessel, complete stat blocks/party packet, exact institutional authority and payment means still unresolved. | HOLD |
 
-**T06 · Pursue a relationship.** Abelard lends his optical testing kit to the rescuer he trusts. The rescued crew keeps an empty seat at its first breakfast ashore.
+Repeat repair traces: originally proposed paired-only discharge failed T07 (would block original early release); restore A alone and telegraph hull. Initial sightline failed T12 against atlas; portable testing glass explains it. Initial danger description let an elemental be contained by shade and specter by a hatch; correct source behavior. Prevent duplicated gang roster across three sites. Verify aquatic candidates; octopus ink is heavy obscurement, not darkness. Specter disadvantage applies when the specter itself is in sunlight. Verify two higher-tier professional profiles with equipment/role constraints, without committing new fixed enemies. Re-trace T07/08/11 and source-dependent T12; remaining holds above are real, no dice, no claimed playtest.
 
-**T07 · Take a shortcut.** Shading the tower pauses the exchange. The crew does not escape from the glass on its own.
+## QDF-1 decision and follow-up
 
-**T08 · Miss a lead.** [The missing strip of harbor](../dawnrest.md#the-missing-strip-of-harbor) supplies independent approaches; [Aboard the lost morning](../dawnrest.md#aboard-the-lost-morning) gives another physical entry.
+G1 scoped grand narrative PASS: fixed cause, local identity, limited opposing actors, linked situations with distinct objectives, early alternatives and recognizable closure; no forced ancestry link. G2 CONDITIONAL: opening/network and discovery supported; fix actual delivery/chronology, finite actors and access, then verify paid terms. The 250 gp quote is HOLD until disposable funds established; other side branches have explicit timing, reward and mechanism holds. G3 HOLD before consequential use: attending party and selected rules, complete profile dependencies, actual initiative positions, local magic/object/hazard and vessel/tidal/return parameters, injury and custody/payment. No arbitrary mid-play changes, no blanket pass for salt, bell or competition. Actual play NOT REVIEWED (no actual scene observed).
 
-**T09 · Leave the city.** At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam.
-
-**T10 · Stay after closure.** The living crew can make landfall at the Pilot Steps. Returning the sliver to the water frees the trapped morning; smashing it ends the exchange and leaves the light needing repair. Before the Bells can open independently.
-
-**T11 · Take an obvious approach.** Covering the lens stops the burns immediately and pauses the exchange. It leaves a living crew inside. Finding both shards early permits a rescue before the next sunrise, with no manufactured second storm.
-
-**T12 · Run from owners.** [Running the danger](../dawnrest.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Master Review:** reconcile new recurring role(s)/schemes and delivery eligibility in shared private cast/registry and quest-delivery owners; update stale score in shared index; expand capital independent portfolio, living cast, power centers and meaningful district/site coverage without inventing constitutional offices or altering atlas from this chat. Resolve financial evidence, local effects, encounter parameters and prior-play uncertainty before the relevant opening; review again on actual source/evidence and representative play. Only this adventure and review are content owners changed; temporary cooperative lease metadata is coordination, not campaign state. No new recurring task, city chat, atlas edits, accepted events, time, or migration/CI pass. Publication receipt is the guarded commit/readback, not a fabricated self-referential hash.

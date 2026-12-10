@@ -1,99 +1,194 @@
 # Dawnrest — The Lighthouse That Ate the Dawn
 
-**The adventure.** Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore.
+**DM only · Unplayed preparation · CITY-CHAT-REVIEW-20261210-001.** Save a living rescue cutter trapped in Harbor Light, stop a criminal crew attempting to exploit the glass, and restore a safe approach to Lastlight's principal harbor. These are distinct achievable objectives. No scene order, rescue outcome, payment, or new event is accepted play.
 
-Dawnrest is the harbor city that grew around Lathander’s final sanctuary in Lastlight. [City map](../../../content/city-maps/dawnrest.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
+[City map](../../../content/city-maps/dawnrest.json) · [Lastlight](../../../world/politics/human-states.md#lastlight) · [Geography](../../../world/politics/geography-seats.md) · [Review](reviews/dawnrest.md) · [Other adventures](#other-adventures)
 
-## Arrival
+## The city worth saving
 
-**Esther Bellamy.** Esther opens the hospice shutters. A strip of sunlight crosses a sleeping sailor’s blanket and singes it. For an instant the bright strip shows a second bed, tipping with the roll of a ship.
+Three centuries after Lathander's death in battle, Dawnrest remains the refuge founded around his final sanctuary by displaced households, defenders and former clergy. His ordinary clergy lost their spells; today's welcome is maintained by people, not an unlimited miracle. The compact among communities, military defenders and sanctuary custodians endures; its exact offices and Lathander's final enemy remain open.
 
-**Abelard Minot.** Abelard looks through his testing glass and sees a ship sailing inside the Harbor Light. The people aboard are banging on the glass.
+At daybreak, people remember the dead on the sanctuary approach. Constance serves newcomers at First Meal Hall before questions of work, faith or residence. At the Grain Exchange, merchants compete with buyers for the hospices. Talassar is the nearest major mainland partner across the Vigil Sea; Charter Coast shipping offers another connection. Old Harbor serves shallow boats and pilots, Long Quays handle deep freight, and the rocky southern basin depends on Harbor Light. Losing safe landfall threatens both livelihoods and the city's promise of shelter.
 
-## Behind the trouble
+Let the party eat, rest, meet people or explore before any threat. The city is not a quest dispenser.
 
-Lastlight’s harbor grew around Lathander’s final sanctuary. Ordinary people sit with the sick at sunrise and pilots watch for the same light at sea. A lightkeeper bought a sliver recovered from a wreck because he saw his missing son inside it. He fitted it into the tower on purpose. At each clear sunrise the sliver exchanges a strip of the real harbor with a strip of sea from the morning the rescue cutter disappeared.
+## Openings
 
-## Chapters
+- **Esther Bellamy, East Hospice Court.** A strip of sunlight from Abelard's portable testing glass shows a second bed rocking with a ship and scorches a blanket. Esther removes the blanket and covers the glass. She wants the ward safe and can show the empty bed and instrument without risking another patient.
+- **Abelard Minot, Harbor Light.** Looking through his glass, he sees living people knocking against the windows of a lost cutter. The keeper refuses to remove a recently fitted sliver. Abelard knows the lamp and can reach its service platform, not guarantee a rescue.
+- **Hyacinth, Pilot Steps.** A bright line at the southern entrance appears where an approaching ship would strike rock. A salvage skiff is sounding the shelf. The party can warn shipping, follow the skiff, or go straight to the light.
 
-### The missing strip of harbor
+Choose openings according to actual arrival, weather, occurrence and witnesses. They are not three mandatory introductions or simultaneous emergencies.
 
-Follow the advancing shade through the Garden of First Light. A real patient can see through the sliver while the tower beam is on her window. Move her to safety now, or shade the beam long enough for her to describe the cutter’s damaged side. Esther knows who can move; Abelard knows where to interrupt the beam. Either can get the party to the tower without asking patients to risk themselves.
+## Fixed private truth and prospective additions
 
-### Find the piece of the wreck
+Retain the original cause: a rescue cutter disappeared following a galley fire. Its lightkeeper's son is among the living people caught inside a confined sea of the cutter's last morning. The keeper bought a recovered sliver because he saw his son inside it, then deliberately fitted it into the Harbor Light. Each clear sunrise through that sliver exchanges a bounded part of Dawnrest's real shoreline with the pocket sea. A matching shard lies in the cutter's detached bell beneath the light. The actual cutter is inside; its debris is outside. The crew lure a fire elemental to their stern lantern. Neither the god's return nor the origin of Lathander's death is implied; this is not connected to V's ancestry.
 
-The cutter’s crew use an old hail no pilot answers anymore. At the East Remembrance Walk the names of the lost bring out a survivor who heard it that morning. Ask her to take the tiller, or dive with Hyacinth at the foot of the light. There is a shard still in the wreck’s bell. It opens a passage to the cutter on the seaward side of the lens, out of reach of the keeper’s locked stair.
+**New private design:** the small illicit salvage crew that sold the first sliver observed the shifting shoreline and sees a way to conceal stolen cargo in a space ordinary searches cannot reach. Its leader wants both pieces and access to the pocket, even if that means coercing the keeper or stranding the living crew. The gang is not responsible for the original wreck; it cannot command the elemental, see the party's plans or guarantee control of the glass. Its only assets here are one coastal skiff, finite hands, tackle and a rented freight recess. The leader calls the pocket his 'dry warehouse' even though he has never entered it. He keeps his own goods stacked in order of what he can carry away quickly. If he reaches the keeper first, he offers to retrieve the bell in exchange for the installed sliver; if refused and he has the means, he may try to seize it. A witnessed bargain or threat establishes his presence without an invulnerable villain scene. The leader may negotiate, attack, flee or lose everything; no protected escape or hidden superior. Gideon is an independent honest salvager, not this gang's leader. Use the role until the shared cast is reconciled. Unlike an ordinary wrecking conspiracy, the central struggle is over the living people and the disposition of a strange refuge inside the light.
 
-### Aboard the lost morning
+Pin the disappearance and elapsed time before first introduction: the prospective incident is recent enough (days rather than years) that actual stores and injuries allow survivors. Do not invent years of repeating meals or time resets. Candidate living complement: the keeper's son, the guilty sailor, his watchmate, a pilot, two deckhands and one sickbay passenger. Freeze compatible headcount, conditions, supplies and observed chronology before revealing them. No casualties are predetermined.
 
-The crew have kept a fire elemental abaft the mast by feeding it the light from the stern lantern. Every clear sunrise feeds it more. Change course toward Antonia’s song on shore, get the sailors through the lens in the order they choose, or tackle the elemental on deck. The keeper’s son is alive. He wants to get the last patient in the ship’s sickbay clear before he sees his father.
+## The glass: what it actually does
 
-In the cutter’s sickbay the most mobile sailor keeps letting other people go first. He was the patient who started the fire in the galley on the morning she sank; he believes getting off last will make that right. His old watchmate can tell him what she saw from the deck. Bringing them together might get him moving. He can also man a line for the people in the bunks while someone else holds a clear way out.
+The following are specific prospective site parameters, not new player spells, divine abilities or general item rules. Freeze against prior evidence and complete G3 before consequential use.
 
-### Two landfalls
+- **A** is the lamp sliver; **B** is in the bell. At a real clear sunrise with A fitted and unmasked, a 10-by-40-foot strip of water and loose contents at the seaward shelf swaps with its counterpart. Use three adjacent strips running seaward from the rock; each can exchange only once. Show two contradictory waterlines just before the exchange. After the third strip no more land disappears, but the false approach remains dangerous. Clouds or full cover prevent new exchange; earlier strips remain displaced until discharge.
+- Covering A or removing it into an opaque container immediately stops new burns/exchanges. The crew remain inside according to actual time and supplies. The portable testing glass was aligned to A during Abelard's inspection; while A is exposed and sunlight reaches that particular glass, its focused image can scorch material at its focus. It does not project the harbor across town. Covering the testing glass protects the room, not the real harbor. Proposed damage for deliberate continued exposure at the focus at end of turn: 1d4 fire; no arbitrary burns to everyone in sunlight. This local optical behavior must be pinned before use.
+- During an actual active exchange, A alone affords a transient traversable seam at the seaward service frame to the cutter's bow for one round. Anyone actually within reach on either side can try to cross; the crew are not artificially barred from escaping that way. B aligned with A in the masked seaward service frame under an ordinary lantern opens a stable five-foot aperture to the cutter's bow. With both pieces positioned, use an action to align; visible matching arcs give feedback; known successful alignment requires no gratuitous check. Normal movement carries people/objects through. Anyone at the frame may close it. A closed separation between worlds is not ordinary glass or a narrow crack. An open aperture permits fitting creatures, including the elemental; no selective immunity or attacks through a closed boundary. No forced teleports.
+- A creature physically in an exchanging strip is transferred to the corresponding water, not killed automatically. Proposed hazard: on visible warning, DC 12 Dexterity save if a safe edge lies within reach; success reaches that edge, failure transfers with the contents. If no reachable edge, positioning matters; a tether or flight outside the strip can prevent exposure. Fix warning timing, grid and actual reach before the hazard. Use actual swimming/breath rules. No new damage phase after success.
+- **A returned to real seawater frees the trapped morning.** One full round submerged discharges the tether; turning the aligned service frame toward open water can achieve controlled discharge in one round. The pocket and exchanged strips release their actual contents into the paired return footprint next to the shelf (candidate water area 60 by 30 feet, outside the tower masonry). No B requirement for direct seawater release. If the cutter is occupied, it returns with its real damaged hull, living occupants and any surviving elemental. The image and debris warn of the compromised hull and rocks. Prepare boats, towlines, buoyancy, magic or a safe boarding route if desired. Low tide can ground the cutter; higher water can admit water through its breach. Candidate hull pressure: if the breach is submerged and unaddressed, the lower passage floods over ten rounds after release; pre-pin actual hull/breach, tidal position, return footprint, flooding consequences and practical repair/bailing interactions before the first clue. No manufactured second storm or automatic sinking/death. Empty-pocket discharge after evacuation remains possible.
+- Shattering A stops exchange, returns the displaced strips and their actual contents to their corresponding shore positions, and damages the navigation apparatus. Unlike seawater discharge, it destroys the paired passage without releasing the cutter; any remaining occupants outside the reversing strips risk being unreachable. Make that distinction discoverable before a destructive choice. B broken means no stable paired aperture, but A-alone discharge remains possible. Proposed glass object values each AC 13, HP 2 (tiny fragile glass; no unverified magic-item resistance). Use the 2014 object rules and the actual spell/tool text; do not assume arbitrary immunity or create a player-owned magical item. Show the loss-of-access risk before irreversible action.
 
-While the cutter makes its passage, a present-day ship approaches the harbor mouth. A dark tower buys time inside the glass. Signal the real ship from the Pilot Steps, bring its pilot through the bright lane, or keep the lamp burning and risk the cutter’s stern. Once everyone who wants to leave has crossed, turn the sliver toward open water to discharge it, or break it. The singers can mark the real harbor long after the tower goes dark.
+The party can cover the lens, obtain both shards, evacuate and discharge **before** another sunrise. It can also release A without B and solve the physical rescue at sea. Both routes must work if feasible; never add opposition to restore an intended length.
 
-**If the party gets ahead.** Covering the lens stops the burns immediately and pauses the exchange. It leaves a living crew inside. Finding both shards early permits a rescue before the next sunrise, with no manufactured second storm.
+## People, power and knowledge
 
-## Running the danger
+| Actor | Motive, capability, limit |
+|---|---|
+| Esther Bellamy | Protects patients and shelter capacity. Knows the ward and optical incident, not the relic. Moves willing patients with available staff. Lists names before offering an opinion; refuses to expose people as bait. |
+| Abelard Minot | Lens master; wants safe navigation and trust in his work. Has ordinary tools, test glass and work access. Wipes his glasses when embarrassed. Can demonstrate optics; cannot navigate the wreck, control the elemental, pledge public money or solve everything. |
+| Antonia Laurell | Lay sunrise singer; cares about truthful remembrance and families. Can organize willing flag bearers/singers on safe ground, if available. A song can identify nearby signals but cannot magically steer a ship. Listens when a blessing is expected. |
+| Hyacinth | Tidal-chamber pilot; wants her skill respected. Knows rock, tides, local navigation and where the bell was seen. Can guide a willing crew; refuses a known lethal course. Not automatically in possession of a boat or a means to open the glass. |
+| Gideon | Salvage leader; wants honest work and safe divers. Recognizes tackle and local rivals, can negotiate for his own crew. Risks his boat for a diver, not to guarantee the party's success. |
+| Constance | Sanctuary cook; wants steady provisions and good meals. Knows kitchen, suppliers and regular guests. Cannot create food by spell or spend relief money on adventurers. Teases anyone who calls breakfast easy. |
+| Lightkeeper | Wants his son home. Knows the sale and installation, has ordinary service keys. He fears removing A will lose the passage; doesn't know the cutter's full condition. May assist after a credible demonstration, resist a seizure or be restrained. No automatic pardon. |
+| Son and crew | Son wants the sickbay passenger clear before seeing his father. The sailor who started the accidental galley fire keeps volunteering to go last; his watchmate can describe what she saw from deck. Crew know their ship and danger, not the current city. They can help within actual condition and choose for themselves. |
+| Compact defenders, communities, custodians, merchants/pilots | Defenders want a navigable port; communities need bread and work; custodians protect refuge and truthful remembrance; merchants want reliable arrivals. Some custodians may wonder whether the glass relates to Lathander, but no evidence proves it. Custodians' established special responsibility for possible remnants may lead them to prefer guarded custody; a captain may advocate immediate release to restore the harbor, while a community representative wants the living people brought ashore first. At an actual meeting on the Common Hall green or at the light, these become negotiable positions and practical offers of help, not a mandatory audience. They can close a known unsafe entrance, redirect suitable ships, protect patients or organize aid according to actual authority and available people. Do not invent a mayor, binding office or military alliance. |
+| Illicit salvage leader | Wants access to the pocket and profit. Learns only what its crew witnesses or hears; uses actual skiff, tackle, money and hands. Can offer a bargain to the keeper, seize B or attack a frame if reachable, but cannot force the glass or conjure a replacement gang. A defeated leader stays defeated. |
 
-On the cutter, 40 feet of deck separate the bow rope from the stern lantern. The mast shades a narrow strip. The hospice shutter controls the incoming beam; it cannot turn the cutter’s helm.
+If the party declines, Esther moves patients when she learns of harm; Abelard and defenders seek to mask/secure A; pilots warn traffic when informed. Only exposed clear sunrises advance exchange. Once the gang actually learns B's location, it attempts recovery at a feasible tide, then seeks A if it has means; the keeper can cooperate, refuse or seek a different rescue. Losing the boat or hands changes later capability. A closed entrance may shift suitable traffic to Old Harbor/Long Quays or other ports. Merchants and kitchen buyers seek real substitutes; no guaranteed famine, price or casualty. On longer **fictional** absence adjudicate feasible attempts, opposition, cost and news in causal order; a visiting crew or actual letter can carry a report after feasible travel. If locals resolve the crisis without V, honor their outcome.
 
-**At play.** Use a visible fire elemental behind an intact lens for a low-level rescue. Only choose a direct deck fight if the attending party can credibly face its fire and still reach an exit. A stronger crew might face fire spreading along the picture deck while its sailors attempt the crossing. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+## Situation network and discoveries
 
-**If the party walks away.** At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam.
+| Site/situation | Intermediate accomplishment and onward alternatives |
+|---|---|
+| False approach | Warn shipping, protect the ward, mask the lamp. Proceed to tower, shelf, salvage skiff or leave. |
+| Freight recess | Recover identifiable stolen cargo, stop an independent seizure attempt, seize the gang's tackle/boat or learn its route. May skip entirely. |
+| Wreck bell | Obtain B or identify its real holder; permits stable bow passage. A-alone release still possible. |
+| Tower | Control A, learn keeper's motive, decide whether to cooperate, hold frame against actual opposition, or discharge directly. |
+| Cutter | Rescue, explore a sea caught in a picture, fight or bypass elemental, recover actual ship's effects with consent. |
+| Two landfalls | Secure the real harbor and decide the artifact's final fate; reunions, repairs and civic consequences. |
 
-## Afterward
+Essential facts have independent paths:
 
-The living crew can make landfall at the Pilot Steps. Returning the sliver to the water frees the trapped morning; smashing it ends the exchange and leaves the light needing repair.
+- **A causes the false lane:** observe waterline lining up with beam from the rock; inspect the fitted sliver and test cover safely; keeper's testimony or Abelard's reflected image. Shade without learning provenance.
+- **B is in the bell:** Hyacinth saw it and can point to shelf; observe actual salvage sounding or follow tackle marks; see its glint in the active beam from seaward. If stolen, trace its actual carrier or release A directly.
+- **Crew alive and reachable:** see responses to signals in A; observe the actual transient seam; align B and see the bow rope become real. The old hail from a survivor helps but is not a password.
+- **Discharge/crossing:** reversible demonstrations by Abelard, visible matching arcs and narrowing edge on the frame, crew reports/observation of bow rope and waterline. For A-alone release, the keeper recalls its image fading when he rinsed salt from the shard before installation; the seller saw the image change during its retrieval from debris; and a reversible partial contact test with seawater shows the horizon receding without fully submerging A. These are prospective evidence routes, not a guaranteed account from any particular person. Demonstrate the difference between severing the tether by submersion and destroying the aperture by fracture; warn about hull/footprint. If no witness remains, physical experimentation or the paired escape route still works. No single required witness.
+- **Gang's objective:** observe attempt to claim or conceal the glass; find actual identifiable stolen property and ask owners; overhear a negotiation or follow the actual skiff. Criminal death does not erase physical evidence.
 
-**Reward.** Abelard risks 250 gp from his lens workshop’s repair chest for the crew and a safe harbor light. Saving the crew alone earns half.
+Give obvious information without rolling. Only offer a clue where its source really exists; failure can end in a limited victory or withdrawal.
 
-Abelard lends his optical testing kit to the rescuer he trusts. The rescued crew keeps an empty seat at its first breakfast ashore.
+## Keyed sites
 
-## People to play
+Public atlas positions are illustrative (not surveyed distances). The dimensions below are unplayed private interiors/terrain, not public pin changes. Fix exact positions, occupancy and weather before initiative.
 
-**Esther Bellamy, hospice orderly.** Lists the names of those wanting a window opened before expressing an opinion.
+### DR-01 — Hospice, remembrance and Dawnway
 
-**Abelard Minot, lens master.** Wipes his glasses whenever he owes someone money.
+East Hospice Court is east of the sanctuary, not in Harbor Light's seaward beam. The testing glass explains the burn. Esther moves patients to interior rooms. Garden of First Light is a separate uphill public garden. At East Remembrance Walk a survivor remembers the old cutter hail and its listing hull, not what happened inside the galley. She may teach the hail, signal from safety or refuse to go near the sea. Meeting Fountain is a natural rendezvous, not a permit gate.
 
-**Antonia Laurell, lay sunrise singer.** Keeps silence when others expect a blessing.
+### DR-02 — Long Quays: the salvage recess
 
-## Life between adventures
+Off Covered Freight Sheds, the gang rents a private bay. A 30-foot loading apron opens onto a 40-by-30-foot cargo bay with two ten-foot aisles, crates and a ten-foot raised hoist platform. Rear door leads to a 20-by-15-foot waterside recess with one skiff when docked. A high slatted window permits reconnaissance; crates give cover only where they physically obstruct lines. Daytime porters know deliveries, not hidden schemes. Recoverable property has actual owners; ordinary tools are not automatic loot.
 
-At the garden a hospice orderly saves the least scenic seat because the sunrise first touches the face of the person sitting opposite. Esther will give a tired guest that seat even after a public disagreement.
+Watch the landing, enter as buyers, intercept the skiff, approach from reachable window or quay, bargain, bring witnesses to defenders or bypass directly to shelf. The lookout can shout within hearing or run. The leader tries to leave with portable property, not die for a lost bargain. Defeating this gang or seizing its transport removes its capability at later sites; an empty shed doesn't spawn more guards. Pin actual goods, roster and boat seating before clues.
 
-**East Remembrance Walk.** Families gather along the planted terraces above the sanctuary roofs.
+### DR-03 — Wreck bell and tidal shelf
 
-## Other adventures
+Reach Harbor Light from Breakwater Ward along the rocky breakwater or by an available piloted boat. A 30-foot service stair descends to a 15-foot shelf. At low water a broken rib and bell are exposed; at high water the bell rests in a notch about ten feet below water. B glints at its cracked lip. A shallow tidal cavity behind the shelf offers a sheltered place to rig tackle, but may flood; map actual access before play.
 
-### The Lightkeeper’s Breakfast
+Recover by low-water walk/climb, dive with real breath and line, or use anchored hook/tackle. Pin bell weight and anchor before adjudication; ordinary gear works when feasible. Candidate slick patch: rushing across a five-foot wave-washed section triggers DC 12 Dex save or prone on shelf, not automatic drowning. Careful walking, rope or flight can bypass. If the gang independently reached the bell, its actual hands compete for the same shard; don't duplicate them. Holding B is a major victory even if the cutter waits.
 
-Constance serves breakfast from a dead keeper’s old tray. A third bowl frosts wherever his ghost tries to sit. He points toward the east pantry each time its specter passes the serving hatch. His living daughter is trapped behind it. Follow the moving frost or get below the hatch by the sea stair.
+### DR-04 — Harbor Light: a contested machine
 
-The pantry has a sea-facing hatch and a narrow stair. One specter lies against the cold back wall. The girl can fit through the serving hatch once warmed enough to undo the latch. The keeper will guide a hand to it through the frost.
+20-foot-square base service room, breakwater-facing door, bench and hoisting line; 30-foot interior stair to 15-foot-square lamp chamber. Exterior stair from shelf reaches the seaward landing with opaque cover and service frame. Internal controls or external cover stop the beam. Solid masonry gives actual cover; windows are not automatically traversable. Ordinary keys, tools, flight, force, spells or negotiation may work. Keeper can be convinced by a credible rescue, not a guaranteed Persuasion check.
 
-### The Ship Full of Salt
+If the gang reaches the light, its goal is to seize the pieces and return down the exterior stair to its skiff. Hold the frame, remove A, deny the landing, let actual defenders protect the base, negotiate or defeat attackers. No compulsory battle. A-alone discharge is reachable as soon as A is controlled; B enables the alternative stable aperture.
 
-Hyacinth finds a wreck that stands upright on a mountain of salt at low tide. Its trapped cook has one breath of air beneath an overturned copper pan. Go down the mast or break into the cabin from the face of the mound.
+### DR-05 — Aboard the lost morning
 
-### Night Procession
+Rose light shines on a sea whose horizon ends against the edge of the picture. The cutter lists toward broken rail. Main deck 40 feet long by 15 wide: bow aperture/rope at 0–5 feet, fore hatch at 10, mast at 20, stern lantern at 40. Fore hatch drops down a ten-foot ladder into a 25-foot passage leading to four bunk positions in sickbay. The hatch permits initial access without passing the stern. Bulkheads/mast provide actual cover, not immunity. The real shutter cannot steer this ship. Pin actual hull, crew positions, stores and access before initiative.
 
-A mourner slips her son’s paper boat into a procession of lanterns. His spirit draws it across the seawall, and the other lanterns, tied to it by the festival string, follow. Keep the mourners from walking over the lip, then take a skiff after the boy or reel his boat in and hear what he wanted to tell her.
+One hostile Fire Elemental (2014 MM p.125) from the original outline occupies the stern near the lantern, which crew use as a lure. Light attracts it in this situation; no invented healing/damage bonus or mind control. It may pursue closer living targets or pass through narrow gaps, does not stop at ordinary rope or shade. Telegraph scorching, speed, contact damage and its ability to move through a one-inch gap. It may cross the open aperture; only the closed inter-world separation blocks that route. Use actual water susceptibility, ranged attacks, flame lures, cover, hatch route or withdrawal; no guaranteed lure. The crew may carry people and haul lines, limited by their actual strength and willingness. A guilty sailor's desire to go last is not a magical prohibition. Once an exit is safe, do not demand repetitive rescue checks.
 
-### The Glass Bird
+If A is discharged first, use the return footprint, actual damaged hull, tide and prepared boats/lines. The party can solve the rescue physically or magically without visiting the pocket or fighting the elemental. The surviving elemental follows the actual discharge and source water damage, not an arbitrary instant death. Telegraph this before the choice. Retreat through a still-open route, close it, and preserve injuries/position; a small party need not accept a lethal fight.
 
-A glazier taught her glass kingfisher to fly back to the hand that made it. Her son finds it beating itself against a boarded window. Let it out and follow it above the work yards, or use the direction it faces from two different roofs. Its maker has fallen into a disused flue and cannot shout above the surf.
+### DR-06 — Two landfalls
 
-### Before the Bells
+An ordinary ship approaches only if actual shipping reaches the false lane while active. Fix course, distance, weather, signals it can see, boat capacity and response before play. Pilots can warn and redirect suitable craft to Old Harbor; deep vessels may wait for a verified safe berth. Antonia can organize willing signalers; a recognizable song is not magically audible over miles. Pilot Steps is a shallow landing, not a freight berth. The crew can reach safety along breakwater and ordinary streets; no forced arrival at a particular quay. If already safe, do not invent another ship. Authorized staff handle routine repairs.
 
-Gideon hauls a bronze dinner bell from a wreck. Everyone who strikes it sees the next wave before it comes. A rival salvage crew takes the bell and the diver still tethered to it. Board their skiff before they reach broken water.
+### Two ordinary routes
 
-The rival’s skiff seats four. Two armed salvagers hold the bow while the diver trails on a line behind the stern. Gideon can see the first breaker in the bell. He will risk his boat for the diver even if that means losing the bell.
+Direct: go to the tower → mask A → choose seawater release with hull/boat risks, or recover B by tide/rigging → decide how to move people past the elemental, or retrieve them at sea → end the exchange. The keeper, lens master and pilot have partial expertise; none provides an infallible recipe. If a capable party solves these risks quickly, award the full agreed result. Criminal-first: trail the skiff → confront or compromise the finite freight operation → use recovered tackle or shard at shelf → approach the light → choose rescue/discharge or a limited ending. A loss at the shed may allow the gang to carry B, not create a new copy. Both allow retreat and closure without the other branch. Substantial sessions may emerge from the different sites, opposition, choices and relationships, not from a mandatory encounter count.
 
-## Map and encounter references
+## Mechanics and encounter preparation
 
-Garden of First Light · First Meal Hall · Glaziers’ Yards · Harbor Light
+Apply [attending party procedure](README.md#preparing-an-encounter-for-the-attending-party), [DM procedures](../../../campaign/continuity/rules-dm-procedures.md), [QDF-1](../../../campaign/continuity/rules-quest-design.md) and the actual selected ruleset. Use V's actual level as design baseline for attending PC-built characters; ordinary retainers are not extra PCs for encounter threshold math. Confirm actual party/resources/recovery and spell text. No healing potions, ordinary Lathander clerical magic or 2024 substitutions. Darkness is not automatic blindness for darkvision.
 
-2014 *Monster Manual*. [Fire Elemental · p. 125](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L24741-L24888) · [Specter · p. 279](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L56442-L56606)
+[2014 combat](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/combat), [adventuring](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/adventuring) and [object guidance](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/running-the-game) checked: apply swimming speed/extra movement, actual underwater weapon restrictions, fire resistance when fully immersed, breath limit of 1 + Con modifier minutes (minimum 30 seconds), then Con modifier rounds (minimum one) before dropping to 0 and dying without healing/stabilizing until able to breathe. Creature and object effects differ; use actual object AC/HP, damage and spell interaction. Ink is heavy obscurement, not ordinary darkness.
+
+Pinned 2014 MM mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec; bestiary-mm.json blob ea2a16def25116746411fa1de80c346444228759. Source candidates inspected:
+- [Bandit p.343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420): AC12 HP11 CR1/8, speed30, scimitar +3 (1d6+1), light crossbow +3 (1d8+1), range80/320.
+- [Bandit Captain p.344](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9590): AC15 HP65 CR2; +5 attacks, Multiattack, Parry reaction +2 AC versus one visible melee attack while wielding melee weapon.
+- [Thug p.350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L59910-L60065): AC11 HP32 CR1/2, Pack Tactics with qualifying ally, two mace attacks.
+- [Fire Elemental p.125](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L24741-L24888): AC13 HP102 CR5, speed50, darkvision60; fire/poison immunity, nonmagical attack B/P/S resistance, condition immunities. Two Touch attacks +6 (2d6+3 fire); Fire Form and ignition use exact source. Water Susceptibility 1 cold per gallon splashed or five feet moved in water, not general cold vulnerability. CR5 and narrow terrain can overwhelm a small low-level party.
+- [Specter p.279](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L56442-L56606): AC12 HP22 CR1, fly50 hover, darkvision60, incorporeal movement, sunlight sensitivity. Life Drain +4 (3d6 necrotic), DC10 Con save or maximum HP reduction until long rest; death at zero maximum.
+- [Giant Octopus p.326](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L28775-L28925): AC11 HP52 CR1, swim60 walk10, darkvision60; underwater Stealth advantage; Tentacles +5, reach15, 2d6+3, grapple escape DC16 and restrained; no other tentacle target until release. Underwater 20-foot ink cloud heavily obscures for one minute unless dispersed by substantial current, Dash bonus action after cloud, recharge on source rest. Breath out of water one hour.
+- [Giant Crab p.324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27805-L27935): AC15 HP13 CR1/8, walk/swim30, blindsight30, amphibious; claw +3 (1d6+1) and grapple escape DC11, each claw one target. Alternative coastal threat before first clue only.
+
+- [Veteran p.350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63090): AC17 splint, HP58, CR3; speed30, Athletics +5, longsword/shortsword +5, two longsword attacks plus shortsword only if drawn, heavy crossbow +3. A role-compatible landward professional guard, not automatically an able swimmer.
+- [Gladiator p.346](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L31038-L31220): AC16 studded leather and shield, HP112, CR5; three melee or two ranged attacks, spear +7 (2d6+4 one-handed), shield bash +7 (2d4+4, Medium or smaller target DC15 Str save or prone), Parry reaction +3 AC against one visible melee attack while wielding a melee weapon, Brave and Brute as source. Only if a trained combatant is credible in the selected crew before first clue.
+
+One finite criminal roster across DR-02–04: prospective ordinary leader plus two bandits, or captain, thug and two bandits if actual party warrants and skiff seats them; a stronger party may find an easy fight, or use the verified Veteran/Gladiator profile for a pre-established trained leader or landward guard in place of another roster member. Do not grant training, equipment or an extra hire merely to hit an XP target; fix the reason and real means first. No rescaling existing opponents. One retained elemental, not a swarm. Before first committing clue, pin actual roster, complete source profiles/dependencies, party and action economy, actual positions/cover, hazards including artifact and hull, boat movement/seating, retreat, injury/custody and payment terms. Use ordinary capable help only where feasible and willing. No pre-rolls, no guaranteed encounter outcome.
+
+## Closure, funding and legacy
+
+Safe harbor and living crew is a full local victory; stopping the false lane alone, saving the crew without restoring the lamp, ending the criminal enterprise alone, or withdrawing also produce distinct results. Return stolen goods to their actual owners; no automatic title or bounty. Keeper/son reconciliation, survivors' choices, injuries, repair cost and public knowledge follow events. A rescued crew may keep an empty seat at its first breakfast ashore. The lamp remains damaged if smashed; safe pilotage and stopped exchange still matter. No compulsory sequel.
+
+**Funding card — old unoffered quote HOLD.** The earlier outline proposes 250 gp from Abelard's workshop repair chest, half (125 gp) for the crew alone. Retain both as proposed whole-party terms, not a verified promise. Payer: Abelard, for cash he owns and can spend. Productive basis: lens craft/repair; turnover and owned disposable cash unknown. At campaign skilled/specialist wage levels even 250 gp represents many paid workdays gross, before expenses. Check cash by payment date minus material/worker/household costs, taxes, outstanding repairs and commitments. Value: saved lives, navigation, alternative pilotage. Proposed milestones: 125 gp for crew, remaining 125 gp for safe harbor, paid on completion if funded/agreed; separately agree harbor-only terms. Unknown available cash and payment timing hold the quote. No invented rich sponsor, public appropriation, or double pledge of repair funds. Negotiate actual affordable coin/owned services before acceptance if needed; preserve any earlier evidenced promise. [Economic rules](../../../campaign/continuity/rules-estate-economy.md). Abelard may lend his testing kit if available and trusted; not automatic magic loot. Hospitality, future pilots and trust are limited relational gains, not titles or guaranteed estate income. No transaction in prep.
+
+This story is independent of V's divine heritage. The city's practical refuge and voluntary relationships can matter to a lasting house through earned contacts and example, not forced family membership.
+
+## Everyday life and other adventures
+
+At First Meal Hall eat or talk recipes with Constance; at Orchard Steps meet a host and walk toward Old Harbor; at Courtyard Bakehouse newly arrived and older households share oven space; at Red Roof Crossing meet above tidal reach; at Glaziers' Yards watch how warped glass is checked; at the Common Hall green hear sincere disagreement about the cost of shelter. Hyacinth and Gideon care about their own work. Esther and Constance share concerns, not identical judgments; Abelard can offer a craft lesson, Antonia listen to a family. Companions can pursue ordinary interests voluntarily. No guaranteed romance, friendship, purchase or new job.
+
+Use established First Meal, Mending Day, Open Ledger, Names at Dawn and Lamp passed on only at actual appropriate occasions. Recognized membership follows existing rules, not hero status. Emergency aid is not conditional on labor or conversion.
+
+The following retain five original titles and diversify their scale; two new conditional opportunities are deliberately unrelated to the lighthouse. Pin each actual cause, site, roster, mechanics and affordable terms before introduction. No side adventure is a mandatory clue.
+
+### The Lightkeeper’s Breakfast — short supernatural incident
+
+Constance serves food from a dead keeper's tray; a third bowl frosts where his benign spirit tries to sit. He points toward a 15-by-15-foot pantry where a hostile specter threatens his living daughter. Serving hatch, kitchen door and narrow sea stair/exterior door offer routes. The specter moves through ordinary walls as difficult terrain; doors aren't magical barriers. Opening a real sunlit approach may put the specter itself in sunlight; only then does its source Sunlight Sensitivity impose disadvantage on its attacks and sight-based Perception checks. It is not automatic damage or a barrier. Evacuate the kitchen, reach the daughter, turn or fight the specter, or retreat. Constance and the spirit can aid within actual means; distinguish the two spirits. Saving the daughter/ending the threat closes the incident. No verified cash; hospitality only if available.
+
+### The Ship Full of Salt — exploration and monster hunt
+
+Hyacinth sees a wreck upright on a low-tide salt mound; its cook has an air pocket under an overturned copper pan. Climb mast or break into cabin; fix actual breathing and time, no guaranteed survival. Beyond southern basin: exposed 25-foot salt ridge, sloped 20-foot deck, open hold and separately buried cabin. Two submerged salt cavities below the hull refract daylight into impossible-looking depths. Local environmental wonder, not another shard. Find a safe channel, recover actual ship's property with permission and explore the cavities, or simply rescue the cook and leave.
+
+A territorial giant octopus occupies the submerged hold in the candidate version, with shell fragments and movement warning; small coastal crabs are an alternative candidate before creature clues. Pin one finite roster and depth/tide first. The octopus uses reach, restraint and ink to protect its den/escape, not omniscient pursuit onto land. Approach by rope from mast, breach cabin side, scout from boat, lure/avoid predator, fight or withdraw before submergence. A chart, rescue, defeat of the threat or rightful recovery each matters. Unknown owners, payment and exact tide/hull/underwater packet HOLD before material delivery. No automatic salvage rights.
+
+### Night Procession — memorial and quiet wonder
+
+At an actual memorial, a mourner's paper boat follows her son's spirit across the seawall, pulling linked lanterns. People follow the string, not a compulsion spell. Untie it, secure mourners, follow with a willing skiff or reel the boat in. The spirit gestures the mother toward safety and pushes the boat away: he is not calling her to drown. Let her interpret and respond herself; no forced reconciliation or resurrection. Antonia can listen. Safe remembrance or leaving it alone is closure; no bounty or required fight.
+
+### The Glass Bird — craft mystery and infiltration
+
+A glass kingfisher at Glaziers' Yards was made to return to its maker. It beats at a boarded window: its maker has fallen into a disused flue. Release/follow it or triangulate from roofs; a ladder or opening can resolve the brief rescue. No automatic magical item reward.
+
+A separate larger opportunity if interested: a dishonest rival has stolen identifiable samples of a distinctive glass technique and is selling copies as originals. The maker recognizes flawed copies; a fuel supplier saw crates move; a buyer/direct watch can reveal the actual sale. Workshop 30 feet square, open fuel court, 20-foot packing bay, raised 15-foot stockroom with stairs/window. Meet customers, observe sale, infiltrate to recover samples, interrupt theft or fight actual armed opposition (pin finite bandit-family roster). The rival can flee via wall road or lose reputation; no required capture, administrative hearing or secret lighthouse connection. Restore samples, stop sale or withdraw. Verify owner's means and terms before commission, private lesson only if available.
+
+### Before the Bells — moving pursuit
+
+Gideon recovered a bronze dinner bell that shows the striker the next wave. A rival crew stole bell and diver still tethered to it. Their four-seat skiff has the original two armed salvagers at the bow; the diver trails behind. Gideon can recall the wave he actually saw when he last struck it, not keep seeing future waves while the bell is stolen. Fix scene distances, remaining time, real currents and roster before introduction. Cut the towline to save diver, intercept at Southern Fish Sheds, chase from a willing boat, recover bell or let thieves escape. No extra boat occupants or automatic boarding. Actual next-wave effect, vessel movement, finite foe profiles and payment/custody HOLD until pinned; the bell is not guaranteed player equipment. Independent of main gang.
+
+### The First Meal’s Last Sack — independent defense and heist
+
+New conditional design: a separate extortion ring diverts identified grain destined for meals at Streamfoot Storeyard, hoping to resell it and intimidate witnesses. No shortage/crime already played. A carter saw sacks move; a worker saw marked grain at channel; direct surveillance can reveal transfer. Protect a delivery across Red Roof Crossing (candidate 15-foot span), trail a cart to a 35-by-25-foot store with rear channel landing and two exits, or intercept an actual reachable buyer. Pin bridge cover, carts, real cargo, finite armed bandit-family opposition and stakes before first clue. Protect workers, recover actual property, dismantle or drive off the ring; lethal defense against actual attackers is legitimate. An effective escort can finish early. No required prosecution or main-plot tie. Payment depends on the actual buyer/kitchen authority and surplus; restitution belongs to owners.
+
+### Mending Day on the Water — independent social competition
+
+New optional occasion, not an established festival/date beyond Mending Day itself. When actual organizers choose, volunteer crews test repaired boats in a harbor skills contest: line handling, buoy navigation, cooperative repair. Meet pilots at Old Harbor. Watch, repair, race with a willing partner or decline. Pin fair course, safety, weather, boats, task checks and any prize before entries; no sabotage mandatory. Hyacinth values skill, Gideon seaworthiness; competitors may win without V. Ordinary friendships and reputation may persist. No unverified prize cash.
+
+## DM handoff
+
+G1 scoped grand narrative developed. G2 conditional on actual delivery, chronology, finite roster and paid-offer funding. G3 HOLD until exact party/selected rules, profiles, geometry, vessel and local phenomenon/hazard parameters, actual recovery, custody and rewards are complete. Unintroduced alternatives may be calibrated, never revealed threats changed. Other citywide NPCs, schemes, atlas/delivery/index and capital-scale portfolio remain Master Review dependencies. This file is unplayed: no actual time, dice, choice, quest, knowledge, transaction or migration test changed.
