@@ -5,10 +5,131 @@
   "mode": "scheduled",
   "pr_number": 83,
   "request_sha": "1a1f4fee95ccefdcc6e50dc476ed852d90fea083",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr83-148a4034",
   "started_at": "2026-12-10T13:48:01.928Z",
   "claim_expires_at": "2026-12-10T14:13:01.928Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T13:51:36.320Z",
+  "tested_sha": "efbb5963bff564d531c22487af546acdd88a4028",
+  "source_commit": "a9fa30aad8167c5874186205de1816e51137bde6",
+  "phase_commits": {
+    "claim": "9962b4b7cd93e4a22b3759eab35a45271a141702",
+    "writer_lease": "c6d46a9cf7d334846e314c4d9f144b08a0e2c537",
+    "verified_repair": "efbb5963bff564d531c22487af546acdd88a4028"
+  },
+  "summary": "Repaired a watchdog catalogue failure caused by an already-approved local activity. Local activities keep delivery/evidence/consent guards but do not satisfy substantial regional storyline coverage. Four changed files independently read back; exact published commit tested. Accepted history and gameplay unchanged. Full pass remains partial due to city coverage test failures and newly visible history-connection diagnostics.",
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery.QuestWatchdogTests -q",
+      "exit_code": 0,
+      "output_sha256": "2cee6152ddaaeb38a1de352d7a83f3ed086d7ea86f008d84961df88782147153"
+    },
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -q",
+      "exit_code": 1,
+      "output_sha256": "8f661fdce5e2cb70f15511ae66faec39915a3d94aecc1d5b24490e3d51c1dc82"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "exit_code": 0,
+      "output_sha256": "00487ae145d322d905e2ceccad232966a0ac9bb651d239f9d81a3aefad161416"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "exit_code": 0,
+      "output_sha256": "f66e56d10ff7cf65a676f328ebfb096ed6d27f1f14d099a7c40163c7c18d97dc"
+    }
+  ],
+  "validation_results": {
+    "core_watchdog_tests": "13 passed, including local-scale validation, unknown-scale/missing-owner rejection and local activity exclusion from substantial-storyline count; missed-delivery detection retained.",
+    "full_suite": "15 tests: 13 passed, 2 failed. Baseline13-test run before repair had the same2 failures plus1 catalogue error.",
+    "accepted_replay": "--report exit0 at exact accepted Day462 checkpoint; --verify-cache exit0.",
+    "remaining_tests": [
+      "CityAdventureCoverageTests.test_city_cast_names_and_spoken_forms:355 spoken names but351 unique values; approved identities not renamed or evidence waived.",
+      "CityAdventureCoverageTests.test_established_cities_have_local_delivery_and_clock_owners:root-file-only assertion rejects existing registered support packets. Test not relaxed without a source-grounded coverage audit."
+    ],
+    "remaining_watchdog": "Eight HISTORY GAP diagnostics; restored reporting is not a zero-findings or creative-quality certification."
+  },
+  "remaining_history_gaps": [
+    "city-caereth-teeth",
+    "city-allhaven-bridge",
+    "city-allhaven-painted-pier",
+    "city-thalanor-river",
+    "city-thalanor-stone-under-roots",
+    "city-thalanor-brokers-lantern",
+    "city-thalanor-returning-song",
+    "city-thalanor-winter-chest"
+  ],
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "request": "1a1f4fee95ccefdcc6e50dc476ed852d90fea083",
+    "definition": "2aa571fad290d317ea11f56c5334a2f0aa2c5660",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "live_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only_diff": true,
+    "request_pin_matches": true,
+    "definition_pin_matches": true,
+    "instance_pins_match": true,
+    "production_and_smoke_gate": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_expected_head": true,
+    "claim_readback_verified": true,
+    "changed_file_readbacks_verified": true,
+    "live_revision": 0,
+    "pending_projection": 0,
+    "accepted_checkpoint_unchanged": true,
+    "owner_checkpoint_unchanged": true
+  },
+  "owner_refs": [
+    {
+      "path": "automation/quest_delivery.py",
+      "sha": "a89248036def2b87842f266d0ac7ef3a03a7c215"
+    },
+    {
+      "path": "automation/test_quest_delivery.py",
+      "sha": "f1076e139e6d508c069440c63855f14df5ae0d54"
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/README.md",
+      "sha": "6dd2c84db4b2dd543ba6c6f8839a8c066ced817c"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "sha": "064141a46c9dc74df9be90c7b0302af43ff2a641"
+    }
+  ],
+  "changed_owner_paths": [
+    "automation/quest_delivery.py",
+    "automation/test_quest_delivery.py",
+    "prep/dm-only/quest-delivery/README.md",
+    "prep/dm-only/dm-only-secret-quest-outlines.md"
+  ],
+  "scope_limits": [
+    "Prioritised actual reporting/evidence defect. Existing terminal quest handoff preserved.",
+    "No new actual gameplay sequence or verbatim prose to score; existing player-experience correction retained.",
+    "Current region and scene briefings remain valid at unchanged pause; no generated live packet hand edit.",
+    "Northern founder/rival and LR-A field-account custodian editorial cursors retained; their next substantive preparation is not claimed completed.",
+    "No new regional content, NPC decision, future roll, offer, payment, time, resource change or public disclosure."
+  ],
+  "blocker": "Two pre-existing city coverage assertions fail; eight prepared-arc history connections require source-grounded review. Do not certify complete city readiness or complete editorial rotation.",
+  "next_trigger": "Explicit authorized resume referencing this partial receipt, or a distinct eligible quest request: resolve city coverage evidence and eight connection diagnostics, then continue retained editorial cursors. Preserve this verified repair and original accepted history; do not rerun on duplicate delivery.",
+  "writer_lease": {
+    "token": "QUEST-PR83-20261210",
+    "released_at": "2026-12-10T13:51:36.320Z"
+  },
+  "safeguards": {
+    "gameplay_changed": false,
+    "originals_changed": false,
+    "other_jobs_invoked": false,
+    "transport_merged": false,
+    "automation_settings_changed": false
+  }
 }
