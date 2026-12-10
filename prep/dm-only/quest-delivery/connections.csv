@@ -166,3 +166,6 @@ city-waymeet,dwarves-accord,institution,Local authority and limits follow the na
 "city-kithring-winter-standard","kithring-grete-lauter","person","Own freight terms/firsthand witness, not guaranteed knowledge.","prep/dm-only/city-adventures/kithring/winter-standard.md"
 "city-kithring-winter-standard","kithring-signe-harth","person","Independent reachable source only from actual report or witnessed event.","prep/dm-only/city-adventures/kithring/winter-standard.md"
 "city-kithring-winter-standard","city-kithring","adventure","Same city, independent cause and closure; neither adventure is prerequisite.","prep/dm-only/city-adventures/kithring/winter-standard.md"
+city-hearthmeet-reckoning,hearthmeet,place,Local headwater diversion conflict independent of flood.,content/city-maps/hearthmeet.json
+city-hearthmeet-reckoning,first-water-steps,place,Actual gauge evidence independent approach.,content/city-maps/hearthmeet.json
+city-hearthmeet-reckoning,human-states,institution,Household authority and downstream relations.,world/politics/human-states.md
