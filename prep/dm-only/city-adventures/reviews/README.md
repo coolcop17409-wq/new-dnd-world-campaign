@@ -1,40 +1,50 @@
-# City adventure editorial worksheets
+# City adventure editorial worksheets — master register
 
-Desk review of the rewritten adventures using the [adopted rubric](../../../../campaign/continuity/city-adventure-rubric.md). Each worksheet traces the city-specific cause, natural session breaks and fastest credible resolution. Numeric ratings are carried forward from the preceding edition. The new playability review is qualitative. The three-to-five-session estimate is a planning range. A session-specific encounter still requires the actual party, creature sheets, starting positions and campaign rules.
+DM only. Run CITY-CHAT-REVIEW-20261210-001. Owner update (2026-12-09 Pacific): continue review, rewrite, evidence-based reassessment and guarded publication until each of the 34 cities has at least 80/100 using the full twelve-dimension rubric; aim for 90 where substantive improvements remain. Quenwood is not in this batch. The 80-point development floor does **not** replace the adopted 85 general / 90 capital certification thresholds, C03/C05/C12 minimum ratings, stress tests or QDF G1/G2/G3. No older score, word count, speculative funding, conditional mechanics or prepared event proves readiness. Actual gameplay and public knowledge are unchanged.
 
-| City | Prior desk score | Worksheet |
-|---|---:|---|
-| [Allhaven](../allhaven.md) | 90.4 | [Evidence](allhaven.md) |
-| [Ashcrown](../ashcrown.md) | 90.8 | [Evidence](ashcrown.md) |
-| [Bellhaven](../bellhaven.md) | 90.8 | [Evidence](bellhaven.md) |
-| [Blackweir](../blackweir.md) | 90.4 | [Evidence](blackweir.md) |
-| [Caer Veylan](../caer-veylan.md) | 88.8 | [Evidence](caer-veylan.md) |
-| [Caereth](../caereth.md) | 90.4 | [Evidence](caereth.md) |
-| [Dawnrest](../dawnrest.md) | 90.8 | [Evidence](dawnrest.md) |
-| [Dunrath](../dunrath.md) | 90.4 | [Evidence](dunrath.md) |
-| [Dunwall](../dunwall.md) | 90.4 | [Evidence](dunwall.md) |
-| [Embercrown](../embercrown.md) | 90.8 | [Evidence](embercrown.md) |
-| [Frostbound](../frostbound.md) | 90.4 | [Evidence](frostbound.md) |
-| [Gorvath](../gorvath.md) | 90.8 | [Evidence](gorvath.md) |
-| [Harrowdelve](../harrowdelve.md) | 90.0 | [Evidence](harrowdelve.md) |
-| [Hearthmeet](../hearthmeet.md) | 90.8 | [Evidence](hearthmeet.md) |
-| [Hearthwick](../hearthwick.md) | 90.8 | [Evidence](hearthwick.md) |
-| [Ilarath](../ilarath.md) | 90.8 | [Evidence](ilarath.md) |
-| [Kithring](../kithring.md) | 90.4 | [Evidence](kithring.md) |
-| [Merovar](../merovar.md) | 90.4 | [Evidence](merovar.md) |
-| [Orsaven](../orsaven.md) | 92.4 | [Evidence](orsaven.md) |
-| [Prismhollow](../prismhollow.md) | 90.8 | [Evidence](prismhollow.md) |
-| [Sarazir](../sarazir.md) | 90.8 | [Evidence](sarazir.md) |
-| [Selwick](../selwick.md) | 88.8 | [Evidence](selwick.md) |
-| [Sevenarches](../sevenarches.md) | 90.8 | [Evidence](sevenarches.md) |
-| [Southwatch](../southwatch.md) | 88.8 | [Evidence](southwatch.md) |
-| [Stillglade](../stillglade.md) | 90.4 | [Evidence](stillglade.md) |
-| [Stormhold](../stormhold.md) | 90.8 | [Evidence](stormhold.md) |
-| [Talaris](../talaris.md) | 90.8 | [Evidence](talaris.md) |
-| [Thalanor](../thalanor.md) | 90.8 | [Evidence](thalanor.md) |
-| [Thornveil](../thornveil.md) | 90.8 | [Evidence](thornveil.md) |
-| [Vathrune](../vathrune.md) | 90.8 | [Evidence](vathrune.md) |
-| [Veyport](../veyport.md) | 92.4 | [Evidence](veyport.md) |
-| [Veyrhold](../veyrhold.md) | 90.8 | [Evidence](veyrhold.md) |
-| [Vhalzareth](../vhalzareth.md) | 90.8 | [Evidence](vhalzareth.md) |
-| [Waymeet](../waymeet.md) | 90.8 | [Evidence](waymeet.md) |
+Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixes checked against the inspected run-marked records. The original carried-forward ratings are historical, not validated. The new numbers below are the city reviewers' scoped reassessments; matching files prove the saved revision, not independent certification of a city's entire setting. 22/34 paired rewrites reviewed at this snapshot; 0 evidenced at the new minimum. New revisions need new verification, not the reuse of a stale score. No in-progress city owner is edited by this register.
+
+| City | Historical carried score | Reassessed before | Revised scoped score | Development and readiness | Review | Adventure / review blob |
+|---|---:|---:|---:|---|---|---|
+| [Allhaven](../allhaven.md) | 90.4 | 49.2 | 71.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](allhaven.md) | f101dc7828d4 / 0ffabef5ed5a |
+| [Ashcrown](../ashcrown.md) | 90.8 | 39.6 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](ashcrown.md) | 05bd36a3bae3 / 906d68c4d8b0 |
+| [Bellhaven](../bellhaven.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](bellhaven.md) | c340077a9be2 / 30b7327e1d95 |
+| [Blackweir](../blackweir.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](blackweir.md) | e719b389ae09 / 17b38cbc2f6c |
+| [Caer Veylan](../caer-veylan.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](caer-veylan.md) | 9cd1fcb6d5d4 / 9e602711eba6 |
+| [Caereth](../caereth.md) | 90.4 | 41.2 | 68.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](caereth.md) | 0e495a0338b6 / 822ba840d5f3 |
+| [Dawnrest](../dawnrest.md) | 90.8 | 44.0 | 67.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dawnrest.md) | 2830712c4359 / b35f457fbf1a |
+| [Dunrath](../dunrath.md) | 90.4 | 48.8 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunrath.md) | e91bf22119b4 / f572258de81d |
+| [Dunwall](../dunwall.md) | 90.4 | 45.6 | 75.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunwall.md) | 0256be776b9f / 6276a946ac83 |
+| [Embercrown](../embercrown.md) | 90.8 | 41.6 | 67.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](embercrown.md) | 1e70ba9506d7 / 12cf26a63a1f |
+| [Frostbound](../frostbound.md) | 90.4 | 46.4 | 68.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](frostbound.md) | 0b3ebb62a6b5 / ec853d98114f |
+| [Gorvath](../gorvath.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](gorvath.md) | 00b37538f62d / acb6b638289c |
+| [Harrowdelve](../harrowdelve.md) | 90.0 | 46.0 | 67.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](harrowdelve.md) | 1168fd9412b0 / f13e43514c74 |
+| [Hearthmeet](../hearthmeet.md) | 90.8 | 45.2 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthmeet.md) | 1f856793dce0 / cd4cd0c45fdc |
+| [Hearthwick](../hearthwick.md) | 90.8 | 47.2 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthwick.md) | 52afeb529d25 / 722764911f41 |
+| [Ilarath](../ilarath.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](ilarath.md) | 259f5d8fb7d8 / 1731b8f652a7 |
+| [Kithring](../kithring.md) | 90.4 | 47.2 | 76.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](kithring.md) | 1cbacbad997e / eb2aac3568b3 |
+| [Merovar](../merovar.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](merovar.md) | 4f07a55a6ece / 07d3ac99a594 |
+| [Orsaven](../orsaven.md) | 92.4 | 38.4 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](orsaven.md) | f20556be82bf / 8c04e017ac47 |
+| [Prismhollow](../prismhollow.md) | 90.8 | 42.0 | 70.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](prismhollow.md) | 65cf002befd1 / 31c89b76306c |
+| [Sarazir](../sarazir.md) | 90.8 | 42.8 | 76.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](sarazir.md) | 268b9f310ce2 / 1c5155b4301c |
+| [Selwick](../selwick.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](selwick.md) | c76d0ba8f4b3 / 4c715d15ad85 |
+| [Sevenarches](../sevenarches.md) | 90.8 | 42.4 | 77.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](sevenarches.md) | 507290bd8d83 / d1853bfb6b60 |
+| [Southwatch](../southwatch.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](southwatch.md) | 524c0d0c0add / 5ec11fb4a506 |
+| [Stillglade](../stillglade.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](stillglade.md) | cf154bb22f74 / 2a3e7f916acd |
+| [Stormhold](../stormhold.md) | 90.8 | 44.0 | 71.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](stormhold.md) | 04fc88b61cd7 / acded0ac2356 |
+| [Talaris](../talaris.md) | 90.8 | 44.0 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](talaris.md) | ca44969f4713 / b2bea760083c |
+| [Thalanor](../thalanor.md) | 90.8 | 43.2 | 68.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](thalanor.md) | c84440a35452 / c6e4c9658f39 |
+| [Thornveil](../thornveil.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](thornveil.md) | 08fab1c0668b / 48905220fe1f |
+| [Vathrune](../vathrune.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](vathrune.md) | 2ad44f1d07b3 / ac013c94ad94 |
+| [Veyport](../veyport.md) | 92.4 | 41.2 | 72.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](veyport.md) | 87d1cd58af74 / 9c29eac78b9d |
+| [Veyrhold](../veyrhold.md) | 90.8 | 47.2 | 76.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](veyrhold.md) | b7fee07b3ba2 / 0c88caca836e |
+| [Vhalzareth](../vhalzareth.md) | 90.8 | 49.2 | 72.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](vhalzareth.md) | 84dda57f1de6 / 01c8ade9fd5e |
+| [Waymeet](../waymeet.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](waymeet.md) | 716c10b6376c / 136f2f7651cb |
+
+## Master cross-city findings
+
+Distinctive settings still repeatedly combine a rescue, extraordinary hazard, and opportunistic theft/trafficking enterprise. Keep existing fixed truths and legitimate early victories. Improve breadth with independent social and political life, bold player-led expeditions, rival ambitions, strategic competition, meaningful accomplishments and definitive conclusions that do not depend on another kidnapping or a second criminal crew. In particular, distinguish Harrowdelve engineering from Kithring founding-hold politics; Hearthmeet memory and refuge from Hearthwick ecology and Thalanor forest stewardship; Talaris naval technology from Stormhold navigation and Veyport civic commerce. Do not unify their causes. A capital needs a genuine city-wide portfolio, not a forced four-chapter pattern.
+
+Shared support: use existing private actor, faction, delivery, and world-development owners, linked to specific city outlines, with conditional actor means and actual source provenance. Exact local magic, committed facts, affordable terms and actual party encounter checks remain binding. Preserve public atlas IDs, map scale uncertainty, accepted offers and play. Do not mark an introduction or a scheme action as having happened. Shared routing cannot itself raise a city score. Master reviews the actual revised content and recalculates all twelve weighted dimensions after changes. Record explicit holds and outstanding evidence; do not relabel them as a pass when reaching 80.
+
+[Adopted rubric](../../../../campaign/continuity/city-adventure-rubric.md) · [QDF-1](../../../../campaign/continuity/rules-quest-design.md) · [Adventure register](../README.md).

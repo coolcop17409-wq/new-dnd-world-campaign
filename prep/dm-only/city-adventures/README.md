@@ -39,9 +39,13 @@
 | [Vhalzareth](vhalzareth.md) | Nine Minutes on the Freight Lift | Find the four workers taken from Stepside Kitchens and break the broker’s route between the ledges. |
 | [Waymeet](waymeet.md) | The Road That Walked Away | Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with. |
 
+## Owner development target
+
+For the 34-city review batch, continue substantive unplayed development to at least 80/100, aiming at 90; consult the [current master register](reviews/README.md) for evidence and outstanding gates. The adopted certification thresholds and QDF-1 remain binding. No score authorizes play of a held effect, paid offer or encounter. City chat writers own their local revisions; coordinate shared support with the cooperative writer and do not overwrite concurrent work.
+
 ## Running one city
 
-Start with whichever witness the party can actually reach. Each grand adventure has four connected chapters. Allow roughly three to five sessions if the players pursue the people and choices in those chapters. Two short chapters can share an evening. Flight, a bargain, a good deduction or an early victory can close the story sooner. Use the section on an early win to see which people still need help; let the party decide whether to stay. Side adventures stand on their own.
+Start with whichever witness the party can actually reach. Each grand adventure uses a connected situation network with a city-specific scale, intermediate accomplishments and independent branches. Consult the current owner and review rather than assuming four chapters or a fixed number of sessions. Plan several substantial sessions where the network supports them; a capital also needs longer independent arcs and ordinary life. Flight, a bargain, a good deduction or an early victory can close the story sooner. Use the section on an early win to see which people still need help; let the party decide whether to stay. Side adventures stand on their own.
 
 At a session break, keep the party’s location, who is safe, who holds the disputed object or route, and what a rival can actually do next. Resume from those facts. Advance a threat on its stated trigger. A potential auction, procession or ship departure must have time to happen in play. Report an outcome through someone who could have witnessed it.
 
