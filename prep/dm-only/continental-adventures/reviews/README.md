@@ -2,6 +2,10 @@
 
 **DM only · CONTINENTAL-20261210-002 · editorial review and two additional development passes.** Base draft commit `9115192a079aa2a462cac4ac5d243ccad5efef3b`; reviewed [full 12-dimension continental rubric](../../../../campaign/continuity/continental-adventure-rubric.md) and exact original track outlines. Revised design evidence is linked per track. Same-author editorial assessment, not an independent second reviewer or actual playtest. **No track or theater passes the 80-point editorial minimum or the 90+ target.** Do not inflate ratings for source access, counts, templates or an intended revision. Actual 4/5 critical thresholds (M02, M04, M05, M07, M12), all dimensions ≥3, G1/G2/G3 scope, 20 stress tests and actual mechanics/source/funding guards control. Score describes present authored design only, not full certification of any unverified material.
 
+## Current evaluation — revision 3 (CONTINENTAL-20261210-003)
+
+See [current third-pass review](revision-3.md), [new individual development dossiers](../revision-3/), [strategic execution v3](strategic-execution-v3.md), and [operation register v3](operation-register-v3.md). All twelve improved from pass 2; average 68.1 → 75.0/100. None reaches 80 or 90; full acceptance/activation remains HOLD. Scores and evidence in this earlier register are retained as historical pass-2 results, not the current evaluations.
+
 ## 12 separately assessed tracks
 
 | ID | Adventure | Before | Revised | Delta | Review / development |
