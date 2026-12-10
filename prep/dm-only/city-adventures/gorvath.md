@@ -1,58 +1,58 @@
 # Gorvath — The Beast Under the War Games
 
-**The adventure.** Stop the attack at the war games and give the river crews a chance to expose the frame-up.
+**The adventure.** An arena official plans to kill a commander using a burrowing monster and blame the river crews. Stop a public massacre or expose the assassination before imperial reprisals fall on innocent people.
 
 Gorvath is the inland river capital from which the Iron Dominion feeds armies and governs conquered lands. [City map](../../../content/city-maps/gorvath.json) · [Regional lore](../../../world/politics/iron-dominion.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Gromek Ursuk.** Gromek cuts a fresh loaf. Dust jumps from the knife in three slow beats. The same three beats lift a paving slab on the Bakers’ Green a handspan off the earth.
-
-**Bolgar Urdak.** Bolgar sees handlers lower a bleeding carcass through the floor of the grain rounds. On the far side of the yard a buried thing turns to follow the smell.
+Gromek Ursuk sees paving stones heave beneath Bakers' Green in rhythm with a distant arena drum. Bolgar Urdak sees handlers lowering a carcass beneath the Eastern Grain Rounds. He suspects the beast is being prepared for the war games.
 
 ## Behind the trouble
 
-The Iron Dominion can compel river crews to supply its armies, then put those same crews on display at the war games. Urshak has trained a bulette to break ground where a particular arena drum pounds. He means to kill his commander in public and let the levied crews take the blame. He needs the public blame as much as he needs the kill.
+Urshak, a master of the arena drums, has conditioned a captured bulette to follow a distinctive combination of vibrations and food scent through excavated ground. He wants to assassinate a rival commander during the war games, then make the levied river workers appear responsible. An accomplice planted their markings on a spare drum. The monster is not a perfectly controlled weapon; Urshak risks killing spectators and soldiers as well. The Dominion's slavery, Gruumsh's authority and military system are existing facts; exposing this crime does not reform them automatically.
 
-**Urshak, master of the arena drums.** He believes Gorvath remembers only victories and intends to write his own with a rival’s blood. Even in retreat he keeps time with his heel.
+## People and competing interests
+
+Kharzug Tamarok wants secure supplies and proof before he risks opposing a senior officer. Bolgar wants his crew protected and may organize their escape. Gromek has connections among veterans and ordinary residents. An athlete from a subject community accepted money to give false evidence and now wants to protect her own people. Urshak seeks advancement through murder; the intended target has his own imperial interests and may value the spectacle above public safety.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The trial run
 
-At the Eastern Grain Rounds a handler tests the drum on a buried carcass. Take cover on stone and get the missing drummer out, or let Bolgar carry the party underneath by barge. His crew have been ordered to wear the river colors in the games. The boy below recognizes a second rhythm beaten from the stands. Silencing the practice drum saves the grain yard but leaves another instrument in play.
+At Eastern Grain Rounds, investigate the feeding hole from the barge approach, climb the dry store gallery or follow a handler. Rescue the missing drummer if present. The distinctive signal, bait purchases and a false-marked drum independently point toward the arena. Shut down the test without assuming the monster is permanently contained.
 
 ### A fighter’s price
 
-An athlete from a subject settlement was paid to identify a river drummer after the attack. She comes to Morgut’s cookfire to return the money. Enter her qualifying bout as a partner, guard her on the walk to the ring, or take the purse back to the payer and arrange a false accusation. She will not denounce the scheme while her teammates sit under armed guard. Winning their release changes who will stand beside the river crews.
-
-The athlete asks for a partner to take a supervised fall in the sand. She shows where the drummer stands and asks the volunteer to listen with one ear to the ground. The vibration comes *before* the drummer lifts his hands. The judges can see both. The athlete will repeat the demonstration before a crowd if somebody gets her teammates out from under the gallery guard first.
+At East Drill Square and the Bakers' Green, approach the paid athlete through Gromek, participate in the qualifying bout or trace her purse to its source. Obtain testimony before the handlers silence her. Bolgar can move the river workers away from the arena if he has time; warning the command risks reprisals if the evidence is weak.
 
 ### The night the sand moved
 
-Beneath the Bronze Casting Hall, workers rehearse the salutes. The bulette follows their vibrations along soft seams. Kharzug can move troops or clear civilian seats, but not both without warning Urshak. Take the reserve drum, bring the commander below to witness a test, or map the seam and turn the entry parade onto solid pavement. Urshak changes his public story if someone openly saves his intended victim.
+Beneath Bronze Casting Hall, explore the excavated seam, feeder chamber and reserve drum. Seize the signal apparatus, expose the accomplice to Kharzug or redirect the beast into an unoccupied drill court. The handlers are finite opponents and can fight to destroy evidence. A demonstration must be voluntary and safe for witnesses; no need to repeat the deadly test.
 
 ### The bronze games
 
-The party can challenge Urshak before the duel, face the beast on the sand, or let the athlete lead the rival salutes while Bolgar clears the river teams. The exposed commander can call off the spectacle or insist on finishing it. Someone who simply kills the beast may be acclaimed while innocent crews face reprisals. The rescued drummer and athlete decide whether to name the handlers and take that risk.
+At the war games, confront Urshak before the commander's entrance, fight the bulette on cleared sand or prevent the triggering signal and get civilians out. If the beast is already dead, expose the false accusation through the seized drum and witnesses. The commander may reward the rescue or conceal the attempted coup. River crews can seek release from this accusation, escape or use the evidence as leverage; systemic oppression remains.
 
-**If the party gets ahead.** Seizing both drums prevents the staged attack. The athlete can still ask the party to get her teammates out and confront a military establishment that has already decided which witnesses it wants.
+**If the party gets ahead.** Secure the feeder chamber and reserve drum early, protect the crew and use the false payment evidence to expose Urshak; do not manufacture a war-games finale.
 
 ## Running the danger
 
-The drum gallery overlooks soft sand from 25 feet above. The burrower follows vibration under the sand; the stone terraces give the rescuers a clear route that the beast cannot easily follow.
+The grain store's stone shelves provide refuge from a burrower that moves through softer ground; the arena has defined civilian exits, an official gallery and the service tunnel. Fix bulette/appropriate candidate, handlers, movement limits and who is in danger before the encounter. Do not let the monster emerge anywhere arbitrarily.
 
-**At play.** At lower levels let the burrower be a clearly marked arena hazard while a bandit or guard holds the reachable drum. For a party ready to face a bulette, select its actual emergence point and a veteran in a separate gallery. Don't count the crowd as combatants. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** At the opening salute, if Urshak still has a drummer within reach of the sand, the beast charges toward the vibration. Clearing the stand denies him his intended victims.
+**If the party walks away.** Urshak needs the animal alive, the matching signal and the target at the games. If interrupted he tries to dispose of evidence or flee through his actual contacts. Bolgar can seek shelter for crews and Kharzug can change orders within his authority.
 
 ## Afterward
 
-The spectators, commander, drummer and athlete may know different parts of the plot. Saving the crowd earns public gratitude. Clearing the accused requires someone who saw the setup and is willing to speak.
+The intended massacre can be prevented, Urshak defeated or exposed, and the scapegoats protected from this specific charge. A public victory may strengthen a commander the party dislikes; the party chooses whether to accept honors. No automatic change to the Dominion or its enslaved population.
 
-**Reward.** The commander names a 275 gp purse from his own games stake for saving the stands. Bolgar can claim the river crews’ freedom from this accusation only if someone exposes the handlers.
-
-Gromek feeds the rescuers at her own oven. Bolgar will give them a bunk on his next free voyage.
+**Reward.** The commander's proposed 275 gp games stake requires confirmation of available personal funds. The party can decline patronage; aid to Bolgar's crew and any legal status change require actual authority and consent.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Gromek feeds the rescuers at her own oven. Bolgar will give them a bunk on his n
 
 ## Life between adventures
 
-Gromek keeps a tray of lopsided loaves for those too proud to ask for the finest. A quiet meal with soldiers and subject laborers can end without anyone denouncing anyone.
-
-**Bronze Casting Hall.** Workers cast heavy fittings and replacement pieces for the army's wagons.
+War games, veterans' meals and shared ovens offer contrasting views of the city. At Barge Factors' Court residents work under levy; at Hearthkeepers' Garden clan households remember their dead. Gromek is proud of his bread and Bolgar wants his family to keep their own earnings.
 
 ## Other adventures
 
 ### Bronze Faces
 
-A champion takes off his helmet and finds a second bronze face growing underneath it. Hunt down the masked smith who sold it, or enter the next bout to make the thing leap to a willing challenger.
-
-The living helmet keeps its old owner’s fighting habit. It lifts its chin just before a right-handed cut. Two bouts take place in adjoining rings with an alley between. A rescuer can reach the champion between rounds without fighting through the crowd.
+A champion's enchanted helmet begins fusing to his face; a dishonest smith sold it to manipulate the next bout. Research the maker's mark, stop the contest or capture the seller and recover the release tool. Do not require a second victim to remove the cursed helm.
 
 ### The Hungry Granary
 
-Carrion crawlers have paralyzed a night crew above the grain chutes. A worker can still blink answers. Cross the beams over the crawlers, or drop spoiled meat into the empty carts to draw them below.
+Carrion crawlers have paralyzed workers above a grain chute. Reach them along the beams, lower stretchers from above or lure the predators into an empty cart bay. Clear the infestation and discover where the spoiled stores entered.
 
 ### Morgut’s Knife
 
-Morgut inherits a knife from a murdered cook. It twists toward its matching sheath every time it warms in a pot. At a veterans’ feast it points toward an officer’s boot. Follow him to whoever sold him the sheath or ask him to draw it in front of the kitchen crew. Only the people who saw the killing know who held the knife.
+Morgut's inherited enchanted knife points toward its matching sheath when warmed. At a veterans' feast it identifies the sheath on an officer's boot; that does not prove the officer killed the cook. Trace the seller, interview kitchen witnesses and determine the murderer from independent evidence.
 
 ### The Stone Wrestlers
 
-Two ancient wrestling statues suddenly finish their match. A real boy is clinging to the loser’s thumb. Climb one statue during a throw or persuade the crowd to give the defeated wrestler the victory song it remembers.
+Two animated wrestling statues resume their ancient match with a child caught on one hand. Evacuate the crowd, climb the moving statue or use the arena's known command to halt both. The event reveals a damaged control seal, not a new divine intervention.
 
 ## Map and encounter references
 
 The Bakers' Green · Eastern Grain Rounds · Barge Factors' Court · Court of Witnessed Oaths
 
 2014 *Monster Manual*. [Bulette · p. 34](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L13672-L13778) · [Veteran · p. 350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

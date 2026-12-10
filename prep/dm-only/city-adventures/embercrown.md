@@ -1,58 +1,58 @@
 # Embercrown — The Beast in the Royal Crucible
 
-**The adventure.** Free the hatchling before the next pour and decide who gets the bronze that bound its parent.
+**The adventure.** An illegal sale of a binding collar has brought a salamander into the capital's foundries. Rescue workers and its trapped young, expose the theft and decide how the crown treats the craftsmen whose labor supports its prestige.
 
 Embercrown is the royal capital of Aundar, a gold dwarven kingdom whose households have worked the Ambercrags for generations. [City map](../../../content/city-maps/embercrown.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Griselda Aurhammer.** Griselda tips a ladle and the molten bronze climbs back up the handle. On the far lip of the crucible, a hand of fire reaches for her apprentice.
-
-**Brodun Hollberg.** Brodun hears his family’s old casting bell ringing inside a sealed furnace. Between strokes someone trapped in the casting house shouts for water.
+At South Casting House molten bronze surges up Griselda Aurhammer's ladle as a fiery creature reaches toward an apprentice. Brodun Hollberg hears an old casting bell ringing in a sealed furnace. The workers halt the pour and need help entering safely.
 
 ## Behind the trouble
 
-The royal hearth is where Aundar honors a casting; the heavy pours take place at South Casting House. Valley households contribute recognizable pieces of their own bronze. Hafgrim removed a marked collar from a salamander’s old binding and sold it to pay a crew the court had dismissed. The parent found him taking the collar. He lured its young into a hollow display plinth and shut the hatch to get away. The buyer carried the collar to a wedding. An apprentice sent its empty-looking plinth back to the casting house, where the next pour will bury it in bronze.
+Hafgrim removed an old bronze collar used to restrain a salamander in the foundry's hot channels, intending to sell it to pay dismissed workers. He trapped the creature's young inside a hollow display plinth while escaping. The buyer took the collar to Long Table Hall and the plinth was mistakenly returned to South Casting House for recasting. The adult follows the young's heat and is a hostile independent creature when threatened. The royal casting is a demonstration of household contributions; a scandal can affect how the steward funds and credits the workshops.
 
-**Hafgrim, furnace thief.** He cut the collar to pay his retired crew a winter share. When the young creature cries, he finally understands what he sold.
+## People and competing interests
+
+Griselda wants all workers safe and the dangerous practice of keeping creatures in the forge ended. Brodun wants valley donations recognized and his family's stolen metal recovered. Albrecht Kupfer wants the royal casting completed and will consider postponement if confronted with the risk. Hafgrim wants to support his old crew but knowingly endangered others. The buyer wants a prestigious relic and may not know its origin.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The metal that answers
 
-Griselda stops the first pour when Erland feels a second rhythm in the ladle rail. Heat from the parent is moving toward the hidden young along the bronze. Divert the ladle and save the apprentice, or cross the service floor to open a cold bay. The crew can arrest the immediate spread. Brodun recognizes his family’s old bell beneath a layer of new bronze; the scrap that rang from the furnace was never supposed to be melted.
+At the casting house, secure the cold bay or divert the pouring channel while saving apprentices. A worker saw the empty plinth arrive; Brodun recognizes the collar's maker's mark on a missing inventory entry; the rail operator knows who moved it. These are independent routes to the buyer and plinth. Halting the casting prevents imminent burial but the adult is still loose.
 
 ### A wedding gift at Long Table Hall
 
-Each household sets a piece of its work on its own table. The buyer is displaying the stolen collar as a wedding gift. Brodun will identify the maker’s mark but wants the couple spared a public humiliation. Swap the display piece, persuade the couple to hear Erland tap the hatchling’s answering rhythm through it, or challenge the buyer before all the families. The collar indicates which of the cooled plinths holds the young.
-
-At Long Table Hall the bride turns her wedding gift over. Her father never polished the underside of a casting, because nobody paid to see that bit. She knows his file marks at once. She has a better claim to be heard than the buyer does, and will trade the collar for a chance to ask Hafgrim, in person, why he sold it. The party can arrange that meeting or take the risk of handling the exchange itself.
+Long Table Hall hosts a wedding display of household work. The stolen collar is being presented as a gift. Seek an introduction from Brodun, verify the mark with an appraiser or enter as an invited guest; bargain for return, expose its theft or take it before the buyer's hired people depart. The couple is not automatically guilty.
 
 ### Inside the cooling house
 
-At South Casting House, the lower mold beds rotate on a rail and the upper gallery overlooks the return channels. Hafgrim can turn the right plinth by hand. His old crew recognize him and may let him run. Secure the walkway for Erland, lead the parent through the hot channel, or brave the bed directly. Removing the young solves the parent’s search. It does not dispose of a collar that can bind another creature.
+Explore South Casting House's rotating mold beds, the cooling gallery and return channels to reach the plinth. Hafgrim can identify the latch; workers' handling marks or inspection of the hollow plinth are alternate means. Open the young's bay, evacuate workers and deal with the adult from the protected walkway or an isolated hot channel. No demand to kill or spare it is scripted.
 
 ### The final casting
 
-The buyer wants his commission back and has a crew waiting at the Valley Gate. Albrecht offers to keep the collar at court; Griselda wants the young and its parent to pass freely. Melt the collar into a bell in view of its makers, guard the creatures on the way to the underchannel, or stage a handover to catch the buyer. Choose who strikes the first note. A family that donated metal has good reason to remember the answer.
+At the Royal Forge or Hall of Stewardship, the recovered collar and the crew's testimony expose the sale. A buyer with armed agents at Valley Gate may still try to reclaim it. Intercept them, arrange a lawful return or destroy the dangerous binding with its owners' agreement. The court must choose how to fund future safe casting and what to do about unpaid crew claims; these do not excuse the theft.
 
-**If the party gets ahead.** Finding the plinth and opening the hot channel immediately can end the emergency. Whether the buyer keeps the means to repeat it is a different choice, and the crew who stood by Hafgrim will live with the outcome.
+**If the party gets ahead.** Halt the pour, identify and open the plinth, neutralize the adult and recover the collar through its known maker's mark.
 
 ## Running the danger
 
-Stone piers screen the return channel below the elevated pour bridge. An operator on the rail can rotate a plinth to the cold side. Someone standing at the plinth cannot also keep the bridge clear.
+The lower mold beds rotate under a fixed upper gallery. Dry cold bays offer cover from the hot channel, and the plinth can be opened only where someone can reach the latch. Establish heat and molten-metal hazards with warnings; choose finite 2014 salamander/appropriate lesser creature and guards suited to the actual party.
 
-**At play.** For a novice party the salamander remains across the channel while guards or the thief contest the rail. For a party ready for direct contact, use the adult’s 2014 reach and heat with the cooling bays available. A hot floor and the creature are both part of the danger estimate. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** Hafgrim sends the plinth to the hot floor when the next batch of household metal is called. Albrecht clears the lower hall when the parent reaches it.
+**If the party walks away.** The next pour requires a prepared mold, workers and authorization; Griselda can halt it independently. The buyer departs only when his crew and the collar are ready. The adult seeks access to its young, not indiscriminate destruction.
 
 ## Afterward
 
-The reunited salamanders can leave by the hot channel. Melting the collar makes another binding impossible with that piece of bronze. The bell can bear the names of those who supplied it.
+A rescued crew and recovered young end the immediate threat. The collar's ownership and the crown's policy can change; if the party destroys the adult in a justified fight, preserve the consequences rather than forcing guilt or a second threat.
 
-**Reward.** Griselda’s foundry crew offers 300 gp from its own pooled share of the royal casting to recover the hatchling and clear the crew. A ruined casting costs the court its bronze, not the rescuers their fee.
-
-Griselda will cast a small bell bearing the helper’s mark and invite them back to hear its first note.
+**Reward.** The crew's proposed 300 gp share must be checked against actual available proceeds and voluntary contributions; do not charge rescuers for a lost casting. A commission at the Royal Forge or workshop introduction must have legitimate authority.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Griselda will cast a small bell bearing the helper’s mark and invite them back
 
 ## Life between adventures
 
-Griselda invites a visitor to play increasingly absurd tunes on cracked castings. Her first compliment is to leave a particularly ugly bell on their workbench.
-
-**The Green Well.** A fountain provides a cool meeting place among bright copper roofs and tended planting beds.
+Join a shared meal in Lower Hearths, compare inlay work at Pattern Court, or present a commission at Long Table Hall. Griselda mentors apprentices; Brodun advocates fair credit for valley donors; Albrecht needs reliable suppliers independent of the crisis.
 
 ## Other adventures
 
 ### The Crown Mold
 
-A helmed horror stands over a mold it was ordered to protect. An apprentice is trapped beneath it. Bring the mold to the apprentice through a side rail, face the guardian, or discover why it kneels to an unfinished crown.
-
-One helmed horror stands beside the movable mold on a short rail. A viewing slit looks into the chamber before either door opens. The party can reach the rail handle through the slit using a long foundry hook.
+A helmed horror guards a royal mold and refuses to let a trapped apprentice out after receiving an ambiguous order. Inspect the command seal, move the mold safely or fight the guardian from the side rail. The steward can clarify the commission afterward.
 
 ### The Gilder’s Sun
 
-A gilded sun rolls off its parade cart with a child clinging to the rim. Its enchantment gilds whatever touches the bright face; the dark back is still wood. Pull a foundry apron over the face before catching the child or turn the rolling sun into the sand beds.
+An enchanted gilding device rolls loose during a parade with a child clinging to it. Its exposed working face coats what it touches; shield the surface, redirect it into the sand beds or reach the child from behind. Recover the device and determine why it was unsecured.
 
 ### The Last Wagon
 
-An heirloom wagon bursts through a wall on wheels of fire. Its driver went missing years ago. Leap aboard to release his hand from the brake or set the family’s old unhitching song echoing through the tunnel.
+A missing driver is bound to his family's enchanted wagon, which emerges from a disused tunnel on fire. Block the route, free him from the brake or use the family's known command to halt it. Rescue first; investigate the old disappearance with the family later.
 
 ### Supper of Seven Metals
 
-During supper a silversmith’s old spoon bends toward a diner wearing the ring stolen from its maker. It once belonged to a pair of knotted courting gifts that point to one another. The diner tries to escape in the dark. Protect the widow or follow the stained glove. The spoon identifies the ring; the widow can identify who took it.
+A silversmith's paired courting gifts magically point to one another when warmed. At a feast the widow recognizes her stolen ring on a guest. Preserve the evidence, discreetly question the wearer or trace the sale; possession alone does not prove the guest murdered the maker.
 
 ## Map and encounter references
 
 Royal Forge · Pattern Court · South Casting House · Hall of Stewardship
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Helmed Horror · p. 183](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554) · [Salamander · p. 266](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L53678-L53827) · [Guard · p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

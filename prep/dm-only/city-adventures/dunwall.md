@@ -1,58 +1,58 @@
 # Dunwall — The People Under Three Ovens Yard
 
-**The adventure.** Free the people below the ovens and break the gang’s route across occupied Dunwall.
+**The adventure.** A river gang traffics people through Dunwall's occupied port. Rescue the prisoners, dismantle its network and decide how to use evidence that exposes both gang collaborators and abuses under military rule.
 
 Dunwall commands a fortified crossing and river port on the lower Dornal. [City map](../../../content/city-maps/dunwall.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Ruth Cobbin.** Ruth pulls a loaf from the oven with a wedding ring baked into its crust. A voice below the flags says, very softly, “That one was mine.”
-
-**Imogen Sayer.** Imogen catches a little boat drifting toward the bridge pier. A boy huddles inside with an unlocked shackle on his wrist. He will point to the arch he escaped through, but he draws back at the sight of the patrol.
+Ruth Cobbin discovers a wedding ring pushed through an old cleaning slot into her bakehouse. A voice calls from below. Imogen Sayer independently rescues a boy in a drifting boat with an open shackle; he identifies the same quay arch but fears the patrol.
 
 ## Behind the trouble
 
-Dunwall’s occupied crossing brings ferrymen, occupation patrols and quay families into daily contact without giving them much reason to trust one another. Mother Mudlark uses that divide to sell prisoners across the Dornal. A narrow cleaning slot connects her holding room to the old bakehouse at Three Ovens Yard. A captive fed his wedding ring through it on the tip of a broken bread peel. The ring rolled onto Ruth’s floured board and went into the next loaf.
+Mother Mudlark uses abandoned storage tunnels to imprison people before shipping them across the Dornal. Her customers use apparently legitimate freight manifests. The suspended council cannot protect its residents through the usual charter courts; some military clerks and contractors accept bribes, while others want the gang stopped. Prisoners are held below Three Ovens Yard, in a far-bank freight pen and aboard her tug. An otyugh is a separate threat attracted to waste. Veyr's occupation is established canon and is not ended by this rescue alone.
 
-**Mother Mudlark, leader of the river gang.** She won the tug in a card game and has a soft spot for its pilot. She will turn back for him even with silver and a clear river ahead.
+## People and competing interests
+
+Ruth wants people safe and her bakery independent. Imogen wants to protect the ferry families and refuses to sacrifice escaped captives to political expediency. Waltram Burling wants a lawful clearing contract and may help if he can protect his workers. Mudlark values her profitable tug and its pilot; she will bargain or fight to retain both. Charter supporters want their council restored; responsible occupation officers may act against corruption without conceding Veyr's claim.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The last bake
 
-Ruth knows a shout will bring the wrong patrol as readily as the right one. Reach the first captives from her oven yard, or let Imogen take a skiff under the quay. An otyugh drawn by the holding pen’s waste has broken through its wall. A trapped guard and a captive are holding up the same table to keep each other out of its reach. Either can identify the tug. Only the captive knows where the people taken last week were landed.
+Enter the holding rooms through the bakehouse slot enlarged from the yard, the river access beneath Water Stair, or a guarded street inspection. A trapped guard and captive are holding a barricade against the otyugh. Save the prisoners or secure the monster's chamber; records and survivors identify an earlier shipment and the pilot. Do not confuse the predator with the traffickers.
 
 ### Across the occupied bridge
 
-The earlier prisoners unload freight behind Bridgehead Yard on the far bank. One is teaching the others a wedding song audible from Imogen’s passing ferry. Answer the refrain at the correct arch to arrange an escape. Alternatively, join the night crossing with Waltram’s quay crew and reach the pen by land. A patrol officer offers to seize the pen, but will include runaway conscripts among the prisoners. The families can choose whether to chance that.
-
-On the ferry a runaway hears his sister’s part of the wedding song from behind the freight doors. He has crossed in the same boat twice without daring to answer. He will sing if Imogen lets him stand in her cabin, out of sight of a patrolman who knows his face. If the party instead takes the landward route, he can teach them the missing line. The sister will ask who taught it before she trusts a stranger.
+At Bridge Gate Court, manifests can reveal a suspicious transfer to Bridgehead Yard. Alternatively follow Imogen's ferry route or seek a freight worker who saw the captives unloading. Free the people from the far-bank pen; obtain the ledger or a witness to the payments. The choice to enlist an honest patrol or work quietly affects who knows about the evidence.
 
 ### The pilot’s invitation
 
-The brother of one escapee steers the gang’s tug. He has kept two people on board to prevent their sale. Mother Mudlark believes him loyal and plans to collect them at the next deep tide. Let his sister board with a wedding supper, help the pilot spirit the captives off alone, or put a party on the tug and wait for Mudlark. If the pilot is exposed, she takes the tow herself.
+The tug pilot has concealed two captives aboard because one is his sister's friend. She may get a message to him, the party can board from a service skiff, or a manifest inspection can force the tug to stop. Mudlark plans to pick up the captives and proceeds at the next suitable tide. The pilot can help but cannot independently protect everyone from the gang.
 
 ### Under the last arch
 
-The channel splits at Dunwall Crossing. Only the ferry families regularly use the shoal under the small arch. Use it to intercept Mudlark or help the captives change boats under the bridge. Taking her alive gives those who fled a witness to the sale. Sinking the tug ends her trade here but may cost the pilot his livelihood. Closing either pen or catching Mudlark earns its own lasting result.
+Intercept the tug at Dunwall Crossing from the shoal, seize its berth at Dunwall River Port or confront Mudlark at her next handover. Free the captives before sinking or disabling the vessel. Evidence can be taken to an honest officer, the old charter supporters at Petition Green, affected families or several of them. The occupation may suppress or act on it; liberation requires separate political effort.
 
-**If the party gets ahead.** Capturing the tug first saves the people aboard and puts the far-bank pen within reach. The families who took shelter across the crossing can decide for themselves whether to come back.
+**If the party gets ahead.** Find the holding rooms, use victim testimony and freight manifests to rescue the far-bank captives and intercept the tug.
 
 ## Running the danger
 
-The otyugh is drawn to the waste tub in the 30-foot bay. High sills connect the holding room and bakehouse cleaning hatch above it. The crew of the tug cannot see into the pen from the bridge side.
+The bakehouse has a narrow service opening, a cellar passage and a quay access; guards and otyugh occupy separate areas. The bridge's deeper and shallow channels limit which boats can follow the tug. Prepare finite gang members, actual occupants and 2014 monster statistics. Avoid invented automatic search powers for the occupation.
 
-**At play.** For a small party, separate the waste bay from the tug crew and allow a protected route above the otyugh. A well-equipped party can meet Mudlark as a bandit captain with deckhands, provided the crossings establish where they boarded. Civilians on either bank remain civilians. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** When the shoal clears, Mudlark takes the tug toward the far-bank yard. Waltram can open his quay gate when an escapee reaches him.
+**If the party walks away.** Mudlark ships prisoners only with a buyer, a pilot, a loaded tug and sufficient water. Imogen can warn families and an honest officer can investigate actual evidence. Corrupt associates may try to remove records if they learn the network is exposed.
 
 ## Afterward
 
-Closing the near pen ends the kidnappings there. Clearing the far yard brings earlier captives out as well. Families and conscripts choose their own route home.
+Rescued people regain their freedom. Captured records and testimony may break the trafficking network and create political leverage, or only establish a local victory. The families choose whether to publicly challenge the occupation; no automatic revolt or universal approval.
 
-**Reward.** The ferry families pool 140 gp from their crossing till for the people taken from their boats. Imogen tenders it once they can account for who came home.
-
-Imogen offers passage on her own ferry and a berth by the stove. Ruth bakes the first free supper from her kitchen’s stores.
+**Reward.** Verify each of the ferry families' voluntary contributions to the proposed 140 gp pool; seized sale proceeds are restitution. A pilot route, safehouse or lawful freight commission can be offered by those authorized to grant it.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Imogen offers passage on her own ferry and a berth by the stove. Ruth bakes the 
 
 ## Life between adventures
 
-At Three Ovens Yard wait for the last bake. Ruth lets the children decide which scorched shapes resemble saints and which resemble rats. On a quiet evening both banks laugh at the same loaf.
-
-**Lamp Steps.** Lamp Steps is the shortest walk from the Riverwall streets to Dunwall’s quays.
+Three Ovens Yard sells the morning bread; Water Stair is where boat crews hire hands; at Petition Green old charter families meet with residents who want stability. Imogen teaches river navigation and Ruth wants to expand her shared oven even after the gang is gone.
 
 ## Other adventures
 
 ### The Boat Beneath the Bridge
 
-Audrey recognizes her husband’s boat upside down and moving upstream. A giant octopus is carrying it off with a live passenger in the air pocket. Reach in from a sister boat or follow it to its quiet lair.
-
-One giant octopus carries the hull along the riverbed. The air pocket sits under the bow seat. Audrey knows the hull has a small forward hatch. A second boat can reach it from above at the shallowest arch.
+Audrey identifies her husband's overturned boat being dragged by a giant octopus with a survivor in the trapped air pocket. Approach from a sister boat, cut the snagged cargo or track the animal to its sheltered lair. Return the crew and recover cargo only if safe.
 
 ### The Bell Diver
 
-A drowned chapel bell tolls whenever it hears its old keeper’s lie repeated. A salvage crew have made that lie their sales pitch on the quay. The bell is rolling in the current, with a diver’s line wrapped round its yoke. Stop the sales pitch and let the bell settle, or reach the diver between strokes.
+A salvaged bell carries a haunting tied to a specific false oath about a shipwreck. Repeating that oath makes it move, trapping a diver's line. Stop the recitation, cut the tether from a safe position or free the diver and recover the bell at slack water. Investigate the lie later.
 
 ### The Oven Wolf
 
-Ruth’s kiln burns a bundle from a missing charcoal burner’s last campsite. A wolf made of ash pads out and curls around his child. It guards her while the thieves who sold the bundle search for their stolen money in the ashes. Follow its tracks to her father’s brazier or draw the thieves away from the ovens.
+A charcoal burner's daughter identifies a protective ash spirit emerging from his stolen camp brazier. The thieves who sold the fuel are searching for concealed proceeds. Follow the spirit to the camp or confront the thieves at their buyer's store; find the missing father and account for the money separately.
 
 ### The Bride’s Last Dance
 
-At a riverside wedding the hired fiddler locks the dancers into an endless reel while his accomplice kidnaps the bride’s brother. Catch the abductor in the alleys or challenge the fiddler to change the tune.
+A hired fiddler uses an enchanted dance to immobilize wedding guests while an accomplice kidnaps the bride's brother. Disrupt the tune, rescue him from the escape route or follow the cart to its destination. The wedding can resume if the family chooses.
 
 ## Map and encounter references
 
 Three Ovens Yard · Quay Granary · Bridge Gate Court · Old Charter Hall
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Bandit Captain · p. 344](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9583) · [Giant Octopus · p. 326](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L28775-L28897) · [Otyugh · p. 248](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L47891-L48028)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

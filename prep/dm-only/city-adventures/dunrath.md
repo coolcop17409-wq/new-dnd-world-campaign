@@ -1,58 +1,58 @@
 # Dunrath — The Heart Hunters of West Crag
 
-**The adventure.** Free the stolen shepherds and expose the hunter making neighboring valleys blame one another.
+**The adventure.** A hunter is abducting shepherds and using a dangerous peryton to frame neighboring valleys. Stop the attacks and prevent a feud that could tear apart Drusk's confederate defense.
 
 Dunrath is the highland meeting town where Drusk’s member valleys, chartered towns and lordships send delegations to the First Speaker. [City map](../../../content/city-maps/dunrath.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Bridget Cooney.** Bridget’s best sheepdog tears into Guest Table House carrying a strip of human cloak. Something overhead casts a shadow shaped like the missing shepherd.
-
-**Alvin Roscoe.** Alvin sees a winged beast seize a man on Delegates’ Green. Instead of carrying him to its nest it drops him alive behind the west crag wall.
+Bridget Cooney's sheepdog brings back part of a missing shepherd's cloak. Alvin Roscoe sees a winged predator carry a living man behind the wall of West Crag Hall. Rival valley delegates accuse one another before either has proof.
 
 ## Behind the trouble
 
-Drusk valleys send their own people to Dunrath rather than trusting another valley to muster for them. Muckle Jack exploits the gaps between their search parties. He steals shepherds from one valley, ties them behind another valley’s wall, and charges both sides to track the peryton he has baited with its stolen young.
+Muckle Jack and his hunters take shepherds from one valley, transport them to a pen on land used by another, and bait a peryton with stolen young. Jack profits from paid searches and hopes frightened delegates will hire his band to control the pass. The peryton is a dangerous independent predator; he can attract it but cannot give it reliable orders. The apparent cross-valley attacks are staged. He needs the valleys to blame one another before they renew their defense agreement.
 
-**Muckle Jack, chief hunter.** He talks gently to animals and never bothers to learn a prisoner’s name. He carries the runt of the brood against his chest on cold nights.
+## People and competing interests
+
+Bridget wants her flock and people safe, regardless of their valley. Alvin wants his mill road open and resists a levy imposed by another lordship. Fergus Kinloch can convene delegates but cannot promise their taxes. Jack wants a permanent armed contract and his captives are expendable. A boy who cared for the stolen young is a witness, not a willing accomplice.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### An attack on the green
 
-The parent drops a captive inside the west wall because the hunters have used the same yard as a feeding pen. Bridget’s dog can lead the way through a sheep drain. Climbing from the green lets a hero see who opens the gate after the bird leaves. A living shepherd can identify the hounds used to take him. Saving him punctures the hunters’ story that every missing person was carried off from the air.
+At Delegates’ Green, protect the fleeing crowd, follow the beast's flight or enter the holding yard from the sheep drain. Recover a captive from the pen behind West Crag Hall. The victim recognizes Jack's hounds; the gatekeeper and tracks of the transport cages are independent leads. Do not assume the other valley arranged the attack.
 
 ### Two valleys, one dog
 
-At Upper Sheep Folds, herders have caught a boy from the other valley with a chick under his coat. He has been keeping it warm since Jack abandoned him. Let him bring his own people to the guest table, or follow his dog to a buyer bidding for chicks during the valley market. A buyer who sees two valleys acting together moves the cages to the signal hall early. A buyer left unaware brings an empty pack train within reach.
+At Upper Sheep Folds, the frightened boy and his family can reveal the buyer's contact; handlers at Valley Witness Market know the cages. A party can infiltrate a chick sale, negotiate with both delegates or follow the hunters' feed wagon. Each valley can organize a search, but neither can command the other's people. A shared search changes access and trust.
 
 ### The blind above the gorge
 
-The shepherds can guide rescuers along sheltered ledges. The buyers’ empty cages provide another way past the hunters. At the blind one prisoner can hold the chick where the parent will see it, but only from the exposed side. Clear the blind first, set the bird after an empty cage, or cover the prisoner’s retreat. The parent attacks visible threats to its brood; it takes no orders from Jack.
-
-The youngest captive still has the dog whistle Jack used on the raid. Try it from an empty blind and Jack’s hounds run to that blind instead of the prisoners. Sound it where the chick can hear and the bird answers; Jack can hear that answer too. A shepherd can show a rescuer how to whistle the dogs home at the end of the chase. They were his before Jack took them.
+At the blind above the gorge, discover the remaining prisoners and Jack's armed men. Reach the site via ledges, a rear supply track or by posing as a buyer; isolate the beast from the captives before moving cages. The prisoners know the false claims Jack sold to each valley. Free them even if Jack escapes.
 
 ### Below the falling cage
 
-Jack rides the last cage over the gorge on a hauling line. The shepherds on one slope and millers on the other each control an end. A party trusted by both can swing it onto a ledge. Otherwise go out on the line or give up the capture to save the chick and prisoner. The two valleys decide whether to share the next search or compete for it again.
+Jack may try to flee across a hauling line with a captive or the last stolen young. Stop him at a fixed anchor, intercept him at the far ledge or prioritize a rescue if pursuit risks lives. The assembly then considers whether to share patrols, hire a different escort or restore separate toll arrangements. A victory against the beast alone does not prove the valleys innocent; testimony and the contracts can.
 
-**If the party gets ahead.** Letting the brood go at once stops the parent’s attacks. The buyers and shepherds held in the manned blind remain within reach even if Jack has already lost his quarry.
+**If the party gets ahead.** Rescue the first captive, use the transport evidence to find Jack's blind, stop the predator and expose the competing contracts.
 
 ## Running the danger
 
-The blind overlooks a 35-foot gap. A rock overhang gives cover against a diving bird but leaves a climber unseen by the team on the other slope. The cage line reaches both valley tracks.
+The gorge has exposed ledges, a wind-battered hauling line and two independently accessible anchor points; the captive pen is sheltered. Fix the predator, hunters, environmental risks and their finite escape options before play. Captive rescue, negotiation and combat all have actual costs.
 
-**At play.** For a lightly equipped party put a lone bandit lookout at the blind and let the parent’s shadow telegraph exposed ground. For a seasoned party field Jack as a bandit captain with a distinct buying crew; the peryton still chooses its own targets. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** Jack moves the chicks when a buyer reaches the crag. Fergus can call a search once a shepherd or the missing dog returns.
+**If the party walks away.** Jack stages another incident only if he can acquire victims, maintain bait and move across a pass unobserved. The valleys can suspend traffic, pool search parties or retaliate on the evidence they actually possess. Fergus cannot impose a new levy.
 
 ## Afterward
 
-A reunited brood leaves the busy pass. The valley searchers can keep looking for people together or return to their own beats. A witness who chooses to speak can identify the buyers.
+Stop the abductors and predation. The confederation may become stronger through voluntary coordination or remain divided. If Jack gets away, exposed contracts can still destroy his business. The freed people decide whether to testify.
 
-**Reward.** Fergus offers 160 gp from the pass escort fund for the shepherds. Bridget’s welcome stands even if the chief hunter escapes.
-
-Bridget brings those who return the shepherd to her valley as honored guests. The shepherd gives them the dog’s whistle and will answer its call.
+**Reward.** Fergus's proposed 160 gp escort-fund reward requires authority from the actual contributors. Jack's seized funds may belong to victims; no automatic bounty for killing him.
 
 ## People to play
 
@@ -64,38 +64,34 @@ Bridget brings those who return the shepherd to her valley as honored guests. Th
 
 ## Life between adventures
 
-Bridget holds a mock vote over the last crust at the guest table. A guest who remembers a quiet delegate’s name may be invited on a later morning walk.
-
-**Turnwheel Yard.** Turnwheel Yard rents lifting wheels for handling household loads on Dunrath’s upper slope.
+Guest Table House hosts the delegates' meals; Hillcloth Hall offers craft instruction, Seven Hearths Smithy takes commissions, and the market draws storytellers from different valleys. Bridget wants a better breeding flock and Alvin a dependable winter route.
 
 ## Other adventures
 
 ### The Thing Between Two Roofs
 
-Morag Greeran sees a guest fall between two inn roofs, disappear, then fall again. His belt is caught in an old acrobat’s charm, a brass ring that returns a falling performer to the start of a leap. Someone on the loft ladder can catch him as he passes. Someone on the roof can turn the ring over a hay cart before releasing him.
-
-A roof ladder reaches a loft where the guest’s shadow lands just before his body. The iron ring in the chimney binds the fall. Hand him the ladder at the moment the shadow lands or take the ring off from outside.
+An old acrobat's enchanted ring returns a falling wearer to the start of a leap. A guest caught between inn roofs cannot stop the cycle. Catch him from the loft, move a safe landing beneath the route or remove the ring; afterward determine whether the ring was faulty or deliberately planted.
 
 ### Shepherd’s Crown
 
-Lachlan’s prize ram comes down the hill with a jewelled crown tangled in its horns. Grave robbers follow on horseback. Get the flock into the stone folds or lead the thieves up a sheep track that ends in a scramble.
+Lachlan's ram has tangled a grave robber's stolen crown in its horns. Secure the flock at the folds, intercept the mounted robbers or follow their route to the disturbed tomb. The crown belongs to its custodians, not automatically to the finder.
 
 ### The Woven Door
 
-A doorway in Deirdre’s winter tapestry opens onto a summer valley. The last shepherd through it tore the lower hem and now the valley is filling with moths. Climb inside, or pass her needle through from this side for him to follow.
+Deirdre's tapestry opens a passage to a summer valley; damage to its hem has stranded a shepherd and allowed a hostile swarm through. Secure the room, enter the pocket landscape or repair the seam with the shepherd on the safe side. Fix the doorway's limits before play.
 
 ### The Seven Hearths
 
-A smith borrowed a hearth sprite for a feast and forgot its invitation to supper. The sprite has swallowed the cook’s ring and is heating the spoons until somebody notices. Let it enter the pepper contest it came for, or look after the cook while a friend catches the sprite in the cold ash when it sneezes.
+A hearth sprite brought to a smith's feast is enraged after being confined and ignored. It has stolen the cook's ring and is heating utensils. Evacuate the kitchen, return the invitation or capture it safely in a cold hearth; solve the disagreement without demanding the player accept a prank as a grand threat.
 
 ### The Last Flock
 
-Padraig sees sheep scramble up the steep turf bank beside South Gate. A stone-backed ewe is shouldering loose rock down the slope behind them. The lamb the herders brought in bears the same stony hooves. Carry it to the low gate for the ewe to smell, or lead the ewe away while the flock clears the narrow arch.
-
-Padraig can hold the lamb at the low arch while the last sheep climb the buttress. The ewe can hear the bell through the stone, but her shoulders cannot make the tight turn below the gate.
+A stone-backed monster is driving the flock toward South Gate after a herder removed its young. Clear the gate, confront the animal on open terrain or return the young while keeping residents out of reach. The herders must decide how to protect their grazing land.
 
 ## Map and encounter references
 
 Delegates’ Green · Guest Table House · West Crag Hall · Confederate Assembly
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Peryton · p. 251](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L48598-L48735)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

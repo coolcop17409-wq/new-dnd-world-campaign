@@ -1,56 +1,58 @@
 # Harrowdelve — The Hungry Pillar of Centerbridge
 
-**The adventure.** Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed.
+**The adventure.** A salvage rig has awakened a roper beneath a crucial bridge, stranding two teams. Rescue them, confront the predator and decide whether Harrowdelve can keep its crossing open without putting more lives at risk.
 
 Harrowdelve is Kheldorn’s royal capital, built on opposite shelves of a chasm in the Ironspine. [City map](../../../content/city-maps/harrowdelve.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Magnus Brekke.** Magnus’s rescue litter comes up with its straps bitten clean through. From below the bridge someone whistles the rescue call with one note missing.
-
-**Torhild Ninefathom.** Torhild marks a crack in a pillar. The crack opens a wet eye. Across the chasm a climber vanishes sideways into what everyone thought was stone.
+At East Rescue House Magnus Brekke pulls up a litter with bitten straps. Torhild Ninefathom sees a crack on the bridge pillar open into an eye and a climber disappear below. The incomplete rescue whistle means it is unsafe to descend.
 
 ## Behind the trouble
 
-Harrowdelve spans a chasm. Its rescue houses share whistle calls, and at the Return Hall the neighborhood sets places for everyone who went below. A salvage rig was fastened to a dormant roper on the underside of Centerbridge. When it woke, the bridge crew and a second team on a lower shelf lost contact. A boy deliberately leaves the last note off the call that means “safe to descend.” The old hands know to wait for that last note.
+Bors Holmgard anchored a salvage rig to what he believed was a stone outcrop below Centerbridge; it was a dormant roper. The animal woke, attacked the rig crew and cut the lower rescue team's line. Bors had ignored a surveyor's warning about an untested anchor because his contract depended on the salvage. The roper is a predatory monster, not a living bridge or magical civic judgment. The city depends on the span, and clan halls disagree over closing it, funding a replacement rig and accepting crown inspections.
+
+## People and competing interests
+
+Magnus prioritizes everyone below, not the salvaged goods. Torhild wants credible inspection authority and acknowledges her own survey limits. Bors wants his crew back but fears ruin if the rig is lost. Bodil maintains the Return Hall's meals and knows the old return route. Clan crews may oppose closing the bridge because they need winter stores and frontier supplies.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The empty places
 
-From East Rescue House the boy sounds close. The echo off the opposite shelf lies. Compare whistles from both sides with Torhild, or descend behind the shield on Magnus’s litter. The first ledge holds an injured climber and the boy. He tied his little copper cup to the line of the *other* team. It is still tapping below. Put someone in charge of the wounded before following it.
+At East Rescue House, compare whistle echoes from both sides or lower a protected litter to the first ledge. Recover an injured climber and the boy who signaled the danger. A tapping cup on the lower line, Torhild's survey and an eyewitness identify the second team's position. Close the affected rig without assuming the whole bridge is unsound.
 
 ### The old return route
 
-Bodil hears the cup and recognizes a miners’ mealtime signal. The Return Hall cooks remember a back passage from the days when rescue teams came to the supper tables through the lower stores. Explore it from the city end through darkmantle roosts, or climb across from the salvage rig. At its midpoint the missing climbers have found a dry chamber and an iron rescue door that opens only on the gorge side.
+From the Return Hall, follow an old service passage through the lower stores to the opposite shelf; the salvage rig's side anchor provides another route. Explore the passage and any fixed darkmantle roost, then reach a stranded climber who can identify the safe exit. Clear a second rescue route before committing the last litter.
 
 ### Two sides of the span
 
-Bors can release his loaded counterweight to cover a crossing, but the falling stone will tear away his rig and also the current stretcher line. The trespasser he turned off that rig is the only climber on the lower shelf who can cross to the door. Reach her first, swing a second line from Centerbridge Exchange, or pin the roper long enough to bring the wounded back through the chamber. These choices change which routes remain usable.
-
-One of the missing crew is deaf. His team sets a lamp on the shelf edge so he can see the line rise and fall. The return team’s rope passes through that same pool of light. Two steady lifts signal a free end; a frantic pull looks like a falling climber. Let players agree on a signal with both teams before the counterweight moves. A rescuer beside the lamp can pass instructions even if the chasm swallows every whistle.
+At Centerbridge Exchange, the party can rig a new line from the opposite bank, sacrifice Bors's counterweight or use the old passage to reach the lower ledge. The counterweight may destroy the valuable rig and the existing stretcher line; establish those consequences before deciding. Bors can provide gear and witnesses, but the party must still handle the predator and terrain.
 
 ### The last litter
 
-When one end of the line is clear, the roper can be hunted from the blind side or left behind a marked exclusion line. Bors will spend his rig to get the last person up if he hears who it is. Let the party choose whose signal calls the final ascent. At the Return Hall there is a seat for every name they brought home, including the trespasser’s.
+With the lower team located, hunt the roper from cover or isolate it below a secured exclusion line while retrieving the last people. Inspect the original anchor and take findings to the Hall of the Stone Crown or the affected clan crews. They can fund a replacement, impose safety conditions or close the span temporarily. Do not require a public hearing to count the rescue as complete.
 
-**If the party gets ahead.** A fast kill makes the upper route safe. The lower rescue team is still behind a door on the far side of the gorge. If magic gets everyone up at once, grant the whole rescue and let the city’s supper be the ending.
+**If the party gets ahead.** Stop the rig, reach both teams by the independent rescue passage and clear the predator's reach; no need to sacrifice equipment if a safer route works.
 
 ## Running the danger
 
-The litter hangs 20 feet below the exchange. A tendril reaches the exposed ledge but the inner crawl turns behind solid rock. A line secured to the outer rig will fall with its counterweight.
+Centerbridge spans a chasm with an upper deck, rescue ledges and separate lower passage; falling is a genuine danger. Roper tendril reach and action economy can overwhelm a small party: verify actual 2014 statistics and choose an appropriate separated rescue objective or lesser candidate before revealing a creature. No hidden extra team or artificial countdown.
 
-**At play.** For a low-level team the roper's reach can be avoided using the rear passage with one darkmantle. For a seasoned party a direct assault is possible with the same visible tendrils and the same exposed drop. Decide separate sightlines and known escape routes before anyone descends. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** A second search party will take the exposed litter route when the rescue bell sounds unless the warning gets through. Magnus recalls them if he hears the boy.
+**If the party walks away.** Bors must choose whether to abandon the rig; Magnus suspends further descents once the warning is clear. The roper pursues reachable prey, not an abstract schedule. Clan traffic diverts only as actual crossings and workers permit.
 
 ## Afterward
 
-The safe route depends on which lines and doors survived. An uninjured roper still holds its ledge. The Return Hall holds supper for everyone who made the climb.
+Both teams recovered or accounted for, the dangerous anchor secured and the crossing inspected. A salvaged rig can preserve livelihoods; sacrificing it is a legitimate cost, not a failure. Crown and clans decide their future inspection arrangement.
 
-**Reward.** Bors offers his 210 gp share of the rig’s last haul to bring the people under the bridge back alive.
-
-Magnus offers rescue training and the use of his litter. Torhild cuts the boy’s missing note into the handle so the warning will travel.
+**Reward.** Bors's proposed 210 gp haul share needs confirmation of actual funds. Rescue crews' wages and repair costs are separate; do not require the party to replace sacrificed property unless an actual agreement makes them responsible.
 
 ## People to play
 
@@ -62,32 +64,30 @@ Magnus offers rescue training and the use of his litter. Torhild cuts the boy’
 
 ## Life between adventures
 
-Magnus teaches children a song for taking turns on a ladder. He also sings it over dominoes, to the great annoyance of everyone who knows what comes next.
-
-**South Bins.** A line of guarded storehouses supplies relief wagons, travelers and workers from the near valleys.
+At Return Hall, neighbors lay a place for each returning worker; Levelmakers' Court offers surveying and stonework lessons; at Temple of the Bridgewardens people honor rescuers. Magnus trains volunteers and Torhild wants better crossing records, whether or not the party takes the adventure.
 
 ## Other adventures
 
 ### The Meal Beneath the Bridge
 
-Bodil lowers a miner’s dinner and feels three answering tugs. Her husband died last winter. Follow the lunch tin to a child caught on a darkmantle ledge who learned the signal from his father.
-
-Two darkmantles hang over the child like folded rags. The tin hangs 25 feet down on the outside of the arch. One rescue line reaches his ledge. A second lowered from the arch crown provides an exit away from the nest.
+Bodil's dinner line receives the old three-tug signal from a child stranded on a darkmantle ledge. Identify the child by voice, use a second rope from a service stair or clear the roost; return him to his family.
 
 ### The Returning Hammer
 
-A returning hammer flies out of a sealed shaft with a torn glove caught in its loop. The trapped smith wrapped it there on purpose. His hammer comes back to his hand when he whistles. Tie a line to it and listen for the whistle, or follow the first return flight before the roosting creatures cut off the shaft.
+A smith trapped in a sealed shaft has sent his returning hammer out with a torn glove. Follow its return path, map the shaft with sound or approach through the old mine access. Rescue him while securing the unstable opening.
 
 ### Dinner Across the Gap
 
-Halfway through a bridge feast every lantern goes out. A living patch of darkness has crawled over a young guest. Feel along the table ropes or lead it toward the only uncovered lamp.
+At a bridge feast a darkmantle has enveloped a guest and extinguished nearby light. Use the table ropes to evacuate the crowd, illuminate an uncovered refuge or fight the creature on clear stone. The feast can continue if the guests want.
 
 ### The Return Hall Duel
 
-A challenger wears the matched gauntlets of two dead rivals. His fists try to kill each other, with anyone between them in danger. Fight him apart from the crowd or let the two gauntlets finish their duel across a stone gate.
+A duelist put on two cursed gauntlets containing hostile echoes of former rivals. Move him away from spectators, recover the maker's release instructions or restrain and remove the gauntlets. The quarrel belongs to the dead, not to everyone attending the tournament.
 
 ## Map and encounter references
 
 Temple of the Bridgewardens · East Rescue House · Centerbridge Exchange · Hall of the Stone Crown
 
 2014 *Monster Manual*. [Darkmantle · p. 46](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L17611-L17715) · [Roper · p. 261](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L52727-L52868)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.
