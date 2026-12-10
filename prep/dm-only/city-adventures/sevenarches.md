@@ -1,56 +1,58 @@
 # Sevenarches — The Ferryman at the Eighth Arch
 
-**The adventure.** Return the houses the dead ferryman took and help two siblings choose their own shores.
+**The adventure.** A forgotten magical ferry has carried occupied riverside homes into a dangerous flooded refuge. Recover the missing families and confront a league dispute over who can promise safe crossings and housing when the river rises.
 
 Sevenarches is the river seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. [City map](../../../content/city-maps/sevenarches.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Bonnie Throssel.** Bonnie’s passengers can count eight bridges from the Common Boat Steps. Under the extra arch a little girl in a nightdress is rowing a house as if it were a boat.
-
-**Old Cormorant.** Old Cormorant hears his dead ferry partner hail him from the wrong bank. The fare she offers is a coin they buried together when they were children.
+From Common Boat Steps, Bonnie Throssel sees an extra stone arch in the fog and a row of moored homes drifting toward it. Old Cormorant hears the voice of his deceased ferry partner offering a crossing from inside the arch. People on the bank shout for their relatives.
 
 ## Behind the trouble
 
-The original ferryman took anyone with a home on the two banks. A grieving child reversed that offer: she gave her home as the fare for a visit to her dead brother. The dead ferryman accepted. Houses moored to hers went with it because he mistook the joined mooring rope for the boundary of one household. Every new house that pays into that same tow extends the village. Simply stopping fares prevents it from growing.
+An old ferry charter bound a spirit to carry any traveler who paid a copper fare across the river. Its surviving enchanted toll arch connects to a bounded refuge used during earlier floods. A grieving child paid the ferryman with the household's old fare token to seek her deceased brother. The ferry's damaged towing enchantment caught neighboring occupied houseboats and drew them inside. More boats are drawn in only when attached to the same tow and another token is accepted. The ferryman follows the terms of the old service but no longer understands that the refuge is unsafe for the living. The missing homes are physical vessels, not entire streets detached from their foundations. The brother and partner are spirit echoes; no automatic resurrection.
+
+## People and competing interests
+
+Bonnie wants every living passenger to choose whether to return and seeks safe boat access. Old Cormorant wants one more conversation with his partner but will not sacrifice another family without thought. Gilbert Odwell represents barge owners whose freight depends on the crossings. Eastbank residents need high-ground lodging; league sponsors disagree about using common money for boat houses and relief rather than repairs to profitable crossings. The ferryman wants to fulfill his obsolete charter, not deliberately kill the living.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### Catch the floating street
 
-Board the first house from Common Boat Steps or pilot a ferry beneath the eighth arch. The child rows with a bread paddle because her real oar is still tied to the far side of the shared tow. Save people from the drifting roofs, or follow that rope and cut it where it joins the living bank. The ferryman honors the cut. Houses already through the arch remain on the other side.
+At Common Boat Steps, secure the towline, board the first houseboat or guide a rescue ferry through the extra arch. Stop accepting fares and detach new boats on the living side. One returned resident, the old toll token and Cormorant's account independently identify the ferry's origin. Free the child if reachable rather than withholding the rescue until a later chapter.
 
 ### Seven banks at supper
 
-At High Refuge Terraces the living can smell the suppers cooking in their missing houses. At the dead village the houses have lit windows but empty earth beneath them. An old couple wants to stay with their children; their lodger wants his river home back. Bonnie can bring the families to opposite sides of the same window, or build a second threshold from an empty boat at South Boat Cradle. This gives the dead a way to keep a guest without taking the home of the living.
-
-The lodger pushes a kettle through the open window of a missing house. Its lid rattles in the living village; the kettle whistles among the dead. A line tied to the handle touches both banks while someone holds the window. Let the residents use the trick to speak across the river and decide what they will send home with the tow. One man wants his bed back and is willing to leave its quilt with his wife.
+From High Refuge Terraces, find displaced relatives and identify who is missing. Old ferry records at League Halls reveal a maintenance access from West Landing. Enter that route or follow Bonnie through the arch; reach the refuge's raised moorings and let living passengers decide where to go. The ferryman cannot grant safe permanent housing in an unstable flooded chamber.
 
 ### Across the arch webs
 
-The child has reached her brother, but her house drifted between the arches while she was inside it. Follow Cormorant by the toll garden or move from roof to roof on the net of living silk. The spiders defend their egg cases, and the silk also keeps the houses together. Free the pair, secure the tow or trade the ferryman a boat he can moor to. He will hold a passage open for a fare freely given.
+Explore the old refuge beneath the arch. Giant spiders have anchored webs between unused boats, trapping the child's vessel on the far side. Clear the webs from stable roofs, approach by the toll maintenance walkway or use a spare rope to secure the vessel before confronting the spiders. The spirit echoes can guide the party but cannot physically rescue the living. Recover the ferryman's charter seal and a working exit.
 
 ### Row the village home
 
-Let the returning households take their own towline and choose a living bank. Persuade the ferryman to keep the empty boats as his village, take his tiller, or break the arch once everyone who wants to leave is through. Old Cormorant recognizes the voice calling him as his own lost partner. He may spend a last crossing with her even if no stranger chooses to follow.
+Return occupied boats to the living bank, negotiate an end to the obsolete ferry service or destroy its anchor after everyone is clear. The league must allocate safe moorings, repair funds and temporary shelter at High Refuge Terraces. The party may support an affected household association or take the rescue reward and depart. Cormorant decides for himself whether to remain for a farewell; no player is required to give up the living world.
 
-**If the party gets ahead.** A flight directly to the child can reunite her with her brother early. Their wish and the wishes of the households attached to her boat remain independent; the ferryman will accept a settlement as soon as they find one.
+**If the party gets ahead.** Stop the tow and use the known maintenance route to return the living, then close the charter anchor. No compelled reunion with the dead.
 
 ## Running the danger
 
-Silk joins dry rooftops drifting 10–20 feet apart beneath the phantom arch. Securing a house with a real tow lets the party cut its silk without setting it adrift.
+Two towlines connect the moored boats; the refuge has a raised maintenance walkway and a flooded center. Set the finite spiders, water level, arch capacity and closure requirements before anyone enters. Cutting a rope changes actual boat movement; no house or person vanishes unless attached to the defined effect.
 
-**At play.** For a fragile party use a lone giant wolf spider guarding an egg case away from the return line. For seasoned climbers use giant spiders on separate strands. Establish safe roofs and which threads carry houses before anyone cuts a web. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** A house newly tied to the child’s tow crosses when the ferryman accepts a fare. A severed line cannot pull another house in.
+**If the party walks away.** Further boats can enter only through the same arch on the affected tow while a token is accepted. Bonnie can stop departures and Gilbert can arrange boats if he has crew and funds. The spirit will not independently expand its magic beyond its original charter.
 
 ## Afterward
 
-Willing households come back under their own tow. Empty boats or a home freely offered can house the drowned. Breaking the passage closes it to both sides.
+Account for the missing and close or restore safe operation of the ferry. Residents keep their homes if recoverable; the league may strengthen common flood relief or continue to favor freight interests. Recovered boats remain their owners' property.
 
-**Reward.** Gilbert offers 200 gp from his barge association’s recovery purse for returning the occupied boats and houses whose people ask to come back.
-
-Bonnie sets a place on her boat for those who brought the houses home. Cormorant will show them the crossing only he and his partner knew.
+**Reward.** Gilbert's proposed 200 gp recovery purse needs actual association approval and available funds. No one is paid for forcibly returning an unwilling adult unless a separate lawful emergency applies.
 
 ## People to play
 
@@ -62,38 +64,34 @@ Bonnie sets a place on her boat for those who brought the houses home. Cormorant
 
 ## Life between adventures
 
-At South Road Garden families tune hollow reeds to the hum of each bridge. Bonnie collects the inevitable wrong notes in songs of their own.
-
-**Bridgehead Market.** Carts can draw up to the stalls from the inland lanes while hand porters arrive from the quay.
+East Bridge Inn welcomes travelers, Bridgegarden is a social gathering place, and boatwrights at South Boat Cradle train apprentices. Bonnie wants her own larger passenger craft; Cormorant teaches river skills; Gilbert seeks improved cross-league freight terms.
 
 ## Other adventures
 
 ### The Lantern Under the Feast
 
-Humphrey’s festival lantern bobs beneath the transparent floor of a moored hall. Someone is tapping a distress call on it from a spider-silk bag. Get beneath the floor or cut through the banquet table.
-
-One giant spider guards the silk bag 10 feet below the hall. The waterline is another five feet down. The lantern swings freely only at the edge of the platform. A rescuer at that edge can catch the bag when the web parts.
+A festival lantern beneath a moored hall reveals a person trapped in a spider's web against the floor. Enter by boat under the hall or open a service hatch; clear the finite spiders without endangering the diners. The lantern is a distress signal, not the cause.
 
 ### The Floating Kitchen
 
-A cook’s galley breaks its mooring during the fireworks. Its charmed serving rudder follows whoever is ringing the meal bell, and a thief has just stolen that bell. Catch the thief by dinghy or get aboard the drifting kitchen and lift its rudder before it reaches the occupied steps.
+A kitchen boat breaks loose and its enchanted rudder follows the sound of a stolen meal bell. Board the galley from a dinghy, stop the bell or detach the rudder before it reaches the crowded steps. Identify the thief and restore the cook's livelihood.
 
 ### The Bridgegarden Seeds
 
-Christopher’s stolen seeds sprout in a pickpocket’s coat. The roots cling to the first living thing they reach. Find him in the climbing garden before he and the pursuing nursery keeper fall together.
+A pickpocket stole Christopher's experimental climbing seeds; rapidly growing vines catch him and a nursery keeper on a garden wall. Brace both people, cut the roots at their source or recover the seed box's release charm. The seeds remain valuable only if safely contained.
 
 ### Seven Songs
 
-Joyce knows the holiday tune that opens a stone fish’s mouth under the bridge. People drop offerings through a slot in its head every spring. When the mouth opens this year, a living hand reaches out from the chamber behind it. Keep playing while someone pulls the trapped swimmer past the teeth.
+A seasonal tune opens a shrine's stone fish-shaped sluice beneath a bridge. This year a swimmer is trapped in the chamber behind it. Keep the gate open with the known tune or brace it mechanically; extract the swimmer by line and repair the damaged latch.
 
 ### The Valley in a Bottle
 
-When a bottle shatters on a terrace, a tiny valley spills across the flagstones and begins to grow. Climb in to steer a miniature flood away from its inhabitants or find the glassblower who can blow a second sky over them.
-
-On one side of the model valley is a dry ravine; on the other, a village about to flood. A finger drawn through the wet model opens a ditch inside it. Christopher can hold the bottle’s neck steady while someone crosses the rim.
+An experimental glass vessel containing a cultivated miniature landscape breaks at Terrace Rise. Its inhabitants are in danger from a leaking irrigation enchantment. Stabilize the leaking focus, use the maker's documented release route or help inhabitants reach a safe enclosure before the glassblower reseals it. Establish scale and physical rules before play.
 
 ## Map and encounter references
 
 Common Boat Steps · High Refuge Terraces · South Boat Cradle · League Halls
 
 2014 *Monster Manual*. [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691) · [Giant Wolf Spider · p. 330](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L30082-L30201)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

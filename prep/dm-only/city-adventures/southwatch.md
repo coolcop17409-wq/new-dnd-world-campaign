@@ -1,58 +1,58 @@
 # Southwatch — The Song Thief of Lastlight Landing
 
-**The adventure.** Bring the children back from the harpy’s call and free the drowned voices sold to their households.
+**The adventure.** A showman is exploiting bereaved sailors' families and using a harpy to abduct people from the waterfront. Rescue the children, end his operation and confront the harbor interests that let him profit.
 
 Southwatch is Oathmark’s seaport on the Serean Sea. [City map](../../../content/city-maps/southwatch.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Dinah Pember.** Dinah starts the welcome song at supper. Before the children can answer, her dead sister sings the next line from the harbor. Three children leave the table to look for the caller.
-
-**Cosmas Vico.** Cosmas hears his buried crewmate sing from beneath the pleasure ship’s stage. He knows it is her voice because she gets the same line wrong. From above the ship, something with wings repeats it perfectly.
+Dinah Pember hears her dead sister's voice answer the homecoming song at Returning Banks Kitchen. Three children head toward the landing as if entranced. At Lastlight Landing, Cosmas Vico recognizes the same voices coming from a pleasure ship beneath a winged creature.
 
 ## Behind the trouble
 
-Southwatch’s Returning Banks Kitchen hosts families whose sailors come and go from Lastlight Landing. At each return supper, a host sings a sailor’s name and the crew supplies the answering verse. Cantor Undertow sold the families whistles containing the last breaths of drowned sailors. He taught a harpy their *answers*, then put on shows to sell fresh recordings to anyone grieving the first losses. She calls to people she can hear singing on shore.
+Cantor Undertow bought magical recordings of drowned sailors' final words and sold copies to grieving families as genuine communications. He taught a captive harpy the households' responses, then uses it to lure people toward his pleasure ship, where accomplices abduct them for ransom or to intimidate witnesses. The recorded voices are not captive souls; they are limited magical impressions, and the harpy cannot speak with the dead. The singer needs fresh publicity and willing harbor backers. Merchants want performances and safe shipping, inland delegates want scarce common funds spent on roads, and the families' plight makes the dispute immediate.
 
-**Cantor Undertow, singer who sells the voices of the drowned.** He remembers each customer’s favorite verse and none of the dead by name. He carries one whistle he has never played.
+## People and competing interests
+
+Dinah wants the children back and her kitchen free from exploitation. Cosmas knows the returning crews and wants the real fate of his crewmate respected. Octavia Boyce can negotiate harbor assistance, but cannot spend all Oathmark's money. The singer wants profits and a permanent berth; the harpy is dangerous and may turn on him if freed. Some patrons are unwitting customers, others know he is coercing families.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### An empty place at supper
 
-When Dinah hears an answer in her own dead sister’s voice, her soup ladle lands on the floor. Get the children away from the answering music, follow the harpy overhead, or row alongside a returning crew to break up the sound at the source. The bird stops singing while it feeds. Cosmas recognizes which chorister supplied the verses because his crewmate always got one line wrong.
+At the kitchen and landing, interrupt the harpy's song, guide the children uphill or follow the creature to the pleasure ship. One rescued child's account, Cosmas's recognition of the recorded line and a whistle's maker mark reveal the showman's method. Disable the source of the charm before a second abduction; not every listener is automatically affected.
 
 ### The families who paid
 
-At the Inland Letter House relatives wait with whistles and half-remembered verses. A widow will give up hers after the party brings the dead sailor’s sister to a private supper. Another wants the price back and knows how to get aboard the singer’s advertised matinee. Open a single whistle, then let the family hear the breath leave for the water. Breaking it also silences it, but they will know what that costs.
+At Inland Letter House, compare paid receipts and the whistles with relatives who heard the singer. An honest stagehand can identify the backstage route; the harbor's berth records identify the ship independently. Obtain a ticket, arrange an interview with the singer or board from the maintenance hatch. Some relatives want their recordings preserved, others want them destroyed.
 
 ### Steal the chorus
 
-Go aboard the pleasure ship as ticket holders or climb through the stage hatch on the outgoing tide. Under the dancing floor are the masters, a voice in each shell. Each master stays there even if every whistle sold ashore is returned. Free one at a time, take the rack to the landing, or give a dead crewmate the chance to speak through the stage trumpet. The deckhands heard a promise of royalties. Hearing the dead can turn them against the singer.
-
-During the matinee a trapped sailor uses the stage trumpet to sing the verse the cantor always gets wrong. A deckhand in the front row quietly supplies the right word. Give the players time to let the two finish. The deckhand will then lead a chorus loud enough to cover a rescue under the floor. If the party makes the theft in silence she can still identify the right shell by the chipped lip she once mended.
+Under the dancing floor, find the missing children, master shell recordings and the accomplices' ransom ledger. Enter from the stage hatch, use a deck crew's access or intercept a prisoner transfer. Free the captives and control the harpy's actual perch before removing the recordings. Keep the creature's separate objective clear; it does not have arbitrary command of every recorded voice.
 
 ### The homecoming
 
-The harpy answers only the voices it was taught. Mix the households’ new verses, fight the bird with the children safe uphill, or send the master shells to sea with their owners. The singer can be caught on stage or pursued as he rows away with the takings. Whether the next supper has music is for the living families to decide.
+Confront the singer aboard or intercept his escape at the Serean Quays. Expose the knowing backers with the ledger and witnesses, not just their attendance at a show. Household representatives can fund genuine waterfront protection, withdraw a performance charter or prioritize other improvements. The families choose what to do with their recordings and welcome songs; a successful rescue does not require them to give up remembrance.
 
-**If the party gets ahead.** Killing the harpy immediately stops the calls ashore. The dead are still being sold from the ship. A heist or a public performance can free those voices with no second harpy appearing.
+**If the party gets ahead.** Stop the song, reach the ship through its berth record or stagehand, free captives and seize the ledger; the homecoming can be ordinary.
 
 ## Running the danger
 
-A shell frame hangs beneath the boards at the pleasure ship’s stern. Ladders climb 30 feet to the yardarm. The families’ whistles and the master shells can be recovered separately.
+The pleasure ship has a public deck, a service hatch, a captive compartment beneath the stage and a high perch. Use actual 2014 harpy song mechanics and hearing/line-of-sight limits; fix accomplice count and positions. Quiet approach, ordinary rescue boats and landward exits are real options.
 
-**At play.** For a small party use one harpy with the children sheltered beyond its song and offer a clear shore route. For a stronger boarding party add appropriate deck opposition only if still loyal. Consider the whole party’s ability to counter charm before placing a victim beside an open drop. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned.
+**If the party walks away.** The showman needs a reachable audience, trained responses, a berth and helpers to stage another abduction. Dinah can stop her supper song and Cosmas can warn incoming crews. The singer may flee only with an available boat and retained proceeds.
 
 ## Afterward
 
-Free voices go back to the sea, with a last word for a listener they choose. Families need never buy another performance. A singer who gets away still has the takings.
+Return the children and end the coercive operation. Patrons may be held accountable according to their actual involvement; family recordings may be kept or destroyed voluntarily. Trade and the separate dispute over public spending continue.
 
-**Reward.** Octavia offers 175 gp of the carriers’ own harbor rescue money to bring the children home. The dead have no debts to the singer.
-
-Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossing to someone the crew has come to trust.
+**Reward.** Octavia's proposed 175 gp carrier rescue fund must be verified against authority and voluntary contributions. Payments extracted from families are restitution, not party loot.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossi
 
 ## Life between adventures
 
-Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear. Dinah has a song for exactly that occasion.
-
-**The Watermarket.** Skiffs deliver baskets by water while yards on either side admit carts and pack animals.
+Help with a real homecoming meal, talk with inland drivers at Harness Court, learn the route to Lastlight from working sailors or attend the Basket Auction. Dinah wants to preserve hospitality, Cosmas wants a steady berth, and Octavia negotiates freight contracts independently.
 
 ## Other adventures
 
 ### The Stone Passenger
 
-Nasrin puts a warm coat over a motionless stranger on the quay. At sundown the gargoyle wakes. It wants asylum from the sculptor who broke its mate. A collector has followed it over the water with a stone cage.
-
-One gargoyle shelters beneath a low awning. The sculptor’s collector waits at the tidal stair with two armed rowers. Nasrin can move the stranger into the crowded kitchen or help it reach high ground before the tide floats the cage.
+A gargoyle sought sanctuary on the quay after its sculptor destroyed a companion. A collector arrives with a stone cage claiming ownership. Verify its origin and behavior, find a safe place for it at dusk or oppose the collector's coercion; a sentient creature's consent matters.
 
 ### The Basket Auction
 
-A child fleeing a pearl-smuggling crew hides inside a basket on auction day. The buyer hears her sneeze. Two crew members are following the basket, convinced she has their best pearls. Get her back to her family, send the empty basket on or ask her what she actually saw in the sorting room.
+A pearl-smuggling crew pursues a child who hid in an auction basket after seeing its sorting room. Protect her, send the empty basket as a decoy or secure evidence at the sorting site; do not assume she stole the pearls.
 
 ### The Folded Roof
 
-A folded sail opens into a seaside cottage complete with a fire and a sleeping stranger. Unfold the last corner to wake her, but listen first. Someone outside her little window is sawing through the shutters.
+An enchanted folding sail contains a small refuge used by a missing sailor. Someone outside is trying to cut its protective shutters from the matching frame. Secure the sail, find the other frame or open the safe exit; explain the artifact's limited function before entering.
 
 ### Captain’s Shore Day
 
-An old captain wants a day ashore before the ghost tide calls him back. He has forgotten which scar his daughter would recognize. Share the day with him or race his dead crew to her kitchen door when the tide turns early.
+A deceased captain's apparition returns on a particular tide hoping to find his living daughter. His hostile former crew is preventing him from leaving the old landing. Identify him through family records, defend the daughter if threatened or arrange a farewell from a safe shore. The apparition cannot remain indefinitely without a separately established effect.
 
 ## Map and encounter references
 
 Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall
 
 2014 *Monster Manual*. [Gargoyle · p. 140](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544) · [Harpy · p. 181](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

@@ -1,58 +1,58 @@
 # Stillglade — The Wood That Learned to Hunt
 
-**The adventure.** Save the marked child and find who has been buying the routes behind Stillglade’s guest screens.
+**The adventure.** A poacher has found a way to track the Wandering Wood's hidden homes and is selling their locations. Stop a murderous plant construct, protect a marked child and prevent outsiders from obtaining routes that could compromise entire forest communities.
 
 Stillglade is the place where communities of the Wandering Wood meet in the Mossmere Uplands. [City map](../../../content/city-maps/stillglade.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Elspeth Gullseed.** Elspeth lifts the hurdle barring a guest path. On the other side a rabbit is breathing hard, hiding behind a fox. Something in the shape of a hedge steps over both of them.
-
-**Coralie Sorrel.** Coralie reaches the Guests’ Table with a sleeve full of green thorns. The old paths have started following him. He wants someone to walk one with him before they learn the way to his home.
+Elspeth Gullseed sees a walking hedge cross a barred guest path near Guests' Table. Coralie Sorrel arrives with torn clothing and reports the same thing following him. Elspeth recognizes a child's lost sleeve caught on the creature's branches.
 
 ## Behind the trouble
 
-In Stillglade residents show guests paths between wattle screens while keeping the clearings beyond them private. Burr took a buried hunter’s heart from a private clearing and planted it in a moving hedge. It tracks the last scent laid directly on the heart. He used it to discover homes no guide would show him. When it grew large enough to hunt him, he rubbed a child’s sleeve against it to turn it away.
+Burr stole a buried hunter's enchanted heart from a family's private clearing and planted it in a hedge. It animates the hedge and causes it to follow the most recent scent pressed directly onto the heart. Burr used it to track guides and map concealed homes; when the construct began pursuing him, he marked the heart with a child's clothing to redirect it. A buyer paid him for routes suitable for future illegal logging, theft or exploitation. The construct cannot learn every hidden path on its own and the forest gnomes' established protections remain valid.
 
-**Burr, poacher.** He hides his snares from children and tells himself that makes him careful. He has never been tracked by anything he could hear laughing.
+## People and competing interests
+
+Elspeth wants the child safe and the guides trusted. Coralie wants to regain his place as a host but fears that a prior mistake exposed his friends. Pomona Hazeldown protects the seed stock and wants guest access kept open on honest terms. Burr wants his advance and his life, but the buyer cares about the maps. On Delegates' Green the autonomous communities can each decide what routes they share and how to protect them; no single guide can authorize access to every home.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The guest path
 
-At Guests’ Table the fox and rabbit shelter together because neither carries the marked scent. Elspeth can put the child in running water at Rain Hall, or someone can carry the discarded sleeve down a different guest path. Follow the approaching hedge as it goes past. Its tracks run across the backs of screens and stop at homes far from the child. More than a single bad hunt has taken place.
+Remove or isolate the child's scent at a safe location; warn guides and trace the construct's trail from guest path to hurdle screen. A discarded sleeve, Coralie's torn panel and a found map peg are independent leads. Protect the child, draw the construct onto an empty clearing or stop its immediate pursuit by separating it from the heart if possible.
 
 ### The people behind the screens
 
-Coralie recognizes the weaving of the first torn panel. He will introduce the party to a family that vanished from the guest route if allowed to guide the return himself. Alternatively, follow stolen game through the hurdle shed to Burr’s buyer, who has laid out a row of little pegs showing the hidden houses. Recover or rearrange the pegs. Saving the child alone will not stop this buyer from selling what he has learned.
-
-The hidden family returns from a hunt to find customers waiting outside its clearing. One is a frightened parent who paid for a safe path home; another has brought traps. The person who guided both has already been paid. The family wants the traps gone and offers to guide the parent away by a different path. A party that treats everyone as the buyer’s accomplice may drive a willing witness into Burr’s arms.
+At Hurdlemakers' Shed, identify which panels the poacher crossed; follow stolen game to the buyer or ask the affected family to send its own guide. Discover a map of several routes already sold. The buyer has a copy and a planned meeting with an outside lumber concern. Recover it, misdirect the operation or warn each affected community; avoid publishing hidden addresses merely to prove the crime.
 
 ### The hunter’s last clearing
 
-A fox that knew the dead hunter can lead the way. The family whose ground was disturbed will allow a guide in, or meet the party at the meadow if they bring Burr and the case. The mound swallows and the heart shows for an instant between the branches. Change its scent to the poacher’s on purpose, recover it while the mound lunges at a decoy, or lead the creature to the water and confront Burr separately.
+With a guide's consent, reach the disturbed burial clearing. Discover the heart's original binding and the remaining creature's limited scent rule. Confront Burr, bargain for its return or detach the heart during a controlled distraction. The family may ask that the heart be returned or destroyed. No fresh child need be marked to use this approach.
 
 ### Choose who knows the way
 
-Rebury the heart with its keepers or destroy it where the guests can see. Catch the buyer at the outgoing guest meal if he still holds the map. A family might let a rescuer return as a friend even if the public route stays closed. If the party had to reveal a clearing to save someone, give its residents the last word about what happens at that entrance.
+Catch the buyer at the outgoing meal, follow his actual departure or turn his patrons against him with evidence of an unusable map. Destroy or safely restore the heart with its custodians and let the communities revise paths they choose to change. The delegates may tighten access, maintain hospitality or offer a shared guide system. Protecting the child and ending the construct is a success even if one copy of the maps remains outside.
 
-**If the party gets ahead.** Giving the hedge a different scent at its heart or destroying it stops the pursuit early. The empty clearing and the buyer selling routes are discoverable from the first tracks. If the party has dealt with both, welcome them back for an ordinary meal.
+**If the party gets ahead.** Protect the marked child, recover or destroy the heart, then trace the buyer through his map copies; no forced tour of hidden clearings.
 
 ## Running the danger
 
-The guest screens break sightlines every few paces. Running water hides a scent trail even though the mound can swim. The dry meadow allows a confrontation without revealing an inhabited clearing.
+Guest paths run between wattle screens with narrow openings and real orchard clearings. Set the construct's finite reach, tracking effect and appropriate 2014 blight/other candidate before play. Use existing hidden-route consent; no unearned omniscience about private homes.
 
-**At play.** For a lightly armed party use twig or vine blights as the active growth while the larger hedge is a visible, avoidable hazard. For an experienced party select the full shambling mound. Water masks the trail; it does not cancel the creature’s printed swimming speed. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** When the marked sleeve leaves the running water, the mound can follow its scent again. Pomona can keep the children in the wet yard while someone diverts it.
+**If the party walks away.** The construct follows only the most recent scent deliberately applied to its heart. Burr and the buyer can meet only if they have actual access and time. Guides can move guests, families can change their own screens and communities can warn one another through actual messengers.
 
 ## Afterward
 
-A buried or destroyed heart stops the poacher’s hunt. A buyer who kept the route marks can still expose a clearing. Each household chooses who may walk there afterward.
+The child is safe, the construct stopped and known stolen maps recovered or accounted for. Individual communities choose how to preserve their autonomy. Burr's potential surrender or death does not automatically recover every copy; actual witnesses and possessions determine the result.
 
-**Reward.** The poacher offers his 90 gp advance and the buyer’s silver brooch for his life. Elspeth’s guest invitation remains hers to give on either outcome.
-
-Elspeth offers a guided return on a guest path. Pomona gives the child a place to plant something of their own at the Guests’ Table.
+**Reward.** Burr's proposed 90 gp advance and silver brooch are a possible surrender offer, not an authorized bounty or mandatory mercy deal. Verify the property belongs to him; stolen funds go to their owners. Communities may voluntarily offer food, shelter, useful local knowledge or a separately funded commission.
 
 ## People to play
 
@@ -64,38 +64,34 @@ Elspeth offers a guided return on a guest path. Pomona gives the child a place t
 
 ## Life between adventures
 
-Pomona's evening pleasure is listening to rain hit seven kinds of wattle. She has a favorite, and very little patience for anyone who claims they all sound alike.
-
-**Wattle Yard.** Gardeners and hurdle makers work close together and reuse the cuttings from one another’s work.
+Share food at Guests' Table, learn hurdle weaving at Wattle Yard, exchange seed varieties at Seed House or join a seasonal meeting with a host. Pomona wants her seedlings exchanged among communities, and Coralie seeks renewed trust through ordinary service.
 
 ## Other adventures
 
 ### The House Where Rain Fell Up
 
-Otkin’s kiln fills with rain that falls toward a hole in its roof. Climb against the stream to find a missing potter’s assistant in a treetop pool. A great snake has discovered the same warm island.
-
-One giant constrictor snake occupies the treetop pool. Rain runs from kiln to canopy until someone closes the roof flap. Call before closing it: the assistant may be hanging on to the column of water itself.
+A kiln's damaged rain charm directs water upward through a fixed opening into a treetop cistern. Otkin's assistant was drawn in and a snake occupies the warm pool. Stop the charm from its control stone, reach the cistern by ladder or rescue the assistant from its branch path; drain it safely afterward.
 
 ### The Seed Supper
 
-Jessamine opens a seedpod and a whole feast unfolds. Each guest who eats starts to take root. Carry the feast outside before the roots find earth or enter the centerpiece to free the tiny cook who can end it.
+An experimental seedpod produced food enchanted to root the people who eat it. The grower knows a release instruction but is trapped in the small magical growing chamber. Stop serving it, move guests onto a dry raised platform or enter by the known opening to reach the grower; establish the condition before play.
 
 ### The Green That Moves
 
-Orribel follows a deer onto a mossy clearing that lifts beneath her feet. The clearing has grown over the back of an immense sleeping animal. Her patient is camping against its shoulder. Follow the deer to the place where it stepped across or wake the sleeper gently before it rolls over on the camp.
+Orribel's patient camps on a moss-covered giant animal mistaken for a clearing. Survey its outline, reach the camp by the same animal trail or guide the patient away before the animal moves. The animal need not be an enemy if it is not attacking.
 
 ### The Guest Who Hid
 
-A trader asks to be hidden from black hounds that leave no outward tracks. He bought a charm to forget a hunting accident; whenever he reaches the place it happened, his memory takes the shape of his lost hounds. Take him there under shelter or ask the hounds to lead the way to the injured guide he has forgotten.
+A trader's memory charm manifests spectral hounds at the site of a hunting accident. Identify the maker and the forgotten route, track the hounds to the injured guide or break the charm after the trader learns the truth. The guide deserves rescue regardless of the trader's reputation.
 
 ### Black Seed
 
-A black seed sprouts long pale fingers in every pot at Rain Hall. Each points toward one empty chair. Sink a lamp into the old root cellar and the fingers reach down to a living woman buried beneath the floor.
-
-Each root points toward its missing owner. Follow the thick one from beneath the empty chair to a hollow just under the seed bed. Orribel can hear the trapped woman through a clay cup if the searchers quiet the pots overhead.
+A black seed has spread animated roots beneath Rain Hall, where a woman fell through an old cellar opening. The roots point toward body heat. Follow them with a lamp, enter through the cellar stair or cut an exit above the woman without collapsing the floor. Determine the plant's actual threat after the rescue.
 
 ## Map and encounter references
 
 Guests’ Table · Rain Hall · Hurdlemakers’ Shed · Delegates’ Green
 
 2014 *Monster Manual*. [Giant Constrictor Snake · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27709-L27804) · [Shambling Mound · p. 270](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L55037-L55178) · [Vine Blight · p. 32](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L63082-L63204) · [Twig Blight · p. 32](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L61114-L61231)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.
