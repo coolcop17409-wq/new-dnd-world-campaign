@@ -1,52 +1,76 @@
-# Hearthmeet · editorial review
+# Hearthmeet · grand adventure editorial reassessment
 
-[The House at the Bottom of the Flood](../hearthmeet.md) · [City map](../../../../content/city-maps/hearthmeet.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC · DM only.  
+**Scope:** Hearthmeet primary adventure and its five local independent candidates, desk review only; not full capital coverage, playtest, actual occurrence or live-state change.  
+**Tier:** Oathmark seat of government (inland assembly town; apply conservative 90/100 capital target retained by prior review).  
+**Readiness:** HOLD for capital certification; scoped G1 main story PASS; G2 conditional; all individual G3 HOLD until party and special effects are fixed.  
+[Revised adventure](../hearthmeet.md) · [City map](../../../../content/city-maps/hearthmeet.json)
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source revisions and limits
 
-**Why here.** The town’s flood pegs record an actual former riverbank. The flood-host custom supplies both the old mother’s fear and the welcome that can reach her.
+GitHub source blobs: root README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity readme 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (writer slot may change); rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; city register f2ef73577f08af68f3a2429cb93e323be0e96274; prior adventure 7770d9331db3f2576aef1e5a1cf053436a7dcaa1; prior review 44597300b70ca372797bc90e901723d53925b35a. Human states c5cb200adace97ee7d8ecba99e70ff96272c628e; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; city map 1afc7c01f2af1295d7c6558443e930b9d1e82cee; atlas index 03da488bf18e29b392ab2922abe02ed13bb21082 (10 districts/11 locations, unsurveyed). DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; combat/recovery c6706c269f072229f383be39a61cf5244322a70a; selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f; active base cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d. Approved mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, MM data blob ea2a16def25116746411fa1de80c346444228759, exact source records for snakes/spider/bandit/captain/scout/thug retrieved; linked official 2014 environment and combat checked. No other edition imported.
 
-**Natural session breaks.** The first family out; finding outside windows along the buried bank; the daughter at the parlor.
+Accepted-play checks: recent session log 8ac90b706b183f8e11534511c743e763695e7bf9, quests f9b16d7e6143408552355c88eaaf9c51d75ac685, NPC owner 7fdae53bef6be21709926b1f447b8f20feef6229, campaign coverage bddb93c886db96d708dceddb158ad719598b07c7 and live current 93cc728a85407c96ed2e9781b33f2cde1c2d4972 were searched for Hearthmeet / named primary cast; no relevant accepted meeting/offer found in fetched scope. Not an exhaustive immutable archive or full cross-region audit. Public/private NPC registry and private contact/scheme tables contain no matching Hearthmeet/Rehema/Hugo/Quincy named rows in scoped text search (public registry faf9f4c415acf79ae5cce24270fd16a7507a9165; private c6bbea788e642cae4acdd492ad3e2246b5fb7a83; contacts 9c2f173fc814034c7e6356fffb672748304d95f6). Existing arc city-hearthmeet explicitly UNINTRODUCED (arcs dae337f168d5c43798b5552de1f35e1752c4f030); both hook IDs and actor IDs preserved from hooks 41b38aa929562fa19a9ec94e4e8893069cac0560. Faction-plan rows urban-hearthmeet and urban-hearthmeet-second (8bb5fda5209f1565ed1acc509a9818dafc1f9e78) retained. Search index returned no results; scoped exact owner reads used instead. No new player-known facts. Recheck actual accepted evidence before delivery.
 
-**Shortest route.** Closing the connection saves the town. The families below can still escape through windows.
+## Before and after
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** The town’s flood pegs record an actual former riverbank. The flood-host custom supplies both the old mother’s fear and the welcome that can reach her. |
-| C02 | 5 | **Geography and explorable locations.** Flood Hosts’ Kitchen · First-Water Steps · The Pegmakers’ Yard · Witness Green |
-| C03 | 5 | **Grand adventure.** Get the missing families through the drowned house and give its last hostess a way to let them go. |
-| C04 | 4 | **Politics and competing powers.** [Where the water used to go](../hearthmeet.md#where-the-water-used-to-go) |
-| C05 | 5 | **Player agency and branching design.** Closing the connection saves the town. The families below can still escape through windows. |
-| C06 | 4 | **NPCs and relationships.** Rehema Holbeck, Quincy Thrush. [The woman in the dry room](../hearthmeet.md#the-woman-in-the-dry-room) |
-| C07 | 4 | **Independent adventure portfolio.** The Horn Under the Paddock, The Mare of Green Water, The Walking Wound, The Feast for Nobody, The Door on the Green. |
-| C08 | 5 | **Encounter and dungeon design.** An upturned table floats within 15 feet of the parlor window. Air remains under inverted bowls. A large snake cannot follow a child through the serving hatch. A door between rooms admits the flood. |
-| C09 | 4 | **Living world and simulation.** Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../hearthmeet.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../hearthmeet.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../hearthmeet.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+Prior worksheet carried forward 90.8, with no independent scoring of rewritten edition. The following ratings are evidence-based editorial judgments, not proof of play. Weight × rating / 5; rating 3 functional, 4 play-ready at reviewed scope, 5 exceptional campaign-book quality. No dimension is rated 5 merely for prose quantity. Whole capital's additional atlas/cast/independent adventure coverage remains unverified; these scoped numeric assessments do not extrapolate to it.
 
-## Stress tests
+| ID | Weight | Before rating | Before points | After rating | After points | Evidence and remaining weakness |
+|---|---:|---:|---:|---:|---:|---|
+| C01 | 10 | 4 | 8.0 | 4 | 8.0 | The flood bowl, marked pegs and hospitality distinguish town; revised headwaters, recognized-household politics, Southwatch trade and seasonal customs inform actual choices. No broad religious/population history established. |
+| C02 | 10 | 2 | 4.0 | 4 | 8.0 | Prior four place names not a dungeon map. Now all eleven atlas stops have purposes; A–D give dimensions, routes and exterior anchors. Public street distances unsurveyed and capital pin count thin. |
+| C03 | 10 | 2 | 4.0 | 4 | 8.0 | Prior first bowl → more rescues → reunion lacked substantial stakes/opposition and causal mechanics. A–D now offer evacuation, independent criminal opposition, lost street, confrontation/closure with distinct accomplishments. No months-long capital depth proved. |
+| C04 | 10 | 1 | 2.0 | 3 | 6.0 | Before Hugo evac and hostess only; political identity barely used. New household delegates/tenant workers, hosts, carters and marshal differ in goals and authority; national political cast/schemes remain thin. |
+| C05 | 10 | 3 | 6.0 | 4 | 8.0 | Bowl-removal shortcut valuable before, but last closure unclear. Now three independent truths, windows/surface routes, interference prevention, no forced boss/reunion, loss/retreat endings. Preserve early success. |
+| C06 | 8 | 2 | 3.2 | 4 | 6.4 | Before three one-line personalities; now practical wants, limits, independent projects, disagreement, daughter/hostess, newcomer and tenant interactions. More recurring registered cast and real relationship experience needed. |
+| C07 | 8 | 2 | 3.2 | 3 | 4.8 | Before five incident pitches, three involving captive recovery. Now five bounded independent situations with sites, options, consequences and ownership; varied chase, hunt, sport investigation, infiltration and magical expedition but several bespoke effects held and capital portfolio insufficient. |
+| C08 | 8 | 2 | 3.2 | 3 | 4.8 | Prior table and two snakes no full route/hazard. Now keyed geometry, movement/air, cover, candidate exact 2014 profiles and tactical alternatives; special effects and party-specific complete packets unresolved. |
+| C09 | 8 | 2 | 3.2 | 3 | 4.8 | Prior door clock/Hugo evacuation only. Now conditional actor prerequisites and no-player/offscreen branches; no full capital seasonal/actor scheme coverage or actual resolved simulation. |
+| C10 | 6 | 2 | 2.4 | 3 | 3.6 | Prior 130 gp unsupported pooled payment; preserve as prep estimate, not offer. Explicit separate safety, property, shelter, lasting closure/partial gains; cash funding HOLD, no actual payment promise. |
+| C11 | 6 | 3 | 3.6 | 4 | 4.8 | Prior kitchen anecdote/Market Stone. Now all pins and seasonal practices support quiet life, humor, craft, hospitality, travel and testimony without quests. More breadth beyond 11 pins needed. |
+| C12 | 6 | 2 | 2.4 | 3 | 3.6 | Prior generic at-play note and names; now scoped quick handoff, fixed truths/alternatives, geometry, exact source pins and scoped gate flags. Full magic interaction, complete encounter packet, funding and shared registry still needed. |
+| **Total** | **100** | | **45.2** | | **70.8** | Both below certification threshold. |
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Flood Hosts’ Kitchen.
+Before: primarily worldbuilding/short adventure foundation. After: incomplete as an entire campaign setting, substantially stronger scoped adventure. No aggregate can override C12 <4, C03/C05 >=4 but C12 fails, T12 and QDF holds. Do not claim the previous 90.8 is current.
 
-**T02 · Ignore the principal story.** Open [The Horn Under the Paddock](../hearthmeet.md#the-horn-under-the-paddock) on its own. Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink.
+### Specific repaired defects
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../hearthmeet.md#life-between-adventures).
+* “Each interior door opened from the flooded side pulls its counterpart below” lacked bounded topology or explanation of why a random town room would be lost. Define finite aligned rooms/actual door actions and bowl cessation; no automatic timer or arbitrary district loss. “Outside windows stay free” and “takes the bowl out … early” were not reconciled with final closure; separate stopping new joins, existing exits, and deliberate shutdown. Retain full evacuation without reunion.
+* “The grandfather is the only person who has seen the visitor carrying the old bowl” plus an unclear recovery route could dead-end. Retain his distinct observation; add daughter's voluntary account and physical evidence/test independent of him. Recognition of the daughter is optional and no charm check or locked progression required.
+* “A woman has lost her kitchen … sends down oven mitts” was a touching moment without spatial/goal clarity. Nursery sill, jammed door, exterior bank, air, and choices now make it actionable. The mother and daughter retain independent emotional motives.
+* A lone snake and repeated rescues cannot alone carry a capital-scale storyline. Added finite independent salvage crew as a private unplayed proposal with actual goals and vulnerability; it is not the cause, necessary boss or protected sequel. Physical theft/defense is different from the flood rescue. Main story remains separable from political tension and side adventures. No obligatory administrative permission chain.
+* Earlier T05 cited “Open a window” instead of opposing a real institution, T03 cited only Market Stone, T12 only a roster note. Re-tested below; no blanket pass. Prior 130 gp lacked cash support; now explicit payment hold, original estimate preserved, no new unsupported sponsor. Special magic of house, mare, cuffs, cloak and door explicitly not ready for tactical activation without fixed mechanics.
 
-**T04 · Help an unexpected party.** [Where the water used to go](../hearthmeet.md#where-the-water-used-to-go) gives the party a potential ally whose interests differ from their own.
+## T01–T12 desk traces (hypothetical, not rolled or played)
 
-**T05 · Oppose someone powerful.** [Open a window](../hearthmeet.md#open-a-window) follows a public or personal choice with independent consequences.
+| Test | Verdict / concrete trace |
+|---|---|
+| T01 Arrival without quest | PASS scoped. Market Stone wagon share → kitchen meal or Pegmakers’ Yard; Rehema can tell a story; no knock unless eligible. Player can travel south without accepting. |
+| T02 Ignore principal story | PASS scoped. Go to work feast, discover Walking Wound via Verity or choose paddock hunt; no dependence on bowl or missing families. Each has distinct local closure. Special encounter activation separately conditional. |
+| T03 Unexpected place | PASS within 11 mapped pins. Stone Granary field-side vs town-side approach offers ordinary trade and meeting grower; Southbound Wagon Court can arrange transport; no invented stock/price. Whole capital exploration coverage HOLD. |
+| T04 Unexpected alliance | PASS scoped. Help displaced tenants with shelter and evidence; recognized household may advocate, Hugo protects exits, delegates retain votes. Or work with an honest carter refusing stolen load; no blanket power or compulsory alignment. |
+| T05 Powerful opposition | PASS scoped. Challenge Hugo's cordon: if actual clear alternate sill demonstrated, he can redirect crews; if approach unsafe he refuses local access, not national punishment or magically informed guards. Oppose household delegate: testimony, persuasion and disagreement without instant vote or forced ban. |
+| T06 Personal life | PASS scoped. Spend a quiet day listening to Rehema, learning peg work with Quincy or joining Work Feast; willingness/boundaries independent, no automatic relationship score or emergency. |
+| T07 Unanticipated strategy | PASS concept. Bring real swimming/flight/rope or teleport capability, take bowl away immediately and approach windows from above; preserve the actual benefit. No forced foreman contact or reconciliation. Exact spell effect classification before exposure remains T12 hold. |
+| T08 Missing clue/failure | PASS scoped. Grandfather unavailable: physical ring/test, daughter's account and outside route still work. Miss basin: song/account or no reunion. Fail difficult swim: lose position to debris, retain retreat and ordinary movement. Crew escapes actual gate: evidence may be lost; no reset. |
+| T09 Absence | CONDITIONAL. Actual actor door actions only with active bowl; Hugo can move reached people, foreman needs observed opportunity and real resources; ordinary hosts, repairers and assembly/carters act with elapsed opportunity. No known time or outcome assumed. Wider capital faction scheme roster missing, so no months-away whole-city pass. |
+| T10 After finale | PASS scoped. House closed stays closed; ordinary feast, separate Door on Green or Paddock hunt may occur only with own cause. Families can go home, no forced sequel. |
+| T11 Ordinary route | PASS scoped. Ask Rehema about bowl, take it away (automatic meaningful success), choose physically safe sill or washbasin; actual difficult access/occupants and potential independent salvage interference create decisions. Hugo handles routine cordon rather than handing over a complete solution. If tools/magic solve all genuine difficulty quickly, full closure remains valid. Alternate approach through Steps → exterior bank → evacuation → closure does not require meeting Rehema first. This is still a short-to-multi-session arc, not months by fiat. |
+| T12 Canon/mechanics | HOLD. Atlas names/IDs/geography, Oathmark history, 2014 source candidates and movement/suffocation/darkvision/web rules checked. Actual party, fixed roster, object/portal/closing-discharge mechanics, mare/knife/cloak/giant effect packets and reward funding/authority not verified. No live tactical or paid offer certification. |
 
-**T06 · Pursue a relationship.** Rehema gives shelter to the rescued in her own kitchen. She keeps the girl’s upside-down bowl on a shelf where every flood guest can see it.
+**Second repair pass:** ordinary-route trace revealed that bowl removal alone previously did not specify whether already-open exits persist; revised fixed rules preserve exits until deliberate closure, and the salvage crew can be prevented before it acts. Loss-of-clue trace revealed dependence on a single grandfather; revised three independent paths plus direct rescue without diagnosis. Physics trace identified constrict/drowning stacking, unseen creature senses and artificial timer; added 2014 distinctions, air/withdrawal and actual door trigger. Residual spell classification/discharge rules and actor resources cannot be honestly certified from existing evidence; isolate rather than invent a rule/account. Repeated tests above are desk walkthroughs, not player tests or actual rolls.
 
-**T07 · Take a shortcut.** Closing the connection saves the town. The families below can still escape through windows.
+## QDF and master review dependencies
 
-**T08 · Miss a lead.** [The first bowl](../hearthmeet.md#the-first-bowl) supplies independent approaches; [The woman in the dry room](../hearthmeet.md#the-woman-in-the-dry-room) gives another physical entry.
+G1 main PASS scoped: U/P/Q situation network, independent motives, finite truth, local endings, preserved source facts. G2 CONDITIONAL: confirm actual scene eligibility, witness, initial room/occupant and actor facts, source-backed abilities and accessible routes; paid offer specifically HOLD until named shares/available means/authority verified. G3 HOLD for all tactical scenes until full exact party/roster, positions, senses, profiles, special effects/object DCs, warning, escape, hazard and payment/custody terms. Side arcs G1 functional distinct causes, G2 conditional, G3 hold (mare effect, cuffs, cloak, giant door in particular). No certification for encounters that never occurred. Before actual activation consult selected ruleset and campaign-specific overrides; no new feat, spell, item, resource or magic service approved.
 
-**T09 · Leave the city.** Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink.
+Master Review follow-up (no shared files changed in this editorial batch):
+1. Review Oathmark's assembly-seat scale. Map currently has 10 districts and 11 locations; capital target is much broader (not a quota). Add public map/independent adventure/cultural coverage only through atlas/world owners after actual design review; no street survey presumed.
+2. Reconcile existing city-hearthmeet-a/b hook actors and stable IDs hearthmeet-rehema-holbeck and hearthmeet-quincy-thrush, retain Hugo Brocket, Jabril, Rufus, Verity and original roles; index significant recurring cast/relationships before first clue. Verify if any other private cast source or archived accepted play exists. Proposed salvage foreman/crew is a new scoped design, not a registered character or past event; vet identity and index before use, or leave out if incompatible. Keep independent actors and city arc unintroduced; review existing urban-hearthmeet / urban-hearthmeet-second plans against new scoped triggers.
+3. Align shared city/quest-delivery reviews, links and status: prior 90.8 in reviews/README not current, paid offer and whole city on HOLD. Existing hook text preserved, but 'ready' hook labels cannot waive G2/G3; ensure downstream consumers use updated owner. No shared index edit by this city chat.
+4. Confirm special site magic with world/rules owner before revealing effect interactions: bounded bowl overlap and final seal, controlled hearth discharge, recurring dry threshold, green mare, paired cuff/knife, stolen cloak, giant hand/door. Use approved exact 2014 mechanics when applicable; no new homebrew assumed. Complete actual party-specific profile and action economy checks as in city register.
+5. Verify original 130 gp proposal against real means and authority, including partial terms. No ledger changes or actual offer recorded. Preserve any discovered accepted payment/terms, don't lower after ingenuity.
+6. Capital-wide scope: more substantial independent adventures and keyed dungeons, distinct recurring registered relationships, Oathmark-specific political/social/cultural and faction schemes, funding evidence, then repeat T09/T12, C12 and rubric review. Use this improved chapter as a basis rather than treating it as a campaign-book certificate.
 
-**T10 · Stay after closure.** A family can go home as soon as it reaches daylight. If the hostess and her daughter choose a farewell, one dry threshold remains for the flood guests who follow. The Door on the Green can open independently.
-
-**T11 · Take an obvious approach.** If the party takes the bowl out of the kitchen early, the two houses stop drawing rooms together. That buys real time to use the outside windows. Evacuating everyone and closing the connection is a complete ending even if the women never speak.
-
-**T12 · Run from owners.** [Running the danger](../hearthmeet.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+No actual time, V action, roll, injury, custody, payment, state, public history or NPC knowledge changed. Source/commit verification is a separate publishing operation; this worksheet is a record of desk assessment only.
