@@ -10,6 +10,30 @@ from automation import quest_delivery as q
 
 
 class QuestWatchdogTests(unittest.TestCase):
+    def test_local_catalogue_scale_keeps_owner_and_scale_guards(self):
+        with tempfile.TemporaryDirectory() as td, patch.object(q, "ROOT", Path(td)):
+            owner = Path(td) / "local.md"
+            owner.write_text("A voluntary local activity.")
+            arc = dict(id="local", scale="local", owner="local.md")
+            with patch.object(q, "table", side_effect=lambda name: [arc] if name == "arcs.csv" else []):
+                self.assertIn("local", q.catalogue()[0])
+                arc["scale"] = "unknown"
+                with self.assertRaisesRegex(ValueError, "invalid owner/scale"):
+                    q.catalogue()
+                arc["scale"] = "local"
+                owner.unlink()
+                with self.assertRaisesRegex(ValueError, "invalid owner/scale"):
+                    q.catalogue()
+
+    def test_local_openings_do_not_replace_substantial_storylines(self):
+        self.arcs["c"]["scale"] = "local"
+        issues = q.findings(self.arcs, self.hooks, self.edges, self.state, self.area)
+        self.assertTrue(any("2 distinct reachable storylines" in s for s in issues))
+        self.state["c"]["misses"] = 2
+        issues = q.findings(self.arcs, self.hooks, self.edges, self.state, self.area)
+        self.assertTrue(any("DELIVERY FAILURE c:" in s for s in issues))
+        self.assertFalse(any("CONNECTION GAP c:" in s for s in issues))
+
     def setUp(self):
         self.arcs = {i: {"id": i, "scale": "major", "chapter": "next", "blocker": "none"} for i in "abc"}
         self.hooks = {

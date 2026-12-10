@@ -6,6 +6,10 @@ The arc register indexes the campaign spine, its personal and institutional stra
 - `hooks.csv` gives independent sources, region, scene triggers, actor, motive/action and conditions. Reuse a channel ID for alternate versions of the same evidence or messenger. Mark unavailable routes blocked or retired. Keep past IDs. Give every open major arc two genuinely independent channels; one reachable opening suffices to play now. The scheduler checks geography, consent, causal knowledge, travel and source independence in the owners.
 - `baseline.json` anchors adoption to an accepted checkpoint and indexes verified historical player-facing milestones. A blank historical date means unknown or unintroduced. Quiet scenes, OOC complaints, private schemes and old prep establish no numerical miss. The eligible-days counter begins at adoption; historical references establish dates of played facts without claiming continuous availability.
 
+### Local activities and substantial storyline coverage
+
+An arc may use `local` for an independently optional activity, such as consensual practice, that does not promise a substantial adventure. It retains its owning outline, knowledge and consent gates, historical delivery evidence, refusal and missed-opportunity tracking. It can appear in the local packet, but cannot satisfy the three-storyline regional minimum or the major-arc development thresholds. Do not relabel it regional merely to pass validation.
+
 ## The DM’s retained packet
 
 Load `runtime/QUEST_DELIVERY.md` once on startup. Check its exact recovery pin. Fold in newer accepted checks before choosing an opening. If the region changes or the view is stale, retrieve the matching region/party rows and associated arcs from these small tables, or run `python3 -m automation.quest_delivery` in a checkout. With the connector, retain only the locally reachable rows, relevant origins/conditions, current holds and miss priorities. A named long-distance contact still needs actual delivery or travel. The current region can have several viable hooks while only one source is present in a room.

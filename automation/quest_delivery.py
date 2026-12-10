@@ -71,7 +71,7 @@ def catalogue():
     hooks = keyed(table("hooks.csv"))
     edges = table("connections.csv")
     for arc in arcs.values():
-        need(arc["scale"] in {"major", "regional"} and (ROOT / arc["owner"]).is_file(), f"invalid owner/scale {arc['id']}")
+        need(arc["scale"] in {"major", "regional", "local"} and (ROOT / arc["owner"]).is_file(), f"invalid owner/scale {arc['id']}")
     for h in hooks.values():
         need(h["arc"] in arcs and h["readiness"] in {"ready", "blocked", "retired"} and set(h["triggers"].split()) <= TRIGGERS, f"bad hook {h['id']}")
     for e in edges:
@@ -357,7 +357,8 @@ def evaluate(use_cache=False, write_cache=False):
 
 def findings(arcs, hooks, edges, state, area):
     available = reachable(hooks, area)
-    viable = {h["arc"] for h in available if state[h["arc"]]["status"] not in INACTIVE}
+    viable = {h["arc"] for h in available if state[h["arc"]]["status"] not in INACTIVE
+              and arcs[h["arc"]]["scale"] in {"major", "regional"}}
     messages = []
     if len(viable) < 3:
         messages.append(f"REPLENISH {area['region']}: {len(viable)} distinct reachable storylines; prepare at least three.")
