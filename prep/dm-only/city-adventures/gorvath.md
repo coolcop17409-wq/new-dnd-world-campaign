@@ -4,7 +4,7 @@
 
 ## Start here — city adventure routing
 
-This is the primary owner for The Beast Under the War Games. For the other pieces of the same city preparation use [The Unsworn Forge](gorvath/second-arc.md), the second independent grand adventure; [eleven independent adventures](gorvath/independent.md); [city life, 14 district keys, recurring cast and nine faction agendas](gorvath/city-life.md); and [source-checked encounter, hazard, magic and funding packets](gorvath/encounters.md). These supplements own their respective local design. The private keys and names are proposed unplayed details, not changes to the public atlas or actual campaign state. Master Review coordinates shared city register/cast/scheme routing. No sequel is mandatory, and no unrelated opportunity is secretly part of Urshak's scheme.
+This is the primary owner for The Beast Under the War Games. For the other pieces of the same city preparation use [The Unsworn Forge](gorvath/second-arc.md), the second independent grand adventure; [The Last Muster of the Dead God](gorvath/third-arc.md), an independent religious and undead grand adventure; [eleven independent adventures](gorvath/independent.md); [city life, 14 district keys, recurring cast and nine faction agendas](gorvath/city-life.md); and [source-checked encounter, hazard, magic and funding packets](gorvath/encounters.md). These supplements own their respective local design. The private keys and names are proposed unplayed details, not changes to the public atlas or actual campaign state. Master Review coordinates shared city register/cast/scheme routing. No sequel is mandatory, and no unrelated opportunity is secretly part of Urshak's scheme.
 
 ## The adventure
 
@@ -117,11 +117,13 @@ Record separately safety, culprit, actual evidence and targeted crews' fate. No 
 
 ## Life between adventures
 
-The [city life owner](gorvath/city-life.md) keys all 14 atlas districts at existing anchors, including public and private subareas, occupants, access, non-quest activities, 22 local actor roles/IDs (including established cast and unnamed roles), six conditional cultural gatherings and nine independent local scheme proposals. It is not a new atlas or accepted contact log. A resident can act without V, choose ordinary hospitality, refuse, compete or leave. Check actual elapsed time before resolving schemes; do not preplay from editorial notes.
+The [city life owner](gorvath/city-life.md) keys all 14 atlas districts at existing anchors, including public and private subareas, occupants, access, non-quest activities, 25 local actor roles/IDs (including established cast and unnamed roles), six conditional cultural gatherings and eleven independent local scheme proposals. It is not a new atlas or accepted contact log. A resident can act without V, choose ordinary hospitality, refuse, compete or leave. Check actual elapsed time before resolving schemes; do not preplay from editorial notes.
 
 ## Other adventures — independent, not one conspiracy
 
 Use the [second grand adventure: The Unsworn Forge](gorvath/second-arc.md) for the contest over skilled labor, unsafe military workshop trial and unique pattern. It has its own antagonist, clock, keyed annex, potential dangerous construct, voluntary worker choices and local closure independent of the games.
+
+The [third grand adventure: The Last Muster of the Dead God](gorvath/third-arc.md) makes the actual death of Maglubiyet, the empire's divided household memories, a fraudulent claim of divine authority, and a genuinely dangerous undead into a separate campaign-scale conflict. The god remains dead, ordinary divine spells remain lost, no new fragment is invented. Stop the creature or recruitment, protect willing families, or leave. No mandatory continuation from either other arc.
 
 The [independent portfolio](gorvath/independent.md) owns the detailed situations, causes, exits, meaningful progress and outcomes. The four established titles are preserved and materially repaired; seven new optional adventures have separate causes. These are not tasks handed out in a queue or mandatory steps of a greater conspiracy.
 
@@ -141,4 +143,4 @@ The [independent portfolio](gorvath/independent.md) owns the detailed situations
 
 ## Readiness
 
-G1 and G2 for the two grand adventures and independent situations desk-reviewed at their declared scope; specific paid offers without confirmed disposable funds/authority remain HOLD. G3 source-checked candidate rosters, local hazards and magic are prepared in the encounter owner; confirm actual attendance, pre-reveal roster/position, resources, current access/time/knowledge and payment/custody before consequential delivery. No actual play, no broad source completeness or capital-wide certification. See [revised review](reviews/gorvath.md) for weighted assessment and stress-test evidence.
+G1 and G2 for the three grand adventures and independent situations desk-reviewed at their declared scope; specific paid offers without confirmed disposable funds/authority remain HOLD. G3 source-checked candidate rosters, local hazards and magic are prepared in the encounter owner; confirm actual attendance, pre-reveal roster/position, resources, current access/time/knowledge and payment/custody before consequential delivery. No actual play, no broad source completeness or capital-wide certification. See [revised review](reviews/gorvath.md) for weighted assessment and stress-test evidence.
