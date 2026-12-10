@@ -22,7 +22,7 @@ Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixe
 | [Hearthmeet](../hearthmeet.md) | 90.8 | 45.2 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthmeet.md) | 1f856793dce0 / cd4cd0c45fdc |
 | [Hearthwick](../hearthwick.md) | 90.8 | 47.2 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthwick.md) | 52afeb529d25 / 722764911f41 |
 | [Ilarath](../ilarath.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](ilarath.md) | 259f5d8fb7d8 / 1731b8f652a7 |
-| [Kithring](../kithring.md) | 90.4 | 47.2 | 76.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](kithring.md) | 1cbacbad997e / eb2aac3568b3 |
+| [Kithring](../kithring.md) | 90.4 | 47.2 | 84.0 | MINIMUM MET; CAPITAL HOLD | [Evidence](kithring.md) | b2af437dfda1 / 7bad17bc769c |
 | [Merovar](../merovar.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](merovar.md) | 4f07a55a6ece / 07d3ac99a594 |
 | [Orsaven](../orsaven.md) | 92.4 | 38.4 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](orsaven.md) | f20556be82bf / 8c04e017ac47 |
 | [Prismhollow](../prismhollow.md) | 90.8 | 42.0 | 70.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](prismhollow.md) | 65cf002befd1 / 31c89b76306c |
@@ -60,7 +60,7 @@ Evidence: substantive commit `b4382ba78440418b4a7f1d396057be0085fad94c`; existin
 | City | Prior scoped score | Master conservative reassessment | C01–C12 ratings | Evidence and remaining hold |
 |---|---:|---:|---|---|
 | Sevenarches | 77.2 | 77.2 | 4/4/4/4/4/4/3/4/4/3/4/4 | [Support](../support/sevenarches.md): Common Span, Stone That Holds the River, Seven Tables; limited funding alternatives not actual offers; capital breadth and G3 open. |
-| Kithring | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/kithring.md): Work Without a Crest, Road Under Lake Wind, Seven Soups; capital cast, further sites and live funding/G3 open. |
+| Kithring | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/kithring.md): Work Without a Crest, Road Under Lake Wind, Seven Soups; capital cast, further sites and live funding/G3 open at this historical Master pass; see current 84.0 local follow-through above. |
 | Sarazir | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/sarazir.md): Garden That Would Not Drink, Astronomer's Walk, Long Shade; exact water/party/funding conditions and capital coverage open. |
 | Veyrhold | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/veyrhold.md): Measure of a Citizen, Hollow Beneath Cistern Wall, Ordinary Evening; state-authority and local funding evidence, actual mechanics and capital breadth open. |
 
