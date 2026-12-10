@@ -1,52 +1,73 @@
-# Dunrath · editorial review
+# Dunrath · Grand Adventure Review
 
-[The Heart Hunters of West Crag](../dunrath.md) · [City map](../../../../content/city-maps/dunrath.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC  
+**Scope:** scoped reassessment of The Heart Hunters of West Crag and adjacent city context, not a whole-city certification. **Tier:** confederate meeting town, not a royal capital (geography-seats.md); retain the prior worksheet's stricter **90** threshold for comparison, even though 85 is the non-metropolis minimum. No survey distance scale. All tests below are desk traces, not accepted play or rolls.
 
-Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+[Revised adventure](../dunrath.md) · [Atlas](../../../../content/city-maps/dunrath.json) · [Regional owner](../../dm-orath-regional-arcs.md#or-dr-du--dunrath-assembly-town) · [Rubric](../../../../campaign/continuity/city-adventure-rubric.md)
 
-**Why here.** Jack operates across the seams between self-governing valleys. Shepherds and millers can control opposite ends of the same rescue line only if they trust one another.
+## Source evidence (pre-edit blob SHAs)
 
-**Natural session breaks.** Bringing a missing shepherd back; confronting the buyers with both valleys; the capture at the sky pen.
+- Adventure 9bbf3a6c5141bae3544c956f38fcde87a0d8af01; prior review 3648a6c2cff4b81f32707e6042e0ae82be702396. Prior score recorded as 90.4, not accepted as validation.
+- README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity readme 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (writer marker changes independently); city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; city register f2ef73577f08af68f3a2429cb93e323be0e96274; system architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3.
+- human-states.md c5cb200adace97ee7d8ecba99e70ff96272c628e, Drusk and Allhaven; geography-seats.md 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d, seat and glaciated highlands; minor-polities.md c41c83e3da662ab79828a248ccb75f3aef0f8ecc, Cairnfold Holds and Dornal Bellhouses; veyr-regional-security.md 87b7d264e464ae27dfb32dd3e73a59e3da2c1d49, unreliable defensive network. No invented royal capital, foreign sabotage or automatic confederate command.
+- City map c1843c2899ab6792eaef27420163db41d51e51ff: read all 10 districts and 12 locations, no surveyed scale. Keep IDs, locations and public descriptions untouched. Regional arcs bc32428c6fb8a72dbdf9a4a0452bf181bcc90366: OR-DR-DU plus A/B are independent; upper/lower routes have separate sites, authority and funds. Regional OR-DR-DU-A execution line says partial166gp despite 90gp total; later explicit 30+60 card controls but Master Review should repair that shared-owner inconsistency. Do not repurpose that fund.
+- DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; combat/recovery c6706c269f072229f383be39a61cf5244322a70a; 2014 core cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d; activation ca16b9b63106b44025d193e69fac1b9e24363663. Pinned 2014 MM Peryton inspected directly at mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, bestiary-mm.json L48598–48735. Other proposed monsters and mechanics remain held until pinned.
+- NPC registries faf9f4c415acf79ae5cce24270fd16a7507a9165 (public), c6bbea788e642cae4acdd492ad3e2246b5fb7a83 (private), private schemes 056b967a2ee35cb1fb2f6913e9f0b4415c8352af; exact local-name search found no entries. Private NPC routing b24d0e977e6bb964b1fd0328cefb4fdcb42c258b. Recent session log 8ac90b706b183f8e11534511c743e763695e7bf9, NPC history 7fdae53bef6be21709926b1f447b8f20feef6229, quests f9b16d7e6143408552355c88eaaf9c51d75ac685 yielded no exact local-name matches. This is bounded evidence, not exhaustive proof about all archived play. Current coverage checkpoint bddb93c886db96d708dceddb158ad719598b07c7 (D462 Silareth); no gameplay changes. Live original/current owners not edited or advanced. Scoped AGENTS checks under prep, dm-only, city-adventures and reviews returned 404.
 
-**Shortest route.** Even a tame or dead peryton cannot identify who abducted the prisoners.
+## Specific defects and corrections
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Jack operates across the seams between self-governing valleys. Shepherds and millers can control opposite ends of the same rescue line only if they trust one another. |
-| C02 | 5 | **Geography and explorable locations.** Delegates’ Green · Guest Table House · West Crag Hall · Confederate Assembly |
-| C03 | 4 | **Grand adventure.** Free the stolen shepherds and expose the hunter making neighboring valleys blame one another. |
-| C04 | 4 | **Politics and competing powers.** [Two valleys, one dog](../dunrath.md#two-valleys-one-dog) |
-| C05 | 5 | **Player agency and branching design.** Even a tame or dead peryton cannot identify who abducted the prisoners. |
-| C06 | 4 | **NPCs and relationships.** Bridget Cooney, Alvin Roscoe. [The blind above the gorge](../dunrath.md#the-blind-above-the-gorge) |
-| C07 | 4 | **Independent adventure portfolio.** The Thing Between Two Roofs, Shepherd’s Crown, The Woven Door, The Seven Hearths, The Last Flock. |
-| C08 | 5 | **Encounter and dungeon design.** The blind overlooks a 35-foot gap. A rock overhang gives cover against a diving bird but leaves a climber unseen by the team on the other slope. The cage line reaches both valley tracks. |
-| C09 | 5 | **Living world and simulation.** Jack moves the chicks when a buyer reaches the crag. Fergus can call a search once a shepherd or the missing dog returns. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../dunrath.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../dunrath.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../dunrath.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+1. "Winged beast seize a man ... drops him alive" assumes a power absent from the actual 2014 stat block; the new default shows the human abduction while retaining witnessed live victim and wall. A carry version requires a legal actual grappling/carry action.
+2. "The parent drops a captive ... feeding pen" and "sound [the dog whistle] ... the bird answers" conflate predatory behavior with hunter control. Adult has independent predation/motivation and verified Flyby/Dive Attack; no magical whistle or guaranteed end of attacks. Young are leverage, not combatants with fabricated stats.
+3. "Buyer who sees two valleys acting together moves the cages ... early" without sight/communication, and "buyer bidding for chicks" without buyer goal, means or route. B gives a distinct sale/interception and ordinary communication limits; C introduces a separate planned convoy theft with the same finite crew, not extra invented enemies after a win.
+4. "Jack rides the last cage ... each control an end ... swing it onto a ledge" lacked actual rig geometry and a reason for crossing. D/E specify route, sheltered areas, a real 35-ft horizontal gap and 50-ft drop, brake/cable distinction and conditional departure. Object mechanics remain an explicit G3 prerequisite, not a live arbitrary DC.
+5. "Even a tame or dead peryton cannot identify who abducted the prisoners" is not a shortcut test. Early capture/exposure, destroying transport, ending the threat and protecting people can finish the relevant goals immediately. No enforced finale.
+6. 160 gp fund quote is unsupported by the read sources; preserve as target only, hold paid offer and specify funding-card missing fields. The other assembly adventure's 180gp fund is not this one.
+7. The five side snippets had neither distinct scale nor defined magic; roof charm had both belt ring and chimney ring as apparent sole cause. Clarified moving component vs anchor, marked three magical and stone-backed creature concepts held; Shepherd's Crown has independent pursuit and burial exploration. No new homebrew permission claimed.
+8. The earlier score of 90.4 credited one map reference, an unsupported payer and an incomplete escape description as published-campaign readiness. Re-score evidence rather than prose length.
 
-## Stress tests
+## C01–C12
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Delegates’ Green.
+Weighted contribution = rating × weight / 5. Ratings are scoped editorial judgments based on the listed sources and revised outline, not measurements of actual play. Remaining citywide and mechanical evidence cannot earn a PASS.
 
-**T02 · Ignore the principal story.** Open [The Thing Between Two Roofs](../dunrath.md#the-thing-between-two-roofs) on its own. Jack moves the chicks when a buyer reaches the crag. Fergus can call a search once a shepherd or the missing dog returns.
+| ID | Dimension | Weight | Before rating → points | After rating → points | Baseline / revised evidence |
+|---|---|---:|---:|---:|---|
+| C01 | Identity | 10 | 4 → 8.0 | 4 → 8.0 | Strong Drusk canon and atlas; local premise thinly expressed. Confederate limits, cross-valley hospitality, stock routes, millers and common defense shape tangible play. No unique named religion or broad culture audit. |
+| C02 | Geography | 10 | 3 → 6.0 | 4 → 8.0 | 10 districts and 12 locations support the town; prior adventure supplied only one gap. A–E keyed yard, folds, convoy approach, lair, haul geometry. Local tactical dimensions distinguished from atlas scale; public map unchanged. |
+| C03 | Grand adventure | 10 | 2 → 4.0 | 4 → 8.0 | Four brief rescue beats, almost no villain project or distinct middle accomplishments. Break false story, disrupt market transfer, defend breeding stock, penetrate lair, optionally confront gorge escape; different objectives, finite ending. Potential several substantial sessions, not guaranteed duration. |
+| C04 | Politics | 10 | 2 → 4.0 | 4 → 8.0 | Canon distinguishes valley authority but adventure gives only binary trust. Jack/buyer, household steward, independent herders/millers and Speaker with constrained jurisdiction and conflicting incentives. Separate OR-DR-DU remains independent. |
+| C05 | Agency | 10 | 2 → 4.0 | 4 → 8.0 | Prescribed rescue, chick and cage handling; purported shortcut leaves contrived dependency. Three paths to essential truths; two distinct progression traces, early stop, lawful flight/ambush/avoidance, meaningful loss. No obligatory trial or hidden immunity. |
+| C06 | NPCs | 8 | 2 → 3.2 | 4 → 6.4 | Three short quirks and underdefined buyer/boy; no actual profiles located. Scoped motives, knowledge, means, independent boundaries and relationships; cast registration/profile reconciliation remains. |
+| C07 | Independent portfolio | 8 | 3 → 4.8 | 3 → 4.8 | Five mostly miniature scenes; existing regional three separate entries add functional diversity. Two fuller local adventure concepts and three honest short/wonder cases, plus existing regional owner; supernatural/mechanical holds and breadth prevent rating 4. |
+| C08 | Encounters | 8 | 2 → 3.2 | 4 → 6.4 | One 35-ft gap without fall geometry; unsuitable creature carry and whistle assumptions. Physical layouts, cover, routes, tactics, explicit finite assets, verified peryton stat block, encounter-selection rule. Final gear/DC/rosters held, not ready G3. |
+| C09 | Simulation | 8 | 2 → 3.2 | 3 → 4.8 | Jack moves chicks and Fergus searches without means/time model. Causal triggers, scarce crew, communication, conditional market opportunities, withdrawal and closure. Not yet executable indexed schemes; no actual time adjudicated. |
+| C10 | Stakes/rewards | 6 | 2 → 2.4 | 3 → 3.6 | 160 gp from escort fund with no authority, free cash or payment terms. 160 gp preserved provisional; payer, gap, payment milestones, no double-spending; meaningful political/personal endpoints. Funding HOLD. |
+| C11 | Immersion | 6 | 3 → 3.6 | 4 → 4.8 | One joke and yard label; atlas gives ten credible places. Actionable quiet stops across all ten districts, hospitality, crafts and character interests without forcing crisis. Not a complete city campaign of social institutions. |
+| C12 | DM readiness | 6 | 2 → 2.4 | 3 → 3.6 | Prior review treated one line and roster pointer as readiness. Scoped opening/truths/routes/conditions/packet instructions and explicit held candidates; actual party stats, new cast indexing, funding and selected mechanics not verified. |
+| Total | | 100 | **48.8** | **74.4** | **HOLD**; not an entire city rating. |
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../dunrath.md#life-between-adventures).
+No 5 awarded: not demonstrated published campaign-book quality. The reviewed adventure is much more playable in structure, not complete certification. Postscore is below both 85 and 90; C12 is below 4; G2 paid and G3 holds remain. Whole-city scope, full roster/scheme/funding/atlas readiness and played-experience rating are UNVERIFIED. Dunrath is a regional confederate seat, not a metropolis, so do not manufacture capital-sized districts; depth should follow the actual political importance.
 
-**T04 · Help an unexpected party.** [Two valleys, one dog](../dunrath.md#two-valleys-one-dog) gives the party a potential ally whose interests differ from their own.
+## T01–T12 — concrete hypothetical traces
 
-**T05 · Oppose someone powerful.** [Below the falling cage](../dunrath.md#below-the-falling-cage) follows a public or personal choice with independent consequences.
+| Test | Trace and independent response | Result |
+|---|---|---|
+| T01 arrival no quest | Guest Table House meal and independent invitation, or buy a cloak at Hillcloth Hall. No incident required. | PASS scoped opening |
+| T02 ignore main | Follow Shepherd's Crown instead; claimant wants animal, caretaker burial site, robbers crown. Jack can attempt sale or lose crew independently; no plot magnet. Regional OR-DR-DU-B is independent. | PASS outline; individual encounters held |
+| T03 unexpected location | Turnwheel Yard: steep bend, lifting-wheel workers, ordinary load handling, Alvin can discuss skills if present. Kitchen gardens likewise have purpose, access and residents. | PASS for tested locations; arbitrary unreviewed interiors not certified |
+| T04 unusual alliance | Offer lead buyer safe departure for real route intelligence; buyer values specimens/profit and can refuse; party can intercept cart without agreeing. No ability to command delegates. | PASS outline |
+| T05 powerful opposition | Accuse West Crag household without proof: steward can refuse entry, summon own household defenders, or consent on witness evidence. Neither Fergus nor Speaker opens every residence. Physical outside path remains. | PASS outline; encounter if any held |
+| T06 personal life | Help Bridget handle sheep on a quiet day, share supper, develop trust through actual behavior; Alvin can teach lifting or decline unsafe action; no forced affection. | PASS scoped |
+| T07 unexpected strategy/early win | Fly/teleport to reachable ledge using verified actual resources; take Jack at D before crossing, free captives and stop buyer/road raid with the real surviving assets. No new boss/cage. A successful earlier arrest at B similarly ends Jack's role. | PASS outline; applicable spell details at play |
+| T08 lost lead | Boy leaves, dog trail washed away: watch empty cage train at folds, seek independent shepherd guide or observe blind from millers' track. If every source lost, investigation may fail. If D2 blocked use D1/D3 real entry or withdraw. | PASS outline |
+| T09 absence | After real travel/market windows, Jack needs intact crew, bait, buyer and transport; buyer may depart; Fergus can search only after actual report. News through returning drovers. No actual offscreen events resolved here. | PASS causal desk trace; registry/simulation integration unverified |
+| T10 after finale | No new hunter by fiat; Guest Table House, Hillcloth, garden, independent grave theft or distinct assembly coercion remain. Recovered people/stock stay recovered. | PASS outline |
+| T11 ordinary route | A: follow dog, choose wall/drain/gate under real guard threat, free adult. B: decide to intercept or shadow buyer, choose relation with boy and lead buyer; stopping transport weakens D. C can be won by warning convoy; D: select path, deal with real crew, cover and predator independently; E only if actual feasible crossing. No NPC gives recipe to solve whole quest. Alternative: start B, tail train to D, confront Jack/recover people then warn yard; A can be bypassed and captives accounted by actual state. Both paths change custody and opposition. | PASS narrative/agency; no guaranteed outcome |
+| T12 canon/mechanics | Checked mapped places, independent valley authority, 2014 peryton and no automatic carry, gap/fall separation. Exact other creature stats, magical incidents, rig capacities/DCs, current attending party, fund authorization and cast indexing unresolved. | **HOLD** |
 
-**T06 · Pursue a relationship.** Bridget brings those who return the shepherd to her valley as honored guests. The shepherd gives them the dog’s whistle and will answer its call.
+## QDF and follow-ups
 
-**T07 · Take a shortcut.** Even a tame or dead peryton cannot identify who abducted the prisoners.
+G1 PASS at revised grand outline scope (U1–U7, P1–P8, Q1–Q10, distinct local conflict and finite endings; no prior outcome altered). G2 conditional openings/ordinary-route design pass at outline scope, paid offer and exact travel/actual delivery dependents HOLD; not an unconditional adventure-wide G2 certification. G3 HOLD for every particular consequential encounter until live preflight before identity/count/position-dependent clue; retain source, counts, actual party/level/resources, hazard object rules, DCs, sight, alarm, timing, recovery, funding, custody and genuine rolls. The verified peryton profile supports selection, not complete combat readiness. Side adventure supernatural mechanics explicitly held. Actual-play quality unassessable.
 
-**T08 · Miss a lead.** [An attack on the green](../dunrath.md#an-attack-on-the-green) supplies independent approaches; [The blind above the gorge](../dunrath.md#the-blind-above-the-gorge) gives another physical entry.
+Master Review follow-ups (do not concurrently edit these owners): reconcile/reuse registry IDs and private schemes for Jack, Fergus, Bridget, Alvin, boy, buyer, steward and existing local side cast; register only consequential actors and independently executable objectives. Check any older accepted play or correction before first introduction. Resolve pass escort fund through QDF bottom-up model with existing economic authority or a credible private design (not regional OR-DR-DU's funds); fix regional OR-DR-DU-A partial payment typo without altering terms. Validate the crag paths/atlas relation on the existing city plate before committing survey travel; no atlas secrets or new public pins. Index/delivery hooks through existing quest lane, not a new scheduler. Develop other independent city adventures and scoped tactical/mechanical packets, especially magical sites, before increasing C07/C12. Re-evaluate only once evidence exists. No current-state, historical events, public atlas, other city files or shared cast modified by this review (temporary cooperative lease only). No actual dice, time, purchases, messages or commitments.
 
-**T09 · Leave the city.** Jack moves the chicks when a buyer reaches the crag. Fergus can call a search once a shepherd or the missing dog returns.
-
-**T10 · Stay after closure.** A reunited brood leaves the busy pass. The valley searchers can keep looking for people together or return to their own beats. A witness who chooses to speak can identify the buyers. The Last Flock can open independently.
-
-**T11 · Take an obvious approach.** Letting the brood go at once stops the parent’s attacks. The buyers and shepherds held in the manned blind remain within reach even if Jack has already lost his quarry.
-
-**T12 · Run from owners.** [Running the danger](../dunrath.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Readiness: HOLD (scoped editorial improvement, no certification).** 
