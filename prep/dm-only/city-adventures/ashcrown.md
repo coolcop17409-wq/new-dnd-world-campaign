@@ -1,58 +1,58 @@
 # Ashcrown — The Thief Beneath the Liberation Pillar
 
-**The adventure.** Rescue the caster and stop a buyer taking sole command of the workshops’ guardian.
+**The adventure.** A stolen workshop guardian threatens the Day of Open Gates and exposes a struggle over who controls Ashcrown's freedom, labor and defenses. Recover the guardian before a powerful patron monopolizes it.
 
 Ashcrown is an independent dragonborn city-state on Arden’s southern peninsula, built below the fortress where its former sovereign, Varkhaz the Crownfire, remains imprisoned. [City map](../../../content/city-maps/ashcrown.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Zaruki Volnar.** Zaruki’s bronze cast starts beating like a heart. A winged stone beast dives out of the ash and tries to tear it from her hands.
-
-**Bronzar’s aunt.** Bronzar’s aunt sees a porter caught high on the Stone Derrick. He is kicking at a quarry sling while something with stone wings wrenches at the new bronze cast strapped to his wrist.
+At the Liberation Pillar, Zaruki Volnar watches a stone guardian snatch a porter carrying a bronze casting. A second witness at the Stone Derrick saw the creature abandon a valuable statue to pursue the same kind of bronze. The attackers are not Varkhaz or his servants.
 
 ## Behind the trouble
 
-The Liberation Pillar honors the uprising that imprisoned Varkhaz. Ashcrown’s castmakers still take impressions of the hands carved on it. Long after the uprising, rival workshops built a gargoyle to guard their shared patterns. The mold for its bronze heart bears the porters’ handprint from the pillar. The guardian will follow fresh bronze cast in that mold. Nuzek stole the heart. He means to sell one house exclusive command of a guardian that once protected them all.
+The uprising's descendants founded a shared workshop defense long after Varkhaz was captured. Nuzek stole the guardian's command heart and the mold used to cast its control tokens; his buyer seeks an exclusive contract protecting one house's patterns. With the heart removed, the guardian follows exposed matching bronze and attempts to seize it. A properly fitted heart permits a new command; no artifact in this adventure controls Varkhaz or his prison. The theft also gives Rhazek a pretext to restrict smaller workshops during the existing debate about repairs to the defensive structure.
 
-**Nuzek, relic thief.** He grew up carrying casts for other people’s exhibitions. He has spent his advance on a gallery of his own and cannot pay the buyer back.
+## People and competing interests
+
+Arkhos Kedroth of Rhazek wants the observance to demonstrate leadership and fears exposing his patron's dealings. Drazhun's keepers prioritize the already disputed repairs, not a public show. Sarveth's estates want a reliable accounting of contributions; Kethran wants smaller lineages represented. Zaruki wants shared access to the mold; Bronzar Ulk will organize porters to protect their own. Nuzek wants enough money to repay an advance and open a gallery.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The hand on the pillar
 
-A gargoyle carries off a caster whose wrist is caught in the strap of a fresh impression. Tazak saw it land above the public stair. Climb the monument with Bronzar’s porters or draw it down using Zaruki’s unfinished cast. Getting the caster back proves the creature wants the bronze, not an ancestor’s blood. The rescued caster handled Nuzek’s private order and knows where the deliveries went.
+Rescue the caster from the monument's ledge by climbing, drawing the guardian away with another token or reaching the porter from an adjacent stair. The caster identifies the commission; tool marks, purchase records at Hall of Patterns and eyewitnesses at the lifting works independently identify Nuzek's route.
 
 ### An exhibition worth robbing
 
-Arkhos displays matching casts in the Hall of Patterns. One belongs to a valley household excluded from the exhibition. Its owner can point out the only mold with a hollow socket if allowed to show her own work. Alternatively, follow Nuzek through the service galleries when the lifting contest occupies the hall. The buyer and the patron are different people. Arkhos risks his family’s standing if he makes the substitution public.
-
-At the exhibition a porter presses his palm to the famous handprint. His little finger sits across a seam. The valley caster fits a second piece over it, and two small hands appear where the patron’s plaque shows a single large one. Let the visitors try their hands. Even a patron prepared to buy the guardian has trouble claiming one ancestor made that mark after a roomful of apprentices has seen it fit.
+The Hall of Patterns contains the competing lineage displays and a duplicate impression proving the mold was made for a shared institution. A smaller lineage may invite the party, a caster can admit them through the work entrance, or evidence can be obtained from the commission ledger. Publicly proving common ownership may split Rhazek's allies; discreet recovery keeps the observance intact but leaves the argument unresolved.
 
 ### The counterweight
 
-Nuzek has the heart in one sling at the Stone Derrick. The mold travels in another. Catch one from a moving block or stop both slings halfway up; the latter leaves the stoneworkers stranded above a waking gargoyle. The buyer’s empty wagon waits at Valley Cart Shed. Whoever controls the slings can put a decoy on that wagon and follow it, or end the sale here and face the buyer openly.
+Nuzek separates the heart and mold into two slings at the Stone Derrick for a transfer to the buyer's wagon at Valley Cart Shed. The party can secure the hoist controls, enter from the quarry floor, or intercept the wagon. Stopping the machinery strands workers unless someone arranges their descent. Nuzek can betray the buyer if his escape is credible; neither house can claim victory merely because he is caught.
 
 ### Who owns the guardian?
 
-At the quarry the buyer tries to give the first command. A caster must seat the heart for the command to take. Let the valley caster restore the old watch, hand it to a single patron, or break the heart while the porters clear its reach. The next time an apprentice lays down a tool, the person or house the party backed decides who is welcome inside the workshop.
+**Who owns the guardian?** The buyer's escort can attempt to fit the heart at the quarry. Secure both components, defeat the escort, expose the purchase before the Small Moot, or negotiate a new shared charter with the castmakers. The party may choose to destroy the guardian instead. The houses still must decide whether to postpone the public observance and fund the separate, canon-established fortress repairs; they cannot use the recovered workshop guardian as a substitute for actual custody safeguards.
 
-**If the party gets ahead.** Recovering the heart at the pillar prevents a sale with a working guardian. The valley family can still ask for its stolen mold back, and Nuzek’s buyer is still offering a fortune for it. Neither dispute opens the Elder Wyrm’s prison.
+**If the party gets ahead.** Recover Nuzek's heart and mold before the sale, safely retrieve the caster and choose a disposition; the existing house dispute persists.
 
 ## Running the danger
 
-The derrick gallery stands 40 feet above the empty quarry. The two slings pass within jumping distance only at mid-lift. Stopping the hoist there denies everyone, including the thief, a quick way down.
+At the Stone Derrick, the gallery overlooks a forty-foot quarry drop; two slings meet only at mid-lift. Workers have stair and crane access, neither safe if the hoist is abruptly stopped. The guardian has a finite pursuit area and a visible bronze attraction. Fix the 2014 gargoyle profile or appropriate candidate, and the buyer's finite escort, before the first creature-specific clue.
 
-**At play.** For a less experienced party a single gargoyle clings to the outer scaffold while the thief tries to flee. A capable group may face the buyer’s veterans at the cart shed as a separate encounter. Decide where they actually are before the first lift moves. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use 2014 rules, verified party resources, genuine rolls and actual terrain.
 
-**If the party walks away.** If Nuzek obtains both heart and mold, he sends the buyer’s wagon through Valley Cart Shed. Zaruki can warn the porters once the heart answers her cast.
+**If the party walks away.** Nuzek can complete the sale only when he has both parts, a buyer and a clear delivery route. The keepers may stop access to unsafe works independently of the party. The observance and repairs do not cause an automatic prison breach.
 
 ## Afterward
 
-The caster who seats the heart can restore the shared watch or hand it to a patron. Breaking the heart ends the attacks and the protection. Varkhaz’s prison remains sealed.
+A restored shared guardian protects all registered workshops, a private sale creates a dangerous precedent, and destruction ends both attacks and protection. Political support for repairs or wider representation depends on the evidence and choices; Varkhaz remains an autonomous captive under the existing custody canon.
 
-**Reward.** Arkhos pledges 200 gp from his exhibition purse for the return of the heart. He pays even if the public learns whose patronage attracted the thieves.
-
-Zaruki offers to cast a bronze hand in the shape of the rescuer’s grip. Bronzar saves the first fig from his basket for their next visit.
+**Reward.** Arkhos's proposed 200 gp exhibition purse requires funding verification; agree separately on rescue and restitution terms. A legitimate workshop commission, a casting or introductions to the houses can follow voluntarily.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Zaruki offers to cast a bronze hand in the shape of the rescuer’s grip. Bronza
 
 ## Life between adventures
 
-At the Bench Fountain children press wet hands to warm stone and watch which vanishes first. Zaruki will sit through a whole game without explaining anything. She later offers to make a keepsake impression with a willing friend.
-
-**The Market Basin.** The Market Basin is the stepped watering place around which Bronze Market’s trade gathers.
+Visit the Bench Fountain, watch apprentices' lifting contests, learn casting from Zaruki or attend the Small Moot as a guest. Bronzar wants reliable work for his porters even after the guardian is recovered.
 
 ## Other adventures
 
 ### Roots in the Ash
 
-A vent under the rose garden spits sparks at Tazak. Two magma mephits are scorching a living root for sport. Give the root room to slip back into the earth or face the mephits between stone planters.
-
-Two magma mephits perch in the split between a brick flower bed and the forge vent. The root fills a cool side chute. Back out through the potting arch or open the chute above the fountain to save the root without entering the vent.
+Forge heat has cracked a vent under Rosebank Grange and magma mephits attack the garden's rare rootstock. Seal or cool the vent, lure the creatures into a cleared yard, or fight among the stone beds. The grower wants a living root, not a ruined garden.
 
 ### The Fig Thief
 
-A child follows the shadow of a fig thief across the square after the real thief ducks indoors. He has been using a lamp behind a painted screen to make people search the wrong alley. Spot the reversed shadow or follow the smell of figs to his cool cellar, where he has locked up the children who saw him.
+A merchant uses a projected shadow to distract guards while a partner robs the market. Two children recognized the accomplice and were locked in a store cellar. Follow the reversed projection to its source or trace the missing stock; the immediate priority is a safe rescue, followed by the merchant's accountability.
 
 ### The Stone Runner
 
-A betting fixer charms a relay baton to grow heavier at every handoff. The runner wearing its matching copper wristband cannot let go. Find the fixer by his identical band, draw him into the race to take the baton himself, or get both bands over the old quarry finish line to end the charm.
+A race official has enchanted a baton to become progressively heavier and fixed a wager on the result. Recover the matching release band, stop the race or safely carry the baton across the finish under its disclosed enchantment. The participants can expose the organizer and demand a fair rematch.
 
 ### The Unfinished Face
 
-At the Small Moot a sculpted ancestor quietly asks to see the sunrise. A relic dealer has already sold its eyes. Retrieve them at his midnight torch auction or carry the unfinished face up the ridge and let it choose what to remember.
+A damaged ancestral relief contains the spirit of a deceased artisan who wants his stolen inlaid eyes returned before the annual commemoration. Investigate the relic dealer's provenance, recover the objects from his sale or arrange a new memorial with the descendants. The spirit may accept replacement eyes; no secret prison mechanism is involved.
 
 ## Map and encounter references
 
 Liberation Pillar · Hall of Patterns · The Stone Derrick · The Small Moot
 
 2014 *Monster Manual*. [Gargoyle · p. 140](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544) · [Magma Mephit · p. 216](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L41548-L41714) · [Veteran · p. 350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081)
+
+Mapped place names and candidate bestiary links are retained from the prior edition for source routing; verify actual access, interior details and selected statblocks before activation. New interior spaces are prep, not new atlas pins.

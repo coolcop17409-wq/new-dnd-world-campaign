@@ -1,58 +1,58 @@
 # Blackweir — The Ship with a Hunger in Its Keel
 
-**The adventure.** Clear the moving slipway and recover both shipments stolen from the quarry nest.
+**The adventure.** A stolen clutch of chuul eggs brings a dangerous creature into Blackweir's shipyards. Uncover the illegal trade and the contractors risking the city's livelihoods while the houses dispute the costs of containing Mordrath.
 
 Blackweir is a dragonborn island city in the Broken Isles, sustained by quarrying, shipbuilding and the households that feed both trades. [City map](../../../content/city-maps/blackweir.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Satara Rothak.** Satara hears three knocks from inside a sealed keel. A caulker answers from under the hull. Then a claw reaches up between the ribs and a shore brace cracks.
-
-**Druzhek Urd.** Druzhek pulls a dockhand from the Basin Garden. Two holes pierce his brass tool chest. As the man catches his breath, a great blue claw feels along the edge of the pool for him.
+Satara Rothak sees a claw tear through an unfinished ship's keel as caulkers work below it. Druzhek Urd, the inspector, encounters an injured dockhand at Basin Garden who saw someone loading strange eggs into the hull.
 
 ## Behind the trouble
 
-Blackweir’s quarry islands send stone to a shipyard that builds on tidal slips. Thuzram stole a clutch from a flooded quarry and packed it into the hollow keel of a work vessel. The chuul laid the eggs in a reef pool inside the cut. Island masons keep its inlet clear so the adult stays well away from the yards. Their parent follows their scent through water connected to the quarry. It cannot track a person or a dry wagon across an island.
+Thuzram took two shipments of chuul eggs from a flooded quarry nursery and sold the first to a buyer. He hid the second in the keel of a workboat. The adult chuul follows the eggs through connected tidal water; it is a dangerous predator, not a rational parent that can be ordered about. The nursery's inlet was damaged by unauthorized quarry work. A contractor hopes to shift repair costs onto rival households before the Works Hall hears the existing acid-diversion proposal. Neither the eggs nor this plot are part of Mordrath's prison; the political parallel is the real cost of maintaining dangerous works.
 
-**Thuzram, egg smuggler.** He expects the buyer to take him aboard as well as the eggs. The tender has space for the clutch alone.
+## People and competing interests
+
+Satara wants her crew safe and a hull she can finish. Druzhek wants inspectors empowered to halt launches. Zugor Ekryn wants to protect his quarry payment and maintain trade, but faces pressure from contractors aligned with Mezhar. Vordak wants contributions and stability; Ulvek prioritizes inspections and safe works; Tareth opposes forcing supporting communities to finance avoidable damage. Thuzram wants an escape berth the buyer has not guaranteed.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### Under the launched hull
 
-The keel hits a flooded groove and the parent reaches up through the ribs. Rescue the caulker pinned beneath the hull, ground the unfinished ship on the empty slip, or board before it reaches the basin. Knocks from inside come from a second worker locked in with the clutch. Freeing her reveals that Thuzram has already sent the earliest shipment to a quarry buyer.
+The parent attacks once the keel reaches the flooded groove. Free the workers from the landward timber walk or halt the launch at the chock; a boat approach can isolate the animal from the busy slip. Eggs, fresh quarry stone and a worker's testimony reveal two shipments. Recovering one does not account for the earlier one.
 
 ### The cut between islands
 
-At Samples Hall, Zugor matches a stone wedged in the keel to a seam at the Lower Dressing Floor. Obruk can take a party along exposed beds at low tide. Shau knows the kitchen boat that goes around in deeper water. In the abandoned cut they find the damaged reef pool and the masons cut off there. A mason who helped Thuzram will show the old inlet if allowed to bring the missing masons out first. Widening it gives the parent a way home.
-
-At the cut an older mason refuses the first boat. Her apprentice is across the inlet with an injured leg. She can hear his hammer only when the wash recedes. Bringing the kitchen boat around lets both ride home; exposing the inlet by draining the pool gives him a walking route but leaves the eggs without water. Show the falling waterline before anyone has to choose.
+Samples Hall can identify the stone; a mason or the low-tide route from Lower Dressing Floor independently leads to the quarry. Explore the damaged nursery, rescue workers cut off by a collapse and determine which inlet connects to the harbor. A documented inspection and an injured mason's account establish who authorized the cutting. Restoring the inlet may temporarily close productive quarry space.
 
 ### The buyer’s tender
 
-The first shipment is aboard a black-bottomed tender taking on ballast at Hook Quay. Pose as quarry hands to get under its hatch, board from the suspended timber stage, or use the masons’ bait baskets to draw the parent past the guards. The buyer wants the eggs; Thuzram wants a berth. Tell him that berth was sold twice and he may give up the live well in return for passage ashore.
+The earlier shipment is in a live well aboard a guarded tender at Hook Quay. Gain access as stone cargo crew, approach from the Timber Stage, or obtain an inspection through Druzhek. Seize the well and the purchase agreement, intercept the boat at the outer fitting shed, or turn Thuzram against the buyer by showing he was never offered a berth. The buyer will defend or abandon the eggs according to actual danger.
 
 ### A tide to choose
 
-Open the inlet and use the live well to carry the brood back on the flood. If the quarry route is closed, return the eggs by the outer reef with the adult alongside. Fight the adult if it threatens the occupied quay, or draw it onto the quarry side of the gate and let the masons close it after the clutch. Whichever route the party uses determines whether the damaged yard or the old quarry reopens first.
+Return the eggs through the restored nursery route if that is feasible, or destroy them and confront the adult from defensible terrain. Keep workers clear of the slip; do not assume an appeased chuul will spare bystanders. If the adult is defeated early, deal with the trade, unsafe works and damages separately. At Works Hall, the houses can decide compensation, inspection authority and future quarry access based on the evidence; the independent prison works proposal is not automatically approved or defeated.
 
-**If the party gets ahead.** Handing over the keel’s eggs can end the attack at the slip. The earlier shipment and damaged nursery still exist. If both shipments are recovered early, deliver them directly and let the quarry households decide what to do with the exposed nest.
+**If the party gets ahead.** Ground the hull, recover both egg shipments via the quarry and tender records, then neutralize the adult and settle actual damage.
 
 ## Running the danger
 
-The keel ribs are open to the basin on one side; solid timber protects the landward plank. A person at the hatch can see the eggs and the dockhand but cannot reach the launch chock from there.
+The Great Slipway has a landward protected plank, exposed keel ribs over tidal water, and a chock away from the hatch. Quarry approaches change with the tide; the tender has one hold opening and a separate deck. Prepare the adult chuul, actual guards and water/mobility hazards before commitment. Keep the separate prison precinct out of the encounter unless independently authorized by canon.
 
-**At play.** A low-level party can meet hired bandits at the tender while the adult chuul remains visible beyond solid ribs. For a party equipped for a submerged fight, use the chuul in open tidal water and stage the buyers at the next berth, not as automatic reinforcements. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use 2014 rules, verified party resources, genuine rolls and actual terrain.
 
-**If the party walks away.** If the yard starts removing shore braces, Thuzram breaks the last chock and tries to reach the buyer’s tender. Druzhek clears the low slip as soon as he sees the adult.
+**If the party walks away.** Thuzram attempts departure if the hull is freed and the tender is ready. The adult follows accessible eggs only while the water connects them; Druzhek evacuates the slip if the threat is seen. Contractors can move records or petition Works Hall through actual means, not by fiat.
 
 ## Afterward
 
-Returning both shipments through a flooded passage draws the adult toward the quarry. Taking the buyer’s tender ends his trade here. A grounded hull may still cost its builder a season.
+The shipyard and quarry can reopen on different schedules depending on damage and the chosen solution. A successful rescue, legitimate monster kill or safe return of the clutch stands even if a contractor escapes. The public works dispute continues; Mordrath remains a captive Great Wyrm.
 
-**Reward.** Zugor puts up 240 gp from his quarry’s launch payment to save the workers under the hull. The workers owe him nothing for the rescue.
-
-Satara offers her own bench as a place to mend gear. A launch crew that gets home will carve the party’s mark beneath its next figurehead.
+**Reward.** Zugor's 240 gp proposed launch-payment contribution requires an affordability check and voluntary rescue terms. Agree on salvage and restitution separately; Satara's repair help is not a guaranteed cash equivalent.
 
 ## People to play
 
@@ -64,38 +64,34 @@ Satara offers her own bench as a place to mend gear. A launch crew that gets hom
 
 ## Life between adventures
 
-Satara will teach a guest to whistle through a clenched peg. The best notes happen sitting down on the steps when nobody is trying. A second lesson can lead to meeting the people who actually want to live afloat.
-
-**Exchange Fountain.** Exchange Fountain marks the open part of the stone market where dealers inspect samples.
+Workers gather at Bread Steps and the stone dealers compare samples at Exchange Fountain. Satara teaches caulking and shipboard skills; Druzhek has an ongoing ambition to train independent inspectors. Crew families plan launches and may invite visitors without offering a quest.
 
 ## Other adventures
 
 ### The Reef in the Kitchen
 
-Shau’s stove hisses with a voice from the sea. A grick crawled up a tidal flue after a pearl diver. Cool the oven to let the diver climb or fight the creature where the flue opens onto the shore.
-
-A grick lies between the kitchen flue and the diver. It cannot reach the long stirring hook from behind the stove plate. Draw the grick onto the stone apron or open the diver’s hatch from the outer shoreline.
+A pearl diver fled a grick through a tidal flue and is trapped below Shau's kitchen. Reach the hatch from the shore, lure the predator onto the stone apron or enter from the stove side after cooling it. The diver can identify the reef fissure that needs sealing.
 
 ### The Mason Below the Tide
 
-Obruk hears a pick answer his own from inside a block. A stoneworker is trapped in an air pocket on the far side of a drowned seam. Compare taps from the dry shelf and the waterline to find her. Break through from above to keep her air, or dive the longer way and lead her back along a line.
+Obruk hears a missing mason tapping from an air pocket in a drowned seam. Compare signals, brace a dry access shaft or dive along a secured line. The rescue is distinct from the stolen eggs; the owner must decide whether the damaged seam can ever be reopened.
 
 ### The Guest Keel
 
-A boatman welcomes strangers to a midnight supper aboard a hull that casts no reflection. He needs someone living to carry his crew’s last song onto land. A drowned deckhand tries to keep the singer’s voice for himself.
+A deceased crew's ghostly boat returns to the berth where its names were removed from the owners' records. The captain asks for their true names to be restored; a hostile drowned sailor attacks anyone trying to steal the chest containing the evidence. Recover the log or identify the crew through their relatives, then resolve the claim.
 
 ### The Unlaunched Dead
 
-Kanuk Onar is washing a funeral canoe when the body takes her wrist and points seaward. A second canoe carrying a living captive has been disguised for burial. Catch it before the sea-cave gates close.
+Kanuk Onar discovers that a funeral canoe has been swapped for one containing a bound living captive. Follow the departure register or take a fishing boat to the sea caves. Rescue the captive and identify the kidnappers without making ordinary funeral rites suspicious by default.
 
 ### The Quarry Bride
 
-Mahzadi finds a wedding chain stretched between two quarry islands overnight. Maudra recognizes the lure of an old reef spirit. Cross the singing links to retrieve a vanished wedding party, or draw the spirit ashore with the feast it was promised.
-
-Three chain links arch above the reef at low tide. The party is sheltering on the middle island while the spirit drums below. When the last wedding candle gutters the links uncouple. A quiet toast reaches it through the hollow metal.
+A wedding party became trapped on an island when the causeway broke and a reef spirit blocked the rescue boats. Approach at low tide, use a quarry crane or bargain with the spirit over the feast abandoned in its shrine. The wedding families can choose whether to restore the crossing afterward.
 
 ## Map and encounter references
 
 The Great Slipway · The Basin Garden · Samples Hall · Works Hall
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Chuul · p. 40](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L15194-L15335) · [Grick · p. 173](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L33768-L33899)
+
+Mapped place names and candidate bestiary links are retained from the prior edition for source routing; verify actual access, interior details and selected statblocks before activation. New interior spaces are prep, not new atlas pins.

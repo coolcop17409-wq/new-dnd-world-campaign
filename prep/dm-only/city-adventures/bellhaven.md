@@ -1,58 +1,58 @@
 # Bellhaven — The Bell That Called the Wreckers
 
-**The adventure.** Turn the ship off the reef, then find the living sailors from the wreckers’ earlier catches.
+**The adventure.** A wrecking crew is deliberately luring ships onto the reef. Save the next vessel, find the crews still alive, and destroy a profitable network that has compromised Bellhaven's trusted pilot system.
 
 Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the Avel Sea. [City map](../../../content/city-maps/bellhaven.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Posy Ransome.** Posy hears the Headland Bell ring from out at sea. A fishing boat turns toward the sound, straight for the teeth of the reef.
-
-**Barnaby Crisp.** Barnaby hauls a half-drowned singer onto Pilot Landing. She grabs his sleeve at the sound of the Headland Bell. “Look at the man on the hill. He’s ringing, but that sound came from the wreck.”
+Posy Ransome hears Bellhaven's warning bell sounding from the wrong direction in fog as a fishing boat turns toward the reef. Barnaby Crisp independently brings a survivor ashore who heard two synchronized bells. Both ask for help before more vessels arrive.
 
 ## Behind the trouble
 
-Bellhaven pilots steer home in Avel Sea fog by the Headland Bell. Limpet Nan has salvaged a linked bronze bell from a drowned chapel. When both bells ring together, each sound comes from the other bell’s position. Nan’s lookout can see the real striker’s shoulder from the mole. The false bearing, rather than magical control of a pilot, is what wrecks ships.
+Limpet Nan salvaged a magical sister bell from a drowned chapel. When the two ring together their apparent sources are exchanged; her lookout signals the moment to strike. Crews follow the false sound and wreck. Nan's people strip cargo and imprison survivors until buyers can safely dispose of them or the evidence. A few cargo dealers knowingly finance the operation, while legitimate salvage workers are being blamed. The sister bell is only a sound-switching enchantment; it cannot compel a pilot or change the sea.
 
-**Limpet Nan, wreck captain.** She wears her sister’s pilot coat turned inside out. She sells the salvage by weight and lets her crew take the clothes off the dead.
+## People and competing interests
+
+Posy wants to become a trusted pilot and challenges anyone who dismisses apprentices. Barnaby wants his partner and the other crews found, and fears his business's complicity through purchased salvage. Dotty Balcombe can identify stolen cargo but wants a fair hearing for unwitting buyers. Nan chose profit and revenge over sailors' lives and will abandon her backers if they threaten her escape. Harbor Council members differ over whether to suspend sailings at immense cost or permit escorted runs.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### Bring one boat home
 
-Posy takes a skiff ahead of an incoming fishing boat. Someone on shore can cover the lookout’s shutter or reach the striker and stop him. Someone afloat can board the fishing boat and guide it by the breakers. Ask whether the party pursues the signal boat or stays with the injured once the fishing boat clears the reef. Barnaby’s recovered singer heard a second striker counting aloud below the mole.
+Guide the endangered fishing boat using visible breakers, intercept the lookout at Mole House or stop the genuine Headland Bell before the second signal. The real striker, the survivor and the false bell's wake provide independent evidence of the deception. A ship rescued intact supplies witnesses; a missed rescue produces real losses rather than a reset.
 
 ### The catch at the inn
 
-At the Switchback Inn, families are buying back belongings stripped from missing sailors. Dotty has bought a distress plate belonging to Barnaby’s partner. Trace the seller down the switchbacks, stage a sale of a false plate, or go to the hull cradle with the woman who recognizes the mark. The buyer wants her money back. The families want the sailors back. In the grounded hulk they find people alive above the high-water line and a chained harpy guarding the only dry exit.
-
-In the wreck a woman under a beam asks the rescuers to put an ear to the floor before they move her. Her son is knocking from the cabin underneath. Lifting the beam straight up will free her, but its far end is holding his hatch open. Someone can swim in from outside, wedge the hatch, or talk him along the sound of his mother’s knocking toward a split plank.
+A distress plate from Barnaby's partner is offered at Switchback Inn. Follow the seller, identify the cargo through Dotty's receipts or question the boat that delivered it. The trail leads to a grounded hulk near Hull Cradle where survivors are guarded. Free the injured by the stern hatch or through a split plank at low tide; guards may attempt to burn the cargo record. The survivors name a financier and describe the chapel.
 
 ### The drowned chapel
 
-A survivor saw the second bell moved from the hulk to the chapel’s old landing. At low water the old nave is an exposed scramble. At high water the party can enter its belfry by skiff. Descend inside to take the clapper or find the lookout’s shore route and intercept the bell crew. A freed harpy knows where Nan keeps her fastest boat; letting it loose near the landing puts the pilots at risk.
+At low tide explore the old nave; at high tide approach the bell tower by boat. Nan's crew is storing the portable bell and recovered cargo there. The party can remove its clapper, secure the bell with its keeper or intercept its transfer. The chamber holds the captains' names and an unpaid ransom note, giving the council evidence against the financiers.
 
 ### Fog on the headland
 
-Nan tries for one last prize only if she still has a bell and a lookout. Otherwise she flees with the wreck profits. Posy can guide a ship or join the pursuit; she cannot do both. A fight on Nan’s half-submerged stern can finish the wreckers. Bringing the two strikers together also lets the pilots prove how the bell works and teach a genuinely safe signal for the next fog.
+If Nan retains the bell and lookout, she prepares another wreck at the next usable fog. Otherwise she tries to sell her remaining cargo and escape. Capture or defeat her aboard the salvage vessel, prevent her from launching, or use the evidence to turn her backers against her. The council must settle how pilots warn ships, who controls salvage rights and how victims are compensated. No further wreck is required if the party stopped the bell early.
 
-**If the party gets ahead.** Taking or breaking either bell ends the false bearings immediately. The families at the inn still have reason to go looking for the people from the earlier wrecks.
+**If the party gets ahead.** Separate the bells at once; then use survivor testimony and salvage receipts to recover the crews and identify the financiers.
 
 ## Running the danger
 
-The stern hatch opens above the high-water line. The split in the bow floods first. From the mole a pilot can see the bell rope on the stern but cannot reach the people under the beams.
+The hulk's stern hatch remains dry after the bow floods. Broken beams pin the mother and child in adjacent spaces: support the hatch before lifting the beam. At the chapel, the tide changes the approach but not the fixed location of the bell. A harpy, if selected and fixed before revelation, occupies a separate compartment; do not require the party to enter its reach to learn essential clues.
 
-**At play.** For a small crew use ordinary bandits on the wreck and keep the chained harpy in a separate compartment. For a strong crew Nan can captain the bell boat with trained deckhands. A charm that could draw the whole party overboard needs a visible warning and a reachable handhold. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use 2014 rules, verified party resources, genuine rolls and actual terrain.
 
-**If the party walks away.** Nan tries again when fog hides the headland and her lookout can see the striker. Barnaby launches for any survivors he hears.
+**If the party walks away.** Nan needs fog, a lookout with sight of the true striker, the sister bell and an incoming ship. If any prerequisite fails she changes to disposal or escape. Posy trains alternative pilots and Barnaby searches for survivors independently.
 
 ## Afterward
 
-Destroying or separating the sister bell ends the false bearings. Recovering it gives the pilots the means to teach a second, verifiable signal. The sailors saved from earlier wrecks decide what to tell their families.
+Stop the deceptive bell, free or account for survivors and decide what evidence to give the council. A reformed pilot system may restore shipping; a cover-up leaves financiers politically powerful but not an automatic sequel. Killing Nan does not make missing people appear.
 
-**Reward.** Barnaby pays 150 gp from his salvage firm's last sale for the safe return of the living. The pilots can teach the inside reef passage as a separate favor.
-
-Posy offers a seat on her own pilot run. A survivor will lead the party back to the wreck for their own sealed sea chest and split what is recovered with them.
+**Reward.** Barnaby's proposed 150 gp from a salvage sale must be verified; cargo and personal effects belong to their owners. Legitimate salvage shares, access to a pilot route and referrals can be negotiated.
 
 ## People to play
 
@@ -64,38 +64,34 @@ Posy offers a seat on her own pilot run. A survivor will lead the party back to 
 
 ## Life between adventures
 
-Barnaby carves little fish for the innkeeper’s shadow game. A guest who can make a fish shadow look like a politician gets the best seat by the stove.
-
-**Main Wharf.** Cargo goes from short piers into long shore sheds and straight onto the warehouse road.
+Pilot apprentices learn the reef in clear weather, boat owners meet on Fountain Terraces to invest in voyages, and Barnaby carves toys by the inn's stove. Dotty dreams of buying a share in a ship rather than remaining a broker.
 
 ## Other adventures
 
 ### The Hull That Breathed
 
-Goldie hears a man sobbing inside a sealed hull. A grick has cornered him inside the ballast ribs. Crawl in from the stern or roll the hull at low water to give him a second exit.
-
-One grick waits under the ribs at the stern. A lantern lowered through the keel hole reveals the trapped man’s legs. The shore opening floods first and the mast hatch stays above the water longest.
+Goldie hears a trapped carpenter in a sealed repair hull where a grick has nested. Enter through the stern, lower a line through the keel aperture or roll the hull during low tide. Save the carpenter and clear the nest so repairs can resume.
 
 ### Basket Fleet
 
-Dotty buys a toy fleet from a retired pilot. Each boat follows its full-sized namesake. One rolls inland, dripping brine outside a sailmaker’s cellar. A kidnapped cabin boy has hidden inside the original boat, under repair down there. Slip into the cellar behind the toy or wait for the kidnappers to try moving the hull.
+A retired pilot made tracking toys for his own vessels. One points to a boat being concealed in a sailmaker's workshop where a kidnapped cabin boy is hiding. Follow the model or investigate repair records; rescue him and secure evidence of his captors' ransom plan.
 
 ### A Bell for Juniper
 
-Juniper feels a beat through the switchback paving while the holiday dancers hear only their band. The bell striker fell into an old arch below them. He is striking a support with his iron to warn that the crown stone has slipped. Get the dancers onto solid ground or go in from the foot of the hill before the arch gives.
+A bell striker has fallen into a failing arch under the holiday dancers. Juniper hears him striking a support. Evacuate the street, brace the arch or descend from the lower opening. The rescue can preserve the old arch or require closing the popular festival route.
 
 ### The Salt Bride
 
-A veil of foam walks ashore asking for its stolen face. Its mother-of-pearl mask hangs on a privateer’s mantel. The bride can turn one wave aside for someone who returns it before dawn.
+A coastal spirit lost its ceremonial shell mask to a privateer. It threatens fishing boats near the stolen object, not the entire harbor. Recover it during a sale, convince the owner to return it or arrange restitution with the spirit; sailors gain a safer passage only if its demand is met.
 
 ### The Last Rescue Boat
 
-Millicent Swallowby sees a launch drifting in under its own power with the missing crew’s hands gripping the keel underwater. August Cope knows where to split its sacrificial plank. Dive below to cut the ghost net or climb aboard and let it lead back to its maker.
-
-The ghost net catches under the boat cradle and stretches 20 feet seaward. Millicent takes a skiff to the outer end as soon as she hears the launch scrape. Juniper can haul one end from the mole while a diver frees the first sailor by hand.
+Millicent sees a drifting launch caught in an enchanted salvage net. Its missing crew is trapped beneath the keel in pockets of air maintained by the net's magic. Cut the net section by section while bringing sailors up, or trace the maker's anchor line to release it without losing the boat.
 
 ## Map and encounter references
 
 Headland Bell · Pilot Landing · Switchback Inn · Mole House
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Bandit Captain · p. 344](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9583) · [Grick · p. 173](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L33768-L33899) · [Harpy · p. 181](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181)
+
+Mapped place names and candidate bestiary links are retained from the prior edition for source routing; verify actual access, interior details and selected statblocks before activation. New interior spaces are prep, not new atlas pins.

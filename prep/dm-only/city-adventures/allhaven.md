@@ -1,58 +1,58 @@
 # Allhaven — The Menagerie at Midnight
 
-**The adventure.** Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them.
+**The adventure.** A collector is turning craftspeople into stone and selling them as sculptures. Stop the trade, rescue six missing people and decide whether the charter protects newcomers as well as old families.
 
 Allhaven is a charter city on the Dornal, where cargo coming down from the Grey Steps can leave a pack animal’s back and make the rest of the journey by water. [City map](../../../content/city-maps/allhaven.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Magda Dumont.** Magda lifts a broken stone hand from an empty packing case. The little finger bends just like her missing apprentice’s. Fresh wheel marks lead from the case toward the bonded sheds.
-
-**Cosimo Lugani.** Cosimo catches a bather who has gone stiff from the knees down. Through the steam he sees two men wheeling a covered cage out of the baths.
+Magda Dumont recognizes her apprentice's apron and crooked finger on a statue being unloaded at Longroof Bonded Sheds. She asks for help before the barge leaves. At Round Court Baths, Cosimo Lugani has witnessed a hooded animal being moved in a cage; he can independently direct investigators to the same warehouse.
 
 ## Behind the trouble
 
-In Allhaven a laden Grey Steps wagon changes hands where the overland road meets the Dornal. Melchior Vossel buys damaged cargo there. By paying to ship “broken statuary” he can remove a living person from the city in full view of their neighbors. Six craftspeople have disappeared. The collector has sold three already. The other three are due aboard his barge.
+Melchior Vossel bought a basilisk and hired a keeper to petrify skilled migrants who have little political protection. He sells the victims as lifelike statuary. Three are already in private collections; three remain in the sheds. The keeper knows how to prepare a remedy from the creature's gullet. Use the 2014 basilisk rules and verify the restorative method before play: the old prepared salve is a local, limited remedy, not a universal reversal of petrification. Vossel needs the export proceeds to secure influence with a founding ward; his purchasers vary from unwitting collectors to knowing accomplices.
 
-**Melchior Vossel, collector.** He labels each new statue in chalk while its family is still looking for it. He is terrified that one day one of them will blink at him.
+## People and competing interests
+
+Magda wants her apprentice back and equal protection for migrant workshops. Cosimo risks his baths' reputation by testifying. Giles Bedlow, a surety broker, wants the freight system cleared of fraud but fears a scandal will destroy legitimate trade. Vossel's keeper wants immunity from his employer, not necessarily from justice. Old charter families can oppose reform without supporting slavery; newer freight families can organize independently.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### A missing hand
 
-Magda identifies a broken stone hand by her apprentice’s crooked little finger. At the baths, Cosimo can shelter the basilisk handler who dropped it. The handler offers to lead the party to the sheds in return for protection from the collector. Following the empty wagon from the cold plunge gets there too, but gives the collector time to move the beast. Opening the crates recovers three people, still stone. The impressions in the straw show where the other three lay.
-
-The first crate has a packing mark on its base. To see it, someone must support the statue while the carter lifts the straw. The handler recognizes her own mark: she packed this woman upright because her stone fingers were already cracked. She asks to be there when the woman wakes. Whether the family will let her anywhere near the patient is a conversation the carter cannot settle for her.
+At the bonded sheds, examine the crates, follow the cage wagon from the baths, or obtain a shipment inspection through Giles. Guards have orders to keep strangers away, while the basilisk's covered pen occupies the rear bay. Free the three unsold victims or track their transfer; shipping marks, testimony and a purchaser's receipt identify the private sales.
 
 ### The buyers’ supper
 
-One buyer displays a statue during supper at Stone Beam Hall. The guests think it depicts a famous artisan. Magda can identify the woman and the little guild mark *she made herself* on her apron. Enter as appraisers, confront the buyer at supper, or remove the statue while the guests bid. A buyer who sees a person restored will surrender a second statue and name the owner of the third. If the party steals the first, a carter can follow the other buyer home instead.
+At Stone Beam Hall, patrons are bidding on a petrified artisan. An invitation from Magda's guild, a delivery entrance, or a public identification by her family provides access. The buyer can be persuaded with proof, exposed or confronted. A restored victim can testify, but recovery requires physically securing the statues and remedy. The other purchasers have separate addresses and motives.
 
 ### The menagerie
 
-The last buyer runs a private garden above Limehouse Walk. The basilisk lives there between shipments. Its keeper has been skimming salve from the collector and can trade one dose for a way out. An unfinished plinth has room for a seventh artisan. Decide whether to take the captive by roof sling, win the keeper over, or expose the trade with the collector still free. The boat pilot comes here for the export cases and can be followed straight to the Lower Slip.
+Vossel's garden off Limehouse Walk houses the basilisk and his remaining stock of remedy. The keeper will bargain if promised a safe exit; the party can also enter through a supply gate or confront the beast from behind stone partitions. Recover the remedy, the sale book and the final privately held victim. Destroying the basilisk without securing treatment may leave survivors petrified.
 
 ### Last sailing
 
-Melchior has the remaining salve on his barge. If he is warned, he puts the hooded basilisk on the loading ramp. A quay mirror shows the ramp without meeting its gaze. Take the salve, offer the hooded beast for it, or persuade the pilot to turn the boat into the mud. Count the restored people and set the broken hand against its owner’s wrist before the salve softens the stone. The families decide whether the empty garden becomes a workshop or stays closed.
+Vossel's barge at Lower Slip carries money, evidence and any victims he still controls. Intercept it from a pilot boat, obtain a lawful inspection with the witnesses, or defeat the armed escort at the loading ramp. The wider conflict then moves to the Charter Assembly: families can seek restitution and equal protection without requiring the party to choose their political program. If Vossel is stopped earlier, the families can go directly to recovery and hearings.
 
-**If the party gets ahead.** Taking the barge first secures the remedy and stops exports. Three petrified people are still in buyers’ houses in different buildings. Freeing those people is a second victory even if Melchior never escapes custody.
+**If the party gets ahead.** Take the warehouse before departure, then use the shipment records to retrieve the three sold victims and secure treatment. This bypasses the auction without invalidating the wider charter dispute.
 
 ## Running the danger
 
-The loading bay is 30 feet across. Crates cut the basilisk’s sightline; a quay mirror gives an indirect view of the ramp. A handler on the crane can lower one sling while someone else watches the animal.
+The warehouse has a front loading aisle, stacked crates blocking sightlines, a keeper's gallery and a rear animal pen. In the garden, stone walls and shutters permit reconnaissance without meeting a basilisk's gaze. At the slip, the quay and deck are different elevations and the boat can depart only once loaded and afloat. Commit the finite guards, animal and remedy quantities before revelation.
 
-**At play.** Keep the basilisk behind a visible grille for a small or depleted party and field a lone handler as a bandit. For a seasoned party the buyer can bring the animal into the sling gallery behind a veteran escort. Show the hood and the available cover before anyone risks its gaze. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use 2014 rules, verified party resources, genuine rolls and actual terrain.
 
-**If the party walks away.** When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned.
+**If the party walks away.** Vossel ships the unsold statues only when his cargo is loaded and the river permits departure. Warned buyers may hide or return their purchases; the keeper can flee. Cosimo and Magda seek help even without the party. The charter dispute continues after the criminal trade ends.
 
 ## Afterward
 
-An artisan restored with a buyer present can identify the trade. A buyer who escapes may possess a person the city still counts as missing. The basilisk’s fate is a separate choice.
+A rescue succeeds even if no political reform follows. The families may pursue compensation, the assembly may expand protection or close ranks, and Vossel can be prosecuted, killed in a justified fight, escape or surrender depending on play. Return the victims' possessions to their owners.
 
-**Reward.** Giles offers 180 gp of his own cargo-loss reserve for the missing artisans’ safe return. His reputation at the docks is worth more to him than the fee.
-
-Magda offers a bronze casting from her own workshop to anyone who brings an apprentice home. Cosimo keeps a warm bed for the people still waiting.
+**Reward.** Giles's existing 180 gp proposed cargo-loss reserve is a potential rescue payment, subject to actual discretionary funds and agreed partial terms. Recovery of Vossel's money is restitution first, not automatic loot. Guild introductions and Magda's voluntary casting are distinct benefits.
 
 ## People to play
 
@@ -64,38 +64,34 @@ Magda offers a bronze casting from her own workshop to anyone who brings an appr
 
 ## Life between adventures
 
-Cosimo keeps a bowl of mismatched game pieces under the bath bench. Visitors can learn one valley’s rules or propose their own. Nothing needs rescuing that afternoon.
-
-**Charter Exchange.** The Charter Exchange connects river agents with caravan carriers.
+At Charter Exchange, interpreters and carters hire seasonal hands; a resident can train with a freight family, compete at Witness Green or share Cosimo's bathhouse games. Magda is also trying to establish her own workshop, a goal that survives the rescue.
 
 ## Other adventures
 
 ### The Crocodile on the Ceiling
 
-Viola finds a wet tooth mark in her broom where a bath mosaic snapped at it. Its maker used a tile from a shrine to a river crocodile for one blue eye. The beast can travel wherever painted blue joins painted blue. Remove the eye from the dry side, draw the crocodile into an empty tub, or give the shrine its tile back.
-
-At the baths, a tiled bridge crosses a round plunge. The mosaic crocodile can reach as far as the last continuous strip of blue tile. Pull up one loose border tile to make an island, or use the painted stream to move that border.
+A bathhouse mosaic made with a shrine tile animates when wet; the crocodile emerges only along connected wet blue tiles. Drain a section, lure it into an empty plunge or return the stolen tile. The bathhouse owner and shrine keeper disagree about compensation, not about the need to stop attacks.
 
 ### The Grey Steps Cage
 
-Ernestine’s wagon comes back from the Grey Steps without its driver. His boots still protrude from a broken bench. The “bench” is a mimic that fastened itself to the wagon at the last camp. The driver slid underneath and is alive. Get to him through the axle opening or draw the mimic off with provisions.
+Ernestine's returned wagon contains a mimic disguised as a bench; the missing driver is trapped below the axle. Examine the unusual drag marks, approach through the wagon's underside or lure the mimic onto an empty loading yard. Then discover which roadside shelter other wagons used so the carters can avoid it.
 
 ### Six Flights Down
 
-A climber dangles under a fairground platform with a cutpurse clinging to her ankle. Climb against the stream of panicked spectators or catch both on a passing awning. The thief will drop the stolen brooch to keep the climber alive.
+A fairground climbing contest ends with a broken platform and two competitors hanging above the crowd. Rig a rescue from the adjoining scaffold, clear the landing area or climb against the damaged frame. One competitor had sabotaged the other's safety line to win the prize; the witnesses must decide what to tell the judges.
 
 ### The Inn at the End of the Rope
 
-Claudine’s cellar trapdoor opens in the floor of an overturned inn hanging from a single rope. A traveling conjurer tied the inn there to save its guests in a flood. They can cross safely through the trapdoor while someone holds the rope steady. When it begins to fray, one frightened guest refuses to leave without the conjurer.
+A traveling conjurer saved an inn from a flood by moving its occupied rooms into a temporary extradimensional refuge. The cellar entrance is now unstable. Rescue guests through the existing door or find the conjurer in the stranded inn; recover the focus without trapping anyone on either side.
 
 ### Masks at the Road Fair
 
-Balthus recognizes three masked dancers as the crew who abducted his partner. They have picked an outgoing caravan for their escape. Approach through the dance, or let them reach their horses and free the partner from beneath the empty bandstand.
-
-The masked pair hide their captive under the bandstand. A third bandit holds two saddled horses 40 feet beyond the dancers. When the closing tune starts they take the captive to the horses. Open the trap from below or cut through the crowd before the tune ends.
+Balthus recognizes the troupe that kidnapped his partner for ransom. Their horses are ready behind the bandstand. Rescue the captive from the trap beneath the stage, intercept the escape at the gate or negotiate while identifying the organizer. The partner can identify who paid for the abduction.
 
 ## Map and encounter references
 
 Round Court Baths · Courtyard of Sureties · Longroof Bonded Sheds · Charter Assembly
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Basilisk · p. 24](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L10127-L10228) · [Mimic · p. 220](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462)
+
+Mapped place names and candidate bestiary links are retained from the prior edition for source routing; verify actual access, interior details and selected statblocks before activation. New interior spaces are prep, not new atlas pins.

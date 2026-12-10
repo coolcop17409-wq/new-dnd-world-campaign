@@ -2,51 +2,16 @@
 
 [The Bell That Called the Wreckers](../bellhaven.md) · [City map](../../../../content/city-maps/bellhaven.json)
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+**2026-12-09 owner-requested coherence rewrite.** Previous numeric ratings are superseded for this edition; no new numerical readiness certification or actual-play claim.
 
-**Why here.** An entire coast relies on the audible bearing of one headland signal. The striker and the offshore lookout both have to be in position to fake it.
+**Defect addressed.** The prior adventure had a strong mystery but unclear bell behavior and thin political payoff. The revised chain connects the wrecks, the buyers, missing crews and pilot-system reform.
 
-**Natural session breaks.** The safe landfall; an heirloom recognized at the inn; the choice of bell or lookout at the chapel.
+**Shortest ordinary route.** Separate the bells at once; then use survivor testimony and salvage receipts to recover the crews and identify the financiers.
 
-**Shortest route.** Stopping the next wreck does not find the people from the previous ones.
+**Alternative and setback.** **The catch at the inn.** A distress plate from Barnaby's partner is offered at Switchback Inn. Follow the seller, identify the cargo through Dotty's receipts or question the boat that delivered it. The trail leads to a grounded hulk near Hull Cradle where survivors are guarded. Free the injured by the stern hatch or through a split plank at low tide; guards may attempt to burn the cargo record. The survivors name a financier and describe the chapel. The party can use the independently identified witnesses or physical evidence if one contact is unavailable. No unearned progress.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** An entire coast relies on the audible bearing of one headland signal. The striker and the offshore lookout both have to be in position to fake it. |
-| C02 | 5 | **Geography and explorable locations.** Headland Bell · Pilot Landing · Switchback Inn · Mole House |
-| C03 | 5 | **Grand adventure.** Turn the ship off the reef, then find the living sailors from the wreckers’ earlier catches. |
-| C04 | 4 | **Politics and competing powers.** [The catch at the inn](../bellhaven.md#the-catch-at-the-inn) |
-| C05 | 5 | **Player agency and branching design.** Stopping the next wreck does not find the people from the previous ones. |
-| C06 | 4 | **NPCs and relationships.** Posy Ransome, Barnaby Crisp. [The drowned chapel](../bellhaven.md#the-drowned-chapel) |
-| C07 | 4 | **Independent adventure portfolio.** The Hull That Breathed, Basket Fleet, A Bell for Juniper, The Salt Bride, The Last Rescue Boat. |
-| C08 | 5 | **Encounter and dungeon design.** The stern hatch opens above the high-water line. The split in the bow floods first. From the mole a pilot can see the bell rope on the stern but cannot reach the people under the beams. |
-| C09 | 4 | **Living world and simulation.** Nan tries again when fog hides the headland and her lookout can see the striker. Barnaby launches for any survivors he hears. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../bellhaven.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../bellhaven.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../bellhaven.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+**Independent action.** Nan needs fog, a lookout with sight of the true striker, the sister bell and an incoming ship. If any prerequisite fails she changes to disposal or escape. Posy trains alternative pilots and Barnaby searches for survivors independently.
 
-## Stress tests
+**Resolution.** Stop the deceptive bell, free or account for survivors and decide what evidence to give the council. A reformed pilot system may restore shipping; a cover-up leaves financiers politically powerful but not an automatic sequel. Killing Nan does not make missing people appear.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Headland Bell.
-
-**T02 · Ignore the principal story.** Open [The Hull That Breathed](../bellhaven.md#the-hull-that-breathed) on its own. Nan tries again when fog hides the headland and her lookout can see the striker. Barnaby launches for any survivors he hears.
-
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../bellhaven.md#life-between-adventures).
-
-**T04 · Help an unexpected party.** [The catch at the inn](../bellhaven.md#the-catch-at-the-inn) gives the party a potential ally whose interests differ from their own.
-
-**T05 · Oppose someone powerful.** [Fog on the headland](../bellhaven.md#fog-on-the-headland) follows a public or personal choice with independent consequences.
-
-**T06 · Pursue a relationship.** Posy offers a seat on her own pilot run. A survivor will lead the party back to the wreck for their own sealed sea chest and split what is recovered with them.
-
-**T07 · Take a shortcut.** Stopping the next wreck does not find the people from the previous ones.
-
-**T08 · Miss a lead.** [Bring one boat home](../bellhaven.md#bring-one-boat-home) supplies independent approaches; [The drowned chapel](../bellhaven.md#the-drowned-chapel) gives another physical entry.
-
-**T09 · Leave the city.** Nan tries again when fog hides the headland and her lookout can see the striker. Barnaby launches for any survivors he hears.
-
-**T10 · Stay after closure.** Destroying or separating the sister bell ends the false bearings. Recovering it gives the pilots the means to teach a second, verifiable signal. The sailors saved from earlier wrecks decide what to tell their families. The Last Rescue Boat can open independently.
-
-**T11 · Take an obvious approach.** Taking or breaking either bell ends the false bearings immediately. The families at the inn still have reason to go looking for the people from the earlier wrecks.
-
-**T12 · Run from owners.** [Running the danger](../bellhaven.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Portfolio.** The Hull That Breathed; Basket Fleet; A Bell for Juniper; The Salt Bride; The Last Rescue Boat. Each rewritten entry has an objective and approach. Full encounter packets, funding verification, NPC relationship/state integration, independent rubric scoring and actual-play testing remain required; this editorial pass is not G1/G2/G3 certification.

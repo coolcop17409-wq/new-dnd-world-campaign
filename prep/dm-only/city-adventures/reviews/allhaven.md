@@ -2,51 +2,16 @@
 
 [The Menagerie at Midnight](../allhaven.md) · [City map](../../../../content/city-maps/allhaven.json)
 
-Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+**2026-12-09 owner-requested coherence rewrite.** Previous numeric ratings are superseded for this edition; no new numerical readiness certification or actual-play claim.
 
-**Why here.** A wagon changes hands at the road-to-river transfer. The collector has already split six people between a barge and local buyers.
+**Defect addressed.** The original plot confused the locations of the six victims and left the cure's operation unexplained; the story now has a clear trafficking motive, finite inventory and a civic consequence.
 
-**Natural session breaks.** Getting a statue out of the sheds; meeting an owner who will restore one in public; boarding the salve barge.
+**Shortest ordinary route.** Take the warehouse before departure, then use the shipment records to retrieve the three sold victims and secure treatment. This bypasses the auction without invalidating the wider charter dispute.
 
-**Shortest route.** A buyer’s refusal changes how the families find the last garden. No missing key has to be recovered twice.
+**Alternative and setback.** **The buyers' supper.** At Stone Beam Hall, patrons are bidding on a petrified artisan. An invitation from Magda's guild, a delivery entrance, or a public identification by her family provides access. The buyer can be persuaded with proof, exposed or confronted. A restored victim can testify, but recovery requires physically securing the statues and remedy. The other purchasers have separate addresses and motives. The party can use the independently identified witnesses or physical evidence if one contact is unavailable. No unearned progress.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** A wagon changes hands at the road-to-river transfer. The collector has already split six people between a barge and local buyers. |
-| C02 | 4 | **Geography and explorable locations.** Round Court Baths · Courtyard of Sureties · Longroof Bonded Sheds · Charter Assembly |
-| C03 | 5 | **Grand adventure.** Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them. |
-| C04 | 4 | **Politics and competing powers.** [The buyers’ supper](../allhaven.md#the-buyers-supper) |
-| C05 | 5 | **Player agency and branching design.** A buyer’s refusal changes how the families find the last garden. No missing key has to be recovered twice. |
-| C06 | 5 | **NPCs and relationships.** Magda Dumont, Cosimo Lugani. [The menagerie](../allhaven.md#the-menagerie) |
-| C07 | 4 | **Independent adventure portfolio.** The Crocodile on the Ceiling, The Grey Steps Cage, Six Flights Down, The Inn at the End of the Rope, Masks at the Road Fair. |
-| C08 | 5 | **Encounter and dungeon design.** The loading bay is 30 feet across. Crates cut the basilisk’s sightline; a quay mirror gives an indirect view of the ramp. A handler on the crane can lower one sling while someone else watches the animal. |
-| C09 | 4 | **Living world and simulation.** When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../allhaven.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../allhaven.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../allhaven.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+**Independent action.** Vossel ships the unsold statues only when his cargo is loaded and the river permits departure. Warned buyers may hide or return their purchases; the keeper can flee. Cosimo and Magda seek help even without the party. The charter dispute continues after the criminal trade ends.
 
-## Stress tests
+**Resolution.** A rescue succeeds even if no political reform follows. The families may pursue compensation, the assembly may expand protection or close ranks, and Vossel can be prosecuted, killed in a justified fight, escape or surrender depending on play. Return the victims' possessions to their owners.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Round Court Baths.
-
-**T02 · Ignore the principal story.** Open [The Crocodile on the Ceiling](../allhaven.md#the-crocodile-on-the-ceiling) on its own. When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned.
-
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../allhaven.md#life-between-adventures).
-
-**T04 · Help an unexpected party.** [The buyers’ supper](../allhaven.md#the-buyers-supper) gives the party a potential ally whose interests differ from their own.
-
-**T05 · Oppose someone powerful.** [Last sailing](../allhaven.md#last-sailing) follows a public or personal choice with independent consequences.
-
-**T06 · Pursue a relationship.** Magda offers a bronze casting from her own workshop to anyone who brings an apprentice home. Cosimo keeps a warm bed for the people still waiting.
-
-**T07 · Take a shortcut.** A buyer’s refusal changes how the families find the last garden. No missing key has to be recovered twice.
-
-**T08 · Miss a lead.** [A missing hand](../allhaven.md#a-missing-hand) supplies independent approaches; [The menagerie](../allhaven.md#the-menagerie) gives another physical entry.
-
-**T09 · Leave the city.** When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned.
-
-**T10 · Stay after closure.** An artisan restored with a buyer present can identify the trade. A buyer who escapes may possess a person the city still counts as missing. The basilisk’s fate is a separate choice. Masks at the Road Fair can open independently.
-
-**T11 · Take an obvious approach.** Taking the barge first secures the remedy and stops exports. Three petrified people are still in buyers’ houses in different buildings. Freeing those people is a second victory even if Melchior never escapes custody.
-
-**T12 · Run from owners.** [Running the danger](../allhaven.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Portfolio.** The Crocodile on the Ceiling; The Grey Steps Cage; Six Flights Down; The Inn at the End of the Rope; Masks at the Road Fair. Each rewritten entry has an objective and approach. Full encounter packets, funding verification, NPC relationship/state integration, independent rubric scoring and actual-play testing remain required; this editorial pass is not G1/G2/G3 certification.
