@@ -1,52 +1,90 @@
-# Dunwall · editorial review
+# Dunwall · Grand City Adventure review
 
-[The People Under Three Ovens Yard](../dunwall.md) · [City map](../../../../content/city-maps/dunwall.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC
+**Tier:** Regional city / occupied former free city (not a sovereign capital; 85 threshold). **Scope:** scoped editorial reassessment of [The People Under Three Ovens Yard](../dunwall.md), with local atlas, politics, regional and actor owners; not whole-city certification or actual playtest. All revised material unplayed and DM-only. No rolls, time, current state or political changes.
 
-Previous edition’s weighted desk score **90.4/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
+## Sources and boundaries
 
-**Why here.** At an occupied river crossing an official rescue may put runaway conscripts back in custody. The ferry family can offer another route.
+Initial source blobs (GitHub SHA, not invented commit IDs):
 
-**Natural session breaks.** The oven pen; contact across the bridge; the pilot’s decision aboard the tug.
+| Source | Blob |
+|---|---|
+| README.md; AGENTS.md; campaign/continuity/readme.md (initial) | 3119692103b9c88557e82b32344efbb16d8890f2; 4272faf801f42cb50e9aa60d861e6f10a2b16f81; 9163f48bbe832e8a88919e47e1ad40008eeabfb4 |
+| campaign/continuity/city-adventure-rubric.md (full 645 lines); rules-quest-design.md (full 297 lines) | 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; 99bcf5baef4439dfa2440b1addf86c891f30f3b9 |
+| campaign/continuity/system-architecture.md; rules-dm-procedures.md; rules-estate-economy.md; rules-adjudication-integrity.md | 170cad3bba90dd0c31dbf82614d45851867a2bc3; db690c3cfa61b3222a5e879b8c8a60f223ccc335; 8f03fce04e9d77d4f369c7484060fb97f9e68b48; a5f68ad29743c30f2e23dc9cf7912d640468a5fe |
+| Prior adventure; prior review; city register | 8be7fa102dcb5459b4935c51623fea2117d95a9d; 801ce021a1bab610c01b2eb0db411ffe78d369b5; f2ef73577f08af68f3a2429cb93e323be0e96274 |
+| content/city-maps/dunwall.json; content/atlas-index.json; atlas editorial review; assets/README.md | f3f1e108d68126ba15754ad25afb3bccdaa2d976; 03da488bf18e29b392ab2922abe02ed13bb21082; 20ab2fbfafef813aa88bf7b55c8f80db7c094ff5; a997fd2ec4fc9eacee342005f56830c1c29ee39d |
+| world/politics/geography-seats.md; veyr-regional-security.md; history.md; human-states.md; minor-polities.md | 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; 87b7d264e464ae27dfb32dd3e73a59e3da2c1d49; 79c3a1e522f78c175053f73abe6680dd7f70b137; c5cb200adace97ee7d8ecba99e70ff96272c628e; c41c83e3da662ab79828a248ccb75f3aef0f8ecc |
+| prep/dm-only/dm-orath-regional-arcs.md (OR-DW-U, OR-DW-C, OR-VY-S); dm-relief-route.md; npcs/dena-voski.md | bc32428c6fb8a72dbdf9a4a0452bf181bcc90366; 9a5af42b7f6114b8c9a63da6c4164933c381a62f; 894de59a3d3b328876c1f4be2081025875edc5b3 |
+| prep/dm-only/npcs/city-cast.csv; private registry; private contact; data/npcs/README.md | 40d766de4249277d5d6f37c9d0e3229ad82ab44e; c6bbea788e642cae4acdd492ad3e2246b5fb7a83; 9c2f173fc814034c7e6356fffb672748304d95f6; 3698399ac2c0ea5f05064d5962b3e62b47346f1a |
+| engine/activation.json; campaigns/valenthia/ruleset.json; migration/ONGOING_UPDATE_PROTOCOL.md | ca16b9b63106b44025d193e69fac1b9e24363663; ca969553ad4d81b0358d69abd82a1345ecb5e88f; ad28a10d83c8c075e583d6a63c55cfbbb3628a5e |
+| Accepted evidence checked for Dunwall/cast references: current.json; campaign-state.md; session-log.md; quests.md; npcs.md; npcs-contact-register.md | 93cc728a85407c96ed2e9781b33f2cde1c2d4972; bddb93c886db96d708dceddb158ad719598b07c7; 8ac90b706b183f8e11534511c743e763695e7bf9; f9b16d7e6143408552355c88eaaf9c51d75ac685; 7fdae53bef6be21709926b1f447b8f20feef6229; 851e87cef7f55eaca5bd7cb5379beb88bb201453 |
 
-**Shortest route.** The near pen, the far-bank workers and the two people on the tug have separate outcomes.
+Exact map anchors: oven-yard, charter-hall, petition-green, bridge-stair, gate-court, dunwall-crossing, ferry-meadow, lower-dornal-port, quay-granary, shuttle-yard, lamp-steps, hoop-court, garden-well and other public sites in the existing 12 districts/20 locations. Positions are illustrative, not measured. Political owner explicitly places Dunwall's campaign-opening proposal outside accepted play (actual opening Eastwatch); recent/active and public quest/NPC searches show no relevant matches, and Dena's contact row is unmet through D404. The historical occupation is established, not a newly rolled event. No claim of exhaustive archived-text search, current-date resolution of distant schemes or proof that V never heard of Dunwall. Recheck eligible original evidence at actual introduction. No local AGENTS files found under prep, dm-only, city-adventures or reviews; root instructions control. Existing cast's five names and roles preserved; no new named/ID'd recurring actor. 
+The [2014 mirror](https://github.com/5etools-mirror-3/5etools-src/tree/01b77a4f43acd1de2822250d1046f1a4d83334ec) profiles Bandit, Captain, Otyugh, Giant Octopus and PHB Continual Flame/Magic Mouth were read at the pinned revision. No new spell effects or 2024 imports. Exact scene rosters, other candidates, movement, encounter balance and funding are not live verified.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 4 | **City identity and worldbuilding.** At an occupied river crossing an official rescue may put runaway conscripts back in custody. The ferry family can offer another route. |
-| C02 | 5 | **Geography and explorable locations.** Three Ovens Yard · Quay Granary · Bridge Gate Court · Old Charter Hall |
-| C03 | 5 | **Grand adventure.** Free the people below the ovens and break the gang’s route across occupied Dunwall. |
-| C04 | 4 | **Politics and competing powers.** [Across the occupied bridge](../dunwall.md#across-the-occupied-bridge) |
-| C05 | 5 | **Player agency and branching design.** The near pen, the far-bank workers and the two people on the tug have separate outcomes. |
-| C06 | 4 | **NPCs and relationships.** Ruth Cobbin, Imogen Sayer. [The pilot’s invitation](../dunwall.md#the-pilots-invitation) |
-| C07 | 4 | **Independent adventure portfolio.** The Boat Beneath the Bridge, The Bell Diver, The Oven Wolf, The Bride’s Last Dance. |
-| C08 | 5 | **Encounter and dungeon design.** The otyugh is drawn to the waste tub in the 30-foot bay. High sills connect the holding room and bakehouse cleaning hatch above it. The crew of the tug cannot see into the pen from the bridge side. |
-| C09 | 5 | **Living world and simulation.** When the shoal clears, Mudlark takes the tug toward the far-bank yard. Waltram can open his quay gate when an escapee reaches him. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../dunwall.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../dunwall.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../dunwall.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Baseline defects and concrete repairs
 
-## Stress tests
+The previous worksheet carries **90.4/100** forward from another edition; its C03/C08/C09=5 claims are not demonstrated by four short paragraphs, one 30-ft bay or one conditional movement. The weighted scoring below is a fresh scoped editorial judgment, not a numerical comparison to unobserved actual play.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Three Ovens Yard.
+- “A narrow cleaning slot connects her holding room to the old bakehouse” and “Reach the first captives ... or let Imogen take a skiff under the quay” leave unclear how the northern bakehouse connects to distant quays. A now has two physically specified land-side routes, cleaning slot only for small objects/sound; the boat serves the actual river sites. Table barricade is at a stone stair door, not a flimsy object shielding everyone from a Large aberration. The ring's causal path is explicit.
+- “Answer the refrain at the correct arch” turned an innocent person's trust and a physical gate into a single cryptic solution. C now locates the shed behind the actual public drover yard, provides a road gate, separate water stage and witnesses, and makes the song one voluntary trust signal. The pilot's sister and the runaway's sister are distinct.
+- “The pilot's invitation” and “Under the last arch” duplicated captive extraction without specifying why the gang operates, what the buyer knows, how tide/departure works or how a fight plays. Added B: direct anti-monopoly gear theft, separate quay shed interception and optional exploration of an old charter waylight/gallery; D has physical deck, lines, exits, actual buyer prerequisites, no reset on early win. No assumption inland river is tidal.
+- “Sinking the tug ends her trade here” was unconditional and potentially false if prisoners drown or organizer escapes. Outcomes now depend on actual people, vessel, resources and surviving operation. No automatic city liberation. 140 gp pooled till unsupported; replaced unoffered quote with conditional 80 gp bottom-up modeled cap and four distinct milestones; only real consent and verified cash can authorize an offer. Historical terms if later found remain honored.
+- Four side ideas previously almost all rescues, including Audrey as widow vs “husband's boat” ambiguity, bell responding to an unverified magical lie detector, ash wolf and an endless mass dance. Revised as recovery/salvage, memorial discovery with verified Magic Mouth, tracking/restitution with a real ash-covered wolf (appearance report, not new monster mechanics), and a wedding theft/abduction attempt that can be prevented. Preserve titles, roles and local causes; no repeated conspiracy. These are short/medium independent outlines, not all substantial campaigns; OR-DW-C-A/B and relief-route still independently owned. Side G3 remains held.
+- Prior politics conflated a helpful patrol officer with enough force to rescue everyone. Distinguish Parish Ring, private ferry households, criminal gang, suspended council circles, limited officer, and independent regional quartermaster; no omniscient reporting. Garrison detachment/authority held before armed contact. Fixed OR-DW-C agreement/annex/450 gp untouched.
 
-**T02 · Ignore the principal story.** Open [The Boat Beneath the Bridge](../dunwall.md#the-boat-beneath-the-bridge) on its own. When the shoal clears, Mudlark takes the tug toward the far-bank yard. Waltram can open his quay gate when an escapee reaches him.
+## Scores (rating × weight / 5)
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../dunwall.md#life-between-adventures).
+| ID | Weight | Before rating | Before pts | After rating | After pts | Evidence and limit |
+|---|---:|---:|---:|---:|---:|---|
+| C01 Identity | 10 | 3 | 6 | 4 | 8 | Occupation history plus Parish Ring/ferry geography; actual neighborhoods and civic waylight; no exhaustive culture review. |
+| C02 Geography | 10 | 3 | 6 | 4 | 8 | Twenty public stops verified; A/B/C/D now have rooms, access, elevations, paths and exits. Private interiors not surveyed, no atlas edits. |
+| C03 Grand adventure | 10 | 2 | 4 | 4 | 8 | Distinct rescue, gear recovery, gallery expedition, freight infiltration, moving-vessel battle; specific tangible stakes and finite gang. Regional scale, not book-length. |
+| C04 Politics | 10 | 2 | 4 | 4 | 8 | Occupation power, separate OR-DW-C, Ring constraints, ferry ownership and criminal market; wider command/foreign schemes not audited. |
+| C05 Agency | 10 | 3 | 6 | 4 | 8 | Road/water routes, separate information and objective network, early tug seizure, legitimate lethal victory, failure and retreat. No forced refrain. |
+| C06 NPCs | 8 | 2 | 3.2 | 4 | 6.4 | Five named roles preserved, two separate sibling pairs, concrete motives/knowledge, voluntary refuge and life. Full recurring register/relationship coverage remains outside scope. |
+| C07 Independent portfolio | 8 | 2 | 3.2 | 3 | 4.8 | Four revised independent incidents plus existing regional city A/B and Dena; heterogeneous but several short, no comprehensive substantial portfolio. |
+| C08 Encounters | 8 | 2 | 3.2 | 4 | 6.4 | Keyed private layouts, cover, actual range and printed creature hazards, finite tactics and bypass. 4 rates scoped authored environments/candidates, not G3-ready or complete dungeon portfolio. |
+| C09 Living world | 8 | 1 | 1.6 | 3 | 4.8 | Act/wait/stop conditions, actual message travel and buyer availability, meaningful absence; no global simulation tested or registered schemes resolved. |
+| C10 Stakes/reward | 6 | 2 | 2.4 | 4 | 4.8 | Individual freedom, working ferry independence, defined partial rewards, bottom-up conditional affordability; actual liquidity/authority still held. |
+| C11 Immersion | 6 | 3 | 3.6 | 4 | 4.8 | Ovens, food, market, crafts, reciprocal interactions and quiet life across map, not all triggers. Not all cultures/festivals developed. |
+| C12 Execution | 6 | 2 | 2.4 | 3 | 3.6 | Runnable structure and sources, but live roster, funding, water physics, actor registry and broad city coverage unresolved; cannot rate 4 for immediate execution. |
+| **Total** | **100** | | **45.6** | | **75.6** | Scoped design judgment only. |
 
-**T04 · Help an unexpected party.** [Across the occupied bridge](../dunwall.md#across-the-occupied-bridge) gives the party a potential ally whose interests differ from their own.
+Before: primarily worldbuilding/short incidents, HOLD. After: **developed but requires improvement, HOLD**. Improvement +30.0 points. Below 85, C12 <4 and T12/G2/G3 not fully verified. No 5 for volume, old self-certification or promise. All dimensions are assessed only against inspected local material; whole-city evidence outside this scope is unverified, so 75.6 is not a whole-city readiness score. No capital threshold applies, and no exceptional score is claimed.
 
-**T05 · Oppose someone powerful.** [Under the last arch](../dunwall.md#under-the-last-arch) follows a public or personal choice with independent consequences.
+## Stress tests (desk traces, not fictional outcomes)
 
-**T06 · Pursue a relationship.** Imogen offers passage on her own ferry and a berth by the stove. Ruth bakes the first free supper from her kitchen’s stores.
+| Test | Concrete hypothetical trace and result |
+|---|---|
+| T01 arrival without quest | **Scoped PASS.** Buy bread or meet at Market Stone, commission a wheel at Turners' Bend; Ruth can bake and Imogen ferry without offering a job. Open hooks only if actually reachable. |
+| T02 ignore story | **Scoped PASS.** Follow Audrey's boat, memorial bell, charcoal tracking or wedding theft; regional clockmaker/prison/relief owners remain distinct. Mudlark must wait for actual buyer/crew/clearance; independent sale possible, no compulsory interruption. |
+| T03 unexpected atlas location | **Scoped PASS.** Choose Gardeners' Well or Hoop Court: lane, ordinary occupants, trade/help, no required quest. Other pins have atlas public functions. Full individual occupancy/access and tactical keys for every possible location unverified. |
+| T04 unexpected alliance | **Scoped PASS.** Ally with local patrol officer, give observed kidnapping evidence. Officer can investigate with actual detachment; may report recognized runaways, not compel entire city to rebel. Ring custodian can arrange only consenting boat/host. Existing quartermaster separate. |
+| T05 powerful opposition | **CONDITIONAL.** Attack a guard at Bridge Gate Court: local witnesses, physical messenger and actual command determine response, no omniscience/wave; OR-DW-C fixed annex roster cannot be imported into every street. Exact general garrison response strength/orders not supported; freeze before such confrontation. |
+| T06 personal life | **Scoped PASS.** Invite Imogen to teach sculling; she may have work or decline; Ruth swaps recipes; no forced romance. Success/failure belongs to real relationship events. |
+| T07 unanticipated strategy | **Scoped PASS.** Take tug at ordinary mooring, release the two aboard, use crew testimony to approach east compound, recover west group via service door; disable gang's only tug and gear. No gallery or arch fight owed. A spell/magic ability can solve an obstacle if its actual rules permit; no new wards. |
+| T08 failure/missing clue | **Scoped PASS.** Ring lost and brother refuses to sing: observe cart/freight from road or use boy's independent location; use external pen door or retreat. If east gate blocked, real boat/postern or wait/retreat. If one group lost, other safe people remain safe. |
+| T09 absence | **CONDITIONAL.** After months Mudlark may complete sale if actual crew/clearance/buyer are available, withdraw after missed rendezvous or be interrupted by real patrol action. Parish Ring and OR-DW-C have independent conditions, news travels on real route. Shared persistent actor schemes not indexed by this scoped file; live elapsed-time checks must reconcile. |
+| T10 after finale | **Scoped PASS.** Return gear, keep ordinary ferries, quiet oven meal, salvage chapel or garden; separate relief decision survives. No resurrected gang/compulsory buyer sequel. |
+| T11 ordinary route | **Scoped PASS (design).** From Ruth's slot choose whether to use the exterior door or descend near dangerous monster; separate guarded east shed and ferry/road tradeoff; choose whether to stop gear theft and board the tug before sale. NPCs offer knowledge, not finished solution. Alternative route from Imogen: observe tug, board it at mooring, use actual witness and ferry to east stage, then west yard. Both have substantial obstacle/choice and genuine early closure; no need to repeat each rescue or obtain all clues. Direct easy victory honored. |
+| T12 canon/mechanics | **HOLD.** Correct map IDs, occupation scope, two sibling roles, sourced 2014 profiles and spell limits, no imported Program connection. Pending live funding, full party profiles, current/depth/hull/capacity, other side creature ecology/profile, general garrison authority and accepted distant developments prevent unconditional pass. No full replay or validator run. |
 
-**T07 · Take a shortcut.** The near pen, the far-bank workers and the two people on the tug have separate outcomes.
+**Additional causal regression:** (1) kill Mudlark early: her finite gang loses organizer, other guards act only on actual news and captives remain where last evidenced; no automatic revival. (2) seize gear first: ferry independence and an intercept route, not automatically all captives free. (3) choose old gallery but broken walkway unsafe: turn back, skiff access to niche or conventional crossing; no compulsory leap. (4) ignore waylight: no lost essential clue; its magic grants illumination only. (5) attack a printed otyugh at close quarters: two restrained targets and potential stun/disease are real, upper walkway out of floor reach, stairs remain a danger; don't assume a level-appropriate fight merely from CR. (6) choose officer despite conscription risk: civilian criminal rescue does not automatically grant safe status. (7) no buyer arrives: wait one local workday only after missed rendezvous, then seller may abandon, no surprise second buyer. (8) Audrey's boat cannot carry/live-trap passenger at actual depth: HOLD moving setup before clue, not invented physics. (9) Silence the bell hawkers: Magic Mouth stops triggering, line remains tangled until physical intervention. (10) debt/earnings test: 60×(4−1−0.5−0.3−1.6)−10=26 per model household; 4×20=80 within 4×26, but modeled savings not actual balances and consent pending. Corrected earlier automatic high payout. All tests hypothetical, no dice.
 
-**T08 · Miss a lead.** [The last bake](../dunwall.md#the-last-bake) supplies independent approaches; [The pilot’s invitation](../dunwall.md#the-pilots-invitation) gives another physical entry.
+## QDF gates and decisions
 
-**T09 · Leave the city.** When the shoal clears, Mudlark takes the tug toward the far-bank yard. Waltram can open his quay gate when an escapee reaches him.
+G1 main scoped narrative PASS: U1–U7, P1–P8, Q1–Q10 and S1–S9 supported by fixed premise, local geography, finite antagonists, tangible results and independent side causes. G2 **CONDITIONAL**, not offer-ready until credible actual source/route, current elapsed status, contributor consent/terms; C05 desk network checked including two paths, blocked route and shortcut. Side G1 functional at declared short/medium scale; G2 conditional on each source/access/price and incident facts (especially boat ecology/air, bell salvage, wolf answer before first clue, wedding positions). G3 **HOLD** until each attending party and full 2014 profiles, starts/senses/cover, water/object mechanics, tactics, warning and actual rewards checked; published stat candidate examples do not certify actual fight. No fabricated RNG, no fixed encounter arbitrarily changed mid-play, no use of 2024 mechanics. No validator or playtest executed; code-mode desk assessment only.
 
-**T10 · Stay after closure.** Closing the near pen ends the kidnappings there. Clearing the far yard brings earlier captives out as well. Families and conscripts choose their own route home. The Bride’s Last Dance can open independently.
+Editorial choices: 80 gp conditional cap replaces unsupported unoffered 140; clarify river high water instead of assumed tide; new private gallery and two historic PHB spell castings are unplayed design rather than recovered history; reshape unsupported ash/dance powers into natural phenomena/deception. Preserve all actual terms, player-known facts, established cast, prior fixed regional encounters, city's occupation and public map.
 
-**T11 · Take an obvious approach.** Capturing the tug first saves the people aboard and puts the far-bank pen within reach. The families who took shelter across the crossing can decide for themselves whether to come back.
+## Master Review handoff (shared owners untouched)
 
-**T12 · Run from owners.** [Running the danger](../dunwall.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+1. City register/review index still carries historic 90.4 and old chapter-count assumption. Master may update after verifying this commit; no city-wide numeric certification.
+2. Cast/recurring scheme owners: retain Ruth Cobbin, Waltram Burling, Imogen Sayer, Audrey, Mother Mudlark exact rows; review whether to index recurring profiles and conditional local criminal/ferry moves under existing IDs before first clue. Keep Dena Voski and OR-DW-C custodian/engineer/officer distinct, do not invent a unified resistance. Other unnamed roles deliberately not given names/IDs in this scoped edit. Need local garrison resources/authority and broader faction coverage. 
+3. Atlas: private shed/gallery/pen/boat keys subordinate to existing anchors; no new public pins, measured coordinates or changed descriptions. Review any future map publication and room access only when appropriate; preserve map provenance. 
+4. Economy: real ferry operating incomes, owner consent, actual funds and side reward means; do not appropriate OR-DW-C's relief fund. Regional older inline partial amounts (e.g. OR-DW-C-A 200 vs later 90 total, OR-DW-C-B 233 vs 60 total; OR-DW-U-A 200 vs 120 total) conflict with later explicit funding cards. Master/regional owner should reconcile with the later cards and accepted evidence; do not alter those owners here. 
+5. Broader Dunwall campaign depth: 12 districts/20 stops, five named city-cast entries, limited general garrison/persistent schemes and several short incidents. Develop more genuinely distinct substantial independent adventures, recurrent social cast and faction capabilities; verify T05/T09/T12 and C12. Check all relevant accepted history and live readiness before use. No blanket readiness from this city's score.
+
+Next review trigger: Master Review for shared routing/coverage and blockers; actual eligible Dunwall approach before first encounter-specific clue. No new task, play, asset or shared owner edit requested.
