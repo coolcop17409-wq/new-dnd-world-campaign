@@ -36,7 +36,7 @@
 | [Vathrune](vathrune.md) | The Sixth Flame | Get the false flame away from the thieves and recover the offerings already taken from the pilgrims. |
 | [Veyport](veyport.md) | The Auction Below the Waterline | Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end. |
 | [Veyrhold](veyrhold.md) | The Irons That Marched at Midnight | Break Wolz’s hold on the cadets and let the willing recruits say what they want before the march. |
-| [Vhalzareth](vhalzareth.md) | Nine Minutes of Darkness | Stop the hanging market and get people off both ledges on terms they choose. |
+| [Vhalzareth](vhalzareth.md) | Nine Minutes on the Freight Lift | Find the four workers taken from Stepside Kitchens and break the broker’s route between the ledges. |
 | [Waymeet](waymeet.md) | The Road That Walked Away | Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with. |
 
 ## Running one city
