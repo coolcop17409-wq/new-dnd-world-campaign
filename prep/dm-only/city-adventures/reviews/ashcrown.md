@@ -2,45 +2,51 @@
 
 [The Thief Beneath the Liberation Pillar](../ashcrown.md) · [City map](../../../../content/city-maps/ashcrown.json)
 
-Weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** The Liberation Pillar’s commemorative handprint ties the guardian to the workshops that once shared its mold. A house can buy prestige here without buying a dragon prison.
+
+**Natural session breaks.** Saving the caster; the valley family’s public exhibition; the choice of sling at the derrick.
+
+**Shortest route.** Taking the heart stops a working sale. The old mold and the valley family’s representation matter independently.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Liberation Pillar · Hall of Patterns · The Stone Derrick · The Small Moot |
-| C02 | 5 | **Geography and explorable locations.** Beneath the pillar and The moving quarry. |
-| C03 | 4 | **Grand adventure.** Get the stolen bronze heart out of the thief’s hands before the gargoyle brings down the derrick. |
-| C04 | 5 | **Politics and competing powers.** A clan exhibition offers a chance to intercept the buyer. Zaruki can bring a decoy mold. Bronzar’s aunt recognizes the buyer by a childhood burn and wants him taken alive. During the public lifting contest the buyer takes one end of a long casting bar and Arkhos takes the other. Both men must keep their hands on it until the stone clears the cradle. Take the stolen key from the buyer while both hands are visible, or let him leave and follow him to his hidden casts. |
-| C05 | 5 | **Player agency and branching design.** The thief bolts across a gallery as its outer shelf breaks. The gargoyle goes straight for the heart. Catch it and face the creature, put it back in the mold, or throw it clear of the scaffolds and draw the fight down to the empty quarry. |
-| C06 | 4 | **NPCs and relationships.** Zaruki Volnar and Bronzar’s aunt have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** The Liberation Pillar’s commemorative handprint ties the guardian to the workshops that once shared its mold. A house can buy prestige here without buying a dragon prison. |
+| C02 | 5 | **Geography and explorable locations.** Liberation Pillar · Hall of Patterns · The Stone Derrick · The Small Moot |
+| C03 | 4 | **Grand adventure.** Rescue the caster and stop a buyer taking sole command of the workshops’ guardian. |
+| C04 | 5 | **Politics and competing powers.** [An exhibition worth robbing](../ashcrown.md#an-exhibition-worth-robbing) |
+| C05 | 5 | **Player agency and branching design.** Taking the heart stops a working sale. The old mold and the valley family’s representation matter independently. |
+| C06 | 4 | **NPCs and relationships.** Zaruki Volnar, Bronzar’s aunt. [The counterweight](../ashcrown.md#the-counterweight) |
 | C07 | 4 | **Independent adventure portfolio.** Roots in the Ash, The Fig Thief, The Stone Runner, The Unfinished Face. |
-| C08 | 5 | **Encounter and dungeon design.** One gargoyle can fly between the gallery and a stone sling 25 feet away. A 40-foot drop opens beneath the sling. The thief and one hired guard have a lead of one platform. They want the mold intact. |
-| C09 | 4 | **Living world and simulation.** If the thief gets both mold and heart onto the evening stone wagon, the gargoyle follows it through a crowded gate. Arkhos will clear his exhibition platform for the injured. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Arkhos pledges 200 gp from his exhibition purse for the return of the heart. He pays even if the public learns whose patronage attracted the thieves. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Zaruki offers to cast a bronze hand in the shape of the rescuer’s grip. Bronzar saves the first fig from his basket for their next visit. |
-| C12 | 4 | **DM execution readiness.** Running the danger, Roots in the Ash, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** The derrick gallery stands 40 feet above the empty quarry. The two slings pass within jumping distance only at mid-lift. Stopping the hoist there denies everyone, including the thief, a quick way down. |
+| C09 | 4 | **Living world and simulation.** If Nuzek obtains both heart and mold, he sends the buyer’s wagon through Valley Cart Shed. Zaruki can warn the porters once the heart answers her cast. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../ashcrown.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../ashcrown.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../ashcrown.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Liberation Pillar. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Liberation Pillar.
 
-**T02 · Ignore the principal story.** Open Roots in the Ash instead. If the thief gets both mold and heart onto the evening stone wagon, the gargoyle follows it through a crowded gate. Arkhos will clear his exhibition platform for the injured.
+**T02 · Ignore the principal story.** Open [Roots in the Ash](../ashcrown.md#roots-in-the-ash) on its own. If Nuzek obtains both heart and mold, he sends the buyer’s wagon through Valley Cart Shed. Zaruki can warn the porters once the heart answers her cast.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../ashcrown.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** A clan exhibition offers a chance to intercept the buyer. Zaruki can bring a decoy mold. Bronzar’s aunt recognizes the buyer by a childhood burn and wants him taken alive. During the public lifting contest the buyer takes one end of a long casting bar and Arkhos takes the other. Both men must keep their hands on it until the stone clears the cradle. Take the stolen key from the buyer while both hands are visible, or let him leave and follow him to his hidden casts.
+**T04 · Help an unexpected party.** [An exhibition worth robbing](../ashcrown.md#an-exhibition-worth-robbing) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Nuzek can use these means: He has the stolen heart and access to the derrick. Their setback: A decoy mold leaves him unable to command it.
+**T05 · Oppose someone powerful.** [Who owns the guardian?](../ashcrown.md#who-owns-the-guardian) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Zaruki offers to cast a bronze hand in the shape of the rescuer’s grip. Bronzar saves the first fig from his basket for their next visit.
 
-**T07 · Take a shortcut.** The thief bolts across a gallery as its outer shelf breaks. The gargoyle goes straight for the heart. Catch it and face the creature, put it back in the mold, or throw it clear of the scaffolds and draw the fight down to the empty quarry.
+**T07 · Take a shortcut.** Taking the heart stops a working sale. The old mold and the valley family’s representation matter independently.
 
-**T08 · Miss a lead.** Zaruki Volnar and Bronzar’s aunt can introduce the threat independently. Tazak, a young dragonborn runner, saw the thief’s ash-white handprint on a hoist. In the Hall of Patterns the same handprint lies inside a mold with a heart-shaped socket. Zaruki can make a harmless decoy if someone keeps the gargoyle away from the apprentices.
+**T08 · Miss a lead.** [The hand on the pillar](../ashcrown.md#the-hand-on-the-pillar) supplies independent approaches; [The counterweight](../ashcrown.md#the-counterweight) gives another physical entry.
 
-**T09 · Leave the city.** If the thief gets both mold and heart onto the evening stone wagon, the gargoyle follows it through a crowded gate. Arkhos will clear his exhibition platform for the injured.
+**T09 · Leave the city.** If Nuzek obtains both heart and mold, he sends the buyer’s wagon through Valley Cart Shed. Zaruki can warn the porters once the heart answers her cast.
 
-**T10 · Stay after closure.** Restoring the heart sends the gargoyle back to its empty perch. Destroying it ends the attacks but leaves the workshop without its old defender. The Elder Wyrm’s prison is a separate, undisturbed site. Open The Unfinished Face independently.
+**T10 · Stay after closure.** The caster who seats the heart can restore the shared watch or hand it to a patron. Breaking the heart ends the attacks and the protection. Varkhaz’s prison remains sealed. The Unfinished Face can open independently.
 
-**T11 · Take an obvious approach.** Beneath the pillar leads to The moving quarry. One gargoyle can fly between the gallery and a stone sling 25 feet away. A 40-foot drop opens beneath the sling. The thief and one hired guard have a lead of one platform. They want the mold intact. The decision at The falling shelf can also be reached early.
+**T11 · Take an obvious approach.** Recovering the heart at the pillar prevents a sale with a working guardian. The valley family can still ask for its stolen mold back, and Nuzek’s buyer is still offering a fortune for it. Neither dispute opens the Elder Wyrm’s prison.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../ashcrown.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

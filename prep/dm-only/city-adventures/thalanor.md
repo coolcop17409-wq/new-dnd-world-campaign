@@ -1,46 +1,54 @@
 # Thalanor — The Stag with a Door in Its Side
 
-**The adventure.** Heal the wounded white stag before the hunt kills the orchard inside it.
+**The adventure.** Heal the white stag and give the households in its orchard a choice about coming home.
 
 Thalanor is the royal settlement of the Elderweald, built on the ground among streams, orchards and inhabited clearings in a broad forest basin. [City map](../../../content/city-maps/thalanor.json) · [Regional lore](../../../world/politics/elves-underdark.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Aldebran Essil.** Aldebran watches a white stag squeeze between two orchard trees. A door in its ribs swings open. A human hand reaches out and drops a basket full of green teeth.
+**Aldebran Essil.** Aldebran sees a white stag turn sideways between two orchard trees. A door in its ribs swings open. A hand drops a wicker basket filled with old green grafting pegs shaped like teeth.
 
-**Ondine Caelia.** Ondine recognizes the weave of a basket left at Return Hall. Her grandmother made it long ago. There is a fresh apple inside with her grandmother’s bite still in it.
+**Ondine Caelia.** Ondine recognizes her grandmother’s weave on a basket at Return Hall. Inside a fresh apple bears the little crescent her grandmother’s chipped knife always cut around the stalk.
 
 ## Behind the trouble
 
-A royal huntsman shot the guardian of a vanished orchard with a barbed arrow. The stag carries the orchard inside it. Each drop of its blood lets a little more of the vanished wood push into the living city. The huntsman means to finish his trophy at the Ring Orchard.
+Households return to particular gathering clearings in the Elderweald when fruit comes in. Years ago a flood cut one seasonal orchard off from the rest. Its guardian carried the orchard and its people inside a living stag. The villagers chose that refuge. The returning path opens in the Ring Orchard when someone sings their carrying rhythm. Faelorn struck the stag just as it opened. Every drop of its blood now roots a piece of the refuge outside.
 
 **Faelorn, royal huntsman.** He wants one more great quarry before his eyesight fails. He once swore to the people of the lost orchard that he would bring them home.
 
 ## Chapters
 
-### The green trail
+### Whose fruit is this?
 
-Aldebran can follow the deer by the fruit that ripens in its tracks. Ondine remembers a carrying song that quiets it long enough for someone to step through its door. The huntsman’s horns scare it away from both routes.
+At the Ring Orchard there are green teeth in a basket. They are the serrated grafting pegs of the missing growers. Ondine recognizes her grandmother’s weave. Follow the impossible new fruit to the stag, or learn the carrying song by walking the old baskets from Return Hall to the ring. Nobody needs permission from the crown to offer a wounded animal shelter. The wounded beast gives the party one chance to go inside voluntarily.
 
-**A personal stake.** A person living in the lost orchard turns out to be the hunter’s childhood friend. They remember different lengths of time apart. Bring the friend to the open door, or leave the stag hidden and carry a basket woven in a pattern only the hunter knows.
+### A visit to the missing year
 
-### In the stag
+Inside the ribs a family is eating fruit from the autumn they left. Some have spent a lifetime here; one child has never seen open sky. Help a grower carry a basket through the door and show the family the present nursery. Others want the party to close the door against the hunt. The old hunter’s childhood friend is alive and will speak to him if the party gives her a way to return. They knew each other well before his last ride.
 
-Beyond the door is a wood lit by sunlight falling through white ribs. One bough near the arrow wound has become a shambling mound. Draw it off with blood-red fruit or take the soft earth route beneath its roots. A seasonal household has kept an orchard here for years.
+The child who has never seen open sky pushes a fruit basket through the stag’s door and waits for it to rain inside. Outside, a nursery worker puts a wet leaf in the basket and sends it back. Both want to meet. A player can arrange a visit at the ring without promising the whole family will return. The child’s grandmother will lend her carrying song once she sees that the way works in both directions.
 
-### The hunt at home
+### The hunt through two orchards
 
-From inside, free the barb and the stag can slip away. From outside, confront the huntsman before he takes his second shot. Give the lost household a moment to choose whether to stay in its orchard or step through the ribs into the city it remembers.
+Outside, the horn drives the stag toward the upper nursery. Inside, each jolt tears a branch from the family’s house and the barb has raised a shambling mound at the wound. Remove the barb from within, or dismount Faelorn outside and let the stag rest while the growers work. A party with allies can pursue both options together. If the family keeps its secret, the hunter meets a wounded quarry. If they speak, he meets a person who remembers his promise.
+
+### Which autumn returns?
+
+At the old gathering ring a healed stag can shed one graft into real soil and take the rest of the orchard away. The family may divide. A dying stag roots the entire refuge in today’s orchard, displacing the trees that now stand there. The villagers who live on either side can choose to share grafts; the mediator cannot give away either household’s tree. Leave an avenue for a later seasonal visit if they ask.
+
+**If the party gets ahead.** Healing the stag early ends the dangerous pursuit. The family is still inside of its own choosing. Let them remain if they wish, even if the party never enters the deer.
 
 ## Running the danger
 
-One shambling mound feeds at the wound. The inner stream is 20 feet below the branch where the arrow enters. The huntsman uses scout statistics and has two armed beaters outside. They never appear inside unless someone opens the door.
+The inner stream runs 20 feet below the wounded branch. The arrow head is inside the stag and its shaft outside. Both approaches can reach the same wound without announcing the family’s location to the hunt.
 
-**If the party walks away.** At the first clear horn call within sight of the quarry, the hunt rides. Lysander can divert some riders by following a different trail but cannot call off the huntsman on his own.
+**At play.** For a smaller group use animated shrubs or vine blights around the barb and the huntsman as a lone scout. For a stronger group use a shambling mound or stronger escort where the fiction supports it. Make the cost of fighting inside a living guardian visible in advance. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** If the hunt sees the bleeding stag and sounds its horn, the stag runs and scatters more living grafts along its path. Lysander can divert riders who follow him.
 
 ## Afterward
 
-A healed stag can revisit the village in blossom time. A dead one leaves its inner wood rooted in the Ring Orchard, changing both homes forever.
+A healed stag can return in blossom time. A dead one leaves its orchard rooted in the living ring. People who want a different home can cross independently.
 
 **Reward.** Lysander stakes his personal 190 gp traveling purse on bringing the villagers home who wish to leave. A living stag earns the seasonal households’ hospitality.
 
@@ -74,7 +82,7 @@ A hunter steals a branch from a sacred tree. His new bow shoots backward at the 
 
 ### Two Homecomings
 
-Cleon’s boat comes in from the lake at the same time as an identical boat with the same crew, twenty years older. One is leaking. Bring them alongside long enough for each crew to decide which shore it wants.
+Cleon’s boat comes in beside a second boat carrying the same crew twenty years older. The older boat has emerged from a time eddy, and a rock has split its side. Save the crew first. The eddy closes when its reflected moon sets, giving the travelers until then to decide which shore they want.
 
 ### The Grafted Marriage
 

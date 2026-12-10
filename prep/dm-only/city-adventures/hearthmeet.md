@@ -1,6 +1,6 @@
 # Hearthmeet — The House at the Bottom of the Flood
 
-**The adventure.** Bring the trapped families up through the drowned house before it pulls the living town under.
+**The adventure.** Get the missing families through the drowned house and give its last hostess a way to let them go.
 
 Hearthmeet is Oathmark’s inland assembly town, at a junction where headwater roads bring the uplands within reach of Southwatch and the sea. [City map](../../../content/city-maps/hearthmeet.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
@@ -12,33 +12,41 @@ Hearthmeet is Oathmark’s inland assembly town, at a junction where headwater r
 
 ## Behind the trouble
 
-A house lost in an old flood has returned beneath Hearthmeet. Its last hostess keeps reliving the moment she shut her door against the water. Each door opened inside draws another room of the living town down to join her.
+In Oathmark’s headwaters a flood host once opened an upper window for neighbors when the doors were underwater. Rehema’s kitchen stands over the drowned site. An old hostess’s daughter has come home and set her mother’s bowl on Rehema’s hearth directly above its old place. It joined the two kitchens for the first time in a lifetime. Opening a connecting *inside* door admits the water and draws down its matching living room. An outside window leads to daylight.
 
 ## Chapters
 
-### Find the kitchen
+### The first bowl
 
-Follow voices beneath the steps or climb through an upturned window reflected in Rehema’s washbasin. Furniture floats against the ceiling. A survivor marks safe doors with bowls turned bottom-up. The water runs toward the ghost’s locked parlor.
+Rescue the girl under the floor through Rehema’s washbasin, or walk down First-Water Steps to the exposed upstairs window. An overturned bowl holds a pocket of air against the ceiling. Get the girl and her grandfather past the warm pantry, where a snake has taken refuge. The girl knows which room was lost next. The grandfather is the only person who has seen the visitor carrying the old bowl.
 
-**A personal stake.** One of the old rooms holds the hostess’s actual child, now an old woman who came back to visit. She wants to speak to her mother without being mistaken for the girl in the pantry. Bring her by the dry scullery or call through the old kitchen chimney while the water climbs.
+### Where the water used to go
 
-### The drowned pantry
+Quincy’s oldest pegs and a cut in the paddock wall show where the first riverbank ran. Go below with Quincy along that buried bank, or follow the affected houses from above with Hugo and find their outside windows. Each route gives a way to rescue a household without opening an inner door. At the last window an old woman is trying to get *in*. As a child she climbed out there alone.
 
-A giant constrictor has followed warm prey into the one dry room. A girl and her grandfather are perched on a dresser. Tip it through the serving hatch, lure the snake out with the hanging meat, or fight it while Quincy lifts the pair clear.
+Aboveground, a woman who has lost her kitchen can still smell bread from its flooded window at the bottom of the old bank. She sends down the oven mitts her husband always burns. He recognizes the mending, lays his palm against the glass, and can show the rescuers where he wedged the nursery door open. A stranger breaking the wrong window first can still reach him, but will need to help him keep the nursery above water.
 
-### The last door
+### The woman in the dry room
 
-Inside the parlor the hostess is still bracing her shoulder against the latch. An old flood mark shows where an upper window reaches today’s Witness Green. Give her a way out and she will let the flood pass. Break her latch too early and every room empties through the parlor at once.
+The daughter wants to show her mother she lived. Her mother hears a grown stranger and keeps the latch shut. Recover the child’s chipped basin from the floating bedroom, or ask the two to sing the flood-house welcome through opposite sides of the door. The party may instead clear the remaining households and let the women meet in private. Once they recognize each other the hostess can distinguish her own house from the living town.
+
+### Open a window
+
+There is a choice about the last threshold. The hostess can let the flood pass and leave one dry exit. The daughter can walk her mother as far as the upstairs sill before letting go. A party that breaks the hearth instead must choose a window for the escaping water and clear the street on the far side. Rehema decides whether to keep answering that threshold on the next flood night.
+
+**If the party gets ahead.** If the party takes the bowl out of the kitchen early, the two houses stop drawing rooms together. That buys real time to use the outside windows. Evacuating everyone and closing the connection is a complete ending even if the women never speak.
 
 ## Running the danger
 
-One giant constrictor snake coils on the pantry’s warm flagstones. It can reach either side of the dresser but cannot follow someone through the serving hatch. The upper window is 15 feet above a floating table in the parlor.
+An upturned table floats within 15 feet of the parlor window. Air remains under inverted bowls. A large snake cannot follow a child through the serving hatch. A door between rooms admits the flood.
 
-**If the party walks away.** As desperate families open more doors below, more rooms sink. Hugo sends people to the green while Rehema stays to answer the voices.
+**At play.** A small party can face an ordinary constrictor near a dry escape hatch, or avoid an adult entirely by going through the dresser. Strong swimmers may face a giant constrictor in the flooded passage. Avoid combining drowning with a lethal grapple without a reachable release. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink.
 
 ## Afterward
 
-A freed hostess leaves one dry threshold as a way home for anyone still below. Forcing the house apart saves the town above but strands those left inside until divers reach them.
+A family can go home as soon as it reaches daylight. If the hostess and her daughter choose a farewell, one dry threshold remains for the flood guests who follow.
 
 **Reward.** Hugo and three hosts pool 130 gp for bringing the families home. Rehema keeps her kitchen open to them whether the house survives or goes.
 
@@ -72,11 +80,11 @@ A green mare leaps out of the river and bolts through the market with Rufus hang
 
 ### The Walking Wound
 
-Verity sews a cut shut and the same cut opens on a stranger across the green. A knife charmed to pass on its wounds is loose in a wrestling match. Find the blade by its reflection and bury its point in the old practice pell.
+Verity closes a wrestler’s wound, and a spectator wearing the other half of his copper cuff cries out. The fixer’s enchanted knife moves its last cut between the two cuffs. Find the fixer before someone cuts again. Removing the cuffs side by side ends the transfer; a healer can then treat the injured spectator.
 
 ### The Feast for Nobody
 
-A bowl at the night feast empties on its own. Follow spilled soup through a wall into a raider’s hideout. Their invisible prisoner is trying to lead someone to her brother before the raiders move.
+Soup trickles out from under an apparently empty bench at the work feast. The missing girl seated there was turned invisible by a thief’s stolen cloak. She dares not speak while the thief is near her captive brother. Follow the wet prints to her hiding place or draw the thief out by offering to buy the cloak.
 
 ### The Door on the Green
 
@@ -88,4 +96,4 @@ The door opens onto shelves of lost travelers in padded baskets. The giant hand 
 
 Flood Hosts’ Kitchen · First-Water Steps · The Pegmakers’ Yard · Witness Green
 
-2014 *Monster Manual*. [Giant Constrictor Snake · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27709-L27804) · [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691)
+2014 *Monster Manual*. [Giant Constrictor Snake · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27709-L27804) · [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691) · [Constrictor Snake · p. 320](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L16095-L16178)

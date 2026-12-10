@@ -2,45 +2,51 @@
 
 [The Song Thief of Lastlight Landing](../southwatch.md) · [City map](../../../../content/city-maps/southwatch.json)
 
-Weighted desk score **88.8/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **88.8/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** The welcome sung to returning Lastlight crews identifies a wrong verse that only Cosmas’s dead crewmate sang. Families control the original answers.
+
+**Natural session breaks.** The supper call; a family’s last private conversation; the heist aboard the pleasure ship.
+
+**Shortest route.** The harpy’s defeat ends the lure. The dead still have a claim on their own voices, and the families who paid for the whistles can help release them.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 4 | **City identity and worldbuilding.** Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall |
-| C02 | 5 | **Geography and explorable locations.** Find the singer and Under the stage. |
-| C03 | 5 | **Grand adventure.** Keep the children ashore and take the drowned voices out of the singer’s hands. |
-| C04 | 4 | **Politics and competing powers.** The one voice Cosmas wants to keep is his dead crewmate’s. She wants one honest conversation with her sister. Bring the whistle to the kitchen before the performance or stay with the family while Nasrin fetches the sailor who knows the third verse. |
-| C05 | 5 | **Player agency and branching design.** The harpy drops through the sailcloth as the singer takes his bow. Scatter the audience into the low cabins, battle her in the rigging, or let the dead join in through the open whistles and drown out her call while the children return inland. |
-| C06 | 4 | **NPCs and relationships.** Dinah Pember and Cosmas Vico have independent openings. See People to play and the personal stake. |
+| C01 | 4 | **City identity and worldbuilding.** The welcome sung to returning Lastlight crews identifies a wrong verse that only Cosmas’s dead crewmate sang. Families control the original answers. |
+| C02 | 5 | **Geography and explorable locations.** Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall |
+| C03 | 5 | **Grand adventure.** Bring the children back from the harpy’s call and free the drowned voices sold to their households. |
+| C04 | 4 | **Politics and competing powers.** [The families who paid](../southwatch.md#the-families-who-paid) |
+| C05 | 5 | **Player agency and branching design.** The harpy’s defeat ends the lure. The dead still have a claim on their own voices, and the families who paid for the whistles can help release them. |
+| C06 | 4 | **NPCs and relationships.** Dinah Pember, Cosmas Vico. [Steal the chorus](../southwatch.md#steal-the-chorus) |
 | C07 | 4 | **Independent adventure portfolio.** The Stone Passenger, The Basket Auction, The Folded Roof, Captain’s Shore Day. |
-| C08 | 5 | **Encounter and dungeon design.** One harpy lands on the yardarm 30 feet up. Four rope ladders lead to the stage. The singer has two armed deckhands. Each will carry a child or defend a whistle, but neither will fight for him once they hear who is inside. |
-| C09 | 4 | **Living world and simulation.** At the next performance within earshot of shore, the harpy begins a new verse. Octavia takes the children uphill if Dinah can show her where the answering music comes from. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Octavia offers 175 gp of the carriers’ own harbor rescue money to bring the children home. The dead have no debts to the singer. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossing to someone the crew has come to trust. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Stone Passenger, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** A shell frame hangs beneath the boards at the pleasure ship’s stern. Ladders climb 30 feet to the yardarm. The families’ whistles and the master shells can be recovered separately. |
+| C09 | 4 | **Living world and simulation.** The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../southwatch.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../southwatch.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../southwatch.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Lastlight Landing. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Lastlight Landing.
 
-**T02 · Ignore the principal story.** Open The Stone Passenger instead. At the next performance within earshot of shore, the harpy begins a new verse. Octavia takes the children uphill if Dinah can show her where the answering music comes from.
+**T02 · Ignore the principal story.** Open [The Stone Passenger](../southwatch.md#the-stone-passenger) on its own. The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../southwatch.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** The one voice Cosmas wants to keep is his dead crewmate’s. She wants one honest conversation with her sister. Bring the whistle to the kitchen before the performance or stay with the family while Nasrin fetches the sailor who knows the third verse.
+**T04 · Help an unexpected party.** [The families who paid](../southwatch.md#the-families-who-paid) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Cantor Undertow can use these means: A frame of glass whistles and two deckhands. Their setback: Freed voices can carry over the harpy’s chorus.
+**T05 · Oppose someone powerful.** [The homecoming](../southwatch.md#the-homecoming) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossing to someone the crew has come to trust.
 
-**T07 · Take a shortcut.** The harpy drops through the sailcloth as the singer takes his bow. Scatter the audience into the low cabins, battle her in the rigging, or let the dead join in through the open whistles and drown out her call while the children return inland.
+**T07 · Take a shortcut.** The harpy’s defeat ends the lure. The dead still have a claim on their own voices, and the families who paid for the whistles can help release them.
 
-**T08 · Miss a lead.** Dinah Pember and Cosmas Vico can introduce the threat independently. The paid show floats off Lastlight Landing. Board as guests or let Cosmas take a boat beneath its stern windows. One whistle calls to a child on shore. Another speaks privately in the voice of someone the dead sailor loved.
+**T08 · Miss a lead.** [An empty place at supper](../southwatch.md#an-empty-place-at-supper) supplies independent approaches; [Steal the chorus](../southwatch.md#steal-the-chorus) gives another physical entry.
 
-**T09 · Leave the city.** At the next performance within earshot of shore, the harpy begins a new verse. Octavia takes the children uphill if Dinah can show her where the answering music comes from.
+**T09 · Leave the city.** The harpy can answer only a verse it hears at the landing. A fresh performance within earshot gives it another chance. Dinah can bring children uphill when warned.
 
-**T10 · Stay after closure.** Free voices go back to the sea. One last message may be spoken by each willing owner. The singer’s promises are worthless afterward, but the town will remember who stood with it when the tide went still. Open Captain’s Shore Day independently.
+**T10 · Stay after closure.** Free voices go back to the sea, with a last word for a listener they choose. Families need never buy another performance. A singer who gets away still has the takings. Captain’s Shore Day can open independently.
 
-**T11 · Take an obvious approach.** Find the singer leads to Under the stage. One harpy lands on the yardarm 30 feet up. Four rope ladders lead to the stage. The singer has two armed deckhands. Each will carry a child or defend a whistle, but neither will fight for him once they hear who is inside. The decision at The morning chorus can also be reached early.
+**T11 · Take an obvious approach.** Killing the harpy immediately stops the calls ashore. The dead are still being sold from the ship. A heist or a public performance can free those voices with no second harpy appearing.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../southwatch.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

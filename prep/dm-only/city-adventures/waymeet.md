@@ -1,46 +1,54 @@
 # Waymeet — The Road That Walked Away
 
-**The adventure.** Return the giant’s shoe before the walking road carries off the heart of Waymeet.
+**The adventure.** Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with.
 
 Waymeet is the assembly town of the Unbarred March, a frontier republic whose founding charter keeps roads and common ground open. [City map](../../../content/city-maps/waymeet.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Whit Cobbett.** Whit drives a peg into the framing floor. A mile away, the Green Oak pulls one root out of the earth like a man lifting a boot. Then it takes a step.
+**Whit Cobbett.** Whit feels the communal framing floor lurch beneath his boots. From its open doors he sees a timber-framed cottage slide past the Green Oak. The old woman in its doorway is still trying to shake out her rug.
 
-**Sybil Hext.** Sybil opens her kitchen door to find a road where her garden was. A woman runs past in the opposite direction, carrying the same garden gate on her back.
+**Sybil Hext.** Sybil opens her kitchen door as her fenced garden slides into the road. Her neighbor has both hands on the gate, trying to hold it back. The stone doorstep stays exactly where it was.
 
 ## Behind the trouble
 
-A robber band stole the iron shoe from a buried giant’s boot and hung it over its hideout for luck. The buried boot is walking the roads that crossed its heel back toward the shoe. Homes and gardens on those roads go with them. The robbers can take whatever rolls past their door.
+Waymeet’s founders built timber frames that could be taken apart and raised again on common ground. A buried giant once stamped the original paths flat. His boot still draws each timber that touched its sole toward its missing iron shoe. Patch hung that shoe in her hideout to make lost valuables come to her. She did not know entire streets would follow. New stone houses stand still. Old frames carried to new plots pull in unexpected directions.
 
 **Patch Crowfoot, road robber.** She keeps an empty purse from her first robbery as a good-luck charm. Every road that walks away from Waymeet brings more people close to her door.
 
 ## Chapters
 
-### Walk the moving mile
+### Catch the garden
 
-Ride a passing garden or follow the stolen shoe’s enormous nail marks from Boundary Walk Fork. Blythe can predict where two roads will meet from the bend in an old oak root. Someone standing there can step onto the hidden road behind the robbers.
+At Boundary Walk Fork the party can climb aboard Sybil’s moving garden, or keep their feet on stone and help people off. The old framing pegs all lean the same way. A new field gate stays still even when a house passes around it. Whit can mark one safe doorway. Blythe, the mapmaker, draws the route each house takes across her older street plan. The lines all point toward the stable road. A woman riding a moving house recognizes the community frame her family lost long before today.
 
-**A personal stake.** Blanche sees her old family house coming down the road for the first time since it vanished. A stranger now lives in it. They can ride it to the hideout together, or the party can help them detach its garden from the walking road before the boot turns.
+### Meet the people who kept it
 
-### The heel cellar
+Follow that frame to a row of houses riding the same timber, or trace the early peg marks across the Communal Framing Floor. Blanche wants to see her family’s old house again. The family living there rebuilt it after a storm. Asking both sides to take the frame apart saves it in pieces; leaving it whole offers a ride to Patch’s door. Either family knows the heel-shaped foundation only Waymeet’s oldest builders used.
 
-The hideout fills one end of a buried boot. An ochre jelly grazes on old leather scraps under the left arch. Cross the taut laces overhead, lure it into the empty toe, or confront the robbers in their tilted kitchen.
+### Rob the heel house
 
-### Fit the shoe
+Patch keeps the shoe hanging over her mantel. One entrance is the robber’s kitchen, accessible on a passing house. The other goes through the boot toe from the old stable road, past a jelly grazing on the leather. Workers who remember assembling the giant frame can unpeg the wall instead of fighting through it. Find the shoe and the stolen heirlooms. Some goods belong to people who live along roads that no longer lead here.
 
-Get the shoe off the mantel and return it to the heel before the boot reaches the Green Oak. The robber chief rides the walking tree with a bag of stolen heirlooms. Pursue her into its crown, turn the boot toward empty country or strike a nail home while the whole street is moving.
+Above Patch’s kitchen hangs a door lintel covered in children’s height marks. Blanche has been trying for years to find the last mark her brother stood for. The family in the moving house added marks after hers. Once they see the whole sequence, either family can show how to lift the lintel out without bringing down the frame. Carrying it to the new landing gives both families a reason to visit.
+
+### The common mile
+
+Nail the shoe home from the heel or lay it in an empty field to lead the boot away from the Green Oak. Return the old streets, let willing neighbors move together, or save one moving orchard at the cost of a vacant frame. Catching Patch in the tree’s crown is possible while others steer, but optional. The first public meal afterward belongs in the spot Sybil chooses, wherever her garden ended up.
+
+**If the party gets ahead.** Taking the shoe early gives the party the means to stop the boot. Ask where they use it and who is still riding the road. If they have those answers, stop the march at once.
 
 ## Running the danger
 
-One ochre jelly grazes in the toe of the boot. The heel kitchen stands 20 feet above it. A bandit captain and two bandits divide between the shoe and the stolen goods. Overhead laces stretch when the boot takes a step.
+The robber’s hearth is 20 feet above the boot toe. The old laces cross that gap. Stone doorsteps stay put; an old timber frame will shift on the next step even if it now belongs to a different house.
 
-**If the party walks away.** With each full step the boot carries another strip of town. Prosper brings horses to the outer fork once the first moving garden passes. He cannot bring a moving house to a halt.
+**At play.** For a small party place one ordinary robber at the mantel and keep the jelly in a separate toe passage. A more capable party may face Patch as a bandit captain with riders on moving frames. Once set, the distances between frames change only when the boot steps. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** The boot takes a step toward its shoe when a timber from the old road is pegged to the ground. Whit can pause new work at his own floor once he sees the oak move.
 
 ## Afterward
 
-A reshod boot settles back to sleep. Turning it aside saves the oak but takes somebody’s orchard off the map. People reunited with their homes can decide which road they want at the front door.
+A reshod boot settles. A boot led aside leaves some houses on changed plots. Returning a family’s frame and recognizing the home another family made inside it are separate choices.
 
 **Reward.** Prosper stakes 200 gp of his own land-sale proceeds on saving the inhabited plots. Whit offers an evening at his bench to mend what the road carried home.
 
@@ -78,7 +86,7 @@ A darkmantle has nested inside the Green Oak and swallowed a climber’s lamp. T
 
 ### The Roadside Parliament
 
-Children hire the party with a pocketful of buttons to fight the troll under their model bridge. At twilight the model opens on a real ravine, and the “troll” is a lost child disguised to scare off the things climbing the walls. Bring everyone out or defend the bridge until morning.
+Children offer a purse of buttons to deal with the troll under their toy bridge. The bridge is a joiner’s working model: at twilight a person can reach through its central arch to the real one. A missing child below the full-size bridge is using a troll mask to frighten off scavengers. Reach through the model to pull him out or go to the real arch and find what the mask has kept away.
 
 ### The Unfinished Mile
 

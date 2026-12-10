@@ -91,7 +91,7 @@ Read the selected campaign's experience profile once; never trade fair adjudicat
 
 ## A city as a campaign home
 
-At an actual city arrival, return, or relevant city decision, select the matching [city adventure owner](../prep/dm-only/city-adventures/README.md). Retain its ordinary-life scene, locally reachable openings and relevant people alongside existing regional hooks. An urban expedition or absence calls for its own site or clock section when relevant. Actor IDs for the two entries are in the existing quest-delivery hooks catalogue. The exact city is still required when the current region uses a parent label. Route private truths only to the DM. Read the table-facing scope in the owner before resolving a consequential encounter.
+At an actual city arrival, return, or relevant city decision, select the matching [city adventure owner](../prep/dm-only/city-adventures/README.md). Retain its ordinary-life scene, locally reachable openings and relevant people alongside existing regional hooks. An urban expedition or absence calls for its own site or clock section when relevant. Actor IDs for the two entries are in the existing quest-delivery hooks catalogue. The exact city is still required when the current region uses a parent label. Route private truths only to the DM. On entry and before a new chapter’s first encounter-specific clue, use [party-specific city encounter preparation](../prep/dm-only/city-adventures/README.md#preparing-an-encounter-for-the-attending-party). Check who is present and V’s current level, choose fitting 2014 profiles and counts for this party, and retain the finite encounter packet through resolution. The same applies to side adventures.
 
 ## Distinguishing people in play
 

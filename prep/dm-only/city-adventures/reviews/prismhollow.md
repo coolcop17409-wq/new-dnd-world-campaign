@@ -2,45 +2,51 @@
 
 [The Burglar on the Other Side of the Glass](../prismhollow.md) · [City map](../../../../content/city-maps/prismhollow.json)
 
-Weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** Public demonstrations in the Glass Warrens reveal optical patterns to rivals. The copies of apprentices who created those patterns now have their own work to protect.
+
+**Natural session breaks.** A witnessed theft; supper or a bargain with the copies; the public sale of the sky piece.
+
+**Shortest route.** An early recovery still leaves makers who need to decide which side of the glass to live on.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** West Demonstration Hall · Pattern Library · Ridge Observatory · Upper Glass Furnaces |
-| C02 | 5 | **Geography and explorable locations.** Case the invisible vault and The midnight gallery. |
-| C03 | 5 | **Grand adventure.** Steal the missing piece of night sky back before the mirror streets swallow their originals. |
-| C04 | 4 | **Politics and competing powers.** A reflection offers Tibbet the thief’s copied key in exchange for an afternoon in daylight. Tibbet is willing, but her double wants to attend a family supper. Help negotiate that encounter or pick the key off the burglar during his nightly circuit of the mirrored dome. |
-| C05 | 5 | **Player agency and branching design.** Lift the piece by its unlit edge and pass it through three sets of hands to the real dome. The burglar will help if promised a way to remain in the mirror town. Close the gallery too soon and anyone on the wrong side stays there until a new key is cut. |
-| C06 | 4 | **NPCs and relationships.** Roxane Virel and Tibbet Pendrell have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** Public demonstrations in the Glass Warrens reveal optical patterns to rivals. The copies of apprentices who created those patterns now have their own work to protect. |
+| C02 | 5 | **Geography and explorable locations.** West Demonstration Hall · Pattern Library · Ridge Observatory · Upper Glass Furnaces |
+| C03 | 5 | **Grand adventure.** Recover the observatory’s stolen sky piece and bring the people on both sides of the glass to a choice. |
+| C04 | 4 | **Politics and competing powers.** [Meet the other makers](../prismhollow.md#meet-the-other-makers) |
+| C05 | 5 | **Player agency and branching design.** An early recovery still leaves makers who need to decide which side of the glass to live on. |
+| C06 | 4 | **NPCs and relationships.** Roxane Virel, Tibbet Pendrell. [The burglar’s public auction](../prismhollow.md#the-burglars-public-auction) |
 | C07 | 4 | **Independent adventure portfolio.** Applause in the Furnace, The Maker’s Left Hand, The Walking Observatory, The Garden of Failures, Noon on the Moon. |
-| C08 | 5 | **Encounter and dungeon design.** Two gargoyles perch 30 feet apart. They hunt by reflected sight inside the gallery. The inner ring turns on an axle. One hand at the crank can open or close a sightline while an ally crosses the floor. |
-| C09 | 4 | **Living world and simulation.** At the next clear moonrise the mirror dome turns in the real sky and takes its best-reflecting street with it. Oswald can cover the shopfronts if convinced the blue crescent is real. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Oswald offers 240 gp from the observatory exhibition purse for the return of its sky. Tibbet insists her reflection receives its own invitation to the reopening. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Tibbet gives the crew a tracing of her own lens pattern. Roxane opens the observatory to them on the first night the true stars return. |
-| C12 | 4 | **DM execution readiness.** Running the danger, Applause in the Furnace, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** A crank turns the ring of gallery mirrors. A person at the crank can cover one crossing while an ally is on the floor. A shuttered or misaligned pair offers no route uphill for either burglar or pursuer. |
+| C09 | 4 | **Living world and simulation.** At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../prismhollow.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../prismhollow.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../prismhollow.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at West Demonstration Hall. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at West Demonstration Hall.
 
-**T02 · Ignore the principal story.** Open Applause in the Furnace instead. At the next clear moonrise the mirror dome turns in the real sky and takes its best-reflecting street with it. Oswald can cover the shopfronts if convinced the blue crescent is real.
+**T02 · Ignore the principal story.** Open [Applause in the Furnace](../prismhollow.md#applause-in-the-furnace) on its own. At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../prismhollow.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** A reflection offers Tibbet the thief’s copied key in exchange for an afternoon in daylight. Tibbet is willing, but her double wants to attend a family supper. Help negotiate that encounter or pick the key off the burglar during his nightly circuit of the mirrored dome.
+**T04 · Help an unexpected party.** [Meet the other makers](../prismhollow.md#meet-the-other-makers) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Quibble can use these means: A copied optical key and two gargoyles. Their setback: A shuttered mirror gives a burglar or rescuer a blind approach.
+**T05 · Oppose someone powerful.** [A street of their own](../prismhollow.md#a-street-of-their-own) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Tibbet gives the crew a tracing of her own lens pattern. Roxane opens the observatory to them on the first night the true stars return.
 
-**T07 · Take a shortcut.** Lift the piece by its unlit edge and pass it through three sets of hands to the real dome. The burglar will help if promised a way to remain in the mirror town. Close the gallery too soon and anyone on the wrong side stays there until a new key is cut.
+**T07 · Take a shortcut.** An early recovery still leaves makers who need to decide which side of the glass to live on.
 
-**T08 · Miss a lead.** Roxane Virel and Tibbet Pendrell can introduce the threat independently. The missing piece casts a blue crescent across any glass facing it. Follow the crescent up the ridge or step through Tibbet’s mirror into a town where all the lettering runs backward. Her reflection would dearly like a name.
+**T08 · Miss a lead.** [A burglary in full view](../prismhollow.md#a-burglary-in-full-view) supplies independent approaches; [The burglar’s public auction](../prismhollow.md#the-burglars-public-auction) gives another physical entry.
 
-**T09 · Leave the city.** At the next clear moonrise the mirror dome turns in the real sky and takes its best-reflecting street with it. Oswald can cover the shopfronts if convinced the blue crescent is real.
+**T09 · Leave the city.** At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share.
 
-**T10 · Stay after closure.** Returning the sky makes both towns whole. A shutter left ajar lets a few reflections choose a life across the glass. Shattering the mirrors gives the streets back but strands the burglar. Open Noon on the Moon independently.
+**T10 · Stay after closure.** Returning the sky piece reunites the domes. An open shutter gives willing reflections a passage. Closed shutters leave a second town with its own inhabitants. Noon on the Moon can open independently.
 
-**T11 · Take an obvious approach.** Case the invisible vault leads to The midnight gallery. Two gargoyles perch 30 feet apart. They hunt by reflected sight inside the gallery. The inner ring turns on an axle. One hand at the crank can open or close a sightline while an ally crosses the floor. The decision at Steal back the sky can also be reached early.
+**T11 · Take an obvious approach.** A clean theft at the demonstration can end Quibble’s crime in an afternoon. The people he left on the other side are still making their own choices. If the party also provides a crossing, let both problems stay solved.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../prismhollow.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

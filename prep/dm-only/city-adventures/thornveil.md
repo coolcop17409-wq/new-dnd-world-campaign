@@ -1,44 +1,52 @@
 # Thornveil — The Night the Shadows Went to Sea
 
-**The adventure.** Catch the stolen shadows before their black sail can carry them out to sea.
+**The adventure.** Return the stolen shadows that want to go home and reach the sail before it leaves Thornveil.
 
 Thornveil is a dragonborn city-state in a watered pocket of the foothills on Namarra’s southwestern coast. [City map](../../../content/city-maps/thornveil.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Oshai Telhun.** Oshai hauls a net at the harbor and catches a man’s shadow. High on the terraces its owner stands in full sunlight without one.
+**Oshai Telhun.** Oshai hauls a net at the harbor and catches a pear picker’s shadow. On the lowest terrace a woman waves both hands in full sunlight. At Oshai’s feet the shadow waves back.
 
 **Bastun Kabir.** Bastun watches every shadow in his orchard point uphill. One shadow climbs off a wall, snips a boat’s painter and starts down the Cascade Steps with it.
 
 ## Behind the trouble
 
-A shadow dealer sells secret passage to the harbor by peeling away a traveler’s shadow and sending it ahead. This time the shadows have taken his knife. They are cutting whole streets free from their owners and building a sail out of living darkness.
+At midday the Round Cistern reflects the sun onto a chain of polished shutters down Thornveil’s terraces. A dealer discovered that a shadow cut at the cistern can travel downhill along the edge of that reflected light. Smugglers pay him to send a shadow ahead to lift a latch. His oldest clients have stopped obeying. They have taken the knife and are sewing themselves a sail before the sunlit path reaches the harbor mouth.
 
 ## Chapters
 
-### Follow the missing sunlight
+### Catch the first shadow
 
-Track the moving shade up white steps at noon, or descend through the Cloister Library where even a candle casts an empty ring. A cut shadow still copies one gesture the person loved. Tamzura recognizes a reader turning an invisible page.
+The shadow Oshai nets is opening and closing its fingers in a pear picker’s knot. Take it to the orchards or follow its tether uphill; the two halves can touch where shade meets sunlight. The living picker wants her shadow home. A second shadow deliberately steps *away* from its owner. Both can show the party the back way to the dealer if asked rather than seized.
 
-**A personal stake.** Damayra’s shadow still signs her household greeting. She offers to board the moving sail with the party but wants her shadow to choose its own return. Tamzura can read the hands that want off if someone gives her a lit platform above the boat.
+### The reader’s audience
 
-### The cistern sail loft
+At Readers’ Garden Tamzura makes her hands visible to an audience that cannot speak. The movements are ordinary tools and household greetings; Damayra recognizes her delegation’s greeting and offers to translate just that one. Let the shadows speak in public, or meet them beneath the library one by one. Some want their owners. Others fear being sent to open another lock. Together they can name the dealer’s buyers and show the party which stitch holds a shadow against its will.
 
-A water weird guards the dealer’s cache beneath the Round Cistern. Use the dry overflow ledge or hold out one of the dealer’s silver fares to draw it to the surface. Behind it a black sail stretches from wall to wall, stitched from hundreds of hands.
+A shadow taps out the rhythm of a lullaby on Tamzura’s wrist. Its owner taps the last bar through the garden screen, then asks her shadow in front of the audience whether it wants to come back. It shakes its head and takes her hand anyway. Give them a moment alone or ask them to show the audience the difference between a willing stitch and a binding one. Either can make the same choice later at the sail.
 
-### The boat at noon
+### The cistern workshop
 
-The stolen shadows hoist the sail and the boat slides toward the sunlit harbor mouth. Board by its single bright rope, sever the central stitch, or talk to the shadow that still turns pages and let it call the others by name. Fight hostile shadows in daylight if the shutters can be opened.
+Go in by the orchard overflow or with a buyer at the cistern steps. The water weird there defends its silver offering basin; the dealer has been dropping fares into it to keep the approach open. Take the knife, use its dull back to release unwilling shadows, or follow the last lengths of sail down to the Willow Landing. A captured dealer can expose his buyers. He cannot tell anyone which shadows want to go.
+
+### Set the sail
+
+A single bright rope holds the boat beneath the shade line. Fight hostile shadows in the rigging, let willing ones crew the boat, or unpick the whole sail before the boundary passes. Opening the terrace shutters brings sunlight early to *one* reach, not the whole harbor. Someone ashore can use that reach to give the crew a genuine choice. Local sun, water and human choices account for the incident; the prison stays sealed.
+
+**If the party gets ahead.** Taking the knife at the first meeting prevents new cuts. The stitched shadows are people with different wishes. A successful reunion or willing departure really resolves their part of the adventure.
 
 ## Running the danger
 
-One water weird occupies the silver cache pool. Two hostile shadows swing from the sail supports. The near shutter is 15 feet from the door. Direct sunlight through it changes which parts of the rigging the shadows can safely hold.
+The cistern’s dry overflow ledge reaches the back of the sail. A shutter brightens one section of rigging at a time. A shadow can travel down the chain of reflected light only while those shutters align.
 
-**If the party walks away.** When sun reaches the cistern mirror the sail catches its first real wind. The dealer takes his money and flees unless someone has found his evening boat.
+**At play.** Use one hostile shadow in a place where sunlight is reachable for a small party; Strength drain is especially dangerous for a lone traveler. For a capable crew the weird and hostile riggers may occupy distinct sites. Shadows that want to negotiate do not become combatants to fill a budget. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the last shutter sends a strip of reflected light down to Willow Landing, the sail can take the boat to sea. Tamzura can question shadows only while the light shows their hands.
 
 ## Afterward
 
-A sail unpicked returns people’s shadows. Some ask to be free and their owners can answer for themselves. The dealer’s safe routes close when his knife goes into the deep. The prison of the Elder Wyrm remains sealed.
+Unpicking a captive stitch frees its shadow to choose. The buyer routes close when the knife is lost or destroyed. The Elder Wyrm’s prison is untouched.
 
 **Reward.** The dealer carries 230 gp in paid fares. Returned travelers can offer half for recovering the stolen shadows. A person’s own return never depends on their share of the fee.
 
@@ -68,7 +76,7 @@ One shadow lies against the stacks. A reading lamp hangs above each aisle but on
 
 ### The Pear Across the Sea
 
-Rohana cuts a pear that smells of an island nobody can find. Its seeds roll toward a sailor held by smugglers at the landing. Rescue the sailor and he can explain why he planted the tree before he was born.
+Rohana recognizes the taste of a pear from a graft her father received as a little boy. Smugglers are holding the sailor who brought it. He claims to have planted the original tree himself before his own birth. The old navigator’s trick is a family name passed to every eldest child. Find his living parent’s signal carved at the landing before the smugglers move him.
 
 ### The Rain Reader
 
@@ -76,7 +84,7 @@ Damayra hears a lost envoy speak wherever rain hits copper. Trace the voice by m
 
 ### The Wrong Sister
 
-Twin sisters each think the other is a magical copy. Kuzan saw three women step off the ferry. Track the muddy third set of footprints to the orchard or invite all three to meet beside the one pool that returns a true reflection.
+Two sisters each saw someone wearing the other’s coat at a theft on the landing. Kuzan ferried a third woman carrying a reversible coat and can describe where she got off. Follow the wet prints or ask both sisters to join the next crossing and let the ferrier recognize the impostor.
 
 ### The Green Door
 

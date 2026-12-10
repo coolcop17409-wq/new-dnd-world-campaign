@@ -4,48 +4,58 @@
 
 | City | Grand adventure | What the party can do |
 |---|---|---|
-| [Allhaven](allhaven.md) | The Menagerie at Midnight | Get the stolen craftspeople home before their captor sails. |
-| [Ashcrown](ashcrown.md) | The Thief Beneath the Liberation Pillar | Get the stolen bronze heart out of the thief’s hands before the gargoyle brings down the derrick. |
-| [Bellhaven](bellhaven.md) | The Bell That Called the Wreckers | Save the next ship from the false bell and get the survivors off the wreck. |
-| [Blackweir](blackweir.md) | The Ship with a Hunger in Its Keel | Get the stolen eggs out of the keel and clear the people trapped under the moving ship. |
-| [Caer Veylan](caer-veylan.md) | An Encore for the Dead | Bring the stolen audience back before the ghost can sing his encore to the city. |
-| [Caereth](caereth.md) | The Riders at the Empty Funeral | Break the dead cavalry’s muster and bring its living riders back from under the stands. |
-| [Dawnrest](dawnrest.md) | The Lighthouse That Ate the Dawn | Get the crew out of the lighthouse lens and stop the sunrise from burning the harbor. |
-| [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Free the people used as bait and stop the hunters before they sell the peryton chicks. |
-| [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Get the captives out from under the ovens and take back the two cages on the river. |
-| [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Get the hatchling out of the royal forge before its parent burns through the casting floor. |
-| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices | Find the stolen wolf cubs and get the prisoners out of the snow den. |
-| [Gorvath](gorvath.md) | The Beast Under the War Games | Keep the bulette out of the crowded stands and take the drum that directs it. |
-| [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring up the missing climbers before a second rescue team descends into the roper’s reach. |
-| [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Bring the trapped families up through the drowned house before it pulls the living town under. |
-| [Hearthwick](hearthwick.md) | The Orchard Beneath the Orchard | Reach the child beneath Blossom Common and stop two orchards swallowing each other. |
-| [Ilarath](ilarath.md) | The Valley That Stole a Voice | Recover the stolen voices and catch the man the crystal needs to finish its song. |
-| [Kithring](kithring.md) | The Eighth Knock | Get the children out of the eighth hall and recover the hammer before the central bridge loses its piers. |
-| [Merovar](merovar.md) | The Shipwright’s Leviathan | Free the crew from the growing ship and keep it from ramming the quay. |
-| [Orsaven](orsaven.md) | The Firebird at the Marigold | Empty the burning playhouse, recover the firebird’s broken heart and keep the fire off North Quay. |
-| [Prismhollow](prismhollow.md) | The Burglar on the Other Side of the Glass | Steal the missing piece of night sky back before the mirror streets swallow their originals. |
-| [Sarazir](sarazir.md) | The Crocodile with the Sun in Its Teeth | Recover the sun disk and bring the people in the floating wreck down before the river falls. |
-| [Selwick](selwick.md) | The Last Dive Below Old Hook | Bring the trapped diver back from the idol before the tide shuts Old Hook. |
-| [Sevenarches](sevenarches.md) | The Ferryman at the Eighth Arch | Bring back the floating houses and the child who took the ferry to see her dead brother. |
-| [Southwatch](southwatch.md) | The Song Thief of Lastlight Landing | Keep the children ashore and take the drowned voices out of the singer’s hands. |
-| [Stillglade](stillglade.md) | The Wood That Learned to Hunt | Get the child off the mound’s trail and draw the stolen heart out of the hedge. |
-| [Stormhold](stormhold.md) | The Pirate Who Stole a Storm | Take the thunder horn before the pirate captain steals the cutter and its crew. |
-| [Talaris](talaris.md) | The Theft of the Royal Flagship | Retake the bottled flagship and release it somewhere it can safely float. |
-| [Thalanor](thalanor.md) | The Stag with a Door in Its Side | Heal the wounded white stag before the hunt kills the orchard inside it. |
-| [Thornveil](thornveil.md) | The Night the Shadows Went to Sea | Catch the stolen shadows before their black sail can carry them out to sea. |
-| [Vathrune](vathrune.md) | The Sixth Flame | Take the false sixth flame away from the thieves and turn the bronze guardians out of the crowd. |
-| [Veyport](veyport.md) | The Auction of the Stolen Tide | Take back the bottled tide before a pirate syndicate empties the harbor’s strongrooms. |
-| [Veyrhold](veyrhold.md) | The Irons That Marched at Midnight | Get the cadets clear and take command of the stolen armor before the midnight drill. |
-| [Vhalzareth](vhalzareth.md) | Nine Minutes of Darkness | Stop the sale on the hanging platform and give the captives a way off the ledge. |
-| [Waymeet](waymeet.md) | The Road That Walked Away | Return the giant’s shoe before the walking road carries off the heart of Waymeet. |
+| [Allhaven](allhaven.md) | The Menagerie at Midnight | Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them. |
+| [Ashcrown](ashcrown.md) | The Thief Beneath the Liberation Pillar | Rescue the caster and stop a buyer taking sole command of the workshops’ guardian. |
+| [Bellhaven](bellhaven.md) | The Bell That Called the Wreckers | Turn the ship off the reef, then find the living sailors from the wreckers’ earlier catches. |
+| [Blackweir](blackweir.md) | The Ship with a Hunger in Its Keel | Clear the moving slipway and recover both shipments stolen from the quarry nest. |
+| [Caer Veylan](caer-veylan.md) | An Encore for the Dead | Recover the missing spectators and discover the ending that can close Tippet’s theater. |
+| [Caereth](caereth.md) | The Riders at the Empty Funeral | Return the veterans carried down the muster road and stop the dead captain calling new riders. |
+| [Dawnrest](dawnrest.md) | The Lighthouse That Ate the Dawn | Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore. |
+| [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Free the stolen shepherds and expose the hunter making neighboring valleys blame one another. |
+| [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Free the people below the ovens and break the gang’s route across occupied Dunwall. |
+| [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Free the hatchling before the next pour and decide who gets the bronze that bound its parent. |
+| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices | Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people. |
+| [Gorvath](gorvath.md) | The Beast Under the War Games | Stop the attack at the war games and give the river crews a chance to expose the frame-up. |
+| [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed. |
+| [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Get the missing families through the drowned house and give its last hostess a way to let them go. |
+| [Hearthwick](hearthwick.md) | The Orchard Beneath the Orchard | Bring the missing child home and find out whether either orchard has to die to save the other. |
+| [Ilarath](ilarath.md) | The Valley That Stole a Voice | Return the valley listeners’ voices and discover who was meant to answer their falling cry. |
+| [Kithring](kithring.md) | The Eighth Knock | Recover the people inside the eighth hall and stop the common piers shedding their iron. |
+| [Merovar](merovar.md) | The Shipwright’s Leviathan | Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors. |
+| [Orsaven](orsaven.md) | The Firebird at the Marigold | Stop the fire crossing from the Marigold to the quay and find who stands to own the burned yards. |
+| [Prismhollow](prismhollow.md) | The Burglar on the Other Side of the Glass | Recover the observatory’s stolen sky piece and bring the people on both sides of the glass to a choice. |
+| [Sarazir](sarazir.md) | The Crocodile with the Sun in Its Teeth | Save the boats carried toward Deepgate Gorge and recover the missing pilot from the thieves’ wreck. |
+| [Selwick](selwick.md) | The Last Dive Below Old Hook | Rescue the living divers beneath Old Hook and recover the lost crew’s share before a buyer takes it all. |
+| [Sevenarches](sevenarches.md) | The Ferryman at the Eighth Arch | Return the houses the dead ferryman took and help two siblings choose their own shores. |
+| [Southwatch](southwatch.md) | The Song Thief of Lastlight Landing | Bring the children back from the harpy’s call and free the drowned voices sold to their households. |
+| [Stillglade](stillglade.md) | The Wood That Learned to Hunt | Save the marked child and find who has been buying the routes behind Stillglade’s guest screens. |
+| [Stormhold](stormhold.md) | The Pirate Who Stole a Storm | Recover the captive pilots and steal the weather horn before Mazhul takes the cutter. |
+| [Talaris](talaris.md) | The Theft of the Royal Flagship | Take back the bottled flagship and bring its night watch and the missing launch safely into harbor. |
+| [Thalanor](thalanor.md) | The Stag with a Door in Its Side | Heal the white stag and give the households in its orchard a choice about coming home. |
+| [Thornveil](thornveil.md) | The Night the Shadows Went to Sea | Return the stolen shadows that want to go home and reach the sail before it leaves Thornveil. |
+| [Vathrune](vathrune.md) | The Sixth Flame | Get the false flame away from the thieves and recover the offerings already taken from the pilgrims. |
+| [Veyport](veyport.md) | The Auction Below the Waterline | Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end. |
+| [Veyrhold](veyrhold.md) | The Irons That Marched at Midnight | Break Wolz’s hold on the cadets and let the willing recruits say what they want before the march. |
+| [Vhalzareth](vhalzareth.md) | Nine Minutes of Darkness | Stop the hanging market and get people off both ledges on terms they choose. |
+| [Waymeet](waymeet.md) | The Road That Walked Away | Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with. |
 
 ## Running one city
 
-Start at one opening and describe what the witness can see. Give the player time to act. If they follow a clever shortcut, take them straight to its result. Open a personal chapter when the people involved matter to the party. The other adventures can be played in any order, including after a grand adventure ends.
+Start with whichever witness the party can actually reach. Each grand adventure has four connected chapters. Allow roughly three to five sessions if the players pursue the people and choices in those chapters. Two short chapters can share an evening. Flight, a bargain, a good deduction or an early victory can close the story sooner. Use the section on an early win to see which people still need help; let the party decide whether to stay. Side adventures stand on their own.
 
-Before a fight, use the listed occupants and terrain, the linked 2014 creature sheets, the actual party, and campaign rules. State what someone can see and where they can go. A monster defending its young, a robber trying to escape and a guardian holding a doorway each fight differently. Give the player fair warning of overwhelming danger. New magical phenomena belong to their specific sites. They grant a lasting power only when an owning record expressly says so.
+At a session break, keep the party’s location, who is safe, who holds the disputed object or route, and what a rival can actually do next. Resume from those facts. Advance a threat on its stated trigger. A potential auction, procession or ship departure must have time to happen in play. Report an outcome through someone who could have witnessed it.
 
-Let the threat develop when its stated trigger actually happens. People can flee, fight back or fail without V. Carry news through someone who witnessed what occurred. Offers of money, loot, training or refuge take effect only when earned and actually given. Carry any lasting change into the existing campaign records.
+## Preparing an encounter for the attending party
+
+Revise **every consequential encounter, including side adventures**, when that party reaches the adventure. Before describing a clue that commits a creature’s identity or numbers, bring the candidate scene up to the current campaign checkpoint. Confirm who actually comes, V’s current level, and the participants’ real abilities, HP, resources, mobility and available recovery. For this campaign, use V’s level as the design level for each attending PC-built participant. Ordinary retainers do not add a PC to that calculation; their real help, if any, still matters on the battlefield.
+
+1. Choose the intended pressure from the scene. A rescue with a rising tide or hostages may already be hard. Pick appropriate 2014 creature profiles, numbers and groupings from the linked sheets or the approved bestiary. Choose how many qualifying enemies are physically present and which would actually fight together. Adjust an unintroduced group, substitute a fitting creature, or separate a stronger creature from the immediate objective. Keep any identity or presence already established in play.
+2. Compare the roster’s adjusted XP with the attending party’s 2014 thresholds, including group and party-size modifiers. Check likely first-round damage, number of turns, control effects, falling, drowning and escape routes against the real characters. If V can be removed by one failed save, consider a lesser creature, a different engagement range or a rescue objective with cover. For a strong party use a credible elite, additional known guards or opponents pursuing different objectives. Each change must make sense at the site.
+3. Before the first encounter-specific clue, retain a compact DM packet: party and design level, objective, chosen source and finite count, why these opponents are here, initial positions, hazard, warning and exit. Use actual stats and genuine rolls in play. Track the creatures already present, wounds dealt, spent abilities and positions across attempts. Surviving enemies can react to what they actually witnessed. If the party levels up or someone leaves, revise the **next unintroduced encounter**. A defeated enemy stays defeated.
+
+For example, with three attending characters at design level 3, one 2014 veteran is 700 adjusted XP, just over their 675 hard threshold. At design level 7, one gladiator and one veteran fighting together are 3,750 adjusted XP, between the same-size group’s 3,300 hard and 5,100 deadly thresholds. A submerged room or a fight on a narrow span can make either lineup much more dangerous. These are examples for an appropriate guard post, never a prescribed lineup.
+
+The existing [DM procedures](../../../campaign/continuity/rules-dm-procedures.md) and [quest design rules](../../../campaign/continuity/rules-quest-design.md) govern adjudication. A prepared reward is an offer to verify against the payer’s available means when the quest enters play. Record actual transfers and played consequences in their owning records.
 
 ## Design sources
 

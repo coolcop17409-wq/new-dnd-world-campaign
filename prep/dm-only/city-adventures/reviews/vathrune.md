@@ -2,45 +2,51 @@
 
 [The Sixth Flame](../vathrune.md) · [City map](../../../../content/city-maps/vathrune.json)
 
-Weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** Visiting delegations and permanent residents control different parts of the procession. A common wick gives false authority over the old crowd guides.
+
+**Natural session breaks.** The first guard yields to a child; a lamp rehearsal with its makers; the foundry and five converging pilgrim paths.
+
+**Shortest route.** Quenching the flame really stops the bronze. A household that lost its gift has grounds for a separate pursuit.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Five-Petal Court · Resident Civic Council · Awning Square · Compact Assembly |
-| C02 | 5 | **Geography and explorable locations.** Walk with the guardians and The votive foundry. |
-| C03 | 4 | **Grand adventure.** Take the false sixth flame away from the thieves and turn the bronze guardians out of the crowd. |
-| C04 | 5 | **Politics and competing powers.** A real pilgrim made the paper crown for her daughter. She recognizes the folds and can make a second crown to draw the swords off. Going to her means leaving the foundry open for one procession stop. Ahmika can guard the side door in the meantime. |
-| C05 | 5 | **Player agency and branching design.** The masked leader reaches Five-Petal Court and orders the bronze pilgrims into the crowd. Take the crown in single combat, let Zodan pass the sixth flame to someone who will call the guardians home, or melt the crown in the foundry while the procession holds the square clear. |
-| C06 | 4 | **NPCs and relationships.** Zodan Irkesh and Ahmika Sagal have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** Visiting delegations and permanent residents control different parts of the procession. A common wick gives false authority over the old crowd guides. |
+| C02 | 5 | **Geography and explorable locations.** Five-Petal Court · Resident Civic Council · Awning Square · Compact Assembly |
+| C03 | 4 | **Grand adventure.** Get the false flame away from the thieves and recover the offerings already taken from the pilgrims. |
+| C04 | 5 | **Politics and competing powers.** [The wick makers’ night](../vathrune.md#the-wick-makers-night) |
+| C05 | 5 | **Player agency and branching design.** Quenching the flame really stops the bronze. A household that lost its gift has grounds for a separate pursuit. |
+| C06 | 4 | **NPCs and relationships.** Zodan Irkesh, Ahmika Sagal. [Inside the foundry](../vathrune.md#inside-the-foundry) |
 | C07 | 4 | **Independent adventure portfolio.** The Sixth Lamp Bearer, The Harbor Guest, The Potter’s Handles, The Small Gods. |
-| C08 | 5 | **Encounter and dungeon design.** One animated armor and two flying swords defend the crown. The floor rings are ten feet wide. The processional statues outside obey a single simple order together and stop when the false flame is extinguished. They do not defend the foundry. |
-| C09 | 4 | **Living world and simulation.** When five real processional lamps reach the square together, the forged sixth can wake the whole rank. Ahmika can steer her own delegation out by the awnings. |
-| C10 | 4 | **Stakes, rewards, and consequences.** The visiting delegate offers 225 gp from the delegation’s escort purse to recover its people and votive gifts. Zodan’s five-cup lamp is a personal gift. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Zodan gives a five-cup lamp he made to the people who recovered the real ones. Khalida will invite the bearers to walk beside her next time. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Sixth Lamp Bearer, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** Ten-foot floor rings around the mold mark the old guides’ clearance lanes. A guide steps aside for a child. The crown’s wick is a physical object a rescuer can remove or extinguish. |
+| C09 | 4 | **Living world and simulation.** The forged flame wakes the full rank when all five real lamps gather at Five-Petal Court. Individual guides can answer the false wick sooner. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../vathrune.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../vathrune.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../vathrune.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Five-Petal Court. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Five-Petal Court.
 
-**T02 · Ignore the principal story.** Open The Sixth Lamp Bearer instead. When five real processional lamps reach the square together, the forged sixth can wake the whole rank. Ahmika can steer her own delegation out by the awnings.
+**T02 · Ignore the principal story.** Open [The Sixth Lamp Bearer](../vathrune.md#the-sixth-lamp-bearer) on its own. The forged flame wakes the full rank when all five real lamps gather at Five-Petal Court. Individual guides can answer the false wick sooner.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../vathrune.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** A real pilgrim made the paper crown for her daughter. She recognizes the folds and can make a second crown to draw the swords off. Going to her means leaving the foundry open for one procession stop. Ahmika can guard the side door in the meantime.
+**T04 · Help an unexpected party.** [The wick makers’ night](../vathrune.md#the-wick-makers-night) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** The paper-crowned leader can use these means: A forged flame and bronze votive guardians. Their setback: A new flame bearer can order the statues home.
+**T05 · Oppose someone powerful.** [Five paths through the square](../vathrune.md#five-paths-through-the-square) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Zodan gives a five-cup lamp he made to the people who recovered the real ones. Khalida will invite the bearers to walk beside her next time.
 
-**T07 · Take a shortcut.** The masked leader reaches Five-Petal Court and orders the bronze pilgrims into the crowd. Take the crown in single combat, let Zodan pass the sixth flame to someone who will call the guardians home, or melt the crown in the foundry while the procession holds the square clear.
+**T07 · Take a shortcut.** Quenching the flame really stops the bronze. A household that lost its gift has grounds for a separate pursuit.
 
-**T08 · Miss a lead.** Zodan Irkesh and Ahmika Sagal can introduce the threat independently. Follow the bronze footprints backward to the foundry or join Khalida’s procession and see which servants the armored figures obey. Tovu’s unlit lamp casts a sixth shadow whenever the paper-crowned thief is near.
+**T08 · Miss a lead.** [A bronze hand in the crowd](../vathrune.md#a-bronze-hand-in-the-crowd) supplies independent approaches; [Inside the foundry](../vathrune.md#inside-the-foundry) gives another physical entry.
 
-**T09 · Leave the city.** When five real processional lamps reach the square together, the forged sixth can wake the whole rank. Ahmika can steer her own delegation out by the awnings.
+**T09 · Leave the city.** The forged flame wakes the full rank when all five real lamps gather at Five-Petal Court. Individual guides can answer the false wick sooner.
 
-**T10 · Stay after closure.** Calling the guardians home leaves silent protectors in the votive hall. Destroying the false flame turns them back to bronze wherever they stand. The magic comes from the foundry. It neither wakes Tiamat nor opens a clan prison. Open The Small Gods independently.
+**T10 · Stay after closure.** The bronze guides stop when the false flame goes out. Rescued delegations decide where their gifts will go. The deception never required access to Tiamat’s tomb. The Small Gods can open independently.
 
-**T11 · Take an obvious approach.** Walk with the guardians leads to The votive foundry. One animated armor and two flying swords defend the crown. The floor rings are ten feet wide. The processional statues outside obey a single simple order together and stop when the false flame is extinguished. They do not defend the foundry. The decision at The false crown can also be reached early.
+**T11 · Take an obvious approach.** Putting out the forged flame immediately stops all the bronze guides. The displaced pilgrims and stolen votive gifts can still bring the party after the traders, or the wards can handle that themselves.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../vathrune.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

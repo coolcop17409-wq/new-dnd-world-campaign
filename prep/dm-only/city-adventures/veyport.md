@@ -1,46 +1,54 @@
-# Veyport — The Auction of the Stolen Tide
+# Veyport — The Auction Below the Waterline
 
-**The adventure.** Take back the bottled tide before a pirate syndicate empties the harbor’s strongrooms.
+**The adventure.** Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end.
 
 Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors. [City map](../../../content/city-maps/veyport.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Bianca Pirro.** Bianca lifts a bidding paddle at the Long Auction Hall. The auctioneer uncorks a bottle, and the entire canal outside drops by the depth of a man.
+**Bianca Pirro.** Bianca lifts a paddle at the Long Auction Hall. The auctioneer raises a silver float inside his glass gauge. A boat outside drops far enough for its masthead to pass below the gallery window.
 
-**Basko Morillon.** Basko finds a skiff balanced on the roof of Seven Shutters Hall. Its rower is still inside, with a fish flapping on her lap and no idea where the water went.
+**Basko Morillon.** Basko finds a skiff balanced on a low roof at the edge of the old salt basin. The rower points to the high-water mark on the wall. An hour ago the canal was falling and the water here rose above her head.
 
 ## Behind the trouble
 
-A canal pilot bottled the turning tide and put it up for auction. A pirate syndicate intends to buy it, strand the harbor fleet and walk into the strongrooms exposed below the waterline. No one at the auction knows the tide can be held for only one turn.
+Seven Shutters Hall and the Long Auction Hall make Veyport a place where an entire harbor can watch a bid. Twin Pump Court’s ordinary water pumps gave a canal pilot the idea for his auction trick. He fitted a private cistern with paired enchanted floats. Lifting the canal float lowers its twin and draws water into a disused salt basin. Lowering the canal float sends water back. The auction bottle is a gauge that moves the floats. It contains no tide. Mother-of-Pearl intends to use one low-water interval to empty strongrooms underneath the quays.
 
 **Mother-of-Pearl, pirate bidder.** A market name she uses in every port. She bids left-handed to hide a shaking sword hand and counts the faces aboard her family’s boat before she counts her silver.
 
 ## Chapters
 
-### Choose your bid
+### The auction floor
 
-Enter the auction as buyers or follow Nicolau along the newly dry canal bed. A glistening line joins every pool to the auction bottle. The line runs through a nursery ward where families are scrambling down from tilted houseboats.
+A lifted paddle buys a demonstration. The nearest canal drops. A real boat grounds while a different skiff, already caught in the receiving basin, rises to roof level. Bianca can take the floor and challenge the seller. Basko can lead a rescue across the tilted houseboats. Whoever checks the damp underside of the demonstration table discovers a model of two basins joined by silver floats. Snatching the gauge holds the present water level.
 
-**A personal stake.** The pirate bidder offers Bianca the fortunes aboard one grounded ship in exchange for opening a little water beneath his sledge. The ship is carrying his own family. Rescue them by rooftop instead, take the bargain, or let Basko tow a flatboat along the shallow remaining stream.
+### The basin nobody bid on
 
-### The emptied canal
+Follow the overflow behind Twin Pump Court with Solange or get aboard the rooftop skiff and let its rower retrace the lift. Families collecting boat timber in the old salt basin have been locked in by the rising water. The grandparents on the roof can name which gate faces unoccupied ground. Opening that gate gives the party somewhere to send the next rush. With the relief gate shut, the only way to drain the basin is to send water back along the pirates’ route.
 
-The pirates’ treasure boat sits in mud beside a stranded giant octopus. Its tentacles reach the hatch of the strongroom. Cross via houseboat roofs, attract the octopus to a deeper pool, or jump the pirates as they tow out the first chest.
+### The walk-in vault
 
-### Take the tide
+The pirates haul a sledge across the bed past a marooned octopus. Enter the vault from the canal floor or cross the roofs to take the chest hoist. The first chest contains sailors’ personal effects, including those from the bidder’s own family vessel. She wants the money in the other chests but will risk her escape to save her people aboard the tilted ship. Use that, take the treasure, or bring her rival bidders down to see whose goods they bought.
 
-The syndicate bidder dives onto a tow sledge with the bottle. Chase it down the canal, tip the level in the auctioneer’s demonstration model to bring water back a street at a time, or smash the bottle and let the harbor return in one roaring wall.
+On the chest hoist a sailor recognizes her father’s sea chest by the brass fin he nailed over a split. Mother-of-Pearl knows the fin too; they sailed on the same vessel. The sailor can take the chest up, or send an empty sling down for the pirate bidder’s family. Mother-of-Pearl is willing to send her thieves away from this hoist to get them aboard. The second hoist and the other chests are still within the pirates’ reach.
+
+### The return of the water
+
+At the auction table lower the canal float a little at a time for a gradual return, or hold the gauge steady while the salt basin drains through the relief gate toward the outer harbor. The real tide limits how long the dry path will stay open even if the gauge is destroyed. Catch the sledge in the last shallow reach, evacuate the receiving basin, or save the moored ships first. The result changes which wharf can host the next assembly and who dares put up a bid.
+
+**If the party gets ahead.** Buying, stealing or smashing the gauge at once stops further diversion; it does not put the water back where it was. A party that understands both basins can restore it early. Treat that as success even if the pirates take a chest while attention is elsewhere.
 
 ## Running the danger
 
-One giant octopus is trapped by the strongroom grille. The pirate bidder uses bandit captain statistics. Two bandits tow his mud sledge. The canal bed is 35 feet below the auction gallery at its lowest point. Ladders hang from moored hulls.
+The dry canal sits up to 35 feet below the auction gallery. Ladders on moored boats reach its bed. A separate relief gate on the old salt basin sends water away from the inhabited roofs.
 
-**If the party walks away.** When the tide is due to turn again, the bottle begins leaking upward. Basko takes grounded crews onto the roofs. Bianca can persuade rival bidders to clear one canal if she can show what the bottle does.
+**At play.** For a small party the stranded octopus can stay in one pool while a couple of thieves haul the sledge. For a veteran party choose a bandit captain and an appropriate escort trying to carry chests with both hands. The flood never gains speed because the party is winning. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the auctioneer raises the canal float the canal drains into the salt basin. The next real flood tide covers the pirates’ escape route. Grounded families remain in danger until the gates are set safely.
 
 ## Afterward
 
-A slow return saves most hulls but gives pirates time to flee. A sudden flood strands their treasure in a reachable rooftop pool and wrecks boats left wedged below.
+A staged return protects most hulls; an open relief gate saves the occupied basin. A chest recovered from a rooftop still belongs to whoever owned its contents before the auction.
 
 **Reward.** Nicolau commits 275 gp from his towage firm’s rescue reserve for the grounded families and a navigable canal. The strongroom’s recovered chests still have owners.
 
@@ -70,15 +78,15 @@ The secret skiff waits under the center of the floating hall. A kitchen hatch re
 
 ### The Pear Court Supper
 
-Heloise slices a pear and a living pearl rolls out calling for its mother. The oyster lies under a guarded dock. A collector is already paying cooks to search their fruit.
+Heloise cuts a pear intended for a guest at a smugglers’ dinner and finds a pearl in a little hollow under the stalk. The cook is being forced to smuggle more to a collector. Follow the fruit baskets to his table, or send a conspicuously empty pear and watch whom he accuses.
 
 ### Pump Race
 
-Gaspar and Solange enter a boat powered by a working pump. In midrace it begins drawing water from somewhere warm and red. Trace the hose into the sleeping river beast or let it spit the boat onto the bank before it wakes.
+Gaspar and Solange’s pump boat snags a length of red harbor hose during the race. The outlet runs warm because it now draws from a laundry barge’s covered boiler. The hose is about to pull that barge’s little occupied cabin off its moorings. Cut the race short or steer close enough for the crew to cast the hose loose.
 
 ### The Auctioneer’s Tongue
 
-A thief buys the auctioneer’s voice in a secret auction. Only a lunch bell can make her heard. Use it to let her name the buyer or follow her stolen voice to a dockside ransom exchange.
+At a secret supper the auctioneer pledged her voice to a rival until the next harbor meal bell. He means to use her voice to collect a ransom before then. Ring the real bell early and risk warning him, or follow the false orders to the prisoner while the auctioneer can still identify the caller’s mannerisms.
 
 ### The Boat Across the Rooftops
 

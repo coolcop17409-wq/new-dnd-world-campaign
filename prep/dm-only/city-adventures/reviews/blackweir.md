@@ -2,45 +2,51 @@
 
 [The Ship with a Hunger in Its Keel](../blackweir.md) · [City map](../../../../content/city-maps/blackweir.json)
 
-Weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** A quarry island and a shipyard share tidal access. The same construction method that hides the stolen eggs also gives the animal an approach.
+
+**Natural session breaks.** Clearing the slip; finding the ruined reef pool; reaching the first shipment on the tender.
+
+**Shortest route.** Returning one shipment accounts for only part of the clutch.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** The Great Slipway · The Basin Garden · Samples Hall · Works Hall |
-| C02 | 5 | **Geography and explorable locations.** The wet sawpit and Into the hull. |
-| C03 | 4 | **Grand adventure.** Get the stolen eggs out of the keel and clear the people trapped under the moving ship. |
-| C04 | 4 | **Politics and competing powers.** A buyer waits on a black-bottomed tender just off the yard. Zugor recognizes its stone ballast as cargo his quarry lost a month ago. At the bottom of its hold the stolen blocks slide to port every time the adult brushes the hull. Wedge the blocks to reach the buyer’s cabin, or let them shift and catch the fleeing buyer at the high rail. His tender has a live well big enough to carry the eggs safely back to open water. |
-| C05 | 5 | **Player agency and branching design.** The smuggler breaks the last chock. A half-finished ship and everyone under it start sliding toward the basin. Fight him on the tilting deck, release the eggs down the open ballast chute, or ground the hull on the empty side of the slip before the adult reaches the crowd. |
-| C06 | 4 | **NPCs and relationships.** Satara Rothak and Druzhek Urd have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** A quarry island and a shipyard share tidal access. The same construction method that hides the stolen eggs also gives the animal an approach. |
+| C02 | 5 | **Geography and explorable locations.** The Great Slipway · The Basin Garden · Samples Hall · Works Hall |
+| C03 | 4 | **Grand adventure.** Clear the moving slipway and recover both shipments stolen from the quarry nest. |
+| C04 | 4 | **Politics and competing powers.** [The cut between islands](../blackweir.md#the-cut-between-islands) |
+| C05 | 5 | **Player agency and branching design.** Returning one shipment accounts for only part of the clutch. |
+| C06 | 4 | **NPCs and relationships.** Satara Rothak, Druzhek Urd. [The buyer’s tender](../blackweir.md#the-buyers-tender) |
 | C07 | 5 | **Independent adventure portfolio.** The Reef in the Kitchen, The Mason Below the Tide, The Guest Keel, The Unlaunched Dead, The Quarry Bride. |
-| C08 | 5 | **Encounter and dungeon design.** One chuul reaches the open ribs from the water. Two smugglers stand above it on a deck pitched toward the basin. A bracing timber grants cover from one side but leaves a 15-foot scramble to the egg hatch. |
-| C09 | 4 | **Living world and simulation.** When the shipwrights remove the last shore brace, the smuggler makes his launch attempt. Druzhek evacuates the low slip as soon as he sees the claws. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Zugor puts up 240 gp from his quarry’s launch payment to save the workers under the hull. The workers owe him nothing for the rescue. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Satara offers her own bench as a place to mend gear. A launch crew that gets home will carve the party’s mark beneath its next figurehead. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Reef in the Kitchen, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** The keel ribs are open to the basin on one side; solid timber protects the landward plank. A person at the hatch can see the eggs and the dockhand but cannot reach the launch chock from there. |
+| C09 | 4 | **Living world and simulation.** If the yard starts removing shore braces, Thuzram breaks the last chock and tries to reach the buyer’s tender. Druzhek clears the low slip as soon as he sees the adult. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../blackweir.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../blackweir.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../blackweir.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at The Great Slipway. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at The Great Slipway.
 
-**T02 · Ignore the principal story.** Open The Reef in the Kitchen instead. When the shipwrights remove the last shore brace, the smuggler makes his launch attempt. Druzhek evacuates the low slip as soon as he sees the claws.
+**T02 · Ignore the principal story.** Open [The Reef in the Kitchen](../blackweir.md#the-reef-in-the-kitchen) on its own. If the yard starts removing shore braces, Thuzram breaks the last chock and tries to reach the buyer’s tender. Druzhek clears the low slip as soon as he sees the adult.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../blackweir.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** A buyer waits on a black-bottomed tender just off the yard. Zugor recognizes its stone ballast as cargo his quarry lost a month ago. At the bottom of its hold the stolen blocks slide to port every time the adult brushes the hull. Wedge the blocks to reach the buyer’s cabin, or let them shift and catch the fleeing buyer at the high rail. His tender has a live well big enough to carry the eggs safely back to open water.
+**T04 · Help an unexpected party.** [The cut between islands](../blackweir.md#the-cut-between-islands) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Thuzram can use these means: A hollow keel and the remaining chock. Their setback: An opened ballast chute lets the eggs slip away.
+**T05 · Oppose someone powerful.** [A tide to choose](../blackweir.md#a-tide-to-choose) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Satara offers her own bench as a place to mend gear. A launch crew that gets home will carve the party’s mark beneath its next figurehead.
 
-**T07 · Take a shortcut.** The smuggler breaks the last chock. A half-finished ship and everyone under it start sliding toward the basin. Fight him on the tilting deck, release the eggs down the open ballast chute, or ground the hull on the empty side of the slip before the adult reaches the crowd.
+**T07 · Take a shortcut.** Returning one shipment accounts for only part of the clutch.
 
-**T08 · Miss a lead.** Satara Rothak and Druzhek Urd can introduce the threat independently. Follow the smell of brine up the dry slip, or get Shau to show where the ship cook heard scratching below an empty stove. Pebbled eggshell and tar mark the seams of a hidden door.
+**T08 · Miss a lead.** [Under the launched hull](../blackweir.md#under-the-launched-hull) supplies independent approaches; [The buyer’s tender](../blackweir.md#the-buyers-tender) gives another physical entry.
 
-**T09 · Leave the city.** When the shipwrights remove the last shore brace, the smuggler makes his launch attempt. Druzhek evacuates the low slip as soon as he sees the claws.
+**T09 · Leave the city.** If the yard starts removing shore braces, Thuzram breaks the last chock and tries to reach the buyer’s tender. Druzhek clears the low slip as soon as he sees the adult.
 
-**T10 · Stay after closure.** A clutch returned to open water draws the adult away. Keeping it for sale brings the buyer to the yard. Grounding the ship can save everyone on the quay while costing its builder a season. Open The Quarry Bride independently.
+**T10 · Stay after closure.** Returning both shipments through a flooded passage draws the adult toward the quarry. Taking the buyer’s tender ends his trade here. A grounded hull may still cost its builder a season. The Quarry Bride can open independently.
 
-**T11 · Take an obvious approach.** The wet sawpit leads to Into the hull. One chuul reaches the open ribs from the water. Two smugglers stand above it on a deck pitched toward the basin. A bracing timber grants cover from one side but leaves a 15-foot scramble to the egg hatch. The decision at Launch night can also be reached early.
+**T11 · Take an obvious approach.** Handing over the keel’s eggs can end the attack at the slip. The earlier shipment and damaged nursery still exist. If both shipments are recovered early, deliver them directly and let the quarry households decide what to do with the exposed nest.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../blackweir.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

@@ -2,45 +2,51 @@
 
 [An Encore for the Dead](../caer-veylan.md) · [City map](../../../../content/city-maps/caer-veylan.json)
 
-Weighted desk score **88.8/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **88.8/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** The garrison’s dismissal completes the arcade company’s overture. Which troupe and which soldiers participate determines who can open or close the theater.
+
+**Natural session breaks.** Rescuing the front row; winning the rival singer or learning the garrison part; reaching the backstage captives.
+
+**Shortest route.** Silence the music and no one new goes below. Captives who went through the wings stay there.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 4 | **City identity and worldbuilding.** Artisan and performance arcade · The Copper Hearth · Garrison parade ground · The Cloth Loft |
-| C02 | 5 | **Geography and explorable locations.** Follow the applause and Backstage. |
-| C03 | 5 | **Grand adventure.** Bring the stolen audience back before the ghost can sing his encore to the city. |
-| C04 | 4 | **Politics and competing powers.** A captive actor knows the duet but once stole it from a living rival. The rival sings at the Copper Hearth. Win her help in an improvised singing match, or bring the two together backstage as the dead audience begins to clap. She chooses whose name the company puts on the revival. |
-| C05 | 5 | **Player agency and branching design.** The impresario enters in a coat of empty sleeves. Finish his duet and give the audience a final bow, fight his animated costumes while Otto leads the captives up, or pull the painted sky down over the pit and silence the orchestra. Benedict would rather lose the theater than the people inside. |
-| C06 | 4 | **NPCs and relationships.** Isadora Ravel and Otto Ferrant have independent openings. See People to play and the personal stake. |
+| C01 | 4 | **City identity and worldbuilding.** The garrison’s dismissal completes the arcade company’s overture. Which troupe and which soldiers participate determines who can open or close the theater. |
+| C02 | 5 | **Geography and explorable locations.** Artisan and performance arcade · The Copper Hearth · Garrison parade ground · The Cloth Loft |
+| C03 | 5 | **Grand adventure.** Recover the missing spectators and discover the ending that can close Tippet’s theater. |
+| C04 | 4 | **Politics and competing powers.** [Find the other half](../caer-veylan.md#find-the-other-half) |
+| C05 | 5 | **Player agency and branching design.** Silence the music and no one new goes below. Captives who went through the wings stay there. |
+| C06 | 4 | **NPCs and relationships.** Isadora Ravel, Otto Ferrant. [Spend a night backstage](../caer-veylan.md#spend-a-night-backstage) |
 | C07 | 4 | **Independent adventure portfolio.** The Three Axles, The Last Mask, The Mile of Ribbon, The Tin Soldier. |
-| C08 | 5 | **Encounter and dungeon design.** Two empty costumes use animated armor. They guard a 30-foot orchestra pit crossed by two narrow planks. The dead impresario directs from behind the painted sky. His score survives only while the scenery stands. |
-| C09 | 4 | **Living world and simulation.** Once the encore is sung outdoors, a second audience starts walking toward the stage. Isadora stops singing if she sees someone vanish. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Benedict offers the 120 gp already held for an encore to anyone who gets the company and its audience out alive. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Isadora offers a guest a verse and a place in her next chorus. Otto lends his spare instrument for rehearsals. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Three Axles, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** Two narrow planks cross a 30-foot orchestra pit. The painted sky conceals the prompter’s passage. A person above the stage can change where the scenery leads by shifting the matching flat. |
+| C09 | 4 | **Living world and simulation.** If the company repeats the finale when the garrison answers, the seats above the buried theater turn again. Isadora can cancel a company performance once she sees the trap. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../caer-veylan.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../caer-veylan.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../caer-veylan.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Artisan and performance arcade. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Artisan and performance arcade.
 
-**T02 · Ignore the principal story.** Open The Three Axles instead. Once the encore is sung outdoors, a second audience starts walking toward the stage. Isadora stops singing if she sees someone vanish.
+**T02 · Ignore the principal story.** Open [The Three Axles](../caer-veylan.md#the-three-axles) on its own. If the company repeats the finale when the garrison answers, the seats above the buried theater turn again. Isadora can cancel a company performance once she sees the trap.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../caer-veylan.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** A captive actor knows the duet but once stole it from a living rival. The rival sings at the Copper Hearth. Win her help in an improvised singing match, or bring the two together backstage as the dead audience begins to clap. She chooses whose name the company puts on the revival.
+**T04 · Help an unexpected party.** [Find the other half](../caer-veylan.md#find-the-other-half) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Master Tippet can use these means: The encore reaches anyone who hears it. Their setback: An audience allowed to take its final bow can walk out.
+**T05 · Oppose someone powerful.** [Give the dead their ending](../caer-veylan.md#give-the-dead-their-ending) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Isadora offers a guest a verse and a place in her next chorus. Otto lends his spare instrument for rehearsals.
 
-**T07 · Take a shortcut.** The impresario enters in a coat of empty sleeves. Finish his duet and give the audience a final bow, fight his animated costumes while Otto leads the captives up, or pull the painted sky down over the pit and silence the orchestra. Benedict would rather lose the theater than the people inside.
+**T07 · Take a shortcut.** Silence the music and no one new goes below. Captives who went through the wings stay there.
 
-**T08 · Miss a lead.** Isadora Ravel and Otto Ferrant can introduce the threat independently. Lift a sprung trap in the arcade or sing back the missing measure behind the Copper Hearth. Both open on a dusty theater under the stage. The audience is warm to the touch but cannot rise while the overture plays.
+**T08 · Miss a lead.** [Catch the missing audience](../caer-veylan.md#catch-the-missing-audience) supplies independent approaches; [Spend a night backstage](../caer-veylan.md#spend-a-night-backstage) gives another physical entry.
 
-**T09 · Leave the city.** Once the encore is sung outdoors, a second audience starts walking toward the stage. Isadora stops singing if she sees someone vanish.
+**T09 · Leave the city.** If the company repeats the finale when the garrison answers, the seats above the buried theater turn again. Isadora can cancel a company performance once she sees the trap.
 
-**T10 · Stay after closure.** A completed last performance lays the impresario to rest. Burning his scenery frees the audience but costs the company its home. One rescued spectator remembers a song the living company can perform as its own. Open The Tin Soldier independently.
+**T10 · Stay after closure.** A final bow lays Tippet to rest. Destroying the stage stops the show and costs the company its home. The surviving performers decide whose verse to sing at their next opening. The Tin Soldier can open independently.
 
-**T11 · Take an obvious approach.** Follow the applause leads to Backstage. Two empty costumes use animated armor. They guard a 30-foot orchestra pit crossed by two narrow planks. The dead impresario directs from behind the painted sky. His score survives only while the scenery stands. The decision at The curtain call can also be reached early.
+**T11 · Take an obvious approach.** Silencing the band at once prevents new disappearances. Recovering the people already behind the scenery still takes a descent. A troupe that knows the answer can finish the duet on its first visit to the theater.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../caer-veylan.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

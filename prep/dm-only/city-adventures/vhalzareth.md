@@ -1,6 +1,6 @@
 # Vhalzareth — Nine Minutes of Darkness
 
-**The adventure.** Stop the sale on the hanging platform and give the captives a way off the ledge.
+**The adventure.** Stop the hanging market and get people off both ledges on terms they choose.
 
 Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. [City map](../../../content/city-maps/vhalzareth.json) · [Regional lore](../../../world/politics/elves-underdark.md) · [Other adventures](#other-adventures)
 
@@ -12,35 +12,43 @@ Vhalzareth is the underground capital of a drow state beneath southeastern Namar
 
 ## Behind the trouble
 
-An assignment broker discovered a cloaker colony beneath the Lantern Exchange. His buyers use the creatures as living blackout curtains to move enslaved people unseen. Tonight the largest cloaker has torn free. It hunts by the sound of the gang’s recognition signal.
+In Vhalzareth, people working the lower water outlets use taps on stone to distinguish shifts in the dark. Xadros counterfeits that signal to move enslaved workers across a gap between two ledges. A shutter crew extinguishes the lamps for the journey. Cloakers started hunting the false signal because they could reliably find prey underneath it. The broker uses the darkness. He cannot command what lives in it.
 
 ## Chapters
 
-### The descent
+### Nine minutes
 
-Silune teaches the wrong half of the signal as a decoy. Vesper can hide a descent through the kitchens. On the Lower Measuring Walk a survivor has scratched the shapes of the dripping stone teeth she passed while blindfolded. They point to the buyers’ ledge.
+Vesper times the blackout with the kitchen’s three-minute sandglass. It runs out three times before the last lamp comes back. Silune hears a wrong interval in a familiar work signal. Follow the moving dark line along the Lower Measuring Walk, or answer the workers through the water rail. A blindfolded survivor identifies an outlet by cold spray and a split lip of stone she touched. She can place the near platform, not the buyer who stood out of her reach.
 
-**A personal stake.** One captive knows how to release the other platforms but has a sister on another buyer’s ledge. Help her across the chain, find a second climber or let her choose which rescue comes first. Vesper offers shelter without asking either sister to name their contacts.
+### The receiving cage
 
-### The hanging market
+At Lantern Exchange buyers have paid for private light while the lower outlets go dark. Pose as a lamp runner, or let a consenting seller show where Xadros buys shutters. A worker on the upper ledge will open the receiving cage if her sister below can decide whether to join her. Establish a return route through the kitchens or the balance shaft before asking her to risk becoming the only witness.
 
-Captives stand on a slung platform over a black cleft. Xadros knows the buyers and can be pressured into calling them away from the winch. Approach from the lantern chain to reach the platform first, or climb the balance shaft to take the winch.
+The woman at the receiving cage lowers a cup on a thread. Her sister used to tap a tune on its rim to soothe her during blackouts. Let them finish the tune together before the guard comes back. One sister wants to go up, the other wants to guide people down. If the party gives each control of her own end of the line, the signal can mark a safe crossing in either direction.
 
-### Lights out
+### Ride the platform
 
-The loose cloaker drops on the person giving the signal. Fight beneath the buyers’ lamps, send the signal from an empty platform, or let it scatter the gang while the captives choose their own escape path. Cutting the platform loose lowers it to another inhabited ledge, not to freedom by itself.
+Get aboard the sale platform during the next real shift change or take the winch from behind. A loose cloaker follows the buyer’s answer signal. Send the signal down an empty rail, raise the shutter over the platform, or engage the creature while the workers change levels. Dropping the platform one tier lands it in an inhabited district where another seller can claim the captives. Silune can describe who actually lives there.
+
+### Break the route
+
+Xadros’s buyers plan to meet those arriving on the upper ledge. Lay a trap at the delivery, help families slip away by several routes, or take the lift apart in front of the buyers. Vesper will provide one night’s shelter; she will not disclose another family’s refuge to make pursuit easier. Saving a particular person, destroying this means of sale and revealing an organizer are different victories in a city that still practices slavery.
+
+**If the party gets ahead.** Killing or capturing Xadros stops him issuing orders. The captives on either ledge still need to know whom to trust. Magic that moves everyone safely is an earned escape, and the survivors choose where the route ends.
 
 ## Running the danger
 
-One loose cloaker roosts above a suspended platform 30 feet below the buyers. Two guards hold the winch. A balance shaft reaches the lower ledge. Buyers can hear the recognition signal from the platform but cannot see along the shaft.
+The buyers stand 30 feet above the hanging platform. A balance shaft reaches the inhabited lower ledge. Taps carry through the stone rail around a bend that blocks direct sight.
 
-**If the party walks away.** When the last public lamp gutters, the buyers start winding up the platform. Vesper hides people who reach the kitchen but will not reveal another household’s refuge.
+**At play.** For a smaller party use guards at the winch and telegraph the cloaker from beyond the rail; darkness and falls are already serious threats. A prepared veteran group might face a cloaker on the upper approach. Choose who can see each signal before the lamps go down. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the shutter crew darkens the last lamp and the buyers answer, the winch starts. A false answer may draw the loose cloaker to an empty rail.
 
 ## Afterward
 
-Rescuing the captives ends this sale. Seizing the winch and exposing the buyers makes this route unusable. People who get out choose where to go and what, if anything, to tell Silune.
+A disabled lift ends this route. It does not end slavery throughout the city. People who escape can protect their own names, contacts and destinations.
 
-**Reward.** Two buyers place 260 gp in a tray before the sale. The captives can use it to fund their escape and offer up to 100 gp to guides who agree before the descent.
+**Reward.** Two buyers bring 260 gp to the sale. If escapees recover it they can use it for passage and supplies, and may choose to offer their guides a share. Nobody can promise coin from a tray they do not control.
 
 Vesper offers food and one night’s hiding. A willing escapee can teach a route across the dark that the brokers have never owned.
 
@@ -62,7 +70,7 @@ Vesper keeps a tabletop garden made of chipped bowls. Guests name a ledge after 
 
 ### The Feast of Unowned Names
 
-At a clandestine kitchen supper a diner’s name vanishes from everyone’s tongue. A grell above the vent has been dragging away anyone who gets up to search. Change the lamps to reveal its shadow or cross the roof above it.
+A diner gets up for a second bowl at a private kitchen supper and never returns. Vesper counts the bowls without calling out names that might identify fugitive guests. A grell above the vent has learned to hunt the one dark stretch of passage. Change the lamps to find its feeding ledge, or cross the chimney from above.
 
 One grell reaches down through the kitchen vent. Its feeding ledge connects to the market by an outer chimney. A lamp on the floor reveals dangling tentacles before anyone steps beneath. A survivor can guide rescuers along the quieter chimney route.
 
@@ -72,7 +80,7 @@ A cook’s cup tastes of peaches in a city where none grow. A hidden spring lead
 
 ### Market Without Lamps
 
-A smuggler sells a minute of perfect darkness and uses it to steal a child’s glowing glass eye. Walk the market by touch to find him or turn all the other eyes toward the one light still moving.
+A thief buys a minute of darkness from the lamp tenders and steals a child’s glowing glass eye, a removable piece her mother made. She can describe the pickpocket by the smell of his mushroom oil. Track him across the dark market, or shutter the last lamps and watch for the eye’s faint glow in his coat.
 
 ### The Buyer Who Heard Nothing
 

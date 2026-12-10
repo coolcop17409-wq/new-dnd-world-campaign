@@ -1,6 +1,6 @@
 # Caereth — The Riders at the Empty Funeral
 
-**The adventure.** Break the dead cavalry’s muster and bring its living riders back from under the stands.
+**The adventure.** Return the veterans carried down the muster road and stop the dead captain calling new riders.
 
 Caereth is the fortified inland capital of Crownsunder. [City map](../../../content/city-maps/caereth.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
@@ -8,39 +8,47 @@ Caereth is the fortified inland capital of Crownsunder. [City map](../../../cont
 
 **Godfrey Larkham.** Godfrey’s old standard snaps straight indoors. Outside the Long Vigil Chapel, a rider in empty armor takes a living veteran up behind him.
 
-**Cecily Firth.** Cecily finds hoofprints on the hospice ceiling. A patient points to the bed beside hers. A moment ago her brother was asleep in it.
+**Cecily Firth.** Cecily finds muddy hoofprints across the hospice floor. Her patient points to the empty bed beside hers. Her brother went when he heard the retreat call, still wearing his nightshirt.
 
 ## Behind the trouble
 
-A tomb robber stole the spurs from a dead cavalry captain. At the sound of his horn, funeral armor carries living riders into the barrow to replace the captain’s missing escort. The robber plans to sell the spurs during the royal vigil.
+At a Crownsunder vigil each family chooses who may stand beside its woven memorial band. Piers Whalley stole the captain’s cavalry spurs and used a muster horn to put on a private spectacle for a buyer. The buried escort answered. At each retreat call it takes a rider for every band Piers hung on an empty saddle. Removing a band releases its rider, but someone must reach that saddle.
 
 **Piers Whalley, tomb robber.** He whistles to the dead mounts as if they were stable ponies. A dying man once paid him to return the spurs. He could never resist seeing what they did.
 
 ## Chapters
 
-### Ride the trail
+### Ride with the first veteran
 
-Follow the iron hoofprints down the Mercy Steps, or take a rider’s offered stirrup. The first route reaches the old stables. The second brings a hero straight into the prisoners’ circle beneath Old Muster Hall.
+Follow the iron prints from Mercy Steps Hospice, or let a horse carry a volunteer through the arch beneath Old Muster Hall. The first veteran is lashed to an empty saddle by his own memorial band. He can tell Godfrey which other hands wove it. Release him here, or stay mounted to discover where the rest have been taken.
 
-**A personal stake.** Godfrey recognizes the captain as the man who once left his unit behind. He will ride the standard down into the earth but refuses to salute. Let the veterans confront their captain, borrow the standard with Godfrey’s blessing, or ride beneath a plain cloth and see who follows.
+### The remount call
 
-### Under the stands
+Veterans of the losing side eat behind Long Vigil Chapel rather than attend the official feast. Piers took their bands too. They can identify the riderless horses by their old remount calls. Earn their trust by returning a band without asking its maker to salute the crown. Alternatively, enter the Cavalry Exercise Yard during a practice ride and catch the young groom who carried Piers’s spurs. One spur is already with a buyer.
 
-Honora knows which parade arch was built over the tomb. Between its stone gates, empty suits stand beside saddles holding frightened veterans. The horn wakes whichever suit faces it. Turn them to the wall, or fight across the sand to the stairs.
+Behind the chapel one veteran still knows the whistle that made her old mare back three paces. She offers to demonstrate with a riderless mount. If the party clears the stable behind it first, the dead horse backs neatly inside and she can untie a memorial band without raising a blade. A crown veteran watching recognizes *his own* stitch in the cloth. Let him ask her how it came to be there.
 
-### The captain’s ride
+### The buyer’s ride
 
-The robber runs into a funeral procession wearing one spur. The captain’s empty armor rides after him. Return both spurs, unhorse the armor while the captives flee, or lead the riders back through the tomb arch with Godfrey’s standard.
+The buyer intends to try the spur on a living mount at dawn. Take part in the ride, steal the spur from the saddler, or let a veteran challenge the buyer in the empty ring. If the trial proceeds, the captain takes the horse down the old muster road. Pursuing him from above reveals a second approach to the barrow and the missing veterans preparing for their own last charge.
+
+### The last retreat
+
+Under the old stands the captain forms up with the saddle bands and the other spur. Return both spurs to his mount, release each rider under cover of Godfrey’s standard, or face the captain on the sand. The escort parts for a standard willingly carried by one of its former enemies. A plain cloth can lead the living out if the party prefers to leave the dead alone.
+
+**If the party gets ahead.** If the party finds both spurs early, the charge ends there. The separated families can recover their veterans and their bands without reenacting either army’s version of the war.
 
 ## Running the danger
 
-Two animated armors stand on opposite sides of the tomb arch, 20 feet apart. An unmounted suit on a wooden horse blocks the lower stair. The horn wakes one suit at a time. The lead rider is animated armor astride a spectral mount that carries it along the parade route.
+Two saddles face each other across a 20-foot tomb arch. An empty suit turns toward a horn it can hear. The veterans’ woven bands can be unfastened from behind the saddles, out of the direct line of a charge.
 
-**If the party walks away.** When the real vigil musicians sound retreat, every marked veteran still under the roof mounts up. Cecily takes those she can reach out to the garden first.
+**At play.** For a less experienced party make a single suit of animated armor hold the arch while other riders carry captives away. A seasoned mounted party can face several awakened suits across the ring. Determine which suits the horn can reach before the charge begins. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** At retreat, each empty saddle with a stolen vigil band takes a living rider. Cecily moves patients away from the road once she witnesses the first abduction.
 
 ## Afterward
 
-Restored spurs end the muster. Breaking the horn frees tonight’s prisoners but leaves the empty riders on their old parade ground. Honora can give living veterans a place of honor at the next vigil.
+The two spurs returned to their owner end the muster. Families recovered through the bands can go home earlier. Veterans on either side decide which standards they will stand under.
 
 **Reward.** Honora offers 220 gp from the vigil’s hired escort purse for getting the missing veterans home. Taking the tomb robber is a separate choice.
 
@@ -74,11 +82,11 @@ Winifred recognizes a coffin passing Mercy Steps as her husband’s. Inside is a
 
 ### The Last Dispatch
 
-Ursula’s retired mount bolts the moment it smells a scorched saddle. It knows where a missing rider fell. Follow without frightening it or face the pack gathering at the mouth of the old chalk pit.
+Ursula’s retired mount recognizes the smell of a saddle blanket brought down from a chalk pit. Its old partner, a missing dispatch rider, lies injured beneath the bank. Follow the horse without spooking it, or ask Ursula where the two used to shelter and reach the rider before the circling scavengers.
 
 ### The Painted Queen
 
-A royal portrait steps off a supper plate and begs to finish her meal before the painted dogs catch her. Move her through neighboring plates to safety, or turn a platter into a shield and enter the chase.
+A painter sealed a miniature of a queen on a set of supper plates. At dessert the painted hunt breaks through its gold border. The queen can step between two plates only when their edges touch. Build her a way off the table with the clean crockery or enter the painted hall to hold its door against the hounds.
 
 ### The Mounted Lantern
 

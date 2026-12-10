@@ -1,8 +1,8 @@
 # City adventure editorial worksheets
 
-Desk review of the rewritten adventures using the [adopted rubric](../../../../campaign/continuity/city-adventure-rubric.md). Ratings reflect the written preparation and linked city maps. A session-specific encounter still requires the actual party, creature sheets, starting positions and campaign rules.
+Desk review of the rewritten adventures using the [adopted rubric](../../../../campaign/continuity/city-adventure-rubric.md). Each worksheet traces the city-specific cause, natural session breaks and fastest credible resolution. Numeric ratings are carried forward from the preceding edition. The new playability review is qualitative. The three-to-five-session estimate is a planning range. A session-specific encounter still requires the actual party, creature sheets, starting positions and campaign rules.
 
-| City | Desk score | Worksheet |
+| City | Prior desk score | Worksheet |
 |---|---:|---|
 | [Allhaven](../allhaven.md) | 90.4 | [Evidence](allhaven.md) |
 | [Ashcrown](../ashcrown.md) | 90.8 | [Evidence](ashcrown.md) |

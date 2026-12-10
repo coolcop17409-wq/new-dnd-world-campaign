@@ -2,45 +2,51 @@
 
 [The Riders at the Empty Funeral](../caereth.md) · [City map](../../../../content/city-maps/caereth.json)
 
-Weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** Crownsunder families choose who stands with their vigil bands. Honoring veterans from opposing sides changes whom a rescuer can ride beside.
+
+**Natural session breaks.** One veteran returned; a supper with the uninvited veterans; the buyer’s dawn ride.
+
+**Shortest route.** Each recovered band releases its own rider. The spurs settle the larger muster.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Long Vigil Chapel · Mercy Steps Hospice · Old Muster Hall · Outer Royal Receiving Courtyard |
-| C02 | 5 | **Geography and explorable locations.** Ride the trail and Under the stands. |
-| C03 | 4 | **Grand adventure.** Break the dead cavalry’s muster and bring its living riders back from under the stands. |
-| C04 | 4 | **Politics and competing powers.** Godfrey recognizes the captain as the man who once left his unit behind. He will ride the standard down into the earth but refuses to salute. Let the veterans confront their captain, borrow the standard with Godfrey’s blessing, or ride beneath a plain cloth and see who follows. |
-| C05 | 5 | **Player agency and branching design.** The robber runs into a funeral procession wearing one spur. The captain’s empty armor rides after him. Return both spurs, unhorse the armor while the captives flee, or lead the riders back through the tomb arch with Godfrey’s standard. |
-| C06 | 4 | **NPCs and relationships.** Godfrey Larkham and Cecily Firth have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** Crownsunder families choose who stands with their vigil bands. Honoring veterans from opposing sides changes whom a rescuer can ride beside. |
+| C02 | 5 | **Geography and explorable locations.** Long Vigil Chapel · Mercy Steps Hospice · Old Muster Hall · Outer Royal Receiving Courtyard |
+| C03 | 4 | **Grand adventure.** Return the veterans carried down the muster road and stop the dead captain calling new riders. |
+| C04 | 4 | **Politics and competing powers.** [The remount call](../caereth.md#the-remount-call) |
+| C05 | 5 | **Player agency and branching design.** Each recovered band releases its own rider. The spurs settle the larger muster. |
+| C06 | 4 | **NPCs and relationships.** Godfrey Larkham, Cecily Firth. [The buyer’s ride](../caereth.md#the-buyers-ride) |
 | C07 | 4 | **Independent adventure portfolio.** Two Shadows in One Helm, The Bridal Cart, The Last Dispatch, The Painted Queen, The Mounted Lantern. |
-| C08 | 5 | **Encounter and dungeon design.** Two animated armors stand on opposite sides of the tomb arch, 20 feet apart. An unmounted suit on a wooden horse blocks the lower stair. The horn wakes one suit at a time. The lead rider is animated armor astride a spectral mount that carries it along the parade route. |
-| C09 | 5 | **Living world and simulation.** When the real vigil musicians sound retreat, every marked veteran still under the roof mounts up. Cecily takes those she can reach out to the garden first. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Honora offers 220 gp from the vigil’s hired escort purse for getting the missing veterans home. Taking the tomb robber is a separate choice. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Godfrey offers his stitched standard cover to the person who brought the riders home. The hospice garden becomes a meeting place for survivors. |
-| C12 | 4 | **DM execution readiness.** Running the danger, Two Shadows in One Helm, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** Two saddles face each other across a 20-foot tomb arch. An empty suit turns toward a horn it can hear. The veterans’ woven bands can be unfastened from behind the saddles, out of the direct line of a charge. |
+| C09 | 5 | **Living world and simulation.** At retreat, each empty saddle with a stolen vigil band takes a living rider. Cecily moves patients away from the road once she witnesses the first abduction. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../caereth.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../caereth.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../caereth.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Long Vigil Chapel. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Long Vigil Chapel.
 
-**T02 · Ignore the principal story.** Open Two Shadows in One Helm instead. When the real vigil musicians sound retreat, every marked veteran still under the roof mounts up. Cecily takes those she can reach out to the garden first.
+**T02 · Ignore the principal story.** Open [Two Shadows in One Helm](../caereth.md#two-shadows-in-one-helm) on its own. At retreat, each empty saddle with a stolen vigil band takes a living rider. Cecily moves patients away from the road once she witnesses the first abduction.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../caereth.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** Godfrey recognizes the captain as the man who once left his unit behind. He will ride the standard down into the earth but refuses to salute. Let the veterans confront their captain, borrow the standard with Godfrey’s blessing, or ride beneath a plain cloth and see who follows.
+**T04 · Help an unexpected party.** [The remount call](../caereth.md#the-remount-call) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Piers Whalley can use these means: Both spurs and the cavalry horn. Their setback: Returning the spurs ends the riders’ hunt.
+**T05 · Oppose someone powerful.** [The last retreat](../caereth.md#the-last-retreat) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Godfrey offers his stitched standard cover to the person who brought the riders home. The hospice garden becomes a meeting place for survivors.
 
-**T07 · Take a shortcut.** The robber runs into a funeral procession wearing one spur. The captain’s empty armor rides after him. Return both spurs, unhorse the armor while the captives flee, or lead the riders back through the tomb arch with Godfrey’s standard.
+**T07 · Take a shortcut.** Each recovered band releases its own rider. The spurs settle the larger muster.
 
-**T08 · Miss a lead.** Godfrey Larkham and Cecily Firth can introduce the threat independently. Follow the iron hoofprints down the Mercy Steps, or take a rider’s offered stirrup. The first route reaches the old stables. The second brings a hero straight into the prisoners’ circle beneath Old Muster Hall.
+**T08 · Miss a lead.** [Ride with the first veteran](../caereth.md#ride-with-the-first-veteran) supplies independent approaches; [The buyer’s ride](../caereth.md#the-buyers-ride) gives another physical entry.
 
-**T09 · Leave the city.** When the real vigil musicians sound retreat, every marked veteran still under the roof mounts up. Cecily takes those she can reach out to the garden first.
+**T09 · Leave the city.** At retreat, each empty saddle with a stolen vigil band takes a living rider. Cecily moves patients away from the road once she witnesses the first abduction.
 
-**T10 · Stay after closure.** Restored spurs end the muster. Breaking the horn frees tonight’s prisoners but leaves the empty riders on their old parade ground. Honora can give living veterans a place of honor at the next vigil. Open The Mounted Lantern independently.
+**T10 · Stay after closure.** The two spurs returned to their owner end the muster. Families recovered through the bands can go home earlier. Veterans on either side decide which standards they will stand under. The Mounted Lantern can open independently.
 
-**T11 · Take an obvious approach.** Ride the trail leads to Under the stands. Two animated armors stand on opposite sides of the tomb arch, 20 feet apart. An unmounted suit on a wooden horse blocks the lower stair. The horn wakes one suit at a time. The lead rider is animated armor astride a spectral mount that carries it along the parade route. The decision at The captain’s ride can also be reached early.
+**T11 · Take an obvious approach.** If the party finds both spurs early, the charge ends there. The separated families can recover their veterans and their bands without reenacting either army’s version of the war.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../caereth.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

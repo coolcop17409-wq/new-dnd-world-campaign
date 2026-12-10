@@ -2,45 +2,51 @@
 
 [The Lighthouse That Ate the Dawn](../dawnrest.md) · [City map](../../../../content/city-maps/dawnrest.json)
 
-Weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** One light serves two communities: people sitting at dawn with Lastlight’s sick and crews making a dangerous landfall. Darkening it helps one and endangers the other.
+
+**Natural session breaks.** The patient sees the cutter; the second shard opens a route on board; the choice between two ships coming home.
+
+**Shortest route.** Shading the tower pauses the exchange. The crew does not escape from the glass on its own.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Garden of First Light · First Meal Hall · Glaziers’ Yards · Harbor Light |
-| C02 | 5 | **Geography and explorable locations.** A sunken morning and Board the light. |
-| C03 | 5 | **Grand adventure.** Get the crew out of the lighthouse lens and stop the sunrise from burning the harbor. |
-| C04 | 4 | **Politics and competing powers.** The lightkeeper’s son is one of the missing sailors. His father will turn off the tower light to hold the way open for him, even with a real ship approaching the headland. Recruit the sunrise singers to guide that ship from the gardens, or go aboard it before entering the glass. |
-| C05 | 5 | **Player agency and branching design.** Turn the sliver while holding off the elemental, carry it down the tower to the open sea, or smash the lens once the cutter is clear. Antonia can keep the survivors walking toward the sound of a human voice. |
-| C06 | 4 | **NPCs and relationships.** Esther Bellamy and Abelard Minot have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** One light serves two communities: people sitting at dawn with Lastlight’s sick and crews making a dangerous landfall. Darkening it helps one and endangers the other. |
+| C02 | 5 | **Geography and explorable locations.** Garden of First Light · First Meal Hall · Glaziers’ Yards · Harbor Light |
+| C03 | 5 | **Grand adventure.** Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore. |
+| C04 | 4 | **Politics and competing powers.** [Find the piece of the wreck](../dawnrest.md#find-the-piece-of-the-wreck) |
+| C05 | 5 | **Player agency and branching design.** Shading the tower pauses the exchange. The crew does not escape from the glass on its own. |
+| C06 | 4 | **NPCs and relationships.** Esther Bellamy, Abelard Minot. [Aboard the lost morning](../dawnrest.md#aboard-the-lost-morning) |
 | C07 | 4 | **Independent adventure portfolio.** The Lightkeeper’s Breakfast, The Ship Full of Salt, Night Procession, The Glass Bird, Before the Bells. |
-| C08 | 5 | **Encounter and dungeon design.** One fire elemental is confined to the cutter until the glass cracks. The foredeck is 40 feet long. The mast shades one five-foot strip. A rescuer can climb down the lee side into the painted sea and climb back aboard at the stern. |
-| C09 | 4 | **Living world and simulation.** Each clear sunrise the installed sliver takes another band of light. Esther moves sleepers out of its path. A cloudy dawn gives the trapped crew a reprieve. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Abelard risks 250 gp from his lens workshop’s repair chest for the crew and a safe harbor light. Saving the crew alone earns half. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Abelard lends his optical testing kit to the rescuer he trusts. The rescued crew keeps an empty seat at its first breakfast ashore. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Lightkeeper’s Breakfast, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** On the cutter, 40 feet of deck separate the bow rope from the stern lantern. The mast shades a narrow strip. The hospice shutter controls the incoming beam; it cannot turn the cutter’s helm. |
+| C09 | 4 | **Living world and simulation.** At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../dawnrest.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../dawnrest.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../dawnrest.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Garden of First Light. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Garden of First Light.
 
-**T02 · Ignore the principal story.** Open The Lightkeeper’s Breakfast instead. Each clear sunrise the installed sliver takes another band of light. Esther moves sleepers out of its path. A cloudy dawn gives the trapped crew a reprieve.
+**T02 · Ignore the principal story.** Open [The Lightkeeper’s Breakfast](../dawnrest.md#the-lightkeepers-breakfast) on its own. At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../dawnrest.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** The lightkeeper’s son is one of the missing sailors. His father will turn off the tower light to hold the way open for him, even with a real ship approaching the headland. Recruit the sunrise singers to guide that ship from the gardens, or go aboard it before entering the glass.
+**T04 · Help an unexpected party.** [Find the piece of the wreck](../dawnrest.md#find-the-piece-of-the-wreck) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** The lightkeeper can use these means: He can shade the real harbor lamp. Their setback: A dark tower leaves a real ship without its harbor bearing.
+**T05 · Oppose someone powerful.** [Two landfalls](../dawnrest.md#two-landfalls) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Abelard lends his optical testing kit to the rescuer he trusts. The rescued crew keeps an empty seat at its first breakfast ashore.
 
-**T07 · Take a shortcut.** Turn the sliver while holding off the elemental, carry it down the tower to the open sea, or smash the lens once the cutter is clear. Antonia can keep the survivors walking toward the sound of a human voice.
+**T07 · Take a shortcut.** Shading the tower pauses the exchange. The crew does not escape from the glass on its own.
 
-**T08 · Miss a lead.** Esther Bellamy and Abelard Minot can introduce the threat independently. Follow the moving band of night through the Garden of First Light, or sail to the tower along the one bright lane on the water. A message tapped against the lens warns that the cutter’s last plank is starting to burn.
+**T08 · Miss a lead.** [The missing strip of harbor](../dawnrest.md#the-missing-strip-of-harbor) supplies independent approaches; [Aboard the lost morning](../dawnrest.md#aboard-the-lost-morning) gives another physical entry.
 
-**T09 · Leave the city.** Each clear sunrise the installed sliver takes another band of light. Esther moves sleepers out of its path. A cloudy dawn gives the trapped crew a reprieve.
+**T09 · Leave the city.** At an unclouded sunrise the exposed sliver takes another strip of harbor into its light. Covering it pauses the exchange. Esther moves patients out of the beam.
 
-**T10 · Stay after closure.** A righted sliver releases the ship into real water. Breaking it brings back the morning but leaves the harbor without its light until the glaziers rebuild. Open Before the Bells independently.
+**T10 · Stay after closure.** The living crew can make landfall at the Pilot Steps. Returning the sliver to the water frees the trapped morning; smashing it ends the exchange and leaves the light needing repair. Before the Bells can open independently.
 
-**T11 · Take an obvious approach.** A sunken morning leads to Board the light. One fire elemental is confined to the cutter until the glass cracks. The foredeck is 40 feet long. The mast shades one five-foot strip. A rescuer can climb down the lee side into the painted sea and climb back aboard at the stern. The decision at First light can also be reached early.
+**T11 · Take an obvious approach.** Covering the lens stops the burns immediately and pauses the exchange. It leaves a living crew inside. Finding both shards early permits a rescue before the next sunrise, with no manufactured second storm.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../dawnrest.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

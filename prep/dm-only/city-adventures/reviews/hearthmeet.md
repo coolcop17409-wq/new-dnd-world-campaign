@@ -2,45 +2,51 @@
 
 [The House at the Bottom of the Flood](../hearthmeet.md) · [City map](../../../../content/city-maps/hearthmeet.json)
 
-Weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** The town’s flood pegs record an actual former riverbank. The flood-host custom supplies both the old mother’s fear and the welcome that can reach her.
+
+**Natural session breaks.** The first family out; finding outside windows along the buried bank; the daughter at the parlor.
+
+**Shortest route.** Closing the connection saves the town. The families below can still escape through windows.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Flood Hosts’ Kitchen · First-Water Steps · The Pegmakers’ Yard · Witness Green |
-| C02 | 5 | **Geography and explorable locations.** Find the kitchen and The drowned pantry. |
-| C03 | 5 | **Grand adventure.** Bring the trapped families up through the drowned house before it pulls the living town under. |
-| C04 | 4 | **Politics and competing powers.** One of the old rooms holds the hostess’s actual child, now an old woman who came back to visit. She wants to speak to her mother without being mistaken for the girl in the pantry. Bring her by the dry scullery or call through the old kitchen chimney while the water climbs. |
-| C05 | 5 | **Player agency and branching design.** Inside the parlor the hostess is still bracing her shoulder against the latch. An old flood mark shows where an upper window reaches today’s Witness Green. Give her a way out and she will let the flood pass. Break her latch too early and every room empties through the parlor at once. |
-| C06 | 4 | **NPCs and relationships.** Rehema Holbeck and Quincy Thrush have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** The town’s flood pegs record an actual former riverbank. The flood-host custom supplies both the old mother’s fear and the welcome that can reach her. |
+| C02 | 5 | **Geography and explorable locations.** Flood Hosts’ Kitchen · First-Water Steps · The Pegmakers’ Yard · Witness Green |
+| C03 | 5 | **Grand adventure.** Get the missing families through the drowned house and give its last hostess a way to let them go. |
+| C04 | 4 | **Politics and competing powers.** [Where the water used to go](../hearthmeet.md#where-the-water-used-to-go) |
+| C05 | 5 | **Player agency and branching design.** Closing the connection saves the town. The families below can still escape through windows. |
+| C06 | 4 | **NPCs and relationships.** Rehema Holbeck, Quincy Thrush. [The woman in the dry room](../hearthmeet.md#the-woman-in-the-dry-room) |
 | C07 | 4 | **Independent adventure portfolio.** The Horn Under the Paddock, The Mare of Green Water, The Walking Wound, The Feast for Nobody, The Door on the Green. |
-| C08 | 5 | **Encounter and dungeon design.** One giant constrictor snake coils on the pantry’s warm flagstones. It can reach either side of the dresser but cannot follow someone through the serving hatch. The upper window is 15 feet above a floating table in the parlor. |
-| C09 | 4 | **Living world and simulation.** As desperate families open more doors below, more rooms sink. Hugo sends people to the green while Rehema stays to answer the voices. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Hugo and three hosts pool 130 gp for bringing the families home. Rehema keeps her kitchen open to them whether the house survives or goes. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Rehema gives shelter to the rescued in her own kitchen. She keeps the girl’s upside-down bowl on a shelf where every flood guest can see it. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Horn Under the Paddock, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** An upturned table floats within 15 feet of the parlor window. Air remains under inverted bowls. A large snake cannot follow a child through the serving hatch. A door between rooms admits the flood. |
+| C09 | 4 | **Living world and simulation.** Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../hearthmeet.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../hearthmeet.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../hearthmeet.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Flood Hosts’ Kitchen. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Flood Hosts’ Kitchen.
 
-**T02 · Ignore the principal story.** Open The Horn Under the Paddock instead. As desperate families open more doors below, more rooms sink. Hugo sends people to the green while Rehema stays to answer the voices.
+**T02 · Ignore the principal story.** Open [The Horn Under the Paddock](../hearthmeet.md#the-horn-under-the-paddock) on its own. Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../hearthmeet.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** One of the old rooms holds the hostess’s actual child, now an old woman who came back to visit. She wants to speak to her mother without being mistaken for the girl in the pantry. Bring her by the dry scullery or call through the old kitchen chimney while the water climbs.
+**T04 · Help an unexpected party.** [Where the water used to go](../hearthmeet.md#where-the-water-used-to-go) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Rehema Holbeck can use these means: Her kitchen threshold and the voices she can hear below. Their setback: A desperate guest opening another door pulls a fresh room down.
+**T05 · Oppose someone powerful.** [Open a window](../hearthmeet.md#open-a-window) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Rehema gives shelter to the rescued in her own kitchen. She keeps the girl’s upside-down bowl on a shelf where every flood guest can see it.
 
-**T07 · Take a shortcut.** Inside the parlor the hostess is still bracing her shoulder against the latch. An old flood mark shows where an upper window reaches today’s Witness Green. Give her a way out and she will let the flood pass. Break her latch too early and every room empties through the parlor at once.
+**T07 · Take a shortcut.** Closing the connection saves the town. The families below can still escape through windows.
 
-**T08 · Miss a lead.** Rehema Holbeck and Quincy Thrush can introduce the threat independently. Follow voices beneath the steps or climb through an upturned window reflected in Rehema’s washbasin. Furniture floats against the ceiling. A survivor marks safe doors with bowls turned bottom-up. The water runs toward the ghost’s locked parlor.
+**T08 · Miss a lead.** [The first bowl](../hearthmeet.md#the-first-bowl) supplies independent approaches; [The woman in the dry room](../hearthmeet.md#the-woman-in-the-dry-room) gives another physical entry.
 
-**T09 · Leave the city.** As desperate families open more doors below, more rooms sink. Hugo sends people to the green while Rehema stays to answer the voices.
+**T09 · Leave the city.** Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink.
 
-**T10 · Stay after closure.** A freed hostess leaves one dry threshold as a way home for anyone still below. Forcing the house apart saves the town above but strands those left inside until divers reach them. Open The Door on the Green independently.
+**T10 · Stay after closure.** A family can go home as soon as it reaches daylight. If the hostess and her daughter choose a farewell, one dry threshold remains for the flood guests who follow. The Door on the Green can open independently.
 
-**T11 · Take an obvious approach.** Find the kitchen leads to The drowned pantry. One giant constrictor snake coils on the pantry’s warm flagstones. It can reach either side of the dresser but cannot follow someone through the serving hatch. The upper window is 15 feet above a floating table in the parlor. The decision at The last door can also be reached early.
+**T11 · Take an obvious approach.** If the party takes the bowl out of the kitchen early, the two houses stop drawing rooms together. That buys real time to use the outside windows. Evacuating everyone and closing the connection is a complete ending even if the women never speak.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../hearthmeet.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

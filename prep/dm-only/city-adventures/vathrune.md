@@ -1,44 +1,52 @@
 # Vathrune — The Sixth Flame
 
-**The adventure.** Take the false sixth flame away from the thieves and turn the bronze guardians out of the crowd.
+**The adventure.** Get the false flame away from the thieves and recover the offerings already taken from the pilgrims.
 
 Vathrune is the independent pilgrimage city on the northern Namarra coast where Tiamat is buried. [City map](../../../content/city-maps/vathrune.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Zodan Irkesh.** Zodan lights a five-cup lamp in Awning Square. A sixth flame catches in the palm of his empty hand. Five armored figures in the procession turn their heads toward him at once.
+**Zodan Irkesh.** Zodan trims the five lamps in Awning Square. A scrap of black wick stuck to his thumb burns with a sixth flame. A bronze guide steps off its plinth and turns to him, waiting for an order.
 
 **Ahmika Sagal.** Ahmika sees a bronze pilgrim climb down from its plinth. It steps around a child, kneels to a woman wearing a paper crown and draws a real sword.
 
 ## Behind the trouble
 
-A group of relic thieves forged a sixth ceremonial flame to wake bronze guardians from an old votive foundry. Their masked leader plans to use the guardians to rob visiting delegations in the confusion of the procession. The flame answers to whoever tends it, a detail the thieves have missed.
+Vathrune belongs to the people who live around Tiamat’s burial precinct as well as to its visiting delegations. Resident wick makers supply the visiting lamp processions. The thieves stole bronze guides built to clear lanes after a long-ago crush. A newly forged sixth flame wakes them. The paper crown works only because its brim holds a stub of that same wick. Give the wick to another bearer and the guides follow the new bearer’s simple direction.
 
 ## Chapters
 
-### Walk with the guardians
+### A bronze hand in the crowd
 
-Follow the bronze footprints backward to the foundry or join Khalida’s procession and see which servants the armored figures obey. Tovu’s unlit lamp casts a sixth shadow whenever the paper-crowned thief is near.
+Get the first pilgrim out from under a raised sword or let Tovu offer the guide an empty lamp. The guide moves aside for a child because it still carries its older duty to clear a safe lane. Watch which paper crown receives the next salute. Ahmika can stay with a targeted delegate, or follow the guide back to a market stall. A robber uses the uproar to steal a visiting household’s votive gift.
 
-**A personal stake.** A real pilgrim made the paper crown for her daughter. She recognizes the folds and can make a second crown to draw the swords off. Going to her means leaving the foundry open for one procession stop. Ahmika can guard the side door in the meantime.
+### The wick makers’ night
 
-### The votive foundry
+Zodan recognizes the smell of the oil on the crown. Walk the night market from Wick Sellers’ Rise to the Potters’ Yard and meet the woman who folded it for her daughter. Stage a candlelit rehearsal with an empty suit, or follow a stolen consignment of votive figures through the harbor. Either route identifies the foundry. Returning the stolen gift lets its owners reveal that several separate processions have bought identical false crowns.
 
-Suspended bronze pilgrims line a floor inlaid with five rings. One suit of animated armor bars the mold room, and two flying swords defend the crown above it. Raise a cold lamp as a decoy or slip under the rings through the ash tunnel.
+During a rehearsal a visiting child trips. One bronze guide kneels and a second turns its sword outward to leave the child room. An elderly wick maker recognizes the posture from a real crowd crush. Let the party try an empty lamp and then a lit one in the rehearsal yard. Once the visiting bearers see which wick makes a guide turn, they can demonstrate the trick to their own processions without sending a child into danger.
 
-### The false crown
+### Inside the foundry
 
-The masked leader reaches Five-Petal Court and orders the bronze pilgrims into the crowd. Take the crown in single combat, let Zodan pass the sixth flame to someone who will call the guardians home, or melt the crown in the foundry while the procession holds the square clear.
+The crown mold hangs above bronze floor rings. The guides treat empty rings as open lanes. Thread those lanes, stage a procession of empty lamps, or fight the active guard while workers extinguish the others. The thieves can still make a sale among the delegates even if the foundry is taken. One attendant there saw the intended buyer collecting the household offerings at Five-Petal Court.
+
+### Five paths through the square
+
+The real procession meets at five separate loops. Let ward hosts hold individual lanes, challenge the crowned leader publicly, or move the false wick to a bearer who sends the figures home. The resident council can open the streets and visiting aides can move their own groups. Neither speaks for all the others. Catching the buyer saves the offerings already stolen. No one has to enter the burial precinct.
+
+**If the party gets ahead.** Putting out the forged flame immediately stops all the bronze guides. The displaced pilgrims and stolen votive gifts can still bring the party after the traders, or the wards can handle that themselves.
 
 ## Running the danger
 
-One animated armor and two flying swords defend the crown. The floor rings are ten feet wide. The processional statues outside obey a single simple order together and stop when the false flame is extinguished. They do not defend the foundry.
+Ten-foot floor rings around the mold mark the old guides’ clearance lanes. A guide steps aside for a child. The crown’s wick is a physical object a rescuer can remove or extinguish.
 
-**If the party walks away.** When five real processional lamps reach the square together, the forged sixth can wake the whole rank. Ahmika can steer her own delegation out by the awnings.
+**At play.** For a less experienced party wake one flying sword or one suit, with open rings to walk through. For a stronger party select several foundry defenders before entry; the inert procession is never a surprise army. Preserve the crowded lanes even when opponents change. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** The forged flame wakes the full rank when all five real lamps gather at Five-Petal Court. Individual guides can answer the false wick sooner.
 
 ## Afterward
 
-Calling the guardians home leaves silent protectors in the votive hall. Destroying the false flame turns them back to bronze wherever they stand. The magic comes from the foundry. It neither wakes Tiamat nor opens a clan prison.
+The bronze guides stop when the false flame goes out. Rescued delegations decide where their gifts will go. The deception never required access to Tiamat’s tomb.
 
 **Reward.** The visiting delegate offers 225 gp from the delegation’s escort purse to recover its people and votive gifts. Zodan’s five-cup lamp is a personal gift.
 
@@ -68,7 +76,7 @@ The well lip sits beneath a market stall. Its spiral stair stops one pace above 
 
 ### The Harbor Guest
 
-A giant octopus brings a sealed amphora to the harbor and refuses to let any boat pass. Inside a diver is alive thanks to a pocket of air. Open it without losing its breath or follow the octopus to safer shallows.
+A giant octopus rolls a large clay amphora up the beach and follows it into the shallows. A living diver is trapped in the air pocket inside; his bait pouch is snagged on the rim and the animal is trying to reach it. Tilt the vessel in shallow water without spilling its air, or lure the octopus away and let the diver work the jammed lid loose.
 
 ### The Potter’s Handles
 
@@ -76,7 +84,7 @@ Five handles on a glazed jug each open a view into a different guesthouse. A bur
 
 ### The Small Gods
 
-Toy figures from an awning stall begin granting children tiny wishes. Their maker has vanished into the smallest shrine. Go in after her by making a humble wish, or convince the figures to let her grow tall enough to walk out.
+A toy maker makes a wish small enough to fit inside her own miniature shrine and shrinks when it comes true. The painted door opens only to a spoken invitation. Call through the window to find out what she wished for, or enter with a second tiny wish and take the hinges off from within.
 
 ## Map and encounter references
 

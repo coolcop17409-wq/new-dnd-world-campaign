@@ -273,6 +273,13 @@ class CityAdventureCoverageTests(unittest.TestCase):
                                 "## Running the danger", "## Afterward", "## Other adventures"):
                     self.assertIn(heading, text)
                 self.assertIn("**The adventure.** ", text)
+                chapters = text.split("## Chapters", 1)[1].split("## Running the danger", 1)[0]
+                chapter_titles = [line for line in chapters.splitlines() if line.startswith("### ")]
+                self.assertGreaterEqual(len(set(chapter_titles)), 3)
+                self.assertIn("**If the party gets ahead.**", chapters)
+                danger = text.split("## Running the danger", 1)[1].split("## Afterward", 1)[0]
+                self.assertIn("#preparing-an-encounter-for-the-attending-party", danger)
+                self.assertIn("**At play.**", danger)
                 sides = text.split("## Other adventures", 1)[1].split("## Map and encounter references", 1)[0]
                 self.assertGreaterEqual(sum(line.startswith("### ") for line in sides.splitlines()), 4)
                 self.assertIn("2014 *Monster Manual*", text)

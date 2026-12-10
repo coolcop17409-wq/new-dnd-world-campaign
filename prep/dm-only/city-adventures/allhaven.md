@@ -1,46 +1,54 @@
 # Allhaven — The Menagerie at Midnight
 
-**The adventure.** Get the stolen craftspeople home before their captor sails.
+**The adventure.** Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them.
 
 Allhaven is a charter city on the Dornal, where cargo coming down from the Grey Steps can leave a pack animal’s back and make the rest of the journey by water. [City map](../../../content/city-maps/allhaven.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Magda Dumont.** Magda pulls a stone hand from a packing case. It has her apprentice’s crooked little finger. Something inside the next case scratches to get out.
+**Magda Dumont.** Magda lifts a broken stone hand from an empty packing case. The little finger bends just like her missing apprentice’s. Fresh wheel marks lead from the case toward the bonded sheds.
 
 **Cosimo Lugani.** Cosimo catches a bather who has gone stiff from the knees down. Through the steam he sees two men wheeling a covered cage out of the baths.
 
 ## Behind the trouble
 
-A traveling collector hired a barge crew to abduct six craftspeople for his collection. A basilisk turns captives to stone for transport. Tonight its handler lost the hood during the abduction. The collector wants to save the beast even if everyone in the bathhouse dies.
+In Allhaven a laden Grey Steps wagon changes hands where the overland road meets the Dornal. Melchior Vossel buys damaged cargo there. By paying to ship “broken statuary” he can remove a living person from the city in full view of their neighbors. Six craftspeople have disappeared. The collector has sold three already. The other three are due aboard his barge.
 
 **Melchior Vossel, collector.** He labels each new statue in chalk while its family is still looking for it. He is terrified that one day one of them will blink at him.
 
 ## Chapters
 
-### The warm trail
+### A missing hand
 
-At Round Court Baths the mirror over the cold plunge reflects an eight-legged shape. One thief offers the cage key for safe passage. Wet wheel marks and a boy following the wagon both lead to the Longroof Bonded Sheds.
+Magda identifies a broken stone hand by her apprentice’s crooked little finger. At the baths, Cosimo can shelter the basilisk handler who dropped it. The handler offers to lead the party to the sheds in return for protection from the collector. Following the empty wagon from the cold plunge gets there too, but gives the collector time to move the beast. Opening the crates recovers three people, still stone. The impressions in the straw show where the other three lay.
 
-**A personal stake.** A buyer offers to restore a single statue in exchange for the rest. Magda recognizes one of her own tools on his belt. Follow him through the courtyard to a private collection, or call his bluff with a switched packing case. The first restored captive knows a private dock door. Her son, still stone, hangs in the last sling. She will take the other families through that door if someone else takes her place beneath him.
+The first crate has a packing mark on its base. To see it, someone must support the statue while the carter lifts the straw. The handler recognizes her own mark: she packed this woman upright because her stone fingers were already cracked. She asks to be there when the woman wakes. Whether the family will let her anywhere near the patient is a conversation the carter cannot settle for her.
 
-### The hanging workshop
+### The buyers’ supper
 
-Petrified people sway in cargo slings over an open loading bay. From the roof a hero can lower captives behind the beast. From the quay a rescuer can get between it and a thief dragging Magda’s apprentice into view. The hood dangles from a bent cargo hook above the cases.
+One buyer displays a statue during supper at Stone Beam Hall. The guests think it depicts a famous artisan. Magda can identify the woman and the little guild mark *she made herself* on her apron. Enter as appraisers, confront the buyer at supper, or remove the statue while the guests bid. A buyer who sees a person restored will surrender a second statue and name the owner of the third. If the party steals the first, a carter can follow the other buyer home instead.
 
-### The collector’s barge
+### The menagerie
 
-The collector holds six doses of basilisk salve in a padded case and is already casting off. Chase him aboard, trade the hooded beast for the case, or get the pilot to beach his barge in the mud. Breaking the case ruins its contents. A captive restored first knows where the collector buys more.
+The last buyer runs a private garden above Limehouse Walk. The basilisk lives there between shipments. Its keeper has been skimming salve from the collector and can trade one dose for a way out. An unfinished plinth has room for a seventh artisan. Decide whether to take the captive by roof sling, win the keeper over, or expose the trade with the collector still free. The boat pilot comes here for the export cases and can be followed straight to the Lower Slip.
+
+### Last sailing
+
+Melchior has the remaining salve on his barge. If he is warned, he puts the hooded basilisk on the loading ramp. A quay mirror shows the ramp without meeting its gaze. Take the salve, offer the hooded beast for it, or persuade the pilot to turn the boat into the mud. Count the restored people and set the broken hand against its owner’s wrist before the salve softens the stone. The families decide whether the empty garden becomes a workshop or stays closed.
+
+**If the party gets ahead.** Taking the barge first secures the remedy and stops exports. Three petrified people are still in buyers’ houses in different buildings. Freeing those people is a second victory even if Melchior never escapes custody.
 
 ## Running the danger
 
-The loading bay is 30 feet wide. One basilisk starts beneath the crane. Its handler, a bandit, is on the gallery 20 feet above the fallen hood. The cases block sight until someone opens them. Two more thieves are on the barge and want to get away.
+The loading bay is 30 feet across. Crates cut the basilisk’s sightline; a quay mirror gives an indirect view of the ramp. A handler on the crane can lower one sling while someone else watches the animal.
 
-**If the party walks away.** When the tide lifts the loaded barge, the collector departs with anyone still aboard. Cosimo hides survivors behind bath screens until he can get them out.
+**At play.** Keep the basilisk behind a visible grille for a small or depleted party and field a lone handler as a bandit. For a seasoned party the buyer can bring the animal into the sling gallery behind a veteran escort. Show the hood and the available cover before anyone risks its gaze. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned.
 
 ## Afterward
 
-Freed artisans can reopen their workshop. An escaped collector leaves a trail of stone passengers in the next port. A dead basilisk leaves the still-petrified people needing treatment.
+An artisan restored with a buyer present can identify the trade. A buyer who escapes may possess a person the city still counts as missing. The basilisk’s fate is a separate choice.
 
 **Reward.** Giles offers 180 gp of his own cargo-loss reserve for the missing artisans’ safe return. His reputation at the docks is worth more to him than the fee.
 
@@ -64,13 +72,13 @@ Cosimo keeps a bowl of mismatched game pieces under the bath bench. Visitors can
 
 ### The Crocodile on the Ceiling
 
-A bath mosaic sheds a tile, then snaps at Viola’s broom. Its crocodile swims through painted water on walls and ceilings. Draw it into an empty tub by painting a stream, or pry up the blue eye that makes the picture live.
+Viola finds a wet tooth mark in her broom where a bath mosaic snapped at it. Its maker used a tile from a shrine to a river crocodile for one blue eye. The beast can travel wherever painted blue joins painted blue. Remove the eye from the dry side, draw the crocodile into an empty tub, or give the shrine its tile back.
 
 At the baths, a tiled bridge crosses a round plunge. The mosaic crocodile can reach as far as the last continuous strip of blue tile. Pull up one loose border tile to make an island, or use the painted stream to move that border.
 
-### The Gray Steps Cage
+### The Grey Steps Cage
 
-Ernestine’s wagon rolls home without its driver. The door of its iron cage is chewing his boots. A mimic hides under the bench. Reach him from below or tempt it off with the butcher’s dripping sack.
+Ernestine’s wagon comes back from the Grey Steps without its driver. His boots still protrude from a broken bench. The “bench” is a mimic that fastened itself to the wagon at the last camp. The driver slid underneath and is alive. Get to him through the axle opening or draw the mimic off with provisions.
 
 ### Six Flights Down
 
@@ -78,7 +86,7 @@ A climber dangles under a fairground platform with a cutpurse clinging to her an
 
 ### The Inn at the End of the Rope
 
-Claudine’s cellar opens onto a moonlit inn hanging upside down. Inside, her missing guests dine happily while their chairs inch toward an open sky. Turn the inn sign right side up or coax each guest through the kitchen hatch.
+Claudine’s cellar trapdoor opens in the floor of an overturned inn hanging from a single rope. A traveling conjurer tied the inn there to save its guests in a flood. They can cross safely through the trapdoor while someone holds the rope steady. When it begins to fray, one frightened guest refuses to leave without the conjurer.
 
 ### Masks at the Road Fair
 

@@ -1,6 +1,6 @@
 # Prismhollow — The Burglar on the Other Side of the Glass
 
-**The adventure.** Steal the missing piece of night sky back before the mirror streets swallow their originals.
+**The adventure.** Recover the observatory’s stolen sky piece and bring the people on both sides of the glass to a choice.
 
 Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the Lethren Hills. [City map](../../../content/city-maps/prismhollow.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
@@ -12,35 +12,43 @@ Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the L
 
 ## Behind the trouble
 
-A burglar copied the optical key to the Pattern Library. By stepping from mirror to mirror he can empty locked rooms from behind. His last theft was a piece of the sky used to focus the observatory. Without it the town’s reflections are developing lives of their own.
+Prismhollow tests new lenses in public before their patterns enter its shared library. Quibble copied the key during a demonstration by watching it in reflection. Each public instrument has a fixed partner in the Ridge Observatory. He can steal through a paired lens only while the sightline is open. The sky piece supplies the master clock in the mirrored workshop; without it a reflection keeps acting after its maker has gone. Quibble stole it to keep his passage open after closing time.
 
 **Quibble, mirror burglar.** A nickname from the lens shops. He began taking things that existed twice. He insists that stealing one of a pair ought to count as half a crime.
 
 ## Chapters
 
-### Case the invisible vault
+### A burglary in full view
 
-The missing piece casts a blue crescent across any glass facing it. Follow the crescent up the ridge or step through Tibbet’s mirror into a town where all the lettering runs backward. Her reflection would dearly like a name.
+Tibbet repeats the demonstration with a marked washer. The audience sees an empty real hand and a reflected hand still holding the washer. Follow it into the pattern stacks, or stay to catch the runner taking the physical copy out of the hall. The first stolen article the party returns belongs to a maker who never agreed to have it copied. Her test piece reveals which of the publicly exhibited lenses provides the route uphill.
 
-**A personal stake.** A reflection offers Tibbet the thief’s copied key in exchange for an afternoon in daylight. Tibbet is willing, but her double wants to attend a family supper. Help negotiate that encounter or pick the key off the burglar during his nightly circuit of the mirrored dome.
+### Meet the other makers
 
-### The midnight gallery
+The mirrored library holds copies of several living apprentices. They have been finishing real commissions after dark. One has learned to grind a lens its original cannot make. Buy a reflection’s help with time in daylight, or take the unfinished lens to the real maker and let the two meet. In the mirrored town the reflected apprentices know the route to Quibble’s vault and have their own reason to want the key left intact.
 
-The burglar has hung the stolen sky behind a ring of mirrors. Two stone gargoyles move only when their reflections can see the quarry. Black out one mirror for a blind approach, fight from behind the frames, or send a willing reflection as a decoy.
+The reflected grinder and the original share the same scar. Ask how each got it and they tell the same story, right up to the night the reflections began working alone. The reflected grinder has since ground a lens by feel for a child who cannot see the observatory lamps. The child recognizes it by a tiny notch. If introduced, the two makers can each claim an honest part of the work in front of the buyer.
 
-### Steal back the sky
+### The burglar’s public auction
 
-Lift the piece by its unlit edge and pass it through three sets of hands to the real dome. The burglar will help if promised a way to remain in the mirror town. Close the gallery too soon and anyone on the wrong side stays there until a new key is cut.
+A collector will buy the sky piece at the next demonstration. Steal back its mounting frame from the auction floor, substitute a blank the apprentices can finish, or let the collector unlock the vault in plain view and enter by the ridge glass. The gargoyles hunt by what the paired mirrors can show them. Turn one pair together to move the blind spot across the room.
+
+### A street of their own
+
+Reinstall the sky piece before the real and reflected domes rotate apart. Return every reflection, or hold a single shutter open while those who want daylight or privacy choose. Someone has to remain at the real controls while the last people cross. If a party closes the system from outside, Quibble and the apprentices already within it stay there until another key is cut.
+
+**If the party gets ahead.** A clean theft at the demonstration can end Quibble’s crime in an afternoon. The people he left on the other side are still making their own choices. If the party also provides a crossing, let both problems stay solved.
 
 ## Running the danger
 
-Two gargoyles perch 30 feet apart. They hunt by reflected sight inside the gallery. The inner ring turns on an axle. One hand at the crank can open or close a sightline while an ally crosses the floor.
+A crank turns the ring of gallery mirrors. A person at the crank can cover one crossing while an ally is on the floor. A shuttered or misaligned pair offers no route uphill for either burglar or pursuer.
 
-**If the party walks away.** At the next clear moonrise the mirror dome turns in the real sky and takes its best-reflecting street with it. Oswald can cover the shopfronts if convinced the blue crescent is real.
+**At play.** A novice heist can put a single gargoyle behind a clearly indicated viewing arc with shutters in reach. For experienced infiltrators let separate gargoyles cover different pairs, or choose an appropriate 2014 construct before the preview. The mirror rule remains something the players can exploit. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share.
 
 ## Afterward
 
-Returning the sky makes both towns whole. A shutter left ajar lets a few reflections choose a life across the glass. Shattering the mirrors gives the streets back but strands the burglar.
+Returning the sky piece reunites the domes. An open shutter gives willing reflections a passage. Closed shutters leave a second town with its own inhabitants.
 
 **Reward.** Oswald offers 240 gp from the observatory exhibition purse for the return of its sky. Tibbet insists her reflection receives its own invitation to the reopening.
 
@@ -74,7 +82,7 @@ A mechanical hand picks every lock between the market and its kidnapped maker. F
 
 ### The Walking Observatory
 
-Ludovic’s smallest telescope grows stone legs and scrambles down the ridge. It is trying to show him something hidden from the fixed dome. Ride it or predict its next perch before its fragile lens strikes rock.
+Ludovic built his smallest telescope on a walking stand that seeks the clearest line to a selected star. A quarry slide blocks that line, so the stand scuttles down the ridge with the lens still extended. Catch it before it breaks or follow where it points: a fresh crack where a missing surveyor has lit a lamp.
 
 ### The Garden of Failures
 

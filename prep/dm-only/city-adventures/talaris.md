@@ -1,6 +1,6 @@
 # Talaris — The Theft of the Royal Flagship
 
-**The adventure.** Retake the bottled flagship and release it somewhere it can safely float.
+**The adventure.** Take back the bottled flagship and bring its night watch and the missing launch safely into harbor.
 
 Talaris is Talassar’s royal capital on Arden and the harbor that equips its fleet. [City map](../../../content/city-maps/talaris.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
@@ -8,39 +8,47 @@ Talaris is Talassar’s royal capital on Arden and the harbor that equips its fl
 
 **Lusca Nacre.** Lusca is halfway up a royal mast when it begins to shrink beneath her feet. Down on the quay a masked woman is easing the entire flagship into a blue glass bottle.
 
-**Ines Foscari.** Ines steers around what looks like a child’s toy in Hawser Court. It fires a real broadside. Hundreds of tiny sailors on its deck are waving for help.
+**Ines Foscari.** Ines kneels beside a boat no bigger than her hand at the water steps near Hawser Court. A tiny pilot hails her through a paper cone and points past the boom to a privateer with a patched sail.
 
 ## Behind the trouble
 
-A privateer stole an enchanter’s bottling glass to carry the flagship past the harbor defenses. The “toy” is a pilot boat that slipped out of her first bottle and stayed small. The flagship still holds its night watch, and the glass begins to fill with seawater whenever its cork is turned.
+Talassar builds its royal ships in Talaris and brings merchant pilots in to guide them out. The stolen bottling glass used to launch demonstration models in the dockyard basin. Anything afloat that passes through the neck shrinks on entry and regains its size on release into open water. Drawing the neck along the waterline pulls the whole vessel through it. Breaking a bottle restores its contents wherever the shards fall. A chipped testing neck can release a ship still small. Ondara learned both defects from a royal launch trial. The tiny pilot boat survived that trial and has yet to regain its size. She takes the flagship *and its night watch* because an empty hull cannot sail itself out.
 
 **Capitana Ondara, bottle privateer.** She can name every hull she ever lost. The shelf in her cabin has an empty space cut to exactly the shape of this bottle.
 
 ## Chapters
 
-### Through the glass market
+### The vanishing mast
 
-Follow wet blue footprints to the Blue Slate Exchange or have Lusca toss a message line to the tiny pilot boat. The sailors can identify the privateer’s distinctive patched sail through the bottom of their glass sea.
+Get a line to Lusca from the still full-sized quay or board the little pilot boat left in Hawser Court. Its crew can speak through a paper speaking trumpet. They identify Ondara’s patched sail and report a second missing boat: the royal launch carrying the master who cut the glass. Stopping Ondara at the dock secures the flagship, but opening the wrong neck could leave it small for good.
 
-**A personal stake.** Beatriz notices her family’s signal in the miniature watch’s flags. Her child signed aboard under an assumed name. Help the watch mount its own boarding action using sewing pins as grapnels, or have the child talk the frightened pilot through the release.
+### The failed launch
 
-### Board the bottle
+Ondara put the captive glasscutter ashore at West Basin Stores so a buyer could question her. Two launch hands are still in the bottle. The old chipped neck is laid out for sale at Blue Slate Exchange. Rescue the craftsperson, buy back or steal the neck, or stage a trial with Beatriz’s model and the little pilot boat. A drop of water in the damaged glass runs *out* where a sound neck holds a bead. The missing launch is inside the privateer’s smallest bottle; the captives can signal which glass the privateer used.
 
-Slip aboard the privateer at the docks as a buyer or swing down from the royal yardarms. The flagship’s bottle is in a padded cradle. A mimic disguised as a second cradle guards the cabin. It cannot imitate the soft sound of waves when you rock the glass.
+### A mutiny at two scales
 
-### A battle in two sizes
+At the Royal Dockyards the crown wants the ship returned intact; the pilots want everyone off first. Beatriz recognizes her child’s signal aboard the flagship. On Ondara’s deck the cork fits a rotating cradle. From inside, the watch can free its rudder and turn toward the mouth. Take one side personally and entrust the other to an ally, or bring the craftsperson aboard as a buyer and open a passage for volunteers. Ondara will exchange a captive for a berth outside the boom.
 
-Board the flagship through the open neck and free its fouled rudder while an ally steers the privateer toward deep water. Or retake the helm outside and let the watch sail itself free through the tipped neck. Breaking the bottle restores the ship immediately wherever it happens to be.
+The flagship’s watch stretches a sail under the bottle neck to catch people passing between scales. Its blue stitching is also a signal flag that Beatriz can read from the real deck. She can answer with her own thimble held over the glass to mark a safe resting place. If someone promises a rescue in that signal, the watch captain will give up his own place in the first boat to a sailor who cannot swim.
+
+### A second launching
+
+A fully rigged flagship needs the deep launch lane. The occupied shallow basin will hold the watch in boats but not the restored hull. Catch the real privateer, set the neck over the right water and let the watch sail, or break the bottle after clearing the waterside. A small pilot boat restored first can guide everybody else. The merchant pilots and royal crew will remember who trusted whom at the launch.
+
+**If the party gets ahead.** A party that wins the bottle immediately has won the theft. Recovering the other launch and getting the living watch into safe water remain distinct objectives. A test with an empty model can solve the release without boarding anyone twice.
 
 ## Running the danger
 
-One mimic poses beside the bottle. A bandit captain and two bandits take the outer deck. The cabin skylight is 15 feet above the padded cradle. The interior pilot boat can reach the flagship’s rudder while the privateer is under way.
+The skylight sits 15 feet above the cradle. A rescuer on the real deck can tip the neck while a tiny sailor frees the rudder within. Only the chipped testing neck releases a vessel still small.
 
-**If the party walks away.** Once the harbor boom opens for the outgoing tide the privateer sails. Leopoldo closes the royal slips as soon as he learns a launching flagship could crush the boats alongside.
+**At play.** For a low-level boarding use ordinary pirates and a guarded, avoidable mimic in a closed cabin. For a well-equipped party Ondara can fight as a bandit captain while the miniature crew takes its own independent action. Choose opponents on each scale; never make one creature attack across both by fiat. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the outgoing tide opens the boom, Ondara can sail with whatever bottles she still possesses. An alert pilot can keep a deep lane open for a launch.
 
 ## Afterward
 
-A flagship released at sea brings its watch home. Restoring it in a narrow berth saves the crew at the likely cost of both hulls. A captured bottling glass still contains a little weather of its own.
+A flagship restored in deep water can sail. A hull released on land or in a narrow berth may wreck. A crew brought off first survives even if its ship does not.
 
 **Reward.** Leopoldo pledges 350 gp of his own dockyard stake for a living watch and a recovered flagship. If the hull is lost he pays 200 gp for the crew.
 
@@ -64,9 +72,9 @@ Lusca and Ines build ridiculous boats out of folded cloth at Laurel Walk. The bo
 
 ### The Royal Menagerie
 
-A griffon dives at an empty royal barge. Someone stitched its living chick into a hollow coronation cushion. Reach the cabin before the handlers turn their bows on the parent.
+A royal sailmaker sees a griffon circling a coronation barge. An animal dealer has hidden a living chick in the ventilated compartment beneath the seat. Reach it through the skylight or get Lusca to put a sail between the frightened parent and the handlers’ bows.
 
-One griffon circles the barge cabin. The seat cushion is tied to a bench beneath a slatted skylight. The chick is warm to the touch. Lusca can hold the sail across the handlers’ line of fire long enough to reach the bench.
+The seat lifts from the cabin side; the narrow skylight is the other way in. A warm draft and the sound of claws come through its louvers. The adult watches the opening nearest the sound.
 
 ### The Widow’s Bell
 
@@ -74,7 +82,7 @@ Beatriz rings her late husband’s handbell. His old launch comes alongside with
 
 ### Painted Sails
 
-A portrait on a sail goes on waving after sunset. A kidnapped painter keeps changing the scene from a locked sail loft. Read the background to locate the skylight or approach as buyers demanding a second portrait.
+A kidnapped sail painter can see the harbor through the gap under the sail loft’s shutters. Forced to paint a portrait on a stolen sail, she adds the view from her window to its background. Identify the unusual line of masts or pose as buyers asking her captor for another portrait.
 
 ### The Hollow Admiral
 

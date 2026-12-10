@@ -32,105 +32,105 @@ stormhold,principal harbor,place,OR-ST-C supplies an independently reachable loc
 fenar,hedra-invitation,person,V entrusted Fenar with a voluntary invitation for Hedra to visit his other homes. Only an actual family exchange can carry it further.,automation/recovery/chunks/D441/PLAY-REC-D441-V-EXTENDS-HEDRA-HOME-VISIT-INVITATION-001.json#D441-V-INVITES-HEDRA-TO-VISIT-OTHER-VAISHNAVI-HOMES-001
 fenar,homecoming-conversation,person,V heard Fenar’s hope to be recognized for the life she chose. She may draw on the shared conversation when deciding what to tell her family.,automation/recovery/chunks/D454/PLAY-REC-D454-FENAR-SHARES-FEELINGS-ABOUT-HOMECOMING-001.json#D454-FENAR-ENTRUSTS-HOMECOMING-HOPES-TO-V-001
 divine,sedgecross-carriers,place,The receiving-road exchange and depot serve the same feeder track. Leth’s dated evacuation sketch and Tarn’s separately held counterfoil can be tested against the yard before anyone approaches a killer.,prep/dm-only/dm-only-three-divine-deaths-glass-spear.md
-city-allhaven,allhaven,place,Get the stolen craftspeople home before their captor sails.,content/city-maps/allhaven.json
+city-allhaven,allhaven,place,"Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them.",content/city-maps/allhaven.json
 city-allhaven,courtyard-of-sureties,place,Mapped local ground. Round Court Baths · Courtyard of Sureties · Longroof Bonded Sheds · Charter Assembly.,content/city-maps/allhaven.json
 city-allhaven,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-ashcrown,ashcrown,place,Get the stolen bronze heart out of the thief’s hands before the gargoyle brings down the derrick.,content/city-maps/ashcrown.json
+city-ashcrown,ashcrown,place,Rescue the caster and stop a buyer taking sole command of the workshops’ guardian.,content/city-maps/ashcrown.json
 city-ashcrown,hall-of-patterns,place,Mapped local ground. Liberation Pillar · Hall of Patterns · The Stone Derrick · The Small Moot.,content/city-maps/ashcrown.json
 city-ashcrown,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
-city-bellhaven,bellhaven,place,Save the next ship from the false bell and get the survivors off the wreck.,content/city-maps/bellhaven.json
+city-bellhaven,bellhaven,place,"Turn the ship off the reef, then find the living sailors from the wreckers’ earlier catches.",content/city-maps/bellhaven.json
 city-bellhaven,pilot-landing,place,Mapped local ground. Headland Bell · Pilot Landing · Switchback Inn · Mole House.,content/city-maps/bellhaven.json
 city-bellhaven,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-blackweir,blackweir,place,Get the stolen eggs out of the keel and clear the people trapped under the moving ship.,content/city-maps/blackweir.json
+city-blackweir,blackweir,place,Clear the moving slipway and recover both shipments stolen from the quarry nest.,content/city-maps/blackweir.json
 city-blackweir,the-basin-garden,place,Mapped local ground. The Great Slipway · The Basin Garden · Samples Hall · Works Hall.,content/city-maps/blackweir.json
 city-blackweir,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
-city-caer-veylan,caer-veylan,place,Bring the stolen audience back before the ghost can sing his encore to the city.,content/city-maps/caer-veylan.json
+city-caer-veylan,caer-veylan,place,Recover the missing spectators and discover the ending that can close Tippet’s theater.,content/city-maps/caer-veylan.json
 city-caer-veylan,the-copper-hearth,place,Mapped local ground. Artisan and performance arcade · The Copper Hearth · Garrison parade ground · The Cloth Loft.,content/city-maps/caer-veylan.json
 city-caer-veylan,veyr-regional-security,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/veyr-regional-security.md
-city-caereth,caereth,place,Break the dead cavalry’s muster and bring its living riders back from under the stands.,content/city-maps/caereth.json
+city-caereth,caereth,place,Return the veterans carried down the muster road and stop the dead captain calling new riders.,content/city-maps/caereth.json
 city-caereth,mercy-steps-hospice,place,Mapped local ground. Long Vigil Chapel · Mercy Steps Hospice · Old Muster Hall · Outer Royal Receiving Courtyard.,content/city-maps/caereth.json
 city-caereth,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-dawnrest,dawnrest,place,Get the crew out of the lighthouse lens and stop the sunrise from burning the harbor.,content/city-maps/dawnrest.json
+city-dawnrest,dawnrest,place,Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore.,content/city-maps/dawnrest.json
 city-dawnrest,first-meal-hall,place,Mapped local ground. Garden of First Light · First Meal Hall · Glaziers’ Yards · Harbor Light.,content/city-maps/dawnrest.json
 city-dawnrest,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-dunrath,dunrath,place,Free the people used as bait and stop the hunters before they sell the peryton chicks.,content/city-maps/dunrath.json
+city-dunrath,dunrath,place,Free the stolen shepherds and expose the hunter making neighboring valleys blame one another.,content/city-maps/dunrath.json
 city-dunrath,guest-table-house,place,Mapped local ground. Delegates’ Green · Guest Table House · West Crag Hall · Confederate Assembly.,content/city-maps/dunrath.json
 city-dunrath,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-dunwall,dunwall,place,Get the captives out from under the ovens and take back the two cages on the river.,content/city-maps/dunwall.json
+city-dunwall,dunwall,place,Free the people below the ovens and break the gang’s route across occupied Dunwall.,content/city-maps/dunwall.json
 city-dunwall,quay-granary,place,Mapped local ground. Three Ovens Yard · Quay Granary · Bridge Gate Court · Old Charter Hall.,content/city-maps/dunwall.json
 city-dunwall,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-embercrown,embercrown,place,Get the hatchling out of the royal forge before its parent burns through the casting floor.,content/city-maps/embercrown.json
+city-embercrown,embercrown,place,Free the hatchling before the next pour and decide who gets the bronze that bound its parent.,content/city-maps/embercrown.json
 city-embercrown,pattern-court,place,Mapped local ground. Royal Forge · Pattern Court · South Casting House · Hall of Stewardship.,content/city-maps/embercrown.json
 city-embercrown,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-frostbound,frostbound,place,Find the stolen wolf cubs and get the prisoners out of the snow den.,content/city-maps/frostbound.json
+city-frostbound,frostbound,place,Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people.,content/city-maps/frostbound.json
 city-frostbound,sledge-iron-yard,place,Mapped local ground. Westfold Court · Sledge-Iron Yard · The Covered Granary · Hunt Forecourt.,content/city-maps/frostbound.json
 city-frostbound,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
-city-gorvath,gorvath,place,Keep the bulette out of the crowded stands and take the drum that directs it.,content/city-maps/gorvath.json
+city-gorvath,gorvath,place,Stop the attack at the war games and give the river crews a chance to expose the frame-up.,content/city-maps/gorvath.json
 city-gorvath,eastern-grain-rounds,place,Mapped local ground. The Bakers' Green · Eastern Grain Rounds · Barge Factors' Court · Court of Witnessed Oaths.,content/city-maps/gorvath.json
 city-gorvath,iron-dominion,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/iron-dominion.md
-city-harrowdelve,harrowdelve,place,Bring up the missing climbers before a second rescue team descends into the roper’s reach.,content/city-maps/harrowdelve.json
+city-harrowdelve,harrowdelve,place,Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed.,content/city-maps/harrowdelve.json
 city-harrowdelve,east-rescue-house,place,Mapped local ground. Temple of the Bridgewardens · East Rescue House · Centerbridge Exchange · Hall of the Stone Crown.,content/city-maps/harrowdelve.json
 city-harrowdelve,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-hearthmeet,hearthmeet,place,Bring the trapped families up through the drowned house before it pulls the living town under.,content/city-maps/hearthmeet.json
+city-hearthmeet,hearthmeet,place,Get the missing families through the drowned house and give its last hostess a way to let them go.,content/city-maps/hearthmeet.json
 city-hearthmeet,first-water-steps,place,Mapped local ground. Flood Hosts’ Kitchen · First-Water Steps · The Pegmakers’ Yard · Witness Green.,content/city-maps/hearthmeet.json
 city-hearthmeet,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-hearthwick,hearthwick,place,Reach the child beneath Blossom Common and stop two orchards swallowing each other.,content/city-maps/hearthwick.json
+city-hearthwick,hearthwick,place,Bring the missing child home and find out whether either orchard has to die to save the other.,content/city-maps/hearthwick.json
 city-hearthwick,common-bee-yard,place,Mapped local ground. Blossom Common · Common Bee Yard · Winter Pantry · Commonwealth Assembly.,content/city-maps/hearthwick.json
 city-hearthwick,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-ilarath,ilarath,place,Recover the stolen voices and catch the man the crystal needs to finish its song.,content/city-maps/ilarath.json
+city-ilarath,ilarath,place,Return the valley listeners’ voices and discover who was meant to answer their falling cry.,content/city-maps/ilarath.json
 city-ilarath,water-listeners-lodge,place,Mapped local ground. Basin Audience Hall · Water-Listeners' Lodge · Stone Model Hall · Lower Gate.,content/city-maps/ilarath.json
 city-ilarath,elves-underdark,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/elves-underdark.md
-city-kithring,kithring,place,Get the children out of the eighth hall and recover the hammer before the central bridge loses its piers.,content/city-maps/kithring.json
+city-kithring,kithring,place,Recover the people inside the eighth hall and stop the common piers shedding their iron.,content/city-maps/kithring.json
 city-kithring,caravan-hearth,place,Mapped local ground. Compact Square · Caravan Hearth · Piermakers' Yard · Meeting Cavern.,content/city-maps/kithring.json
 city-kithring,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-merovar,merovar,place,Free the crew from the growing ship and keep it from ramming the quay.,content/city-maps/merovar.json
+city-merovar,merovar,place,Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors.,content/city-maps/merovar.json
 city-merovar,the-open-mess,place,Mapped local ground. The Great Mould Loft · The Open Mess · The Two-Harbor Signal House · Convoy Berth Exchange.,content/city-maps/merovar.json
 city-merovar,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-orsaven,orsaven,place,"Empty the burning playhouse, recover the firebird’s broken heart and keep the fire off North Quay.",content/city-maps/orsaven.json
+city-orsaven,orsaven,place,Stop the fire crossing from the Marigold to the quay and find who stands to own the burned yards.,content/city-maps/orsaven.json
 city-orsaven,north-quay-glazier,place,Mapped local ground. Marigold Playhouse · North Quay Glazier · Workers’ drying gallery · Southern River Yard.,content/city-maps/orsaven.json
 city-orsaven,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-prismhollow,prismhollow,place,Steal the missing piece of night sky back before the mirror streets swallow their originals.,content/city-maps/prismhollow.json
+city-prismhollow,prismhollow,place,Recover the observatory’s stolen sky piece and bring the people on both sides of the glass to a choice.,content/city-maps/prismhollow.json
 city-prismhollow,pattern-library,place,Mapped local ground. West Demonstration Hall · Pattern Library · Ridge Observatory · Upper Glass Furnaces.,content/city-maps/prismhollow.json
 city-prismhollow,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-sarazir,sarazir,place,Recover the sun disk and bring the people in the floating wreck down before the river falls.,content/city-maps/sarazir.json
+city-sarazir,sarazir,place,Save the boats carried toward Deepgate Gorge and recover the missing pilot from the thieves’ wreck.,content/city-maps/sarazir.json
 city-sarazir,pilots-steps,place,Mapped local ground. Water Court · Pilots' Steps · River Storehouses · Spring Stair.,content/city-maps/sarazir.json
 city-sarazir,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-selwick,selwick,place,Bring the trapped diver back from the idol before the tide shuts Old Hook.,content/city-maps/selwick.json
+city-selwick,selwick,place,Rescue the living divers beneath Old Hook and recover the lost crew’s share before a buyer takes it all.,content/city-maps/selwick.json
 city-selwick,crew-share-house,place,Mapped local ground. The Hook Steps · Crew Share House · Four Piers Weighhouse · Council of Selwick.,content/city-maps/selwick.json
 city-selwick,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-sevenarches,sevenarches,place,Bring back the floating houses and the child who took the ferry to see her dead brother.,content/city-maps/sevenarches.json
+city-sevenarches,sevenarches,place,Return the houses the dead ferryman took and help two siblings choose their own shores.,content/city-maps/sevenarches.json
 city-sevenarches,high-refuge-terraces,place,Mapped local ground. Common Boat Steps · High Refuge Terraces · South Boat Cradle · League Halls.,content/city-maps/sevenarches.json
 city-sevenarches,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-southwatch,southwatch,place,Keep the children ashore and take the drowned voices out of the singer’s hands.,content/city-maps/southwatch.json
+city-southwatch,southwatch,place,Bring the children back from the harpy’s call and free the drowned voices sold to their households.,content/city-maps/southwatch.json
 city-southwatch,the-returning-banks-kitchen,place,Mapped local ground. Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall.,content/city-maps/southwatch.json
 city-southwatch,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-stillglade,stillglade,place,Get the child off the mound’s trail and draw the stolen heart out of the hedge.,content/city-maps/stillglade.json
+city-stillglade,stillglade,place,Save the marked child and find who has been buying the routes behind Stillglade’s guest screens.,content/city-maps/stillglade.json
 city-stillglade,rain-hall,place,Mapped local ground. Guests’ Table · Rain Hall · Hurdlemakers’ Shed · Delegates’ Green.,content/city-maps/stillglade.json
 city-stillglade,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md
-city-stormhold,stormhold,place,Take the thunder horn before the pirate captain steals the cutter and its crew.,content/city-maps/stormhold.json
+city-stormhold,stormhold,place,Recover the captive pilots and steal the weather horn before Mazhul takes the cutter.,content/city-maps/stormhold.json
 city-stormhold,windward-guest-court,place,Mapped local ground. Hall of Copies · Windward Guest Court · Careening Steps · Blue-Roof Hall.,content/city-maps/stormhold.json
 city-stormhold,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
-city-talaris,talaris,place,Retake the bottled flagship and release it somewhere it can safely float.,content/city-maps/talaris.json
+city-talaris,talaris,place,Take back the bottled flagship and bring its night watch and the missing launch safely into harbor.,content/city-maps/talaris.json
 city-talaris,hawser-court,place,Mapped local ground. Royal Dockyards · Hawser Court · Blue Slate Exchange · Royal Court of Talassar.,content/city-maps/talaris.json
 city-talaris,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-thalanor,thalanor,place,Heal the wounded white stag before the hunt kills the orchard inside it.,content/city-maps/thalanor.json
+city-thalanor,thalanor,place,Heal the white stag and give the households in its orchard a choice about coming home.,content/city-maps/thalanor.json
 city-thalanor,ring-orchard,place,Mapped local ground. Return Hall · Ring Orchard · Upper Nursery · Royal Gathering Hall.,content/city-maps/thalanor.json
 city-thalanor,elves-underdark,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/elves-underdark.md
-city-thornveil,thornveil,place,Catch the stolen shadows before their black sail can carry them out to sea.,content/city-maps/thornveil.json
+city-thornveil,thornveil,place,Return the stolen shadows that want to go home and reach the sail before it leaves Thornveil.,content/city-maps/thornveil.json
 city-thornveil,cloister-library,place,Mapped local ground. Cascade Steps · Cloister Library · The Round Cistern · The Audience Steps.,content/city-maps/thornveil.json
 city-thornveil,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
-city-vathrune,vathrune,place,Take the false sixth flame away from the thieves and turn the bronze guardians out of the crowd.,content/city-maps/vathrune.json
+city-vathrune,vathrune,place,Get the false flame away from the thieves and recover the offerings already taken from the pilgrims.,content/city-maps/vathrune.json
 city-vathrune,resident-civic-council,place,Mapped local ground. Five-Petal Court · Resident Civic Council · Awning Square · Compact Assembly.,content/city-maps/vathrune.json
 city-vathrune,dragonborn-vathrune,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dragonborn-vathrune.md
-city-veyport,veyport,place,Take back the bottled tide before a pirate syndicate empties the harbor’s strongrooms.,content/city-maps/veyport.json
+city-veyport,veyport,place,"Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end.",content/city-maps/veyport.json
 city-veyport,canal-pilots-stair,place,Mapped local ground. Seven Shutters Hall · Canal Pilots’ Stair · The Long Auction Hall · Assembly of Harbors.,content/city-maps/veyport.json
 city-veyport,human-states,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/human-states.md
-city-veyrhold,veyrhold,place,Get the cadets clear and take command of the stolen armor before the midnight drill.,content/city-maps/veyrhold.json
+city-veyrhold,veyrhold,place,Break Wolz’s hold on the cadets and let the willing recruits say what they want before the march.,content/city-maps/veyrhold.json
 city-veyrhold,remount-court,place,Mapped local ground. Westbank School · Remount Court · Service Academy · Central Command.,content/city-maps/veyrhold.json
 city-veyrhold,veyr-regional-security,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/veyr-regional-security.md
-city-vhalzareth,vhalzareth,place,Stop the sale on the hanging platform and give the captives a way off the ledge.,content/city-maps/vhalzareth.json
+city-vhalzareth,vhalzareth,place,Stop the hanging market and get people off both ledges on terms they choose.,content/city-maps/vhalzareth.json
 city-vhalzareth,stepside-kitchens,place,Mapped local ground. Lantern Exchange · Stepside Kitchens · Lower Measuring Walk · Safe-Conduct Registry.,content/city-maps/vhalzareth.json
 city-vhalzareth,elves-underdark,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/elves-underdark.md
-city-waymeet,waymeet,place,Return the giant’s shoe before the walking road carries off the heart of Waymeet.,content/city-maps/waymeet.json
+city-waymeet,waymeet,place,Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with.,content/city-maps/waymeet.json
 city-waymeet,boundary-walk-fork,place,Mapped local ground. Green Oak · Boundary Walk Fork · Communal Framing Floor · March Assembly Hall.,content/city-maps/waymeet.json
 city-waymeet,dwarves-accord,institution,Local authority and limits follow the named political owner and supplied city map.,world/politics/dwarves-accord.md

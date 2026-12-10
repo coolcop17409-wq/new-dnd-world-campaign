@@ -1,6 +1,6 @@
 # Ilarath — The Valley That Stole a Voice
 
-**The adventure.** Recover the stolen voices and catch the man the crystal needs to finish its song.
+**The adventure.** Return the valley listeners’ voices and discover who was meant to answer their falling cry.
 
 Ilarath is the seat of Ilvaran’s hereditary crown in a forested basin of the Silareth Ridges. [City map](../../../content/city-maps/ilarath.json) · [Regional lore](../../../world/politics/elves-underdark.md) · [Other adventures](#other-adventures)
 
@@ -8,37 +8,45 @@ Ilarath is the seat of Ilvaran’s hereditary crown in a forested basin of the S
 
 **Calanthe Ildew.** Calanthe strikes a listening bowl. From its rim comes a friend’s scream, cut off in the middle of her name. Calanthe mouths an answer. Nothing comes out.
 
-**Emrys Ilmaris.** Emrys shoulders through the Lower Gate with a silent passenger. The passenger’s shadow shouts a warning and leaps off the terrace.
+**Emrys Ilmaris.** Emrys brings a silent passenger through Lower Gate. In the water channel beside them, her reflection keeps moving after she stops. A warning in her voice comes from farther down the channel.
 
 ## Behind the trouble
 
-An acoustician cut a passage through a buried crystal that keeps the last sound it hears. Now the crystal is taking voices to finish a song sung before the Convergence. Its final missing note is the cry of someone falling.
+Ilvaran’s seat makes working models of water and sound from its scattered valleys. Each valley’s listeners teach a different part of a very old call. Aurelian laid their bowls together in Stone Model Hall for the first time. An acoustician fitted a resonant crystal underneath to make the display audible in the audience hall. It repeats a voice once, then keeps it. The supposedly unfinished song is a warning call: the falling cry belongs to someone who was caught.
 
 ## Chapters
 
-### The echo hunt
+### The missing answer
 
-Chase the shouting shadow across the lower terraces to find the stolen voices’ way in. Or have Osmeril play a descending note beside the Stone Model Hall. A section of floor hums and lifts like a lid.
+Trace Emrys’s passenger by the warning her shadow repeats. The “shadow” is a moving reflection cast by the polished water channels; it travels toward the bowl holding her voice. Calanthe can show this by shading a channel. Bring the bowl to the silent listener and she recovers enough speech to name the far valley whose answer is missing. Smashing the main crystal would also free the voices, at the price of every recording inside.
 
-**A personal stake.** One stolen voice refuses its old owner. It belonged to an apprentice made to sing for a noble patron. Give the apprentice a chance to answer in writing, hide the voice in Calanthe’s second bowl, or let the acoustician hear what his instrument has done.
+### Songs the court never heard
 
-### The unfinished choir
+Go to the carriers at Lower Gate and the players in the Circle of Replies. Each knows half a call. One valley refuses to sing under Aurelian’s name after another public model erased its contribution. Credit the carriers at a performance, recreate the call privately with Osmeril, or take the channel route through Cascade Galleries to hear the answer in the stone itself. Now the party knows what the cry signals and who is likely to be below.
 
-Under the hall, voices flutter between stone ribs. A phase spider slips into the gallery to hunt the silent listeners. Plucked strands tremble when it is about to return. Cross by the high ribs or set empty listening bowls ringing at the far end.
+One carrier invites the court’s soloist to sing into a plain clay cup. Everyone hears a lovely note. Then she taps the rim twice and an older carrier immediately moves to catch a falling partner. That second sound is a working call the model stripped out of the song. A soloist who learns it can lead the rescue below; a carrier invited to conduct will insist that her partners share the bow.
 
-### The fall
+### The stone choir
 
-The acoustician, deaf to his own cries, hangs over the central chasm. Let him go and the song ends at a terrible price. Catch him and release each voice to its owner, or give the crystal the falling cry it expects from a bowl carried safely down the shaft.
+Under the model, a phase spider hunts the silent listeners along three ribs. Set bowls ringing at one end or cross above its web and lower a line. An apprentice recognizes her own stolen solo. She wants it returned to her instead of to her patron’s exhibit. Free the listeners singly, carry the whole rack out intact, or break it before the predator returns. The acoustician hangs beneath the central shaft and can hear the rescue call.
+
+### The answering valley
+
+A spoken answer and a rope will catch him; the crystal remembers the fall and the answering rescue as one complete call. Release the voices to their owners, leave a consensual copy in the model, or break the display once everyone is clear. Which voices people hear at the next royal demonstration depends on the agreements the party made at the gate.
+
+**If the party gets ahead.** Breaking the crystal immediately stops it from taking more voices. The listeners in the galleries and the acoustician below them still need a way out. Flight or silence can solve real dangers without forcing an encore.
 
 ## Running the danger
 
-One phase spider hunts across three stone ribs over a 35-foot shaft. Bowls on the ledges let listeners locate a captive voice by turning the rim. A rope lowered beside the crystal reaches the trapped acoustician.
+Three stone ribs span a 35-foot shaft. A listening bowl points toward a voice when its rim vibrates. The rope below the central rib reaches the acoustician; the channels above carry sound farther than speech in the shaft.
 
-**If the party walks away.** Each public demonstration gives the crystal a new audience. Aurelian cancels his next one if he hears the captive voices. Otherwise a whole terrace wakes without speech.
+**At play.** For a vulnerable party use a giant spider in an accessible side gallery or a phase spider busy wrapping its prey several galleries away, giving rescuers time to reach the exit. For a strong group use a phase spider hunting across both sides of the ribs. Its poison and an open drop count together when judging the scene. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice.
 
 ## Afterward
 
-Finishing the song preserves a fragment of music nobody alive remembers. Breaking the crystal restores the voices at once and loses the song. Calanthe can recognize either act by touch.
+A complete call preserves the lost music; separating the bowls returns voices to their owners. A broken crystal leaves the living listeners free to decide what they wish to sing again.
 
 **Reward.** Aurelian offers the 200 gp fee for his next demonstration to bring both missing listeners back. Calanthe’s gift is hers to offer separately.
 
@@ -68,7 +76,7 @@ A loose gallery tile opens on a crawl behind the sky mosaic. From below, a rescu
 
 ### The Inlayer’s Blue
 
-Seluard opens a tray of lapis and finds a night sky deep enough to fall into. A thief is skimming stars with a silver net. Cross on the net’s shadow or catch him when he climbs back for air.
+Seluard’s lapis tray contains a sliver of the star gallery mosaic. Looking into it reveals the workshop that the rest of the mosaic hangs above. A thief with a lifting net is easing stones out of their setting. Enter from the gallery above, or keep watching the tray while another person finds the thief’s ladder.
 
 ### The Widow’s Supper
 
@@ -76,10 +84,10 @@ Eulalie sets a place for her wife and a clay figure comes to dinner. It wants to
 
 ### The Gate of Falling Petals
 
-Once a year a shower of stone petals falls upward from the Lower Gate. This year a youngster is riding one. Catch the next petal or play the gardener’s closing cadence before the shower reaches the clouds.
+Once each year the quarry masons hoist a cascade of carved petals on nearly invisible threads at Lower Gate. This year a youngster has caught a sleeve on the first petal. Climb beside the moving ropes or stop the old counterweight before the petal hits the crown block.
 
 ## Map and encounter references
 
 Basin Audience Hall · Water-Listeners' Lodge · Stone Model Hall · Lower Gate
 
-2014 *Monster Manual*. [Phase Spider · p. 334](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L48736-L48857)
+2014 *Monster Manual*. [Phase Spider · p. 334](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L48736-L48857) · [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691)

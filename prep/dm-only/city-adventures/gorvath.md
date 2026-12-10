@@ -1,6 +1,6 @@
 # Gorvath — The Beast Under the War Games
 
-**The adventure.** Keep the bulette out of the crowded stands and take the drum that directs it.
+**The adventure.** Stop the attack at the war games and give the river crews a chance to expose the frame-up.
 
 Gorvath is the inland river capital from which the Iron Dominion feeds armies and governs conquered lands. [City map](../../../content/city-maps/gorvath.json) · [Regional lore](../../../world/politics/iron-dominion.md) · [Other adventures](#other-adventures)
 
@@ -12,35 +12,43 @@ Gorvath is the inland river capital from which the Iron Dominion feeds armies an
 
 ## Behind the trouble
 
-An arena faction has trained a bulette to charge a pounding bronze drum. It plans to turn the beast loose during the games, kill a rival commander, and blame disloyal river crews. The handlers have already lost one drummer belowground.
+The Iron Dominion can compel river crews to supply its armies, then put those same crews on display at the war games. Urshak has trained a bulette to break ground where a particular arena drum pounds. He means to kill his commander in public and let the levied crews take the blame. He needs the public blame as much as he needs the kill.
 
 **Urshak, master of the arena drums.** He believes Gorvath remembers only victories and intends to write his own with a rival’s blood. Even in retreat he keeps time with his heel.
 
 ## Chapters
 
-### Buried rings
+### The trial run
 
-Follow Bolgar’s barge into the delivery tunnel or borrow Morgut’s place in the arena kitchens. A drumstick shakes in time with the beast underfoot. The missing drummer can demonstrate the quiet beat that makes it hesitate.
+At the Eastern Grain Rounds a handler tests the drum on a buried carcass. Take cover on stone and get the missing drummer out, or let Bolgar carry the party underneath by barge. His crew have been ordered to wear the river colors in the games. The boy below recognizes a second rhythm beaten from the stands. Silencing the practice drum saves the grain yard but leaves another instrument in play.
 
-**A personal stake.** A fighter from a subject settlement has been paid to accuse the river crews. Morgut catches her trying to return the money. Protect her during her next arena bout and she will point out the drummer disguised among the musicians, or let her leave and identify him by the three beats.
+### A fighter’s price
 
-### The champion’s entrance
+An athlete from a subject settlement was paid to identify a river drummer after the attack. She comes to Morgut’s cookfire to return the money. Enter her qualifying bout as a partner, guard her on the walk to the ring, or take the purse back to the payer and arrange a false accusation. She will not denounce the scheme while her teammates sit under armed guard. Winning their release changes who will stand beside the river crews.
 
-The rival commander is forced onto the sand as the crowd stamps. Get spectators onto the stone terraces, steal the arena drum, or intercept the handlers in the musicians’ gallery. The beast bursts through the softest patch of ground.
+The athlete asks for a partner to take a supervised fall in the sand. She shows where the drummer stands and asks the volunteer to listen with one ear to the ground. The vibration comes *before* the drummer lifts his hands. The judges can see both. The athlete will repeat the demonstration before a crowd if somebody gets her teammates out from under the gallery guard first.
 
-### Under the bronze stand
+### The night the sand moved
 
-The faction leader beats a second drum to bring down the occupied stand. Fight the leader among the hanging gongs, lure the beast into the empty practice pit, or lead the crowd in a different rhythm long enough to get them clear.
+Beneath the Bronze Casting Hall, workers rehearse the salutes. The bulette follows their vibrations along soft seams. Kharzug can move troops or clear civilian seats, but not both without warning Urshak. Take the reserve drum, bring the commander below to witness a test, or map the seam and turn the entry parade onto solid pavement. Urshak changes his public story if someone openly saves his intended victim.
+
+### The bronze games
+
+The party can challenge Urshak before the duel, face the beast on the sand, or let the athlete lead the rival salutes while Bolgar clears the river teams. The exposed commander can call off the spectacle or insist on finishing it. Someone who simply kills the beast may be acclaimed while innocent crews face reprisals. The rescued drummer and athlete decide whether to name the handlers and take that risk.
+
+**If the party gets ahead.** Seizing both drums prevents the staged attack. The athlete can still ask the party to get her teammates out and confront a military establishment that has already decided which witnesses it wants.
 
 ## Running the danger
 
-One bulette burrows under the sand. Stone terraces give it no easy approach. A veteran commands the gong gallery 25 feet above the ring. Two guards hold the stair until the stand starts to move.
+The drum gallery overlooks soft sand from 25 feet above. The burrower follows vibration under the sand; the stone terraces give the rescuers a clear route that the beast cannot easily follow.
 
-**If the party walks away.** If the handlers still hold both drums at the opening salute, they send the beast into the ring. Kharzug can take troops off the stands once he sees the floor buckle.
+**At play.** At lower levels let the burrower be a clearly marked arena hazard while a bandit or guard holds the reachable drum. For a party ready to face a bulette, select its actual emergence point and a veteran in a separate gallery. Don't count the crowd as combatants. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** At the opening salute, if Urshak still has a drummer within reach of the sand, the beast charges toward the vibration. Clearing the stand denies him his intended victims.
 
 ## Afterward
 
-A live capture leaves Gorvath a dangerous prize others will covet. Killing the beast saves the stands but lets any surviving handlers claim it ran wild. The freed drummer can name them if he chooses.
+The spectators, commander, drummer and athlete may know different parts of the plot. Saving the crowd earns public gratitude. Clearing the accused requires someone who saw the setup and is willing to speak.
 
 **Reward.** The commander names a 275 gp purse from his own games stake for saving the stands. Bolgar can claim the river crews’ freedom from this accusation only if someone exposes the handlers.
 
@@ -74,7 +82,7 @@ Carrion crawlers have paralyzed a night crew above the grain chutes. A worker ca
 
 ### Morgut’s Knife
 
-A ceremonial knife crawls toward its owner’s killer every time it tastes stew. Morgut follows it into a veterans’ feast. Keep the cook alive when the knife points or slip its quarry out through the kitchen for an answer.
+Morgut inherits a knife from a murdered cook. It twists toward its matching sheath every time it warms in a pot. At a veterans’ feast it points toward an officer’s boot. Follow him to whoever sold him the sheath or ask him to draw it in front of the kitchen crew. Only the people who saw the killing know who held the knife.
 
 ### The Stone Wrestlers
 

@@ -2,45 +2,51 @@
 
 [The Shipwright’s Leviathan](../merovar.md) · [City map](../../../../content/city-maps/merovar.json)
 
-Weighted desk score **90.4/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.4/100**. Rubric target **85**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** Merovar’s full-sized mould loft and two-harbor pilot signals become a working helm. No individual pilot can see the whole launch.
+
+**Natural session breaks.** A reply from inside the drawing; the grounded convoy; a pilot on the living rib and a caller ashore.
+
+**Shortest route.** Killing the creature works. The grounded convoy and trapped workers are physical consequences that can be resolved separately.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 4 | **City identity and worldbuilding.** The Great Mould Loft · The Open Mess · The Two-Harbor Signal House · Convoy Berth Exchange |
-| C02 | 5 | **Geography and explorable locations.** Down the throat and The pearl room. |
-| C03 | 5 | **Grand adventure.** Free the crew from the growing ship and keep it from ramming the quay. |
-| C04 | 4 | **Politics and competing powers.** A survivor can hear the creature singing to itself. She wishes to stay long enough to teach it a different harbor call. Escort her to the ear chamber or set the signal house answering from shore. The call can guide the creature once even if the wreckwright still holds his bell. |
-| C05 | 5 | **Player agency and branching design.** The wreckwright rings the convoy bell to bring his creation alongside. The creature is about to ram the occupied mess quay. Silence the bell, pilot the living ship out by tapping a rhythm on its ribs from within, or break the pearl heart. |
-| C06 | 4 | **NPCs and relationships.** Corazon Ensa and Jacinta Abate have independent openings. See People to play and the personal stake. |
+| C01 | 4 | **City identity and worldbuilding.** Merovar’s full-sized mould loft and two-harbor pilot signals become a working helm. No individual pilot can see the whole launch. |
+| C02 | 5 | **Geography and explorable locations.** The Great Mould Loft · The Open Mess · The Two-Harbor Signal House · Convoy Berth Exchange |
+| C03 | 5 | **Grand adventure.** Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors. |
+| C04 | 4 | **Politics and competing powers.** [Two captains for one animal](../merovar.md#two-captains-for-one-animal) |
+| C05 | 5 | **Player agency and branching design.** Killing the creature works. The grounded convoy and trapped workers are physical consequences that can be resolved separately. |
+| C06 | 4 | **NPCs and relationships.** Corazon Ensa, Jacinta Abate. [Behind the gills](../merovar.md#behind-the-gills) |
 | C07 | 4 | **Independent adventure portfolio.** The Supper That Floated, The Saltwind Oven, The Stolen Figurehead, The Last Convoy Race. |
-| C08 | 5 | **Encounter and dungeon design.** One chuul occupies the heart pool. The mallet rests on a shell ledge 15 feet above it. Each gill passage takes a person to the outer hull. Two dock thieves with the wreckwright hold the bell platform and can hear tapping from inside. |
-| C09 | 5 | **Living world and simulation.** When the convoy strikes its departure bell, the creature starts for open water by the shortest route. Lorenzo orders the nearest berth cleared when the ribs break the surface. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Lorenzo stakes 260 gp of his convoy’s salvage purse on a clear quay and a living crew. Corazon will make room for the survivors regardless of the hull’s fate. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Corazon offers drawings for a rescue cradle of her own design. Jacinta takes a friend diving when the harbor grows quiet. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Supper That Floated, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** The mallet rests on a shell shelf 15 feet above the heart pool. Outer gill slits open on the harbor; tapping a corresponding rib on the drawing carries a signal directly to that part of the hull. |
+| C09 | 5 | **Living world and simulation.** At the convoy bell the creature moves toward the sound. It changes course for a stronger signal from a matching rib. Lorenzo clears whichever berth he can reach. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../merovar.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../merovar.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../merovar.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at The Great Mould Loft. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at The Great Mould Loft.
 
-**T02 · Ignore the principal story.** Open The Supper That Floated instead. When the convoy strikes its departure bell, the creature starts for open water by the shortest route. Lorenzo orders the nearest berth cleared when the ribs break the surface.
+**T02 · Ignore the principal story.** Open [The Supper That Floated](../merovar.md#the-supper-that-floated) on its own. At the convoy bell the creature moves toward the sound. It changes course for a stronger signal from a matching rib. Lorenzo clears whichever berth he can reach.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../merovar.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** A survivor can hear the creature singing to itself. She wishes to stay long enough to teach it a different harbor call. Escort her to the ear chamber or set the signal house answering from shore. The call can guide the creature once even if the wreckwright still holds his bell.
+**T04 · Help an unexpected party.** [Two captains for one animal](../merovar.md#two-captains-for-one-animal) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Galeno can use these means: The convoy bell and the bone hull he grew. Their setback: An answering call from open water leads it past the quay.
+**T05 · Oppose someone powerful.** [The first voyage](../merovar.md#the-first-voyage) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Corazon offers drawings for a rescue cradle of her own design. Jacinta takes a friend diving when the harbor grows quiet.
 
-**T07 · Take a shortcut.** The wreckwright rings the convoy bell to bring his creation alongside. The creature is about to ram the occupied mess quay. Silence the bell, pilot the living ship out by tapping a rhythm on its ribs from within, or break the pearl heart.
+**T07 · Take a shortcut.** Killing the creature works. The grounded convoy and trapped workers are physical consequences that can be resolved separately.
 
-**T08 · Miss a lead.** Corazon Ensa and Jacinta Abate can introduce the threat independently. Enter through the jaw at slack water or cross from the Great Mould Loft through the new rib cage. A chisel sliding uphill indicates which way the thing is rolling. Jacinta knows a breathing pocket just behind its eye.
+**T08 · Miss a lead.** [The boat drawn on the floor](../merovar.md#the-boat-drawn-on-the-floor) supplies independent approaches; [Behind the gills](../merovar.md#behind-the-gills) gives another physical entry.
 
-**T09 · Leave the city.** When the convoy strikes its departure bell, the creature starts for open water by the shortest route. Lorenzo orders the nearest berth cleared when the ribs break the surface.
+**T09 · Leave the city.** At the convoy bell the creature moves toward the sound. It changes course for a stronger signal from a matching rib. Lorenzo clears whichever berth he can reach.
 
-**T10 · Stay after closure.** A living ship led to sea returns once a year to the harbor that woke it. A broken heart leaves a splendid dead hull and no whale-song under the mess floor. Open The Last Convoy Race independently.
+**T10 · Stay after closure.** A living creature led beyond the outer harbor may answer its crew’s call in another season. A broken heart leaves a dead hull and ends that possibility. The Last Convoy Race can open independently.
 
-**T11 · Take an obvious approach.** Down the throat leads to The pearl room. One chuul occupies the heart pool. The mallet rests on a shell ledge 15 feet above it. Each gill passage takes a person to the outer hull. Two dock thieves with the wreckwright hold the bell platform and can hear tapping from inside. The decision at The sea gate can also be reached early.
+**T11 · Take an obvious approach.** Destroying the heart early ends the danger it poses. The stranded convoy and the people caught between bone and hull still have a rescue on their hands. If both are already clear, the story ends with the launch.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../merovar.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

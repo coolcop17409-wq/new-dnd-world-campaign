@@ -2,45 +2,51 @@
 
 [The Beast in the Royal Crucible](../embercrown.md) · [City map](../../../../content/city-maps/embercrown.json)
 
-Weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** Family scrap is recognizable at Aundar’s tables. The royal hearth and South Casting House are different places with different people able to intervene.
+
+**Natural session breaks.** The halted pour; the collar at the family supper; the hatchling’s plinth and the buyer at the gate.
+
+**Shortest route.** Freeing the young settles the animal crisis. It leaves a collar someone can sell again.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Royal Forge · Pattern Court · South Casting House · Hall of Stewardship |
-| C02 | 5 | **Geography and explorable locations.** Across the casting floor and The bell chamber. |
-| C03 | 5 | **Grand adventure.** Get the hatchling out of the royal forge before its parent burns through the casting floor. |
-| C04 | 4 | **Politics and competing powers.** The buyer displays the stolen collar at a private supper above the casting floor. Brodun knows the host and can get two guests in. Steal the collar as the course is served or tell the guests what it once held. Its hollow studs make the hatchling’s distress call audible. |
-| C05 | 5 | **Player agency and branching design.** The thief has climbed onto the swinging pour bridge. He threatens to dump the molten charge if cornered. Face him above the pool, get the strikers to swing the bridge to the empty casting pit, or leave him to the watch while the family reunites. |
-| C06 | 4 | **NPCs and relationships.** Griselda Aurhammer and Brodun Hollberg have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** Family scrap is recognizable at Aundar’s tables. The royal hearth and South Casting House are different places with different people able to intervene. |
+| C02 | 5 | **Geography and explorable locations.** Royal Forge · Pattern Court · South Casting House · Hall of Stewardship |
+| C03 | 5 | **Grand adventure.** Free the hatchling before the next pour and decide who gets the bronze that bound its parent. |
+| C04 | 4 | **Politics and competing powers.** [A wedding gift at Long Table Hall](../embercrown.md#a-wedding-gift-at-long-table-hall) |
+| C05 | 5 | **Player agency and branching design.** Freeing the young settles the animal crisis. It leaves a collar someone can sell again. |
+| C06 | 4 | **NPCs and relationships.** Griselda Aurhammer, Brodun Hollberg. [Inside the cooling house](../embercrown.md#inside-the-cooling-house) |
 | C07 | 4 | **Independent adventure portfolio.** The Crown Mold, The Gilder’s Sun, The Last Wagon, Supper of Seven Metals. |
-| C08 | 5 | **Encounter and dungeon design.** One salamander holds the hot channel. Two stone piers give cover from its reach. The hatchling’s plinth sits 20 feet beyond on a raised rail. The thief uses bandit statistics and avoids the parent. |
-| C09 | 4 | **Living world and simulation.** When the next furnace charge reaches pouring heat, the thief tips the plinth in. Albrecht clears the lower floor once the first walking flame appears. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Griselda’s foundry crew offers 300 gp from its own pooled share of the royal casting to recover the hatchling and clear the crew. A ruined casting costs the court its bronze, not the rescuers their fee. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Griselda will cast a small bell bearing the helper’s mark and invite them back to hear its first note. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Crown Mold, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** Stone piers screen the return channel below the elevated pour bridge. An operator on the rail can rotate a plinth to the cold side. Someone standing at the plinth cannot also keep the bridge clear. |
+| C09 | 4 | **Living world and simulation.** Hafgrim sends the plinth to the hot floor when the next batch of household metal is called. Albrecht clears the lower hall when the parent reaches it. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../embercrown.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../embercrown.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../embercrown.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Royal Forge. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Royal Forge.
 
-**T02 · Ignore the principal story.** Open The Crown Mold instead. When the next furnace charge reaches pouring heat, the thief tips the plinth in. Albrecht clears the lower floor once the first walking flame appears.
+**T02 · Ignore the principal story.** Open [The Crown Mold](../embercrown.md#the-crown-mold) on its own. Hafgrim sends the plinth to the hot floor when the next batch of household metal is called. Albrecht clears the lower hall when the parent reaches it.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../embercrown.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** The buyer displays the stolen collar at a private supper above the casting floor. Brodun knows the host and can get two guests in. Steal the collar as the course is served or tell the guests what it once held. Its hollow studs make the hatchling’s distress call audible.
+**T04 · Help an unexpected party.** [A wedding gift at Long Table Hall](../embercrown.md#a-wedding-gift-at-long-table-hall) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Hafgrim can use these means: Access to the hot charge and pour bridge. Their setback: A freed hatchling draws its parent away from the workers.
+**T05 · Oppose someone powerful.** [The final casting](../embercrown.md#the-final-casting) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Griselda will cast a small bell bearing the helper’s mark and invite them back to hear its first note.
 
-**T07 · Take a shortcut.** The thief has climbed onto the swinging pour bridge. He threatens to dump the molten charge if cornered. Face him above the pool, get the strikers to swing the bridge to the empty casting pit, or leave him to the watch while the family reunites.
+**T07 · Take a shortcut.** Freeing the young settles the animal crisis. It leaves a collar someone can sell again.
 
-**T08 · Miss a lead.** Griselda Aurhammer and Brodun Hollberg can introduce the threat independently. Erland feels a small answering tap through the mold. Follow his signals across the raised mold beds or use the cool returns beneath Pattern Court. The thief’s buyer still has the collar and would gladly exchange it for a way out.
+**T08 · Miss a lead.** [The metal that answers](../embercrown.md#the-metal-that-answers) supplies independent approaches; [Inside the cooling house](../embercrown.md#inside-the-cooling-house) gives another physical entry.
 
-**T09 · Leave the city.** When the next furnace charge reaches pouring heat, the thief tips the plinth in. Albrecht clears the lower floor once the first walking flame appears.
+**T09 · Leave the city.** Hafgrim sends the plinth to the hot floor when the next batch of household metal is called. Albrecht clears the lower hall when the parent reaches it.
 
-**T10 · Stay after closure.** Reunited, the salamanders leave by the hot underchannel. Binding the parent again may save the forge at the cost of a new enemy. A flooded furnace cools for weeks. Open Supper of Seven Metals independently.
+**T10 · Stay after closure.** The reunited salamanders can leave by the hot channel. Melting the collar makes another binding impossible with that piece of bronze. The bell can bear the names of those who supplied it. Supper of Seven Metals can open independently.
 
-**T11 · Take an obvious approach.** Across the casting floor leads to The bell chamber. One salamander holds the hot channel. Two stone piers give cover from its reach. The hatchling’s plinth sits 20 feet beyond on a raised rail. The thief uses bandit statistics and avoids the parent. The decision at At the lip can also be reached early.
+**T11 · Take an obvious approach.** Finding the plinth and opening the hot channel immediately can end the emergency. Whether the buyer keeps the means to repeat it is a different choice, and the crew who stood by Hafgrim will live with the outcome.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../embercrown.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

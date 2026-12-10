@@ -1,50 +1,58 @@
 # Veyrhold — The Irons That Marched at Midnight
 
-**The adventure.** Get the cadets clear and take command of the stolen armor before the midnight drill.
+**The adventure.** Break Wolz’s hold on the cadets and let the willing recruits say what they want before the march.
 
 Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River. [City map](../../../content/city-maps/veyrhold.json) · [Regional lore](../../../world/politics/veyr-regional-security.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Florian Metz.** Florian erases a name from a school slate. It reappears in wet chalk, followed by a drawing of a boot. Outside the window, the owner of that boot has been dead for a year.
+**Florian Metz.** Florian wipes a boy’s slate clean. A boot with a familiar broken strap appears in wet chalk. He last saw the boy drawing that same boot before he went missing from the school.
 
 **Greta Hassel.** Greta hears marching after the horses are bedded down. Empty armor crosses Remount Court carrying a sleeping cadet. None of the horses will look at it.
 
 ## Behind the trouble
 
-An officer stole the command plate from a retired helmed horror. He uses the construct to abduct cadets for a private fighting company. The school’s old muster slates remember the soldiers who died in that armor. Their last warning is trying to get through.
+Veyr trains officers and engineers together. Captain Wolz can recruit through the Service Academy but cannot lawfully erase cadets from their households at Westbank School. He took the command plate from a retired helmed horror to move unwilling recruits at night. The academy once sent messages between a pair of bronze-framed muster slates. While the armor is near either one, a mark on one appears on the other. A cadet carried his pocket slate into the cell. Its mate hangs at Westbank. The mark now appearing at Westbank is a cadet drawing his father’s boot, the way he always did at school.
 
 **Captain Wolz, officer who commands the stolen armor.** He gives every recruit an engraved brass button and keeps a second button for each deserter. He calls that remembering their names.
 
 ## Chapters
 
-### Follow the boots
+### The boy who drew a boot
 
-The armor leaves square prints without a heel mark. Follow them past the stables, or let Florian ask the slate to draw the last thing its soldier saw. The drawing shows a remount ring with a gate under the reviewing stand.
+Florian knows the pupil who always draws the loose strap on that particular boot. Greta recognizes the strap from the old stable uniform; she once lent the boy her awl so he could repair it. Follow Greta and the horses’ reaction across Remount Court, or draw a return mark on the school slate. The cadet answers with the shape of the viewing stand. If someone outside signals when the viewing stand is empty, he can get one younger prisoner past the guard. He also says that some older cadets came willingly.
 
-**A personal stake.** Greta’s favorite recruit says he chose this company because no officer ever remembered his name before. Let him challenge the lieutenant in the ring or help him get the younger cadets out through the remount stalls. He will not accept a rescue that brands him a deserter.
+### A place in the company
 
-### The private company
+Enter the service yard as a sparring partner, come through the horse stalls with Greta, or wait at the Furnace Workers' Kitchen where recruited cadets eat without their officer. Wolz promises that skill will matter more than birth or accent. One veteran really did teach frightened pupils to defend themselves. One pupil wants to stay, one wants to leave with her brother. Let both have a say in how to reach the students locked below the ring.
 
-Cadets are sparring below the service yard under the officer’s veteran lieutenant. One cadet wants to defect, another is proud of her first victory and defends him. Win her trust in the ring, catch the lieutenant alone, or go through the old horse stalls to the command room.
+### The engineers’ trial
 
-### Break ranks
+At the Service Academy’s practice yard the command plate orders the armor across a sequence of obstacles. The engineer who designed the drill can bar one passage but will not turn her obstacle into a lethal trap for children. Use a public trial to draw the horror toward Remount Court, take the plate from Wolz during an inspection, or let the cadets win the confidence of their own sentries. They can hold a way out before the midnight march.
 
-The officer orders the helmed horror to clear the yard, including its own recruits. Its command plate is on his breastplate. Steal it from the stand, engage the construct while the cadets get out, or lure it under the iron gate and let the stable crew drop the bars.
+The engineer offers a mounted cadet a choice of practice gates. At the first gate he must salute Wolz. At the second he can take his younger brother’s hand and walk away on foot. The lieutenant has been taught that everyone in formation volunteered. Let him see who gets barred at that second gate. He can dismiss his own sentries on the spot, even if he still refuses to arrest his captain.
+
+### When the cadets break ranks
+
+Wolz moves the remaining recruits toward Central Command under cover of a legitimate exercise. Confront him in the yard, defeat or divert the horror, or put willing cadets at the head of the column so they can lead it home. Showing where he exceeded his authority may turn the lieutenant. Taking the plate ends coercion; it does not entitle anyone else to decide which soldiers will volunteer in daylight.
+
+**If the party gets ahead.** A direct theft of the plate stops the abductions. The prisoners below the ring can still be released and the older cadets can still decide what service means to them. If they are already free, do not stage a second forced march.
 
 ## Running the danger
 
-One helmed horror obeys the officer. One veteran lieutenant watches the sparring ring. The officer uses guard statistics and wears the command plate. A horse-width passage bypasses the 40-foot yard but offers no view of the stand.
+A passage wide enough for one horse bypasses the reviewing stand. The command plate must be worn within the construct’s hearing to issue an order. The engineer’s gate can split the yard without trapping the cadets inside it.
 
-**If the party walks away.** At the next midnight drill the company moves trained cadets to a new billet. Rudek can keep his own pupils on campus once he realizes someone has been taking them.
+**At play.** For a small or low-level party field a guard or animated armor at the plate, with the unreached helmed horror on the drill track. For a high-level group the actual horror and veteran lieutenant can be on adjacent approaches. Determine its spell immunities before contact and retain them. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** At the next midnight exercise Wolz moves the assembled recruits if he still commands the armor. Rudek can keep pupils who reach his school under shelter.
 
 ## Afterward
 
-Capturing the plate ends this officer’s command of the armor. People who joined willingly may leave or defend him. A broken construct yields a handful of old service badges that families can recognize.
+Taking the command plate ends the horror’s obedience to Wolz. Free cadets decide where they will go. Families can hear the warnings left on the old school slate.
 
 **Reward.** Rudek pledges 180 gp from his own officer’s savings for the return of his pupils. He gives it whether they agree to return to school or choose another life.
 
-Greta offers riding lessons on her own time. A freed cadet can bring a rescuer to meet the families whose voices came through the slate.
+Greta offers riding lessons on her own time. A freed cadet can bring a rescuer to meet the families who kept listening for their children at Westbank School.
 
 ## People to play
 
@@ -70,7 +78,7 @@ The iron dog uses mastiff statistics, with a key clamped in its teeth. It follow
 
 ### The Furnace Choir
 
-The academy furnace starts singing old marching songs. Its stokers have gone down to find their missing comrade and stopped answering. Climb into the disused flue or damp the fire and call back the voice that sings off-key.
+A stoker hears his lost sister’s marching song through the furnace after the shift changes. A group trapped in a disused flue is singing in the intervals when the bellows stop. Shut the draft and listen from two openings to locate them, or enter above the hot work floor with a stoker who knows the old passage.
 
 ### The Empty Cistern
 
@@ -84,4 +92,4 @@ A masked duelist has challenged three veterans and left each alive with a scorch
 
 Westbank School · Remount Court · Service Academy · Central Command
 
-2014 *Monster Manual*. [Guard · p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382) · [Helmed Horror · p. 183](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554) · [Mastiff · p. 332](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L42630-L42727) · [Veteran · p. 350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081)
+2014 *Monster Manual*. [Guard · p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382) · [Helmed Horror · p. 183](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554) · [Mastiff · p. 332](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L42630-L42727) · [Veteran · p. 350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081) · [Animated Armor · p. 19](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523)

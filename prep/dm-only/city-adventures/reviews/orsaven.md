@@ -2,45 +2,51 @@
 
 [The Firebird at the Marigold](../orsaven.md) · [City map](../../../../content/city-maps/orsaven.json)
 
-Weighted desk score **92.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **92.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** The Marigold rents scenery across a working river. Tenants who know which yards face a fire become witnesses against the people offering to buy them.
+
+**Natural session breaks.** The matinee; the children’s refrain on the opposite quay; the buyers’ preview.
+
+**Shortest route.** Silencing the song stops further spread and leaves the property scheme open to the tenants’ own response.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Marigold Playhouse · North Quay Glazier · Workers’ drying gallery · Southern River Yard |
-| C02 | 5 | **Geography and explorable locations.** The curtain rises and After the lantern. |
-| C03 | 5 | **Grand adventure.** Empty the burning playhouse, recover the firebird’s broken heart and keep the fire off North Quay. |
-| C04 | 4 | **Politics and competing powers.** Felix realizes someone paid an old street singer to teach the closing line to children on the quay. Find the singer at her usual corner. Turn the refrain into a new song with the children, or escort their boat downriver while the firebird follows its last performance. |
-| C05 | 5 | **Player agency and branching design.** At North Quay Glazier the bird circles its furnace while a fire elemental burns its way toward the timber yard. Refit the two heart fragments to guide the bird home, hold the elemental on the stone floor while the yard empties, or quench the furnace and sacrifice the bird. Agatha can clear the yard if she hears the theater bell. |
-| C06 | 4 | **NPCs and relationships.** Kitty Cresswell and Pascal Rudge have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** The Marigold rents scenery across a working river. Tenants who know which yards face a fire become witnesses against the people offering to buy them. |
+| C02 | 5 | **Geography and explorable locations.** Marigold Playhouse · North Quay Glazier · Workers’ drying gallery · Southern River Yard |
+| C03 | 5 | **Grand adventure.** Stop the fire crossing from the Marigold to the quay and find who stands to own the burned yards. |
+| C04 | 4 | **Politics and competing powers.** [Take the play across the river](../orsaven.md#take-the-play-across-the-river) |
+| C05 | 5 | **Player agency and branching design.** Silencing the song stops further spread and leaves the property scheme open to the tenants’ own response. |
+| C06 | 4 | **NPCs and relationships.** Kitty Cresswell, Pascal Rudge. [The landlords’ preview](../orsaven.md#the-landlords-preview) |
 | C07 | 4 | **Independent adventure portfolio.** The Empty Mews, The Borrowed Lark, The Ballast Garden, The Night Parliament. |
-| C08 | 5 | **Encounter and dungeon design.** One fire elemental can emerge when the closing line is sung. The bird circles above the furnace and never attacks on its own. The drying racks form three 20-foot lanes. The extortionist’s two accomplices guard the river stairs and will run if the elemental reaches them. |
-| C09 | 5 | **Living world and simulation.** The next time the crowd sings the refrain, fire crosses to a quay lantern. The extortion crew leaves when the tenants start running. A warned company can change the song. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Agatha puts up 250 gp from her yard’s winter reserve to get the trapped workers and playgoers out. Kitty can also offer the company’s stage after it reopens. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Kitty offers the company’s backstage hospitality and a part for anyone willing to rehearse. Rescued tenants can offer the use of their own courtyard when the play moves outside. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Empty Mews, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** The drying racks make three lanes about 20 feet long with a wet sheet or solid stair at each end. A cooling feather points toward its lit mate. The bird returns to its furnace; escaped fire follows fuel. |
+| C09 | 5 | **Living world and simulation.** When the final line is sung near a lit heart fragment, fire crosses to that lantern. An extinguished fragment can still be traced but carries no flame. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../orsaven.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../orsaven.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../orsaven.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Marigold Playhouse. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Marigold Playhouse.
 
-**T02 · Ignore the principal story.** Open The Empty Mews instead. The next time the crowd sings the refrain, fire crosses to a quay lantern. The extortion crew leaves when the tenants start running. A warned company can change the song.
+**T02 · Ignore the principal story.** Open [The Empty Mews](../orsaven.md#the-empty-mews) on its own. When the final line is sung near a lit heart fragment, fire crosses to that lantern. An extinguished fragment can still be traced but carries no flame.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../orsaven.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** Felix realizes someone paid an old street singer to teach the closing line to children on the quay. Find the singer at her usual corner. Turn the refrain into a new song with the children, or escort their boat downriver while the firebird follows its last performance.
+**T04 · Help an unexpected party.** [Take the play across the river](../orsaven.md#take-the-play-across-the-river) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** Bessamer Flint can use these means: Heart shards and a refrain spread through the cheap seats. Their setback: Her brother in the drying loft draws her away from the lantern.
+**T05 · Oppose someone powerful.** [The firebird’s last flight](../orsaven.md#the-firebirds-last-flight) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Kitty offers the company’s backstage hospitality and a part for anyone willing to rehearse. Rescued tenants can offer the use of their own courtyard when the play moves outside.
 
-**T07 · Take a shortcut.** At North Quay Glazier the bird circles its furnace while a fire elemental burns its way toward the timber yard. Refit the two heart fragments to guide the bird home, hold the elemental on the stone floor while the yard empties, or quench the furnace and sacrifice the bird. Agatha can clear the yard if she hears the theater bell.
+**T07 · Take a shortcut.** Silencing the song stops further spread and leaves the property scheme open to the tenants’ own response.
 
-**T08 · Miss a lead.** Kitty Cresswell and Pascal Rudge can introduce the threat independently. Get the audience out through the scenery dock or climb above the stage to lower the bird into an empty fire curtain. One fragment of its heart lies in the orchestra pit. Another glows in a river lantern carried by a fleeing extortionist.
+**T08 · Miss a lead.** [The interrupted matinee](../orsaven.md#the-interrupted-matinee) supplies independent approaches; [The landlords’ preview](../orsaven.md#the-landlords-preview) gives another physical entry.
 
-**T09 · Leave the city.** The next time the crowd sings the refrain, fire crosses to a quay lantern. The extortion crew leaves when the tenants start running. A warned company can change the song.
+**T09 · Leave the city.** When the final line is sung near a lit heart fragment, fire crosses to that lantern. An extinguished fragment can still be traced but carries no flame.
 
-**T10 · Stay after closure.** An intact bird returns to cold glass at sunrise and can fly one last silent circuit each opening night. A quenched one leaves a dark sculpture and a saved waterfront. A fugitive extortionist still has people who can recognize her. Open The Night Parliament independently.
+**T10 · Stay after closure.** An intact firebird returns to its furnace. A quenched one survives as cold glass. Quay residents decide what to do about the buyers once they know who paid to frighten them. The Night Parliament can open independently.
 
-**T11 · Take an obvious approach.** The curtain rises leads to After the lantern. One fire elemental can emerge when the closing line is sung. The bird circles above the furnace and never attacks on its own. The drying racks form three 20-foot lanes. The extortionist’s two accomplices guard the river stairs and will run if the elemental reaches them. The decision at The glassworks can also be reached early.
+**T11 · Take an obvious approach.** Breaking up the singing or finding the glassblower early genuinely stops new fires. It does not rescue someone already in the drying loft or reveal which buyers employed Bessamer. Let the tenants decide if they want the party for that second fight.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../orsaven.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

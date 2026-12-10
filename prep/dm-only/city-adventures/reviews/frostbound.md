@@ -2,45 +2,51 @@
 
 [The Pack That Wore Familiar Voices](../frostbound.md) · [City map](../../../../content/city-maps/frostbound.json)
 
-Weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
 
-| Dimension | Rating / 5 | Evidence in the city adventure |
+**Why here.** Frostbound’s open winter halls keep travelers alive. A predator appropriating their welcome calls threatens the custom that makes a road usable.
+
+**Natural session breaks.** A false call at the hall; a recovery at the snow bridge; the runner’s choice inside the pack’s shelter.
+
+**Shortest route.** Driving off the leader really opens the road. The people stranded along it still need a return route.
+
+| Dimension | Prior rating / 5 | Evidence in this edition |
 |---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Westfold Court · Sledge-Iron Yard · The Covered Granary · Hunt Forecourt |
-| C02 | 5 | **Geography and explorable locations.** Under the snow roof and The robber’s nursery. |
-| C03 | 4 | **Grand adventure.** Find the stolen wolf cubs and get the prisoners out of the snow den. |
-| C04 | 4 | **Politics and competing powers.** The smallest cub will follow the one robber who kept it warm. He will carry it into the open if someone promises him a way out. Ulfar wants to go in his place, knowing his own voice has become a lure. A party can escort either or go around the pack. |
-| C05 | 5 | **Player agency and branching design.** The lead wolf has a prisoner under its paw. A robber races for a loaded sledge with the last cub. Pursue, exchange prisoners one at a time, or hold the wolf in the narrow doorway while the hostages crawl clear. The dragon prison has no part in the wolves’ bargain. |
-| C06 | 4 | **NPCs and relationships.** Ysolda Rekkar and Ugroth Nuldan have independent openings. See People to play and the personal stake. |
+| C01 | 5 | **City identity and worldbuilding.** Frostbound’s open winter halls keep travelers alive. A predator appropriating their welcome calls threatens the custom that makes a road usable. |
+| C02 | 5 | **Geography and explorable locations.** Westfold Court · Sledge-Iron Yard · The Covered Granary · Hunt Forecourt |
+| C03 | 4 | **Grand adventure.** Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people. |
+| C04 | 4 | **Politics and competing powers.** [The second team](../frostbound.md#the-second-team) |
+| C05 | 5 | **Player agency and branching design.** Driving off the leader really opens the road. The people stranded along it still need a return route. |
+| C06 | 4 | **NPCs and relationships.** Ysolda Rekkar, Ugroth Nuldan. [A night inside the den](../frostbound.md#a-night-inside-the-den) |
 | C07 | 4 | **Independent adventure portfolio.** The Herd Under Hunt Hall, The Hide That Runs, The Singing Sledge, The White Stair Race. |
-| C08 | 5 | **Encounter and dungeon design.** Two adult winter wolves approach the yard from different lanes. The lead wolf stays by its hostage until it hears a cub. Two robbers wait by the sledge. The 15-foot store passage turns twice and blocks a straight line of cold breath. |
-| C09 | 5 | **Living world and simulation.** When the next sledge leaves for the pass with a cub aboard, the pack attacks its traces. Kadrum keeps another team at the hall for stragglers. |
-| C10 | 4 | **Stakes, rewards, and consequences.** Kadrum offers 190 gp from his own winter haulage earnings for the return of the people on the lost sledges. |
-| C11 | 5 | **Immersion and everyday life.** The local stop under Life between adventures. Ugroth offers his spare runner irons for a rescue sled. Ysolda makes space at the hall fire for the people who came back. |
-| C12 | 4 | **DM execution readiness.** Running the danger, The Herd Under Hunt Hall, and the linked 2014 sheets. Actual initiative and party resources belong to the live encounter. |
+| C08 | 5 | **Encounter and dungeon design.** A bridge rail, a shelf below it and two blind turns in the store passage give three ways to avoid a direct breath attack. A call carries farther across open snow than through the hay shelter. |
+| C09 | 5 | **Living world and simulation.** When a real runner answers from the snow bridge, the pack calls him onto the shelf below. Kadrum can stop departures from his own yard once a survivor gets back. |
+| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../frostbound.md#afterward) |
+| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../frostbound.md#life-between-adventures) |
+| C12 | 4 | **DM execution readiness.** [Running the danger](../frostbound.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
 
 ## Stress tests
 
-**T01 · Arrive without a job.** Meet the residents at Westfold Court. Use Life between adventures or the ordinary map stop.
+**T01 · Arrive without a job.** Use the ordinary stop with a resident at Westfold Court.
 
-**T02 · Ignore the principal story.** Open The Herd Under Hunt Hall instead. When the next sledge leaves for the pass with a cub aboard, the pack attacks its traces. Kadrum keeps another team at the hall for stragglers.
+**T02 · Ignore the principal story.** Open [The Herd Under Hunt Hall](../frostbound.md#the-herd-under-hunt-hall) on its own. When a real runner answers from the snow bridge, the pack calls him onto the shelf below. Kadrum can stop departures from his own yard once a survivor gets back.
 
-**T03 · Choose an unexpected place.** The additional named stop under Life between adventures has a map entry independent of the adventure.
+**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../frostbound.md#life-between-adventures).
 
-**T04 · Help an unexpected party.** The smallest cub will follow the one robber who kept it warm. He will carry it into the open if someone promises him a way out. Ulfar wants to go in his place, knowing his own voice has become a lure. A party can escort either or go around the pack.
+**T04 · Help an unexpected party.** [The second team](../frostbound.md#the-second-team) gives the party a potential ally whose interests differ from their own.
 
-**T05 · Oppose someone powerful.** The lead winter wolf can use these means: Two adult wolves, human calls and the den’s prisoners. Their setback: A cub taken beyond hearing makes the pack follow the runners.
+**T05 · Oppose someone powerful.** [The road home](../frostbound.md#the-road-home) follows a public or personal choice with independent consequences.
 
 **T06 · Pursue a relationship.** Ugroth offers his spare runner irons for a rescue sled. Ysolda makes space at the hall fire for the people who came back.
 
-**T07 · Take a shortcut.** The lead wolf has a prisoner under its paw. A robber races for a loaded sledge with the last cub. Pursue, exchange prisoners one at a time, or hold the wolf in the narrow doorway while the hostages crawl clear. The dragon prison has no part in the wolves’ bargain.
+**T07 · Take a shortcut.** Driving off the leader really opens the road. The people stranded along it still need a return route.
 
-**T08 · Miss a lead.** Ysolda Rekkar and Ugroth Nuldan can introduce the threat independently. Ulfar can point to the drift where the calls began. The sledge tracks go to the store pits. Above them the pack teaches its youngest hunter to say one perfect human name.
+**T08 · Miss a lead.** [The wrong voice](../frostbound.md#the-wrong-voice) supplies independent approaches; [A night inside the den](../frostbound.md#a-night-inside-the-den) gives another physical entry.
 
-**T09 · Leave the city.** When the next sledge leaves for the pass with a cub aboard, the pack attacks its traces. Kadrum keeps another team at the hall for stragglers.
+**T09 · Leave the city.** When a real runner answers from the snow bridge, the pack calls him onto the shelf below. Kadrum can stop departures from his own yard once a survivor gets back.
 
-**T10 · Stay after closure.** A complete exchange ends the visits. An escaped dealer has a live cub to sell. Wolves driven off leave prisoners in a snow den whose entrance the rescued runner can find. Open The White Stair Race independently.
+**T10 · Stay after closure.** An open route home gives the shelters a reason to keep answering strangers. An agreement with the pack leaves a hunting boundary; a defeated pack leaves an empty den and a runner to bring home. The White Stair Race can open independently.
 
-**T11 · Take an obvious approach.** Under the snow roof leads to The robber’s nursery. Two adult winter wolves approach the yard from different lanes. The lead wolf stays by its hostage until it hears a cub. Two robbers wait by the sledge. The 15-foot store passage turns twice and blocks a straight line of cold breath. The decision at Across the white yard can also be reached early.
+**T11 · Take an obvious approach.** Driving off or killing the lead wolf stops the ambush. The stranded families still have to reach home, and the missing runner’s shelter can be found from the scratched sledge iron. No replacements appear to prolong the hunt.
 
-**T12 · Run from owners.** Use the map, regional source and 2014 sheets at the end of the city page. Confirm who is on the scene before initiative.
+**T12 · Run from owners.** [Running the danger](../frostbound.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.

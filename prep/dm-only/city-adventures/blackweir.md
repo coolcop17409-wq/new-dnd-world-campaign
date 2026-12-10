@@ -1,46 +1,54 @@
 # Blackweir — The Ship with a Hunger in Its Keel
 
-**The adventure.** Get the stolen eggs out of the keel and clear the people trapped under the moving ship.
+**The adventure.** Clear the moving slipway and recover both shipments stolen from the quarry nest.
 
 Blackweir is a dragonborn island city in the Broken Isles, sustained by quarrying, shipbuilding and the households that feed both trades. [City map](../../../content/city-maps/blackweir.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Satara Rothak.** Satara hears someone knocking from inside a solid keel. The new hull lurches down the Great Slipway while the cradle is still bolted shut.
+**Satara Rothak.** Satara hears three knocks from inside a sealed keel. A caulker answers from under the hull. Then a claw reaches up between the ribs and a shore brace cracks.
 
-**Druzhek Urd.** Druzhek pulls a dockhand from the Basin Garden. A blue claw has punched straight through the man’s tool chest. It keeps opening and closing on the brass latch.
+**Druzhek Urd.** Druzhek pulls a dockhand from the Basin Garden. Two holes pierce his brass tool chest. As the man catches his breath, a great blue claw feels along the edge of the pool for him.
 
 ## Behind the trouble
 
-A smuggler concealed a stolen clutch of chuul eggs in a hollow keel. The adult is tearing the yard apart to reach them. The smuggler needs the ship afloat before the shells split and his buyers discover how little control he has.
+Blackweir’s quarry islands send stone to a shipyard that builds on tidal slips. Thuzram stole a clutch from a flooded quarry and packed it into the hollow keel of a work vessel. The chuul laid the eggs in a reef pool inside the cut. Island masons keep its inlet clear so the adult stays well away from the yards. Their parent follows their scent through water connected to the quarry. It cannot track a person or a dry wagon across an island.
 
 **Thuzram, egg smuggler.** He expects the buyer to take him aboard as well as the eggs. The tender has space for the clutch alone.
 
 ## Chapters
 
-### The wet sawpit
+### Under the launched hull
 
-Follow the smell of brine up the dry slip, or get Shau to show where the ship cook heard scratching below an empty stove. Pebbled eggshell and tar mark the seams of a hidden door.
+The keel hits a flooded groove and the parent reaches up through the ribs. Rescue the caulker pinned beneath the hull, ground the unfinished ship on the empty slip, or board before it reaches the basin. Knocks from inside come from a second worker locked in with the clutch. Freeing her reveals that Thuzram has already sent the earliest shipment to a quarry buyer.
 
-**A personal stake.** A buyer waits on a black-bottomed tender just off the yard. Zugor recognizes its stone ballast as cargo his quarry lost a month ago. At the bottom of its hold the stolen blocks slide to port every time the adult brushes the hull. Wedge the blocks to reach the buyer’s cabin, or let them shift and catch the fleeing buyer at the high rail. His tender has a live well big enough to carry the eggs safely back to open water.
+### The cut between islands
 
-### Into the hull
+At Samples Hall, Zugor matches a stone wedged in the keel to a seam at the Lower Dressing Floor. Obruk can take a party along exposed beds at low tide. Shau knows the kitchen boat that goes around in deeper water. In the abandoned cut they find the damaged reef pool and the masons cut off there. A mason who helped Thuzram will show the old inlet if allowed to bring the missing masons out first. Widening it gives the parent a way home.
 
-A skirting plank leads above the flooded keel. A caulker’s hatch opens behind the smuggler’s guards. The chuul can reach through the ribs with its claws. A small basket of eggs draws it away from a trapped caulker.
+At the cut an older mason refuses the first boat. Her apprentice is across the inlet with an injured leg. She can hear his hammer only when the wash recedes. Bringing the kitchen boat around lets both ride home; exposing the inlet by draining the pool gives him a walking route but leaves the eggs without water. Show the falling waterline before anyone has to choose.
 
-### Launch night
+### The buyer’s tender
 
-The smuggler breaks the last chock. A half-finished ship and everyone under it start sliding toward the basin. Fight him on the tilting deck, release the eggs down the open ballast chute, or ground the hull on the empty side of the slip before the adult reaches the crowd.
+The first shipment is aboard a black-bottomed tender taking on ballast at Hook Quay. Pose as quarry hands to get under its hatch, board from the suspended timber stage, or use the masons’ bait baskets to draw the parent past the guards. The buyer wants the eggs; Thuzram wants a berth. Tell him that berth was sold twice and he may give up the live well in return for passage ashore.
+
+### A tide to choose
+
+Open the inlet and use the live well to carry the brood back on the flood. If the quarry route is closed, return the eggs by the outer reef with the adult alongside. Fight the adult if it threatens the occupied quay, or draw it onto the quarry side of the gate and let the masons close it after the clutch. Whichever route the party uses determines whether the damaged yard or the old quarry reopens first.
+
+**If the party gets ahead.** Handing over the keel’s eggs can end the attack at the slip. The earlier shipment and damaged nursery still exist. If both shipments are recovered early, deliver them directly and let the quarry households decide what to do with the exposed nest.
 
 ## Running the danger
 
-One chuul reaches the open ribs from the water. Two smugglers stand above it on a deck pitched toward the basin. A bracing timber grants cover from one side but leaves a 15-foot scramble to the egg hatch.
+The keel ribs are open to the basin on one side; solid timber protects the landward plank. A person at the hatch can see the eggs and the dockhand but cannot reach the launch chock from there.
 
-**If the party walks away.** When the shipwrights remove the last shore brace, the smuggler makes his launch attempt. Druzhek evacuates the low slip as soon as he sees the claws.
+**At play.** A low-level party can meet hired bandits at the tender while the adult chuul remains visible beyond solid ribs. For a party equipped for a submerged fight, use the chuul in open tidal water and stage the buyers at the next berth, not as automatic reinforcements. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** If the yard starts removing shore braces, Thuzram breaks the last chock and tries to reach the buyer’s tender. Druzhek clears the low slip as soon as he sees the adult.
 
 ## Afterward
 
-A clutch returned to open water draws the adult away. Keeping it for sale brings the buyer to the yard. Grounding the ship can save everyone on the quay while costing its builder a season.
+Returning both shipments through a flooded passage draws the adult toward the quarry. Taking the buyer’s tender ends his trade here. A grounded hull may still cost its builder a season.
 
 **Reward.** Zugor puts up 240 gp from his quarry’s launch payment to save the workers under the hull. The workers owe him nothing for the rescue.
 
@@ -70,7 +78,7 @@ A grick lies between the kitchen flue and the diver. It cannot reach the long st
 
 ### The Mason Below the Tide
 
-Obruk chips a block and hears a pick answering from the other side. A quarry pocket holds a live stoneworker and an air bell. Dive in at slack water or follow the sound along the old shelf.
+Obruk hears a pick answer his own from inside a block. A stoneworker is trapped in an air pocket on the far side of a drowned seam. Compare taps from the dry shelf and the waterline to find her. Break through from above to keep her air, or dive the longer way and lead her back along a line.
 
 ### The Guest Keel
 

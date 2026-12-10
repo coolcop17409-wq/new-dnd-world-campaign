@@ -1,6 +1,6 @@
 # Kithring — The Eighth Knock
 
-**The adventure.** Get the children out of the eighth hall and recover the hammer before the central bridge loses its piers.
+**The adventure.** Recover the people inside the eighth hall and stop the common piers shedding their iron.
 
 Kithring is the capital of Talveren, where seven founding holds share a cavern near Lake Orun. [City map](../../../content/city-maps/kithring.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
@@ -8,37 +8,45 @@ Kithring is the capital of Talveren, where seven founding holds share a cavern n
 
 **Frida Koppel.** Frida hears eight knocks pass around the seven holds. On the last knock, every iron nail in the Caravan Hearth leaps an inch out of the wall.
 
-**Hannelore Kesselbach.** Hannelore hears a missing pack child knock from inside a solid pier. The child says there is a whole hall in there and something is eating the door.
+**Hannelore Kesselbach.** Hannelore hears a missing child tap the eighth knock from inside a hollow bridge pier. Through a crack she can see a wooden spoon and hear something on the other side chewing metal.
 
 ## Behind the trouble
 
-The seventh builders’ hammer sealed an abandoned cavern where gravity draws iron sideways. A prospector stole it and opened the way to an eighth hall. Rust monsters followed the smell of exposed metal into the bridge piers.
+Kithring’s seven holds lean on common piers built by families who belong to more than one hold. The original builders sealed an iron-drawing seam with a hammer acting as a wedge. At festival time the seven halls answer one another with hammer blows. A prospector heard an eighth answer, pulled the wedge and opened a buried workers’ hall. The seam now pulls iron from the common bridges.
 
 ## Chapters
 
-### The singing span
+### A bridge held with wood
 
-Frida’s bridge gauges show which pier is empty inside. Hang from the repair sling to reach a crack or follow the pull of a loose nail through the caravan cellars. Iron blades drag toward the walls as the passage narrows.
+Help Frida get the caravan children off a failing span or go through Hannelore’s cellars to reach the hollow pier. A child on the far side plays the eighth knock with a wooden spoon. Wood stays put. Iron slides sideways when the echoes coincide. Get the children out along timber and find the prospector pinned by his belt. He knows where he dropped the hammer, but not why the eighth hall was inhabited.
 
-**A personal stake.** A displaced pack family has already moved into the hall’s dry upper chamber. Hannelore will not shut the way on them. Reach that chamber through a gap the children know, or ask the prospector to hold the hammer’s pull off the ladder while they descend.
+### A supper for the eighth table
 
-### The guests below
+Families from several holds recognize carvings carried out by the children. The people who built the common piers ate at an eighth table and kept a back door by the lake. Share the carvings at Caravan Hearth, or descend through the lakeward stores with Gudrun. Displaced families are already using that back chamber as a home. They will guide the party around the seam if they can move the sleepers before the front is sealed.
 
-The missing children are on a stone gallery feeding buckles to two rust monsters to keep them quiet. A prospector hangs from his iron belt on the far wall. Cross on wood, bargain for the hammer, or fight from the narrow mouth while Hannelore gathers the children.
+A child at the eighth table can build the old lakeside door out of butter knives and bread. She puts the knife for the latch on the outside; the sleepers inside cannot lift it when the rock shifts. Let the party try the model from both sides. The child shows where her grandparents keep a spare wooden peg. It gives a rescuer approaching from the lake a way to open the actual door quietly.
 
-### The eighth knock
+### The hammer at Loadstone Court
 
-The old hammer can seal the hall only from inside. Knock it home and escape by the cold spring on the far side, turn the hammer face outward to hold the entrance open, or take everyone out and bring down the weakened pier. Knut will put his own shoulder under the gate for the last person through.
+Loose iron and the hammer have been drawn to opposite sides of the same mineral face. Approach by Frida’s wooden bridge gauges and planks, or use the prospector’s pinned belt as a guide from the lake. Rust monsters feed along the exposed piers. The seven founding holds can silence their hammers one by one to weaken the pull. A hold that fears losing its bridge may close its side first.
+
+### The last knock
+
+Drive the wedge home from inside and leave by the lake, brace the seam open with timber while the new residents move, or sacrifice one bridge to bury the mineral face. Knut can open his own hall for the displaced. He cannot pledge beds belonging to the other six. The next feast has an eighth table only if the workers and hosts choose to set one.
+
+**If the party gets ahead.** Retrieving and replacing the hammer early ends the iron pull. The party knows from the first answering knock that people may be on the far side. Water access and the families’ choice of home remain real under any outcome.
 
 ## Running the danger
 
-Two rust monsters circle the right pier. A 20-foot wooden scaffold crosses their hollow. Metal pulls toward the far wall inside the eighth hall. An unladen person can use the rope ladder on the near wall without being drawn aside.
+A wooden scaffold spans the 20-foot hollow. Loose iron drags toward the far wall on the echo of the seventh hammer. Wood and the lakeward passage remain reliable once the party identifies that rhythm.
 
-**If the party walks away.** When another wagon crosses the damaged pier, loose iron tears from the supports. Frida can stop crossings if she reaches the span first.
+**At play.** Use one rust monster feeding visibly away from the wooden exit for a small party with vulnerable equipment. A stronger group may meet several feeding at different piers, with a reachable lake approach free of metal. Fix which pier is already unsafe before entry. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the seven hammers sound together, the unwedged seam draws loose iron across the cavern. Frida can close a damaged span while the party finds the wedge.
 
 ## Afterward
 
-An open hall gives displaced households somewhere to explore if they choose. Sealing it spares the bridges. Dropping the pier leaves two holds reachable only by the lake route.
+A closed seam saves the common piers. A timber-braced opening gives the residents time and choice. Sacrificing a pier diverts some journeys to the lake.
 
 **Reward.** Knut commits 240 gp from his hold’s own bridge fund for recovering the children and keeping a crossing open. Frida’s gauges belong to her.
 
@@ -68,7 +76,7 @@ One giant constrictor snake lies across the air pocket. Gudrun’s marker cord l
 
 ### The Lantern Orchard
 
-Madoc follows a child into an orchard of glowing stone fruit. The fruit light goes out in any hand that takes it. Find them by dark branches amid the light before the gallery closes.
+Madoc sees a child’s lamp disappear into rows of luminous fruit carved from the cavern wall. A fruit goes dark when disturbed. Follow the dark handprints to the child and bring a rope. A roof crack is narrowing behind the last row.
 
 ### The Tanner’s Promise
 
@@ -76,7 +84,7 @@ A tanned hide on the rack starts to howl. The hunters who sold it have a living 
 
 ### The Eighth Tune
 
-Skeldin hears an extra flute in the marching band. Everyone who follows it vanishes into the pier wall. Drown it out in the square or follow the tune backward to an injured piper trapped inside.
+Skeldin hears an eighth flute at the end of a seven-hold march. The missing piper is behind a loose pier panel. A marching child has already followed the sound through and the panel swung shut behind him. Use the echoes to find the latch or reach the piper from the lakeward passage.
 
 ### The Hall on the Lakebed
 

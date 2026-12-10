@@ -1,46 +1,54 @@
 # Caer Veylan — An Encore for the Dead
 
-**The adventure.** Bring the stolen audience back before the ghost can sing his encore to the city.
+**The adventure.** Recover the missing spectators and discover the ending that can close Tippet’s theater.
 
 Caer Veylan is the western Veyran city where the trade road from Crownsunder meets the inland carriage road to Eastwatch. [City map](../../../content/city-maps/caer-veylan.json) · [Regional lore](../../../world/politics/veyr-regional-security.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Isadora Ravel.** Isadora bows. Her shadow stays upright and sings a line she has never rehearsed. A spectator in the front row disappears through his seat.
+**Isadora Ravel.** Isadora holds the last note. From the parade ground a bugler answers. An occupied bench turns over like a trapdoor, and the empty seat swings back into place before she can reach it.
 
-**Otto Ferrant.** Otto hears garrison drums under the Cloth Loft. The regiment they are beating home was buried generations ago.
+**Otto Ferrant.** Otto finishes the garrison dismissal. From under the Cloth Loft an audience applauds. On the arcade stage a frightened actress is pulling on a hand that has come up between the boards.
 
 ## Behind the trouble
 
-A dead impresario is stealing living spectators to fill the seats of his last performance. He can reach only places that hear his unfinished song. Tonight the manager intends an encore in the open arcade.
+In western Veyr, traveling theater companies perform in the artisan arcade while the garrison uses military music for drill. Master Tippet built his last play around the call-and-response between them. He died before the closing answer was played. When a chorus and the garrison sound both halves again, his buried theater opens and the people on the seats directly above it fall through.
 
 **Master Tippet, dead impresario.** He still remembers every actor’s entrance. The only line he cannot bear to hear is the one that ends the play.
 
 ## Chapters
 
-### Follow the applause
+### Catch the missing audience
 
-Lift a sprung trap in the arcade or sing back the missing measure behind the Copper Hearth. Both open on a dusty theater under the stage. The audience is warm to the touch but cannot rise while the overture plays.
+Get to the trap beneath the front row or climb to the Cloth Loft and lower a line through the floor as the seats turn. The buried auditorium reflects the one above. Shifting an empty bench upstairs frees the person underneath it. A trapped stagehand can show the way out for the front row. The people already carried into the wings are beyond that trick.
 
-**A personal stake.** A captive actor knows the duet but once stole it from a living rival. The rival sings at the Copper Hearth. Win her help in an improvised singing match, or bring the two together backstage as the dead audience begins to clap. She chooses whose name the company puts on the revival.
+### Find the other half
 
-### Backstage
+Isadora knows the words but the missing verse belongs to a rival singer at the Copper Hearth. Otto recognizes the answering bar as a garrison dismissal. Win the singer over by letting her take her own part, or join a rehearsal on the parade ground and learn the answer by ear. A captive has sewn the stage manager’s cues into the cloth scenery; a party that distrusts both companies can recover them from the loft.
 
-Rows of abandoned masks whisper lines from the captives’ lives. One dressing chest is a mimic that ate the prompter’s tuning fork. Bargain with scraps from the supper room, draw it out into the footlights, or take the fork while it lunges.
+### Spend a night backstage
 
-### The curtain call
+Enter as performers, as roughly disguised spectators, or through the space behind a painted window. The prompter has hidden among masks with the remaining captives. A mimic swallowed his tuning fork. He knows the note without it but will not leave a young understudy behind. Take the understudy through the flies or give her the cue she needs to play herself out.
 
-The impresario enters in a coat of empty sleeves. Finish his duet and give the audience a final bow, fight his animated costumes while Otto leads the captives up, or pull the painted sky down over the pit and silence the orchestra. Benedict would rather lose the theater than the people inside.
+The understudy is on the far side of a painted balcony. In rehearsal she always jumped into two waiting stagehands’ arms. One is trapped with her and one stands beside the party. From the prompt box someone can cue her *not* to jump. If they move the flat upstairs instead, it opens onto a real upper stair and the two stagehands can meet her there. She knows the missing final line; she has been saying it quietly before bed for weeks.
+
+### Give the dead their ending
+
+Tippet can be faced during a public encore, in an empty closed rehearsal, or in the garrison yard where the actors can walk out between bars. A finished duet releases his audience. The band can hold an exit open for a rescue while the company destroys the painted stage. Choosing who gets to sing the final answer changes which company, if any, has a production left to perform.
+
+**If the party gets ahead.** Silencing the band at once prevents new disappearances. Recovering the people already behind the scenery still takes a descent. A troupe that knows the answer can finish the duet on its first visit to the theater.
 
 ## Running the danger
 
-Two empty costumes use animated armor. They guard a 30-foot orchestra pit crossed by two narrow planks. The dead impresario directs from behind the painted sky. His score survives only while the scenery stands.
+Two narrow planks cross a 30-foot orchestra pit. The painted sky conceals the prompter’s passage. A person above the stage can change where the scenery leads by shifting the matching flat.
 
-**If the party walks away.** Once the encore is sung outdoors, a second audience starts walking toward the stage. Isadora stops singing if she sees someone vanish.
+**At play.** For a small or low-level group use a single animated costume or flying sword at a stage door. A full, higher-level company may have separate costume and mimic encounters. The actors can hear each other across the footlights; anyone who learns the missing answer may use it. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** If the company repeats the finale when the garrison answers, the seats above the buried theater turn again. Isadora can cancel a company performance once she sees the trap.
 
 ## Afterward
 
-A completed last performance lays the impresario to rest. Burning his scenery frees the audience but costs the company its home. One rescued spectator remembers a song the living company can perform as its own.
+A final bow lays Tippet to rest. Destroying the stage stops the show and costs the company its home. The surviving performers decide whose verse to sing at their next opening.
 
 **Reward.** Benedict offers the 120 gp already held for an encore to anyone who gets the company and its audience out alive.
 
@@ -74,14 +82,14 @@ Leonard’s favorite mask keeps changing to resemble a missing actor. Wear it to
 
 ### The Mile of Ribbon
 
-Fabian follows a ribbon through the arcade and comes back much older. Reel it in to locate the little room where his stolen years are fluttering like moths. Open the shutters before the collector nets them.
+Fabian comes back from a costume fitting with one white lock of hair; the clock in the fitting room has advanced a year. A collector has been winding the room’s enchanted ribbon onto a spindle to steal years. Follow its loose end through the arcade, or bait the collector with a second fitting while a friend unwinds the spindle.
 
 ### The Tin Soldier
 
-A child winds a toy guardsman. A full-size armored figure at the parade ground begins the same march straight into the crowd. Catch the child’s runaway key, challenge the figure in the ring, or get the toy to salute.
+A child’s toy is the rehearsal model for a full-sized parade guard. Both still answer to the same winding key. When the little guard starts walking, so does the big one, straight through the food stalls. Catch the key before it rolls into the gutter, or turn the toy toward the empty drill ground and wind it down there.
 
 ## Map and encounter references
 
 Artisan and performance arcade · The Copper Hearth · Garrison parade ground · The Cloth Loft
 
-2014 *Monster Manual*. [Animated Armor · p. 19](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523) · [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Mimic · p. 220](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462)
+2014 *Monster Manual*. [Animated Armor · p. 19](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523) · [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Mimic · p. 220](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462) · [Flying Sword · p. 20](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25769-L25903)

@@ -1,6 +1,6 @@
 # Stillglade — The Wood That Learned to Hunt
 
-**The adventure.** Get the child off the mound’s trail and draw the stolen heart out of the hedge.
+**The adventure.** Save the marked child and find who has been buying the routes behind Stillglade’s guest screens.
 
 Stillglade is the place where communities of the Wandering Wood meet in the Mossmere Uplands. [City map](../../../content/city-maps/stillglade.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
@@ -12,35 +12,43 @@ Stillglade is the place where communities of the Wandering Wood meet in the Moss
 
 ## Behind the trouble
 
-A poacher planted a stolen hunter’s heart in a living hedge to make it track rare game. Fed on flesh, the hedge has grown into a shambling mound. It tracks the scent of whatever last touched the heart. The poacher has just wiped it on a guest child’s sleeve.
+In Stillglade residents show guests paths between wattle screens while keeping the clearings beyond them private. Burr took a buried hunter’s heart from a private clearing and planted it in a moving hedge. It tracks the last scent laid directly on the heart. He used it to discover homes no guide would show him. When it grew large enough to hunt him, he rubbed a child’s sleeve against it to turn it away.
 
 **Burr, poacher.** He hides his snares from children and tells himself that makes him careful. He has never been tracked by anything he could hear laughing.
 
 ## Chapters
 
-### Read the path
+### The guest path
 
-Broken twigs all lean toward the child. Elspeth knows the raised guest walks. Coralie can lead a hunt along the water where the scent fails. At the hurdle shed a skinning rack holds the heart’s empty wooden case.
+At Guests’ Table the fox and rabbit shelter together because neither carries the marked scent. Elspeth can put the child in running water at Rain Hall, or someone can carry the discarded sleeve down a different guest path. Follow the approaching hedge as it goes past. Its tracks run across the backs of screens and stop at homes far from the child. More than a single bad hunt has taken place.
 
-**A personal stake.** The poacher’s first quarry, a great fox, still follows the old heart. It can lead the party to the burial tree by a route no guest is usually shown. Follow it with a guide or leave the secret paths to their keepers and meet it at the meadow pool.
+### The people behind the screens
 
-### Hunt the hunter
+Coralie recognizes the weaving of the first torn panel. He will introduce the party to a family that vanished from the guest route if allowed to guide the return himself. Alternatively, follow stolen game through the hurdle shed to Burr’s buyer, who has laid out a row of little pegs showing the hidden houses. Recover or rearrange the pegs. Saving the child alone will not stop this buyer from selling what he has learned.
 
-The poacher flees into the rain meadow carrying the case. He will trade the name of the heart’s former owner for protection. The mound traps prey against woven screens. Lead it into the deep pool, battle it in the open or make it take up a new scent.
+The hidden family returns from a hunt to find customers waiting outside its clearing. One is a frightened parent who paid for a safe path home; another has brought traps. The person who guided both has already been paid. The family wants the traps gone and offers to guide the parent away by a different path. A party that treats everyone as the buyer’s accomplice may drive a willing witness into Burr’s arms.
 
-### The hollow trunk
+### The hunter’s last clearing
 
-The heart flashes between the mound’s ribs whenever it swallows. Reach in when it lunges, let the poacher call it to himself, or put the empty case against the trunk where the heart was first buried. The old wood remembers its own dead.
+A fox that knew the dead hunter can lead the way. The family whose ground was disturbed will allow a guide in, or meet the party at the meadow if they bring Burr and the case. The mound swallows and the heart shows for an instant between the branches. Change its scent to the poacher’s on purpose, recover it while the mound lunges at a decoy, or lead the creature to the water and confront Burr separately.
+
+### Choose who knows the way
+
+Rebury the heart with its keepers or destroy it where the guests can see. Catch the buyer at the outgoing guest meal if he still holds the map. A family might let a rescuer return as a friend even if the public route stays closed. If the party had to reveal a clearing to save someone, give its residents the last word about what happens at that entrance.
+
+**If the party gets ahead.** Giving the hedge a different scent at its heart or destroying it stops the pursuit early. The empty clearing and the buyer selling routes are discoverable from the first tracks. If the party has dealt with both, welcome them back for an ordinary meal.
 
 ## Running the danger
 
-One shambling mound follows the scent from the hurdle shed. Screen paths are five feet wide and break line of sight. The meadow pool is 25 feet across. The poacher carries a bow and the empty case and wants to live.
+The guest screens break sightlines every few paces. Running water hides a scent trail even though the mound can swim. The dry meadow allows a confrontation without revealing an inhabited clearing.
 
-**If the party walks away.** When the child crosses a dry stretch, the mound finds the trail. Pomona can shelter guests in the wet seed yard until its pools run dry.
+**At play.** For a lightly armed party use twig or vine blights as the active growth while the larger hedge is a visible, avoidable hazard. For an experienced party select the full shambling mound. Water masks the trail; it does not cancel the creature’s printed swimming speed. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** When the marked sleeve leaves the running water, the mound can follow its scent again. Pomona can keep the children in the wet yard while someone diverts it.
 
 ## Afterward
 
-A reburied heart gives the wood its old paths back. A trapped live mound leaves one clearing to the animals. Revealing a private trail to outsiders has consequences for whichever guide opened it.
+A buried or destroyed heart stops the poacher’s hunt. A buyer who kept the route marks can still expose a clearing. Each household chooses who may walk there afterward.
 
 **Reward.** The poacher offers his 90 gp advance and the buyer’s silver brooch for his life. Elspeth’s guest invitation remains hers to give on either outcome.
 
@@ -74,11 +82,11 @@ Jessamine opens a seedpod and a whole feast unfolds. Each guest who eats starts 
 
 ### The Green That Moves
 
-Orribel follows a wounded deer and comes back to find the clearing gone from under her feet. It is riding the back of an enormous sleeping animal. Find its head before the waking creature rolls over.
+Orribel follows a deer onto a mossy clearing that lifts beneath her feet. The clearing has grown over the back of an immense sleeping animal. Her patient is camping against its shoulder. Follow the deer to the place where it stepped across or wake the sleeper gently before it rolls over on the camp.
 
 ### The Guest Who Hid
 
-A stranger asks to be hidden from a pack of hounds. Their tracks circle the stranger’s feet but never lead away. Catch one to discover it is a stolen memory trying to find its way home.
+A trader asks to be hidden from black hounds that leave no outward tracks. He bought a charm to forget a hunting accident; whenever he reaches the place it happened, his memory takes the shape of his lost hounds. Take him there under shelter or ask the hounds to lead the way to the injured guide he has forgotten.
 
 ### Black Seed
 
@@ -90,4 +98,4 @@ Each root points toward its missing owner. Follow the thick one from beneath the
 
 Guests’ Table · Rain Hall · Hurdlemakers’ Shed · Delegates’ Green
 
-2014 *Monster Manual*. [Giant Constrictor Snake · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27709-L27804) · [Shambling Mound · p. 270](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L55037-L55178)
+2014 *Monster Manual*. [Giant Constrictor Snake · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27709-L27804) · [Shambling Mound · p. 270](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L55037-L55178) · [Vine Blight · p. 32](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L63082-L63204) · [Twig Blight · p. 32](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L61114-L61231)

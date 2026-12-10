@@ -1,6 +1,6 @@
 # Dunrath — The Heart Hunters of West Crag
 
-**The adventure.** Free the people used as bait and stop the hunters before they sell the peryton chicks.
+**The adventure.** Free the stolen shepherds and expose the hunter making neighboring valleys blame one another.
 
 Dunrath is the highland meeting town where Drusk’s member valleys, chartered towns and lordships send delegations to the First Speaker. [City map](../../../content/city-maps/dunrath.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
@@ -12,35 +12,43 @@ Dunrath is the highland meeting town where Drusk’s member valleys, chartered t
 
 ## Behind the trouble
 
-Hunters have penned a peryton’s young beneath the old signal hall. They trade prisoners to the furious parent as bait while they prepare to sell the fledglings. The next bait is a shepherd who once gave Bridget shelter.
+Drusk valleys send their own people to Dunrath rather than trusting another valley to muster for them. Muckle Jack exploits the gaps between their search parties. He steals shepherds from one valley, ties them behind another valley’s wall, and charges both sides to track the peryton he has baited with its stolen young.
 
 **Muckle Jack, chief hunter.** He talks gently to animals and never bothers to learn a prisoner’s name. He carries the runt of the brood against his chest on cold nights.
 
 ## Chapters
 
-### Under the crag
+### An attack on the green
 
-A sheep track climbs to a blind above the pen. The dog will lead someone through a drain to the prisoners below. The cook at the blind is secretly feeding a prisoner and will show the latch if given a safe way down.
+The parent drops a captive inside the west wall because the hunters have used the same yard as a feeding pen. Bridget’s dog can lead the way through a sheep drain. Climbing from the green lets a hero see who opens the gate after the bird leaves. A living shepherd can identify the hounds used to take him. Saving him punctures the hunters’ story that every missing person was carried off from the air.
 
-**A personal stake.** A buyer bids for the chicks in a covered yard in town. Bridget knows the bidder’s hand signals from sheep auctions. Pose as a bidder, follow the empty cages, or turn the buyer’s mule loose and watch which handler rushes to close the gate.
+### Two valleys, one dog
 
-### The sky pen
+At Upper Sheep Folds, herders have caught a boy from the other valley with a chick under his coat. He has been keeping it warm since Jack abandoned him. Let him bring his own people to the guest table, or follow his dog to a buyer bidding for chicks during the valley market. A buyer who sees two valleys acting together moves the cages to the signal hall early. A buyer left unaware brings an empty pack train within reach.
 
-The parent dives at anyone silhouetted in the breach. Stay under the overhang to reach the captives, take the hunters in their blind, or carry a fledgling up the back slope where the parent can see it plainly.
+### The blind above the gorge
 
-### The long drop
+The shepherds can guide rescuers along sheltered ledges. The buyers’ empty cages provide another way past the hunters. At the blind one prisoner can hold the chick where the parent will see it, but only from the exposed side. Clear the blind first, set the bird after an empty cage, or cover the prisoner’s retreat. The parent attacks visible threats to its brood; it takes no orders from Jack.
 
-The chief hunter jumps onto a hanging cage as it swings out over the gorge. Free the bird and let him bargain for his life, swing out to fight him, or cut the cage loose after securing a second line to the shepherd’s ledge.
+The youngest captive still has the dog whistle Jack used on the raid. Try it from an empty blind and Jack’s hounds run to that blind instead of the prisoners. Sound it where the chick can hear and the bird answers; Jack can hear that answer too. A shepherd can show a rescuer how to whistle the dogs home at the end of the chase. They were his before Jack took them.
+
+### Below the falling cage
+
+Jack rides the last cage over the gorge on a hauling line. The shepherds on one slope and millers on the other each control an end. A party trusted by both can swing it onto a ledge. Otherwise go out on the line or give up the capture to save the chick and prisoner. The two valleys decide whether to share the next search or compete for it again.
+
+**If the party gets ahead.** Letting the brood go at once stops the parent’s attacks. The buyers and shepherds held in the manned blind remain within reach even if Jack has already lost his quarry.
 
 ## Running the danger
 
-One adult peryton circles a 35-foot gap. Two bandits and their captain occupy the blind. A 10-foot overhang protects anyone beneath it from a direct dive. The young cannot fly or fight.
+The blind overlooks a 35-foot gap. A rock overhang gives cover against a diving bird but leaves a climber unseen by the team on the other slope. The cage line reaches both valley tracks.
 
-**If the party walks away.** When a buyer’s pack train reaches the crag, the hunters move the chicks in darkness. Fergus can send a search party once the dog returns.
+**At play.** For a lightly equipped party put a lone bandit lookout at the blind and let the parent’s shadow telegraph exposed ground. For a seasoned party field Jack as a bandit captain with a distinct buying crew; the peryton still chooses its own targets. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** Jack moves the chicks when a buyer reaches the crag. Fergus can call a search once a shepherd or the missing dog returns.
 
 ## Afterward
 
-A brood reunited on the far crag leaves the herds in peace for the season. A dead parent leaves two hungry young and a difficult choice for the valley.
+A reunited brood leaves the busy pass. The valley searchers can keep looking for people together or return to their own beats. A witness who chooses to speak can identify the buyers.
 
 **Reward.** Fergus offers 160 gp from the pass escort fund for the shepherds. Bridget’s welcome stands even if the chief hunter escapes.
 
@@ -64,7 +72,7 @@ Bridget holds a mock vote over the last crust at the guest table. A guest who re
 
 ### The Thing Between Two Roofs
 
-Morag Greeran hears a guest falling through the space between two inn roofs, over and over. Break the charm in the chimney or climb between the rafters and catch him on the one fall that casts a shadow.
+Morag Greeran sees a guest fall between two inn roofs, disappear, then fall again. His belt is caught in an old acrobat’s charm, a brass ring that returns a falling performer to the start of a leap. Someone on the loft ladder can catch him as he passes. Someone on the roof can turn the ring over a hay cart before releasing him.
 
 A roof ladder reaches a loft where the guest’s shadow lands just before his body. The iron ring in the chimney binds the fall. Hand him the ladder at the moment the shadow lands or take the ring off from outside.
 
@@ -78,13 +86,13 @@ A doorway in Deirdre’s winter tapestry opens onto a summer valley. The last sh
 
 ### The Seven Hearths
 
-One hearth at the guest supper serves food hot enough to melt spoons. An ember sprite has swallowed the missing cook’s wedding ring. Join its ridiculous pepper-eating contest or catch it in the cold ash pail when it sneezes.
+A smith borrowed a hearth sprite for a feast and forgot its invitation to supper. The sprite has swallowed the cook’s ring and is heating the spoons until somebody notices. Let it enter the pepper contest it came for, or look after the cook while a friend catches the sprite in the cold ash when it sneezes.
 
 ### The Last Flock
 
-Padraig sees sheep scrambling up the wall of South Gate as if it were level ground. Behind them comes a rockslide moving on four legs. Follow its backward tracks to the stolen lamb it mistakes for its own.
+Padraig sees sheep scramble up the steep turf bank beside South Gate. A stone-backed ewe is shouldering loose rock down the slope behind them. The lamb the herders brought in bears the same stony hooves. Carry it to the low gate for the ewe to smell, or lead the ewe away while the flock clears the narrow arch.
 
-The thing under the slide follows the sound of the lamb’s bell. Its narrow forelegs cannot turn on the low gate arch. Padraig can hold the lamb above the opening while the last sheep scramble up the buttress.
+Padraig can hold the lamb at the low arch while the last sheep climb the buttress. The ewe can hear the bell through the stone, but her shoulders cannot make the tight turn below the gate.
 
 ## Map and encounter references
 

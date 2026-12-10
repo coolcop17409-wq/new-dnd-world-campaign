@@ -1,46 +1,54 @@
 # Merovar — The Shipwright’s Leviathan
 
-**The adventure.** Free the crew from the growing ship and keep it from ramming the quay.
+**The adventure.** Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors.
 
 Merovar is Talassar’s leading port on Namarra, with a sheltered trading basin facing the crossing to Lastlight and working yards cut into the cliff beside it. [City map](../../../content/city-maps/merovar.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-**Corazon Ensa.** Corazon unfolds a loft pattern. A full-sized black rib rises through the floor beneath it and lifts the draughting table with a man still sitting at it.
+**Corazon Ensa.** Corazon taps a warped batten in the full-sized loft drawing. A black rib pushes through the boards and lifts her table. From the other end of the loft someone taps back the divers’ call to haul up.
 
 **Jacinta Abate.** Jacinta surfaces inside the harbor with a fistful of barnacles and a strange report. A ship under the mud has begun to grow teeth.
 
 ## Behind the trouble
 
-A wreckwright found a way to grow warships from an ancient sea creature’s bones. His first hull is alive. The crew he sent inside to fit its heart has become trapped, and the ship has begun to hunt by following harbor bells.
+Merovar’s loftwrights draw hulls at full size; its two harbors pass ships between different crews by signal. Galeno used a sea creature’s ribs as battens in the Great Mould Loft and built the matching hull over its buried spine. Tapping anywhere along the drawing now moves the corresponding bone. The first launch crew went in to detach the ribs. The creature woke with the unfinished ship still around it.
 
 **Galeno, wreckwright.** He has spent half his life listening to the harbor mud. He wants one person to call his creation beautiful before anyone puts it down.
 
 ## Chapters
 
-### Down the throat
+### The boat drawn on the floor
 
-Enter through the jaw at slack water or cross from the Great Mould Loft through the new rib cage. A chisel sliding uphill indicates which way the thing is rolling. Jacinta knows a breathing pocket just behind its eye.
+The loft floor bucks. Free the draughtsman or hold a rib still while Jacinta slips below the keel. A diver taps the rhythm crews use to signal “haul up.” Tapping back at the point marked as the eye brings the creature to the surface instead. This gives the first crew a way out and demonstrates a way to steer it. It also strands a convoy across the entrance to the second harbor.
 
-**A personal stake.** A survivor can hear the creature singing to itself. She wishes to stay long enough to teach it a different harbor call. Escort her to the ear chamber or set the signal house answering from shore. The call can guide the creature once even if the wreckwright still holds his bell.
+### Two captains for one animal
 
-### The pearl room
+At the Two-Harbor Signal House the inner pilot wants to beach the animal. The outer pilot wants to draw it through deep water. Each sees only half the passage. Board the grounded convoy to free its rudder and see the missing stretch, or ask Corazon to put both pilots over the loft drawing. Galeno will reveal the animal’s ear chamber if it is given a chance to sail under its own power.
 
-A chuul nests among the barnacles around the heart. It seizes whoever carries the brass tuning mallet. Get the crew out through the gill, offer the mallet as bait or fight the chuul on shell shelves above the heart pool.
+At the signal house both pilots draw the launch they witnessed. Lay the sketches side by side and they seem to show two animals. Fold the harbor wall out of each drawing and the scars on the ribs line up. One pilot can see a clear turn; the other sees the grounded convoy directly across its end. They will each take a signal station if the party chooses who can call a halt.
 
-### The sea gate
+### Behind the gills
 
-The wreckwright rings the convoy bell to bring his creation alongside. The creature is about to ram the occupied mess quay. Silence the bell, pilot the living ship out by tapping a rhythm on its ribs from within, or break the pearl heart.
+Enter from the loft or dive to the open jaw. In the heart pool a chuul covets the brass mallet left by the crew. A shipwright has tied herself to the last living rib so she can tap a course; she will leave if someone takes her place or finds a sound that carries from shore. Unfastening the keel lets the animal turn independently. Cutting the luminous pearl kills it and frees the crew at once.
+
+### The first voyage
+
+Sail the creature past The Open Mess with a caller on land and a pilot inside, or fight Galeno’s men at the bell before they summon it into the convoy berth. A party that chose the beach can save the quay by sacrificing the outer hull. With both pilots aboard, the crew can attempt a clean release. The survivor who taught it her call has a reason to return to this harbor each year.
+
+**If the party gets ahead.** Destroying the heart early ends the danger it poses. The stranded convoy and the people caught between bone and hull still have a rescue on their hands. If both are already clear, the story ends with the launch.
 
 ## Running the danger
 
-One chuul occupies the heart pool. The mallet rests on a shell ledge 15 feet above it. Each gill passage takes a person to the outer hull. Two dock thieves with the wreckwright hold the bell platform and can hear tapping from inside.
+The mallet rests on a shell shelf 15 feet above the heart pool. Outer gill slits open on the harbor; tapping a corresponding rib on the drawing carries a signal directly to that part of the hull.
 
-**If the party walks away.** When the convoy strikes its departure bell, the creature starts for open water by the shortest route. Lorenzo orders the nearest berth cleared when the ribs break the surface.
+**At play.** Give a less experienced party separated dock thieves on the signal platform and let it traverse the hull away from the chuul. A deep-water veteran party may face the chuul directly. Distinguish a fight for the bell from the danger inside the animal. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** At the convoy bell the creature moves toward the sound. It changes course for a stronger signal from a matching rib. Lorenzo clears whichever berth he can reach.
 
 ## Afterward
 
-A living ship led to sea returns once a year to the harbor that woke it. A broken heart leaves a splendid dead hull and no whale-song under the mess floor.
+A living creature led beyond the outer harbor may answer its crew’s call in another season. A broken heart leaves a dead hull and ends that possibility.
 
 **Reward.** Lorenzo stakes 260 gp of his convoy’s salvage purse on a clear quay and a living crew. Corazon will make room for the survivors regardless of the hull’s fate.
 
@@ -70,11 +78,11 @@ One grell is just above the mess awning. Tables beneath give cover from the othe
 
 ### The Saltwind Oven
 
-A baker’s oven breathes sea wind. A missing fisher calls through it just before his boat capsizes. Throw a line through the fireless mouth or climb into the skiff while the wind still blows.
+A baker mortared a ship’s old compass glass into the oven wall. At high tide it opens on the matching frame aboard the missing vessel. A fisher is clinging to the overturned hull. Draw the fire, throw a line through the glass or take a boat out on the bearing visible through the opening.
 
 ### The Stolen Figurehead
 
-Dock thieves take a figurehead that points to its lost crew. It snaps at their fingers every time they turn down the wrong street. Follow the yelps to a warehouse where the crew are being held.
+A carved figurehead turns toward the last voice that greeted it aboard ship. It keeps turning in the thieves’ cart toward a warehouse instead of the docks. Follow the cart, or say the missing crew’s customary greeting at each warehouse and hear where the locked-in men answer back.
 
 ### The Last Convoy Race
 

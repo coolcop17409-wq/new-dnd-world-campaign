@@ -1,6 +1,6 @@
 # Sevenarches — The Ferryman at the Eighth Arch
 
-**The adventure.** Bring back the floating houses and the child who took the ferry to see her dead brother.
+**The adventure.** Return the houses the dead ferryman took and help two siblings choose their own shores.
 
 Sevenarches is the river seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. [City map](../../../content/city-maps/sevenarches.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
@@ -12,33 +12,41 @@ Sevenarches is the river seat of the Crooked Bridges, a league of halfling marke
 
 ## Behind the trouble
 
-A dead ferryman is taking houses as fares to build a village for people lost in the river. A living child promised him hers on condition she could see her brother again. He keeps his word literally. The other households never made that bargain.
+The original ferryman took anyone with a home on the two banks. A grieving child reversed that offer: she gave her home as the fare for a visit to her dead brother. The dead ferryman accepted. Houses moored to hers went with it because he mistook the joined mooring rope for the boundary of one household. Every new house that pays into that same tow extends the village. Simply stopping fares prevents it from growing.
 
 ## Chapters
 
-### Across the drowned village
+### Catch the floating street
 
-Row beside the floating house and climb in by the chimney or enter the eighth arch under the real bridge. Upside-down lamps light a village suspended in black water. The child can breathe there only while she stays in her home.
+Board the first house from Common Boat Steps or pilot a ferry beneath the eighth arch. The child rows with a bread paddle because her real oar is still tied to the far side of the shared tow. Save people from the drifting roofs, or follow that rope and cut it where it joins the living bank. The ferryman honors the cut. Houses already through the arch remain on the other side.
 
-**A personal stake.** An old couple whose children died in the river want their house to stay. Their tenant wants to go home. Patch together a second hull, tow the tenant to the real bridge, or give the ferryman time to hear both sides while more houses line up at the crossing.
+### Seven banks at supper
 
-### The toll garden
+At High Refuge Terraces the living can smell the suppers cooking in their missing houses. At the dead village the houses have lit windows but empty earth beneath them. An old couple wants to stay with their children; their lodger wants his river home back. Bonnie can bring the families to opposite sides of the same window, or build a second threshold from an empty boat at South Boat Cradle. This gives the dead a way to keep a guest without taking the home of the living.
 
-Spiders have webbed the dry spaces beneath the arches. Their silk keeps a row of occupied houses from drifting apart. Cut a path from roof to roof, climb the bridge ribs or lure them into the ferryman’s empty cradle. Cutting every web sends the last houses adrift.
+The lodger pushes a kettle through the open window of a missing house. Its lid rattles in the living village; the kettle whistles among the dead. A line tied to the handle touches both banks while someone holds the window. Let the residents use the trick to speak across the river and decide what they will send home with the tow. One man wants his bed back and is willing to leave its quilt with his wife.
 
-### The last fare
+### Across the arch webs
 
-The brother wants his sister to live. Bring them together, offer the ferryman an empty hull he can turn into a home of his own, or take the tiller from him and sail the houses back through the arch. He fights with the river, turning its current with his oar.
+The child has reached her brother, but her house drifted between the arches while she was inside it. Follow Cormorant by the toll garden or move from roof to roof on the net of living silk. The spiders defend their egg cases, and the silk also keeps the houses together. Free the pair, secure the tow or trade the ferryman a boat he can moor to. He will hold a passage open for a fare freely given.
+
+### Row the village home
+
+Let the returning households take their own towline and choose a living bank. Persuade the ferryman to keep the empty boats as his village, take his tiller, or break the arch once everyone who wants to leave is through. Old Cormorant recognizes the voice calling him as his own lost partner. He may spend a last crossing with her even if no stranger chooses to follow.
+
+**If the party gets ahead.** A flight directly to the child can reunite her with her brother early. Their wish and the wishes of the households attached to her boat remain independent; the ferryman will accept a settlement as soon as they find one.
 
 ## Running the danger
 
-Two giant spiders cling to the dry side of the phantom arch. The ferryman cannot leave his tiller while the village is moving. Houses drift 10 to 20 feet apart along silk lines. Rooftops give access above the spiders.
+Silk joins dry rooftops drifting 10–20 feet apart beneath the phantom arch. Securing a house with a real tow lets the party cut its silk without setting it adrift.
 
-**If the party walks away.** With each toll paid at the phantom crossing another front door turns toward the water. Gilbert blocks the real landing once he sees the first house move.
+**At play.** For a fragile party use a lone giant wolf spider guarding an egg case away from the return line. For seasoned climbers use giant spiders on separate strands. Establish safe roofs and which threads carry houses before anyone cuts a web. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+
+**If the party walks away.** A house newly tied to the child’s tow crosses when the ferryman accepts a fare. A severed line cannot pull another house in.
 
 ## Afterward
 
-The dead can keep a village built from empty boats. Homes brought back intact still bear wet handprints on their ceilings. Destroying the phantom arch ends the passage for the living and the dead.
+Willing households come back under their own tow. Empty boats or a home freely offered can house the drowned. Breaking the passage closes it to both sides.
 
 **Reward.** Gilbert offers 200 gp from his barge association’s recovery purse for returning the occupied boats and houses whose people ask to come back.
 
@@ -68,7 +76,7 @@ One giant spider guards the silk bag 10 feet below the hall. The waterline is an
 
 ### The Floating Kitchen
 
-A cook’s galley breaks free during the fireworks. It is chasing a thief in a stolen dinghy because he took the kitchen’s charmed cleaver. Take the helm or leap across with the pots still boiling.
+A cook’s galley breaks its mooring during the fireworks. Its charmed serving rudder follows whoever is ringing the meal bell, and a thief has just stolen that bell. Catch the thief by dinghy or get aboard the drifting kitchen and lift its rudder before it reaches the occupied steps.
 
 ### The Bridgegarden Seeds
 
@@ -76,7 +84,7 @@ Christopher’s stolen seeds sprout in a pickpocket’s coat. The roots cling to
 
 ### Seven Songs
 
-Joyce learns that one bridge note is missing from a holiday round. Strike the note from beneath and a sleeping stone fish opens its mouth on a cache of lost wedding rings. One ring has a living hand inside it.
+Joyce knows the holiday tune that opens a stone fish’s mouth under the bridge. People drop offerings through a slot in its head every spring. When the mouth opens this year, a living hand reaches out from the chamber behind it. Keep playing while someone pulls the trapped swimmer past the teeth.
 
 ### The Valley in a Bottle
 
@@ -88,4 +96,4 @@ On one side of the model valley is a dry ravine; on the other, a village about t
 
 Common Boat Steps · High Refuge Terraces · South Boat Cradle · League Halls
 
-2014 *Monster Manual*. [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691)
+2014 *Monster Manual*. [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691) · [Giant Wolf Spider · p. 330](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L30082-L30201)
