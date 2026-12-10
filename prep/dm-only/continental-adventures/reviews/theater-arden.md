@@ -1,0 +1,28 @@
+# Arden — War, machines and gods
+
+**DM only · CONTINENTAL-20261210-002 · integrated theater development and desk-review evidence.** [Router](../README.md) · [City interfaces](../city-links.md) · [Consequences](../consequences.md) · [Execution standard](execution-standard.md) · [Epic set pieces](epic-set-pieces.md) · [Evaluation register](README.md). All paths, triggers, new assignments and illustrative keys below are private conditional designs, not current events, accepted offers, enrolled schemes or new public map pins. Actual source/party preflight controls. No duplicate tracker or automatic effect.
+
+## The theater as a campaign
+[Arden geography](../../../../world/politics/geography-seats.md), [Iron Dominion](../../../../world/politics/iron-dominion.md), [dwarves](../../../../world/politics/dwarves-accord.md). Localized Ironspine skirmishing is established; a full war is prospective only. Kheldorn, Talveren, Aundar have separate governments and defense commitments; Oathmark is reachable from the east without first conquering Kheldorn. Serevan basin and routes distinct. Kheldorn-central Talveren about two weeks, onward Aundar 2–3 weeks, not exact itinerary.
+| Level | Defend a front | Deny siege project | Protect divine autonomy |
+|---|---|---|---|
+|5–6|AR1-A/B defend holding/relief route|AR2-A/B craft or ecological danger|AR3-A/B remembrance/shrine defense|
+|7–8|AR1-C/D survey and voluntary coalition|AR2-C/D construction yard/holding valley|AR3-C/D temple rights/actual historical expedition|
+|9–10|AR1-E/F depot/separate eastern front|AR2-E/F stationary trial/breach engine|AR3-E/F real commission/source allocation|
+|11–12|AR1-G/H/K fortress or supply objective|AR2-G/H/K platform/independent creature|AR3-G/H/K sanctuary/mortal objective|
+|13–15|AR1-I/J end named war/front|AR2-I/J surviving deployment or asset fate|AR3-I/J actual divine battle or prevented coercion|
+At level 11 choose an actual reached pass, an assigned engine already built, or an actual priestly demand; earlier forces may already be lost or victorious. No forced battle with god/giant. Interleave through actual orders; e.g. craft rescue → denied actual platform → relief front; shrine defense can finish independently. Earn advancement through real accomplishments per selected rules. 
+## Source-pinned local entry cards
+Atlas blobs at prior design: Harrowdelve ad8e5f020989, Gorvath 888632db9aa8, Kithring 948b39700ef3, Embercrown 072fbce6eac2.
+- **Harrowdelve/the-return-hall / east-rescue-house / high-watch-gate**. Actual arriving displaced household or real relief request; one informed witness wants a concrete route assessment/escort, not a decree for all war. Prior Centerbridge victory affects crossing; actual defense can be independently completed. No capital siege inferred.
+- **Gorvath/bronze-casting-hall / barge-factors-court / eastern-grain-rounds**. Actual future engine order reaches a consenting maker or quartermaster; inspect actual delivery or refusal, contest a specific coerced contract. Roka/Tovin's prior local work remains independent. If denial works, no compulsory warehouse fight.
+- **Gorvath/the-bakers-green / court-of-witnessed-oaths**. A willing household recalls Maglubiyet or faces actual new shrine demand; protect a real record/person, not prove god alive. Separate priestly commission only when actual order and source.
+- **Kithring/caravan-hearth / meeting-cavern / lakeward-stores** and **Embercrown/pattern-court / south-casting-house**. Real consenting route or craft request tied to actual defensive allocation. No monarch command over Talveren and no existing bronze as weapon key. Public pins not interior military access.
+## Trace real consequences
+Design keys AR-PLATFORM-01 (Sava's specific chassis), AR-CONTRACT-01 (actual procurement), AR-HAUL-01 (actual assigned team), AR-GATE-01 (specific crossing), AR-SHRINE-01 (actual divine site).
+1. AR2-C maker declines required part on actual contract → AR-PLATFORM-01 cannot finish if sole necessary component; AR1-G has no assigned engine if actual order named it. If independent giant or stationary engine not dependent, remain separate threats. No blanket army debuff.
+2. AR1-C Bryn/Torhild secure route first → actual defenders can evacuate independently; party late entry at AR1-G may be unnecessary, shift to willing refuge/other independent track, no replacement raid.
+3. AR3-F removes proven allocation → only particular assigned source/units affected; civilians needing it receive real consequences. If Moradin independently prevents attack, preserve sanctuary; no mandatory deity fight. A divine event report travels to GL2/3 only if actual dispatch/receipt, no instant new gods.
+4. Loss of pass or withdrawal: real imperial holding only if actual force takes/sustains it; no automatic mass enslavement of unrelated cities; actual displaced families choose refuge. New command decision may end siege, preserve captured chassis and casualties. Oathmark eastern approach not automatically closed by pass success.
+Authority paradox: independent Kheldorn/clans can field real defense; if it is sufficient, resolve without V. Small party may act on a discrete engine, crossing, actual reconnaissance or hostage/refuge while wider battle separately resolved. Dominion's full mobilization needs real capacity and orders, not level trigger. 
+**Theater ending:** named invasion deterred/reversed or limited settlement, specific engines denied/captured, divine sanctuary protected or loss acknowledged. Neither emperor nor Gruumsh must die for valid major victory; independent god conflict unresolved unless actual adjudication. 

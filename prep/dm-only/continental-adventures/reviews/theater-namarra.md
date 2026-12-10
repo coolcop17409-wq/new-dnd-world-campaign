@@ -1,0 +1,29 @@
+# Namarra — A world under the world
+
+**DM only · CONTINENTAL-20261210-002 · integrated theater development and desk-review evidence.** [Router](../README.md) · [City interfaces](../city-links.md) · [Consequences](../consequences.md) · [Execution standard](execution-standard.md) · [Epic set pieces](epic-set-pieces.md) · [Evaluation register](README.md). All paths, triggers, new assignments and illustrative keys below are private conditional designs, not current events, accepted offers, enrolled schemes or new public map pins. Actual source/party preflight controls. No duplicate tracker or automatic effect.
+
+## The theater as a campaign
+[Namarra geography](../../../../world/politics/geography-seats.md), [Vhalzareth/Elderweald](../../../../world/politics/elves-underdark.md) and [Accord](../../../../world/politics/dwarves-accord.md) govern. A single actual descent and mapped branches connect a proposed finite trafficking market, independently excavated tract and selected prison only **if physical source reconciliation establishes them**. These three conflicts have distinct authorities and causes; the whole continent is not one tunnel. Neighboring Accord capitals ~2–5 days, region overland 2–3 weeks; deep routes unsurveyed. 
+| Level | Freedom and resistance | Underground exploration | Divine captivity |
+|---|---|---|---|
+|5–6|NA1-A/B protect traveler or local worker|NA2-A/B actual instability/measurements|NA3-A/B willing witness or real commission|
+|7–8|NA1-C/D surface transfer or jurisdiction|NA2-C/D root cavern/household repair|NA3-C/D outer outpost/provenance|
+|9–10|NA1-E/F underground post or safe voyage|NA2-E/F mapped work cut/creature|NA3-E/F independent demigod ward|
+|11–12|NA1-G/H/K market and worker choices|NA2-G/H deep ecology and stop-work|NA3-G/H/K actual service coercion|
+|13–15|NA1-I/J named trade ended or refuge|NA2-I/J/K actual support/worm threat|NA3-I/J liberate each consenting captive|
+Late level-11 entry through actual registry or new measured instability, not a forced kidnapping. A party can spend months in one actual deep complex; layer dwellers have their own food, air, water and choices. Mundane surface repair can close local emergency without fighting giant worm. Separate individual freedom from political change. 
+## Source-pinned entry cards
+Atlas blobs Vhalzareth ccfaade1a21e, Waymeet eef689cb8bff, Stillglade 33717ea0c543, Prismhollow b5e1615b2629, Thalanor 241a8141374e.
+- **Vhalzareth/stepside-kitchens / lower-measuring-walk / safe-conduct-registry**. Actual willing Silune or other firsthand worker at a reachable site may seek protection from a *new* transport order; known rights and actual consent, no presumed noble authority. Local Freight Lift outcome persists; only a new authenticated cross-border contract links to NA1. Registry does not grant universal access.
+- **Waymeet/caravan-yard / boundary-walk-fork / march-assembly-hall**. A genuine new missing convoy or measured sinkhole after actual independent action; choose protect traveler, map danger, hear affected household, decline. Walking Mile cause not retconned. 
+- **Stillglade/guests-table / delegates-green**. New evidenced request for guide/route may be made by actual buyer; guide's privacy and consent matter. No invented access to concealed homes, no compulsory betrayal.
+- **Prismhollow/repair-exchange / east-quarry / pattern-library**, **Thalanor/witness-green / riverbank-hall**. Actual geologic report to an informed technician or basin steward; compare real measurements and consent; no sky piece, ferryman or stag converted into causal device.
+- **Vhalzareth/school-terrace / world-cisterns / world-lantern-exchange**. Only actual witnessed service demand, authenticated commission or willing witness opens NA3. Do not reveal secret sanctuary, change School of Borrowed Thoughts or assume public access to all ledges.
+## Independent state traces
+Keys NA-TRANSFER-01 (actual contract/carrier), NA-BRANCH-01 (surveyed branch only), NA-REFUGE-01 (consenting refuge), NA-PRISON-01/F (actual prisoner if adopted).
+1. NA2-E stops works or closes NA-BRANCH-01 → actual NA1-E shipment or NA3-E exit affected **only if verified same geometry**; alternate route requires real survey/time/permission. A closed tunnel can hinder rescuers too; no universal improvement. An independently repaired road changes surface refuge options without changing deep contract.
+2. NA1-C/G/I closes actual NA-TRANSFER-01 → if proven prison supply contract, disrupt that one service; no automatic deity freedom. Silune/Pella/Nemi may choose to assist actual evacuee, not compelled. A rival reunites a family independently; no replacement victim. 
+3. NA3-F frees actual Ilyen → person's separate decision to leave, stay or seek rights; if Neris still coerced, separate objective remains. GL3 may learn of Ilyen via actual willing communication; no automatic alliance, publicity or spark. If Ilyen status not adopted, use ordinary refuge objective without false claim. 
+4. Withdrawal/loss: actual oppressive institution may maintain trade if its real contract survives; unsafe crossing can close route, civilian choice matters. A local rescue victory never reversed to create a future prisoner. 
+Authority paradox: surface authorities can defend surface, negotiate treaty or act independently; deep jurisdiction/verified geography, limited access and consent—not arbitrary refusal—explain party-scale objectives. Zilvra and rival houses may deny a contract; Lolth intervenes only when actually informed with real means. Exact divine identities and coercive mechanics unresolved; do not treat any sketch as a known prison.
+**Theater ending:** named trafficking network/corridor ended, real physical hazard stabilized, one or both distinct prisoners liberated. Each end independent; not required to overthrow Lolth, destroy all underground cities or solve every monster.
