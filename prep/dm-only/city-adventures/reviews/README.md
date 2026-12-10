@@ -52,3 +52,16 @@ Shared support: use existing private actor, faction, delivery, and world-develop
 ## Master substantive development batch — four city supplements
 
 The four supporting owners linked from the city register add eight substantial independent adventure networks, four separate ordinary-life opportunities, twelve private recurring profiles using matched city-cast identities, eight conditional faction plans and sixteen independent delivery sources. They do not change the 34 principal adventure/review files. Their revised scores require evidence-based reassessment of the combined city scope; existing local scores remain historical to their pinned reviewed versions until that reassessment. No certification or paid/tactical activation implied. The specific 200/240/210/180 gp legacy proposals remain held unless actual funding supports them. Cross-city independence: Sevenarches river league/ordinary exploration, Kithring craft qualification/mountain freight, Sarazir irrigation/scholarly navigation, Veyrhold technical recognition/urban archaeology. No common villain, rescue requirement, or copied city-wide catastrophe.
+
+## Master supplemental reevaluation — scoped, not city certification
+
+Evidence: substantive commit `b4382ba78440418b4a7f1d396057be0085fad94c`; existing principal reviews unchanged. Ratings use C01–C12 weights 10/10/10/10/10/8/8/8/8/6/6/6. Retain conservative prior ratings until combined city-scope coverage is demonstrated; additional scoped adventures and registry support materially strengthen C06/C07/C09/C11, but do not alone prove a higher rating threshold. No automatic points for new rows or prospective funding.
+
+| City | Prior scoped score | Master conservative reassessment | C01–C12 ratings | Evidence and remaining hold |
+|---|---:|---:|---|---|
+| Sevenarches | 77.2 | 77.2 | 4/4/4/4/4/4/3/4/4/3/4/4 | [Support](../support/sevenarches.md): Common Span, Stone That Holds the River, Seven Tables; limited funding alternatives not actual offers; capital breadth and G3 open. |
+| Kithring | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/kithring.md): Work Without a Crest, Road Under Lake Wind, Seven Soups; capital cast, further sites and live funding/G3 open. |
+| Sarazir | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/sarazir.md): Garden That Would Not Drink, Astronomer's Walk, Long Shade; exact water/party/funding conditions and capital coverage open. |
+| Veyrhold | 76.0 | 76.0 | 4/4/4/4/4/4/3/4/4/3/4/3 | [Support](../support/veyrhold.md): Measure of a Citizen, Hollow Beneath Cistern Wall, Ordinary Evening; state-authority and local funding evidence, actual mechanics and capital breadth open. |
+
+Desk traces distinguish separate sources, choices, finite opposition, exit and refusal outcomes; no playtest or accepted time advance. Existing city-local authors can incorporate these shared owners without duplicating IDs. For new city publications verify the actual source and review hashes, not a claimed numeric score. Master batch incomplete: do not certify any city from this supplemental assessment.
