@@ -1,0 +1,423 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "NA-C02",
+  "anchor": "atlas.sable-bloom.c3cde2d6",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 36,
+  "height": 30,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 1,
+      "w": 8,
+      "h": 6,
+      "name": "Upper inspection"
+    },
+    {
+      "id": "B",
+      "x": 11,
+      "y": 1,
+      "w": 10,
+      "h": 7,
+      "name": "Old worked channel"
+    },
+    {
+      "id": "C",
+      "x": 23,
+      "y": 1,
+      "w": 11,
+      "h": 7,
+      "name": "Silt shelf"
+    },
+    {
+      "id": "D",
+      "x": 11,
+      "y": 10,
+      "w": 10,
+      "h": 8,
+      "name": "Broken pocket"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 10,
+      "w": 8,
+      "h": 7,
+      "name": "Dry observation"
+    },
+    {
+      "id": "F",
+      "x": 23,
+      "y": 10,
+      "w": 11,
+      "h": 8,
+      "name": "Fungal chamber"
+    },
+    {
+      "id": "G",
+      "x": 11,
+      "y": 20,
+      "w": 10,
+      "h": 8,
+      "name": "Lower aperture"
+    },
+    {
+      "id": "H",
+      "x": 1,
+      "y": 20,
+      "w": 8,
+      "h": 7,
+      "name": "Return ledge"
+    },
+    {
+      "id": "I",
+      "x": 23,
+      "y": 20,
+      "w": 11,
+      "h": 8,
+      "name": "Deep wet exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "worked walkway"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "silt passage"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair −20ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "feet": 20,
+      "kind": "dry stair −10ft"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          11,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "observation gate"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          20,
+          13
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          23,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "wet passage"
+    },
+    {
+      "from": "C",
+      "to": "F",
+      "path": [
+        [
+          28,
+          7
+        ],
+        [
+          28,
+          8
+        ],
+        [
+          28,
+          9
+        ],
+        [
+          28,
+          10
+        ]
+      ],
+      "feet": 15,
+      "kind": "upper bank descent"
+    },
+    {
+      "from": "D",
+      "to": "G",
+      "path": [
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair −15ft"
+    },
+    {
+      "from": "E",
+      "to": "H",
+      "path": [
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          4,
+          20
+        ]
+      ],
+      "feet": 20,
+      "kind": "dry ramp −15ft"
+    },
+    {
+      "from": "H",
+      "to": "G",
+      "path": [
+        [
+          8,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          11,
+          23
+        ]
+      ],
+      "feet": 15,
+      "kind": "maintenance walk"
+    },
+    {
+      "from": "G",
+      "to": "I",
+      "path": [
+        [
+          20,
+          24
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      "feet": 15,
+      "kind": "lower channel"
+    },
+    {
+      "from": "F",
+      "to": "I",
+      "path": [
+        [
+          28,
+          17
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          28,
+          19
+        ],
+        [
+          28,
+          20
+        ]
+      ],
+      "feet": 15,
+      "kind": "wet descent"
+    }
+  ],
+  "grid": [
+    "####################################",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAAA..BBBBBBBBBB..CCCCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCCCCC##",
+    "####.######BBBBBBBBBB##CCCCCCCCCCC##",
+    "####.##########.############.#######",
+    "####.##########.############.#######",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEEE..DDDDDDDDDD..FFFFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFFFFF##",
+    "####.######DDDDDDDDDD##FFFFFFFFFFF##",
+    "####.##########.############.#######",
+    "####.##########.############.#######",
+    "#HHHHHHHH##GGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHHH##GGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHHH##GGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHHH..GGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHHH##GGGGGGGGGG..IIIIIIIIIII##",
+    "#HHHHHHHH##GGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHHH##GGGGGGGGGG##IIIIIIIIIII##",
+    "###########GGGGGGGGGG##IIIIIIIIIII##",
+    "####################################",
+    "####################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

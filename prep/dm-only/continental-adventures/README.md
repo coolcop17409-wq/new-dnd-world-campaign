@@ -1,5 +1,11 @@
 # Grand continental and global adventures — private campaign router
 
+## Current review and development — CONTINENTAL-20261210-006
+
+**Sixth revision — average 84.0/100; 12/12 at numerical 80+, all twelve improved, none at 90+. Full track acceptance remains HOLD.** [Sixth-pass score sheets](reviews/revision-6.md) · [Twelve Q expedition books and tactical maps](revision-6/) · [Execution and integration v6](reviews/execution-v6.md) · [Source-verified encounter and treasure cards](reviews/source-cards-v6.md) · [Five separate custody geometry proposals](reviews/containment-v6.md).
+
+Use Q only as an independently selectable fixed private draft layout, alongside existing A–P chapters. Do not duplicate forces, replace earned victories or treat new draft sites as surveyed world geography. Twelve local maps, 97 zones and 123 planar connectors; all 120 structural checks passed after repairing OR1's single exit bottleneck. Actual site/terrain/party/authority/custody and QDF checks remain required. Controlling [power scale v5](reviews/power-scale-v5.md) unchanged: CR30-like powerful gods, exact color-specific FTD168 CR27 Great Wyrms, 533 HP +425 awakening. New individual deity abilities/identities and inner containment/spark effects remain proposals. No actual new event, NPC status, inventory, force or ruleset adoption. Earlier ratings below are historical.
+
 ## Current review and development — CONTINENTAL-20261210-005
 
 **Fifth revision — average 81.5/100; 9/12 at numerical 80+, all twelve improved, none at 90+. Full track acceptance still HOLD.** [Fifth-pass evaluation](reviews/revision-5.md) · [Twelve P multi-session books](revision-5/) · [Owner-directed power scale and exact FTD Great Wyrm cards](reviews/power-scale-v5.md) · [Delivery, geography, encounter and consequence verification](reviews/execution-v5.md) · [Structural scene graphs](revision-5/scene-graph.json).

@@ -1,0 +1,655 @@
+{
+  "version": "CONTINENTAL-20261210-006",
+  "scope": "Namarra and Global, structural draft map check only; no live state or actual site certification",
+  "atlas": "03da488bf18e29b392ab2922abe02ed13bb21082",
+  "sites": [
+    {
+      "track": "NA-C01",
+      "name": "namarra-slave-trade",
+      "map_sha": "704c7e5009d872565ed1e474a58588163e194637",
+      "book_sha": "f7ea1e7b482a5218fb17e018c30389c4f06ccc09",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 10,
+        "E": 0,
+        "F": 10,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    },
+    {
+      "track": "NA-C02",
+      "name": "namarra-tunneling",
+      "map_sha": "e88db6e2d4e941c63b252a531fb866e09aa71369",
+      "book_sha": "97af41df9e55cca309ac24fb098148897318de68",
+      "zones": 9,
+      "links": 12,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": -20,
+        "E": -10,
+        "F": -20,
+        "G": -35,
+        "H": -25,
+        "I": -35
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": -20,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 20,
+          "rise_ft": -10,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": -10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": -20,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "D",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "E",
+          "to": "H",
+          "plan_ft": 20,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "H",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": -10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "G",
+          "to": "I",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "I",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        }
+      ]
+    },
+    {
+      "track": "NA-C03",
+      "name": "namarra-divine-captivity",
+      "map_sha": "20062209a9d68e3f5deef0a3c95893c6da4e660d",
+      "book_sha": "57ec03370dc45d76203c8b68af6baad2b5451041",
+      "zones": 9,
+      "links": 12,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 10,
+        "E": 10,
+        "F": 15,
+        "G": 0,
+        "H": 0,
+        "I": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 20,
+          "rise_ft": 10,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 20,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "H",
+          "plan_ft": 100,
+          "rise_ft": -10,
+          "draft_spatial_ft": 105
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "I",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "G",
+          "to": "I",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    },
+    {
+      "track": "GL-C01",
+      "name": "global-great-wyrms",
+      "map_sha": "36f3611409e644c8e47e543a4e887ca42c096eda",
+      "book_sha": "34b5584ad0435c4b997dac213d56283c729a5c71",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 10,
+        "E": 0,
+        "F": 10,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 25,
+          "rise_ft": 0,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    },
+    {
+      "track": "GL-C02",
+      "name": "global-dying-gods",
+      "map_sha": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03",
+      "book_sha": "9d510172d37e85b5e40d56cec8fc2097b9918301",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 10,
+        "E": 0,
+        "F": 15,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    },
+    {
+      "track": "GL-C03",
+      "name": "global-demigods",
+      "map_sha": "7645c3376c7a660d268b5b50726430dcd2ab65e5",
+      "book_sha": "978a375360d507f7337294e1232b8c65e220d0ed",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 10,
+        "E": 0,
+        "F": 15,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 25,
+          "rise_ft": 0,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    }
+  ]
+}

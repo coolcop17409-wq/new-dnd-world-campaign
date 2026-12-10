@@ -1,0 +1,368 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "AR-C01",
+  "anchor": "atlas.anvil-gates.716797fa",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 33,
+  "height": 27,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 10,
+      "w": 8,
+      "h": 6,
+      "name": "Valley approach"
+    },
+    {
+      "id": "B",
+      "x": 11,
+      "y": 9,
+      "w": 10,
+      "h": 9,
+      "name": "Granary court"
+    },
+    {
+      "id": "C",
+      "x": 23,
+      "y": 9,
+      "w": 8,
+      "h": 7,
+      "name": "Eastern watch"
+    },
+    {
+      "id": "D",
+      "x": 11,
+      "y": 1,
+      "w": 10,
+      "h": 6,
+      "name": "Upper command"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 1,
+      "w": 8,
+      "h": 6,
+      "name": "Ridge shelter"
+    },
+    {
+      "id": "F",
+      "x": 23,
+      "y": 1,
+      "w": 8,
+      "h": 6,
+      "name": "Battery apron"
+    },
+    {
+      "id": "G",
+      "x": 11,
+      "y": 20,
+      "w": 10,
+      "h": 5,
+      "name": "Supply vault"
+    },
+    {
+      "id": "H",
+      "x": 23,
+      "y": 20,
+      "w": 8,
+      "h": 5,
+      "name": "Southern sally path"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "feet": 15,
+      "kind": "ordinary gate"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          20,
+          12
+        ],
+        [
+          21,
+          12
+        ],
+        [
+          22,
+          12
+        ],
+        [
+          23,
+          12
+        ]
+      ],
+      "feet": 15,
+      "kind": "open arch"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          6
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair +15ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "feet": 20,
+      "kind": "rough stair +10ft"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "ridge walk"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "wall walk"
+    },
+    {
+      "from": "F",
+      "to": "C",
+      "path": [
+        [
+          27,
+          6
+        ],
+        [
+          27,
+          7
+        ],
+        [
+          27,
+          8
+        ],
+        [
+          27,
+          9
+        ]
+      ],
+      "feet": 15,
+      "kind": "stone stair"
+    },
+    {
+      "from": "B",
+      "to": "G",
+      "path": [
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "feet": 15,
+      "kind": "loading gate"
+    },
+    {
+      "from": "C",
+      "to": "H",
+      "path": [
+        [
+          27,
+          15
+        ],
+        [
+          27,
+          16
+        ],
+        [
+          27,
+          17
+        ],
+        [
+          27,
+          18
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          27,
+          20
+        ]
+      ],
+      "feet": 25,
+      "kind": "sally stair"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          20,
+          22
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          22
+        ]
+      ],
+      "feet": 15,
+      "kind": "cart track"
+    }
+  ],
+  "grid": [
+    "#################################",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFF##",
+    "#EEEEEEEE..DDDDDDDDDD..FFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDD##FFFFFFFF##",
+    "####.##########.###########.#####",
+    "####.##########.###########.#####",
+    "####.######BBBBBBBBBB##CCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCC##",
+    "#AAAAAAAA..BBBBBBBBBB..CCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBB##CCCCCCCC##",
+    "###########BBBBBBBBBB######.#####",
+    "###########BBBBBBBBBB######.#####",
+    "###############.###########.#####",
+    "###############.###########.#####",
+    "###########GGGGGGGGGG##HHHHHHHH##",
+    "###########GGGGGGGGGG##HHHHHHHH##",
+    "###########GGGGGGGGGG..HHHHHHHH##",
+    "###########GGGGGGGGGG##HHHHHHHH##",
+    "###########GGGGGGGGGG##HHHHHHHH##",
+    "#################################",
+    "#################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

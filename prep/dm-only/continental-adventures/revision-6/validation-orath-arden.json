@@ -1,0 +1,618 @@
+{
+  "version": "CONTINENTAL-20261210-006",
+  "scope": "Orath and Arden, structural draft map check only; no live state or actual site certification",
+  "atlas": "03da488bf18e29b392ab2922abe02ed13bb21082",
+  "sites": [
+    {
+      "track": "OR-C01",
+      "name": "orath-expansion",
+      "map_sha": "5b33517751c8229eb4f8b9351d8c6c195912abbe",
+      "book_sha": "e70e72452b09034fdb48c8d292deef9a1610499b",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 10,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": -5,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 10,
+          "rise_ft": 0,
+          "draft_spatial_ft": 10
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 10,
+          "rise_ft": 10,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 10,
+          "rise_ft": 0,
+          "draft_spatial_ft": 10
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "D",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": -5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "F",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "E",
+          "to": "H",
+          "plan_ft": 140,
+          "rise_ft": 0,
+          "draft_spatial_ft": 140
+        }
+      ]
+    },
+    {
+      "track": "OR-C02",
+      "name": "orath-western-program",
+      "map_sha": "00e72be2134b0cad268c47bfa7eea9fae64e1ecf",
+      "book_sha": "8ce7e981f444152243a53644fa4618b5e55a63a5",
+      "zones": 7,
+      "links": 9,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 10,
+        "D": 0,
+        "E": 0,
+        "F": 0,
+        "G": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "F",
+          "plan_ft": 20,
+          "rise_ft": -10,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "D",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "G",
+          "plan_ft": 50,
+          "rise_ft": 0,
+          "draft_spatial_ft": 50
+        }
+      ]
+    },
+    {
+      "track": "OR-C03",
+      "name": "orath-godslaying",
+      "map_sha": "2e371d75c6e20c4ff43d8513f66fbaeb78e05f91",
+      "book_sha": "59896dc2fe95d54f3da7f9d67d8eccc0ab31abac",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 15,
+        "C": 0,
+        "D": 0,
+        "E": 0,
+        "F": 15,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 45,
+          "rise_ft": 15,
+          "draft_spatial_ft": 50
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "B",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "D",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "D",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "A",
+          "to": "H",
+          "plan_ft": 30,
+          "rise_ft": 0,
+          "draft_spatial_ft": 30
+        }
+      ]
+    },
+    {
+      "track": "AR-C01",
+      "name": "arden-total-war",
+      "map_sha": "fa9a0ebd35899c20a66f6ffa0f3341662a582d83",
+      "book_sha": "183934e7267d7e56bb8f3170a7ae1e60c93ab3c0",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 15,
+        "E": 10,
+        "F": 15,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 20,
+          "rise_ft": 10,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -15,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 25,
+          "rise_ft": 0,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    },
+    {
+      "track": "AR-C02",
+      "name": "arden-siege-monsters",
+      "map_sha": "e3ac3fc9ed3776f19a52ba5ede16d99d93cca22b",
+      "book_sha": "e1ed2af98545d0fce22b188f74cfc7335cf6f3d8",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "D": 10,
+        "E": 0,
+        "F": 10,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 25,
+          "rise_ft": 0,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    },
+    {
+      "track": "AR-C03",
+      "name": "arden-god-battles",
+      "map_sha": "b3504fc43121f768fcb9dc6c38d6352d797a3d84",
+      "book_sha": "efd54e4372bb9b77b41dda4b7f28edc7b7894ba5",
+      "zones": 8,
+      "links": 10,
+      "checks": {
+        "anchor": true,
+        "grid_dimensions": true,
+        "unique_zones": true,
+        "zone_cells": true,
+        "endpoints": true,
+        "orthogonal": true,
+        "clear_corridors": true,
+        "lengths": true,
+        "all_zones_reachable": true,
+        "alternate_exit": true
+      },
+      "pass": true,
+      "elevation_ft": {
+        "A": 0,
+        "B": 0,
+        "C": 5,
+        "D": 10,
+        "E": 0,
+        "F": 15,
+        "G": 0,
+        "H": 0
+      },
+      "edges": [
+        {
+          "from": "A",
+          "to": "B",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "A",
+          "to": "E",
+          "plan_ft": 20,
+          "rise_ft": 0,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "E",
+          "to": "D",
+          "plan_ft": 15,
+          "rise_ft": 10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "D",
+          "to": "F",
+          "plan_ft": 15,
+          "rise_ft": 5,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "F",
+          "to": "C",
+          "plan_ft": 15,
+          "rise_ft": -10,
+          "draft_spatial_ft": 20
+        },
+        {
+          "from": "B",
+          "to": "G",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        },
+        {
+          "from": "C",
+          "to": "H",
+          "plan_ft": 20,
+          "rise_ft": -5,
+          "draft_spatial_ft": 25
+        },
+        {
+          "from": "G",
+          "to": "H",
+          "plan_ft": 15,
+          "rise_ft": 0,
+          "draft_spatial_ft": 15
+        }
+      ]
+    }
+  ],
+  "repair": "OR-C01 initial audit exposed store D as sole connector to exit. Added a physically clear independent E–H 140ft draft exterior footpath; reran all 10 checks, pass. No actual surveyed route claimed."
+}

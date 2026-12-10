@@ -1,0 +1,393 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "OR-C03",
+  "anchor": "atlas.ilarath.41384903",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 36,
+  "height": 28,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 8,
+      "w": 8,
+      "h": 7,
+      "name": "Pilgrim court"
+    },
+    {
+      "id": "B",
+      "x": 11,
+      "y": 1,
+      "w": 9,
+      "h": 7,
+      "name": "Upper shrine"
+    },
+    {
+      "id": "C",
+      "x": 1,
+      "y": 1,
+      "w": 8,
+      "h": 5,
+      "name": "Independent record house"
+    },
+    {
+      "id": "D",
+      "x": 11,
+      "y": 10,
+      "w": 9,
+      "h": 8,
+      "name": "Lower water court"
+    },
+    {
+      "id": "E",
+      "x": 22,
+      "y": 9,
+      "w": 12,
+      "h": 10,
+      "name": "Receiving expedition"
+    },
+    {
+      "id": "F",
+      "x": 22,
+      "y": 1,
+      "w": 12,
+      "h": 6,
+      "name": "High trail court"
+    },
+    {
+      "id": "G",
+      "x": 11,
+      "y": 20,
+      "w": 9,
+      "h": 6,
+      "name": "Keeper refuge"
+    },
+    {
+      "id": "H",
+      "x": 1,
+      "y": 20,
+      "w": 8,
+      "h": 6,
+      "name": "Public exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "C",
+      "path": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "feet": 15,
+      "kind": "steps"
+    },
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          10,
+          6
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          11,
+          4
+        ]
+      ],
+      "feet": 45,
+      "kind": "ridge passage"
+    },
+    {
+      "from": "A",
+      "to": "D",
+      "path": [
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "feet": 15,
+      "kind": "open arch"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair −15ft"
+    },
+    {
+      "from": "B",
+      "to": "F",
+      "path": [
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "high gate"
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "path": [
+        [
+          19,
+          13
+        ],
+        [
+          20,
+          13
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          22,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "receiving arch"
+    },
+    {
+      "from": "F",
+      "to": "E",
+      "path": [
+        [
+          27,
+          6
+        ],
+        [
+          27,
+          7
+        ],
+        [
+          27,
+          8
+        ],
+        [
+          27,
+          9
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair"
+    },
+    {
+      "from": "D",
+      "to": "G",
+      "path": [
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          20
+        ]
+      ],
+      "feet": 15,
+      "kind": "refuge doorway"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          11,
+          23
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          8,
+          23
+        ]
+      ],
+      "feet": 15,
+      "kind": "dry passage"
+    },
+    {
+      "from": "A",
+      "to": "H",
+      "path": [
+        [
+          4,
+          14
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          4,
+          20
+        ]
+      ],
+      "feet": 30,
+      "kind": "ordinary trail"
+    }
+  ],
+  "grid": [
+    "####################################",
+    "#CCCCCCCC##BBBBBBBBB##FFFFFFFFFFFF##",
+    "#CCCCCCCC##BBBBBBBBB##FFFFFFFFFFFF##",
+    "#CCCCCCCC##BBBBBBBBB..FFFFFFFFFFFF##",
+    "#CCCCCCCC#.BBBBBBBBB##FFFFFFFFFFFF##",
+    "#CCCCCCCC#.BBBBBBBBB##FFFFFFFFFFFF##",
+    "####.#####.BBBBBBBBB##FFFFFFFFFFFF##",
+    "####.#####.BBBBBBBBB#######.########",
+    "#AAAAAAAA#.####.###########.########",
+    "#AAAAAAAA#.####.######EEEEEEEEEEEE##",
+    "#AAAAAAAA..DDDDDDDDD##EEEEEEEEEEEE##",
+    "#AAAAAAAA##DDDDDDDDD##EEEEEEEEEEEE##",
+    "#AAAAAAAA..DDDDDDDDD##EEEEEEEEEEEE##",
+    "#AAAAAAAA##DDDDDDDDD..EEEEEEEEEEEE##",
+    "#AAAAAAAA##DDDDDDDDD##EEEEEEEEEEEE##",
+    "####.######DDDDDDDDD##EEEEEEEEEEEE##",
+    "####.######DDDDDDDDD##EEEEEEEEEEEE##",
+    "####.######DDDDDDDDD##EEEEEEEEEEEE##",
+    "####.##########.######EEEEEEEEEEEE##",
+    "####.##########.####################",
+    "#HHHHHHHH##GGGGGGGGG################",
+    "#HHHHHHHH##GGGGGGGGG################",
+    "#HHHHHHHH##GGGGGGGGG################",
+    "#HHHHHHHH..GGGGGGGGG################",
+    "#HHHHHHHH##GGGGGGGGG################",
+    "#HHHHHHHH##GGGGGGGGG################",
+    "####################################",
+    "####################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}
