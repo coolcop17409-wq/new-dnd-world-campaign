@@ -13,7 +13,7 @@
 | [Dawnrest](dawnrest.md) | The Lighthouse That Ate the Dawn | Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore. |
 | [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Free the stolen shepherds and expose the hunter making neighboring valleys blame one another. |
 | [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Free the people below the ovens and break the gang’s route across occupied Dunwall. |
-| [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Free the hatchling before the next pour and decide who gets the bronze that bound its parent. |
+| [Embercrown](embercrown.md) | The Beast in the Royal Crucible; [The Mountain's Second Heart](embercrown/second-heart.md) | Free the hatchling and stop the abusive apparatus, or independently explore old heat craft and compete over a safe viable trial. |
 | [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices; [The Winter Levy](frostbound-winter-levy.md) | Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people; defend public winter roads from independent raiders. [City fieldbook](frostbound-city.md) · [Expeditions](frostbound-expeditions.md) |
 | [Gorvath](gorvath.md) | The Beast Under the War Games | Stop the attack at the war games and give the river crews a chance to expose the frame-up. |
 | [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed. |
@@ -86,3 +86,5 @@ These private owning files add distinct pursuits without replacing the city's pr
 - [Kithring — independent portfolio and civic life](support/kithring.md)
 - [Sarazir — independent portfolio and civic life](support/sarazir.md)
 - [Veyrhold — independent portfolio and civic life](support/veyrhold.md)
+
+- [Embercrown — city life](embercrown/city-life.md), [second grand adventure](embercrown/second-heart.md), [independent portfolio](embercrown/independent-adventures.md), [encounter/funding fieldbook](embercrown/execution.md). See [local evidence review](reviews/embercrown.md) for scoped 84 and capital holds.
