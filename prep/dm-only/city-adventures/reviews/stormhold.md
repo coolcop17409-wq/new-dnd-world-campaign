@@ -1,52 +1,70 @@
-# Stormhold · editorial review
+# Stormhold — Grand Adventure Review
 
-[The Pirate Who Stole a Storm](../stormhold.md) · [City map](../../../../content/city-maps/stormhold.json)
+Run ID: CITY-CHAT-REVIEW-20261210-001  
+Scope: primary adventure and scoped independent portfolio, not verified whole-city certification. All revised content DM-only, unplayed. City tier: capital of independent custodial city-state; 90+ threshold. No fictional time, roll, accepted event, character state, asset custody or payment changed.
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source revisions and evidence
 
-**Why here.** Stormhold’s cliff signals and mirrored harbor give witnesses different views of the same boarding. Both are right about the helm they saw.
+Original adventure dac0101a0197dca04e7bb4ec4555d0f7bdd26f1f; original review 0be3eb0aa029b818603e639a725fa483117cf261. Prior score 90.8 is arithmetically correct for its ratings but quality evidence does not support those ratings. Read root README 3119692103b9c88557e82b32344efbb16d8890f2, AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81, continuity README initial 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (writer line may change concurrently), complete city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3 and QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3, ongoing protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e, city adventure index f2ef73577f08af68f3a2429cb93e323be0e96274. Checked scoped AGENTS paths; none returned. No broad edits.
 
-**Natural session breaks.** Meeting the deserter; reconstructing the turn from the cliff; the prisoners’ choice before the cutter sails.
+World politics dragonborn-vathrune 1c96bee755ea4ce880e714dc55f4022a292eee5c, geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d, Stormhold atlas JSON bf6124fc83bf5d2acb4455908818cf166e5aab09 (WYRM-PRISONS-20261209-001; 11 districts, 16 locations), assets README a997fd2ec4fc9eacee342005f56830c1c29ee39d (atlas edition 75; standalone derivative hold), city cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e, Orath regional arcs bc32428c6fb8a72dbdf9a4a0452bf181bcc90366 (OR-ST-I, OR-ST-S and OR-ST-C), negotiator c1f3b23c6522900351c5f4caff7d47819a7c6eb3, schemes 056b967a2ee35cb1fb2f6913e9f0b4415c8352af. Preserve house roles, chosen kin, location, one prison access, Azrakan's captivity and undisclosed secret conditional offer. Do not attribute the horn to him. OR-ST-I/S are distinct; retired S-A/S-B do not reappear.
 
-**Shortest route.** Seizing the horn ends the storm trick. Captured pilots remain aboard a real ship.
+Accepted archive events-0701-0750.json c39080b139eb0ad9656e5e719d1cbfa1f4b27f4d (736 D431 draft); events-0751-0794.json 28cefe9569c2287727388165ae184da6e747884c (758 D438 lodgment, 766 D442 comparison, 773 D446 dissent, 779 D453 withdrawal). Scheme stormhold-concession ended on Day 453; no narrower mandate, adjudicated forgery, new bargain, custody change, clerk testimony, payment or report to V. No replay, reset or implication that this pirate plot caused those events. Screened recent session-log 8ac90b706b183f8e11534511c743e695e7bf9, quests f9b16d7e6143408552355c88eaaf9c51d75ac685, NPCs 7fdae53bef6be21709926b1f447b8f20feef6229: no contrary city matches found in inspected scope; not exhaustive archive absence claim. Campaign-state bddb93c886db96d708dceddb158ad719598b07c7, activation ca16b9b63106b44025d193e69fac1b9e24363663, selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f, 2014 base cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d, weighted rest e67808b043a47637a4344695d2747db17dd5542e; rules index 8d695de1c085ccfcc1376206ba9e439e23d6e0a8, combat c6706c269f072229f383be39a61cf5244322a70a, DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335, independence a5f68ad29743c30f2e23dc9cf7912d640468a5fe. Exact approved 2014 candidate entries inspected in 5etools mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, MM blob ea2a16def25116746411fa1de80c346444228759. No current party selection or rolls. Candidate ships, local custom horn mechanics, curse classification and financial accounts not verified; held rather than falsely adopted.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Stormhold’s cliff signals and mirrored harbor give witnesses different views of the same boarding. Both are right about the helm they saw. |
-| C02 | 5 | **Geography and explorable locations.** Hall of Copies · Windward Guest Court · Careening Steps · Blue-Roof Hall |
-| C03 | 5 | **Grand adventure.** Recover the captive pilots and steal the weather horn before Mazhul takes the cutter. |
-| C04 | 4 | **Politics and competing powers.** [Two versions of the night](../stormhold.md#two-versions-of-the-night) |
-| C05 | 5 | **Player agency and branching design.** Seizing the horn ends the storm trick. Captured pilots remain aboard a real ship. |
-| C06 | 4 | **NPCs and relationships.** Orzhan Dambrek, Balasar Reefscar. [The prisoners’ watch](../stormhold.md#the-prisoners-watch) |
-| C07 | 4 | **Independent adventure portfolio.** The Captain on Two Balconies, The Rain Garden, The Witness Without a Voice, Two Shores. |
-| C08 | 5 | **Encounter and dungeon design.** A smooth strip of water links the careened hull and its reflection. Wind, ripples or a passing skiff break the crossing. The real yardarm is 30 feet above the deck; a person on the reflected one cannot simply fall into the real cabin. |
-| C09 | 4 | **Living world and simulation.** When a squall covers the cutter and a smooth seam lies between the hulls, Mazhul can send boarders across. A warning gives the crew a chance to break the surface. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../stormhold.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../stormhold.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../stormhold.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Before: material defects
 
-## Stress tests
+Signature idea is excellent: reflective crossing between actual decks in a cliff city with expert pilots. Original four chapters are not a capital campaign. "Delay between the two helms exposes a real shore berth" gives no observable causal way to locate it. "Rough water breaks that passage" lacks crossing geometry, cost, duration, destination and aftermath for people who crossed. "The lower flag" lacks sightline and limits on Mazhul's knowledge. "If the party seizes the horn early" is a genuine positive shortcut, retained; ordinary real hulls and captives must remain reachable. Real yardarm is 30 ft and cannot lead into a reflected cabin. Captive number, finite placements, actual departure and alarm not fixed. Valkesh wanting sail is not a right to command sailors; house competition and living city were almost absent from the scenario. No substantial keyed berth/ship exploration. Small or stronger pirate crew did not supply a source/party-ready roster. Original proposed 300 gp has no identified actual payer means; prize ownership unspecified. Four independent premises have good distinct imagery but little actionable progression, geometry, or closure. Rain Garden/short cast mannerisms do not sustain months of play. Prior review stress-test statements repeat the design's own claims instead of tracing adverse outcomes.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Hall of Copies.
+## C01–C12 scoring (rating × weight / 5)
 
-**T02 · Ignore the principal story.** Open [The Captain on Two Balconies](../stormhold.md#the-captain-on-two-balconies) on its own. When a squall covers the cutter and a smooth seam lies between the hulls, Mazhul can send boarders across. A warning gives the crew a chance to break the surface.
+Ratings are evidence-based editorial assessments, not play results. No score for future promises or prior self-certification. Revised C03=4 is confined to the rewritten main adventure, not the entire capital.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../stormhold.md#life-between-adventures).
+| Dimension | Weight | Before rating | Before points | Revised rating | Revised points | Evidence / remaining weakness |
+|---|---:|---:|---:|---:|---:|---|
+| C01 City identity and worldbuilding | 10 | 3 | 6 | 4 | 8 | Cliff signal sightlines, two decks, weather seam, independent coastal culture and explicit three-house/prison limits, city-specific adventure. |
+| C02 Geography and explorable locations | 10 | 2 | 4 | 4 | 8 | A/B/C/D/E physical routes; C1–5 and deck interiors, direct alternate shore/sea access, retreat. Dimensions proposed not mapped; verify before reveal. |
+| C03 Grand adventure | 10 | 2 | 4 | 4 | 8 | Rescue, deny cutter, take tender/horn, free prisoners, independent restitution, optional politics; distinct connected objectives for several sessions without mandated sequence. Full capital campaign breadth absent. |
+| C04 Politics and competing powers | 10 | 2 | 4 | 4 | 8 | Varesh, Tazhir and Orvek retain different authority and interests; independent owners and pilots can refuse shared commitments; prior dispute stays closed. Wider political initiatives remain underdeveloped. |
+| C05 Player agency and branching design | 10 | 3 | 6 | 4 | 8 | Oar interruption, seam/physical boarding, early seizure preserved, cutter warning, C upper route, 3+ fact paths and refusal/withdrawal/negotiation outcomes. |
+| C06 NPCs and relationships | 8 | 2 | 3.2 | 4 | 6.4 | Five established NPCs have individual motives, voices, knowledge, independent actions and relationships; apprenticeship and rivalry offer reciprocal non-quest interactions. Supporting roles remain unintroduced. |
+| C07 Independent adventure portfolio | 8 | 2 | 3.2 | 3 | 4.8 | Four independently keyed scenarios and one voluntary seamanship gathering; each distinct from the central raid, but limited breadth and some unresolved magic/encounter holds. |
+| C08 Encounter and dungeon design | 8 | 2 | 3.2 | 3 | 4.8 | Real deck and berth objectives, environmental hazards, cover, retreat, warning, finite tactical candidates and verified 2014 profiles. Actual party/ship/horn packet remains G3 HOLD. |
+| C09 Living world and simulation | 8 | 2 | 3.2 | 3 | 4.8 | Genuine consequences, absence triggers, finite crew, elapsed time and knowledge; D453 history protected. No wider owner-backed civic simulation or independent scheme integration yet. |
+| C10 Stakes, rewards, and consequences | 6 | 2 | 2.4 | 2 | 2.4 | Stakes and outcome/custody improved; no actual 300 gp funding support, proposed partial terms not promise. Numeric reward HOLD. |
+| C11 Immersion and everyday life | 6 | 2 | 2.4 | 4 | 4.8 | Eleven district uses, ordinary food, trade, work, lamps, apprenticeship, pilot rivalry and voluntary gathering establish a lived city outside the plot. Broader daily-life depth remains limited. |
+| C12 DM execution readiness | 6 | 2 | 2.4 | 3 | 3.6 | 2014 candidate sources and current rules anchored; explicit G2/G3/ship/horn/curse and payer holds. Not execution-ready across whole city. |
+| **Total** | **100** | | **44.0** | | **71.6** | **HOLD — incomplete city setting; substantial main adventure revision, no readiness certification.** |
 
-**T04 · Help an unexpected party.** [Two versions of the night](../stormhold.md#two-versions-of-the-night) gives the party a potential ally whose interests differ from their own.
+All dimensions scored, but C10 <3, C12 <4, total <90. Rubric minimums, applicable stress tests/QDF gates and no-critical-failure requirement all apply; cannot award PASS. Scope intentionally not whole-city. No live experience score. No relative claims against other cities.
 
-**T05 · Oppose someone powerful.** [Take back the weather](../stormhold.md#take-back-the-weather) follows a public or personal choice with independent consequences.
+## T01–T12 stress tests (analytic; no gameplay)
 
-**T06 · Pursue a relationship.** Balasar offers his careening slip to the cutter’s rescuers when he has room. A pirate who surrenders knows where the captain kept her last prize.
+| Test | Concrete trace and repair | Result |
+|---|---|---|
+| T01 | Arrive via Harbor Scales, Saltmarket, Blue-Roof Hall; can meet Orzhan or Balasar through ordinary work, decline every hook. Deserter and Careening Steps remain alternate openings. | PASS scoped |
+| T02 | Ignore Mazhul; choose Rain Garden quiet visit, Two Balconies or Two Shores, or seamanship gathering. Causes and closure not dependent on raiders. Actual captain operates only from actual resources/time. | PASS scoped |
+| T03 | Unexpected Causeway Stores visit: freight and Inner Bridge Gate, not Outer Rock prison access. Garden guest boundaries and trade activity have actual everyday purposes. No compulsory plot ambush. | PASS scoped; verify wider atlas |
+| T04 | Ally with Orvek rather than Varesh; Orvek may offer own escort resources only with actual commitments; Tazhir can compare accounts independently. No forced coalition, other houses may refuse. | PASS design |
+| T05 | Oppose powerful Varesh or ask for Azrakan: lawful public gate boundary, negotiator can refuse, no invented arrest, dragon threat or new joint instruction. Mazhul is finite and killable. | PASS design |
+| T06 | Personal-life route: Balasar's apprentice knot lesson, Dolmek rivalry, shared meal or Sail of Five Flames; no scripted romance, loyalty, quest, fees or automatic prize. | PASS scoped |
+| T07 | Churn seam with oar; already crossed pilot remains aboard real ship, use gangway/boat. Take horn at A and rescue every captive; close adventure, no forced B–E. Legal magical alternative must be honored. | PASS structure; spell classification held |
+| T08 | Deserter leaves, berth sketch destroyed and C2 flooded: direct water observation, track tender/elevated real mast or captive's firsthand route; C3 upper ladder/rear stairs. Multiple independent paths, no moved target or replacement clue invented. | PASS design |
+| T09 | Absent for sailing window: if warned, crew may choose delay; without actual departing cutter no outbound raid; if Mazhul lost tender/crew, route gone. Actual elapsed day and evidence required. No new scheme owner written, no automatic offscreen winner. | PASS structural / integration HOLD |
+| T10 | Kill/capture Mazhul or negotiate return; no new boss, grant earned outcome on actual terms, independent Two Shores or peaceful gathering still possible. Former D453 dispute remains closed. | PASS scoped |
+| T11 | Ordinary competent route: warn cutter, scout C1, choose real C3 stair bypass or C2 tender seizure, free actual captives from C4, secure return. Alternative immediate boarding at A splits horn/helm/rescue and may finish early. Losing cue or missed check doesn't mandate a fake solution; real retreat. | PASS design |
+| T12 | Cross-check approved city map/cast/house authority and D453 archive, rest/homebrew and 2014 source entries. No 2024 substitution, no automatic darkvision blindness, no invented payer. Exact ship motion, spell/item/curse interactions, live roster, all-city integration and funding unresolved. | PARTIAL / HOLD |
 
-**T07 · Take a shortcut.** Seizing the horn ends the storm trick. Captured pilots remain aboard a real ship.
+Repair iteration: removed the self-decoding "delay" by real elevated sightlines and independent witness/tender routes; changed seam break to preserve actual deck position and physical return; extended berth with upper escape when tide covers lower shelf; made cutter warning an actual strategic accomplishment rather than forcing outbound attack; divided finite opponents and introduced noncombat alternatives; removed implication that horn or custody dispute grants dragon access; separated reward proposal from actual payable offer; preserved witness communication and removed any forced cure method. Reran T04/05, T07/08/11/12 against those changes; remaining magic, capacity, funding and live encounter questions honestly held. No dice or acceptance.
 
-**T08 · Miss a lead.** [The rain on one man](../stormhold.md#the-rain-on-one-man) supplies independent approaches; [The prisoners’ watch](../stormhold.md#the-prisoners-watch) gives another physical entry.
+## QDF-1 and follow-up
 
-**T09 · Leave the city.** When a squall covers the cutter and a smooth seam lies between the hulls, Mazhul can send boarders across. A warning gives the crew a chance to break the surface.
+G1 structural review: main arc has distinctive situation, motives, triggerable causes and closure, several keyed locations, discovery, and independent optional adventures. PASS for revised scope, not whole-city. G2: entry and route/choice checks structurally pass; HOLD for actual offer until legitimate payer support and chosen scene mechanics verified. G3 HOLD before actual attending party, level/resources, weather/ship rules, encounter-specific source/profile, positions, tactical balance, magical classification and reward terms. Explicitly revisit all encounter candidates before first introduction; never arbitrarily change fixed encounter mid-play. No assumption a suggested captain profile or example XP budget fits current V. Actual encounter authority is existing selected 2014/homebrew, not editorial invention. Core citations and source blob in adventure. No general new item/statblock/ritual approval. T12 not certified.
 
-**T10 · Stay after closure.** Freeing the storm ends the reflected passage. Rescued pilots can recover a real captured ship if they know its berth. The clan prison remains undisturbed. Two Shores can open independently.
+Master Review/shared dependencies (do not edit concurrently): 
+- Check whether private berth and proposed site dimensions can be supported by actual map geometry; preserve public pins/IDs and do not expose private secrets. Atlas standalone derivative remains held in owner.
+- Integrate cast/scheme/index links only after shared owner check; named NPCs retained, supporting roles are unintroduced. Record candidate independent activation/absence logic in existing scheme owner if warranted, not as played event. Regional OR-ST-I/S remain distinct, retirements honored; inspect conflicting provisional reward values there independently. No reopen of closed OR-ST-C concession.
+- Whole-capital depth: additional materially different substantial arcs, recurring NPC networks across districts, faction initiatives outside raid, fully prepared unusual exploration, credible funded economic opportunities, later actual aftermath and cross-city originality review. Existing portfolio and district hooks do not establish several months of play. Do not inflate with quotas, duplicate rescues or padding. 
+- At first actual activation resolve G2/G3 holds with evidence, preserve successful shortcuts and deliver without administrative errands. Funding must be verified against actual contributor means and authority; no forced extra job. Curse and horn interactions require sourced adjudication before reveal, not invented immunity. 
+- No modification of current campaign state, accepted history, atlas, cast, schemes, regional or other city's owners authorized or made by this editorial revision. No claim of readiness until genuine evidence resolves every applicable gate. 
 
-**T11 · Take an obvious approach.** Taking the horn at the first boarding strips the pirate ship of its cover. Its real hull, hostages and hidden shore berth remain. If the players capture all three at once, end the raid there.
-
-**T12 · Run from owners.** [Running the danger](../stormhold.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Readiness: HOLD (71.6/100 scoped, +27.6).** Stronger multi-session central adventure with more playable locations and a genuine local identity; not a certified capital campaign.
