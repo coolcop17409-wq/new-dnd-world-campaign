@@ -7,7 +7,7 @@ Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixe
 | City | Historical carried score | Reassessed before | Revised scoped score | Development and readiness | Review | Adventure / review blob |
 |---|---:|---:|---:|---|---|---|
 | [Allhaven](../allhaven.md) | 90.4 | 49.2 | 71.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](allhaven.md) | f101dc7828d4 / 0ffabef5ed5a |
-| [Ashcrown](../ashcrown.md) | 90.8 | 39.6 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](ashcrown.md) | 05bd36a3bae3 / 906d68c4d8b0 |
+| [Ashcrown](../ashcrown.md) | 90.8 | 39.6 | 80.0 | MINIMUM MET (SCOPED); HOLD | [Evidence](ashcrown.md) | 2f1ab8e1af7f / c1fbca43b14e |
 | [Bellhaven](../bellhaven.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](bellhaven.md) | c340077a9be2 / 30b7327e1d95 |
 | [Blackweir](../blackweir.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](blackweir.md) | e719b389ae09 / 17b38cbc2f6c |
 | [Caer Veylan](../caer-veylan.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](caer-veylan.md) | 9cd1fcb6d5d4 / 9e602711eba6 |
