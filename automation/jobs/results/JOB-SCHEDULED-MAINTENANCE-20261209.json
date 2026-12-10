@@ -5,10 +5,152 @@
   "mode": "scheduled",
   "pr_number": 67,
   "request_sha": "a65970de7eeefb389a3c58eaf03e074b3751233e",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr67-fe0096b4",
   "started_at": "2026-12-10T03:45:26.654Z",
   "claim_expires_at": "2026-12-10T04:10:26.654Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T03:50:06.307Z",
+  "tested_sha": "b7bb121ba80aee4a2cf1e10f881cc49b8bfe8d1c",
+  "definition_sha": "4acb0c14cbcc5065704bbe9e0e00e7e5a739663d",
+  "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+  "delivery_id": "fe0096b4-f44b-11f1-8699-4ca6472c821e",
+  "summary": "Bounded maintenance pass: six automated validation scopes passed and source-pinned watermarks published/read back. Accepted state and owner coverage agree with no pending projection. Existing terminal requests were not replayed. Historical provenance and atlas evidence remain unresolved; this is not whole-campaign completion.",
+  "phase_commits": {
+    "claim": "ef93ef6c24d8daca517a1e912da215f8d28914fe",
+    "writer_lease": "25d2e718314ed52a93e1f4a5fe0ce8d5b7edeb64",
+    "verified_watermarks": "008f8b3f4a1e4ae41817b5c803b4be1d50587c1a"
+  },
+  "owner_refs": [
+    {
+      "path": "automation/jobs/watermarks/continuity.json",
+      "blob": "a870265772b0f2ac5b8083f88ecef7a233d35a7e"
+    },
+    {
+      "path": "automation/jobs/watermarks/characters.json",
+      "blob": "c5a26bfeb326edfbeaf8028e692f92841a4920a3"
+    },
+    {
+      "path": "automation/jobs/watermarks/npcs.json",
+      "blob": "1c1cb6b824108229b27174808ebabe8a46f6f638"
+    },
+    {
+      "path": "automation/jobs/watermarks/quests.json",
+      "blob": "43ea13988e9785186bc1ee965da7df55e3b1c948"
+    },
+    {
+      "path": "automation/jobs/watermarks/estates.json",
+      "blob": "28ca84b96268d91c9c796fd1be9eba8ef4df60c0"
+    },
+    {
+      "path": "automation/jobs/watermarks/shops.json",
+      "blob": "176769af00303efa010ba11327038f4809424750"
+    }
+  ],
+  "validation": [
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "result": "Six dirty automated domains identified; world_atlas and rules remain source-review scopes."
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain continuity --domain characters --domain npcs --domain quests --domain estates --domain shops",
+      "exit_code": 0,
+      "result": "All six candidate receipts PASS; failures empty. All selected source pins rechecked against guarded publication base. Individual commands and output digests retained in watermarks."
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_chunks automation.test_historical_dice automation.test_auto_sync_submit -q",
+      "exit_code": 0,
+      "tests": 62,
+      "result": "OK"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "result": "PASS; no findings."
+    },
+    {
+      "command": "python3 automation/quest_delivery.py --verify-cache",
+      "exit_code": 0,
+      "result": "Periodic cache parity check passed."
+    },
+    {
+      "command": "python automation/build_play_packet.py --help",
+      "exit_code": 0,
+      "result": "Generator executed (this entry point does not implement help); generated runtime/PLAY_NOW.md byte-identical to checked-out source."
+    },
+    {
+      "command": "Inline Python: compatibility_journal(boundary, loader, active, mode); git hash-object for every indexed original; git diff -- runtime/PLAY_NOW.md",
+      "exit_code": 0,
+      "result": "Actual accepted prefix built: 562 entries; 562 original blob pins match; 794 index records retained. PLAY_NOW unchanged. No historical RNG execution attestation inferred."
+    }
+  ],
+  "playable_continuity": {
+    "status": "verified_scoped",
+    "accepted_day": 462,
+    "accepted_time": "11:00",
+    "runtime_revision": 0,
+    "live_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_projection": 0,
+    "owner_checkpoint_matches": true,
+    "checkpoint_changed": false,
+    "generated_views_current": true,
+    "routing_chars": 6330,
+    "checkpoint_chars": 3059,
+    "session_log_chars": 5842,
+    "notes": "Pinned active connector openHot and projectionStatus agree. No accepted suffix or complete 64-revision history page required pickup/sealing. Existing terminal legacy repair/sync and maintenance requests preserved."
+  },
+  "specialist_coverage": {
+    "status": "partial",
+    "automated_scopes_verified": [
+      "continuity",
+      "characters",
+      "npcs",
+      "quests",
+      "estates",
+      "shops"
+    ],
+    "observed_receipts": {
+      "atlas_pr63": "partial; original derivative identities/assets unavailable",
+      "estates_pr64": "no_change",
+      "quests_pr65": "blocked; pinned definition changed",
+      "shops_pr66": "no_change"
+    },
+    "notes": "Source-pinned validator receipts do not certify all semantic, creative, economic or provenance obligations. No specialist job invoked."
+  },
+  "historical_provenance": {
+    "status": "unverified",
+    "notes": "Eight historical dice external-execution attestations and open migration verification items remain unresolved. Original chunks, strict new-roll evidence gate and prior receipts preserved; no reconstructed rolls or retroactive outcome edits."
+  },
+  "blockers": [
+    {
+      "scope": "historical_provenance",
+      "reason": "Original external execution evidence for eight historical dice attestations and remaining migration evidence is unavailable in the reviewed sources.",
+      "next_trigger": "Original evidence or an explicitly authorized source-grounded repair/resume preserving immutable originals."
+    },
+    {
+      "scope": "atlas",
+      "reason": "Existing atlas partial result retains missing original Library derivative identity/assets; maintenance does not own atlas regeneration.",
+      "next_trigger": "Actual original asset/identity access followed by the existing atlas lane."
+    },
+    {
+      "scope": "operational_observation",
+      "reason": "No first real post-activation accepted turn/downstream projection evidence observed at runtime revision zero.",
+      "next_trigger": "A genuine accepted live turn and actual downstream owner projection; no synthetic parity or speed claim."
+    }
+  ],
+  "next_trigger": "A new eligible maintenance request handles newly accepted projection or changed sources. Resume this partial request only with explicit retry/resume authority and its exact prior evidence; do not rerun on duplicate delivery.",
+  "safeguards": {
+    "gameplay_owners_changed": false,
+    "originals_changed": false,
+    "game_time_advanced": false,
+    "draws_generated": false,
+    "transport_merged": false,
+    "other_jobs_invoked": false,
+    "automation_settings_changed": false
+  },
+  "writer_lease": {
+    "token": "MAINT-PR67-20261210",
+    "released_at": "2026-12-10T03:50:06.307Z"
+  }
 }
