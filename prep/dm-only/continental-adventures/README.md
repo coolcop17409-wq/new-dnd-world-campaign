@@ -1,0 +1,60 @@
+# Grand continental and global adventures — private campaign router
+
+**DM only · OPEN DESIGN · development batch CONTINENTAL-20261210-001.** Twelve level 5–15 adventure tracks in four theaters; each has its own stakes, actors, ten substantive situation nodes across five level bands, branching approaches, independent progression, persistent effects and finite endpoints. These are **campaign-level designs**, not mechanically certified adventure books, adopted new world facts, current quests, introductions or completed events. Read the [continental rubric](../../../campaign/continuity/continental-adventure-rubric.md) with [QDF-1](../../../campaign/continuity/rules-quest-design.md), [city rubric](../../../campaign/continuity/city-adventure-rubric.md) and [integrated architecture](../../../campaign/continuity/system-architecture.md). The source rubric is the owner's preceding proposal used for this design; numerical acceptance, world/mechanics changes and live activation are separately gated.
+
+## Choose a theater or independent track
+
+| Theater | Track ID | Campaign / owning private outline | Level envelope |
+|---|---|---|---|
+| Orath | OR-C01 | [The Commonwealth's Long Shadow](orath-expansion.md) — military expansion | 5–15 |
+| Orath | OR-C02 | [The Price of Mortal Freedom](orath-western-program.md) — Western Program atrocities and experimentation | 5–15 |
+| Orath | OR-C03 | [The Hands That Harvest Heaven](orath-godslaying.md) — Godslaying and divine spark harvesting | 5–15 |
+| Arden | AR-C01 | [When the Anvil Gates Fall](arden-total-war.md) — possible all-out war | 5–15 |
+| Arden | AR-C02 | [The Walking Citadels](arden-siege-monsters.md) — siege machines and monsters | 5–15 |
+| Arden | AR-C03 | [The War of Broken Altars](arden-god-battles.md) — divine battles | 5–15 |
+| Namarra | NA-C01 | [The Chains Beneath the Sun](namarra-slave-trade.md) — slave trade and kidnappings | 5–15 |
+| Namarra | NA-C02 | [The Earth Opens Its Mouth](namarra-tunneling.md) — tunneling creatures and instability | 5–15 |
+| Namarra | NA-C03 | [The Prison of the Uncrowned Gods](namarra-divine-captivity.md) — god/demigod captivity | 5–15 |
+| Global | GL-C01 | [The Five Broken Crowns](global-great-wyrms.md) — plot to free Great Wyrms | 5–15 |
+| Global | GL-C02 | [The Last Light of Heaven](global-dying-gods.md) — dying gods | 5–15 |
+| Global | GL-C03 | [Heirs of the Shattered Sky](global-demigods.md) — rise of demigods | 5–15 |
+
+**City interfaces:** [34-city bidirectional register](city-links.md). **Recurring cast and consequences:** [actor routes, 24 cross-adventure dependencies, outcome application and stress traces](consequences.md). Keep original city/regional causes, NPC owners and exact prior outcomes. The existing [city register](../city-adventures/README.md) remains the owner of city routing; this does not change city review scores or their certification gates.
+
+## Integrated theater structures (not fixed chapter order)
+- **Orath:** conventional military pressure creates occupied routes, coercive service and demand for strategic assets. OR-C01 has its own territorial endpoint; OR-C02 follows the actual established Western Program culpability and surviving evidence, not a new Kestrel; OR-C03 follows specific divine expeditions and the distinct fixed personal dossiers. Vask, Veyt, Rhelka and their actual institutions may intersect by real authority and assets. A route won or lost, specific shared depot removed, or proven authorization restricted can reshape another arc. Do not unify Ashen Regency, Commonwealth and other independent plots beyond established connections. Can enter via Dunwall, Crownsunder, Drusk, Veyrhold or actual evidence; can finish without all three.
+- **Arden:** localized Ironspine conflict is present canon; full war is conditional. AR-C01 addresses conventional campaigns and actual occupation; AR-C02 develops finite independent platforms and creatures; AR-C03 follows distinct divine sanctuary and stewardship disputes. Existing authority Gruumsh, unnamed mortal emperor and Moradin, plus city quartermasters and craftsmen create the causal network. Denial of a commissioned machine or assigned divine capacity changes specific siege forces, not every army. Finish by defending/ending a particular front, stopping a dangerous project or protecting a god, independently or in combination.
+- **Namarra:** Lolthite slavery and actual competing houses drive distinct surface/underground pressures. NA-C01 targets a finite trafficking network; NA-C02 independently addresses excavation, geology and ecology; NA-C03 proposes specific divine captivity with identities/mechanisms still held. Cisterns, routes, labor and refuge are possible shared assets, not a universal conspiracy. A saved community, closed tunnel or willing freed captive can change the next expedition or political relationship. No assumption of one empire beneath all Namarra or one giant tunnel. End any track without compulsory entry to Lolth's sanctuary.
+- **Global:** GL-C01's finite Fellowship plot targets independently sovereign prisons and distinct dragons; GL-C02 investigates and protects actual divine status, services and custody across multiple unrelated causes; GL-C03 opposes a proposed coercive patron/claimant system, with individual demigod identities held. The three can intersect through a specific actual release, death, claimant, contract, remnant or protected person, not an obligatory common antagonist. Intercontinental transit and news take actual time; select reachable theater or route, not all continents. No forced ascension, deity death, dragon release, unified world war or mandatory global finale.
+
+The macro antagonistic institutions are competent and independently active; local allies offer specific authorized support when they have actual means. If a friendly army, ruler, rival party or god can resolve a problem independently, let them; the player's opportunity may change. No contrived refusal, protected enemy, guaranteed outcome or endless new superior. V chooses actions and resources. No experience or level increase from entering a track; selected campaign milestone owner governs advancement. Ten nodes per track are design opportunities rather than ten compulsory chapters/encounters.
+
+## Current evidence and design review
+Baseline: principal city outlines at the blob prefixes in city-links; existing city master report had 34 saved reviews, 32 at its 80 editorial floor, 0 at 90, with certification holds. These outlines do not claim improvements to those numbers. Relevant political and private source excerpts read in GitHub, including Veyr, Dominion, Vhalzareth, geography, Vathrune, divinity, Western Program and fixed divine dossier. The full current world/NPC/atlas and supplemental city corpus was not exhaustively audited. The 5etools inspiration was based on verified adventure catalogue/chapter metadata in the preceding rubric; no full module text imported.
+
+| Track | G1 narrative work / critical open item | G2 offer | G3 encounter |
+|---|---|---|---|
+| OR-C01 | Developed outline; verify new commander, actual theater and authority commitments | CONDITIONAL | HOLD new sites/forces |
+| OR-C02 | Established source links and separate outcomes; verify current fate/custody, existing evidence and specific remaining operation | Existing local owner gates govern; new routes CONDITIONAL | HOLD new sites |
+| OR-C03 | Fixed personal cases preserved; actual divine target, custody and device open | Existing dossier gates govern; new routes CONDITIONAL | HOLD divine/fortress |
+| AR-C01 | Conditional war; verify mobilization capacity, theater and existing defense | CONDITIONAL | HOLD field orders/forces |
+| AR-C02 | Independent asset concept; specify propulsion/engine, mechanics, contracts and creatures | CONDITIONAL | HOLD asset cards/layouts |
+| AR-C03 | Canon gods preserved; particular target and power allocation open | CONDITIONAL | HOLD divine power cards |
+| NA-C01 | Finite enterprise proposed; specific patron, corridor, buyers and consent/custody open | CONDITIONAL | HOLD routes/rosters |
+| NA-C02 | Proposed bounded cause; survey geometry, environmental and creature ecology open | CONDITIONAL | HOLD collapse/creatures |
+| NA-C03 | HOLD divine identity, binding, custody and authorization | CONDITIONAL only once source truth fixed | HOLD |
+| GL-C01 | Proposed finite Fellowship; no city device prison key; verify actual patron/access | CONDITIONAL | HOLD prison/dragon rules |
+| GL-C02 | Multiple causes preserved; specific new threat/contract and sites open | CONDITIONAL | HOLD divine and tactical |
+| GL-C03 | HOLD actual new god-kin status and patron authority | CONDITIONAL only with scoped verified entry | HOLD |
+
+**Rubric certification: UNVERIFIED (all 12).** The manuscript contains M01–M12 design evidence, not verified weighted scores. No 80/90 claim, no completed T01–T20 test suite, no playtest. The direct interlayer and consequence design traces in consequences.md are hypothetical scoped checks. Critical missing details: actual actor profile/registry validation, authority cards with verified finite capacities, selected site geography and travel, exact tactical room maps and stat blocks with source pins, hazards and power cards, independent-clue placement and funding/custody. Require separate evaluation per track and theater, with evidenced scores and all applicable QDF gates. Develop toward 90+, minimum 80 with gates; never invent points for unverified evidence.
+
+## Operating integration and next work
+- This is a routing/design addition only. Do not add a competing scheduler or parallel event ledger. Use the existing quest development/watchdog lane and approved active runtime; local city/campaign owners and actual knowledge remain authoritative. Preserve accepted game state and actual quest closure.
+- Before activating a node, reconcile the exact source owner, current instance/time/party, actual location, actor means and status, route, knowledge, offer and tactical readiness. Fix relevant hidden truths and actual opponent/site before first clue. Scope G2 to actual entry; remote unready finale does not invalidate a ready local conversation. Do not promote provisional gods, powers or machinery into canon without source-owner review.
+- For actual local consequences, consult city-links and consequences; use existing owner events/notes and stable IDs, actual causal prerequisites and separate news delivery. The links are usable editorial routing, not automatic runtime execution; new conditional catalogue rows are not enrolled until source-pinned eligible material is validated. Existing world-development catalogue and scheme owners remain primary. No job automatically merges this proposal.
+- Priority order after adoption: first OR-C02 and OR-C03 exact existing-owner reconciliation and concrete naturally reachable openings (not replays); OR-C01 Dornal/frontier route dependencies; then AR1/AR2 engineering and military evidence, NA1/NA2 maps and encounter preparation, GL1 actual separate prison access, then divine powers and remaining routes. Continue rotating neglected theaters with actual relevant source owners. Any active scene has priority over editorial prep.
+- City review writers retain local files; use the cross-reference register, and make future city revisions in the actual owner only if a new concrete chapter is needed. Re-evaluate changed scope rather than automatically crediting these links or invalidating unrelated content.
+
+## Version and scope
+Design base pinned to main 22c71df069364f84dd143e16ccdcdb831ab03728. New macro names, factions, capacities and sites are proposals until verified and adopted; candidate source facts must not override later accepted play or conflicting owners. No actual roll, time, payment, resource, quest acceptance, deity status, relation, city score, event, or live state was changed. This package is the first substantial interconnected design pass; complete module-level tactical development and independent rubric scoring remain outstanding.

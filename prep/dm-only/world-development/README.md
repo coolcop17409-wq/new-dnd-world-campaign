@@ -5,3 +5,7 @@ This is **preparation only**, not a parallel fictional timeline. Use existing na
 ## City plans
 
 The [city register](../city-adventures/README.md) links local faction objectives, fixed opposition, keyed sites and independently sourced news. The faction catalogue's urban rows are conditional preparations. An empty scheme_ids field denotes a prospective plan without an enrolled campaign scheme. Check these against actual local or regional signals and genuinely elapsed time, including while V is absent. Historical starts, progress and arrival of news require their own evidence. When a relevant plan becomes active, use the already owning NPC or scheme process and preserve its next trigger. Keep scheduled editorial work within the existing portfolios.
+
+## Continental and global campaign plans — design proposal
+
+The [continental adventure router](../continental-adventures/README.md), [34-city interfaces](../continental-adventures/city-links.md) and [recurring actor / consequence contract](../continental-adventures/consequences.md) provide conditional design routes for the existing quest lane. Consult relevant track during development, genuine scene transitions and material actual outcome reviews; use the existing source-pinned catalogue and actual scheme owners when the scoped node passes QDF gates. These outlines are not enrolled active plans, current player offers or automatic effect processing; do not advance time, add runtime candidates or mutate NPC/quest owners without verified eligibility and guarded publication. No duplicate worker or ledger.

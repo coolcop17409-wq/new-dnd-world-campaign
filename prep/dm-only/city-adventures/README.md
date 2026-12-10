@@ -86,3 +86,7 @@ These private owning files add distinct pursuits without replacing the city's pr
 - [Kithring — independent portfolio and civic life](support/kithring.md)
 - [Sarazir — independent portfolio and civic life](support/sarazir.md)
 - [Veyrhold — independent portfolio and civic life](support/veyrhold.md)
+
+## Continental and global adventure interfaces — design proposal
+
+The [continental campaign router](../continental-adventures/README.md) and [34-city bidirectional interface register](../continental-adventures/city-links.md) connect existing city causes, recurring people and outcomes to twelve level 5–15 tracks. Use the local owner for fixed causes, actual closure and mechanics; the [consequence contract](../continental-adventures/consequences.md) maps concrete dependencies and independent reactions. These are unplayed design interfaces, not new city events, scores, runtime activations or mandatory sequels. Preserve existing local review and certification scope.
