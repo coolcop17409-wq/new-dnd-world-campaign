@@ -1,0 +1,9 @@
+# Branna Holt — Thalanor private actor profile
+
+**Stable ID:** thalanor-branna-holt | **Tier:** B | **Role:** human village farm speaker
+
+**State:** unplayed preparation; explicitly unintroduced new private local design. Never infer V knowledge, relationship, actual salary, roster, or an event.
+
+**THALANOR-BRANNA-HOLT — Branna Holt (BRAN-uh).** Human village farm speaker, middle-aged, broad hands with a scar across one knuckle. Plain-spoken, uses examples from this year's seed rather than abstractions. Wants more usable crop ground and a workable inheritance for younger relatives; fears being made dependent on a private bridge. Will take a calculated temporary arrangement, not give up existing lawful rights. Knows her household's land and actual contracts only. Has her own finite personal means (River funding card), six willing farm workers in relevant daylight if actually free, not command over all villagers. Values Savin's seasonal labor and hears Cato's objections. Thinks Ithelan too slow, respects his old use. May trust a visitor who carries a real load or demonstrates a safe path, not merely wins an argument. Independent next move: compare two field options, negotiate or withdraw a contract if its terms become unaffordable; at actual planting/contract/flow review. If the alternative is refused, she may delay planting rather than seize land. If someone helps her lose a bad bargain, she can choose to offer a harvest invitation; never a guaranteed grant.
+
+**Owning details and source:** [Living capital](../city-adventures/thalanor/living-city.md), [original city adventure](../city-adventures/thalanor.md), [River](../city-adventures/thalanor/river.md) or [portfolio](../city-adventures/thalanor/portfolio.md) as relevant. Actual actor knowledge, finite resources, independent choices and contact must follow the source and accepted events; no hidden offscreen actions or new automatic authority.

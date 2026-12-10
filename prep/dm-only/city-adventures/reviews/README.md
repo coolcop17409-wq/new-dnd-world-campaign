@@ -33,7 +33,7 @@ Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixe
 | [Stillglade](../stillglade.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](stillglade.md) | cf154bb22f74 / 2a3e7f916acd |
 | [Stormhold](../stormhold.md) | 90.8 | 44.0 | 71.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](stormhold.md) | 04fc88b61cd7 / acded0ac2356 |
 | [Talaris](../talaris.md) | 90.8 | 44.0 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](talaris.md) | ca44969f4713 / b2bea760083c |
-| [Thalanor](../thalanor.md) | 90.8 | 43.2 | 68.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](thalanor.md) | c84440a35452 / c6e4c9658f39 |
+| [Thalanor](../thalanor.md) | 90.8 | 43.2 | 80.0 | REWRITE SAVED; 80 FLOOR MET; CAPITAL HOLD | [Evidence](thalanor.md) | da949fac1d9d / ebef097c3365 |
 | [Thornveil](../thornveil.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](thornveil.md) | 08fab1c0668b / 48905220fe1f |
 | [Vathrune](../vathrune.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](vathrune.md) | 2ad44f1d07b3 / ac013c94ad94 |
 | [Veyport](../veyport.md) | 92.4 | 41.2 | 72.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](veyport.md) | 87d1cd58af74 / 9c29eac78b9d |

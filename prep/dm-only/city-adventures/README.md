@@ -31,7 +31,7 @@
 | [Stillglade](stillglade.md) | The Wood That Learned to Hunt | Save the marked child and find who has been buying the routes behind Stillglade’s guest screens. |
 | [Stormhold](stormhold.md) | The Pirate Who Stole a Storm | Recover the captive pilots and steal the weather horn before Mazhul takes the cutter. |
 | [Talaris](talaris.md) | The Theft of the Royal Flagship | Take back the bottled flagship and bring its night watch and the missing launch safely into harbor. |
-| [Thalanor](thalanor.md) | The Stag with a Door in Its Side | Heal the white stag and give the households in its orchard a choice about coming home. |
+| [Thalanor](thalanor.md) | The Stag with a Door in Its Side; [The River That Refuses a Border](thalanor/river.md) | Heal the white stag and respect voluntary return; or address the independent basin rights conflict. [Living city](thalanor/living-city.md) · [Portfolio](thalanor/portfolio.md) · [Execution](thalanor/execution.md). |
 | [Thornveil](thornveil.md) | The Night the Shadows Went to Sea | Return the stolen shadows that want to go home and reach the sail before it leaves Thornveil. |
 | [Vathrune](vathrune.md) | The Sixth Flame | Get the false flame away from the thieves and recover the offerings already taken from the pilgrims. |
 | [Veyport](veyport.md) | The Auction Below the Waterline | Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end. |
