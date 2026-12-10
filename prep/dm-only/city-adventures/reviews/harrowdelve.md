@@ -1,52 +1,76 @@
-# Harrowdelve · editorial review
+# Harrowdelve · grand adventure reassessment
+
+**DM only · Run ID CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 America/Los_Angeles (2026-12-10 UTC).**
+Tier: **capital** (Kheldorn). Target 90/100. Scope: central adventure and its directly reviewed city/independent-adventure support, not an exhaustive review of the capital or every campaign system. Previous review claimed 90.0/100; this is not evidence of execution. No game time, rolls, introductions, transactions, outcomes or player commitments created by this review.
 
 [The Hungry Pillar of Centerbridge](../harrowdelve.md) · [City map](../../../../content/city-maps/harrowdelve.json)
 
-Previous edition’s weighted desk score **90.0/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Source receipts
 
-**Why here.** The Ironspine chasm sends a whistle back from the wrong shelf. Supper customs in the Return Hall preserve a miners’ signal and a way into the old workings.
+Blob revisions actually consulted (not claims that all unrelated owner records have passed):
+- Root README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity routing 9163f48bbe832e8a88919e47e1ad40008eeabfb4; ongoing update protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3.
+- [City rubric](../../../../campaign/continuity/city-adventure-rubric.md) 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3 (all sections read, including C08–C12 separately); [QDF-1](../../../../campaign/continuity/rules-quest-design.md) 99bcf5baef4439dfa2440b1addf86c891f30f3b9 (applicable narrative, encounter, economic, regional, agency, companion, revision, gates, played quality and living-world sections); DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335 (scoped 2014 profile selection/NPC agency); estate-economy wages 8f03fce04e9d77d4f369c7484060fb97f9e68b48; city register f2ef73577f08af68f3a2429cb93e323be0e96274.
+- [Kheldorn](../../../../world/politics/dwarves-accord.md) 5c76f89d9a1b2c93e76b49709b3901da297f548e; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; atlas Harrowdelve ad8e5f02098915889f3a25ffce334f8fe7747e79 (13 district records and 13 public locations; map has no surveyed scale); atlas review eced54b1fced690dd2176db7f4f9ded8e05cad49 (prior atlas score is not evidence of executable adventures); city cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e (Torhild, Magnus, Bors, Bodil).
+- Original adventure 9fda969aebc2b37f7f741119181a76dac17a4ac7; original review 720922d9c9752030b9004bf5c1b61e272b47c807. Revised adventure blob 1168fd9412b067f9080225ff4945ca8df7ed2b5f.
+- Accepted-play cross-check: campaign-state bddb93c886db96d708dceddb158ad719598b07c7, session-log 8ac90b706b183f8e11534511c743e763695e7bf9, NPC owner 7fdae53bef6be21709926b1f447b8f20feef6229 (scoped search for Harrowdelve and cast, no matching lines); [quests](../../../../campaign/continuity/quests.md) f9b16d7e6143408552355c88eaaf9c51d75ac685 explicitly keeps Mara's research and Fenar homeward visit separate. [D441 accepted rubbing](../../../../automation/recovery/chunks/D441/PLAY-REC-D441-THORNMERE-GAUGE-RUBBING-COMPARISON-001.json) 56e727e70141fcb9c98cd88067b506a849f94494: paired notches and maker's mark match, notes only, no actual gauge transfer, no proved cause or accepted voyage. [Mara's existing private outline](../../dm-covenant-aftercare.md) 92661730f3dd388a36317a4bb7df03a8711261a6, III–V (Dena, Oren, paired gauges, two-family evidence, dry survey and conditional Ironspine gallery). Preserve exact independent facts. No claim of exhaustive archive or live-history search; no evidence of Harrowdelve adventure activation found in reviewed sources. Activation active ca16b9b63106b44025d193e69fac1b9e24363663; no live-state writes or need to resume play.
+- 2014 mirror pin 01b77a4f43acd1de2822250d1046f1a4d83334ec: MM roper lines 52727–52868, darkmantle 17611–17715, bandit/captain 9276–9600, gargoyle 26398–26535; records read at these exact ranges. No updated-edition substitution. Actual party mechanics, additional candidates and permitted racial modifications remain subject to actual selected ruleset and activation.
 
-**Natural session breaks.** The boy on the first shelf; the second team behind the rescue door; the decision about Bors’s rig.
+## Before/after assessment
 
-**Shortest route.** A dead roper leaves a real problem on the opposite shelf. Flight and enough carrying capacity may solve both.
+Ratings are desk judgments of *reviewed scope*, not whole-city verified scores. Weight × rating / 5; do not add prior self-certification. No 5/5 where published-campaign depth is missing. The prior review's cited 90.0 is preserved as a historical claim, not reproduced as our baseline.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** The Ironspine chasm sends a whistle back from the wrong shelf. Supper customs in the Return Hall preserve a miners’ signal and a way into the old workings. |
-| C02 | 5 | **Geography and explorable locations.** Temple of the Bridgewardens · East Rescue House · Centerbridge Exchange · Hall of the Stone Crown |
-| C03 | 4 | **Grand adventure.** Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed. |
-| C04 | 4 | **Politics and competing powers.** [The old return route](../harrowdelve.md#the-old-return-route) |
-| C05 | 5 | **Player agency and branching design.** A dead roper leaves a real problem on the opposite shelf. Flight and enough carrying capacity may solve both. |
-| C06 | 4 | **NPCs and relationships.** Magnus Brekke, Torhild Ninefathom. [Two sides of the span](../harrowdelve.md#two-sides-of-the-span) |
-| C07 | 4 | **Independent adventure portfolio.** The Meal Beneath the Bridge, The Returning Hammer, Dinner Across the Gap, The Return Hall Duel. |
-| C08 | 5 | **Encounter and dungeon design.** The litter hangs 20 feet below the exchange. A tendril reaches the exposed ledge but the inner crawl turns behind solid rock. A line secured to the outer rig will fall with its counterweight. |
-| C09 | 4 | **Living world and simulation.** A second search party will take the exposed litter route when the rescue bell sounds unless the warning gets through. Magnus recalls them if he hears the boy. |
-| C10 | 5 | **Stakes, rewards, and consequences.** [Afterward](../harrowdelve.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../harrowdelve.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../harrowdelve.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+| Dimension | Weight | Before rating → points | After rating → points | Actual evidence and remaining gaps |
+|---|---:|---:|---:|---|
+| C01 identity | 10 | 4 → 8.0 | 4 → 8.0 | Original chasm, lost whistle, return meals already specific. Revised crown/clan/frontier pressure, freight geography, dispersal, households and craft support that identity. No full cultural/historical coverage. |
+| C02 geography | 10 | 3 → 6.0 | 4 → 8.0 | Atlas has meaningful public stops; original names alone don't locate tactical routes, door faces or rig paths. Revised R0–R3, F1–F3, independent S1–S3 and ordinary atlas stops give explicit access and route alternatives. Exact geometry/scale provisional, larger map not fully keyed. |
+| C03 grand adventure | 10 | 2 → 4.0 | 3 → 6.0 | Original essentially one incident, two groups and a rig, not a capital campaign. H1/H2 rescue separate from H3/H4 freight operation, H5 aftermath; multiple real objectives and closure. Still one finite rescue plus small criminal operation, not months of national-scale ambition or multiple developed major arcs. C03 below mandatory 4. |
+| C04 politics | 10 | 2 → 4.0 | 3 → 6.0 | Prior review cites a passage about a meal signal as political evidence. New crown/clan/temple/freight interests and limited authorities matter, buyers can refuse and watch can act; actual named institutional leaders/resources and durable competing schemes need owner work. |
+| C05 agency | 10 | 3 → 6.0 | 4 → 8.0 | Prior early flight/kill is valid and preserved. Door, alternate anchor, direct recovery, alliance, arrest, combat, retreat and independent closures; three-path table and ordinary-route tests. No mandatory two rescues, confrontation or explanation. |
+| C06 NPCs | 8 | 2 → 3.2 | 3 → 4.8 | Existing named cast recognizable but mostly mannerisms. Revised bounded wants, capacities, knowledge and refusals; independent Dena/Oren protected, Sigrun new local private cast. No established relationship histories for most or broader capital network. |
+| C07 independent portfolio | 8 | 1 → 1.6 | 3 → 4.8 | Prior four mostly thin rescue/spectacle fragments and unverified magic. Added independent Under-Arch Survey with three connected nodes and Gargoyle candidate, Weight of a Promise at honest short scale, actual separate Mara expedition route. Original incidents retained with scope/holds. Capital's wider portfolio, exact effects and funding remain incomplete. |
+| C08 encounters | 8 | 2 → 3.2 | 3 → 4.8 | Old 20-ft litter and roper links lacked terrain, ranges, cover and hazards. New keyed sites, source profiles, finite group topology, meaningful control and retreat; separate gargoyle survey. Numeric load/rope/fall and exact party packets still need pinning. |
+| C09 simulation | 8 | 1 → 1.6 | 3 → 4.8 | Previously single rescue bell with little credible independent city life. New cause-based rescue response, actual loading/transport/knowledge triggers, buyers' consent, response to setbacks and real elapsed-time limits. Not a complete implemented faction simulation; no offscreen result posted. |
+| C10 stakes/rewards | 6 | 2 → 2.4 | 3 → 3.6 | Existing 210 gp has source type but no disposable-cash evidence, rig sacrifice meaningful. Revised funding card and smaller bounded alternative assumptions, distinct public/relationship/route/cargo payoffs, custody and partial terms. Quote and additional paid work remain unverified; no automatic payment. |
+| C11 immersion | 6 | 3 → 3.6 | 4 → 4.8 | Prior song/dominoes and supper good. Revised warm quiet entry, food, neighborhood aid, instruments, stone chambers, crystals, independent interests, map-supported ordinary life. Need more recurring cultural and character material. |
+| C12 execution | 6 | 2 → 2.4 | 3 → 3.6 | Prior source links and activation instructions insufficient for full packet. Revised clear openings, geography, fixed facts, separate clocks, profile references and gates, but G3 and material offer/other-arc holds mean not immediately playable in full. C12 below mandatory 4. |
+| **Total reviewed scope** | **100** | **46.0** | **67.2** | **+21.2. Incomplete campaign setting; HOLD.** |
 
-## Stress tests
+No unseen dimension is represented as whole-city verified; only the reviewed material was rated. Capital standard 90, every rating ≥3, C03/C05/C12 ≥4, all applicable T-tests, QDF gates and no critical blockers. Revised central scope still misses aggregate, C03 and C12, and multiple T-tests. Cannot certify even with mechanically stronger draft. Actual-play quality evidence is unavailable for this story.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Temple of the Bridgewardens.
+## Defects and repairs
 
-**T02 · Ignore the principal story.** Open [The Meal Beneath the Bridge](../harrowdelve.md#the-meal-beneath-the-bridge) on its own. A second search party will take the exposed litter route when the rescue bell sounds unless the warning gets through. Magnus recalls them if he hears the boy.
+- The original “bring both teams back” plus “last litter” is a short rescue elongated by two locations; two independent problems now exist (dangerous rescue and a finite freight diversion) and both can end early without blocking the other. No new mandatory gate.
+- Original upper/lower ledges, opposing bank and single-sided iron door were underdefined. H2 and R0–R3 place the west litter, enclosed arch crawl, east chamber, door and independent anchor, explicitly allow breach/force/magic and mark new local dimensions as provisional, not surveyed map canon.
+- Original “blind side” and marked exclusion line could falsely disable mobile roper; removed immunity assumption, verified 50 ft reach, four tendrils, grapple/drag, cover and climb. Darkness aura cannot be dispelled by a mundane uncovered lamp; corrected Dinner Across the Gap and ordinary darkvision. Deaf climber communicates visually; no invented blanket disability rules. Returning Hammer and Return Hall Duel require verified effects; no pretending a whistle-triggered hammer or fighting gauntlets are approved items.
+- Prior 210 gp supposed share had no account. Preserve provisional amount, no evidence of prior offer to V; separate possible 30 gp budget (120 less 70 and 20 obligations) expressly unplayed and must validate before quote. No fictitious sponsor, stolen goods not treasure. Payment gate unresolved.
+- Prior reviewers credited map references as encounter readiness, one bell as a long-term simulation and training as relationship depth. Revised route keys, finite assets, actor-specific actions and real aftermath; explicit still-missing breadth. Mara's prior D441 research is a valuable separate connection, not a replacement plot, artifact or automatic itinerary.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../harrowdelve.md#life-between-adventures).
+## T01–T12: hypothetical desk tests, not play
 
-**T04 · Help an unexpected party.** [The old return route](../harrowdelve.md#the-old-return-route) gives the party a potential ally whose interests differ from their own.
+| Test | Result at reviewed scope | Concrete trace / limitation |
+|---|---|---|
+| T01 arrival without job | PASS (entry) | Roadkin Hall lodging → Return Hall meal → conversation with Bodil/Magnus; or Levelmakers' Court demonstration. No rescue acceptance or automatic trigger. Atlas and Life section. |
+| T02 ignore main story | PASS for alternatives; capital breadth HOLD | Under-Arch Survey S1–S3 or existing separate Mara inquiry. Sigrun can move actual goods only when crew/cart/load are ready; Magnus seeks safety independently. No forced parallel event. Independent portfolio lacks capital-scale depth. |
+| T03 unexpected exploration | CONDITIONAL | Blue Basin gives clean water and neighborhood interaction, no forced secret; Round Stores has individually guarded stores; no arbitrary gate into public yard. Many other city interiors remain unkeyed. |
+| T04 unexpected alliance | PASS (central) | Upper Hold Hall buyer can withdraw once shown genuine marked goods, lend only actual crew/watch or refuse; Sigrun can bargain but cannot command clans. V need not join crown. |
+| T05 oppose powerful institution | CONDITIONAL | Accuse an east-bank clan: it can refuse hearing or investigate based on actual evidence; a watch responds only to actual crime/report, not omniscient hostility. Specific standing leaders, resources and competing authority beyond this scene still need shared NPC/scheme work. |
+| T06 personal life | PASS (entry); breadth HOLD | Bodil's meal and grief, Magnus's singing/dominoes, Torhild's interest in apprentices, existing Dena field-copy conversation. They can refuse involvement or welcome genuine friendship; no assumed romance. Limited long-term reciprocal cast. |
+| T07 unanticipated strategy | PASS (outline) | Magic extracts both teams or opens door from the inner face, independent anchors preserve rig; earned rescue complete. Seize cart early, expose deal to actual buyer or block hoist; no moved goods or replacement boss. |
+| T08 missed clue/failure | PASS (outline) | Cup lost: injured witness or direct lower-shelf reconnaissance → R3. Return crawl blocked: independent east anchor/flight; fail with partial recovery/withdrawal. Missing paperwork: physically marked cargo, porter/observed transfer or buyer/crew. No compulsory clue or NPC. |
+| T09 absence | CONDITIONAL | Months away: no indefinitely frozen emergency. Actual rescue and shipment attempts resolve with elapsed time and available means; buyer refusal can stall operation, actual witnesses report outcomes. Need exact activation dates, injury tolerances, crew timing, scheme integration and real outcome evidence. |
+| T10 stay after finale | PASS (outline) | Return Hall, Blue Basin, Masons' Stair, temple and independent Under-Arch Survey remain; stopped operation stays stopped, salvage reconstruction depends on actual damage, no automatic sequel. Broader capital coverage still incomplete. |
+| T11 ordinary route | PASS at outline scope; actual G3 HOLD | Obvious rescue path: ask Magnus → warning → approach behind stone → decide where to anchor and whether to bypass predator → physically get injured team through door/line. Not a sequence of consent prompts; Magnus cannot move an exposed team without solving geometry. Alternative obvious cargo route: ask carrier → confirm goods/observe transfer → decide whether to intercept or seek watch → secure moving freight or confront finite crew at F3. If watch can do it alone let it; if flight solves rescue acknowledge. Independent ordinary survey requires real observation from safe angles, not approving Torhild's scripted recipe. Need exact activation packet for real risk. |
+| T12 canon/mechanics | HOLD | Map shows unscaled opposite banks, separate crossing/reserves; frontier skirmishes not capital siege. D441 and Mara's owner preserved. Roper/darkmantle/bandit/gargoyle source entries read. Actual ruleset traits for dwarf NPCs, hoist/line/impact parameters, specific side magical effects, paid offer funding and exact party resources outstanding. Not a mechanical or city certification. |
 
-**T05 · Oppose someone powerful.** [The last litter](../harrowdelve.md#the-last-litter) follows a public or personal choice with independent consequences.
+Two independent routes to significant closure traced: (1) rescue via H1→H2, bypass/kill, extract, no need to investigate crime; (2) cargo via H3→H4 or direct H3 seizure, buyer/watch leverage, no need to descend. Failed return crawl or lost clue retains independent east route and cargo witnesses, with real limits. They can also combine. A one-scene magical rescue is a legitimate shortcut, not proof of deficient agency. The capital scale defect remains in the ordinary route: no plausible requirement for months of play, and no attempt to pad it.
 
-**T06 · Pursue a relationship.** Magnus offers rescue training and the use of his litter. Torhild cuts the boy’s missing note into the handle so the warning will travel.
+## QDF-1 gate dispositions and next review
 
-**T07 · Take a shortcut.** A dead roper leaves a real problem on the opposite shelf. Flight and enough carrying capacity may solve both.
+Central G1 PASS only at bounded narrative outline scale; causal rescue accident, independently motivated theft, geography and closure. G2 CONDITIONAL: actual timing and actor availability, warning, route access, concrete pay terms and no player commitment; before offering, resolve the numeric quote and identify actual authority. G3 HOLD: before first encounter-specific clue select actual attending party/ruleset, source profiles and finite counts, thresholds, action economy, senses and physical capacities, injury/endurance, position/cover/retreat, support/impact geometry. No retuning once introduced. Under-Arch Survey G1 PASS at its stated scope, G2 CONDITIONAL, G3 HOLD; other independent outlines are short/incidental, Returning Hammer and Return Hall Duel HOLD on mechanics. Mara's separate existing owner and gates not overwritten or re-certified here.
 
-**T08 · Miss a lead.** [The empty places](../harrowdelve.md#the-empty-places) supplies independent approaches; [Two sides of the span](../harrowdelve.md#two-sides-of-the-span) gives another physical entry.
+Master Review dependencies (no shared owners modified by this city review except temporary cooperative writer coordination if required):
+1. Decide whether to adopt private Sigrun/Hookmen and new local scene-scale sites into the existing city cast/region/NPC scheme routing; keep secret sites off public atlas until learned. Verify actual dwarf naming/traits and broader clan/crown institutional contacts; no invented public title.
+2. Develop additional *capital-scale* arcs and independent situations from genuine Kheldorn politics, culture, frontier/displaced-kin and craft interests (not more trapped crews); deepen reciprocal relationships and real offscreen actor assets. Existing Mara expedition is a major independent personal adventure, not this arc's sequel.
+3. Complete approved 2014 selected ruleset/source, load/door/counterweight/fall and party-specific activation packets; verify Bors net share or affordable terms, actual potential cargo beneficiaries and any paid independent work. Repair the two magical premises under owner-approved mechanics. No changes to existing accounts or rewards from prep.
+4. Verify broader atlas locations, applicable cast, actual historical accepted evidence and future delivery. Reassess C03, C12, T02/T03/T05/T06/T09/T12 and G2/G3 only after evidence. Whole capital remains unverified and HOLD. No duplicate ledger, task, campaign-state change, live replay or advance.
 
-**T09 · Leave the city.** A second search party will take the exposed litter route when the rescue bell sounds unless the warning gets through. Magnus recalls them if he hears the boy.
-
-**T10 · Stay after closure.** The safe route depends on which lines and doors survived. An uninjured roper still holds its ledge. The Return Hall holds supper for everyone who made the climb. The Return Hall Duel can open independently.
-
-**T11 · Take an obvious approach.** A fast kill makes the upper route safe. The lower rescue team is still behind a door on the far side of the gorge. If magic gets everyone up at once, grant the whole rescue and let the city’s supper be the ending.
-
-**T12 · Run from owners.** [Running the danger](../harrowdelve.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
