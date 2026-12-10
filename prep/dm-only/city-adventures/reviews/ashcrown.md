@@ -2,7 +2,7 @@
 
 **Run:** CITY-CHAT-REVIEW-20261210-001 · **Tier:** capital/principal city of independent custodial state · **Scope:** adventure plus reviewed atlas/political context, not full city certification · **HOLD · DM-only, unplayed.** [Adventure](../ashcrown.md) · [Atlas](../../../../content/city-maps/ashcrown.json).
 
-Inherited worksheet score 90.8 was not supported by the original's actual playable detail. Independent scoped reassessment: **39.6/100 original → 74.4/100 revised**. Capital threshold 90; C12=3, T09 conditional, T12 HOLD, G2/G3 gated. Not a played-experience score or a whole-city certification.
+**Current assessment: 39.6/100 original → 74.4/100 first rewrite → 80.0/100 second rewrite and further repair pass (scoped editorial preparation).** Capital target 90; C03/C05/C12 each 4/5 at reviewed scope. T09 prepared/source schema verified, actual simulation untested; T12 conditional/HOLD for actual activation and funding; certification HOLD. Inherited 90.8 worksheet was unsupported. See the owner-directed second revision and publication status below; previous section is preserved as historical first-pass evidence. No whole-city or actual-play certification.
 
 ## Source revisions / evidence limits
 
