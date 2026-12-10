@@ -19,7 +19,7 @@
 | [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed. |
 | [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Get the missing families through the drowned house and give its last hostess a way to let them go. |
 | [Hearthwick](hearthwick.md) | The Orchard Beneath the Orchard | Bring the missing child home and find out whether either orchard has to die to save the other. |
-| [Ilarath](ilarath.md) | The Valley That Stole a Voice | Return the valley listeners’ voices and discover who was meant to answer their falling cry. |
+| [Ilarath](ilarath.md) | The Valley That Stole a Voice; [The Last Open Stair](ilarath-open-stair.md) | Free voices and save the listeners, or independently stop coercive freight control. [City fieldbook](ilarath-city.md) · [Expeditions](ilarath-expeditions.md). |
 | [Kithring](kithring.md) | The Eighth Knock | Recover the people inside the eighth hall and stop the common piers shedding their iron. |
 | [Merovar](merovar.md) | The Shipwright’s Leviathan | Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors. |
 | [Orsaven](orsaven.md) | The Firebird at the Marigold | Stop the fire crossing from the Marigold to the quay and find who stands to own the burned yards. |
