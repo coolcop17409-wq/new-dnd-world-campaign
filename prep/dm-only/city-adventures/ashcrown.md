@@ -176,6 +176,10 @@ Sculpted ancestor at Small Moot asks to see sunrise; dealer sold eyes. U1 auctio
 
 [Deep civilian kiln discovery dossier](ashcrown-packets.md#ac-s8--the-kiln-of-returning-hands-deep-civilian-dungeon-and-wonder). Explore old ceramic practice gallery, repair actual flue, recover owned patterns, encounter finite animated armor or bargain with independent xorn. No invented prison route, ancestral revelation or magic loot. AC-F8 funding design.
 
+## Independent second major story horizon
+
+[A Wall Worth Keeping — AC-C2](ashcrown-packets.md#further-capital-scale-development--ac-c2-a-wall-worth-keeping) develops the established defense-repair dispute through civilian load trials, separate rust-infested test gallery, real material provenance, a bounded private supplier's yard and a consequential choice about public work. Neither the guardian adventure nor a prison breach is required. No actual faulty public wall, contract award, new military office or threat is assumed. Safe early solution respected; actual owner authority, funding and encounter gates apply.
+
 ## Running the danger — verified 2014 candidates, not live rosters
 
 Use [selected ruleset](../../../campaigns/valenthia/ruleset.json), [QDF-1](../../../campaign/continuity/rules-quest-design.md), [DM procedures](../../../campaign/continuity/rules-dm-procedures.md) and city index attending-party calibration. V-level design baseline for each attending PC-built participant; retainers not full PCs. Check actual HP/abilities/movement/defenses, weighted rests, healing restrictions, action authority, finite foe motive and geometry. No 2024 import, no healing potions, no retuning revealed enemies.
