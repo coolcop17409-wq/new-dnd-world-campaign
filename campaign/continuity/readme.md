@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=ACTIVE | token=CITY-CHAT-REVIEW-20261210-001-VHALZARETH | worker=vhalzareth-city-chat | operations=CITY-CHAT-REVIEW-20261210-001 | acquired_UTC=2026-12-10T02:54:22.968Z | heartbeat_UTC=2026-12-10T02:54:22.968Z | expires_UTC=2026-12-10T02:59:22.968Z | recovery=prep/dm-only/city-adventures/reviews/vhalzareth.md
+CAMPAIGN_WRITER | state=IDLE | previous_token=CITY-CHAT-REVIEW-20261210-001-VHALZARETH | released_UTC=2026-12-10T02:54:33.461Z | owner_commit=b79a697ea051071c8e9f27ec5c868c60bede3322 | recovery=prep/dm-only/city-adventures/reviews/vhalzareth.md
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
