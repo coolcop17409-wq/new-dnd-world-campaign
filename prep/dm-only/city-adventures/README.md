@@ -4,44 +4,46 @@
 
 | City | Grand adventure | What the party can do |
 |---|---|---|
-| [Allhaven](allhaven.md) | The Menagerie at Midnight | Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them. |
-| [Ashcrown](ashcrown.md) | The Thief Beneath the Liberation Pillar | Rescue the caster and stop a buyer taking sole command of the workshops’ guardian. |
-| [Bellhaven](bellhaven.md) | The Bell That Called the Wreckers | Turn the ship off the reef, then find the living sailors from the wreckers’ earlier catches. |
-| [Blackweir](blackweir.md) | The Ship with a Hunger in Its Keel | Clear the moving slipway and recover both shipments stolen from the quarry nest. |
-| [Caer Veylan](caer-veylan.md) | An Encore for the Dead | Recover the missing spectators and discover the ending that can close Tippet’s theater. |
-| [Caereth](caereth.md) | The Riders at the Empty Funeral | Return the veterans carried down the muster road and stop the dead captain calling new riders. |
-| [Dawnrest](dawnrest.md) | The Lighthouse That Ate the Dawn | Save the crew inside the Harbor Light and guide the ships approaching Dawnrest’s real shore. |
-| [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Free the stolen shepherds and expose the hunter making neighboring valleys blame one another. |
-| [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Free the people below the ovens and break the gang’s route across occupied Dunwall. |
-| [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Free the hatchling before the next pour and decide who gets the bronze that bound its parent. |
-| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices | Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people. |
-| [Gorvath](gorvath.md) | The Beast Under the War Games | Stop the attack at the war games and give the river crews a chance to expose the frame-up. |
-| [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed. |
-| [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Get the missing families through the drowned house and give its last hostess a way to let them go. |
-| [Hearthwick](hearthwick.md) | The Orchard Beneath the Orchard | Bring the missing child home and find out whether either orchard has to die to save the other. |
-| [Ilarath](ilarath.md) | The Valley That Stole a Voice | Return the valley listeners’ voices and discover who was meant to answer their falling cry. |
-| [Kithring](kithring.md) | The Eighth Knock | Recover the people inside the eighth hall and stop the common piers shedding their iron. |
-| [Merovar](merovar.md) | The Shipwright’s Leviathan | Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors. |
-| [Orsaven](orsaven.md) | The Firebird at the Marigold | Stop the fire crossing from the Marigold to the quay and find who stands to own the burned yards. |
-| [Prismhollow](prismhollow.md) | The Burglar on the Other Side of the Glass | Recover the observatory’s stolen sky piece and bring the people on both sides of the glass to a choice. |
-| [Sarazir](sarazir.md) | The Crocodile with the Sun in Its Teeth | Save the boats carried toward Deepgate Gorge and recover the missing pilot from the thieves’ wreck. |
-| [Selwick](selwick.md) | The Last Dive Below Old Hook | Rescue the living divers beneath Old Hook and recover the lost crew’s share before a buyer takes it all. |
-| [Sevenarches](sevenarches.md) | The Ferryman at the Eighth Arch | Return the houses the dead ferryman took and help two siblings choose their own shores. |
-| [Southwatch](southwatch.md) | The Song Thief of Lastlight Landing | Bring the children back from the harpy’s call and free the drowned voices sold to their households. |
-| [Stillglade](stillglade.md) | The Wood That Learned to Hunt | Save the marked child and find who has been buying the routes behind Stillglade’s guest screens. |
-| [Stormhold](stormhold.md) | The Pirate Who Stole a Storm | Recover the captive pilots and steal the weather horn before Mazhul takes the cutter. |
-| [Talaris](talaris.md) | The Theft of the Royal Flagship | Take back the bottled flagship and bring its night watch and the missing launch safely into harbor. |
-| [Thalanor](thalanor.md) | The Stag with a Door in Its Side | Heal the white stag and give the households in its orchard a choice about coming home. |
-| [Thornveil](thornveil.md) | The Night the Shadows Went to Sea | Return the stolen shadows that want to go home and reach the sail before it leaves Thornveil. |
-| [Vathrune](vathrune.md) | The Sixth Flame | Get the false flame away from the thieves and recover the offerings already taken from the pilgrims. |
-| [Veyport](veyport.md) | The Auction Below the Waterline | Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end. |
-| [Veyrhold](veyrhold.md) | The Irons That Marched at Midnight | Break Wolz’s hold on the cadets and let the willing recruits say what they want before the march. |
-| [Vhalzareth](vhalzareth.md) | Nine Minutes on the Freight Lift | Find the four workers taken from Stepside Kitchens and break the broker’s route between the ledges. |
-| [Waymeet](waymeet.md) | The Road That Walked Away | Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with. |
+| [Allhaven](allhaven.md) | The Menagerie at Midnight | Stop a collector selling petrified artisans and uncover the buyers exploiting gaps in the charter. |
+| [Ashcrown](ashcrown.md) | The Thief Beneath the Liberation Pillar | Recover a stolen workshop guardian and expose a plan to monopolize its protection. |
+| [Bellhaven](bellhaven.md) | The Bell That Called the Wreckers | Stop deliberate shipwrecks, rescue sailors and expose the wreckers' shore buyers. |
+| [Blackweir](blackweir.md) | The Ship with a Hunger in Its Keel | Stop a dangerous creature in the shipyards, recover the stolen eggs and expose unsafe quarry contracts. |
+| [Caer Veylan](caer-veylan.md) | An Encore for the Dead | Rescue a theater audience from a haunting and resolve the dispute over its public stage. |
+| [Caereth](caereth.md) | The Riders at the Empty Funeral | End a supernatural muster abducting veterans and expose the stolen relic trade. |
+| [Dawnrest](dawnrest.md) | The Lighthouse That Ate the Dawn | Rescue a lost cutter's crew from a dangerous lens and protect the sanctuary's harbor supplies. |
+| [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Stop a hunter staging attacks to profit from rival valleys' fears. |
+| [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Rescue captives and dismantle a trafficking network operating through the occupied crossing. |
+| [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Stop a foundry disaster caused by a stolen binding collar and expose the illicit sale. |
+| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices | Rescue missing winter supply teams and stop intelligent wolves exploiting familiar greetings. |
+| [Gorvath](gorvath.md) | The Beast Under the War Games | Prevent an arena assassination and protect river crews from a deliberate false accusation. |
+| [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Rescue two stranded bridge crews and confront dangerous salvage practices. |
+| [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Close a reopened flood refuge, rescue households and address neglected waterworks. |
+| [Hearthwick](hearthwick.md) | The Orchard Beneath the Orchard | Stop a magical orchard graft threatening the harvest and find a viable future for the hidden growers. |
+| [Ilarath](ilarath.md) | The Valley That Stole a Voice | Rescue listeners trapped by an acoustic experiment and restore their voices and credit. |
+| [Kithring](kithring.md) | The Eighth Knock | Seal a dangerous mineral seam beneath common bridges and recover the trapped workers. |
+| [Merovar](merovar.md) | The Shipwright’s Leviathan | Rescue a shipbuilding crew and stop an animated experimental hull endangering two harbors. |
+| [Orsaven](orsaven.md) | The Firebird at the Marigold | Stop deliberate arson and uncover the buyers acquiring distressed riverfront property. |
+| [Prismhollow](prismhollow.md) | The Burglar on the Other Side of the Glass | Recover a stolen optical component and decide how to treat independent reflected makers. |
+| [Sarazir](sarazir.md) | The Crocodile with the Sun in Its Teeth | Recover a stolen water-raising relic and a missing pilot before the river traffic is lost. |
+| [Selwick](selwick.md) | The Last Dive Below Old Hook | Rescue a diver and recover a dead crew's fortune without dispossessing its heirs. |
+| [Sevenarches](sevenarches.md) | The Ferryman at the Eighth Arch | Recover occupied houseboats from an old magical ferry refuge. |
+| [Southwatch](southwatch.md) | The Song Thief of Lastlight Landing | Rescue children from a showman exploiting bereaved sailors' families. |
+| [Stillglade](stillglade.md) | The Wood That Learned to Hunt | Stop a tracking construct and recover stolen maps of hidden forest communities. |
+| [Stormhold](stormhold.md) | The Pirate Who Stole a Storm | Rescue pilots, stop a pirate's weather horn and expose its commercial patron. |
+| [Talaris](talaris.md) | The Theft of the Royal Flagship | Rescue a stolen flagship's crew and uncover a political scheme against the maritime treaties. |
+| [Thalanor](thalanor.md) | The Stag with a Door in Its Side | Stabilize a wounded guardian's refuge and help returning households negotiate their future. |
+| [Thornveil](thornveil.md) | The Night the Shadows Went to Sea | End a trade in stolen shadows and recover a dangerous knife. |
+| [Vathrune](vathrune.md) | The Sixth Flame | Stop counterfeit ceremonial commands being used to rob pilgrims and discredit a delegation. |
+| [Veyport](veyport.md) | The Auction Below the Waterline | Stop a canal diversion and strongroom robbery while rescuing the flooded basin's families. |
+| [Veyrhold](veyrhold.md) | The Irons That Marched at Midnight | Rescue abducted cadets and expose a captain's coercive recruitment scheme. |
+| [Vhalzareth](vhalzareth.md) | Nine Minutes on the Freight Lift | Rescue four enslaved workers and investigate a buyer network seeking control of water access. |
+| [Waymeet](waymeet.md) | The Road That Walked Away | Stop an enchanted relic dragging occupied timber buildings away and protect common passage. |
 
 ## Running one city
 
-Start with whichever witness the party can actually reach. Each grand adventure has four connected chapters. Allow roughly three to five sessions if the players pursue the people and choices in those chapters. Two short chapters can share an evening. Flight, a bargain, a good deduction or an early victory can close the story sooner. Use the section on an early win to see which people still need help; let the party decide whether to stay. Side adventures stand on their own.
+**Editorial status (2026-12-09):** all 34 main outlines and their existing side-adventure entries have received a coherence rewrite. The first 12 cities (Allhaven through Gorvath in this index) also received a wider-city adventure expansion and replacements for two overly contrived side plots each. The owner requested that the current work be wrapped up and stopped; the additional expansion pass was halted there. No numerical readiness certification is carried forward. These are unplayed outlines, not completed campaign-length modules. Do not offer an encounter until the existing quest design gates and party-specific preparation are satisfied.
+
+Start with a reachable witness or an ordinary city activity. The four chapters are connected situations, not a required sequence. Wider-city sections, where present, give optional independent goals. Flight, a bargain, a good deduction or an early victory can close a conflict sooner. Side adventures stand on their own.
 
 At a session break, keep the party’s location, who is safe, who holds the disputed object or route, and what a rival can actually do next. Resume from those facts. Advance a threat on its stated trigger. A potential auction, procession or ship departure must have time to happen in play. Report an outcome through someone who could have witnessed it.
 
@@ -61,7 +63,7 @@ The existing [DM procedures](../../../campaign/continuity/rules-dm-procedures.md
 
 The [adopted city rubric](../../../campaign/continuity/city-adventure-rubric.md) and [quest design rules](../../../campaign/continuity/rules-quest-design.md) govern these adventures. The [editorial worksheets](reviews/README.md) keep the evaluation outside the scenes.
 
-*Dragon Heist* informed the treatment of a city as a continuing home with rival powers and districts that matter after the finale. The four *Strixhaven* adventures informed the use of recurring occasions, elapsed seasons, friends and rivals with objectives beyond the investigation. *Keys from the Golden Vault* informed the separate expeditions: a legible objective, reconnaissance, several routes, finite opposition, a setback and a viable exit. The local characters, conflicts, maps of building interiors and outcomes in this collection were written for this campaign. Campus spells, character options and setting-specific factions do not enter its rules or history.
+*Dragon Heist* informed the treatment of a city as a continuing home with rival powers and districts that matter after the finale. The four *Strixhaven* adventures informed the use of recurring occasions, elapsed seasons, friends and rivals with objectives beyond the investigation. *Keys from the Golden Vault* informed the separate expeditions: a legible objective, reconnaissance, several routes, finite opposition, a setback and a viable exit. The local characters and conflicts in this collection were written for this campaign. Interior maps and full encounter packets still require verification. Campus spells, character options and setting-specific factions do not enter its rules or history.
 
 - [Waterdeep: Dragon Heist](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/adventure/adventure-wdh.json)
 - [Campus Kerfuffle](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/adventure/adventure-scc-ck.json)
