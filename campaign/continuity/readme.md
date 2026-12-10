@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=CITY-CHAT-REVIEW-20261210-001-HEARTHMEET | released_UTC=2026-12-10T02:36:00Z | recovery=prep/dm-only/city-adventures/hearthmeet.md
+CAMPAIGN_WRITER | state=ACTIVE | token=CITY-CHAT-REVIEW-20261210-001-HARROWDELVE | acquired_UTC=2026-12-10T02:43:18.157Z | expires_UTC=2026-12-10T02:58:18.157Z | scope=Harrowdelve city adventure and review only | recovery=prep/dm-only/city-adventures/harrowdelve.md
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
