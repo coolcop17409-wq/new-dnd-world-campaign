@@ -1,99 +1,138 @@
 # Sevenarches — The Ferryman at the Eighth Arch
 
-**The adventure.** Return the houses the dead ferryman took and help two siblings choose their own shores.
+**DM only · UNPLAYED · CITY-CHAT-REVIEW-20261210-001.** Return the houses the dead ferryman took, help two siblings choose their own shores, and prevent an opportunist from turning their accidental passage into a private ferry for the bereaved. No accepted event, date, payment, contact or roll is established here. Preserve any later-identified player-relied-on facts. Independent local story, not V's ancestry or a shared conspiracy.
 
-Sevenarches is the river seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. [City map](../../../content/city-maps/sevenarches.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
+[City map](../../../content/city-maps/sevenarches.json) · [Accord lore](../../../world/politics/dwarves-accord.md) · [Geography](../../../world/politics/geography-seats.md) · [Review](reviews/sevenarches.md).
 
-## Arrival
+## A city worth living in
 
-**Bonnie Throssel.** Bonnie’s passengers can count eight bridges from the Common Boat Steps. Under the extra arch a little girl in a nightdress is rowing a house as if it were a boat.
+Sevenarches is the river seat of the Crooked Bridges, a sovereign league of halfling market towns along the Tarrow and member of the Open Table Accord. Its League Halls handle common business, not royal decrees. Bridge sponsors, trading houses, carriers, pilots and households need one another but disagree about access and contributions. Long Quay handles freight; Common Boat Steps handle passengers. West Landing on the lesser branch avoids the bend. Eastbank neighbors knock on doors as the water rises; High Refuge Terraces shelter bedding, livestock and people. The missing houses in this story are small timber flood cottages on floating platforms; their shared mooring is unplayed local design, not a claim that all stone houses float.
 
-**Old Cormorant.** Old Cormorant hears his dead ferry partner hail him from the wrong bank. The fare she offers is a coin they buried together when they were children.
+All nine districts and twelve atlas location IDs remain: Bridgehead Market (bridgehead-market), League Close (league-halls, measure-court), Long Quay (river-exchange, common-boat-steps), Eastbank (east-bridge-inn), Terrace Rise (high-refuge-terraces), North Market Streets (carriers-court), Westbridge (west-landing, bridgegarden), South Slips (south-boat-cradle), Southbank Orchards (south-road-garden). Use streets, bridges and boats, not invented hidden district connections. Tactical feet below are local private layouts, not measurements from the illustrative atlas.
 
-## Behind the trouble
+Arrive without an adventure: watch competing merchants compare scales at Measure Court, talk about apprenticeships at Carriers' Court, share stew with pilots waiting for a safer current at East Bridge Inn, hear Joyce rehearse at Bridgegarden. At South Road Garden families tune hollow reeds to each bridge's hum; Bonnie collects the inevitable wrong notes in songs. Market carts meet hand-porters from the quay. “Count the spans before the bargain” is local speech, not a magical password. The missing Yondalla and Garl still grant clerical spells; the arch does not settle their fate. Let trade, friendship, repairs, food and music proceed without manufacturing a hook every time.
 
-The original ferryman took anyone with a home on the two banks. A grieving child reversed that offer: she gave her home as the fare for a visit to her dead brother. The dead ferryman accepted. Houses moored to hers went with it because he mistook the joined mooring rope for the boundary of one household. Every new house that pays into that same tow extends the village. Simply stopping fares prevents it from growing.
+## Independent openings
 
-## Chapters
+- **Bonnie Throssel, Common Boat Steps:** passengers count eight bridges instead of seven. A girl in a nightdress rows a house using a bread paddle beneath the extra arch; a taut joining rope slips from a bollard. Catch, cut, board, observe, evacuate or walk away. Bonnie can steer or help a few passengers; she cannot hold a boat in current and haul a cottage simultaneously.
+- **Old Cormorant, West Landing:** the founding ferryman of the local ferry service hears his dead partner hail him from the wrong bank. Her fare is a coin they buried together as children. He knows the old toll garden and sees the reflection running against the current. He is not the dead ferryman of the arch; he does not know the full supernatural bargain.
+- **High Refuge Terraces:** blankets and livestock without houses; a kettle whistles where no stove stands. A displaced lodger shows his mooring tag, a family describes how their platform was tied to its neighbor. Some want their houses back; others want an evening with the dead.
+- **River Exchange:** Gilbert Odwell can discuss recovery; do not quote the original 200gp until funding verified. The party can help without meeting him.
 
-### Catch the floating street
+## Behind the trouble — fixed private truth
 
-Board the first house from Common Boat Steps or pilot a ferry beneath the eighth arch. The child rows with a bread paddle because her real oar is still tied to the far side of the shared tow. Save people from the drifting roofs, or follow that rope and cut it where it joins the living bank. The ferryman honors the cut. Houses already through the arch remain on the other side.
+The original ferryman took anyone with a home on either bank. A grieving child reversed his offer: her home was the fare for a visit to her dead brother. He accepted; houses moored to hers went with it because he mistook their common rope for one household. Each newly connected house crosses when an actual fare for it is accepted. Stop fares or cut the living-bank joining line and the tow stops growing. Houses already across remain. He honors the cut and, once he understands separate households, a voluntary settlement. No secret villain caused the initial loss.
 
-### Seven banks at supper
+The far shore is a finite supernatural reach of the river: remembered houses, empty earth, lit windows. Not the universal afterlife or a way to locate arbitrary dead people. The brother and Cormorant's partner are connected to this crossing; other dead visitors present have actual ties to the displaced households. Do not invent a dead relative for V, resurrection or divine revelation. The ferryman has one landing, ferry, tiller and passage, not unlimited command of souls. Freely given fare opens the crossing; an empty boat or freely donated home can keep a guest without taking another living home. Tenants choose their own departure, not another owner's property. The misunderstanding is correctable.
 
-At High Refuge Terraces the living can smell the suppers cooking in their missing houses. At the dead village the houses have lit windows but empty earth beneath them. An old couple wants to stay with their children; their lodger wants his river home back. Bonnie can bring the families to opposite sides of the same window, or build a second threshold from an empty boat at South Boat Cradle. This gives the dead a way to keep a guest without taking the home of the living.
+**New unplayed private role: recovery broker.** A salvage operator at Long Quay sees the first accidental crossing and realizes people will pay to recover homes or visit their dead. Wants exclusive fare income, not the end of the world. Finite means: one lighter, ordinary ropes, hired crew and any spare craft actually obtained. Knowingly intimidates owners, cuts rival ropes and steals accessible boats to control the route. Knows only what they witness/learn; no understanding of return or consent rules by fiat. A cut stops the original method; a new connection or freely given boat requires actual resources and knowledge. Defeat, exposure, negotiated abandonment, flight or death ends this person's operation permanently. No infinite successor or reinforcement; not all salvagers are criminals. This antagonist exploits rather than causes the magical event; resolving the ferry first can eliminate the opportunity. No compulsory recovery of stolen property after a complete settlement.
 
-The lodger pushes a kettle through the open window of a missing house. Its lid rattles in the living village; the kettle whistles among the dead. A line tied to the handle touches both banks while someone holds the window. Let the residents use the trick to speak across the river and decide what they will send home with the tow. One man wants his bed back and is willing to leave its quilt with his wife.
+| Actor | Independent desire, limits, voice and relationships |
+|---|---|
+| Bonnie Throssel | Passenger boat master, asks the shortest passenger where to put the step. Owns a small boat; wants safe, accessible crossings and young pilot apprentices. Evacuates while others tackle danger; refuses unwilling passengers and risking boatloads for furniture. |
+| Old Cormorant | Ties a loop in his sleep and pretends he didn't. Wants one honest crossing with his lost partner and an open river for younger boatmen. Knows toll garden, not the broker's plan. Will not sacrifice another home. May disagree about closure. |
+| Gilbert Odwell | Barge representative, thumb over label on expensive bottle. Wants freight and members' property restored. Can convene operators, ask a willing owner for a lighter, petition delegates. Cannot commandeer craft, spend League funds or promise unverified money. Might favor closure. |
+| Delegates / crossing sponsors | Different market-town interests: common traffic, safety, contribution and access. Some want restrictions, others free passage. Can inspect or restrict dangerous approaches within actual authority, furnish affordable workers, hear disputes. Know witnessed complaints, not spirit truth. |
+| Refuge hosts / households | Finite dry courts, food, animal space. Owners and tenants can disagree; want safe shelter and choice of shore. Cannot demand surrender of homes for refuge. Know their own ropes and actual visitors. |
+| Girl / brother | She wants reunion and feels responsible on learning the consequences; he wants her company without innocent homes taken. Independent wishes, no ability to command ferryman or conjure a route. |
+| Dead ferryman | Wants guests and a fare he can honor. Limited actual ferry/landing/tiller, not universal afterlife power. Accepts the corrected bargain; may resist actual attack, flee, yield or be defeated. |
+| Recovery broker / crew | Wants exclusive fares and stolen property. Crew protects leverage and survival, may flee or surrender, no omniscient coordination. One lighter and finite helpers; actual evidence survives defeat. |
 
-### Across the arch webs
+Humphrey, Christopher and Joyce keep original names and independent lives below. All expanded roles/dispositions are unplayed; no global NPC registry or relationship changes. Reconcile stable IDs/contact before consequential introduction.
 
-The child has reached her brother, but her house drifted between the arches while she was inside it. Follow Cormorant by the toll garden or move from roof to roof on the net of living silk. The spiders defend their egg cases, and the silk also keeps the houses together. Free the pair, secure the tow or trade the ferryman a boat he can moor to. He will hold a passage open for a fare freely given.
+## Situation network (no compulsory order)
 
-### Row the village home
+A **Catch the floating street** stops new losses and establishes a safe anchor; B **Seven banks at supper** discovers two-way contact and separates visitors' wishes from property; C **Stolen tow** takes real leverage from a coercive operator and recovers spare craft; D **Across the arch webs** navigates dangerous roofs, makes a return channel and reaches siblings; E **Row the village home** returns willing households, preserves, seizes or closes ferry. A/E via direct boat, B/D via double window or toll garden, C via theft report/observed operation. C and D are optional; if direct E succeeds, honor full earned payoff. Several distinct substantial sessions possible, not a minimum session count or encounter quota. Each accomplishment changes the situation even if the main arc is declined.
 
-Let the returning households take their own towline and choose a living bank. Persuade the ferryman to keep the empty boats as his village, take his tiller, or break the arch once everyone who wants to leave is through. Old Cormorant recognizes the voice calling him as his own lost partner. He may spend a last crossing with her even if no stranger chooses to follow.
+### A. Catch the floating street — Common Boat Steps
 
-**If the party gets ahead.** A flight directly to the child can reunite her with her brother early. Their wish and the wishes of the households attached to her boat remain independent; the ferryman will accept a settlement as soon as they find one.
+Local tactical layout: A1 dry steps and parapet (half cover if geometry supports it); A2 cottage deck 15×20 feet, 20 feet from lowest step; A3 bollard with visibly distinct shared tow and passenger mooring; A4 extra arch 30 feet beyond cottage by water; A5 quiet west end landing/retreat. Fix actual current, sight and starting occupants before clue. Girl on A2 if not crossed; real oar tied on far side of tow. If already across, show empty mooring and actual location, never duplicate.
 
-## Running the danger
+Cut correct reachable unopposed line with suitable tool, no mandatory roll. An uncertain catch under load: action DC12 Str(Athletics), miss loses grip and line moves according to shown current; warn before anyone is pulled into water. An eligible ally may Help or separately secure rope, not both if occupied. Bonnie steers or holds station; player devises anchoring, boarding or evacuation. Direct boat under A4 reaches D/E; actual flight or other valid transport can bypass. Win prevents new losses, not returns already crossed houses. Retreat up dry steps. No compensating disaster.
 
-Silk joins dry rooftops drifting 10–20 feet apart beneath the phantom arch. Securing a house with a real tow lets the party cut its silk without setting it adrift.
+### B. Seven banks at supper — refuge and double window
 
-**At play.** For a fragile party use a lone giant wolf spider guarding an egg case away from the return line. For seasoned climbers use giant spiders on separate strands. Establish safe roofs and which threads carry houses before anyone cuts a web. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+B1 High Refuge Terraces dry courts, B2 empty boat at South Boat Cradle available for inspection only, B3 near mooring aligned with far window, B4 far kitchen and 10-foot dry porch, B5 living bollard 15 feet from aligned window. Reach B3 by boat or B4 via D/E. This local connection is not a general portal spell.
 
-**If the party walks away.** A house newly tied to the child’s tow crosses when the ferryman accepts a fare. A severed line cannot pull another house in.
+Living smell suppers in missing houses. Far shore has lit windows, empty earth. Old couple wants to stay with children; lodger wants home back. He pushes kettle through open window: lid rattles on living shore, kettle whistles among dead. A rope tied to handle touches both banks while someone holds window. Brace or two willing holders can maintain it. Small goods/lines pass, not cottages through a window. Man wants bed back and leaves quilt with wife. Contact and real guide line let households choose separately. Bonnie can arrange willing empty boat at South Boat Cradle; actual owner must agree. Brother can explain dead guests need not take homes. Lose kettle/window route and direct ferry or far-side meeting remains. Win: tangible contact and independently informed choices. Direct conversation and separate tow can bypass B.
 
-## Afterward
+### C. Stolen tow — broker's lighter
 
-Willing households come back under their own tow. Empty boats or a home freely offered can house the drowned. Breaking the passage closes it to both sides.
+Eligible only after informed broker has actual time/means. River Exchange owner may report a spare boat removed without consent; South Boat Cradle workers may witness rope/platform loading; West Landing passenger may overhear actual exclusive-fare offer. Otherwise ordinary yard, no fabricated evidence.
 
-**Reward.** Gilbert offers 200 gp from his barge association’s recovery purse for returning the occupied boats and houses whose people ask to come back.
+C1 public 25×30 inspection apron; C2 20×25 plank/rope shed (stack cover where appropriate); C3 10-foot gangplank; C4 20×40 lighter deck, low rail, windlass, two moorings; C5 10×15 cabin accessible by hatch/side ladder, marked stolen mooring tags; C6 downstream escape slip. Public apron accessible normally; crew can refuse private entry. Departure requires someone release actual mooring and pilot. No magical arrest or immunity to investigation.
 
-Bonnie sets a place on her boat for those who brought the houses home. Cormorant will show them the crossing only he and his partner knew.
+Objective recover actual stolen boats/lines and defeat coercive business, not rescue a manufactured captive. Candidates before clue: broker represented by MM Bandit Captain plus finite two Bandits and/or Thugs; weaker party one Thug as broker plus two Bandits; stronger compatible Veteran with finite hired thugs. Choose actual finite count, roles, positions and equipment before committing any presence. One at gangplank, others shed/deck, broker cabin/deck; exact placement at preflight. Crossbowmen use cover, melee defend approach or cut own mooring to flee. Alarm only reaches those actually in earshot/line of sight and able to respond. They defend property/leverage or surrender; do not fight to death by decree.
 
-## People to play
+Infiltrate by ladder, negotiate, seize boat, block escape from shore, intercept by small craft, confront with owner marks/real witnesses and seek actual sponsor support, or fight. Fire risks neighbors' timber; disclose stakes. No mandatory confession: marks, tags and witnesses survive deaths or burned records. If broker flees, pursue only while reachable; can lose business through ferry settlement anyway. Stolen goods return to owners, not automatic loot. Optional independent accomplishment.
 
-**Bonnie Throssel, passenger boat master.** Asks the shortest passenger where to put the step.
+### D. Across the arch webs — far village
 
-**Old Cormorant, founding ferryman.** Can tie a loop in his sleep and pretend he didn’t.
+Child reached brother but house drifted between arches while she was inside. River spiders defend egg cases; their silk also holds roofs. Legitimate dangerous beasts, not broker's agents.
 
-**Gilbert Odwell, barge representative.** Puts a thumb over the label on his expensive bottle.
+D1 20×30 dry toll garden/landing, stone pier cover/ladder; D2 three 15×20 roofs 10, 15 and 20 feet apart, waterline boarding; D3 15×15 egg shelf 10 feet above water and 10 feet from third roof, two visible load-bearing strands; D4 child's cottage 15 feet farther, oar at stern; D5 B4 window porch adjoining first cottage when aligned; D6 return landing via open water around roof row, accessible directly from A4. D1/D6 dry retreats. Boat can bypass nest; flight/swim/valid spell works within geometry.
 
-## Life between adventures
+Show roof support and sag before cutting. Real anchored tow replaces silk. Ordinary walk/climb/jump follows actual 2014 movement. Uncertain narrow line DC12 Dex(Acrobatics), uncertain loaded haul DC12 Str(Athletics); miss hangs on safety line if secured, else falls to shown water/height. Falling 1d6 per full 10 feet up to 20d6, prone on damage; ordinary short water entry no automatic additional impact damage. Any unusual impact ruling before commitment. Swimming costs extra movement without swim speed; dangerous unassisted current DC12 Athletics, failure drifts 10 feet downstream once at turn end to shown area. Tether arrests drift, not all risk. Use actual breath/suffocation rules. Set mist/light before clue; ordinary darkness doesn't blind creatures with darkvision.
 
-At South Road Garden families tune hollow reeds to the hum of each bridge. Bonnie collects the inevitable wrong notes in songs of their own.
+Original lone Giant Wolf Spider guarding egg case for fragile party, Giant Spiders on separate strands for stronger climbers. Example two giant spiders at D3 and underside D2; larger nest only finite, plausible and predeclared. Wolf spider lacks Web action. Both climb without checks, have 60-foot darkvision/10-foot blindsight and Web Sense only while both touch same web. Giant spider thrown Web uses actual attack/range/recharge/DC/destruction. Separate contested structural strand local object AC10 HP5, fire vulnerability, immune bludgeoning/poison/psychic, based on attack Web but not universal spell. Unopposed cut with suitable tool needs no check. Mark exactly which support attaches where. Flame on load-bearing silk can release roof if no real tow; warn. Beasts defend nest or withdraw, no spontaneous reinforcements. Win opens safe route, returns oar and houses/reunites siblings if needed; don't require nest destruction.
 
-**Bridgehead Market.** Carts can draw up to the stalls from the inland lanes while hand porters arrive from the quay.
+### E. Row the village home — ferryman's landing
+
+E1 25×20 dry bank, E2 10×20 ferry secured 5 feet out, E3 tiller, E4 two empty berths 10 feet apart, E5 visibly cracked abutments accessible from banks, E6 clear return toward A4 (near mouth 30 feet from safe landing). Ferryman accepts evidence of separate tie, occupant's independent claim or effect of cut. If he witnessed it, knows; direct question gets candid answer. No arbitrary Persuasion roll for plain agreement. Once corrected, honors separate tow and freely given fare.
+
+**Open crossing:** tow willing houses back and use empty boat/freely donated home for visits, actual ownership/consent required. **Take tiller:** yield, distract or win actual contest; tiller steers ferry, not minds/souls, real pilot can return passengers. Defeated ferryman does not respawn; arch still traversable while supports stand. **Break arch:** either visibly weakened critical support collapses passage. Contested stone object AC17 HP20 immune poison/psychic (local fixture); suitable tools/time dismantle unopposed. Warn of actual debris zone and predeclare any save/damage before attempt. Clear people first or knowingly strand them. No invented replacement arch. Actual applicable spells/engineering allowed; ordinary dispel magic doesn't automatically erase an unexplained permanent site; verify interactions before choice. **Partial/withdraw:** stop new losses, return some or leave consenting residents, settle only broker or only ferry; recognize genuine defeat/retreat.
+
+Cormorant may spend a final crossing with lost partner even if no stranger follows. Ferryman wants ferry/guests, can yield or resist. For hostile spectral encounter, optional high-danger **Ghost** candidate only before clue, using actual Withering Touch, Etherealness, Horrifying Visage (non-undead targets, age/remedy risk), Possession (humanoid targets and actual save/termination), defenses. Site passage is independent of Etherealness; no automatic plot immunity or unsupported powers. If unsuitable, select fitting lesser 2014 source or objective-only contest before revelation; preserve any fixed identity/powers. G3 HOLD before hostile encounter until selected full statblock, party and hazard verified. A cooperative encounter needs no fight.
+
+## Essential discoveries and fast route
+
+| Fact | Independent routes |
+|---|---|
+| Tow causes loss/cut stops it | A witnessed ropes strain on accepted fare; Eastbank eyewitness and actual mooring tag; E ferryman recounts bargain. Physical cut works without theory. |
+| Far shore | A4 boat under extra arch; Cormorant's toll garden/reflection from West Landing; B two-sided rope guides boat. Window isn't a whole-body portal. |
+| Return without new loss | B kettle/independent tether; D oar/disconnected roof support shows real tow; E direct question and empty boat/free fare. |
+| Optional broker wrongdoing | Actual River Exchange owner report; South Boat Cradle witnessed removal/tags; West Landing actual offer/observed loading. No forced confession. |
+
+Ordinary approach: ask Bonnie to steady boat, inspect/cut A3 (real win), sail directly E, ask and demonstrate separate home, choose and rig actual safe return. Navigation, line tension, finite boat capacity and resident choices already exist. Bonnie cannot do it all; don't replace player's method with “shall we proceed?” If all means are present and early solution works, honor it without mandatory C or D. Alternate B contact plus D tow. Lost kettle doesn't block ferry; lost boat leaves other actual craft, shore rope, flight or retreat. Original flight directly to child works; reunion can occur early; households' wishes remain independent and ferryman accepts settlement as soon as offered. No arbitrary additional gate.
+
+## Real time and durable endings
+
+No clock starts because this file exists. Review only actual elapsed fictional time:
+- Tow extends only with actual connected accepted fare; cut/stopped fares end growth. New connection requires real physical means and informed actor, no remote abduction.
+- Broker witnesses phenomenon → obtains affordable hires/lighter → approaches or steals accessible boat → tries actual private fare. Owner refusal, patrol, rival, severed tow, defeat or inability to pay stalls/ends plan. No assumed theft/profit/monopoly. Witnessed reports go through pilots and owners.
+- Sponsors/hosts inspect crossings, divert small boats via West Landing, clear Long Quay, allocate finite dry space and food, request feasible assistance. Real disruption can affect trade/lodging; no predetermined famine, forced residence or casualty.
+- Ferryman maintains landing and accepts actual fares; corrected separate tows honored. Defeat and destruction remove relevant capacity permanently.
+- If V leaves for months, independent actors act only with sufficient actual time, knowledge, means and opposition resolved. Actual witnessed news travels by departing boat and trade, not telepathy. No replay or pre-resolved dice.
+
+Bonnie may set a place on her boat, Cormorant show crossing only he and partner knew if it survives, otherwise tell its story. Free crossing may become a local custom if people choose; closed arch stays closed. Broker doesn't respawn. Quiet life: apprentice pilot work, Joyce rehearsal, garden produce, repair inspection, shared meal and pilot stories. Friendship/romance/loyalty require reciprocal choices, not a check. League continues common business. News of unrelated events may reach V at natural closure; no forced sequel.
+
+## Reward funding card — HOLD paid offer
+
+Original unplayed **200gp whole-party** quote from Gilbert's barge association recovery purse for returning occupied boats/houses whose people ask to come back is retained as provisional. No accepted offer or verified cash account found within reviewed scope. Authority: actual association authorization/individual consenting operators. Source: existing recovery purse or net commercial surplus after wages, repairs, freight costs, tax, debts, commitments, available by payment date. 200gp = 200 modest-rate gross paid days or 100 comfortable-rate gross days, not disposable income. Illustration only: four separately solvent consenting operators ×50gp net cash =200gp; no contributors/balances invented. Value: protect occupied homes, navigation and commerce; dangerous specialist help beyond routine boat work. If unavailable, agree affordable real terms BEFORE acceptance or allow honest voluntary aid; don't conjure a patron, loan, V funds or reduce accepted compensation for ingenuity. Agree whole-party payment/partial milestones/date and conditions; no optional fight or unwilling household/arch destruction retroactively required. Restitution to actual owners, no automatic title, magic item or resurrection. G2 paid offer HOLD pending authority/cash; G3 actual earned payment/custody.
 
 ## Other adventures
 
-### The Lantern Under the Feast
+Five independent causes, not ferryman/broker conspiracy. No shared assumed reward purse. Verify distinct funding before a paid offer and actual party/roster before clue. Each may conclude early.
 
-Humphrey’s festival lantern bobs beneath the transparent floor of a moored hall. Someone is tapping a distress call on it from a spider-silk bag. Get beneath the floor or cut through the banquet table.
+### The Lantern Under the Feast — hunt and recovery
+Humphrey's festival lantern bobs beneath transparent floor of moored hall, someone taps distress from silk bag. Humphrey wants lantern and hall safe; guest wants freedom. L1 25×30 banquet deck; L2 exterior ladder 10 feet to ledge; L3 bag 10 feet below hall, water another 5 feet down; L4 platform edge where swinging lantern/bag can be caught; L5 rear dry pontoon. Original Giant Spider candidate guards bag, any nesting nook fixed before clue. Approach ladder, cut through banquet table if needed (actual property risk), secure line or catch at edge before parting web. Fire may release bag. Spider senses shared web only. Free guest, recover lantern, remove/isolate nest to make hall usable; lantern loss doesn't negate saved life. Humphrey can hold future feast without danger.
 
-One giant spider guards the silk bag 10 feet below the hall. The waterline is another five feet down. The lantern swings freely only at the edge of the platform. A rescuer at that edge can catch the bag when the web parts.
+### The Floating Kitchen — pursuit and theft
+Cook's galley breaks mooring during fireworks; charmed serving rudder follows whoever rings meal bell, stolen by thief to draw galley behind lighter and steal stock. F1 quay/occupied steps; F2 15×25 galley deck, visible removable rudder pin; F3 thief dinghy ahead (set separation/current; e.g. 30 feet); F4 sheltered downstream landing. Local rule bell controls rudder only while ringing within 60 feet; remove pin to steer or secure tow. Warn people, intercept galley, silence/retrieve bell; pursue thief if desired. Bandit and accomplice candidate at landing only if fixed beforehand, not automatic deadly pickpocket. Witness/cargo marks survive escape. Safe kitchen is real intermediate/partial win; return recovered property. Cook can offer owned food, no invented coin.
 
-### The Floating Kitchen
+### The Bridgegarden Seeds — horticultural hazard
+Christopher's stolen seeds sprout in pickpocket's coat, roots cling to first living thing; nursery keeper pursues, growth threatens raised arbor. Christopher wants intact plants, keeper safe garden, thief escape. S1 public path; S2 20-foot elevated arbor and ordinary stair; S3 planter/visible railing roots; S4 soil trough; S5 dry lawn/service path. Three viable seeds in this local design, each exposed uncontained root grows 5 feet at round end while in contact with soil/water, stops separated in trough or neutralized by actual power. Telegraph reach. Root catching creature in path: action DC12 Str check to break free, or ally cuts reachable single root AC10 HP5 immune poison/psychic (site rule). Prune, move soil, block path, ask thief to strip coat; no mandatory chase roll. Actual fall/safety line. Save viable seeds or sacrifice for safety; Christopher may disagree without invalidating success. No forced second rescue.
 
-A cook’s galley breaks its mooring during the fireworks. Its charmed serving rudder follows whoever is ringing the meal bell, and a thief has just stolen that bell. Catch the thief by dinghy or get aboard the drifting kitchen and lift its rudder before it reaches the occupied steps.
+### Seven Songs — exploration
+Joyce knows holiday tune opens stone fish mouth under bridge; offerings dropped through slot every spring. When mouth opens living hand reaches out. Q1 stair to shelf 10 feet above shallow water; Q2 5-foot jaw; Q3 15-foot chamber with ledge/tide notch; Q4 10-foot submerged side channel to Q5 outer bank; Q6 dry offering niche. Public performers also know tune; recognizable playing within earshot keeps jaw open; otherwise begins closing end of next round with visible warning. Sturdy brace prevents closure, no real-world singing required. Swimmer was exploring, not kidnapped. Giant Crab candidate side channel, actual grapple; rope/jaw bypasses swim. Rescue, discover tide notch and offerings chamber; offerings not loot. Preserve tradition or recommend closing hazardous access, independent endpoint. Joyce still performs.
 
-### The Bridgegarden Seeds
+### The Valley in a Bottle — miniature expedition
+Bottle shatters on terrace; tiny valley spills over flagstones and grows. Christopher can hold neck steady while someone crosses rim. Dry ravine beside village about to flood; finger drawn through wet model opens ditch within. Unique finite artisan pocket landscape, not general size spell or Convergence answer. Owner wants people and bottle safe; glassblower can blow second sky only with actual time/materials. V1 terrace table; V2 rim (crossing changes traveler/gear to local scale, return restores, local effect); V3 40×20 dry ravine relative to entrants; V4 20-foot dike; V5 spring/fork; V6 dry hill/rim exit. Three visible water pools, one flows villageward per actual intervention round if not diverted (slower time step only before clue), stops when held/diverted. Outside ditch, inside dike, tools, persuade residents uphill; no compulsory caster recipe. Water Weird candidate bound to spring, invisible fully immersed, real constrict/drowning; warn with displaced water; purely environmental if fixed before clue. No surprise monster after successful ditch. Return through rim until sealed; no permanent shrinking by fiat. Stabilize and decide new sky/temporary cover, verified fee if agreed. Saved landscape, knowledge, relationships, not automatic portable magic item.
 
-Christopher’s stolen seeds sprout in a pickpocket’s coat. The roots cling to the first living thing they reach. Find him in the climbing garden before he and the pursuing nursery keeper fall together.
+## 2014 rules and actual encounter gate
 
-### Seven Songs
+[City register preflight](README.md#preparing-an-encounter-for-the-attending-party) · [QDF-1](../../../campaign/continuity/rules-quest-design.md) · [DM procedures](../../../campaign/continuity/rules-dm-procedures.md) · [Combat/recovery](../../../campaign/continuity/rules-combat-recovery.md). [Pinned 2014 MM JSON](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json), blob ea2a16def25116746411fa1de80c346444228759. Reviewed candidates: Giant Spider p328 CR1 AC14 HP26 Web +5 30/60 recharge5–6 DC12 Str escape or AC10 HP5 web, bite +5 DC11 Con poison/possible stable paralysis; Giant Wolf Spider p330 CR1/4 AC13 HP11 bite +3 DC11 Con, no Web; Bandit p343, Captain p344 (Parry +2 to qualifying melee hit, actual multiattack), Thug p350 (Pack Tactics/two melee attacks), Veteran p350, Giant Crab p324 (escape DC11), Water Weird p299 (bound water, invisible fully immersed, constrict +5 escape DC13, restrains Medium/smaller), Ghost p147 (age/possession risk). Quick reference only, retrieve complete selected profiles.
 
-Joyce knows the holiday tune that opens a stone fish’s mouth under the bridge. People drop offerings through a slot in its head every spring. When the mouth opens this year, a living hand reaches out from the chamber behind it. Keep playing while someone pulls the trapped swimmer past the teeth.
+Before first clue pin actual attending PCs/resources/level, V-level design baseline for PC-built participants (not retainers), exact 2014 stats/actions/defenses/senses, finite roster/positions/cover/hazards/rounds, adjusted XP with party-size modifier, likely damage/control/recovery/retreat. Examples only: two spiders 400 ×1.5=600 adjusted for 3–5 PCs vs wolf spider 50; captain+two thugs 650 ×2=1300; ghost 1100 but high control risk. No current party or roll inferred. Darkvision and blindsight obey actual ranges/obscurement; water weird invisibility isn't darkness. Use 2014 movement, underwater attacks and suffocation; V's Psychic Blades underwater exception is not blanket immunity or companion breathing. Approved rest/no healing potions preserved. Site-specific DCs and effects are prospective fixture design, not general rules. Verify disputed spell/object interactions before choice; no mid-play retuning, silent limited-resource spending or invented immunity.
 
-### The Valley in a Bottle
-
-When a bottle shatters on a terrace, a tiny valley spills across the flagstones and begins to grow. Climb in to steer a miniature flood away from its inhabitants or find the glassblower who can blow a second sky over them.
-
-On one side of the model valley is a dry ravine; on the other, a village about to flood. A finger drawn through the wet model opens a ditch inside it. Christopher can hold the bottle’s neck steady while someone crosses the rim.
-
-## Map and encounter references
-
-Common Boat Steps · High Refuge Terraces · South Boat Cradle · League Halls
-
-2014 *Monster Manual*. [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691) · [Giant Wolf Spider · p. 330](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L30082-L30201)
+**G1 PASS scoped narrative. G2 CONDITIONAL no-fee eligible opening/chosen route; paid quote HOLD. G3 HOLD for future encounter/closure until real party, full selected stats, roster/hazards, actual funding and custody pinned.** Only load selected key in live scene. Check actual accepted evidence and actor eligibility before introduction. Not whole-city certification.
